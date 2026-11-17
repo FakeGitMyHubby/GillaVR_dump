@@ -1,0 +1,36 @@
+namespace System.Globalization;
+
+public enum UnicodeCategory : int
+{
+	UppercaseLetter = null,
+	LowercaseLetter = null,
+	TitlecaseLetter = null,
+	ModifierLetter = null,
+	OtherLetter = null,
+	NonSpacingMark = null,
+	SpacingCombiningMark = null,
+	EnclosingMark = null,
+	DecimalDigitNumber = null,
+	LetterNumber = null,
+	OtherNumber = null,
+	SpaceSeparator = null,
+	LineSeparator = null,
+	ParagraphSeparator = null,
+	Control = null,
+	Format = null,
+	Surrogate = null,
+	PrivateUse = null,
+	ConnectorPunctuation = null,
+	DashPunctuation = null,
+	OpenPunctuation = null,
+	ClosePunctuation = null,
+	InitialQuotePunctuation = null,
+	FinalQuotePunctuation = null,
+	OtherPunctuation = null,
+	MathSymbol = null,
+	CurrencySymbol = null,
+	ModifierSymbol = null,
+	OtherSymbol = null,
+	OtherNotAssigned = null,
+}
+

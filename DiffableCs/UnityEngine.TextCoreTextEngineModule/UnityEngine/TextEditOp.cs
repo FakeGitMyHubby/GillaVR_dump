@@ -1,0 +1,35 @@
+namespace UnityEngine;
+
+internal enum TextEditOp : int
+{
+	MoveLeft = null,
+	MoveRight = null,
+	MoveUp = null,
+	MoveDown = null,
+	MoveLineStart = null,
+	MoveLineEnd = null,
+	MoveTextStart = null,
+	MoveTextEnd = null,
+	MovePageUp = null,
+	MovePageDown = null,
+	MoveGraphicalLineStart = null,
+	MoveGraphicalLineEnd = null,
+	MoveWordLeft = null,
+	MoveWordRight = null,
+	MoveParagraphForward = null,
+	MoveParagraphBackward = null,
+	MoveToStartOfNextWord = null,
+	MoveToEndOfPreviousWord = null,
+	Delete = null,
+	Backspace = null,
+	DeleteWordBack = null,
+	DeleteWordForward = null,
+	DeleteLineBack = null,
+	Cut = null,
+	Paste = null,
+	ScrollStart = null,
+	ScrollEnd = null,
+	ScrollPageUp = null,
+	ScrollPageDown = null,
+}
+

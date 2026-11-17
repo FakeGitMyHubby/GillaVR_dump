@@ -1,0 +1,35 @@
+namespace UnityEngine.Rendering.Universal;
+
+public enum UniversalResource : int
+{
+	BackBufferColor = null,
+	BackBufferDepth = null,
+	CameraColor = null,
+	CameraDepth = null,
+	MainShadowsTexture = null,
+	AdditionalShadowsTexture = null,
+	GBuffer0 = null,
+	GBuffer1 = null,
+	GBuffer2 = null,
+	GBuffer3 = null,
+	GBuffer4 = null,
+	GBuffer5 = null,
+	GBuffer6 = null,
+	CameraOpaqueTexture = null,
+	CameraDepthTexture = null,
+	CameraNormalsTexture = null,
+	MotionVectorColor = null,
+	MotionVectorDepth = null,
+	InternalColorLut = null,
+	DebugScreenColor = null,
+	DebugScreenDepth = null,
+	AfterPostProcessColor = null,
+	OverlayUITexture = null,
+	RenderingLayersTexture = null,
+	DBuffer0 = null,
+	DBuffer1 = null,
+	DBuffer2 = null,
+	DBufferDepth = null,
+	SSAOTexture = null,
+}
+

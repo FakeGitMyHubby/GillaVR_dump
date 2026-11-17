@@ -1,0 +1,43 @@
+namespace UnityEngine.Rendering.Universal;
+
+[CategoryInfo(Name = "R: SSAO Noise Textures", Order = 1000)]
+[ElementInfo(Order = 0)]
+[HideInInspector]
+[SupportedOnRenderPipeline(typeof(UniversalRenderPipelineAsset))]
+internal class ScreenSpaceAmbientOcclusionDynamicResources : T, AlignOfHelper<PassRandomWriteData>
+{
+	[ResourceFormattedPaths("Textures/BlueNoise256/LDR_LLL1_{0}.png", 0, 7, 0)]
+	[SerializeField]
+	private Texture2D[] m_BlueNoise256Textures; //Field offset: 0x10
+	[HideInInspector]
+	[SerializeField]
+	private int m_Version; //Field offset: 0x18
+
+	public Texture2D[] BlueNoise256Textures
+	{
+		 get { } //Length: 8
+		 set { } //Length: 116
+	}
+
+	public bool isAvailableInPlayerBuild
+	{
+		 get { } //Length: 8
+	}
+
+	public int version
+	{
+		 get { } //Length: 8
+	}
+
+	public ScreenSpaceAmbientOcclusionDynamicResources() { }
+
+	public Texture2D[] get_BlueNoise256Textures() { }
+
+	public bool get_isAvailableInPlayerBuild() { }
+
+	public int get_version() { }
+
+	public void set_BlueNoise256Textures(Texture2D[] value) { }
+
+}
+

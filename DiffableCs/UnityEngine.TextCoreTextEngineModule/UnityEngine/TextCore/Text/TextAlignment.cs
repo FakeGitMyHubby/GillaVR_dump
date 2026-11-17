@@ -1,0 +1,43 @@
+namespace UnityEngine.TextCore.Text;
+
+[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEngine.IMGUIModule", "UnityEngine.UIElementsModule"})]
+internal enum TextAlignment : int
+{
+	TopLeft = null,
+	TopCenter = null,
+	TopRight = null,
+	TopJustified = null,
+	TopFlush = null,
+	TopGeoAligned = null,
+	MiddleLeft = null,
+	MiddleCenter = null,
+	MiddleRight = null,
+	MiddleJustified = null,
+	MiddleFlush = null,
+	MiddleGeoAligned = null,
+	BottomLeft = null,
+	BottomCenter = null,
+	BottomRight = null,
+	BottomJustified = null,
+	BottomFlush = null,
+	BottomGeoAligned = null,
+	BaselineLeft = null,
+	BaselineCenter = null,
+	BaselineRight = null,
+	BaselineJustified = null,
+	BaselineFlush = null,
+	BaselineGeoAligned = null,
+	MidlineLeft = null,
+	MidlineCenter = null,
+	MidlineRight = null,
+	MidlineJustified = null,
+	MidlineFlush = null,
+	MidlineGeoAligned = null,
+	CaplineLeft = null,
+	CaplineCenter = null,
+	CaplineRight = null,
+	CaplineJustified = null,
+	CaplineFlush = null,
+	CaplineGeoAligned = null,
+}
+

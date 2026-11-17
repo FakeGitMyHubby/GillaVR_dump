@@ -1,0 +1,37 @@
+namespace System.Net;
+
+internal enum CertificateProblem : int
+{
+	OK = null,
+	TrustNOSIGNATURE = null,
+	CertEXPIRED = null,
+	CertVALIDITYPERIODNESTING = null,
+	CertROLE = null,
+	CertPATHLENCONST = null,
+	CertCRITICAL = null,
+	CertPURPOSE = null,
+	CertISSUERCHAINING = null,
+	CertMALFORMED = null,
+	CertUNTRUSTEDROOT = null,
+	CertCHAINING = null,
+	CertREVOKED = null,
+	CertUNTRUSTEDTESTROOT = null,
+	CertREVOCATION_FAILURE = null,
+	CertCN_NO_MATCH = null,
+	CertWRONG_USAGE = null,
+	TrustEXPLICITDISTRUST = null,
+	CertUNTRUSTEDCA = null,
+	CertINVALIDPOLICY = null,
+	CertINVALIDNAME = null,
+	CryptNOREVOCATIONCHECK = null,
+	CryptREVOCATIONOFFLINE = null,
+	TrustSYSTEMERROR = null,
+	TrustNOSIGNERCERT = null,
+	TrustCOUNTERSIGNER = null,
+	TrustCERTSIGNATURE = null,
+	TrustTIMESTAMP = null,
+	TrustBADDIGEST = null,
+	TrustBASICCONSTRAINTS = null,
+	TrustFINANCIALCRITERIA = null,
+}
+

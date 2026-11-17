@@ -1,0 +1,37 @@
+namespace System.Net.Sockets;
+
+public enum AddressFamily : int
+{
+	Unknown = null,
+	Unspecified = null,
+	Unix = null,
+	InterNetwork = null,
+	ImpLink = null,
+	Pup = null,
+	Chaos = null,
+	NS = null,
+	Ipx = null,
+	Iso = null,
+	Osi = null,
+	Ecma = null,
+	DataKit = null,
+	Ccitt = null,
+	Sna = null,
+	DecNet = null,
+	DataLink = null,
+	Lat = null,
+	HyperChannel = null,
+	AppleTalk = null,
+	NetBios = null,
+	VoiceView = null,
+	FireFox = null,
+	Banyan = null,
+	Atm = null,
+	InterNetworkV6 = null,
+	Cluster = null,
+	Ieee12844 = null,
+	Irda = null,
+	NetworkDesigners = null,
+	Max = null,
+}
+

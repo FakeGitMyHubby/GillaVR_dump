@@ -1,0 +1,43 @@
+namespace UnityEngine.Rendering;
+
+[NativeHeader("Runtime/GfxDevice/GfxDeviceTypes.h")]
+public enum BlendOp : int
+{
+	Add = null,
+	Subtract = null,
+	ReverseSubtract = null,
+	Min = null,
+	Max = null,
+	LogicalClear = null,
+	LogicalSet = null,
+	LogicalCopy = null,
+	LogicalCopyInverted = null,
+	LogicalNoop = null,
+	LogicalInvert = null,
+	LogicalAnd = null,
+	LogicalNand = null,
+	LogicalOr = null,
+	LogicalNor = null,
+	LogicalXor = null,
+	LogicalEquivalence = null,
+	LogicalAndReverse = null,
+	LogicalAndInverted = null,
+	LogicalOrReverse = null,
+	LogicalOrInverted = null,
+	Multiply = null,
+	Screen = null,
+	Overlay = null,
+	Darken = null,
+	Lighten = null,
+	ColorDodge = null,
+	ColorBurn = null,
+	HardLight = null,
+	SoftLight = null,
+	Difference = null,
+	Exclusion = null,
+	HSLHue = null,
+	HSLSaturation = null,
+	HSLColor = null,
+	HSLLuminosity = null,
+}
+

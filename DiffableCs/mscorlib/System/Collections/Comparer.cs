@@ -1,0 +1,20 @@
+namespace System.Collections;
+
+public sealed class Comparer : T, T
+{
+	public static readonly Comparer Default; //Field offset: 0x0
+	public static readonly Comparer DefaultInvariant; //Field offset: 0x8
+	private CompareInfo _compareInfo; //Field offset: 0x10
+
+	private static Comparer() { }
+
+	public Comparer(CultureInfo culture) { }
+
+	private Comparer(SerializationInfo info, StreamingContext context) { }
+
+	public int Compare(object a, object b) { }
+
+	public void GetObjectData(SerializationInfo info, StreamingContext context) { }
+
+}
+

@@ -1,0 +1,23 @@
+namespace Fusion;
+
+[IsReadOnly]
+public struct MetaMul8`1 : T
+{
+	private readonly T _0; //Field offset: 0x0
+	private readonly T _1; //Field offset: 0x0
+	private readonly T _2; //Field offset: 0x0
+	private readonly T _3; //Field offset: 0x0
+	private readonly T _4; //Field offset: 0x0
+	private readonly T _5; //Field offset: 0x0
+	private readonly T _6; //Field offset: 0x0
+	private readonly T _7; //Field offset: 0x0
+
+	public int ExpectedSize
+	{
+		 get { } //Length: 424
+	}
+
+	public int get_ExpectedSize() { }
+
+}
+

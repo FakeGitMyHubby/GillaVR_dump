@@ -1,0 +1,20 @@
+namespace UnityEngine.Android;
+
+public struct Permission
+{
+	private static AndroidJavaObject m_UnityPermissions; //Field offset: 0x0
+
+	private static AndroidJavaObject GetUnityPermissions() { }
+
+	public static bool HasUserAuthorizedPermission(string permission) { }
+
+	public static void RequestUserPermission(string permission) { }
+
+	public static void RequestUserPermission(string permission, PermissionCallbacks callbacks) { }
+
+	public static void RequestUserPermissions(string[] permissions, PermissionCallbacks callbacks) { }
+
+	public static bool ShouldShowRequestPermissionRationale(string permission) { }
+
+}
+

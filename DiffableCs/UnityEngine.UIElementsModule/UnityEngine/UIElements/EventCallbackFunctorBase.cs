@@ -1,0 +1,19 @@
+namespace UnityEngine.UIElements;
+
+internal abstract class EventCallbackFunctorBase : T2
+{
+	public long eventTypeId; //Field offset: 0x10
+	public CallbackOptions callbackOptions; //Field offset: 0x18
+
+	protected EventCallbackFunctorBase() { }
+
+	public abstract void Dispose() { }
+
+	public abstract void Invoke(EventBase evt) { }
+
+	public abstract bool IsEquivalentTo(long eventTypeId, Delegate callback) { }
+
+	public abstract void UnregisterCallback(CallbackEventHandler target, TrickleDown useTrickleDown) { }
+
+}
+

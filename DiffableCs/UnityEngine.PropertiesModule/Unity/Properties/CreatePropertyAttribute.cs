@@ -1,0 +1,26 @@
+namespace Unity.Properties;
+
+[AttributeUsage(384)]
+public class CreatePropertyAttribute : RequiredMemberAttribute
+{
+	[CompilerGenerated]
+	private bool <ReadOnly>k__BackingField; //Field offset: 0x10
+
+	public bool ReadOnly
+	{
+		[CompilerGenerated]
+		 get { } //Length: 8
+		[CompilerGenerated]
+		 set { } //Length: 8
+	}
+
+	public CreatePropertyAttribute() { }
+
+	[CompilerGenerated]
+	public bool get_ReadOnly() { }
+
+	[CompilerGenerated]
+	public void set_ReadOnly(bool value) { }
+
+}
+

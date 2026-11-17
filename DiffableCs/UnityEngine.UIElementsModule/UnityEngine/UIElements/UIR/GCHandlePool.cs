@@ -1,0 +1,38 @@
+namespace UnityEngine.UIElements.UIR;
+
+internal class GCHandlePool : T
+{
+	private List<GCHandle> m_Handles; //Field offset: 0x10
+	private int m_UsedHandlesCount; //Field offset: 0x18
+	private readonly int k_AllocBatchSize; //Field offset: 0x1C
+	[CompilerGenerated]
+	private bool <disposed>k__BackingField; //Field offset: 0x20
+
+	internal bool disposed
+	{
+		[CompilerGenerated]
+		 get { } //Length: 8
+		[CompilerGenerated]
+		private set { } //Length: 8
+	}
+
+	public GCHandlePool(int capacity = null, int allocBatchSize = null) { }
+
+	public void Dispose() { }
+
+	private void Dispose(bool disposing) { }
+
+	public GCHandle Get(object target) { }
+
+	[CompilerGenerated]
+	internal bool get_disposed() { }
+
+	public nint GetIntPtr(object target) { }
+
+	public void ReturnAll() { }
+
+	[CompilerGenerated]
+	private void set_disposed(bool value) { }
+
+}
+

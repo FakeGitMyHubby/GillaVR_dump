@@ -1,0 +1,99 @@
+namespace UnityEngine.UIElements;
+
+public abstract class Focusable : CallbackEventHandler
+{
+	internal static readonly BindingId focusableProperty; //Field offset: 0x0
+	internal static readonly BindingId tabIndexProperty; //Field offset: 0x98
+	internal static readonly BindingId delegatesFocusProperty; //Field offset: 0x130
+	internal static readonly BindingId canGrabFocusProperty; //Field offset: 0x1C8
+	private bool m_Focusable; //Field offset: 0x20
+	private int m_TabIndex; //Field offset: 0x24
+	private bool m_DelegatesFocus; //Field offset: 0x28
+	private bool m_ExcludeFromFocusRing; //Field offset: 0x29
+	[CompilerGenerated]
+	private bool <isEligibleToReceiveFocusFromDisabledChild>k__BackingField; //Field offset: 0x2A
+
+	[CreateProperty(ReadOnly = True)]
+	public virtual bool canGrabFocus
+	{
+		 get { } //Length: 16
+	}
+
+	[CreateProperty]
+	public bool delegatesFocus
+	{
+		 get { } //Length: 8
+		 set { } //Length: 132
+	}
+
+	internal bool excludeFromFocusRing
+	{
+		 get { } //Length: 8
+		 set { } //Length: 224
+	}
+
+	[CreateProperty]
+	public virtual bool focusable
+	{
+		 get { } //Length: 8
+		 set { } //Length: 128
+	}
+
+	public abstract FocusController focusController
+	{
+		 get { } //Length: 0
+	}
+
+	internal bool isEligibleToReceiveFocusFromDisabledChild
+	{
+		[CompilerGenerated]
+		 get { } //Length: 8
+	}
+
+	[CreateProperty]
+	public int tabIndex
+	{
+		 get { } //Length: 8
+		 set { } //Length: 132
+	}
+
+	private static Focusable() { }
+
+	protected Focusable() { }
+
+	public virtual void Blur() { }
+
+	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIBuilderModule"})]
+	internal void BlurImmediately() { }
+
+	public virtual void Focus() { }
+
+	public virtual bool get_canGrabFocus() { }
+
+	public bool get_delegatesFocus() { }
+
+	internal bool get_excludeFromFocusRing() { }
+
+	public virtual bool get_focusable() { }
+
+	public abstract FocusController get_focusController() { }
+
+	[CompilerGenerated]
+	internal bool get_isEligibleToReceiveFocusFromDisabledChild() { }
+
+	public int get_tabIndex() { }
+
+	private static Focusable GetFirstFocusableChild(VisualElement ve) { }
+
+	internal Focusable GetFocusDelegate() { }
+
+	public void set_delegatesFocus(bool value) { }
+
+	internal void set_excludeFromFocusRing(bool value) { }
+
+	public virtual void set_focusable(bool value) { }
+
+	public void set_tabIndex(int value) { }
+
+}
+

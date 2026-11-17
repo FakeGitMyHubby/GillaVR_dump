@@ -1,0 +1,28 @@
+namespace Fusion;
+
+[IsReadOnly]
+public struct MetaMul13`1 : IEnumerator<T>
+{
+	private readonly T _0; //Field offset: 0x0
+	private readonly T _1; //Field offset: 0x0
+	private readonly T _2; //Field offset: 0x0
+	private readonly T _3; //Field offset: 0x0
+	private readonly T _4; //Field offset: 0x0
+	private readonly T _5; //Field offset: 0x0
+	private readonly T _6; //Field offset: 0x0
+	private readonly T _7; //Field offset: 0x0
+	private readonly T _8; //Field offset: 0x0
+	private readonly T _9; //Field offset: 0x0
+	private readonly T _10; //Field offset: 0x0
+	private readonly T _11; //Field offset: 0x0
+	private readonly T _12; //Field offset: 0x0
+
+	public int ExpectedSize
+	{
+		 get { } //Length: 428
+	}
+
+	public int get_ExpectedSize() { }
+
+}
+

@@ -1,0 +1,11 @@
+namespace PlayFab.MultiplayerModels;
+
+public class GetRemoteLoginEndpointResponse : PlayFabResultCommon
+{
+	public string IPV4Address; //Field offset: 0x20
+	public int Port; //Field offset: 0x28
+
+	public GetRemoteLoginEndpointResponse() { }
+
+}
+

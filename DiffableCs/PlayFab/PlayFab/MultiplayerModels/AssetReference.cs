@@ -1,0 +1,11 @@
+namespace PlayFab.MultiplayerModels;
+
+public class AssetReference : PlayFabBaseModel
+{
+	public string FileName; //Field offset: 0x10
+	public string MountPath; //Field offset: 0x18
+
+	public AssetReference() { }
+
+}
+

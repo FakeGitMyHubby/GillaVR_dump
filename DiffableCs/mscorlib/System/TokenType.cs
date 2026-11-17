@@ -1,0 +1,38 @@
+namespace System;
+
+internal enum TokenType : int
+{
+	NumberToken = null,
+	YearNumberToken = null,
+	Am = null,
+	Pm = null,
+	MonthToken = null,
+	EndOfString = null,
+	DayOfWeekToken = null,
+	TimeZoneToken = null,
+	EraToken = null,
+	DateWordToken = null,
+	UnknownToken = null,
+	HebrewNumber = null,
+	JapaneseEraToken = null,
+	TEraToken = null,
+	IgnorableSymbol = null,
+	SEP_Unk = null,
+	SEP_End = null,
+	SEP_Space = null,
+	SEP_Am = null,
+	SEP_Pm = null,
+	SEP_Date = null,
+	SEP_Time = null,
+	SEP_YearSuff = null,
+	SEP_MonthSuff = null,
+	SEP_DaySuff = null,
+	SEP_HourSuff = null,
+	SEP_MinuteSuff = null,
+	SEP_SecondSuff = null,
+	SEP_LocalTimeMark = null,
+	SEP_DateOrOffset = null,
+	RegularTokenMask = null,
+	SeparatorTokenMask = null,
+}
+

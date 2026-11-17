@@ -1,0 +1,12 @@
+namespace PlayFab.ClientModels;
+
+public class GetLeaderboardResult : PlayFabResultCommon
+{
+	public List<PlayerLeaderboardEntry> Leaderboard; //Field offset: 0x20
+	public Nullable<DateTime> NextReset; //Field offset: 0x28
+	public int Version; //Field offset: 0x38
+
+	public GetLeaderboardResult() { }
+
+}
+

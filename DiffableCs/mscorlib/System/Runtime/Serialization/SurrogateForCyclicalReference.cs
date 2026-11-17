@@ -1,0 +1,12 @@
+namespace System.Runtime.Serialization;
+
+internal sealed class SurrogateForCyclicalReference : TValue
+{
+	private ISerializationSurrogate innerSurrogate; //Field offset: 0x10
+
+	public void GetObjectData(object obj, SerializationInfo info, StreamingContext context) { }
+
+	public object SetObjectData(object obj, SerializationInfo info, StreamingContext context, ISurrogateSelector selector) { }
+
+}
+

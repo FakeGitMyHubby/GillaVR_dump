@@ -1,0 +1,35 @@
+namespace UnityEngine.InputSystem.Android.LowLevel;
+
+internal enum AndroidSensorType : int
+{
+	None = null,
+	Accelerometer = null,
+	MagneticField = null,
+	Orientation = null,
+	Gyroscope = null,
+	Light = null,
+	Pressure = null,
+	Temperature = null,
+	Proximity = null,
+	Gravity = null,
+	LinearAcceleration = null,
+	RotationVector = null,
+	RelativeHumidity = null,
+	AmbientTemperature = null,
+	MagneticFieldUncalibrated = null,
+	GameRotationVector = null,
+	GyroscopeUncalibrated = null,
+	SignificantMotion = null,
+	StepDetector = null,
+	StepCounter = null,
+	GeomagneticRotationVector = null,
+	HeartRate = null,
+	Pose6DOF = null,
+	StationaryDetect = null,
+	MotionDetect = null,
+	HeartBeat = null,
+	LowLatencyOffBodyDetect = null,
+	AccelerometerUncalibrated = null,
+	HingeAngle = null,
+}
+

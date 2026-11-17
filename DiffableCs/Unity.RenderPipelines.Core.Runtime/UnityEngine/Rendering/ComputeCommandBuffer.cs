@@ -1,0 +1,353 @@
+namespace UnityEngine.Rendering;
+
+public class ComputeCommandBuffer : BaseCommandBuffer, T7, T
+{
+
+	internal ComputeCommandBuffer(CommandBuffer wrapped, RenderGraphPass executingPass, bool isAsync) { }
+
+	public void BeginSample(CustomSampler sampler) { }
+
+	public void BeginSample(ProfilerMarker marker) { }
+
+	public void BeginSample(string name) { }
+
+	public void BuildRayTracingAccelerationStructure(RayTracingAccelerationStructure accelerationStructure, BuildSettings buildSettings) { }
+
+	public void BuildRayTracingAccelerationStructure(RayTracingAccelerationStructure accelerationStructure, Vector3 relativeOrigin) { }
+
+	public void BuildRayTracingAccelerationStructure(RayTracingAccelerationStructure accelerationStructure) { }
+
+	public void CopyCounterValue(ComputeBuffer src, ComputeBuffer dst, uint dstOffsetBytes) { }
+
+	public void CopyCounterValue(GraphicsBuffer src, ComputeBuffer dst, uint dstOffsetBytes) { }
+
+	public void CopyCounterValue(ComputeBuffer src, GraphicsBuffer dst, uint dstOffsetBytes) { }
+
+	public void CopyCounterValue(GraphicsBuffer src, GraphicsBuffer dst, uint dstOffsetBytes) { }
+
+	public void DisableKeyword(in GlobalKeyword keyword) { }
+
+	public void DisableKeyword(ComputeShader computeShader, in LocalKeyword keyword) { }
+
+	public void DisableKeyword(Material material, in LocalKeyword keyword) { }
+
+	public void DisableScissorRect() { }
+
+	public void DisableShaderKeyword(string keyword) { }
+
+	public void DispatchCompute(ComputeShader computeShader, int kernelIndex, GraphicsBuffer indirectBuffer, uint argsOffset) { }
+
+	public void DispatchCompute(ComputeShader computeShader, int kernelIndex, ComputeBuffer indirectBuffer, uint argsOffset) { }
+
+	public void DispatchCompute(ComputeShader computeShader, int kernelIndex, int threadGroupsX, int threadGroupsY, int threadGroupsZ) { }
+
+	public void DispatchRays(RayTracingShader rayTracingShader, string rayGenName, GraphicsBuffer argsBuffer, uint argsOffset, Camera camera) { }
+
+	public void DispatchRays(RayTracingShader rayTracingShader, string rayGenName, uint width, uint height, uint depth, Camera camera) { }
+
+	public void EnableKeyword(in GlobalKeyword keyword) { }
+
+	public void EnableKeyword(Material material, in LocalKeyword keyword) { }
+
+	public void EnableKeyword(ComputeShader computeShader, in LocalKeyword keyword) { }
+
+	public void EnableScissorRect(Rect scissor) { }
+
+	public void EnableShaderKeyword(string keyword) { }
+
+	public void EndSample(string name) { }
+
+	public void EndSample(ProfilerMarker marker) { }
+
+	public void EndSample(CustomSampler sampler) { }
+
+	public void IncrementUpdateCount(RenderTargetIdentifier dest) { }
+
+	public void InvokeOnRenderObjectCallbacks() { }
+
+	public void IssuePluginCustomBlit(nint callback, uint command, RenderTargetIdentifier source, RenderTargetIdentifier dest, uint commandParam, uint commandFlags) { }
+
+	public void IssuePluginCustomTextureUpdateV2(nint callback, Texture targetTexture, uint userData) { }
+
+	public void IssuePluginEvent(nint callback, int eventID) { }
+
+	public void IssuePluginEventAndData(nint callback, int eventID, nint data) { }
+
+	public void MarkLateLatchMatrixShaderPropertyID(CameraLateLatchMatrixType matrixPropertyType, int shaderPropertyID) { }
+
+	public void SetBufferCounterValue(ComputeBuffer buffer, uint counterValue) { }
+
+	public void SetBufferCounterValue(GraphicsBuffer buffer, uint counterValue) { }
+
+	public void SetBufferData(GraphicsBuffer buffer, NativeArray<T> data) { }
+
+	public void SetBufferData(ComputeBuffer buffer, NativeArray<T> data, int nativeBufferStartIndex, int graphicsBufferStartIndex, int count) { }
+
+	public void SetBufferData(ComputeBuffer buffer, List<T> data, int managedBufferStartIndex, int graphicsBufferStartIndex, int count) { }
+
+	public void SetBufferData(ComputeBuffer buffer, Array data, int managedBufferStartIndex, int graphicsBufferStartIndex, int count) { }
+
+	public void SetBufferData(ComputeBuffer buffer, NativeArray<T> data) { }
+
+	public void SetBufferData(ComputeBuffer buffer, List<T> data) { }
+
+	public void SetBufferData(ComputeBuffer buffer, Array data) { }
+
+	public void SetBufferData(GraphicsBuffer buffer, Array data, int managedBufferStartIndex, int graphicsBufferStartIndex, int count) { }
+
+	public void SetBufferData(GraphicsBuffer buffer, List<T> data, int managedBufferStartIndex, int graphicsBufferStartIndex, int count) { }
+
+	public void SetBufferData(GraphicsBuffer buffer, NativeArray<T> data, int nativeBufferStartIndex, int graphicsBufferStartIndex, int count) { }
+
+	public void SetBufferData(GraphicsBuffer buffer, Array data) { }
+
+	public void SetBufferData(GraphicsBuffer buffer, List<T> data) { }
+
+	public void SetComputeBufferParam(ComputeShader computeShader, int kernelIndex, int nameID, GraphicsBuffer buffer) { }
+
+	public void SetComputeBufferParam(ComputeShader computeShader, int kernelIndex, string name, GraphicsBufferHandle bufferHandle) { }
+
+	public void SetComputeBufferParam(ComputeShader computeShader, int kernelIndex, int nameID, GraphicsBufferHandle bufferHandle) { }
+
+	public void SetComputeBufferParam(ComputeShader computeShader, int kernelIndex, string name, GraphicsBuffer buffer) { }
+
+	public void SetComputeBufferParam(ComputeShader computeShader, int kernelIndex, int nameID, ComputeBuffer buffer) { }
+
+	public void SetComputeBufferParam(ComputeShader computeShader, int kernelIndex, string name, ComputeBuffer buffer) { }
+
+	public void SetComputeConstantBufferParam(ComputeShader computeShader, int nameID, ComputeBuffer buffer, int offset, int size) { }
+
+	public void SetComputeConstantBufferParam(ComputeShader computeShader, int nameID, GraphicsBuffer buffer, int offset, int size) { }
+
+	public void SetComputeConstantBufferParam(ComputeShader computeShader, string name, ComputeBuffer buffer, int offset, int size) { }
+
+	public void SetComputeConstantBufferParam(ComputeShader computeShader, string name, GraphicsBuffer buffer, int offset, int size) { }
+
+	public void SetComputeFloatParam(ComputeShader computeShader, int nameID, float val) { }
+
+	public void SetComputeFloatParam(ComputeShader computeShader, string name, float val) { }
+
+	public void SetComputeFloatParams(ComputeShader computeShader, string name, float[] values) { }
+
+	public void SetComputeFloatParams(ComputeShader computeShader, int nameID, float[] values) { }
+
+	public void SetComputeIntParam(ComputeShader computeShader, string name, int val) { }
+
+	public void SetComputeIntParam(ComputeShader computeShader, int nameID, int val) { }
+
+	public void SetComputeIntParams(ComputeShader computeShader, string name, int[] values) { }
+
+	public void SetComputeIntParams(ComputeShader computeShader, int nameID, int[] values) { }
+
+	public void SetComputeMatrixArrayParam(ComputeShader computeShader, int nameID, Matrix4x4[] values) { }
+
+	public void SetComputeMatrixArrayParam(ComputeShader computeShader, string name, Matrix4x4[] values) { }
+
+	public void SetComputeMatrixParam(ComputeShader computeShader, int nameID, Matrix4x4 val) { }
+
+	public void SetComputeMatrixParam(ComputeShader computeShader, string name, Matrix4x4 val) { }
+
+	public void SetComputeParamsFromMaterial(ComputeShader computeShader, int kernelIndex, Material material) { }
+
+	public void SetComputeTextureParam(ComputeShader computeShader, int kernelIndex, int nameID, TextureHandle rt, int mipLevel) { }
+
+	public void SetComputeTextureParam(ComputeShader computeShader, int kernelIndex, string name, TextureHandle rt, int mipLevel, RenderTextureSubElement element) { }
+
+	public void SetComputeTextureParam(ComputeShader computeShader, int kernelIndex, int nameID, TextureHandle rt, int mipLevel, RenderTextureSubElement element) { }
+
+	public void SetComputeTextureParam(ComputeShader computeShader, int kernelIndex, int nameID, TextureHandle rt) { }
+
+	public void SetComputeTextureParam(ComputeShader computeShader, int kernelIndex, string name, TextureHandle rt) { }
+
+	public void SetComputeTextureParam(ComputeShader computeShader, int kernelIndex, string name, TextureHandle rt, int mipLevel) { }
+
+	public void SetComputeVectorArrayParam(ComputeShader computeShader, string name, Vector4[] values) { }
+
+	public void SetComputeVectorArrayParam(ComputeShader computeShader, int nameID, Vector4[] values) { }
+
+	public void SetComputeVectorParam(ComputeShader computeShader, int nameID, Vector4 val) { }
+
+	public void SetComputeVectorParam(ComputeShader computeShader, string name, Vector4 val) { }
+
+	public void SetGlobalBuffer(int nameID, ComputeBuffer value) { }
+
+	public void SetGlobalBuffer(string name, ComputeBuffer value) { }
+
+	public void SetGlobalBuffer(string name, GraphicsBuffer value) { }
+
+	public void SetGlobalBuffer(int nameID, GraphicsBuffer value) { }
+
+	public void SetGlobalColor(int nameID, Color value) { }
+
+	public void SetGlobalColor(string name, Color value) { }
+
+	public void SetGlobalConstantBuffer(ComputeBuffer buffer, string name, int offset, int size) { }
+
+	public void SetGlobalConstantBuffer(GraphicsBuffer buffer, int nameID, int offset, int size) { }
+
+	public void SetGlobalConstantBuffer(ComputeBuffer buffer, int nameID, int offset, int size) { }
+
+	public void SetGlobalConstantBuffer(GraphicsBuffer buffer, string name, int offset, int size) { }
+
+	public void SetGlobalDepthBias(float bias, float slopeBias) { }
+
+	public void SetGlobalFloat(string name, float value) { }
+
+	public void SetGlobalFloat(int nameID, float value) { }
+
+	public void SetGlobalFloatArray(string propertyName, float[] values) { }
+
+	public void SetGlobalFloatArray(string propertyName, List<float> values) { }
+
+	public void SetGlobalFloatArray(int nameID, float[] values) { }
+
+	public void SetGlobalFloatArray(int nameID, List<float> values) { }
+
+	public void SetGlobalInt(int nameID, int value) { }
+
+	public void SetGlobalInt(string name, int value) { }
+
+	public void SetGlobalInteger(int nameID, int value) { }
+
+	public void SetGlobalInteger(string name, int value) { }
+
+	public void SetGlobalMatrix(string name, Matrix4x4 value) { }
+
+	public void SetGlobalMatrix(int nameID, Matrix4x4 value) { }
+
+	public void SetGlobalMatrixArray(string propertyName, List<Matrix4x4> values) { }
+
+	public void SetGlobalMatrixArray(int nameID, List<Matrix4x4> values) { }
+
+	public void SetGlobalMatrixArray(int nameID, Matrix4x4[] values) { }
+
+	public void SetGlobalMatrixArray(string propertyName, Matrix4x4[] values) { }
+
+	public void SetGlobalTexture(string name, TextureHandle value) { }
+
+	public void SetGlobalTexture(int nameID, TextureHandle value, RenderTextureSubElement element) { }
+
+	public void SetGlobalTexture(string name, TextureHandle value, RenderTextureSubElement element) { }
+
+	public void SetGlobalTexture(int nameID, TextureHandle value) { }
+
+	public void SetGlobalVector(int nameID, Vector4 value) { }
+
+	public void SetGlobalVector(string name, Vector4 value) { }
+
+	public void SetGlobalVectorArray(int nameID, Vector4[] values) { }
+
+	public void SetGlobalVectorArray(string propertyName, List<Vector4> values) { }
+
+	public void SetGlobalVectorArray(string propertyName, Vector4[] values) { }
+
+	public void SetGlobalVectorArray(int nameID, List<Vector4> values) { }
+
+	public void SetInvertCulling(bool invertCulling) { }
+
+	public void SetKeyword(in GlobalKeyword keyword, bool value) { }
+
+	public void SetKeyword(Material material, in LocalKeyword keyword, bool value) { }
+
+	public void SetKeyword(ComputeShader computeShader, in LocalKeyword keyword, bool value) { }
+
+	public void SetLateLatchProjectionMatrices(Matrix4x4[] projectionMat) { }
+
+	public void SetRayTracingAccelerationStructure(RayTracingShader rayTracingShader, int nameID, RayTracingAccelerationStructure rayTracingAccelerationStructure) { }
+
+	public void SetRayTracingAccelerationStructure(RayTracingShader rayTracingShader, string name, RayTracingAccelerationStructure rayTracingAccelerationStructure) { }
+
+	public void SetRayTracingAccelerationStructure(ComputeShader computeShader, int kernelIndex, int nameID, RayTracingAccelerationStructure rayTracingAccelerationStructure) { }
+
+	public void SetRayTracingAccelerationStructure(ComputeShader computeShader, int kernelIndex, string name, RayTracingAccelerationStructure rayTracingAccelerationStructure) { }
+
+	public void SetRayTracingBufferParam(RayTracingShader rayTracingShader, string name, ComputeBuffer buffer) { }
+
+	public void SetRayTracingBufferParam(RayTracingShader rayTracingShader, int nameID, ComputeBuffer buffer) { }
+
+	public void SetRayTracingBufferParam(RayTracingShader rayTracingShader, string name, GraphicsBuffer buffer) { }
+
+	public void SetRayTracingBufferParam(RayTracingShader rayTracingShader, string name, GraphicsBufferHandle bufferHandle) { }
+
+	public void SetRayTracingBufferParam(RayTracingShader rayTracingShader, int nameID, GraphicsBufferHandle bufferHandle) { }
+
+	public void SetRayTracingBufferParam(RayTracingShader rayTracingShader, int nameID, GraphicsBuffer buffer) { }
+
+	public void SetRayTracingConstantBufferParam(RayTracingShader rayTracingShader, string name, ComputeBuffer buffer, int offset, int size) { }
+
+	public void SetRayTracingConstantBufferParam(RayTracingShader rayTracingShader, int nameID, GraphicsBuffer buffer, int offset, int size) { }
+
+	public void SetRayTracingConstantBufferParam(RayTracingShader rayTracingShader, string name, GraphicsBuffer buffer, int offset, int size) { }
+
+	public void SetRayTracingConstantBufferParam(RayTracingShader rayTracingShader, int nameID, ComputeBuffer buffer, int offset, int size) { }
+
+	public void SetRayTracingFloatParam(RayTracingShader rayTracingShader, int nameID, float val) { }
+
+	public void SetRayTracingFloatParam(RayTracingShader rayTracingShader, string name, float val) { }
+
+	public void SetRayTracingFloatParams(RayTracingShader rayTracingShader, string name, float[] values) { }
+
+	public void SetRayTracingFloatParams(RayTracingShader rayTracingShader, int nameID, float[] values) { }
+
+	public void SetRayTracingIntParam(RayTracingShader rayTracingShader, int nameID, int val) { }
+
+	public void SetRayTracingIntParam(RayTracingShader rayTracingShader, string name, int val) { }
+
+	public void SetRayTracingIntParams(RayTracingShader rayTracingShader, int nameID, int[] values) { }
+
+	public void SetRayTracingIntParams(RayTracingShader rayTracingShader, string name, int[] values) { }
+
+	public void SetRayTracingMatrixArrayParam(RayTracingShader rayTracingShader, int nameID, Matrix4x4[] values) { }
+
+	public void SetRayTracingMatrixArrayParam(RayTracingShader rayTracingShader, string name, Matrix4x4[] values) { }
+
+	public void SetRayTracingMatrixParam(RayTracingShader rayTracingShader, int nameID, Matrix4x4 val) { }
+
+	public void SetRayTracingMatrixParam(RayTracingShader rayTracingShader, string name, Matrix4x4 val) { }
+
+	public void SetRayTracingShaderPass(RayTracingShader rayTracingShader, string passName) { }
+
+	public void SetRayTracingTextureParam(RayTracingShader rayTracingShader, int nameID, TextureHandle rt) { }
+
+	public void SetRayTracingTextureParam(RayTracingShader rayTracingShader, string name, TextureHandle rt) { }
+
+	public void SetRayTracingVectorArrayParam(RayTracingShader rayTracingShader, int nameID, Vector4[] values) { }
+
+	public void SetRayTracingVectorArrayParam(RayTracingShader rayTracingShader, string name, Vector4[] values) { }
+
+	public void SetRayTracingVectorParam(RayTracingShader rayTracingShader, int nameID, Vector4 val) { }
+
+	public void SetRayTracingVectorParam(RayTracingShader rayTracingShader, string name, Vector4 val) { }
+
+	public void SetShadowSamplingMode(RenderTargetIdentifier shadowmap, ShadowSamplingMode mode) { }
+
+	public void SetSinglePassStereo(SinglePassStereoMode mode) { }
+
+	public void SetupCameraProperties(Camera camera) { }
+
+	public void SetViewport(Rect pixelRect) { }
+
+	public void SetViewProjectionMatrices(Matrix4x4 view, Matrix4x4 proj) { }
+
+	private void UnityEngine.Rendering.IBaseCommandBuffer.DisableKeyword(in GlobalKeyword keyword) { }
+
+	private void UnityEngine.Rendering.IBaseCommandBuffer.DisableKeyword(Material material, in LocalKeyword keyword) { }
+
+	private void UnityEngine.Rendering.IBaseCommandBuffer.DisableKeyword(ComputeShader computeShader, in LocalKeyword keyword) { }
+
+	private void UnityEngine.Rendering.IBaseCommandBuffer.EnableKeyword(in GlobalKeyword keyword) { }
+
+	private void UnityEngine.Rendering.IBaseCommandBuffer.EnableKeyword(Material material, in LocalKeyword keyword) { }
+
+	private void UnityEngine.Rendering.IBaseCommandBuffer.EnableKeyword(ComputeShader computeShader, in LocalKeyword keyword) { }
+
+	private void UnityEngine.Rendering.IBaseCommandBuffer.SetKeyword(in GlobalKeyword keyword, bool value) { }
+
+	private void UnityEngine.Rendering.IBaseCommandBuffer.SetKeyword(Material material, in LocalKeyword keyword, bool value) { }
+
+	private void UnityEngine.Rendering.IBaseCommandBuffer.SetKeyword(ComputeShader computeShader, in LocalKeyword keyword, bool value) { }
+
+	public void UnmarkLateLatchMatrix(CameraLateLatchMatrixType matrixPropertyType) { }
+
+}
+

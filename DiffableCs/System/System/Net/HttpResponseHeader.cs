@@ -1,0 +1,36 @@
+namespace System.Net;
+
+public enum HttpResponseHeader : int
+{
+	CacheControl = null,
+	Connection = null,
+	Date = null,
+	KeepAlive = null,
+	Pragma = null,
+	Trailer = null,
+	TransferEncoding = null,
+	Upgrade = null,
+	Via = null,
+	Warning = null,
+	Allow = null,
+	ContentLength = null,
+	ContentType = null,
+	ContentEncoding = null,
+	ContentLanguage = null,
+	ContentLocation = null,
+	ContentMd5 = null,
+	ContentRange = null,
+	Expires = null,
+	LastModified = null,
+	AcceptRanges = null,
+	Age = null,
+	ETag = null,
+	Location = null,
+	ProxyAuthenticate = null,
+	RetryAfter = null,
+	Server = null,
+	SetCookie = null,
+	Vary = null,
+	WwwAuthenticate = null,
+}
+

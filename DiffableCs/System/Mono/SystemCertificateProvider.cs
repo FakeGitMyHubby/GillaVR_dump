@@ -1,0 +1,35 @@
+namespace Mono;
+
+internal class SystemCertificateProvider : TValue
+{
+	private static int initialized; //Field offset: 0x0
+	private static X509PalImpl x509pal; //Field offset: 0x8
+	private static object syncRoot; //Field offset: 0x10
+
+	public X509PalImpl X509Pal
+	{
+		 get { } //Length: 92
+	}
+
+	private static SystemCertificateProvider() { }
+
+	public SystemCertificateProvider() { }
+
+	private static void EnsureInitialized() { }
+
+	public X509PalImpl get_X509Pal() { }
+
+	private static X509PalImpl GetX509Pal() { }
+
+	public X509CertificateImpl Import(byte[] data, CertificateImportFlags importFlags = null) { }
+
+	public X509Certificate2Impl Import(byte[] data, SafePasswordHandle password, X509KeyStorageFlags keyStorageFlags, CertificateImportFlags importFlags = null) { }
+
+	public X509Certificate2Impl Import(X509Certificate cert, CertificateImportFlags importFlags = null) { }
+
+	private X509CertificateImpl Mono.ISystemCertificateProvider.Import(byte[] data, SafePasswordHandle password, X509KeyStorageFlags keyStorageFlags, CertificateImportFlags importFlags) { }
+
+	private X509CertificateImpl Mono.ISystemCertificateProvider.Import(X509Certificate cert, CertificateImportFlags importFlags) { }
+
+}
+

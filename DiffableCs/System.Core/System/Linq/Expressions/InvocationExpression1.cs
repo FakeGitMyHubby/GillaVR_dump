@@ -1,0 +1,21 @@
+namespace System.Linq.Expressions;
+
+internal sealed class InvocationExpression1 : InvocationExpression
+{
+	private object _arg0; //Field offset: 0x20
+
+	public override int ArgumentCount
+	{
+		 get { } //Length: 8
+	}
+
+	public InvocationExpression1(Expression lambda, Type returnType, Expression arg0) { }
+
+	public override int get_ArgumentCount() { }
+
+	public override Expression GetArgument(int index) { }
+
+	internal override InvocationExpression Rewrite(Expression lambda, Expression[] arguments) { }
+
+}
+
