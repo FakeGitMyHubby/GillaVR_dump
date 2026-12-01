@@ -1,25 +1,12 @@
 namespace UnityEngine.Events;
 
-[UsedByNativeCode]
-internal class PersistentCall : T
+internal class PersistentCall : KVPair<TKey, TValue>
 {
-	[FormerlySerializedAs("instance")]
-	[SerializeField]
 	private Object m_Target; //Field offset: 0x10
-	[SerializeField]
 	private string m_TargetAssemblyTypeName; //Field offset: 0x18
-	[FormerlySerializedAs("methodName")]
-	[SerializeField]
 	private string m_MethodName; //Field offset: 0x20
-	[FormerlySerializedAs("mode")]
-	[SerializeField]
 	private PersistentListenerMode m_Mode; //Field offset: 0x28
-	[FormerlySerializedAs("arguments")]
-	[SerializeField]
 	private ArgumentCache m_Arguments; //Field offset: 0x30
-	[FormerlySerializedAs("m_Enabled")]
-	[FormerlySerializedAs("enabled")]
-	[SerializeField]
 	private UnityEventCallState m_CallState; //Field offset: 0x38
 
 	public ArgumentCache arguments

@@ -2,7 +2,6 @@ namespace System.Data;
 
 internal sealed class Index
 {
-	[CompilerGenerated]
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
@@ -31,7 +30,7 @@ internal sealed class Index
 
 	}
 
-	internal struct RBTreeEnumerator : FixedAttachmentArray<PassFragmentData>, T, FixedAttachmentArray<PassFragmentData>
+	internal struct RBTreeEnumerator : T, LifecycleScopeWithContext<TScope>, T
 	{
 		private readonly RBTree<K> _tree; //Field offset: 0x0
 		private readonly int _version; //Field offset: 0x0
@@ -213,7 +212,7 @@ internal sealed class Index
 
 	private void GetUniqueKeyValues(List<object[]> list, int curNodeId) { }
 
-	internal static int IndexOfReference(List<T> list, T item) { }
+	internal static int IndexOfReference(List<K> list, K item) { }
 
 	private void InitRecords(IFilter filter) { }
 

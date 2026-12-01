@@ -1,12 +1,10 @@
 namespace UnityEngine;
 
-[NativeHeader("Modules/Physics/Collider.h")]
 public class Collider : Component
 {
 
 	public Rigidbody attachedRigidbody
 	{
-		[NativeMethod("GetRigidbody")]
 		 get { } //Length: 148
 	}
 
@@ -32,7 +30,6 @@ public class Collider : Component
 		 set { } //Length: 128
 	}
 
-	[NativeMethod("Material")]
 	public PhysicsMaterial sharedMaterial
 	{
 		 get { } //Length: 148
@@ -44,7 +41,6 @@ public class Collider : Component
 
 	private static void ClosestPoint_Injected(nint _unity_self, in Vector3 position, out Vector3 ret) { }
 
-	[NativeMethod("GetRigidbody")]
 	public Rigidbody get_attachedRigidbody() { }
 
 	private static nint get_attachedRigidbody_Injected(nint _unity_self) { }

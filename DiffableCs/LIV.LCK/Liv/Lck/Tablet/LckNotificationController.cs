@@ -2,8 +2,7 @@ namespace Liv.Lck.Tablet;
 
 public class LckNotificationController : MonoBehaviour
 {
-	[CompilerGenerated]
-	private struct <CheckInitializationAfterDelay>d__9 : IConstructor<Version>
+	private struct <CheckInitializationAfterDelay>d__9 : T
 	{
 		public int <>1__state; //Field offset: 0x0
 		public AsyncVoidMethodBuilder <>t__builder; //Field offset: 0x8
@@ -12,13 +11,11 @@ public class LckNotificationController : MonoBehaviour
 
 		private void MoveNext() { }
 
-		[DebuggerHidden]
 		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
-	[CompilerGenerated]
-	private struct <ToggleOrientation>d__78 : T
+	private struct <ToggleOrientation>d__78 : List<GeometrySlot>
 	{
 		public int <>1__state; //Field offset: 0x0
 		public AsyncVoidMethodBuilder <>t__builder; //Field offset: 0x8
@@ -27,36 +24,24 @@ public class LckNotificationController : MonoBehaviour
 
 		private void MoveNext() { }
 
-		[DebuggerHidden]
 		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
-	[InjectLck]
 	private ILckService _lckService; //Field offset: 0x20
-	[SerializeField]
-	[Tooltip("Configure the list of all possible notifications. Drag your notification prefabs here and assign them a type.")]
 	private List<InitializerNotification> _notificationsInitializer; //Field offset: 0x28
 	private readonly Dictionary<NotificationType, LckBaseNotification> _notifications; //Field offset: 0x30
 	private LckBaseNotification _currentNotification; //Field offset: 0x38
-	[SerializeField]
-	[Tooltip("The default duration in seconds that a notification will remain on screen before automatically hiding. This can be overridden by the notification itself.")]
 	private float _notificationShowDuration; //Field offset: 0x40
-	[SerializeField]
-	[Tooltip("The parent Transform under which all notification prefabs will be instantiated.")]
 	private Transform _notificationsTransform; //Field offset: 0x48
-	[SerializeField]
-	[Tooltip("A reference to a higher-level UI controller that may need to react when notifications appear or disappear (e.g., to adjust layout).")]
 	private LckOnScreenUIController _onScreenUIController; //Field offset: 0x50
 
 	public LckNotificationController() { }
 
 	private void Awake() { }
 
-	[AsyncStateMachine(typeof(<CheckInitializationAfterDelay>d__9))]
 	private void CheckInitializationAfterDelay() { }
 
-	[IteratorStateMachine(typeof(<CreateNotification>d__22))]
 	private IEnumerator CreateNotification(NotificationType type) { }
 
 	public void DestroyNotifications() { }

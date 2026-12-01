@@ -2,19 +2,18 @@
 
 public class GillaAtmosphere : MonoBehaviour
 {
-	[CompilerGenerated]
-	private struct <>c__DisplayClass43_0
+	private struct <>c__DisplayClass53_0
 	{
 		public TornArm arm; //Field offset: 0x0
 		public BoxCollider box; //Field offset: 0x8
 
 	}
 
-	private const float DarkDensity = null; //Field offset: 0x0
+	public static Nullable<Air> Underwater; //Field offset: 0x0
 	public Air indoors; //Field offset: 0x20
 	public Air[] zones; //Field offset: 0x88
-	[Tooltip("Seconds to ease most of the way into a new space's air.")]
-	public float ease; //Field offset: 0x90
+	private bool wasUnder; //Field offset: 0x90
+	public float ease; //Field offset: 0x94
 
 	public GillaAtmosphere() { }
 
@@ -23,6 +22,8 @@ public class GillaAtmosphere : MonoBehaviour
 	public void ApplyAt(Vector3 p) { }
 
 	public Air At(Vector3 p) { }
+
+	private static void Dry() { }
 
 	private void LateUpdate() { }
 

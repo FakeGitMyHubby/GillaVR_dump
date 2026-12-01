@@ -2,8 +2,7 @@ namespace UnityEngine.Rendering;
 
 internal class ProbeBrickIndex
 {
-	[DebuggerDisplay("Brick [{position}, {subdivisionLevel}]")]
-	public struct Brick : T
+	public struct Brick : IEquatable<TValue>
 	{
 		public Vector3Int position; //Field offset: 0x0
 		public int subdivisionLevel; //Field offset: 0xC
@@ -50,25 +49,19 @@ internal class ProbeBrickIndex
 	private bool m_NeedUpdateIndexComputeBuffer; //Field offset: 0x50
 	private int m_UpdateMinIndex; //Field offset: 0x54
 	private int m_UpdateMaxIndex; //Field offset: 0x58
-	[CompilerGenerated]
 	private int <estimatedVMemCost>k__BackingField; //Field offset: 0x5C
-	[CompilerGenerated]
 	private float <fragmentationRate>k__BackingField; //Field offset: 0x60
 	private Vector3Int m_CenterRS; //Field offset: 0x64
 
 	internal int estimatedVMemCost
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		private set { } //Length: 8
 	}
 
 	internal float fragmentationRate
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		private set { } //Length: 8
 	}
 
@@ -86,10 +79,8 @@ internal class ProbeBrickIndex
 
 	internal bool FindSlotsForEntries(ref IndirectionEntryUpdateInfo[] entriesInfo) { }
 
-	[CompilerGenerated]
 	internal int get_estimatedVMemCost() { }
 
-	[CompilerGenerated]
 	internal float get_fragmentationRate() { }
 
 	internal ComputeBuffer GetDebugFragmentationBuffer() { }
@@ -110,10 +101,8 @@ internal class ProbeBrickIndex
 
 	internal bool ReserveChunks(IndirectionEntryUpdateInfo[] entriesInfo, bool ignoreErrorLog) { }
 
-	[CompilerGenerated]
 	private void set_estimatedVMemCost(int value) { }
 
-	[CompilerGenerated]
 	private void set_fragmentationRate(float value) { }
 
 	private int SizeOfPhysicalIndexFromBudget(ProbeVolumeTextureMemoryBudget memoryBudget) { }

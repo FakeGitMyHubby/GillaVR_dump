@@ -1,6 +1,5 @@
 namespace JetBrains.Annotations;
 
-[Flags]
 public enum CollectionAccessType : int
 {
 	None = null,

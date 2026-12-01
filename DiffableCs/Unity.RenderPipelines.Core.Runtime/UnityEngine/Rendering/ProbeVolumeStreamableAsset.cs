@@ -1,9 +1,7 @@
 namespace UnityEngine.Rendering;
 
-[MovedFrom(False, "UnityEngine.Rendering", "Unity.RenderPipelines.Core.Runtime", "ProbeVolumeBakingSet.StreamableAsset")]
 internal class ProbeVolumeStreamableAsset
 {
-	[CompilerGenerated]
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
@@ -20,19 +18,10 @@ internal class ProbeVolumeStreamableAsset
 
 	}
 
-	[FormerlySerializedAs("assetGUID")]
-	[SerializeField]
 	private string m_AssetGUID; //Field offset: 0x10
-	[FormerlySerializedAs("streamableAssetPath")]
-	[SerializeField]
 	private string m_StreamableAssetPath; //Field offset: 0x18
-	[FormerlySerializedAs("elementSize")]
-	[SerializeField]
 	private int m_ElementSize; //Field offset: 0x20
-	[FormerlySerializedAs("streamableCellDescs")]
-	[SerializeField]
 	private SerializedDictionary<int, StreamableCellDesc> m_StreamableCellDescs; //Field offset: 0x28
-	[SerializeField]
 	private TextAsset m_Asset; //Field offset: 0x30
 	private string m_FinalAssetPath; //Field offset: 0x38
 	private FileHandle m_AssetFileHandle; //Field offset: 0x40

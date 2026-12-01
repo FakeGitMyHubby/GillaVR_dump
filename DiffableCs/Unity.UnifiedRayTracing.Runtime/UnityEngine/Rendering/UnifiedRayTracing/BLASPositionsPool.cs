@@ -1,6 +1,6 @@
 namespace UnityEngine.Rendering.UnifiedRayTracing;
 
-internal sealed class BLASPositionsPool : T
+internal sealed class BLASPositionsPool : PlayFabRequestEvent<DeleteGoogleRequest>
 {
 	public const int VertexSizeInDwords = null; //Field offset: 0x0
 	private const int intialVertexCount = null; //Field offset: 0x0

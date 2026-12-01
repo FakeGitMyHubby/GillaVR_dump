@@ -5,7 +5,7 @@ public delegate UnityAction`4
 
 	public UnityAction`4(object object, nint method) { }
 
-	public virtual void Invoke(T0 arg0, T1 arg1, T2 arg2, T3 arg3) { }
+	public virtual void Invoke(T1 arg0, T2 arg1, T0 arg2, T1 arg3) { }
 
 }
 

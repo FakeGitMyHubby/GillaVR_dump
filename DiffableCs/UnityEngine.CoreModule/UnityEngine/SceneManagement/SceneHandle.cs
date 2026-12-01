@@ -1,9 +1,6 @@
 namespace UnityEngine.SceneManagement;
 
-[NativeClass("UnitySceneHandle")]
-[NativeHeader("Runtime/SceneManager/UnitySceneHandle.h")]
-[UsedByNativeCode]
-public struct SceneHandle : T, AlignOfHelper<UnsafeList<UnsafeList<float4x4>>>
+public struct SceneHandle : KVPair<TValue, TValue>, T
 {
 	internal EntityId m_Value; //Field offset: 0x0
 

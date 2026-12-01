@@ -1,8 +1,7 @@
 namespace UnityEngine.Rendering;
 
-public class DebugDisplaySettingsStats`1 : T8, T
+public class DebugDisplaySettingsStats`1 : T, IEquatable<K>
 {
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass1_0
 	{
 		public HDROutputSettings d; //Field offset: 0x10
@@ -31,28 +30,25 @@ public class DebugDisplaySettingsStats`1 : T8, T
 
 	}
 
-	[CompilerGenerated]
-	private readonly DebugDisplayStats<TProfileId> <debugDisplayStats>k__BackingField; //Field offset: 0x0
+	private readonly DebugDisplayStats<T> <debugDisplayStats>k__BackingField; //Field offset: 0x0
 
 	public bool AreAnySettingsActive
 	{
 		 get { } //Length: 8
 	}
 
-	public DebugDisplayStats<TProfileId> debugDisplayStats
+	public DebugDisplayStats<T> debugDisplayStats
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
 	}
 
-	public DebugDisplaySettingsStats`1(DebugDisplayStats<TProfileId> debugDisplayStats) { }
+	public DebugDisplaySettingsStats`1(DebugDisplayStats<T> debugDisplayStats) { }
 
 	public IDebugDisplaySettingsPanelDisposable CreatePanel() { }
 
 	public bool get_AreAnySettingsActive() { }
 
-	[CompilerGenerated]
-	public DebugDisplayStats<TProfileId> get_debugDisplayStats() { }
+	public DebugDisplayStats<T> get_debugDisplayStats() { }
 
 }
 

@@ -1,6 +1,6 @@
 namespace Photon.Voice;
 
-public class ImageBufferNativeGCHandleBytes : ImageBufferNative, T
+public class ImageBufferNativeGCHandleBytes : ImageBufferNative, PlayFabRequestEvent<CancelServerBackfillTicketRequest>
 {
 	private ImageBufferNativePool<ImageBufferNativeGCHandleBytes> pool; //Field offset: 0x68
 	private readonly GCHandle[] planeHandle; //Field offset: 0x70

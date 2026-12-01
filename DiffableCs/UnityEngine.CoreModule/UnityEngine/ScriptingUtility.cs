@@ -17,10 +17,8 @@ internal class ScriptingUtility
 	}
 
 
-	[RequiredByNativeCode]
 	private static void GetValueAtOffsetObjectInstanceID(nint handle, int offset, out EntityId instanceID) { }
 
-	[RequiredByNativeCode]
 	private static bool IsManagedCodeWorking() { }
 
 }

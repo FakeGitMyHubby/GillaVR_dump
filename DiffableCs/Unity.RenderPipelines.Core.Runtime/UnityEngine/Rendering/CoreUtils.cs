@@ -25,22 +25,14 @@ public static class CoreUtils
 	}
 
 	public static readonly Vector3[] lookAtList; //Field offset: 0x0
-	[Obsolete("Use CoreUtils.Priorities instead. #from(2021.2)")]
 	public const int gameObjectMenuPriority = null; //Field offset: 0x0
-	[Obsolete("Use CoreUtils.Priorities instead. #from(2021.2)")]
 	public const int assetCreateMenuPriority2 = null; //Field offset: 0x0
-	[Obsolete("Use CoreUtils.Priorities instead. #from(2021.2)")]
 	public const int assetCreateMenuPriority1 = null; //Field offset: 0x0
-	[Obsolete("Use CoreUtils.Priorities instead. #from(2021.2)")]
 	public const int editMenuPriority4 = null; //Field offset: 0x0
-	[Obsolete("Use CoreUtils.Priorities instead. #from(2021.2)")]
 	public const int assetCreateMenuPriority3 = null; //Field offset: 0x0
-	[Obsolete("Use CoreUtils.Priorities instead. #from(2021.2)")]
 	public const int editMenuPriority2 = null; //Field offset: 0x0
-	[Obsolete("Use CoreUtils.Priorities instead. #from(2021.2)")]
 	public const int editMenuPriority1 = null; //Field offset: 0x0
 	private const string obsoletePriorityMessage = null; //Field offset: 0x0
-	[Obsolete("Use CoreUtils.Priorities instead. #from(2021.2)")]
 	public const int editMenuPriority3 = null; //Field offset: 0x0
 	public static readonly Vector3[] upVectorList; //Field offset: 0x8
 	private static Cubemap m_BlackCubeTexture; //Field offset: 0x10
@@ -135,7 +127,6 @@ public static class CoreUtils
 
 	public static void DrawRendererList(IRasterCommandBuffer cmd, RendererList rendererList) { }
 
-	[Obsolete("Use DrawRendererList(CommandBuffer cmd, UnityEngine.Rendering.RendererList rendererList) instead. #from(6000.3) (UnityUpgradable) -> !0")]
 	public static void DrawRendererList(ScriptableRenderContext renderContext, CommandBuffer cmd, RendererList rendererList) { }
 
 	private static int FixupDepthSlice(int depthSlice, RTHandle buffer) { }

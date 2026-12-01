@@ -2,7 +2,6 @@ namespace System.Runtime.Serialization;
 
 internal class XmlFormatWriterInterpreter
 {
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass24_0
 	{
 		public object currentValue; //Field offset: 0x10
@@ -13,7 +12,6 @@ internal class XmlFormatWriterInterpreter
 
 	}
 
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass25_0
 	{
 		public object memberValue; //Field offset: 0x10
@@ -66,7 +64,6 @@ internal class XmlFormatWriterInterpreter
 
 	public XmlFormatWriterInterpreter(CollectionDataContract collectionContract) { }
 
-	[CompilerGenerated]
 	private object <WriteCollection>b__24_0() { }
 
 	private bool CheckIfConflictingMembersHaveDifferentTypes(DataMember member) { }

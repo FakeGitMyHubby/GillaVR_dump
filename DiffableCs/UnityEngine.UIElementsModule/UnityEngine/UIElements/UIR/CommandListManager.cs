@@ -13,7 +13,6 @@ internal class CommandListManager : T
 	private List<PanelRenderer> m_PanelRenderersWithDrawCallData; //Field offset: 0x50
 	private TextureSlotCount m_TextureSlotCount; //Field offset: 0x58
 	private List<SerializedCommand> m_SerializedCommands; //Field offset: 0x60
-	[CompilerGenerated]
 	private bool <disposed>k__BackingField; //Field offset: 0x68
 
 	public CommandList defaultCommandList
@@ -23,9 +22,7 @@ internal class CommandListManager : T
 
 	protected bool disposed
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		private set { } //Length: 8
 	}
 
@@ -43,14 +40,12 @@ internal class CommandListManager : T
 
 	public CommandList get_defaultCommandList() { }
 
-	[CompilerGenerated]
 	protected bool get_disposed() { }
 
 	public CommandList GetOrCreateCommandList(VisualElement owner, Material material, CommandFlags commandFlags) { }
 
 	public void ResetUIRendererDrawCallData() { }
 
-	[CompilerGenerated]
 	private void set_disposed(bool value) { }
 
 }

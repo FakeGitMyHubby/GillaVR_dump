@@ -19,11 +19,8 @@ public static class XRSystem
 	private static Material s_MirrorViewMaterial; //Field offset: 0x38
 	private static Action<XRLayout, Camera> s_LayoutOverride; //Field offset: 0x40
 	public static readonly XRPass emptyPass; //Field offset: 0x48
-	[CompilerGenerated]
 	private static bool <singlePassAllowed>k__BackingField; //Field offset: 0x50
-	[CompilerGenerated]
 	private static FoveatedRenderingCaps <foveatedRenderingCaps>k__BackingField; //Field offset: 0x54
-	[CompilerGenerated]
 	private static bool <dumpDebugInfo>k__BackingField; //Field offset: 0x58
 
 	public static XRLayout currentLayout
@@ -38,17 +35,13 @@ public static class XRSystem
 
 	public static bool dumpDebugInfo
 	{
-		[CompilerGenerated]
 		 get { } //Length: 88
-		[CompilerGenerated]
 		 set { } //Length: 96
 	}
 
 	public static FoveatedRenderingCaps foveatedRenderingCaps
 	{
-		[CompilerGenerated]
 		 get { } //Length: 88
-		[CompilerGenerated]
 		 set { } //Length: 92
 	}
 
@@ -59,21 +52,16 @@ public static class XRSystem
 
 	public static bool singlePassAllowed
 	{
-		[CompilerGenerated]
 		 get { } //Length: 88
-		[CompilerGenerated]
 		 set { } //Length: 96
 	}
 
 	private static XRSystem() { }
 
-	[CompilerGenerated]
 	internal static void <CreateDefaultLayout>g__AddViewToPass|52_0(XRPass xrPass, XRRenderPass renderPass, int renderParamIndex, ref <>c__DisplayClass52_0 unnamed_param_3) { }
 
-	[CompilerGenerated]
 	internal static Vector4 <CreateDefaultLayout>g__ExtractFrustumBoundsFromProjection|52_1(Matrix4x4 proj) { }
 
-	[CompilerGenerated]
 	internal static Vector4 <CreateDefaultLayout>g__ExtractViewBounds|52_2(XRRenderPass renderPass, int renderParamIndex, ref <>c__DisplayClass52_0 unnamed_param_2) { }
 
 	private static XRPassCreateInfo BuildPass(XRRenderPass xrRenderPass, ScriptableCullingParameters cullingParameters, XRLayout layout, bool isLastPass, Vector4 uvScales, Vector4 uvOffsets) { }
@@ -92,15 +80,12 @@ public static class XRSystem
 
 	public static bool get_displayActive() { }
 
-	[CompilerGenerated]
 	public static bool get_dumpDebugInfo() { }
 
-	[CompilerGenerated]
 	public static FoveatedRenderingCaps get_foveatedRenderingCaps() { }
 
 	public static bool get_isHDRDisplayOutputActive() { }
 
-	[CompilerGenerated]
 	public static bool get_singlePassAllowed() { }
 
 	public static XRDisplaySubsystem GetActiveDisplay() { }
@@ -131,13 +116,10 @@ public static class XRSystem
 
 	public static int ScaleTextureWidthForXR(RenderTexture texture) { }
 
-	[CompilerGenerated]
 	public static void set_dumpDebugInfo(bool value) { }
 
-	[CompilerGenerated]
 	public static void set_foveatedRenderingCaps(FoveatedRenderingCaps value) { }
 
-	[CompilerGenerated]
 	public static void set_singlePassAllowed(bool value) { }
 
 	public static void SetDisplayMSAASamples(MSAASamples msaaSamples) { }
@@ -156,7 +138,6 @@ public static class XRSystem
 
 	private static RenderTextureDescriptor XrRenderTextureDescToUnityRenderTextureDesc(RenderTextureDescriptor xrDesc) { }
 
-	[RuntimeInitializeOnLoadMethod(3)]
 	private static void XRSystemInit() { }
 
 }

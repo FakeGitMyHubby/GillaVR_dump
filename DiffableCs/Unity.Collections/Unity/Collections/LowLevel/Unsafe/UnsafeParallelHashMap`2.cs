@@ -1,17 +1,10 @@
 namespace Unity.Collections.LowLevel.Unsafe;
 
-[DebuggerDisplay("Count = {Count()}, Capacity = {Capacity}, IsCreated = {IsCreated}, IsEmpty = {IsEmpty}")]
-[DebuggerTypeProxy(typeof(UnsafeParallelHashMapDebuggerTypeProxy`2))]
-[DefaultMember("Item")]
-[GenerateTestsForBurstCompatibility(GenericTypeArguments = new IL2CPP_TYPE_IL2CPP_TYPE_INDEX[] {typeof(int), typeof(int)})]
-public struct UnsafeParallelHashMap`2 : Func<ConstructorInfo, bool>, T, Func<ConstructorInfo, int>, T
+public struct UnsafeParallelHashMap`2 : T, List<FontAsset>, T, List<FontAsset>
 {
-	[GenerateTestsForBurstCompatibility(GenericTypeArguments = new IL2CPP_TYPE_IL2CPP_TYPE_INDEX[] {typeof(int)})]
 	public struct ParallelWriter
 	{
-		[NativeDisableUnsafePtrRestriction]
 		public readonly T** Ptr; //Field offset: 0x0
-		[NativeDisableUnsafePtrRestriction]
 		public UnsafeList<nint>* ListData; //Field offset: 0x0
 
 		internal ParallelWriter(T** ptr, UnsafeList<nint>* listData) { }
@@ -24,17 +17,13 @@ public struct UnsafeParallelHashMap`2 : Func<ConstructorInfo, bool>, T, Func<Con
 
 	}
 
-	[GenerateTestsForBurstCompatibility(GenericTypeArguments = new IL2CPP_TYPE_IL2CPP_TYPE_INDEX[] {typeof(int), typeof(int)})]
 	public struct ParallelWriter
 	{
-		[NativeDisableUnsafePtrRestriction]
 		internal UnsafeParallelHashMapData* m_Buffer; //Field offset: 0x0
-		[NativeSetThreadIndex]
 		internal int m_ThreadIndex; //Field offset: 0x0
 
 		public int Capacity
 		{
-			[IsReadOnly]
 			 get { } //Length: 24
 		}
 
@@ -47,7 +36,6 @@ public struct UnsafeParallelHashMap`2 : Func<ConstructorInfo, bool>, T, Func<Con
 
 		public void Add(TKey key, TValue item, int threadIndexOverride) { }
 
-		[IsReadOnly]
 		public int get_Capacity() { }
 
 		public int get_ThreadIndex() { }
@@ -58,104 +46,79 @@ public struct UnsafeParallelHashMap`2 : Func<ConstructorInfo, bool>, T, Func<Con
 
 	}
 
-	[DebuggerDisplay("Count = {m_HashMapData.Count()}, Capacity = {m_HashMapData.Capacity}, IsCreated = {m_HashMapData.IsCreated}, IsEmpty = {IsEmpty}")]
-	[DefaultMember("Item")]
-	[GenerateTestsForBurstCompatibility(GenericTypeArguments = new IL2CPP_TYPE_IL2CPP_TYPE_INDEX[] {typeof(int), typeof(int)})]
-	public struct ReadOnly : T, Func<Color, Color>
+	public struct ReadOnly : List<Experiment>, T
 	{
-		internal UnsafeParallelHashMap<TKey, TValue> m_HashMapData; //Field offset: 0x0
+		internal UnsafeParallelHashMap<TValue, TKey> m_HashMapData; //Field offset: 0x0
 
 		public int Capacity
 		{
-			[IsReadOnly]
 			 get { } //Length: 56
 		}
 
 		public bool IsCreated
 		{
-			[IsReadOnly]
 			 get { } //Length: 52
 		}
 
 		public bool IsEmpty
 		{
-			[IsReadOnly]
 			 get { } //Length: 168
 		}
 
-		public TValue Item
+		public TKey Item
 		{
-			[IsReadOnly]
 			 get { } //Length: 116
 		}
 
-		internal ReadOnly(UnsafeParallelHashMap<TKey, TValue> hashMapData) { }
+		internal ReadOnly(UnsafeParallelHashMap<TValue, TKey> hashMapData) { }
 
-		[IsReadOnly]
-		public bool ContainsKey(TKey key) { }
+		public bool ContainsKey(TValue key) { }
 
-		[IsReadOnly]
 		public int Count() { }
 
-		[IsReadOnly]
 		public int get_Capacity() { }
 
-		[IsReadOnly]
 		public bool get_IsCreated() { }
 
-		[IsReadOnly]
 		public bool get_IsEmpty() { }
 
-		[IsReadOnly]
-		public TValue get_Item(TKey key) { }
+		public TKey get_Item(TValue key) { }
 
-		[IsReadOnly]
-		public Enumerator<TKey, TValue> GetEnumerator() { }
+		public Enumerator<TValue, TKey> GetEnumerator() { }
 
-		[IsReadOnly]
-		public NativeArray<TKey> GetKeyArray(AllocatorHandle allocator) { }
+		public NativeArray<TValue> GetKeyArray(AllocatorHandle allocator) { }
 
-		[IsReadOnly]
-		public NativeKeyValueArrays<TKey, TValue> GetKeyValueArrays(AllocatorHandle allocator) { }
+		public NativeKeyValueArrays<TValue, TKey> GetKeyValueArrays(AllocatorHandle allocator) { }
 
-		[IsReadOnly]
-		public NativeArray<TValue> GetValueArray(AllocatorHandle allocator) { }
+		public NativeArray<TKey> GetValueArray(AllocatorHandle allocator) { }
 
-		private IEnumerator<KeyValue<TKey, TValue>> System.Collections.Generic.IEnumerable<Unity.Collections.LowLevel.Unsafe.KeyValue<TKey,TValue>>.GetEnumerator() { }
+		private IEnumerator<KeyValue<TValue, TKey>> System.Collections.Generic.IEnumerable<Unity.Collections.LowLevel.Unsafe.KeyValue<TKey,TValue>>.GetEnumerator() { }
 
 		private IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
 
-		[Conditional("ENABLE_UNITY_COLLECTIONS_CHECKS")]
-		[Conditional("UNITY_DOTS_DEBUG")]
-		[IsReadOnly]
-		private void ThrowKeyNotPresent(TKey key) { }
+		private void ThrowKeyNotPresent(TValue key) { }
 
-		[IsReadOnly]
-		public bool TryGetValue(TKey key, out TValue item) { }
+		public bool TryGetValue(TValue key, out TKey item) { }
 
 	}
 
 	public const int MaxCapacity = null; //Field offset: 0x0
 	internal AllocatorHandle m_AllocatorLabel; //Field offset: 0x0
-	[NativeDisableUnsafePtrRestriction]
 	internal UnsafeParallelHashMapData* m_Buffer; //Field offset: 0x0
 
 	public int Capacity
 	{
-		[IsReadOnly]
 		 get { } //Length: 24
 		 set { } //Length: 116
 	}
 
 	public bool IsCreated
 	{
-		[IsReadOnly]
 		 get { } //Length: 16
 	}
 
 	public bool IsEmpty
 	{
-		[IsReadOnly]
 		 get { } //Length: 64
 	}
 
@@ -177,20 +140,16 @@ public struct UnsafeParallelHashMap`2 : Func<ConstructorInfo, bool>, T, Func<Con
 
 	public bool ContainsKey(TKey key) { }
 
-	[IsReadOnly]
 	public int Count() { }
 
 	public JobHandle Dispose(JobHandle inputDeps) { }
 
 	public void Dispose() { }
 
-	[IsReadOnly]
 	public int get_Capacity() { }
 
-	[IsReadOnly]
 	public bool get_IsCreated() { }
 
-	[IsReadOnly]
 	public bool get_IsEmpty() { }
 
 	public TValue get_Item(TKey key) { }
@@ -213,12 +172,8 @@ public struct UnsafeParallelHashMap`2 : Func<ConstructorInfo, bool>, T, Func<Con
 
 	private IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
 
-	[Conditional("ENABLE_UNITY_COLLECTIONS_CHECKS")]
-	[Conditional("UNITY_DOTS_DEBUG")]
 	private void ThrowAtMaxCapacity() { }
 
-	[Conditional("ENABLE_UNITY_COLLECTIONS_CHECKS")]
-	[Conditional("UNITY_DOTS_DEBUG")]
 	internal static void ThrowKeyAlreadyAdded(in TKey key) { }
 
 	public bool TryAdd(TKey key, TValue item) { }

@@ -2,7 +2,6 @@ namespace Photon.Client;
 
 public abstract class PhotonSocket
 {
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass129_0
 	{
 		public PeerBase <>4__this; //Field offset: 0x10
@@ -18,37 +17,19 @@ public abstract class PhotonSocket
 	protected readonly ConnectionProtocol Protocol; //Field offset: 0x18
 	public bool PollReceive; //Field offset: 0x19
 	private PhotonSocketState stateField; //Field offset: 0x1C
-	[CompilerGenerated]
-	[DebuggerBrowsable(0)]
 	private int <SocketErrorCode>k__BackingField; //Field offset: 0x20
 	public string ConnectAddress; //Field offset: 0x28
-	[CompilerGenerated]
-	[DebuggerBrowsable(0)]
 	private string <ServerAddress>k__BackingField; //Field offset: 0x30
-	[CompilerGenerated]
-	[DebuggerBrowsable(0)]
 	private string <ProxyServerAddress>k__BackingField; //Field offset: 0x38
-	[CompilerGenerated]
-	[DebuggerBrowsable(0)]
 	private string <ServerIpAddress>k__BackingField; //Field offset: 0x40
-	[CompilerGenerated]
-	[DebuggerBrowsable(0)]
 	private int <ServerPort>k__BackingField; //Field offset: 0x48
-	[CompilerGenerated]
-	[DebuggerBrowsable(0)]
 	private bool <AddressResolvedAsIpv6>k__BackingField; //Field offset: 0x4C
-	[CompilerGenerated]
-	[DebuggerBrowsable(0)]
 	private string <UrlProtocol>k__BackingField; //Field offset: 0x50
-	[CompilerGenerated]
-	[DebuggerBrowsable(0)]
 	private string <UrlPath>k__BackingField; //Field offset: 0x58
 
 	public bool AddressResolvedAsIpv6
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		protected internal set { } //Length: 8
 	}
 
@@ -74,9 +55,7 @@ public abstract class PhotonSocket
 
 	public string ProxyServerAddress
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		protected set { } //Length: 8
 	}
 
@@ -87,33 +66,25 @@ public abstract class PhotonSocket
 
 	public string ServerAddress
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		protected set { } //Length: 8
 	}
 
 	public string ServerIpAddress
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		protected set { } //Length: 8
 	}
 
 	public int ServerPort
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		protected set { } //Length: 8
 	}
 
 	public int SocketErrorCode
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		protected set { } //Length: 8
 	}
 
@@ -125,23 +96,18 @@ public abstract class PhotonSocket
 
 	public string UrlPath
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		protected set { } //Length: 8
 	}
 
 	public string UrlProtocol
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		protected set { } //Length: 8
 	}
 
 	public PhotonSocket(PeerBase peerBase) { }
 
-	[CompilerGenerated]
 	private void <HandleException>b__58_0() { }
 
 	private int AddressSortComparer(IPAddress x, IPAddress y) { }
@@ -152,7 +118,6 @@ public abstract class PhotonSocket
 
 	public void EnqueueDebugReturn(LogLevel logLevel, string message) { }
 
-	[CompilerGenerated]
 	public bool get_AddressResolvedAsIpv6() { }
 
 	public bool get_Connected() { }
@@ -163,29 +128,22 @@ public abstract class PhotonSocket
 
 	protected internal int get_MTU() { }
 
-	[CompilerGenerated]
 	public string get_ProxyServerAddress() { }
 
 	protected internal string get_SerializationProtocol() { }
 
-	[CompilerGenerated]
 	public string get_ServerAddress() { }
 
-	[CompilerGenerated]
 	public string get_ServerIpAddress() { }
 
-	[CompilerGenerated]
 	public int get_ServerPort() { }
 
-	[CompilerGenerated]
 	public int get_SocketErrorCode() { }
 
 	public PhotonSocketState get_State() { }
 
-	[CompilerGenerated]
 	public string get_UrlPath() { }
 
-	[CompilerGenerated]
 	public string get_UrlProtocol() { }
 
 	protected internal IPAddress[] GetIpAddresses(string hostname) { }
@@ -202,30 +160,22 @@ public abstract class PhotonSocket
 
 	public abstract PhotonSocketError Send(byte[] data, int length) { }
 
-	[CompilerGenerated]
 	protected internal void set_AddressResolvedAsIpv6(bool value) { }
 
-	[CompilerGenerated]
 	protected void set_ProxyServerAddress(string value) { }
 
-	[CompilerGenerated]
 	protected void set_ServerAddress(string value) { }
 
-	[CompilerGenerated]
 	protected void set_ServerIpAddress(string value) { }
 
-	[CompilerGenerated]
 	protected void set_ServerPort(int value) { }
 
-	[CompilerGenerated]
 	protected void set_SocketErrorCode(int value) { }
 
 	protected void set_State(PhotonSocketState value) { }
 
-	[CompilerGenerated]
 	protected void set_UrlPath(string value) { }
 
-	[CompilerGenerated]
 	protected void set_UrlProtocol(string value) { }
 
 	protected internal bool TryParseAddress(string url, out string host, out ushort port, out string scheme, out string absolutePath) { }

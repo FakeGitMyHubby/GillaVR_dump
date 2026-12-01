@@ -1,6 +1,5 @@
 namespace Fusion;
 
-[Flags]
 public enum NetworkObjectHeaderFlags : int
 {
 	GlobalObjectInterest = null,

@@ -2,7 +2,6 @@ namespace Mono.Net.Security;
 
 internal sealed class MonoSslServerAuthenticationOptions : MonoSslAuthenticationOptions
 {
-	[CompilerGenerated]
 	private readonly SslServerAuthenticationOptions <Options>k__BackingField; //Field offset: 0x18
 
 	public override X509RevocationMode CertificateRevocationCheckMode
@@ -35,7 +34,6 @@ internal sealed class MonoSslServerAuthenticationOptions : MonoSslAuthentication
 
 	public SslServerAuthenticationOptions Options
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
 	}
 
@@ -64,7 +62,6 @@ internal sealed class MonoSslServerAuthenticationOptions : MonoSslAuthentication
 
 	public override SslProtocols get_EnabledSslProtocols() { }
 
-	[CompilerGenerated]
 	public SslServerAuthenticationOptions get_Options() { }
 
 	public override X509Certificate get_ServerCertificate() { }

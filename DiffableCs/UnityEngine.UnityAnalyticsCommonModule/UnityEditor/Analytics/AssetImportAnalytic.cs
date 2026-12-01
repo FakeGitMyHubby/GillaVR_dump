@@ -1,7 +1,5 @@
 namespace UnityEditor.Analytics;
 
-[ExcludeFromDocs]
-[RequiredByNativeCode(GenerateProxy = True)]
 internal class AssetImportAnalytic : AnalyticsEventBase
 {
 	public string package_name; //Field offset: 0x30
@@ -9,7 +7,6 @@ internal class AssetImportAnalytic : AnalyticsEventBase
 
 	public AssetImportAnalytic() { }
 
-	[RequiredByNativeCode]
 	public static AssetImportAnalytic CreateAssetImportAnalytic() { }
 
 }

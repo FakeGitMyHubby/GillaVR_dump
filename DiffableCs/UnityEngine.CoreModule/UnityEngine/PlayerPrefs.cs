@@ -1,6 +1,5 @@
 namespace UnityEngine;
 
-[NativeHeader("Runtime/Utilities/PlayerPrefs.h")]
 public class PlayerPrefs
 {
 
@@ -28,7 +27,6 @@ public class PlayerPrefs
 
 	private static bool HasKey_Injected(ref ManagedSpanWrapper key) { }
 
-	[NativeMethod("Sync")]
 	public static void Save() { }
 
 	public static void SetFloat(string key, float value) { }
@@ -37,17 +35,14 @@ public class PlayerPrefs
 
 	public static void SetString(string key, string value) { }
 
-	[NativeMethod("SetFloat")]
 	private static bool TrySetFloat(string key, float value) { }
 
 	private static bool TrySetFloat_Injected(ref ManagedSpanWrapper key, float value) { }
 
-	[NativeMethod("SetInt")]
 	private static bool TrySetInt(string key, int value) { }
 
 	private static bool TrySetInt_Injected(ref ManagedSpanWrapper key, int value) { }
 
-	[NativeMethod("SetString")]
 	private static bool TrySetSetString(string key, string value) { }
 
 	private static bool TrySetSetString_Injected(ref ManagedSpanWrapper key, ref ManagedSpanWrapper value) { }

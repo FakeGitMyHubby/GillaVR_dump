@@ -4,8 +4,6 @@ public class XmlSchemaXPath : XmlSchemaAnnotated
 {
 	private string xpath; //Field offset: 0x50
 
-	[DefaultValue(null)]
-	[XmlAttribute("xpath")]
 	public string XPath
 	{
 		 get { } //Length: 8

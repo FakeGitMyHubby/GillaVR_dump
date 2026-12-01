@@ -1,7 +1,5 @@
 namespace System.Security.Cryptography;
 
-[ComVisible(True)]
-[Flags]
 public enum CspProviderFlags : int
 {
 	NoFlags = null,

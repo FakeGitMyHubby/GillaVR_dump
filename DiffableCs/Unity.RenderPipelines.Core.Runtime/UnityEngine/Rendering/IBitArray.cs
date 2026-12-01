@@ -1,6 +1,5 @@
 namespace UnityEngine.Rendering;
 
-[DefaultMember("Item")]
 public interface IBitArray
 {
 

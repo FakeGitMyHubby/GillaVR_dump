@@ -1,7 +1,6 @@
 namespace System.Runtime.Remoting.Activation;
 
-[ComVisible(True)]
-public interface IConstructionReturnMessage : T1, T, T1
+public interface IConstructionReturnMessage : IDictionary<T, TValue>, T, IDictionary<K, V>
 {
 
 }

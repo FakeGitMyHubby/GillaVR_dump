@@ -1,6 +1,5 @@
 namespace System.Runtime.Versioning;
 
-[AttributeUsage(1, AllowMultiple = False, Inherited = False)]
 public sealed class TargetFrameworkAttribute : Attribute
 {
 	private string _frameworkName; //Field offset: 0x10

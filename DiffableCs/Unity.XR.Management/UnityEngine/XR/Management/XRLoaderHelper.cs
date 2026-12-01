@@ -6,13 +6,11 @@ public abstract class XRLoaderHelper : XRLoader
 
 	protected XRLoaderHelper() { }
 
-	[Obsolete("This method is obsolete. Please use the geenric CreateSubsystem method.", False)]
 	protected void CreateIntegratedSubsystem(List<TDescriptor> descriptors, string id) { }
 
-	[Obsolete("This method is obsolete. Please use the generic CreateSubsystem method.", False)]
 	protected void CreateStandaloneSubsystem(List<TDescriptor> descriptors, string id) { }
 
-	protected void CreateSubsystem(List<TDescriptor> descriptors, string id) { }
+	protected void CreateSubsystem(List<T> descriptors, string id) { }
 
 	public override bool Deinitialize() { }
 

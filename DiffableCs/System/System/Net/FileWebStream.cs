@@ -1,6 +1,6 @@
 namespace System.Net;
 
-internal sealed class FileWebStream : FileStream, T
+internal sealed class FileWebStream : FileStream, IEquatable<T>
 {
 	private FileWebRequest m_request; //Field offset: 0x70
 

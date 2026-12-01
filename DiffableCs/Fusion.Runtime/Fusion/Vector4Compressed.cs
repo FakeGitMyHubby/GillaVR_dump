@@ -1,7 +1,6 @@
 namespace Fusion;
 
-[NetworkStructWeaved(4)]
-public struct Vector4Compressed : Action<ListGroupApplicationsResponse>, T
+public struct Vector4Compressed : T, IProperty<Rotate>
 {
 	public const int SIZE = null; //Field offset: 0x0
 	public const int WORD_COUNT = null; //Field offset: 0x0
@@ -21,51 +20,40 @@ public struct Vector4Compressed : Action<ListGroupApplicationsResponse>, T
 
 	public float W
 	{
-		[IsReadOnly]
 		 get { } //Length: 96
 		 set { } //Length: 144
 	}
 
 	public float X
 	{
-		[IsReadOnly]
 		 get { } //Length: 96
 		 set { } //Length: 144
 	}
 
 	public float Y
 	{
-		[IsReadOnly]
 		 get { } //Length: 96
 		 set { } //Length: 144
 	}
 
 	public float Z
 	{
-		[IsReadOnly]
 		 get { } //Length: 96
 		 set { } //Length: 144
 	}
 
-	[IsReadOnly]
 	public bool Equals(Vector4Compressed other) { }
 
-	[IsReadOnly]
 	public override bool Equals(object obj) { }
 
-	[IsReadOnly]
 	public float get_W() { }
 
-	[IsReadOnly]
 	public float get_X() { }
 
-	[IsReadOnly]
 	public float get_Y() { }
 
-	[IsReadOnly]
 	public float get_Z() { }
 
-	[IsReadOnly]
 	public override int GetHashCode() { }
 
 	public static bool op_Equality(Vector4Compressed left, Vector4Compressed right) { }

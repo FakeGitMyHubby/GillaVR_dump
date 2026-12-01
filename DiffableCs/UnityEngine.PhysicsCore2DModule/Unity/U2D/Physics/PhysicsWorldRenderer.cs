@@ -2,9 +2,9 @@ namespace Unity.U2D.Physics;
 
 internal static class PhysicsWorldRenderer
 {
-	private sealed class DrawerGroup : IEquatable<T>
+	private sealed class DrawerGroup : T
 	{
-		private abstract class BaseDrawer : T
+		private abstract class BaseDrawer : PlayFabRequestEvent<GetTwitchRequest>
 		{
 			private bool m_Disposed; //Field offset: 0x10
 			protected GraphicsBuffer m_GraphicsBuffer; //Field offset: 0x18
@@ -57,17 +57,12 @@ internal static class PhysicsWorldRenderer
 
 		}
 
-		private struct WriteTransformsParallelJob : IEquatable<T>
+		private struct WriteTransformsParallelJob : T
 		{
-			[ReadOnly]
 			public NativeArray<TransformWriteTween> transformWriteTweens; //Field offset: 0x0
-			[ReadOnly]
 			public TransformPlane transformPlane; //Field offset: 0x10
-			[ReadOnly]
 			public TransformPlaneCustom transformPlaneCustom; //Field offset: 0x14
-			[ReadOnly]
 			public bool transformTweening; //Field offset: 0xC0
-			[ReadOnly]
 			public bool fastWrite2D; //Field offset: 0xC1
 
 			public void Execute(int index, TransformAccess transformAccess) { }
@@ -118,7 +113,6 @@ internal static class PhysicsWorldRenderer
 
 	private static Mesh GetMesh() { }
 
-	[RequiredByNativeCode]
 	private static void InitializeRendering() { }
 
 	private static bool IsCameraTypeValid(Camera camera) { }
@@ -127,10 +121,8 @@ internal static class PhysicsWorldRenderer
 
 	private static void RenderWorlds_SRP(ScriptableRenderContext context, List<Camera> cameras) { }
 
-	[RequiredByNativeCode]
 	private static void SendDrawResults(bool isRenderingAllowed, bool alwaysDrawWorlds, PhysicsWorld physicsWorld, ref DrawResults drawResults, TransformPlane transformPlane, ref Matrix4x4 transformPlaneCustomMatrix, float thickness, float fillAlpha) { }
 
-	[RequiredByNativeCode]
 	private static void ShutdownRendering() { }
 
 }

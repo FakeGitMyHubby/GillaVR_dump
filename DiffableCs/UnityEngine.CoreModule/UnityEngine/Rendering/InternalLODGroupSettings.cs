@@ -1,6 +1,5 @@
 namespace UnityEngine.Rendering;
 
-[UsedByNativeCode]
 internal struct InternalLODGroupSettings
 {
 	private byte m_Data; //Field offset: 0x0

@@ -1,6 +1,5 @@
 namespace UnityEngine.Rendering;
 
-[NativeHeader("Runtime/GfxDevice/GfxDeviceTypes.h")]
 public enum BlendMode : int
 {
 	Zero = null,

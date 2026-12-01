@@ -1,6 +1,6 @@
 namespace System.Net;
 
-public class HttpWebResponse : WebResponse, T4, T
+public class HttpWebResponse : WebResponse, T, IEquatable<T>
 {
 	private Uri uri; //Field offset: 0x20
 	private WebHeaderCollection webHeaders; //Field offset: 0x28
@@ -46,7 +46,6 @@ public class HttpWebResponse : WebResponse, T4, T
 		 get { } //Length: 8
 	}
 
-	[MonoTODO]
 	public override bool IsMutuallyAuthenticated
 	{
 		 get { } //Length: 36
@@ -98,7 +97,6 @@ public class HttpWebResponse : WebResponse, T4, T
 
 	internal HttpWebResponse(Uri uri, string method, WebResponseStream stream, CookieContainer container) { }
 
-	[Obsolete("Serialization is obsoleted for this type", False)]
 	protected HttpWebResponse(SerializationInfo serializationInfo, StreamingContext streamingContext) { }
 
 	private void CheckDisposed() { }

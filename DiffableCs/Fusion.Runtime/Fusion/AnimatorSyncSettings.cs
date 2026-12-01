@@ -1,6 +1,5 @@
 namespace Fusion;
 
-[Flags]
 internal enum AnimatorSyncSettings : int
 {
 	ParameterInts = null,

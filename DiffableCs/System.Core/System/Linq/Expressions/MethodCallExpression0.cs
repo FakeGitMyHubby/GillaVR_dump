@@ -1,6 +1,6 @@
 namespace System.Linq.Expressions;
 
-internal sealed class MethodCallExpression0 : MethodCallExpression, ICollection<KeyValuePair<TKey, TValue>>
+internal sealed class MethodCallExpression0 : MethodCallExpression, T
 {
 
 	public override int ArgumentCount

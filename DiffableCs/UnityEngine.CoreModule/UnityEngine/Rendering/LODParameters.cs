@@ -1,6 +1,6 @@
 namespace UnityEngine.Rendering;
 
-public struct LODParameters : T
+public struct LODParameters : KeyValuePair<ValueTuple<__Canon, int>, __Canon>
 {
 	private int m_IsOrthographic; //Field offset: 0x0
 	private Vector3 m_CameraPosition; //Field offset: 0x4

@@ -12,13 +12,10 @@ internal static class Log
 
 	public static void ClearLogFile() { }
 
-	[Conditional("DEBUG")]
 	public static void Debug(T value) { }
 
-	[Conditional("DEBUG")]
 	public static void Debug(string message) { }
 
-	[Conditional("DEBUG")]
 	public static void Debug(string format, object[] values) { }
 
 	private static void DoPrint(string message, LogType type) { }
@@ -51,8 +48,7 @@ internal static class Log
 
 	public static void Warning(string format, object[] values) { }
 
-	[Conditional("CONSOLE_PRO_ENABLED")]
-	internal static void Watch(T key, K value) { }
+	internal static void Watch(T key, T value) { }
 
 }
 

@@ -1,6 +1,5 @@
 namespace System.Diagnostics;
 
-[Flags]
 public enum SourceLevels : int
 {
 	Off = null,

@@ -1,33 +1,16 @@
 //Type is in global namespace
 
-[ExecuteAlways]
 public class GillaLevelPanel : MonoBehaviour
 {
-	public const int TabTop = null; //Field offset: 0x0
-	public const int MostAtOnce = null; //Field offset: 0x0
-	public const int TabGap = null; //Field offset: 0x0
-	public const int TabWidth = null; //Field offset: 0x0
-	public const int TabLeft = null; //Field offset: 0x0
-	public const int TabHeight = null; //Field offset: 0x0
-	public const int RowHeight = null; //Field offset: 0x0
-	public const int W = null; //Field offset: 0x0
-	public const int H = null; //Field offset: 0x0
-	public const int Rewards = null; //Field offset: 0x0
-	public const int Buy = null; //Field offset: 0x0
 	public static readonly int[] RowTops; //Field offset: 0x0
 	public static readonly int[] RowXp; //Field offset: 0x8
 	public static bool NoServerForTest; //Field offset: 0x10
 	private static readonly int BaseMap; //Field offset: 0x14
 	public Renderer screen; //Field offset: 0x20
-	[Tooltip("The tab keys under the screen, left to right: REWARDS, BUY.")]
 	public PressKey[] tabKeys; //Field offset: 0x28
-	[Tooltip("The BUY keys beside the BUY tab's rows, top to bottom: the next level, +10 XP, +100 XP.")]
 	public PressKey[] buyKeys; //Field offset: 0x30
-	[Tooltip("The BUY keys and their strip: shown only on the BUY tab.")]
 	public GameObject buyGroup; //Field offset: 0x38
-	[Tooltip("Assets/Gilla/Fonts: the title's (PixelOperatorHB8), and everything else's (GillaLCD).")]
 	public TextAsset titleFont; //Field offset: 0x40
-	[Tooltip("Assets/Gilla/Fonts: the title's (PixelOperatorHB8), and everything else's (GillaLCD).")]
 	public TextAsset textFont; //Field offset: 0x48
 	public AudioClip buySound; //Field offset: 0x50
 	public AudioClip nopeSound; //Field offset: 0x58
@@ -44,6 +27,11 @@ public class GillaLevelPanel : MonoBehaviour
 	private bool sayBad; //Field offset: 0xAC
 	private int tab; //Field offset: 0xB0
 
+	public static int BoltsToNextLevel
+	{
+		 get { } //Length: 200
+	}
+
 	public int Tab
 	{
 		 get { } //Length: 8
@@ -58,12 +46,15 @@ public class GillaLevelPanel : MonoBehaviour
 
 	public GillaLevelPanel() { }
 
+	private void BoltIcon(int x, int y) { }
+
 	public static int BuyXp(int xp) { }
 
 	private void Fill(int x, int y, int w, int h, Color32 colour) { }
 
-	[RuntimeInitializeOnLoadMethod(4)]
 	private static void Fresh() { }
+
+	public static int get_BoltsToNextLevel() { }
 
 	public int get_Tab() { }
 
@@ -90,6 +81,8 @@ public class GillaLevelPanel : MonoBehaviour
 	private void Redraw(bool force) { }
 
 	public void Refresh() { }
+
+	public static int RowBolts(int row) { }
 
 	private void ShowKeys() { }
 

@@ -1,13 +1,13 @@
 namespace Unity.Properties;
 
-internal struct IndexedCollectionPropertyBagEnumerator`1 : T, IEqualityComparer<TKey>, T
+internal struct IndexedCollectionPropertyBagEnumerator`1 : PlayFabRequestEvent<GetAdPlacementsRequest>, T, PlayFabRequestEvent<GetAppleRequest>
 {
-	private readonly IIndexedCollectionPropertyBagEnumerator<TContainer> m_Impl; //Field offset: 0x0
+	private readonly IIndexedCollectionPropertyBagEnumerator<TValue> m_Impl; //Field offset: 0x0
 	private readonly IndexedCollectionSharedPropertyState m_Previous; //Field offset: 0x0
-	private TContainer m_Container; //Field offset: 0x0
+	private TValue m_Container; //Field offset: 0x0
 	private int m_Position; //Field offset: 0x0
 
-	public IProperty<TContainer> Current
+	public IProperty<TValue> Current
 	{
 		 get { } //Length: 160
 	}
@@ -17,11 +17,11 @@ internal struct IndexedCollectionPropertyBagEnumerator`1 : T, IEqualityComparer<
 		 get { } //Length: 56
 	}
 
-	internal IndexedCollectionPropertyBagEnumerator`1(IIndexedCollectionPropertyBagEnumerator<TContainer> impl, TContainer container) { }
+	internal IndexedCollectionPropertyBagEnumerator`1(IIndexedCollectionPropertyBagEnumerator<TValue> impl, TValue container) { }
 
 	public void Dispose() { }
 
-	public IProperty<TContainer> get_Current() { }
+	public IProperty<TValue> get_Current() { }
 
 	public bool MoveNext() { }
 

@@ -1,46 +1,31 @@
 namespace Newtonsoft.Json.Utilities;
 
-[Extension]
-[Nullable(0)]
-[NullableContext(1)]
 internal static class ReflectionUtils
 {
-	[CompilerGenerated]
 	private sealed class <>c
 	{
-		[Nullable(0)]
 		public static readonly <>c <>9; //Field offset: 0x0
-		[Nullable(0)]
 		public static Func<ConstructorInfo, bool> <>9__11_0; //Field offset: 0x8
-		[Nullable(0)]
 		public static Func<MemberInfo, string> <>9__31_0; //Field offset: 0x10
-		[Nullable(0)]
 		public static Func<ParameterInfo, Type> <>9__39_0; //Field offset: 0x18
-		[Nullable(0)]
 		public static Func<FieldInfo, bool> <>9__41_0; //Field offset: 0x20
 
 		private static <>c() { }
 
 		public <>c() { }
 
-		[NullableContext(0)]
 		internal bool <GetChildPrivateFields>b__41_0(FieldInfo f) { }
 
-		[NullableContext(0)]
 		internal bool <GetDefaultConstructor>b__11_0(ConstructorInfo c) { }
 
-		[NullableContext(0)]
 		internal string <GetFieldsAndProperties>b__31_0(MemberInfo m) { }
 
-		[NullableContext(0)]
 		internal Type <GetMemberInfoFromType>b__39_0(ParameterInfo p) { }
 
 	}
 
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass11_2
 	{
-		[Nullable(new IL2CPP_TYPE_U1[] {0, 1, 2})]
 		public MethodCall<object, object> call; //Field offset: 0x10
 
 		public <>c__DisplayClass11_2() { }
@@ -49,46 +34,35 @@ internal static class ReflectionUtils
 
 	}
 
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass31_0
 	{
-		[Nullable(0)]
 		public MemberInfo memberInfo; //Field offset: 0x10
 
 		public <>c__DisplayClass31_0() { }
 
-		[NullableContext(0)]
 		internal bool <GetFieldsAndProperties>b__1(MemberInfo m) { }
 
 	}
 
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass44_0
 	{
-		[Nullable(0)]
 		public PropertyInfo subTypeProperty; //Field offset: 0x10
 
 		public <>c__DisplayClass44_0() { }
 
-		[NullableContext(0)]
 		internal bool <GetChildPrivateProperties>b__0(PropertyInfo p) { }
 
-		[NullableContext(0)]
 		internal bool <GetChildPrivateProperties>b__1(PropertyInfo p) { }
 
 	}
 
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass44_1
 	{
-		[Nullable(0)]
 		public Type subTypePropertyDeclaringType; //Field offset: 0x10
-		[Nullable(0)]
 		public <>c__DisplayClass44_0 CS$<>8__locals1; //Field offset: 0x18
 
 		public <>c__DisplayClass44_1() { }
 
-		[NullableContext(0)]
 		internal bool <GetChildPrivateProperties>b__2(PropertyInfo p) { }
 
 	}
@@ -115,7 +89,6 @@ internal static class ReflectionUtils
 
 	public static T[] GetAttributes(object attributeProvider, bool inherit) { }
 
-	[Extension]
 	public static MethodInfo GetBaseDefinition(PropertyInfo propertyInfo) { }
 
 	private static void GetChildPrivateFields(IList<MemberInfo> initialFields, Type type, BindingFlags bindingAttr) { }
@@ -130,7 +103,6 @@ internal static class ReflectionUtils
 
 	public static object GetDefaultValue(Type type) { }
 
-	[NullableContext(2)]
 	public static void GetDictionaryKeyValueTypes(Type dictionaryType, out Type keyType, out Type valueType) { }
 
 	public static IEnumerable<FieldInfo> GetFields(Type targetType, BindingFlags bindingAttr) { }
@@ -145,7 +117,6 @@ internal static class ReflectionUtils
 
 	public static object GetMemberValue(MemberInfo member, object target) { }
 
-	[NullableContext(2)]
 	public static Type GetObjectType(object v) { }
 
 	public static IEnumerable<PropertyInfo> GetProperties(Type targetType, BindingFlags bindingAttr) { }
@@ -180,12 +151,10 @@ internal static class ReflectionUtils
 
 	public static bool IsPublic(PropertyInfo property) { }
 
-	[Extension]
 	public static bool IsVirtual(PropertyInfo propertyInfo) { }
 
 	private static string RemoveAssemblyDetails(string fullyQualifiedTypeName) { }
 
-	[Extension]
 	public static BindingFlags RemoveFlag(BindingFlags bindingAttr, BindingFlags flag) { }
 
 	public static void SetMemberValue(MemberInfo member, object target, object value) { }

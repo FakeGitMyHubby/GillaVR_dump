@@ -1,6 +1,6 @@
 namespace SouthPointe.Serialization.MessagePack;
 
-public class ObjectHandler : IEquatable<T>
+public class ObjectHandler : T
 {
 	private readonly SerializationContext context; //Field offset: 0x10
 

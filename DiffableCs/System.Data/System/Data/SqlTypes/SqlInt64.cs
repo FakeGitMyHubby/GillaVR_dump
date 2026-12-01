@@ -1,7 +1,6 @@
 namespace System.Data.SqlTypes;
 
-[XmlSchemaProvider("GetXsdType")]
-public struct SqlInt64 : T, FixedList32Bytes<T>, T
+public struct SqlInt64 : LinkedList<Action<T, A>>, T, LinkedList<Action<A, B, A>>
 {
 	private static readonly long s_lLowIntMask; //Field offset: 0x0
 	private static readonly long s_lHighIntMask; //Field offset: 0x8

@@ -1,10 +1,8 @@
 namespace System.Linq.Expressions;
 
-[DebuggerTypeProxy(typeof(BlockExpressionProxy))]
 public class BlockExpression : Expression
 {
 
-	[ExcludeFromCodeCoverage]
 	internal virtual int ExpressionCount
 	{
 		 get { } //Length: 40
@@ -44,17 +42,14 @@ public class BlockExpression : Expression
 
 	public ReadOnlyCollection<ParameterExpression> get_Variables() { }
 
-	[ExcludeFromCodeCoverage]
 	internal virtual Expression GetExpression(int index) { }
 
-	[ExcludeFromCodeCoverage]
 	internal virtual ReadOnlyCollection<Expression> GetOrMakeExpressions() { }
 
 	internal virtual ReadOnlyCollection<ParameterExpression> GetOrMakeVariables() { }
 
 	internal static ReadOnlyCollection<Expression> ReturnReadOnlyExpressions(BlockExpression provider, ref object collection) { }
 
-	[ExcludeFromCodeCoverage]
 	internal virtual BlockExpression Rewrite(ReadOnlyCollection<ParameterExpression> variables, Expression[] args) { }
 
 }

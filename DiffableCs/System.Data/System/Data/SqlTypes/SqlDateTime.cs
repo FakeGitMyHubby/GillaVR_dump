@@ -1,7 +1,6 @@
 namespace System.Data.SqlTypes;
 
-[XmlSchemaProvider("GetXsdType")]
-public struct SqlDateTime : T, FixedList32Bytes<T>, T
+public struct SqlDateTime : LinkedListNode<Action<T, A>>, T, LinkedListNode<Action<T, A>>
 {
 	private static readonly double s_SQLTicksPerMillisecond; //Field offset: 0x0
 	public static readonly int SQLTicksPerSecond; //Field offset: 0x8

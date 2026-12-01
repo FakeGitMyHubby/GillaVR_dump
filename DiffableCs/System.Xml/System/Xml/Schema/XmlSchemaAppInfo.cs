@@ -5,15 +5,12 @@ public class XmlSchemaAppInfo : XmlSchemaObject
 	private string source; //Field offset: 0x38
 	private XmlNode[] markup; //Field offset: 0x40
 
-	[XmlAnyElement]
-	[XmlText]
 	public XmlNode[] Markup
 	{
 		 get { } //Length: 8
 		 set { } //Length: 8
 	}
 
-	[XmlAttribute("source", DataType = "anyURI")]
 	public string Source
 	{
 		 set { } //Length: 8

@@ -1,6 +1,6 @@
 namespace Photon.Voice;
 
-public abstract class BufferReaderPushAdapterBase`1 : IEnumerator<IThreadPoolWorkItem>
+public abstract class BufferReaderPushAdapterBase`1 : T
 {
 	protected IDataReader<T> reader; //Field offset: 0x0
 

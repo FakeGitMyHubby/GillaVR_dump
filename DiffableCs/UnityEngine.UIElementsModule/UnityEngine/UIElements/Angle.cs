@@ -4,7 +4,6 @@ public struct Angle : T
 {
 	internal class PropertyBag
 	{
-		[CompilerGenerated]
 		private sealed class <>c
 		{
 			public static readonly <>c <>9; //Field offset: 0x0
@@ -21,29 +20,23 @@ public struct Angle : T
 
 		private class ValueProperty
 		{
-			[CompilerGenerated]
 			private readonly string <Name>k__BackingField; //Field offset: 0x18
-			[CompilerGenerated]
 			private readonly bool <IsReadOnly>k__BackingField; //Field offset: 0x20
 
 			public override bool IsReadOnly
 			{
-				[CompilerGenerated]
 				 get { } //Length: 8
 			}
 
 			public override string Name
 			{
-				[CompilerGenerated]
 				 get { } //Length: 8
 			}
 
 			public ValueProperty() { }
 
-			[CompilerGenerated]
 			public override bool get_IsReadOnly() { }
 
-			[CompilerGenerated]
 			public override string get_Name() { }
 
 			public override float GetValue(ref Angle container) { }
@@ -59,29 +52,23 @@ public struct Angle : T
 
 	private class UnitProperty
 	{
-		[CompilerGenerated]
 		private readonly string <Name>k__BackingField; //Field offset: 0x18
-		[CompilerGenerated]
 		private readonly bool <IsReadOnly>k__BackingField; //Field offset: 0x20
 
 		public override bool IsReadOnly
 		{
-			[CompilerGenerated]
 			 get { } //Length: 8
 		}
 
 		public override string Name
 		{
-			[CompilerGenerated]
 			 get { } //Length: 8
 		}
 
 		public UnitProperty() { }
 
-		[CompilerGenerated]
 		public override bool get_IsReadOnly() { }
 
-		[CompilerGenerated]
 		public override string get_Name() { }
 
 		public override AngleUnit GetValue(ref Angle container) { }
@@ -91,9 +78,7 @@ public struct Angle : T
 	}
 
 	private static readonly Dictionary<string, AngleUnit> s_AngleUnitLookup; //Field offset: 0x0
-	[SerializeField]
 	private float m_Value; //Field offset: 0x0
-	[SerializeField]
 	private Unit m_Unit; //Field offset: 0x4
 
 	public AngleUnit unit

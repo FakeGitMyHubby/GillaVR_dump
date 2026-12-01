@@ -1,6 +1,5 @@
 namespace Unity.Collections.LowLevel.Unsafe;
 
-[GenerateTestsForBurstCompatibility]
 internal struct UnsafeStreamRange
 {
 	internal UnsafeStreamBlock* Block; //Field offset: 0x0

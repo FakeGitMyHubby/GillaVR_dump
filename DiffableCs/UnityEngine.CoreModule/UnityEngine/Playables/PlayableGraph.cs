@@ -1,10 +1,5 @@
 namespace UnityEngine.Playables;
 
-[NativeHeader("Runtime/Director/Core/HPlayable.h")]
-[NativeHeader("Runtime/Export/Director/PlayableGraph.bindings.h")]
-[NativeHeader("Runtime/Director/Core/HPlayableOutput.h")]
-[NativeHeader("Runtime/Director/Core/HPlayableGraph.h")]
-[UsedByNativeCode]
 public struct PlayableGraph
 {
 	internal nint m_Handle; //Field offset: 0x0

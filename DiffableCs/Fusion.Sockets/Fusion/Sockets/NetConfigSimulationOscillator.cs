@@ -2,8 +2,6 @@ namespace Fusion.Sockets;
 
 public struct NetConfigSimulationOscillator
 {
-	[CompilerGenerated]
-	[UnsafeValueType]
 	public struct <SessionName>e__FixedBuffer
 	{
 		public byte FixedElementField; //Field offset: 0x0

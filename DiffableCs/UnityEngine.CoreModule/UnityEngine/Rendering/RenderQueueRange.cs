@@ -1,6 +1,6 @@
 namespace UnityEngine.Rendering;
 
-public struct RenderQueueRange : AlignOfHelper<UnsafeList<PassData>>
+public struct RenderQueueRange : T
 {
 	public static readonly int minimumBound; //Field offset: 0x0
 	public static readonly int maximumBound; //Field offset: 0x4

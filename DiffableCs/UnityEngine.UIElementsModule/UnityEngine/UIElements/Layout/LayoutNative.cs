@@ -1,6 +1,5 @@
 namespace UnityEngine.UIElements.Layout;
 
-[NativeHeader("Modules/UIElements/Core/Layout/Native/LayoutNative.h")]
 internal static class LayoutNative
 {
 	private struct Data
@@ -22,14 +21,10 @@ internal static class LayoutNative
 		EndLayout = null,
 	}
 
-	[CompilerGenerated]
 	private static Action<LayoutLogData> onLayoutLog; //Field offset: 0x0
 
-	[NativeMethod(IsThreadSafe = False)]
 	internal static void CalculateLayout(nint node, float parentWidth, float parentHeight, int parentDirection, nint state, nint exceptionGCHandle) { }
 
-	[RequiredByNativeCode(Optional = True)]
-	[UsedImplicitly]
 	private static void LayoutLog_Internal(nint nodePtr, LayoutLogEventType type, string message) { }
 
 }

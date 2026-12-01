@@ -1,11 +1,6 @@
 namespace TMPro;
 
-[AddComponentMenu("Mesh/TextMeshPro - Text")]
-[DisallowMultipleComponent]
-[ExecuteAlways]
-[RequireComponent(typeof(MeshRenderer))]
-[TMPHelpURL("index")]
-public class TextMeshPro : TMP_Text, T
+public class TextMeshPro : TMP_Text, List<KongregatePlayFabIdPair>
 {
 	private static ProfilerMarker k_GenerateTextMarker; //Field offset: 0x0
 	private static ProfilerMarker k_SetArraySizesMarker; //Field offset: 0x8
@@ -28,25 +23,18 @@ public class TextMeshPro : TMP_Text, T
 	private static ProfilerMarker k_SaveProcessingStatesMarker; //Field offset: 0x90
 	private static ProfilerMarker k_GenerateTextPhaseIIMarker; //Field offset: 0x98
 	private static ProfilerMarker k_GenerateTextPhaseIIIMarker; //Field offset: 0xA0
-	[SerializeField]
 	internal int _SortingLayer; //Field offset: 0x6E8
-	[SerializeField]
 	internal int _SortingLayerID; //Field offset: 0x6EC
-	[SerializeField]
 	internal int _SortingOrder; //Field offset: 0x6F0
-	[CompilerGenerated]
 	private Action<TMP_TextInfo> OnPreRenderText; //Field offset: 0x6F8
-	[SerializeField]
 	private bool m_hasFontAssetChanged; //Field offset: 0x700
 	private float m_previousLossyScaleY; //Field offset: 0x704
-	[SerializeField]
 	private Renderer m_renderer; //Field offset: 0x708
 	private MeshFilter m_meshFilter; //Field offset: 0x710
 	private bool m_isFirstAllocation; //Field offset: 0x718
 	private int m_max_characters; //Field offset: 0x71C
 	private int m_max_numberOfLines; //Field offset: 0x720
 	private TMP_SubMesh[] m_subTextObjects; //Field offset: 0x728
-	[SerializeField]
 	private MaskingTypes m_maskType; //Field offset: 0x730
 	private Matrix4x4 m_EnvMapMatrix; //Field offset: 0x734
 	private Vector3[] m_RectTransformCorners; //Field offset: 0x778
@@ -55,9 +43,7 @@ public class TextMeshPro : TMP_Text, T
 
 	public override event Action<TMP_TextInfo> OnPreRenderText
 	{
-		[CompilerGenerated]
 		 add { } //Length: 176
-		[CompilerGenerated]
 		 remove { } //Length: 176
 	}
 
@@ -100,7 +86,6 @@ public class TextMeshPro : TMP_Text, T
 		 set { } //Length: 180
 	}
 
-	[Obsolete("The TextContainer is now obsolete. Use the RectTransform instead.")]
 	public TextContainer textContainer
 	{
 		 get { } //Length: 8
@@ -115,7 +100,6 @@ public class TextMeshPro : TMP_Text, T
 
 	public TextMeshPro() { }
 
-	[CompilerGenerated]
 	public override void add_OnPreRenderText(Action<TMP_TextInfo> value) { }
 
 	protected override void Awake() { }
@@ -190,7 +174,6 @@ public class TextMeshPro : TMP_Text, T
 
 	public override void Rebuild(CanvasUpdate update) { }
 
-	[CompilerGenerated]
 	public override void remove_OnPreRenderText(Action<TMP_TextInfo> value) { }
 
 	public override void set_autoSizeTextContainer(bool value) { }

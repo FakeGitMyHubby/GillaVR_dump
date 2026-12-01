@@ -1,48 +1,35 @@
 namespace Newtonsoft.Json.Utilities;
 
-[Nullable(0)]
-[NullableContext(1)]
 internal static class ImmutableCollectionsUtils
 {
-	[CompilerGenerated]
 	private sealed class <>c
 	{
-		[Nullable(0)]
 		public static readonly <>c <>9; //Field offset: 0x0
-		[Nullable(0)]
 		public static Func<MethodInfo, bool> <>9__24_1; //Field offset: 0x8
-		[Nullable(0)]
 		public static Func<MethodInfo, bool> <>9__25_1; //Field offset: 0x10
 
 		private static <>c() { }
 
 		public <>c() { }
 
-		[NullableContext(0)]
 		internal bool <TryBuildImmutableForArrayContract>b__24_1(MethodInfo m) { }
 
-		[NullableContext(0)]
 		internal bool <TryBuildImmutableForDictionaryContract>b__25_1(MethodInfo m) { }
 
 	}
 
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass24_0
 	{
-		[Nullable(0)]
 		public string name; //Field offset: 0x10
 
 		public <>c__DisplayClass24_0() { }
 
-		[NullableContext(0)]
 		internal bool <TryBuildImmutableForArrayContract>b__0(ImmutableCollectionTypeInfo d) { }
 
 	}
 
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass55_0`2
 	{
-		[Nullable(new IL2CPP_TYPE_U1[] {0, 1})]
 		public ObjectConstructor<object> ctorDelegate; //Field offset: 0x0
 
 		public <>c__DisplayClass55_0`2() { }
@@ -51,58 +38,42 @@ internal static class ImmutableCollectionsUtils
 
 	}
 
-	[Nullable(0)]
 	internal class ImmutableCollectionTypeInfo
 	{
-		[CompilerGenerated]
 		private string <ContractTypeName>k__BackingField; //Field offset: 0x10
-		[CompilerGenerated]
 		private string <CreatedTypeName>k__BackingField; //Field offset: 0x18
-		[CompilerGenerated]
 		private string <BuilderTypeName>k__BackingField; //Field offset: 0x20
 
 		public string BuilderTypeName
 		{
-			[CompilerGenerated]
 			 get { } //Length: 8
-			[CompilerGenerated]
 			 set { } //Length: 8
 		}
 
 		public string ContractTypeName
 		{
-			[CompilerGenerated]
 			 get { } //Length: 8
-			[CompilerGenerated]
 			 set { } //Length: 8
 		}
 
 		public string CreatedTypeName
 		{
-			[CompilerGenerated]
 			 get { } //Length: 8
-			[CompilerGenerated]
 			 set { } //Length: 8
 		}
 
 		public ImmutableCollectionTypeInfo(string contractTypeName, string createdTypeName, string builderTypeName) { }
 
-		[CompilerGenerated]
 		public string get_BuilderTypeName() { }
 
-		[CompilerGenerated]
 		public string get_ContractTypeName() { }
 
-		[CompilerGenerated]
 		public string get_CreatedTypeName() { }
 
-		[CompilerGenerated]
 		public void set_BuilderTypeName(string value) { }
 
-		[CompilerGenerated]
 		public void set_ContractTypeName(string value) { }
 
-		[CompilerGenerated]
 		public void set_CreatedTypeName(string value) { }
 
 	}

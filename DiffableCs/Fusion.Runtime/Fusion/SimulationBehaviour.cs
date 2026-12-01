@@ -1,7 +1,5 @@
 namespace Fusion;
 
-[HelpURL("https://doc.photonengine.com/fusion/v2/manual/advanced/simulation-behaviour")]
-[ScriptHelp(BackColor = 4)]
 public abstract class SimulationBehaviour : Behaviour
 {
 	internal SimulationBehaviour Prev; //Field offset: 0x20
@@ -42,10 +40,8 @@ public abstract class SimulationBehaviour : Behaviour
 
 	protected SimulationBehaviour() { }
 
-	[Conditional("DEBUG")]
 	internal void DebugNotifyDespawned() { }
 
-	[Conditional("DEBUG")]
 	internal void DebugNotifySpawned() { }
 
 	public virtual void FixedUpdateNetwork() { }

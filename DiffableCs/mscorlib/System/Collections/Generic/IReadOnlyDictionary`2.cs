@@ -1,33 +1,32 @@
 namespace System.Collections.Generic;
 
-[DefaultMember("Item")]
-public interface IReadOnlyDictionary`2 : T, T, T
+public interface IReadOnlyDictionary`2 : T, IEnumerable<Destination>, T
 {
 
-	public TValue Item
+	public T Item
 	{
 		 get { } //Length: 0
 	}
 
-	public IEnumerable<TKey> Keys
+	public IEnumerable<T> Keys
 	{
 		 get { } //Length: 0
 	}
 
-	public IEnumerable<TValue> Values
+	public IEnumerable<T> Values
 	{
 		 get { } //Length: 0
 	}
 
-	public bool ContainsKey(TKey key) { }
+	public bool ContainsKey(T key) { }
 
-	public TValue get_Item(TKey key) { }
+	public T get_Item(T key) { }
 
-	public IEnumerable<TKey> get_Keys() { }
+	public IEnumerable<T> get_Keys() { }
 
-	public IEnumerable<TValue> get_Values() { }
+	public IEnumerable<T> get_Values() { }
 
-	public bool TryGetValue(TKey key, out TValue value) { }
+	public bool TryGetValue(T key, out T value) { }
 
 }
 

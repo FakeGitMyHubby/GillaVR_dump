@@ -7,7 +7,6 @@ internal class ScrollViewState
 	public Vector2 scrollPosition; //Field offset: 0x30
 	public bool apply; //Field offset: 0x38
 
-	[RequiredByNativeCode]
 	public ScrollViewState() { }
 
 	private Vector2 ScrollNeeded(Rect pos) { }

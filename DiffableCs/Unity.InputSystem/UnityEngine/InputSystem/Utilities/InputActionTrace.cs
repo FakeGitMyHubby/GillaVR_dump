@@ -1,6 +1,6 @@
 namespace UnityEngine.InputSystem.Utilities;
 
-public sealed class InputActionTrace : T, Action<T>, T
+public sealed class InputActionTrace : IList<Destination>, T, IList<ExtensionDataMember>
 {
 	public struct ActionEventPtr
 	{
@@ -65,7 +65,7 @@ public sealed class InputActionTrace : T, Action<T>, T
 
 		public void ReadValue(void* buffer, int bufferSize) { }
 
-		public TValue ReadValue() { }
+		public T ReadValue() { }
 
 		public object ReadValueAsObject() { }
 

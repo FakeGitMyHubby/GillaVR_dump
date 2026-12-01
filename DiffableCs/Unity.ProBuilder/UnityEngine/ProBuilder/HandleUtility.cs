@@ -1,6 +1,5 @@
 namespace UnityEngine.ProBuilder;
 
-[Extension]
 public static class HandleUtility
 {
 
@@ -32,7 +31,6 @@ public static class HandleUtility
 
 	public static Quaternion GetVertexRotation(ProBuilderMesh mesh, int vertex) { }
 
-	[Extension]
 	internal static Ray InverseTransformRay(Transform transform, Ray InWorldRay) { }
 
 	internal static bool MeshRaycast(Ray InRay, Vector3[] mesh, int[] triangles, out RaycastHit hit, float distance = null) { }
@@ -41,7 +39,6 @@ public static class HandleUtility
 
 	internal static bool PointIsOccluded(Camera cam, ProBuilderMesh pb, Vector3 worldPoint) { }
 
-	[Extension]
 	internal static Vector3 ScreenToGuiPoint(Camera camera, Vector3 point, float pixelsPerPoint) { }
 
 }

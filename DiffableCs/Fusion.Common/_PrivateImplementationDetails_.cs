@@ -1,6 +1,5 @@
 //Type is in global namespace
 
-[CompilerGenerated]
 internal sealed class <PrivateImplementationDetails>
 {
 	internal struct __StaticArrayInitTypeSize=120
@@ -23,8 +22,7 @@ internal sealed class <PrivateImplementationDetails>
 
 	}
 
-	[CompilerGenerated]
-	private sealed class <Delay>d__11 : IEnumerator<TElement>
+	private sealed class <Delay>d__11 : T
 	{
 		public int <>1__state; //Field offset: 0x10
 		public AsyncTaskMethodBuilder <>t__builder; //Field offset: 0x18
@@ -38,7 +36,6 @@ internal sealed class <PrivateImplementationDetails>
 
 		private void MoveNext() { }
 
-		[DebuggerHidden]
 		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}

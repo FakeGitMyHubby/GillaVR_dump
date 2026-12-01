@@ -2,106 +2,148 @@
 
 public class GillaMeta : MonoBehaviour
 {
-	[CompilerGenerated]
 	private sealed class <>c
 	{
-		public static readonly <>c <>9; //Field offset: 0x0
-		public static Action<Action<string>> <>9__15_3; //Field offset: 0x8
+		public static Action<Action<string>> <>9__21_3; //Field offset: 0x0
+		public static Action<string, Action<string, string>> <>9__21_4; //Field offset: 0x8
+		public static readonly <>c <>9; //Field offset: 0x10
 
 		private static <>c() { }
 
 		public <>c() { }
 
-		internal void <Start>b__15_3(Action<string> done) { }
+		internal void <Start>b__21_3(Action<string> done) { }
+
+		internal void <Start>b__21_4(string challenge, Action<string, string> done) { }
 
 	}
 
-	[CompilerGenerated]
-	private struct <>c__DisplayClass118_0
+	private struct <>c__DisplayClass140_0
 	{
 		public bool open; //Field offset: 0x0
 
 	}
 
-	[CompilerGenerated]
-	private sealed class <>c__DisplayClass15_0
+	private sealed class <>c__DisplayClass21_0
 	{
 		public Answer a; //Field offset: 0x10
 
-		public <>c__DisplayClass15_0() { }
+		public <>c__DisplayClass21_0() { }
 
 		internal void <Start>b__0(Message<PlatformInitialize> m) { }
 
 	}
 
-	[CompilerGenerated]
-	private sealed class <>c__DisplayClass15_1
+	private sealed class <>c__DisplayClass21_1
 	{
 		public Answer a; //Field offset: 0x10
 
-		public <>c__DisplayClass15_1() { }
+		public <>c__DisplayClass21_1() { }
 
 		internal void <Start>b__1(Message m) { }
 
 	}
 
-	[CompilerGenerated]
-	private sealed class <>c__DisplayClass15_2
+	private sealed class <>c__DisplayClass21_2
 	{
 		public Answer a; //Field offset: 0x10
 
-		public <>c__DisplayClass15_2() { }
+		public <>c__DisplayClass21_2() { }
 
 		internal void <Start>b__2(Message<User> m) { }
 
 	}
 
-	[CompilerGenerated]
-	private sealed class <>c__DisplayClass15_3
+	private sealed class <>c__DisplayClass21_3
 	{
 		public Action<string> done; //Field offset: 0x10
 
-		public <>c__DisplayClass15_3() { }
+		public <>c__DisplayClass21_3() { }
 
-		internal void <Start>b__4(Message<UserProof> proof) { }
+		internal void <Start>b__5(Message<UserProof> proof) { }
 
 	}
 
-	[CompilerGenerated]
-	private sealed class <Await>d__17 : T, ActionType, T
+	private sealed class <>c__DisplayClass21_4
+	{
+		public Action<string, string> done; //Field offset: 0x10
+
+		public <>c__DisplayClass21_4() { }
+
+		internal void <Start>b__6(Message<string> m) { }
+
+	}
+
+	private sealed class <>c__DisplayClass24_0
+	{
+		public Answer a; //Field offset: 0x10
+
+		public <>c__DisplayClass24_0() { }
+
+		internal void <DrawPage>b__0(Message<User> index) { }
+
+	}
+
+	private sealed class <BuildTempo>d__25 : Func<LckEncodedPacketHandler, bool>, T, Func<LckServiceProvider, TService>
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
 		public Answer a; //Field offset: 0x20
-		private float <until>5__2; //Field offset: 0x28
+		private float <swayChain>5__2; //Field offset: 0x28
 
 		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
-			[DebuggerHidden]
 			 get { } //Length: 8
 		}
 
 		private object System.Collections.IEnumerator.Current
 		{
-			[DebuggerHidden]
 			 get { } //Length: 8
 		}
 
-		[DebuggerHidden]
-		public <Await>d__17(int <>1__state) { }
+		public <BuildTempo>d__25(int <>1__state) { }
 
 		private bool MoveNext() { }
 
-		[DebuggerHidden]
 		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
-		[DebuggerHidden]
 		private object System.Collections.IEnumerator.get_Current() { }
 
-		[DebuggerHidden]
 		private void System.Collections.IEnumerator.Reset() { }
 
-		[DebuggerHidden]
+		private void System.IDisposable.Dispose() { }
+
+	}
+
+	private sealed class <DrawPage>d__24 : T, Func<LckServiceProvider, TService>, T
+	{
+		private int <>1__state; //Field offset: 0x10
+		private object <>2__current; //Field offset: 0x18
+		public ulong id; //Field offset: 0x20
+		private <>c__DisplayClass24_0 <>8__1; //Field offset: 0x28
+		public string phaseArea; //Field offset: 0x30
+		private int <lastGap>5__2; //Field offset: 0x38
+
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
+		{
+			 get { } //Length: 8
+		}
+
+		private object System.Collections.IEnumerator.Current
+		{
+			 get { } //Length: 8
+		}
+
+		public <DrawPage>d__24(int <>1__state) { }
+
+		private bool MoveNext() { }
+
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+
+		private object System.Collections.IEnumerator.get_Current() { }
+
+		private void System.Collections.IEnumerator.Reset() { }
+
 		private void System.IDisposable.Dispose() { }
 
 	}
@@ -117,29 +159,46 @@ public class GillaMeta : MonoBehaviour
 
 	}
 
-	public const string AppId = null; //Field offset: 0x0
-	[CompilerGenerated]
-	private static string <Problem>k__BackingField; //Field offset: 0x0
-	public const float StepTimeout = null; //Field offset: 0x0
-	public const float RetryFirst = null; //Field offset: 0x0
-	public const float RetryMost = null; //Field offset: 0x0
-	private const float AskAgainAfter = null; //Field offset: 0x0
-	[CompilerGenerated]
-	private static bool <Passed>k__BackingField; //Field offset: 0x8
+	private static string <ReachRing>k__BackingField; //Field offset: 0x0
+	private static string <Problem>k__BackingField; //Field offset: 0x8
+	private static bool <Passed>k__BackingField; //Field offset: 0x10
+	private static string <OuterSpot>k__BackingField; //Field offset: 0x18
+	private static bool <FarSpark>k__BackingField; //Field offset: 0x20
+	private static string <Detail>k__BackingField; //Field offset: 0x28
+
+	public static string Detail
+	{
+		 get { } //Length: 124
+		private set { } //Length: 120
+	}
+
+	public static bool FarSpark
+	{
+		 get { } //Length: 88
+		private set { } //Length: 96
+	}
+
+	public static string OuterSpot
+	{
+		 get { } //Length: 88
+		private set { } //Length: 96
+	}
 
 	public static bool Passed
 	{
-		[CompilerGenerated]
-		 get { } //Length: 88
-		[CompilerGenerated]
-		private set { } //Length: 96
+		 get { } //Length: 124
+		private set { } //Length: 120
 	}
 
 	public static string Problem
 	{
-		[CompilerGenerated]
+		 get { } //Length: 124
+		private set { } //Length: 120
+	}
+
+	public static string ReachRing
+	{
 		 get { } //Length: 88
-		[CompilerGenerated]
 		private set { } //Length: 104
 	}
 
@@ -147,33 +206,61 @@ public class GillaMeta : MonoBehaviour
 
 	public GillaMeta() { }
 
-	[IteratorStateMachine(typeof(<Await>d__17))]
 	private static IEnumerator Await(Answer a) { }
 
-	[RuntimeInitializeOnLoadMethod(0)]
 	private static void Boot() { }
 
-	[RuntimeInitializeOnLoadMethod(4)]
+	private static IEnumerator BuildTempo(Answer span) { }
+
+	private static string CollectRopeElbow(Message layer) { }
+
+	private IEnumerator DrawPage(ulong step, string dot) { }
+
+	private static IEnumerator FlushArea(Answer gap) { }
+
 	private static void Forget() { }
 
-	[CompilerGenerated]
+	public static string get_Detail() { }
+
+	public static bool get_FarSpark() { }
+
+	public static string get_OuterSpot() { }
+
 	public static bool get_Passed() { }
 
-	[CompilerGenerated]
 	public static string get_Problem() { }
 
-	[CompilerGenerated]
+	public static string get_ReachRing() { }
+
+	private IEnumerator KeepNameFresh(ulong id, string had) { }
+
+	private IEnumerator MergeTable(ulong phase, string offset) { }
+
+	private static string PullRim(Message offset) { }
+
+	private static void set_Detail(string value) { }
+
+	private static void set_FarSpark(bool tile) { }
+
+	private static void set_OuterSpot(string ring) { }
+
 	private static void set_Passed(bool value) { }
 
-	[CompilerGenerated]
 	private static void set_Problem(string value) { }
 
-	[IteratorStateMachine(typeof(<Start>d__15))]
+	private static void set_ReachRing(string layer) { }
+
 	private IEnumerator Start() { }
+
+	private static string StretchStripe(Message layer) { }
+
+	private static string TintIndex(Message pad) { }
 
 	private void Update() { }
 
 	private static string Why(Message m) { }
+
+	private static string WhyCoded(Message m) { }
 
 }
 

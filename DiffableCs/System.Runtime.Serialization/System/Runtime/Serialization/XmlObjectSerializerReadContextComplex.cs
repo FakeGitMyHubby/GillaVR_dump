@@ -4,7 +4,6 @@ internal class XmlObjectSerializerReadContextComplex : XmlObjectSerializerReadCo
 {
 	private class CriticalHelper
 	{
-		[CompilerGenerated]
 		private sealed class <>c__DisplayClass0_0
 		{
 			public ClassDataContract classContract; //Field offset: 0x10
@@ -17,7 +16,6 @@ internal class XmlObjectSerializerReadContextComplex : XmlObjectSerializerReadCo
 
 		private class CriticalHelper
 		{
-			[CompilerGenerated]
 			private sealed class <>c__DisplayClass0_0
 			{
 				public ClassDataContract classContract; //Field offset: 0x10
@@ -28,7 +26,6 @@ internal class XmlObjectSerializerReadContextComplex : XmlObjectSerializerReadCo
 
 			}
 
-			[CompilerGenerated]
 			private sealed class <>c__DisplayClass1_0
 			{
 				public CollectionDataContract collectionContract; //Field offset: 0x10

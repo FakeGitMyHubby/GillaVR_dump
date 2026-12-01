@@ -1,6 +1,5 @@
 namespace System.IO;
 
-[ComVisible(True)]
 public class StringWriter : TextWriter
 {
 	private static UnicodeEncoding m_encoding; //Field offset: 0x0
@@ -24,7 +23,6 @@ public class StringWriter : TextWriter
 
 	protected override void Dispose(bool disposing) { }
 
-	[ComVisible(False)]
 	public override Task FlushAsync() { }
 
 	public override Encoding get_Encoding() { }
@@ -37,13 +35,10 @@ public class StringWriter : TextWriter
 
 	public override void Write(string value) { }
 
-	[ComVisible(False)]
 	public override Task WriteAsync(char value) { }
 
-	[ComVisible(False)]
 	public override Task WriteAsync(string value) { }
 
-	[ComVisible(False)]
 	public override Task WriteAsync(char[] buffer, int index, int count) { }
 
 }

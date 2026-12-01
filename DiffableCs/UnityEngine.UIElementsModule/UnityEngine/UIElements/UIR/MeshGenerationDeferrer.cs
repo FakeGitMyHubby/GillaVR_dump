@@ -2,7 +2,6 @@ namespace UnityEngine.UIElements.UIR;
 
 internal class MeshGenerationDeferrer : T
 {
-	[CompilerGenerated]
 	private static class <>O
 	{
 		public static Func<BasicNode<T>> <0>__Create; //Field offset: 0x0
@@ -18,14 +17,11 @@ internal class MeshGenerationDeferrer : T
 	private Queue<CallbackInfo> m_JobDependentWork; //Field offset: 0x38
 	private Queue<JobHandle> m_Dependencies; //Field offset: 0x40
 	private JobMerger m_DependencyMerger; //Field offset: 0x48
-	[CompilerGenerated]
 	private bool <disposed>k__BackingField; //Field offset: 0x50
 
 	protected bool disposed
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		private set { } //Length: 8
 	}
 
@@ -39,14 +35,12 @@ internal class MeshGenerationDeferrer : T
 
 	protected void Dispose(bool disposing) { }
 
-	[CompilerGenerated]
 	protected bool get_disposed() { }
 
 	private static void Invoke(CallbackInfo ci, MeshGenerationContext mgc) { }
 
 	public void ProcessDeferredWork(MeshGenerationContext meshGenerationContext) { }
 
-	[CompilerGenerated]
 	private void set_disposed(bool value) { }
 
 }

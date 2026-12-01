@@ -1,6 +1,5 @@
 namespace System.Runtime.Remoting.Contexts;
 
-[ComVisible(True)]
 public delegate CrossContextDelegate
 {
 

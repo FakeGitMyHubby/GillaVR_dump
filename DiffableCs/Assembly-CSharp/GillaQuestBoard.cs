@@ -1,17 +1,11 @@
 //Type is in global namespace
 
-[ExecuteAlways]
 public class GillaQuestBoard : MonoBehaviour
 {
-	private const int H = null; //Field offset: 0x0
 	private static readonly int BaseMap; //Field offset: 0x0
-	private const int W = null; //Field offset: 0x0
 	public Renderer screen; //Field offset: 0x20
-	[Tooltip("The GET keys, one beside each quest, top to bottom.")]
 	public PressKey[] claimKeys; //Field offset: 0x28
-	[Tooltip("Assets/Gilla/Fonts: the title's (PixelOperatorHB8), and everything else's (GillaLCD).")]
 	public TextAsset titleFont; //Field offset: 0x30
-	[Tooltip("Assets/Gilla/Fonts: the title's (PixelOperatorHB8), and everything else's (GillaLCD).")]
 	public TextAsset textFont; //Field offset: 0x38
 	public AudioClip claimSound; //Field offset: 0x40
 	public AudioClip nopeSound; //Field offset: 0x48

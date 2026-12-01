@@ -1,6 +1,5 @@
 namespace System.Xml.Linq;
 
-[Flags]
 public enum SaveOptions : int
 {
 	None = null,

@@ -1,10 +1,6 @@
 namespace UnityEngine.Playables;
 
-[NativeHeader("Runtime/Director/Core/HPlayableOutput.h")]
-[NativeHeader("Runtime/Director/Core/HPlayable.h")]
-[NativeHeader("Runtime/Export/Director/PlayableOutputHandle.bindings.h")]
-[UsedByNativeCode]
-public struct PlayableOutputHandle : T
+public struct PlayableOutputHandle : KVPair<int, int>
 {
 	private static readonly PlayableOutputHandle m_Null; //Field offset: 0x0
 	internal nint m_Handle; //Field offset: 0x0

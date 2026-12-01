@@ -2,8 +2,7 @@ namespace System.IO;
 
 public class StreamWriter : TextWriter
 {
-	[CompilerGenerated]
-	private struct <ReadBufferAsync>d__69 : T
+	private struct <ReadBufferAsync>d__69 : IEnumerable<LeaderboardEntry>
 	{
 		public int <>1__state; //Field offset: 0x0
 		public AsyncTaskMethodBuilder<int> <>t__builder; //Field offset: 0x8
@@ -14,12 +13,10 @@ public class StreamWriter : TextWriter
 
 		private void MoveNext() { }
 
-		[DebuggerHidden]
 		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
-	[CompilerGenerated]
 	private struct <WriteAsyncInternal>d__57 : T
 	{
 		public int <>1__state; //Field offset: 0x0
@@ -37,13 +34,11 @@ public class StreamWriter : TextWriter
 
 		private void MoveNext() { }
 
-		[DebuggerHidden]
 		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
-	[CompilerGenerated]
-	private struct <WriteAsyncInternal>d__59 : TKey
+	private struct <WriteAsyncInternal>d__59 : IEnumerable<LinkedAccount>
 	{
 		public int <>1__state; //Field offset: 0x0
 		public AsyncTaskMethodBuilder <>t__builder; //Field offset: 0x8
@@ -62,12 +57,10 @@ public class StreamWriter : TextWriter
 
 		private void MoveNext() { }
 
-		[DebuggerHidden]
 		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
-	[CompilerGenerated]
 	private struct <WriteAsyncInternal>d__62 : T
 	{
 		public int <>1__state; //Field offset: 0x0
@@ -87,7 +80,6 @@ public class StreamWriter : TextWriter
 
 		private void MoveNext() { }
 
-		[DebuggerHidden]
 		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
@@ -170,7 +162,6 @@ public class StreamWriter : TextWriter
 
 	public override Task FlushAsync() { }
 
-	[AsyncStateMachine(typeof(<FlushAsyncInternal>d__74))]
 	private static Task FlushAsyncInternal(StreamWriter _this, bool flushStream, bool flushEncoder, char[] charBuffer, int charPos, bool haveWrittenPreamble, Encoding encoding, Encoder encoder, byte[] byteBuffer, Stream stream, CancellationToken cancellationToken) { }
 
 	private Task FlushAsyncInternal(bool flushStream, bool flushEncoder, char[] sCharBuffer, int sCharPos, CancellationToken cancellationToken = null) { }
@@ -209,13 +200,10 @@ public class StreamWriter : TextWriter
 
 	public override Task WriteAsync(char[] buffer, int index, int count) { }
 
-	[AsyncStateMachine(typeof(<WriteAsyncInternal>d__57))]
 	private static Task WriteAsyncInternal(StreamWriter _this, char value, char[] charBuffer, int charPos, int charLen, char[] coreNewLine, bool autoFlush, bool appendNewLine) { }
 
-	[AsyncStateMachine(typeof(<WriteAsyncInternal>d__59))]
 	private static Task WriteAsyncInternal(StreamWriter _this, string value, char[] charBuffer, int charPos, int charLen, char[] coreNewLine, bool autoFlush, bool appendNewLine) { }
 
-	[AsyncStateMachine(typeof(<WriteAsyncInternal>d__62))]
 	private static Task WriteAsyncInternal(StreamWriter _this, ReadOnlyMemory<char> source, char[] charBuffer, int charPos, int charLen, char[] coreNewLine, bool autoFlush, bool appendNewLine, CancellationToken cancellationToken) { }
 
 	public override void WriteLine(string value) { }

@@ -1,6 +1,6 @@
 namespace UnityEngine.InputSystem.Interactions;
 
-public class MultiTapInteraction : T, Action<TValue>
+public class MultiTapInteraction : IList<CustomAttributeData>, T
 {
 	internal enum ButtonBits : int
 	{
@@ -10,11 +10,8 @@ public class MultiTapInteraction : T, Action<TValue>
 		Right = null,
 	}
 
-	[Tooltip("The maximum time (in seconds) allowed to elapse between pressing and releasing a control for it to register as a tap.")]
 	public float tapTime; //Field offset: 0x10
-	[Tooltip("The maximum delay (in seconds) allowed between each tap. If this time is exceeded, the multi-tap is canceled.")]
 	public float tapDelay; //Field offset: 0x14
-	[Tooltip("How many taps need to be performed in succession. Two means double-tap, three means triple-tap, and so on.")]
 	public int tapCount; //Field offset: 0x18
 	public float pressPoint; //Field offset: 0x1C
 	private TapPhase m_CurrentTapPhase; //Field offset: 0x20

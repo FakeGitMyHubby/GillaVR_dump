@@ -3,58 +3,58 @@ namespace UnityEngine.ProBuilder.KdTree;
 internal interface ITypeMath`1
 {
 
-	public T MaxValue
+	public TKey MaxValue
 	{
 		 get { } //Length: 0
 	}
 
-	public T MinValue
+	public TKey MinValue
 	{
 		 get { } //Length: 0
 	}
 
-	public T NegativeInfinity
+	public TKey NegativeInfinity
 	{
 		 get { } //Length: 0
 	}
 
-	public T PositiveInfinity
+	public TKey PositiveInfinity
 	{
 		 get { } //Length: 0
 	}
 
-	public T Zero
+	public TKey Zero
 	{
 		 get { } //Length: 0
 	}
 
-	public T Add(T a, T b) { }
+	public TKey Add(TKey a, TKey b) { }
 
-	public bool AreEqual(T a, T b) { }
+	public bool AreEqual(TKey a, TKey b) { }
 
-	public bool AreEqual(T[] a, T[] b) { }
+	public bool AreEqual(TKey[] a, TKey[] b) { }
 
-	public int Compare(T a, T b) { }
+	public int Compare(TKey a, TKey b) { }
 
-	public T DistanceSquaredBetweenPoints(T[] a, T[] b) { }
+	public TKey DistanceSquaredBetweenPoints(TKey[] a, TKey[] b) { }
 
-	public T get_MaxValue() { }
+	public TKey get_MaxValue() { }
 
-	public T get_MinValue() { }
+	public TKey get_MinValue() { }
 
-	public T get_NegativeInfinity() { }
+	public TKey get_NegativeInfinity() { }
 
-	public T get_PositiveInfinity() { }
+	public TKey get_PositiveInfinity() { }
 
-	public T get_Zero() { }
+	public TKey get_Zero() { }
 
-	public T Max(T a, T b) { }
+	public TKey Max(TKey a, TKey b) { }
 
-	public T Min(T a, T b) { }
+	public TKey Min(TKey a, TKey b) { }
 
-	public T Multiply(T a, T b) { }
+	public TKey Multiply(TKey a, TKey b) { }
 
-	public T Subtract(T a, T b) { }
+	public TKey Subtract(TKey a, TKey b) { }
 
 }
 

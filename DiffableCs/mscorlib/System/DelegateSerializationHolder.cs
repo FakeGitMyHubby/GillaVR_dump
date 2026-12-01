@@ -1,6 +1,6 @@
 namespace System;
 
-internal class DelegateSerializationHolder : TResult, T
+internal class DelegateSerializationHolder : IComparer<TValue>, T
 {
 	private class WindowsConsole
 	{

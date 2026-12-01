@@ -1,9 +1,5 @@
 namespace Fusion;
 
-[DefaultMember("Item")]
-[IsByRefLike]
-[IsReadOnly]
-[Obsolete("Types with embedded references are not supported in this version of your compiler.", True)]
 public struct NetworkArrayReadOnly`1
 {
 	private readonly byte* _array; //Field offset: 0x0

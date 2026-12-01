@@ -1,7 +1,6 @@
 namespace System.Security.Cryptography;
 
-[DefaultMember("Item")]
-public sealed class OidCollection : T, TValue
+public sealed class OidCollection : T, IEqualityComparer<Nullable<T>>
 {
 	private readonly List<Oid> _list; //Field offset: 0x10
 

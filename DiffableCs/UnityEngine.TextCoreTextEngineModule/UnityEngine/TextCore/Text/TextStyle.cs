@@ -2,21 +2,13 @@ namespace UnityEngine.TextCore.Text;
 
 public class TextStyle
 {
-	[SerializeField]
 	private string m_Name; //Field offset: 0x10
-	[SerializeField]
 	private int m_HashCode; //Field offset: 0x18
-	[SerializeField]
 	private string m_OpeningDefinition; //Field offset: 0x20
-	[SerializeField]
 	private string m_ClosingDefinition; //Field offset: 0x28
-	[SerializeField]
 	private uint[] m_OpeningTagArray; //Field offset: 0x30
-	[SerializeField]
 	private uint[] m_ClosingTagArray; //Field offset: 0x38
-	[SerializeField]
 	internal uint[] m_OpeningTagUnicodeArray; //Field offset: 0x40
-	[SerializeField]
 	internal uint[] m_ClosingTagUnicodeArray; //Field offset: 0x48
 
 	public int hashCode

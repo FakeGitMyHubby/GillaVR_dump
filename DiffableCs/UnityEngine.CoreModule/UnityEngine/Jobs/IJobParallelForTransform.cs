@@ -1,6 +1,5 @@
 namespace UnityEngine.Jobs;
 
-[JobProducerType(typeof(TransformParallelForLoopStruct`1))]
 public interface IJobParallelForTransform
 {
 

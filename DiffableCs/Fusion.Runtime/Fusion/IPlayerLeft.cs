@@ -1,6 +1,6 @@
 namespace Fusion;
 
-public interface IPlayerLeft : T
+public interface IPlayerLeft : IPropertyAccept<Rotate>
 {
 
 	public void PlayerLeft(PlayerRef player) { }

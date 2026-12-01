@@ -1,11 +1,7 @@
 namespace UnityEngine.Rendering.Universal;
 
-[DisallowMultipleRendererFeature("Screen Space Shadows")]
-[SupportedOnRenderer(typeof(UniversalRendererData))]
-[Tooltip("Screen Space Shadows")]
 internal class ScreenSpaceShadows : ScriptableRendererFeature
 {
-	[CompilerGenerated]
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
@@ -57,10 +53,7 @@ internal class ScreenSpaceShadows : ScriptableRendererFeature
 	}
 
 	private const string k_ShaderName = null; //Field offset: 0x0
-	[HideInInspector]
-	[SerializeField]
 	private Shader m_Shader; //Field offset: 0x28
-	[SerializeField]
 	private ScreenSpaceShadowsSettings m_Settings; //Field offset: 0x30
 	private Material m_Material; //Field offset: 0x38
 	private ScreenSpaceShadowsPass m_SSShadowsPass; //Field offset: 0x40

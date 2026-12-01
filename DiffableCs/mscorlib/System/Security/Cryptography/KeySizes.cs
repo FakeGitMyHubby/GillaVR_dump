@@ -1,6 +1,5 @@
 namespace System.Security.Cryptography;
 
-[ComVisible(True)]
 public sealed class KeySizes
 {
 	private int m_minSize; //Field offset: 0x10

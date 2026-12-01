@@ -1,7 +1,5 @@
 namespace Newtonsoft.Json.Linq;
 
-[Nullable(0)]
-[NullableContext(2)]
 public class JTokenWriter : JsonWriter
 {
 	private JContainer _token; //Field offset: 0x60
@@ -19,14 +17,12 @@ public class JTokenWriter : JsonWriter
 		 get { } //Length: 28
 	}
 
-	[NullableContext(1)]
 	public JTokenWriter(JContainer container) { }
 
 	public JTokenWriter() { }
 
 	internal void AddJValue(JValue value, JsonToken token) { }
 
-	[NullableContext(1)]
 	private void AddParent(JContainer container) { }
 
 	private void AddRawValue(object value, JTokenType type, JsonToken token) { }
@@ -47,22 +43,18 @@ public class JTokenWriter : JsonWriter
 
 	public override void WriteNull() { }
 
-	[NullableContext(1)]
 	public override void WritePropertyName(string name) { }
 
 	public override void WriteRaw(string json) { }
 
 	public override void WriteStartArray() { }
 
-	[NullableContext(1)]
 	public override void WriteStartConstructor(string name) { }
 
 	public override void WriteStartObject() { }
 
-	[NullableContext(1)]
 	internal override void WriteToken(JsonReader reader, bool writeChildren, bool writeDateConstructorAsDate, bool writeComments) { }
 
-	[NullableContext(1)]
 	internal override Task WriteTokenAsync(JsonReader reader, bool writeChildren, bool writeDateConstructorAsDate, bool writeComments, CancellationToken cancellationToken) { }
 
 	public override void WriteUndefined() { }
@@ -79,14 +71,12 @@ public class JTokenWriter : JsonWriter
 
 	public override void WriteValue(decimal value) { }
 
-	[CLSCompliant(False)]
 	public override void WriteValue(sbyte value) { }
 
 	public override void WriteValue(byte value) { }
 
 	public override void WriteValue(char value) { }
 
-	[CLSCompliant(False)]
 	public override void WriteValue(ushort value) { }
 
 	public override void WriteValue(bool value) { }
@@ -95,12 +85,10 @@ public class JTokenWriter : JsonWriter
 
 	public override void WriteValue(float value) { }
 
-	[CLSCompliant(False)]
 	public override void WriteValue(ulong value) { }
 
 	public override void WriteValue(long value) { }
 
-	[CLSCompliant(False)]
 	public override void WriteValue(uint value) { }
 
 	public override void WriteValue(int value) { }

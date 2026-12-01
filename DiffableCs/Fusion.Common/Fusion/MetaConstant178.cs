@@ -1,7 +1,6 @@
 namespace Fusion;
 
-[IsReadOnly]
-public struct MetaConstant178 : T
+public struct MetaConstant178 : Nullable<Quaternion>
 {
 
 	public int ExpectedSize

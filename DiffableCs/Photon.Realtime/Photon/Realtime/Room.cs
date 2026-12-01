@@ -2,21 +2,14 @@ namespace Photon.Realtime;
 
 public class Room : RoomInfo
 {
-	[CompilerGenerated]
 	private RealtimeClient <RealtimeClient>k__BackingField; //Field offset: 0x60
 	private bool isOffline; //Field offset: 0x68
 	private Dictionary<int, Player> players; //Field offset: 0x70
-	[CompilerGenerated]
 	private bool <BroadcastPropertiesChangeToAll>k__BackingField; //Field offset: 0x78
-	[CompilerGenerated]
 	private bool <SuppressRoomEvents>k__BackingField; //Field offset: 0x79
-	[CompilerGenerated]
 	private bool <SuppressPlayerInfo>k__BackingField; //Field offset: 0x7A
-	[CompilerGenerated]
 	private bool <PublishUserId>k__BackingField; //Field offset: 0x7B
-	[CompilerGenerated]
 	private bool <DeleteNullProperties>k__BackingField; //Field offset: 0x7C
-	[CompilerGenerated]
 	private TypedLobby <Lobby>k__BackingField; //Field offset: 0x80
 
 	public bool AutoCleanUp
@@ -26,17 +19,13 @@ public class Room : RoomInfo
 
 	public bool BroadcastPropertiesChangeToAll
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		private set { } //Length: 8
 	}
 
 	public bool DeleteNullProperties
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		private set { } //Length: 8
 	}
 
@@ -71,9 +60,7 @@ public class Room : RoomInfo
 
 	public TypedLobby Lobby
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		internal set { } //Length: 8
 	}
 
@@ -120,33 +107,25 @@ public class Room : RoomInfo
 
 	public bool PublishUserId
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		private set { } //Length: 8
 	}
 
 	public RealtimeClient RealtimeClient
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		 set { } //Length: 8
 	}
 
 	public bool SuppressPlayerInfo
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		private set { } //Length: 8
 	}
 
 	public bool SuppressRoomEvents
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		private set { } //Length: 8
 	}
 
@@ -158,10 +137,8 @@ public class Room : RoomInfo
 
 	public bool get_AutoCleanUp() { }
 
-	[CompilerGenerated]
 	public bool get_BroadcastPropertiesChangeToAll() { }
 
-	[CompilerGenerated]
 	public bool get_DeleteNullProperties() { }
 
 	public int get_EmptyRoomTtl() { }
@@ -174,7 +151,6 @@ public class Room : RoomInfo
 
 	public bool get_IsVisible() { }
 
-	[CompilerGenerated]
 	public TypedLobby get_Lobby() { }
 
 	public int get_MasterClientId() { }
@@ -191,16 +167,12 @@ public class Room : RoomInfo
 
 	public object[] get_PropertiesListedInLobby() { }
 
-	[CompilerGenerated]
 	public bool get_PublishUserId() { }
 
-	[CompilerGenerated]
 	public RealtimeClient get_RealtimeClient() { }
 
-	[CompilerGenerated]
 	public bool get_SuppressPlayerInfo() { }
 
-	[CompilerGenerated]
 	public bool get_SuppressRoomEvents() { }
 
 	public virtual Player GetPlayer(int id, bool findMaster = null) { }
@@ -213,10 +185,8 @@ public class Room : RoomInfo
 
 	protected internal virtual void RemovePlayer(int id) { }
 
-	[CompilerGenerated]
 	private void set_BroadcastPropertiesChangeToAll(bool value) { }
 
-	[CompilerGenerated]
 	private void set_DeleteNullProperties(bool value) { }
 
 	public void set_EmptyRoomTtl(int value) { }
@@ -227,7 +197,6 @@ public class Room : RoomInfo
 
 	public void set_IsVisible(bool value) { }
 
-	[CompilerGenerated]
 	internal void set_Lobby(TypedLobby value) { }
 
 	protected internal void set_MasterClientId(int value) { }
@@ -242,16 +211,12 @@ public class Room : RoomInfo
 
 	private void set_PropertiesListedInLobby(object[] value) { }
 
-	[CompilerGenerated]
 	private void set_PublishUserId(bool value) { }
 
-	[CompilerGenerated]
 	public void set_RealtimeClient(RealtimeClient value) { }
 
-	[CompilerGenerated]
 	private void set_SuppressPlayerInfo(bool value) { }
 
-	[CompilerGenerated]
 	private void set_SuppressRoomEvents(bool value) { }
 
 	public virtual bool SetCustomProperties(PhotonHashtable propertiesToSet, PhotonHashtable expectedValues = null) { }

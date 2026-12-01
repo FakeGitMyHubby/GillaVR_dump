@@ -9,7 +9,6 @@ public delegate SerializationCallback
 
 	public virtual void EndInvoke(IAsyncResult result) { }
 
-	[NullableContext(1)]
 	public virtual void Invoke(object o, StreamingContext context) { }
 
 }

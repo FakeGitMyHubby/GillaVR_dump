@@ -1,7 +1,6 @@
 namespace Fusion;
 
-[IsReadOnly]
-public struct MetaConstant33 : IEnumerable<EasingFunction>
+public struct MetaConstant33 : T
 {
 
 	public int ExpectedSize

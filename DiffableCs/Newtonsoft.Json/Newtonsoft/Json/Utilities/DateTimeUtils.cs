@@ -1,8 +1,5 @@
 namespace Newtonsoft.Json.Utilities;
 
-[Extension]
-[Nullable(0)]
-[NullableContext(1)]
 internal static class DateTimeUtils
 {
 	internal static readonly long InitialJavaScriptDateTicks; //Field offset: 0x0
@@ -33,7 +30,6 @@ internal static class DateTimeUtils
 
 	private static void GetDateValues(DateTime td, out int year, out int month, out int day) { }
 
-	[Extension]
 	public static TimeSpan GetUtcOffset(DateTime d) { }
 
 	private static DateTime SwitchToLocalTime(DateTime value) { }

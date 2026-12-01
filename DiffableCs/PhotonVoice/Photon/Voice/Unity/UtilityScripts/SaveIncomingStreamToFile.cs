@@ -1,10 +1,8 @@
 namespace Photon.Voice.Unity.UtilityScripts;
 
-[DisallowMultipleComponent]
-[RequireComponent(typeof(VoiceConnection))]
 public class SaveIncomingStreamToFile : VoiceComponent
 {
-	private class LoggerImpl : T
+	private class LoggerImpl : PlayFabRequestEvent<GetUserInventoryRequest>
 	{
 		private VoiceLogger voiceLogger; //Field offset: 0x10
 		private LogLevel voiceLoggerLastLevel; //Field offset: 0x18
@@ -30,7 +28,6 @@ public class SaveIncomingStreamToFile : VoiceComponent
 	}
 
 	private VoiceConnection voiceConnection; //Field offset: 0x28
-	[SerializeField]
 	private bool muteLocalSpeaker; //Field offset: 0x30
 
 	public SaveIncomingStreamToFile() { }

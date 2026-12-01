@@ -1,7 +1,6 @@
 namespace System.Collections.Specialized;
 
-[DefaultMember("Item")]
-public class StringCollection : T3, T, T3
+public class StringCollection : IEquatable<T>, T, IEquatable<T>
 {
 	private readonly ArrayList data; //Field offset: 0x10
 

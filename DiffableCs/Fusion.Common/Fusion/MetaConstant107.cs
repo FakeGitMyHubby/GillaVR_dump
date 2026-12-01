@@ -1,7 +1,6 @@
 namespace Fusion;
 
-[IsReadOnly]
-public struct MetaConstant107 : IEnumerable<Match>
+public struct MetaConstant107 : T
 {
 
 	public int ExpectedSize

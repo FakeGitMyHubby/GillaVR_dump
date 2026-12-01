@@ -1,22 +1,14 @@
 namespace UnityEngine.InputSystem;
 
-[DefaultMember("Item")]
-[InputControlLayout(stateType = typeof(KeyboardState), isGenericTypeOfDevice = True)]
-public class Keyboard : InputDevice, T, TRet
+public class Keyboard : InputDevice, IEquatable<string>, T
 {
 	public const int KeyCount = null; //Field offset: 0x0
 	internal const int ExtendedKeyCount = null; //Field offset: 0x0
-	[CompilerGenerated]
 	private static Keyboard <current>k__BackingField; //Field offset: 0x0
-	[CompilerGenerated]
 	private AnyKeyControl <anyKey>k__BackingField; //Field offset: 0x188
-	[CompilerGenerated]
 	private ButtonControl <shiftKey>k__BackingField; //Field offset: 0x190
-	[CompilerGenerated]
 	private ButtonControl <ctrlKey>k__BackingField; //Field offset: 0x198
-	[CompilerGenerated]
 	private ButtonControl <altKey>k__BackingField; //Field offset: 0x1A0
-	[CompilerGenerated]
 	private ButtonControl <imeSelected>k__BackingField; //Field offset: 0x1A8
 	private InlinedArray<Action<char>> m_TextInputListeners; //Field offset: 0x1B0
 	private string m_KeyboardLayoutName; //Field offset: 0x1C8
@@ -47,17 +39,13 @@ public class Keyboard : InputDevice, T, TRet
 
 	public ButtonControl altKey
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		protected set { } //Length: 16
 	}
 
 	public AnyKeyControl anyKey
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		protected set { } //Length: 16
 	}
 
@@ -103,17 +91,13 @@ public class Keyboard : InputDevice, T, TRet
 
 	public ButtonControl ctrlKey
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		protected set { } //Length: 16
 	}
 
 	public static Keyboard current
 	{
-		[CompilerGenerated]
 		 get { } //Length: 72
-		[CompilerGenerated]
 		private set { } //Length: 88
 	}
 
@@ -354,9 +338,7 @@ public class Keyboard : InputDevice, T, TRet
 
 	public ButtonControl imeSelected
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		protected set { } //Length: 16
 	}
 
@@ -694,9 +676,7 @@ public class Keyboard : InputDevice, T, TRet
 
 	public ButtonControl shiftKey
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		protected set { } //Length: 16
 	}
 
@@ -774,10 +754,8 @@ public class Keyboard : InputDevice, T, TRet
 
 	public ReadOnlyArray<KeyControl> get_allKeys() { }
 
-	[CompilerGenerated]
 	public ButtonControl get_altKey() { }
 
-	[CompilerGenerated]
 	public AnyKeyControl get_anyKey() { }
 
 	public KeyControl get_backquoteKey() { }
@@ -796,10 +774,8 @@ public class Keyboard : InputDevice, T, TRet
 
 	public KeyControl get_contextMenuKey() { }
 
-	[CompilerGenerated]
 	public ButtonControl get_ctrlKey() { }
 
-	[CompilerGenerated]
 	public static Keyboard get_current() { }
 
 	public KeyControl get_deleteKey() { }
@@ -896,7 +872,6 @@ public class Keyboard : InputDevice, T, TRet
 
 	public KeyControl get_iKey() { }
 
-	[CompilerGenerated]
 	public ButtonControl get_imeSelected() { }
 
 	public KeyControl get_insertKey() { }
@@ -1031,7 +1006,6 @@ public class Keyboard : InputDevice, T, TRet
 
 	public KeyControl get_semicolonKey() { }
 
-	[CompilerGenerated]
 	public ButtonControl get_shiftKey() { }
 
 	public KeyControl get_sKey() { }
@@ -1072,26 +1046,20 @@ public class Keyboard : InputDevice, T, TRet
 
 	public void remove_onTextInput(Action<char> value) { }
 
-	[CompilerGenerated]
 	protected void set_altKey(ButtonControl value) { }
 
-	[CompilerGenerated]
 	protected void set_anyKey(AnyKeyControl value) { }
 
-	[CompilerGenerated]
 	protected void set_ctrlKey(ButtonControl value) { }
 
-	[CompilerGenerated]
 	private static void set_current(Keyboard value) { }
 
-	[CompilerGenerated]
 	protected void set_imeSelected(ButtonControl value) { }
 
 	protected void set_keyboardLayout(string value) { }
 
 	protected void set_keys(KeyControl[] value) { }
 
-	[CompilerGenerated]
 	protected void set_shiftKey(ButtonControl value) { }
 
 	public void SetIMECursorPosition(Vector2 position) { }

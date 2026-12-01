@@ -1,6 +1,5 @@
 //Type is in global namespace
 
-[IsReadOnly]
 internal struct RpcMeta
 {
 	public readonly uint Key; //Field offset: 0x0

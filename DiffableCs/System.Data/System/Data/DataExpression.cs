@@ -1,6 +1,6 @@
 namespace System.Data;
 
-internal sealed class DataExpression : FixedAttachmentArray<NativePassAttachment>
+internal sealed class DataExpression : T
 {
 	internal string _originalExpression; //Field offset: 0x10
 	private bool _parsed; //Field offset: 0x18

@@ -1,7 +1,6 @@
 namespace System.Xml;
 
-[DefaultMember("Item")]
-internal class HWStack : T
+internal class HWStack : INamedProperties<Bounds>
 {
 	private object[] stack; //Field offset: 0x10
 	private int growthRate; //Field offset: 0x18

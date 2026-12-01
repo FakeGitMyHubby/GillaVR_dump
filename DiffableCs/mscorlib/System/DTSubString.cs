@@ -1,8 +1,5 @@
 namespace System;
 
-[DefaultMember("Item")]
-[IsByRefLike]
-[Obsolete("Types with embedded references are not supported in this version of your compiler.", True)]
 internal struct DTSubString
 {
 	internal ReadOnlySpan<char> s; //Field offset: 0x0

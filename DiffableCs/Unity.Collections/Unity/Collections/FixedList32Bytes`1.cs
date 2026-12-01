@@ -1,9 +1,6 @@
 namespace Unity.Collections;
 
-[DebuggerTypeProxy(typeof(FixedList32BytesDebugView`1))]
-[DefaultMember("Item")]
-[GenerateTestsForBurstCompatibility(GenericTypeArguments = new IL2CPP_TYPE_IL2CPP_TYPE_INDEX[] {typeof(int)})]
-public struct FixedList32Bytes`1 : T, FixedList64Bytes<T>, T, FixedList64Bytes<T>, T, FixedList64Bytes<T>, T, FixedList64Bytes<T>, T, FixedList64Bytes<T>, T, FixedList64Bytes<T>, T, FocusEventBase<FocusOutEvent>
+public struct FixedList32Bytes`1 : LinkedSlotVolatile<T>, T, LinkedSlotVolatile<__Canon>, T, ListBuffer<T>, T, ListChangedEventArgs<Widget>, T, ListElementProperty<TList, TElement>, T, ListMarshallingAccessor<Color32, Color32>, T, ListMarshallingAccessor<InputDevice, InputDevice>, T
 {
 	private struct StreamData
 	{
@@ -16,29 +13,24 @@ public struct FixedList32Bytes`1 : T, FixedList64Bytes<T>, T, FixedList64Bytes<T
 
 	}
 
-	[SerializeField]
 	internal FixedBytes32Align8 data; //Field offset: 0x0
 
 	internal byte* buffer
 	{
-		[IsReadOnly]
 		 get { } //Length: 8
 	}
 
 	internal byte* Buffer
 	{
-		[IsReadOnly]
 		 get { } //Length: 80
 	}
 
 	public int Capacity
 	{
-		[IsReadOnly]
 		 get { } //Length: 80
 		 set { } //Length: 4
 	}
 
-	[CreateProperty]
 	private IEnumerable<T> Elements
 	{
 		 get { } //Length: 56
@@ -46,28 +38,23 @@ public struct FixedList32Bytes`1 : T, FixedList64Bytes<T>, T, FixedList64Bytes<T
 
 	public bool IsEmpty
 	{
-		[IsReadOnly]
 		 get { } //Length: 84
 	}
 
 	public T Item
 	{
-		[IsReadOnly]
 		 get { } //Length: 144
 		 set { } //Length: 148
 	}
 
 	internal ushort length
 	{
-		[IsReadOnly]
 		 get { } //Length: 8
 		 set { } //Length: 8
 	}
 
-	[CreateProperty]
 	public int Length
 	{
-		[IsReadOnly]
 		 get { } //Length: 44
 		 set { } //Length: 56
 	}
@@ -99,10 +86,8 @@ public struct FixedList32Bytes`1 : T, FixedList64Bytes<T>, T, FixedList64Bytes<T
 
 	public void AddReplicate(in T value, int count) { }
 
-	[IsReadOnly]
 	public ReadOnlySpan<T> AsReadOnlySpan() { }
 
-	[WriteAccessRequired]
 	public Span<T> AsSpan() { }
 
 	public void Clear() { }
@@ -119,7 +104,6 @@ public struct FixedList32Bytes`1 : T, FixedList64Bytes<T>, T, FixedList64Bytes<T
 
 	public T ElementAt(int index) { }
 
-	[ExcludeFromBurstCompatTesting("Takes managed object")]
 	public override bool Equals(object obj) { }
 
 	public bool Equals(FixedList32Bytes<T> other) { }
@@ -132,27 +116,20 @@ public struct FixedList32Bytes`1 : T, FixedList64Bytes<T>, T, FixedList64Bytes<T
 
 	public bool Equals(FixedList4096Bytes<T> other) { }
 
-	[IsReadOnly]
 	internal byte* get_buffer() { }
 
-	[IsReadOnly]
 	internal byte* get_Buffer() { }
 
-	[IsReadOnly]
 	public int get_Capacity() { }
 
 	private IEnumerable<T> get_Elements() { }
 
-	[IsReadOnly]
 	public bool get_IsEmpty() { }
 
-	[IsReadOnly]
 	public T get_Item(int index) { }
 
-	[IsReadOnly]
 	internal ushort get_length() { }
 
-	[IsReadOnly]
 	public int get_Length() { }
 
 	internal int get_LengthInBytes() { }
@@ -161,10 +138,8 @@ public struct FixedList32Bytes`1 : T, FixedList64Bytes<T>, T, FixedList64Bytes<T
 
 	public override int GetHashCode() { }
 
-	[WriteAccessRequired]
 	public T* GetUnsafePtr() { }
 
-	[IsReadOnly]
 	public T* GetUnsafeReadOnlyPtr() { }
 
 	internal int Initialize(in FixedList128Bytes<T> other) { }
@@ -201,7 +176,6 @@ public struct FixedList32Bytes`1 : T, FixedList64Bytes<T>, T, FixedList64Bytes<T
 
 	public static ReadOnlySpan<T> op_Implicit(in FixedList32Bytes<T> container) { }
 
-	[WriteAccessRequired]
 	public static Span<T> op_Implicit(in FixedList32Bytes<T> container) { }
 
 	public static bool op_Inequality(in FixedList32Bytes<T> a, in FixedList64Bytes<T> b) { }
@@ -234,7 +208,6 @@ public struct FixedList32Bytes`1 : T, FixedList64Bytes<T>, T, FixedList64Bytes<T
 
 	private IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
 
-	[ExcludeFromBurstCompatTesting("Returns managed array")]
 	public T[] ToArray() { }
 
 	public NativeArray<T> ToNativeArray(AllocatorHandle allocator) { }

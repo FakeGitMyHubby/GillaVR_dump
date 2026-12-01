@@ -1,16 +1,10 @@
 namespace UnityEngine.Rendering;
 
-[DebuggerDisplay("{this.GetType().Name} {humanizedData}")]
-[DefaultMember("Item")]
-public struct BitArray256 : T
+public struct BitArray256 : IEquatable<ValueTuple<T2, T1>>
 {
-	[SerializeField]
 	private ulong data1; //Field offset: 0x0
-	[SerializeField]
 	private ulong data2; //Field offset: 0x8
-	[SerializeField]
 	private ulong data3; //Field offset: 0x10
-	[SerializeField]
 	private ulong data4; //Field offset: 0x18
 
 	public bool allFalse

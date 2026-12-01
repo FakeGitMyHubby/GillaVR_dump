@@ -1,6 +1,5 @@
 namespace System.Runtime.Remoting;
 
-[ComVisible(True)]
 public class WellKnownClientTypeEntry : TypeEntry
 {
 	private Type obj_type; //Field offset: 0x20

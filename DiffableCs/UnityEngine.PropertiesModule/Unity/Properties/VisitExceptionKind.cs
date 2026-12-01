@@ -1,6 +1,5 @@
 namespace Unity.Properties;
 
-[Flags]
 public enum VisitExceptionKind : int
 {
 	None = null,

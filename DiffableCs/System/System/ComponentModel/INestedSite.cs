@@ -1,6 +1,6 @@
 namespace System.ComponentModel;
 
-public interface INestedSite : T2, T
+public interface INestedSite : IEqualityComparer<Ptr>, T
 {
 
 	public string FullName

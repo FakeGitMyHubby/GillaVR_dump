@@ -1,6 +1,5 @@
 namespace System.Security.Cryptography;
 
-[ComVisible(True)]
 public class RSAOAEPKeyExchangeFormatter : AsymmetricKeyExchangeFormatter
 {
 	private byte[] ParameterValue; //Field offset: 0x10

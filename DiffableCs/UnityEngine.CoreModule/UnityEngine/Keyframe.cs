@@ -1,6 +1,5 @@
 namespace UnityEngine;
 
-[RequiredByNativeCode]
 public struct Keyframe
 {
 	private float m_Time; //Field offset: 0x0

@@ -1,10 +1,8 @@
 namespace UnityEngine.InputSystem;
 
-[DefaultMember("Item")]
-public class InputActionAsset : ScriptableObject, T9, T, T9, T
+public class InputActionAsset : ScriptableObject, T, IEquatable<BitSet64>, T, IEquatable<byte>
 {
-	[CompilerGenerated]
-	private sealed class <GetEnumerator>d__33 : T9, T, T9
+	private sealed class <GetEnumerator>d__33 : T, IEquatable<Background>, T
 	{
 		private int <>1__state; //Field offset: 0x10
 		private InputAction <>2__current; //Field offset: 0x18
@@ -16,31 +14,24 @@ public class InputActionAsset : ScriptableObject, T9, T, T9, T
 
 		private InputAction System.Collections.Generic.IEnumerator<UnityEngine.InputSystem.InputAction>.Current
 		{
-			[DebuggerHidden]
 			 get { } //Length: 8
 		}
 
 		private object System.Collections.IEnumerator.Current
 		{
-			[DebuggerHidden]
 			 get { } //Length: 8
 		}
 
-		[DebuggerHidden]
 		public <GetEnumerator>d__33(int <>1__state) { }
 
 		private bool MoveNext() { }
 
-		[DebuggerHidden]
 		private InputAction System.Collections.Generic.IEnumerator<UnityEngine.InputSystem.InputAction>.get_Current() { }
 
-		[DebuggerHidden]
 		private object System.Collections.IEnumerator.get_Current() { }
 
-		[DebuggerHidden]
 		private void System.Collections.IEnumerator.Reset() { }
 
-		[DebuggerHidden]
 		private void System.IDisposable.Dispose() { }
 
 	}
@@ -211,11 +202,8 @@ public class InputActionAsset : ScriptableObject, T9, T, T9, T
 
 	public const string Extension = null; //Field offset: 0x0
 	internal const string kDefaultAssetLayoutJson = null; //Field offset: 0x0
-	[SerializeField]
 	internal InputActionMap[] m_ActionMaps; //Field offset: 0x18
-	[SerializeField]
 	internal InputControlScheme[] m_ControlSchemes; //Field offset: 0x20
-	[SerializeField]
 	internal bool m_IsProjectWide; //Field offset: 0x28
 	internal InputActionState m_SharedStateForAllMaps; //Field offset: 0x30
 	internal Nullable<InputBinding> m_BindingMask; //Field offset: 0x38
@@ -236,7 +224,6 @@ public class InputActionAsset : ScriptableObject, T9, T, T9, T
 
 	public IEnumerable<InputBinding> bindings
 	{
-		[IteratorStateMachine(typeof(<get_bindings>d__9))]
 		 get { } //Length: 128
 	}
 
@@ -289,7 +276,6 @@ public class InputActionAsset : ScriptableObject, T9, T, T9, T
 
 	public Nullable<InputBinding> get_bindingMask() { }
 
-	[IteratorStateMachine(typeof(<get_bindings>d__9))]
 	public IEnumerable<InputBinding> get_bindings() { }
 
 	public ReadOnlyArray<InputControlScheme> get_controlSchemes() { }
@@ -300,7 +286,6 @@ public class InputActionAsset : ScriptableObject, T9, T, T9, T
 
 	public InputAction get_Item(string actionNameOrId) { }
 
-	[IteratorStateMachine(typeof(<GetEnumerator>d__33))]
 	public IEnumerator<InputAction> GetEnumerator() { }
 
 	internal bool IsEmpty() { }

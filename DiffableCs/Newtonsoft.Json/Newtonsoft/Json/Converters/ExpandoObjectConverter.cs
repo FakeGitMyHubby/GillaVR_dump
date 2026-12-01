@@ -1,7 +1,5 @@
 namespace Newtonsoft.Json.Converters;
 
-[Nullable(0)]
-[NullableContext(1)]
 public class ExpandoObjectConverter : JsonConverter
 {
 

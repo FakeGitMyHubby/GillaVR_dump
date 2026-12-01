@@ -1,40 +1,51 @@
 //Type is in global namespace
 
-[ExecuteAlways]
 public class GillaRecycler : MonoBehaviour
 {
-	[CompilerGenerated]
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Comparison<GillaRecycler> <>9__90_0; //Field offset: 0x8
-		public static Func<Transform, Quaternion> <>9__91_0; //Field offset: 0x10
-		public static Func<GillaItem, bool> <>9__91_1; //Field offset: 0x18
-		public static Func<GillaItem, string> <>9__91_2; //Field offset: 0x20
-		[TupleElementNames(new IL2CPP_TYPE_STRING[] {"Key", "coins"})]
-		public static Func<IGrouping<string, GillaItem>, ValueTuple<string, int>> <>9__91_3; //Field offset: 0x28
-		[TupleElementNames(new IL2CPP_TYPE_STRING[] {"Key", "coins"})]
-		public static Func<ValueTuple<string, int>, int> <>9__91_4; //Field offset: 0x30
-		[TupleElementNames(new IL2CPP_TYPE_STRING[] {"Key", "coins"})]
-		public static Func<ValueTuple<string, int>, string> <>9__91_5; //Field offset: 0x38
+		public static Comparison<GillaRecycler> <>9__113_0; //Field offset: 0x8
+		public static Func<Transform, Quaternion> <>9__114_0; //Field offset: 0x10
+		public static Func<GillaItem, bool> <>9__114_1; //Field offset: 0x18
+		public static Func<GillaItem, string> <>9__114_2; //Field offset: 0x20
+		public static Func<IGrouping<string, GillaItem>, ValueTuple<string, int>> <>9__114_3; //Field offset: 0x28
+		public static Func<ValueTuple<string, int>, int> <>9__114_4; //Field offset: 0x30
+		public static Func<ValueTuple<string, int>, string> <>9__114_5; //Field offset: 0x38
 
 		private static <>c() { }
 
 		public <>c() { }
 
-		internal int <OnEnable>b__90_0(GillaRecycler a, GillaRecycler b) { }
+		internal int <OnEnable>b__113_0(GillaRecycler a, GillaRecycler b) { }
 
-		internal Quaternion <Start>b__91_0(Transform s) { }
+		internal Quaternion <Start>b__114_0(Transform s) { }
 
-		internal bool <Start>b__91_1(GillaItem i) { }
+		internal bool <Start>b__114_1(GillaItem i) { }
 
-		internal string <Start>b__91_2(GillaItem i) { }
+		internal string <Start>b__114_2(GillaItem i) { }
 
-		internal ValueTuple<string, int> <Start>b__91_3(IGrouping<string, GillaItem> g) { }
+		internal ValueTuple<string, int> <Start>b__114_3(IGrouping<string, GillaItem> g) { }
 
-		internal int <Start>b__91_4(ValueTuple<string, int> p) { }
+		internal int <Start>b__114_4(ValueTuple<string, int> p) { }
 
-		internal string <Start>b__91_5(ValueTuple<string, int> p) { }
+		internal string <Start>b__114_5(ValueTuple<string, int> p) { }
+
+	}
+
+	private class Eaten
+	{
+		public GillaCorpse body; //Field offset: 0x10
+		public int part; //Field offset: 0x18
+		public Transform thing; //Field offset: 0x20
+		public float t; //Field offset: 0x28
+		public float takes; //Field offset: 0x2C
+		public Vector3 from; //Field offset: 0x30
+		public Vector3 size; //Field offset: 0x3C
+		public Vector3 spin; //Field offset: 0x48
+		public Quaternion turn; //Field offset: 0x54
+
+		public Eaten() { }
 
 	}
 
@@ -52,6 +63,29 @@ public class GillaRecycler : MonoBehaviour
 
 	}
 
+	private class HeldWatcher : MonoBehaviour
+	{
+
+		public HeldWatcher() { }
+
+		private void Update() { }
+
+	}
+
+	private class Paying
+	{
+		public string label; //Field offset: 0x10
+		public int coins; //Field offset: 0x18
+		public NetworkRunner runner; //Field offset: 0x20
+		public int fromTick; //Field offset: 0x28
+		public GillaItemNet net; //Field offset: 0x30
+		public int eats; //Field offset: 0x38
+		public GillaRecycler from; //Field offset: 0x40
+
+		public Paying() { }
+
+	}
+
 	public sealed class Quest
 	{
 		public readonly Stat stat; //Field offset: 0x10
@@ -63,20 +97,7 @@ public class GillaRecycler : MonoBehaviour
 
 	}
 
-	private const float TickVolume = null; //Field offset: 0x0
-	private const float GrindVolume = null; //Field offset: 0x0
-	private const float HumVolume = null; //Field offset: 0x0
-	private const float CoinVolume = null; //Field offset: 0x0
-	private const float SparkleVolume = null; //Field offset: 0x0
-	private const float WakeVolume = null; //Field offset: 0x0
-	private const float CrunchEvery = null; //Field offset: 0x0
-	private const float ChimeEvery = null; //Field offset: 0x0
-	private const int W = null; //Field offset: 0x0
-	private const int H = null; //Field offset: 0x0
-	private const float Swallowing = null; //Field offset: 0x0
-	private const float Recycling = null; //Field offset: 0x0
 	private static readonly int BaseMap; //Field offset: 0x0
-	private const float CrunchVolume = null; //Field offset: 0x0
 	private static readonly int BaseColor; //Field offset: 0x4
 	private static readonly RectInt PriceRect; //Field offset: 0x8
 	private static readonly RectInt WalletRect; //Field offset: 0x18
@@ -91,39 +112,26 @@ public class GillaRecycler : MonoBehaviour
 	private static readonly Color32[] DimText; //Field offset: 0x58
 	private static readonly Color32[] BoltText; //Field offset: 0x60
 	private static readonly List<GillaRecycler> all; //Field offset: 0x68
-	[TupleElementNames(new IL2CPP_TYPE_STRING[] {"rows", "l", "m", "d"})]
-	private static readonly Dictionary<string, ValueTuple<string[], Color32, Color32, Color32>> Icons; //Field offset: 0x70
-	[Header("Parts (GillaSetup.Recycler builds them)")]
-	[Tooltip("The screen: a quad, its front -Z, scaled to the screen's size.")]
+	private static GillaGoreAssets gore; //Field offset: 0x70
+	private static readonly List<Paying> confirming; //Field offset: 0x78
+	private static HeldWatcher heldWatcher; //Field offset: 0x80
+	private static readonly Dictionary<string, ValueTuple<string[], Color32, Color32, Color32>> Icons; //Field offset: 0x88
 	public Renderer screen; //Field offset: 0x20
-	[Tooltip("The space in its mouth that swallows what goes in: a box, this transform's scale its size.")]
 	public Transform mouth; //Field offset: 0x28
-	[Tooltip("The space over its lip, sloping into its mouth: what lands on it goes in too (a box, as Mouth).")]
 	public Transform lip; //Field offset: 0x30
-	[Tooltip("Where what it swallows is pulled down to: between the rollers' tops.")]
 	public Transform nip; //Field offset: 0x38
-	[Tooltip("The way its front faces, in its own frame (its model's forward).")]
 	public Vector3 front; //Field offset: 0x40
-	[Tooltip("What turns in its mouth (the two rollers, the back wall's gears), each round its axis (in its own frame) at its rate, for one of a roller's turns (the rollers -1 and 1, pulling in at their tops; the gears by their teeth).")]
 	public Transform[] spinners; //Field offset: 0x50
 	public Vector3[] axes; //Field offset: 0x58
 	public float[] rates; //Field offset: 0x60
-	[Tooltip("Its body, and which of its materials is its lamps' (the beacon's and the panel's).")]
 	public Renderer body; //Field offset: 0x68
 	public int lampSlot; //Field offset: 0x70
-	[Tooltip("The beacon's light, on while it works.")]
 	public Light beacon; //Field offset: 0x78
-	[Tooltip("Assets/Gilla/Fonts: the title's (PixelOperatorHB8), everything else's (GillaLCD).")]
 	public TextAsset titleFont; //Field offset: 0x80
-	[Tooltip("Assets/Gilla/Fonts: the title's (PixelOperatorHB8), everything else's (GillaLCD).")]
 	public TextAsset textFont; //Field offset: 0x88
-	[Tooltip("It boots when your head comes this close (m), and goes dark past WakeRange + 2.")]
 	public float wakeRange; //Field offset: 0x90
-	[Tooltip("The rollers' turn idling and working (degrees a second).")]
 	public float idleSpeed; //Field offset: 0x94
-	[Tooltip("The rollers' turn idling and working (degrees a second).")]
 	public float workSpeed; //Field offset: 0x98
-	[Header("Sounds")]
 	public AudioClip hum; //Field offset: 0xA0
 	public AudioClip[] grind; //Field offset: 0xA8
 	public AudioClip[] crunch; //Field offset: 0xB0
@@ -133,51 +141,65 @@ public class GillaRecycler : MonoBehaviour
 	public AudioClip bootSound; //Field offset: 0xD0
 	public AudioClip offSound; //Field offset: 0xD8
 	private readonly List<Going> going; //Field offset: 0xE0
-	[TupleElementNames(new IL2CPP_TYPE_STRING[] {"label", "coins", "mine"})]
-	private readonly Queue<ValueTuple<string, int, bool>> waiting; //Field offset: 0xE8
-	[TupleElementNames(new IL2CPP_TYPE_STRING[] {"label", "coins", "icon"})]
-	private readonly List<ValueTuple<string, int, string>> log; //Field offset: 0xF0
-	private readonly Dictionary<string, int> kinds; //Field offset: 0xF8
-	private readonly List<string> unpaid; //Field offset: 0x100
-	private bool mine; //Field offset: 0x108
-	private int total; //Field offset: 0x10C
-	private int paidOut; //Field offset: 0x110
-	private float shown; //Field offset: 0x114
-	private float paidAt; //Field offset: 0x118
-	private float countedF; //Field offset: 0x11C
-	private float tickIn; //Field offset: 0x120
-	private int counted; //Field offset: 0x124
-	private float work; //Field offset: 0x128
-	private float turned; //Field offset: 0x12C
-	private float awake; //Field offset: 0x130
-	private float flash; //Field offset: 0x134
-	private float nextDraw; //Field offset: 0x138
-	private bool wanted; //Field offset: 0x13C
-	private bool dirty; //Field offset: 0x13D
-	private Texture2D tex; //Field offset: 0x140
-	private Color32[] px; //Field offset: 0x148
-	private MaterialPropertyBlock block; //Field offset: 0x150
-	private MaterialPropertyBlock lampBlock; //Field offset: 0x158
-	private ScreenFont title; //Field offset: 0x160
-	private ScreenFont text; //Field offset: 0x168
-	private AudioSource humming; //Field offset: 0x170
-	private AudioSource grinding; //Field offset: 0x178
-	private int grindClip; //Field offset: 0x180
-	private float crunchedAt; //Field offset: 0x184
-	private float chimedAt; //Field offset: 0x188
-	private ParticleSystem sparks; //Field offset: 0x190
-	private Quaternion[] rest; //Field offset: 0x198
-	private Color lampColour; //Field offset: 0x1A0
-	private int lastBalance; //Field offset: 0x1B0
-	[TupleElementNames(new IL2CPP_TYPE_STRING[] {"label", "coins"})]
-	private ValueTuple<string, int>[] prices; //Field offset: 0x1B8
+	private readonly List<Eaten> eating; //Field offset: 0xE8
+	private readonly Dictionary<ValueTuple<int, int>, float> toldAt; //Field offset: 0xF0
+	private float nextBodyLook; //Field offset: 0xF8
+	private readonly Queue<ValueTuple<string, int, bool, bool>> waiting; //Field offset: 0x100
+	private int heldCoins; //Field offset: 0x108
+	private int heldShown; //Field offset: 0x10C
+	private int lastHeld; //Field offset: 0x110
+	private readonly List<ValueTuple<string, int, string>> log; //Field offset: 0x118
+	private readonly Dictionary<string, int> kinds; //Field offset: 0x120
+	private readonly List<string> unpaid; //Field offset: 0x128
+	private bool mine; //Field offset: 0x130
+	private int total; //Field offset: 0x134
+	private int paidOut; //Field offset: 0x138
+	private float shown; //Field offset: 0x13C
+	private float paidAt; //Field offset: 0x140
+	private float countedF; //Field offset: 0x144
+	private float tickIn; //Field offset: 0x148
+	private int counted; //Field offset: 0x14C
+	private float work; //Field offset: 0x150
+	private float turned; //Field offset: 0x154
+	private float awake; //Field offset: 0x158
+	private float flash; //Field offset: 0x15C
+	private float nextDraw; //Field offset: 0x160
+	private float wetAt; //Field offset: 0x164
+	private bool wanted; //Field offset: 0x168
+	private bool dirty; //Field offset: 0x169
+	private Texture2D tex; //Field offset: 0x170
+	private Color32[] px; //Field offset: 0x178
+	private MaterialPropertyBlock block; //Field offset: 0x180
+	private MaterialPropertyBlock lampBlock; //Field offset: 0x188
+	private ScreenFont title; //Field offset: 0x190
+	private ScreenFont text; //Field offset: 0x198
+	private AudioSource humming; //Field offset: 0x1A0
+	private AudioSource grinding; //Field offset: 0x1A8
+	private int grindClip; //Field offset: 0x1B0
+	private float crunchedAt; //Field offset: 0x1B4
+	private float chimedAt; //Field offset: 0x1B8
+	private ParticleSystem sparks; //Field offset: 0x1C0
+	private Quaternion[] rest; //Field offset: 0x1C8
+	private Color lampColour; //Field offset: 0x1D0
+	private int lastBalance; //Field offset: 0x1E0
+	private int lastOwed; //Field offset: 0x1E4
+	private ValueTuple<string, int>[] prices; //Field offset: 0x1E8
 
 	public Vector3 Front
 	{
 		 get { } //Length: 244
 	}
 
-	[TupleElementNames(new IL2CPP_TYPE_STRING[] {"label", "coins"})]
+	private int HeldHere
+	{
+		 get { } //Length: 488
+	}
+
+	public static int Holding
+	{
+		 get { } //Length: 408
+	}
+
 	public ValueTuple<string, int> Last
 	{
 		 get { } //Length: 208
@@ -186,6 +208,11 @@ public class GillaRecycler : MonoBehaviour
 	private string Most
 	{
 		 get { } //Length: 432
+	}
+
+	public static string OwedNote
+	{
+		 get { } //Length: 364
 	}
 
 	public bool Showing
@@ -202,7 +229,7 @@ public class GillaRecycler : MonoBehaviour
 
 	public GillaRecycler() { }
 
-	private void Add(ValueTuple<string, int, bool> thing) { }
+	private void Add(ValueTuple<string, int, bool, bool> thing) { }
 
 	private void Begin(GillaItem item, bool moves) { }
 
@@ -211,6 +238,10 @@ public class GillaRecycler : MonoBehaviour
 	private static Color32 C(byte r, byte g, byte b) { }
 
 	private void Chevron(int x, int y, Color32 c) { }
+
+	private void Chew(float dt) { }
+
+	private static void ConfirmPaid() { }
 
 	private void Count(float dt) { }
 
@@ -222,15 +253,25 @@ public class GillaRecycler : MonoBehaviour
 
 	private void DrawWork(int cx) { }
 
+	public void Eat(int corpse, int part) { }
+
 	private void FillRect(RectInt r, Color32 c) { }
 
 	private string Fit(string s, int width, int scale) { }
 
+	private static void ForgetHeld() { }
+
 	public Vector3 get_Front() { }
+
+	private int get_HeldHere() { }
+
+	public static int get_Holding() { }
 
 	public ValueTuple<string, int> get_Last() { }
 
 	private string get_Most() { }
+
+	public static string get_OwedNote() { }
 
 	public bool get_Showing() { }
 
@@ -240,13 +281,23 @@ public class GillaRecycler : MonoBehaviour
 
 	private void Grind() { }
 
+	private static void Hold(Paying p) { }
+
 	private void Icon(string label, int x, int y) { }
 
+	private static bool InRoom(int player) { }
+
 	public static bool Inside(Transform box, Vector3 p) { }
+
+	private static bool IsYou(int player) { }
 
 	private void Lamps(float dt) { }
 
 	private ParticleSystem MakeSparks() { }
+
+	private static bool Master() { }
+
+	private static bool Near(Transform box, Vector3 p) { }
 
 	public static GillaRecycler Number(int i) { }
 
@@ -270,6 +321,8 @@ public class GillaRecycler : MonoBehaviour
 
 	private void Swallow() { }
 
+	private void SwallowBodies() { }
+
 	private void Text(ScreenFont font, int x, int y, string s, Color32[] colours, int scale, bool centred = null) { }
 
 	private void Update() { }
@@ -277,6 +330,8 @@ public class GillaRecycler : MonoBehaviour
 	private void Wake(float dt) { }
 
 	public void Watch(GillaItem item) { }
+
+	private void Wet(Vector3 at, float volume, float pitch) { }
 
 }
 

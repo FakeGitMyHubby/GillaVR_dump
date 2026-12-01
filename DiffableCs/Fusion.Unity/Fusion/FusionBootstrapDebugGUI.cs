@@ -1,13 +1,8 @@
 namespace Fusion;
 
-[AddComponentMenu("Fusion/Fusion Boostrap Debug GUI")]
-[RequireComponent(typeof(FusionBootstrap))]
-[ScriptHelp(BackColor = 7)]
 public class FusionBootstrapDebugGUI : Behaviour
 {
-	[InlineHelp]
 	public bool EnableHotkeys; //Field offset: 0x20
-	[InlineHelp]
 	public GUISkin BaseSkin; //Field offset: 0x28
 	private FusionBootstrap _networkDebugStart; //Field offset: 0x30
 	private string _clientCount; //Field offset: 0x38

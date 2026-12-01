@@ -1,22 +1,17 @@
 namespace TMPro;
 
-[RequireComponent(typeof(RectTransform))]
 public class TextContainer : UIBehaviour
 {
 	private static Vector2 k_defaultSize; //Field offset: 0x0
 	private bool m_hasChanged; //Field offset: 0x20
-	[SerializeField]
 	private Vector2 m_pivot; //Field offset: 0x24
-	[SerializeField]
 	private TextContainerAnchors m_anchorPosition; //Field offset: 0x2C
-	[SerializeField]
 	private Rect m_rect; //Field offset: 0x30
 	private bool m_isDefaultWidth; //Field offset: 0x40
 	private bool m_isDefaultHeight; //Field offset: 0x41
 	private bool m_isAutoFitting; //Field offset: 0x42
 	private Vector3[] m_corners; //Field offset: 0x48
 	private Vector3[] m_worldCorners; //Field offset: 0x50
-	[SerializeField]
 	private Vector4 m_margins; //Field offset: 0x58
 	private RectTransform m_rectTransform; //Field offset: 0x68
 	private TextMeshPro m_textMeshPro; //Field offset: 0x70

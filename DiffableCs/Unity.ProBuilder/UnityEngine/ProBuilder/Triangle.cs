@@ -1,12 +1,9 @@
 namespace UnityEngine.ProBuilder;
 
-internal struct Triangle : T
+internal struct Triangle : List<SerializationCallback>
 {
-	[SerializeField]
 	private int m_A; //Field offset: 0x0
-	[SerializeField]
 	private int m_B; //Field offset: 0x4
-	[SerializeField]
 	private int m_C; //Field offset: 0x8
 
 	public int a

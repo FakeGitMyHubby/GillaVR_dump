@@ -1,10 +1,6 @@
 namespace UnityEngine.UI;
 
-[AddComponentMenu("Layout/Content Size Fitter", 141)]
-[ExecuteAlways]
-[RequireComponent(typeof(RectTransform))]
-[UGUIHelpURL("ContentSizeFitter")]
-public class ContentSizeFitter : UIBehaviour, IEnumerable<T>, T
+public class ContentSizeFitter : UIBehaviour, T, MemoryPressure<T>
 {
 	public enum Unit : int
 	{
@@ -15,9 +11,7 @@ public class ContentSizeFitter : UIBehaviour, IEnumerable<T>, T
 		Picas = null,
 	}
 
-	[SerializeField]
 	protected FitMode m_HorizontalFit; //Field offset: 0x20
-	[SerializeField]
 	protected FitMode m_VerticalFit; //Field offset: 0x24
 	private RectTransform m_Rect; //Field offset: 0x28
 	private DrivenRectTransformTracker m_Tracker; //Field offset: 0x30

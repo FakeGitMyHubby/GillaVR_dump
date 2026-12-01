@@ -1,14 +1,10 @@
 namespace UnityEngine.TextCore.Text;
 
-[ExcludeFromObjectFactory]
 public abstract class TextAsset : ScriptableObject
 {
-	[SerializeField]
 	internal string m_Version; //Field offset: 0x18
 	internal EntityId m_EntityId; //Field offset: 0x20
 	internal int m_HashCode; //Field offset: 0x28
-	[FormerlySerializedAs("material")]
-	[SerializeField]
 	internal Material m_Material; //Field offset: 0x30
 	internal int m_MaterialHashCode; //Field offset: 0x38
 
@@ -23,7 +19,6 @@ public abstract class TextAsset : ScriptableObject
 		 set { } //Length: 8
 	}
 
-	[Obsolete("Use entityId instead.")]
 	public int instanceID
 	{
 		 get { } //Length: 20

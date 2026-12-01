@@ -4,7 +4,6 @@ public class DropdownMenu
 {
 	private List<DropdownMenuItem> m_MenuItems; //Field offset: 0x10
 	private DropdownMenuEventInfo m_DropdownMenuEventInfo; //Field offset: 0x18
-	[CompilerGenerated]
 	private bool <repaintPanelBeforeDisplay>k__BackingField; //Field offset: 0x20
 
 	internal int Count
@@ -14,7 +13,6 @@ public class DropdownMenu
 
 	internal bool repaintPanelBeforeDisplay
 	{
-		[CompilerGenerated]
 		 set { } //Length: 8
 	}
 
@@ -30,7 +28,6 @@ public class DropdownMenu
 
 	public void PrepareForDisplay(EventBase e) { }
 
-	[CompilerGenerated]
 	internal void set_repaintPanelBeforeDisplay(bool value) { }
 
 }

@@ -1,6 +1,6 @@
 namespace Fusion;
 
-public interface IAfterSpawned : Action<ILckResult>
+public interface IAfterSpawned : T
 {
 
 	public void AfterSpawned() { }

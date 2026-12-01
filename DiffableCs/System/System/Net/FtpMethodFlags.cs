@@ -1,6 +1,5 @@
 namespace System.Net;
 
-[Flags]
 internal enum FtpMethodFlags : int
 {
 	None = null,

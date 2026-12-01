@@ -1,6 +1,5 @@
 namespace System.Xml;
 
-[Extension]
 internal static class AsyncHelper
 {
 	public static readonly Task DoneTask; //Field offset: 0x0

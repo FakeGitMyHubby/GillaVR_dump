@@ -1,33 +1,14 @@
 namespace Liv.Lck.Smoothing;
 
-[DefaultExecutionOrder(1000)]
 public class LckStabilizer : MonoBehaviour
 {
-	[FormerlySerializedAs("StabilizationTarget")]
-	[Header("Transform References")]
-	[SerializeField]
 	private Transform _stabilizationTarget; //Field offset: 0x20
-	[FormerlySerializedAs("TargetToFollow")]
-	[SerializeField]
 	private Transform _targetToFollow; //Field offset: 0x28
-	[FormerlySerializedAs("PositionalSmoothing")]
-	[Header("Stabilization Settings")]
-	[SerializeField]
 	private float _positionalSmoothing; //Field offset: 0x30
-	[FormerlySerializedAs("RotationalSmoothing")]
-	[SerializeField]
 	private float _rotationalSmoothing; //Field offset: 0x34
-	[FormerlySerializedAs("AffectPosition")]
-	[SerializeField]
 	private bool _affectPosition; //Field offset: 0x38
-	[FormerlySerializedAs("AffectRotation")]
-	[SerializeField]
 	private bool _affectRotation; //Field offset: 0x39
-	[SerializeField]
 	private UpdateTimingMode _stabilizationUpdateTimingMode; //Field offset: 0x3C
-	[Header("Optional References")]
-	[SerializeField]
-	[Tooltip("(Optional) Follow target movement relative to this transform will be stabilized. If left unspecified, will stabilize follow target movement in world space.")]
 	private Transform _stabilizationSpaceOrigin; //Field offset: 0x40
 	private KalmanFilterVector3 _positionFilter; //Field offset: 0x48
 	private KalmanFilterQuaternion _rotationFilter; //Field offset: 0x50

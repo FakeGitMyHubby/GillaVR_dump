@@ -1,7 +1,6 @@
 namespace System.Collections;
 
-[Obsolete("Please use StringComparer instead.")]
-public class CaseInsensitiveHashCodeProvider : TSource
+public class CaseInsensitiveHashCodeProvider : IEnumerable<T>
 {
 	private readonly CompareInfo _compareInfo; //Field offset: 0x10
 

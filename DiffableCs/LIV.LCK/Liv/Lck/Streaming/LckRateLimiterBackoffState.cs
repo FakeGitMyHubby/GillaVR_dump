@@ -2,8 +2,7 @@ namespace Liv.Lck.Streaming;
 
 public class LckRateLimiterBackoffState : LckStreamingBaseState
 {
-	[CompilerGenerated]
-	private struct <SwitchStateAfterDelay>d__1 : IComparable<float>
+	private struct <SwitchStateAfterDelay>d__1 : T
 	{
 		public int <>1__state; //Field offset: 0x0
 		public AsyncTaskMethodBuilder <>t__builder; //Field offset: 0x8
@@ -13,7 +12,6 @@ public class LckRateLimiterBackoffState : LckStreamingBaseState
 
 		private void MoveNext() { }
 
-		[DebuggerHidden]
 		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
@@ -23,7 +21,6 @@ public class LckRateLimiterBackoffState : LckStreamingBaseState
 
 	public override void EnterState(LckStreamingController controller) { }
 
-	[AsyncStateMachine(typeof(<WaitForRateLimiter>d__1))]
 	private Task WaitForRateLimiter(LckStreamingController controller, CancellationToken cancellationToken) { }
 
 }

@@ -2,11 +2,8 @@ namespace Fusion.Statistics;
 
 public class FusionBehaviourStats : MonoBehaviour
 {
-	[SerializeField]
 	private Text _name; //Field offset: 0x20
-	[SerializeField]
 	private Text _runCount; //Field offset: 0x28
-	[SerializeField]
 	private Text _time; //Field offset: 0x30
 	private StatAccumulator _runCountAccum; //Field offset: 0x38
 	private StatAccumulator _execTimeAccum; //Field offset: 0x4C

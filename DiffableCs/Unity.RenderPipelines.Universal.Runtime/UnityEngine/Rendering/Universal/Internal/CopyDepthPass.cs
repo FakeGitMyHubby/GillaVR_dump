@@ -2,7 +2,6 @@ namespace UnityEngine.Rendering.Universal.Internal;
 
 public class CopyDepthPass : ScriptableRenderPass
 {
-	[CompilerGenerated]
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
@@ -40,15 +39,12 @@ public class CopyDepthPass : ScriptableRenderPass
 
 	}
 
-	[CompilerGenerated]
 	private bool <CopyToDepthXR>k__BackingField; //Field offset: 0x5C
 	private Material m_CopyDepthMaterial; //Field offset: 0x60
 
 	internal bool CopyToDepthXR
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		 set { } //Length: 8
 	}
 
@@ -58,14 +54,12 @@ public class CopyDepthPass : ScriptableRenderPass
 
 	private static void ExecutePass(RasterCommandBuffer cmd, PassData passData, RTHandle source, Vector4 scaleBias) { }
 
-	[CompilerGenerated]
 	internal bool get_CopyToDepthXR() { }
 
 	public void Render(RenderGraph renderGraph, ContextContainer frameData, TextureHandle destination, TextureHandle source, bool bindAsCameraDepth = null, string passName = null) { }
 
 	public void Render(RenderGraph renderGraph, TextureHandle destination, TextureHandle source, UniversalResourceData resourceData, UniversalCameraData cameraData, bool bindAsCameraDepth = null, string passName = null) { }
 
-	[CompilerGenerated]
 	internal void set_CopyToDepthXR(bool value) { }
 
 	public void Setup(RTHandle source, RTHandle destination) { }

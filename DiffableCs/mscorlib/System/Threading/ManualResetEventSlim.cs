@@ -1,7 +1,6 @@
 namespace System.Threading;
 
-[DebuggerDisplay("Set = {IsSet}")]
-public class ManualResetEventSlim : T1
+public class ManualResetEventSlim : IConstructor<TKey>
 {
 	private static Action<object> s_cancellationTokenCallback; //Field offset: 0x0
 	private object m_lock; //Field offset: 0x10

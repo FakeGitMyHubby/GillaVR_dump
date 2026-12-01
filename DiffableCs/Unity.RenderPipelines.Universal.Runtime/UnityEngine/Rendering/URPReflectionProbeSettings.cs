@@ -1,14 +1,8 @@
 namespace UnityEngine.Rendering;
 
-[CategoryInfo(Name = "Lighting", Order = 21)]
-[SupportedOnRenderPipeline(typeof(UniversalRenderPipelineAsset))]
-public class URPReflectionProbeSettings : AlignOfHelper<BatchDrawCommand>
+public class URPReflectionProbeSettings : T
 {
-	[HideInInspector]
-	[SerializeField]
 	private int version; //Field offset: 0x10
-	[SerializeField]
-	[Tooltip("Use ReflectionProbe rotation. Enabling this will improve the appearance of reflections when the ReflectionProbe isn't axis aligned, but may worsen performance on lower end platforms.")]
 	private bool useReflectionProbeRotation; //Field offset: 0x14
 
 	private bool UnityEngine.Rendering.IRenderPipelineGraphicsSettings.isAvailableInPlayerBuild

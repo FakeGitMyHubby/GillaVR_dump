@@ -1,7 +1,5 @@
 namespace Fusion;
 
-[IsReadOnly]
-[Obsolete("Use NetworkObjectAcquireContext instead. INetworkObjectProvider.AcquirePrefabInstance needs to be renamed to AcquireInstance as well. NetworkObjectAcquireContext also contains AttachableInstance, which will be set to an instance passed in NetworkRunner.RegisterSceneObjects.")]
 public struct NetworkPrefabAcquireContext
 {
 	public readonly NetworkPrefabId PrefabId; //Field offset: 0x0

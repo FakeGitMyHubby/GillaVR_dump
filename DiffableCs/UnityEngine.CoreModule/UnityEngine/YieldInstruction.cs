@@ -1,6 +1,5 @@
 namespace UnityEngine;
 
-[UsedByNativeCode]
 public class YieldInstruction
 {
 

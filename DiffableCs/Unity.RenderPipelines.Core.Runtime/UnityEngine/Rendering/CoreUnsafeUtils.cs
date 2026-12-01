@@ -1,12 +1,11 @@
 namespace UnityEngine.Rendering;
 
-[Extension]
 public static class CoreUnsafeUtils
 {
-	internal struct DefaultKeyGetter`1 : T7
+	internal struct DefaultKeyGetter`1 : T
 	{
 
-		public T Get(ref T v) { }
+		public TValue Get(ref TValue v) { }
 
 	}
 
@@ -17,15 +16,11 @@ public static class CoreUnsafeUtils
 		private readonly byte* m_BufferEnd; //Field offset: 0x10
 		private readonly byte* m_BufferStart; //Field offset: 0x18
 		private readonly int m_BufferLength; //Field offset: 0x20
-		[CompilerGenerated]
 		private int <Count>k__BackingField; //Field offset: 0x24
 
 		public int Count
 		{
-			[CompilerGenerated]
-			[IsReadOnly]
 			 get { } //Length: 8
-			[CompilerGenerated]
 			private set { } //Length: 8
 		}
 
@@ -33,11 +28,8 @@ public static class CoreUnsafeUtils
 
 		public void Clear() { }
 
-		[CompilerGenerated]
-		[IsReadOnly]
 		public int get_Count() { }
 
-		[CompilerGenerated]
 		private void set_Count(int value) { }
 
 		public bool TryPop(out string v) { }
@@ -49,7 +41,7 @@ public static class CoreUnsafeUtils
 	public interface IKeyGetter`2
 	{
 
-		public TKey Get(ref TValue v) { }
+		public TGetter Get(ref TKey v) { }
 
 	}
 
@@ -60,7 +52,7 @@ public static class CoreUnsafeUtils
 
 	}
 
-	internal struct UintKeyGetter : T
+	internal struct UintKeyGetter : IEquatable<TKey>
 	{
 
 		public uint Get(ref uint v) { }
@@ -82,15 +74,13 @@ public static class CoreUnsafeUtils
 
 	public static int CompareHashes(int oldHashCount, void* oldHashes, int newHashCount, void* newHashes, int* addIndices, int* removeIndices, out int addCount, out int remCount) { }
 
-	[Extension]
 	public static void CopyTo(List<T> list, void* dest, int count) { }
 
-	[Extension]
 	public static void CopyTo(T[] list, void* dest, int count) { }
 
 	public static bool HaveDuplicates(int[] arr) { }
 
-	public static int IndexOf(void* data, int count, T v) { }
+	public static int IndexOf(void* data, int count, TKey v) { }
 
 	public static void InsertionSort(NativeArray<uint> arr, int sortSize) { }
 

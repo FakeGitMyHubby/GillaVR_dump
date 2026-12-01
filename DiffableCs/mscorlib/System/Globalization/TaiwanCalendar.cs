@@ -1,6 +1,5 @@
 namespace System.Globalization;
 
-[ComVisible(True)]
 public class TaiwanCalendar : Calendar
 {
 	internal static EraInfo[] taiwanEraInfo; //Field offset: 0x0
@@ -18,13 +17,11 @@ public class TaiwanCalendar : Calendar
 		 get { } //Length: 8
 	}
 
-	[ComVisible(False)]
 	public override DateTime MaxSupportedDateTime
 	{
 		 get { } //Length: 88
 	}
 
-	[ComVisible(False)]
 	public override DateTime MinSupportedDateTime
 	{
 		 get { } //Length: 88

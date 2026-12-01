@@ -44,7 +44,6 @@ public static class ShadowUtils
 
 	private static Matrix4x4 GetShadowTransform(Matrix4x4 proj, Matrix4x4 view) { }
 
-	[Obsolete("Use AllocShadowRT or ShadowRTReAllocateIfNeeded. #from(2022.1) #breakingFrom(2023.1)", True)]
 	public static RenderTexture GetTemporaryShadowTexture(int width, int height, int bits) { }
 
 	private static RenderTextureDescriptor GetTemporaryShadowTextureDescriptor(int width, int height, int bits) { }

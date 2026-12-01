@@ -1,8 +1,5 @@
 namespace UnityEngine.Rendering.RenderGraphModule;
 
-[DebuggerDisplay("RayTracingAccelerationStructure ({handle.index})")]
-[IsReadOnly]
-[MovedFrom(True, "UnityEngine.Experimental.Rendering.RenderGraphModule", "UnityEngine.Rendering.RenderGraphModule", null)]
 public struct RayTracingAccelerationStructureHandle
 {
 	private static RayTracingAccelerationStructureHandle s_NullHandle; //Field offset: 0x0

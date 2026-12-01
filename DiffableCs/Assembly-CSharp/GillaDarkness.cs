@@ -2,12 +2,7 @@
 
 public class GillaDarkness : MonoBehaviour
 {
-	[CompilerGenerated]
 	private static float <Amount>k__BackingField; //Field offset: 0x0
-	private const float Dim = null; //Field offset: 0x0
-	private const float BackSeconds = null; //Field offset: 0x0
-	private const float LightComesOnAt = null; //Field offset: 0x0
-	private const float FlickerSeconds = null; //Field offset: 0x0
 	private static readonly int DarkId; //Field offset: 0x4
 	private static readonly int BeamId; //Field offset: 0x8
 	public float Level; //Field offset: 0x20
@@ -26,9 +21,7 @@ public class GillaDarkness : MonoBehaviour
 
 	public static float Amount
 	{
-		[CompilerGenerated]
 		 get { } //Length: 88
-		[CompilerGenerated]
 		private set { } //Length: 100
 	}
 
@@ -38,17 +31,14 @@ public class GillaDarkness : MonoBehaviour
 
 	private bool Build() { }
 
-	[RuntimeInitializeOnLoadMethod(4)]
 	private static void Forget() { }
 
-	[CompilerGenerated]
 	public static float get_Amount() { }
 
 	private void OnDestroy() { }
 
 	private void OnDisable() { }
 
-	[CompilerGenerated]
 	private static void set_Amount(float value) { }
 
 	private void Show() { }

@@ -4,9 +4,7 @@ internal class DTSweepContext : TriangulationContext
 {
 	private readonly float ALPHA; //Field offset: 0x40
 	public AdvancingFront Front; //Field offset: 0x48
-	[CompilerGenerated]
 	private TriangulationPoint <Head>k__BackingField; //Field offset: 0x50
-	[CompilerGenerated]
 	private TriangulationPoint <Tail>k__BackingField; //Field offset: 0x58
 	public DTSweepBasin Basin; //Field offset: 0x60
 	public DTSweepEdgeEvent EdgeEvent; //Field offset: 0x68
@@ -19,9 +17,7 @@ internal class DTSweepContext : TriangulationContext
 
 	public TriangulationPoint Head
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		 set { } //Length: 8
 	}
 
@@ -33,9 +29,7 @@ internal class DTSweepContext : TriangulationContext
 
 	public TriangulationPoint Tail
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		 set { } //Length: 8
 	}
 
@@ -51,12 +45,10 @@ internal class DTSweepContext : TriangulationContext
 
 	public override TriangulationAlgorithm get_Algorithm() { }
 
-	[CompilerGenerated]
 	public TriangulationPoint get_Head() { }
 
 	public override bool get_IsDebugEnabled() { }
 
-	[CompilerGenerated]
 	public TriangulationPoint get_Tail() { }
 
 	public AdvancingFrontNode LocateNode(TriangulationPoint point) { }
@@ -75,12 +67,10 @@ internal class DTSweepContext : TriangulationContext
 
 	public void RemoveNode(AdvancingFrontNode node) { }
 
-	[CompilerGenerated]
 	public void set_Head(TriangulationPoint value) { }
 
 	protected override void set_IsDebugEnabled(bool value) { }
 
-	[CompilerGenerated]
 	public void set_Tail(TriangulationPoint value) { }
 
 }

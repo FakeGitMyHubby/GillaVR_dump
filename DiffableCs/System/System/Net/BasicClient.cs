@@ -1,6 +1,6 @@
 namespace System.Net;
 
-internal class BasicClient : T
+internal class BasicClient : IEquatable<T>
 {
 
 	public string AuthenticationType

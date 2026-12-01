@@ -1,7 +1,5 @@
 namespace UnityEngine.Bindings;
 
-[AttributeUsage(64)]
-[VisibleToOtherModules]
 internal class FreeFunctionAttribute : NativeMethodAttribute
 {
 

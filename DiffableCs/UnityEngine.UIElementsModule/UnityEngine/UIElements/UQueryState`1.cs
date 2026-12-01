@@ -1,21 +1,18 @@
 namespace UnityEngine.UIElements;
 
-public struct UQueryState`1 : ResType, T, TScope
+public struct UQueryState`1 : IEnumerator<TValueEQ>, T, IEnumerator<TValue>
 {
 	private class ActionQueryMatcher : UQueryMatcher
 	{
-		[CompilerGenerated]
 		private Action<T> <callBack>k__BackingField; //Field offset: 0x0
 
 		internal Action<T> callBack
 		{
-			[CompilerGenerated]
 			 get { } //Length: 8
 		}
 
 		public ActionQueryMatcher() { }
 
-		[CompilerGenerated]
 		internal Action<T> get_callBack() { }
 
 		protected override bool OnRuleMatchedElement(RuleMatcher matcher, VisualElement element) { }
@@ -38,28 +35,23 @@ public struct UQueryState`1 : ResType, T, TScope
 
 	private class ListQueryMatcher`1 : UQueryMatcher
 	{
-		[CompilerGenerated]
-		private List<TElement> <matches>k__BackingField; //Field offset: 0x0
+		private List<T> <matches>k__BackingField; //Field offset: 0x0
 
-		public List<TElement> matches
+		public List<T> matches
 		{
-			[CompilerGenerated]
 			 get { } //Length: 8
-			[CompilerGenerated]
 			 set { } //Length: 8
 		}
 
 		public ListQueryMatcher`1() { }
 
-		[CompilerGenerated]
-		public List<TElement> get_matches() { }
+		public List<T> get_matches() { }
 
 		protected override bool OnRuleMatchedElement(RuleMatcher matcher, VisualElement element) { }
 
 		public void Reset() { }
 
-		[CompilerGenerated]
-		public void set_matches(List<TElement> value) { }
+		public void set_matches(List<T> value) { }
 
 	}
 

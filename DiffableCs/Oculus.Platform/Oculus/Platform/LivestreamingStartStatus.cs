@@ -1,6 +1,5 @@
 namespace Oculus.Platform;
 
-[Preserve]
 public enum LivestreamingStartStatus : int
 {
 	Success = null,

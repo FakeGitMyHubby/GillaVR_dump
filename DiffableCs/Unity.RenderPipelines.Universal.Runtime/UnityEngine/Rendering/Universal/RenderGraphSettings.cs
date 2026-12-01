@@ -1,12 +1,7 @@
 namespace UnityEngine.Rendering.Universal;
 
-[CategoryInfo(Name = "Render Graph", Order = 50)]
-[ElementInfo(Order = -10)]
-[Obsolete("These settings are not used. #from(6000.4)", False)]
-[SupportedOnRenderPipeline(typeof(UniversalRenderPipelineAsset))]
-public class RenderGraphSettings : AlignOfHelper<Plane>
+public class RenderGraphSettings : T
 {
-	[Obsolete("This enum is not used. #from(6000.3)", False)]
 	public enum IntermediateTextureUsage : int
 	{
 		Unknown = null,
@@ -14,11 +9,8 @@ public class RenderGraphSettings : AlignOfHelper<Plane>
 		NotRequired = null,
 	}
 
-	[HideInInspector]
-	[SerializeField]
 	private Version m_Version; //Field offset: 0x10
 
-	[Obsolete("This property is not used. #from(6000.4)", False)]
 	public bool enableRenderCompatibilityMode
 	{
 		 get { } //Length: 8

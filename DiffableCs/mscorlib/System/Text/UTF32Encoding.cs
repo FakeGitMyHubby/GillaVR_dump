@@ -40,19 +40,16 @@ public sealed class UTF32Encoding : Encoding
 
 	public override int GetByteCount(string s) { }
 
-	[CLSCompliant(False)]
 	public override int GetByteCount(char* chars, int count) { }
 
 	internal override int GetBytes(char* chars, int charCount, byte* bytes, int byteCount, EncoderNLS encoder) { }
 
 	public override int GetBytes(string s, int charIndex, int charCount, byte[] bytes, int byteIndex) { }
 
-	[CLSCompliant(False)]
 	public override int GetBytes(char* chars, int charCount, byte* bytes, int byteCount) { }
 
 	public override int GetBytes(char[] chars, int charIndex, int charCount, byte[] bytes, int byteIndex) { }
 
-	[CLSCompliant(False)]
 	public override int GetCharCount(byte* bytes, int count) { }
 
 	internal override int GetCharCount(byte* bytes, int count, DecoderNLS baseDecoder) { }
@@ -61,7 +58,6 @@ public sealed class UTF32Encoding : Encoding
 
 	public override int GetChars(byte[] bytes, int byteIndex, int byteCount, char[] chars, int charIndex) { }
 
-	[CLSCompliant(False)]
 	public override int GetChars(byte* bytes, int byteCount, char* chars, int charCount) { }
 
 	internal override int GetChars(byte* bytes, int byteCount, char* chars, int charCount, DecoderNLS baseDecoder) { }

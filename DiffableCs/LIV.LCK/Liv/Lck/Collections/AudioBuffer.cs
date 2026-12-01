@@ -1,6 +1,5 @@
 namespace Liv.Lck.Collections;
 
-[DefaultMember("Item")]
 public class AudioBuffer
 {
 	private float[] _buffer; //Field offset: 0x10

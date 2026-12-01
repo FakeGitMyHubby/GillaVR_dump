@@ -1,6 +1,6 @@
 namespace Liv.Lck;
 
-public class LckHeadsetCamera : MonoBehaviour, IComparable<GPUComponentSet>
+public class LckHeadsetCamera : MonoBehaviour, T
 {
 	private const int Texture2DBlitPassIndex = null; //Field offset: 0x0
 	private const int TextureArrayBlitPassIndex = null; //Field offset: 0x0
@@ -12,19 +12,12 @@ public class LckHeadsetCamera : MonoBehaviour, IComparable<GPUComponentSet>
 	private static readonly int BlitScaleBiasId; //Field offset: 0x14
 	private static readonly int BlitTextureId; //Field offset: 0x18
 	private static readonly int FlipYId; //Field offset: 0x1C
-	[SerializeField]
 	private string _cameraId; //Field offset: 0x20
-	[SerializeField]
 	private Camera _xrCamera; //Field offset: 0x28
-	[SerializeField]
 	private EyeSelection _eye; //Field offset: 0x30
-	[SerializeField]
 	private HeadsetCropMode _cropMode; //Field offset: 0x34
-	[SerializeField]
 	private Material _blitMaterial; //Field offset: 0x38
-	[CompilerGenerated]
 	private bool <IsActive>k__BackingField; //Field offset: 0x40
-	[CompilerGenerated]
 	private RenderTexture <ActiveTargetTexture>k__BackingField; //Field offset: 0x48
 	private RenderTexture _intermediateRT; //Field offset: 0x50
 	private bool _useTextureArray; //Field offset: 0x58
@@ -46,9 +39,7 @@ public class LckHeadsetCamera : MonoBehaviour, IComparable<GPUComponentSet>
 
 	internal RenderTexture ActiveTargetTexture
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		private set { } //Length: 8
 	}
 
@@ -71,9 +62,7 @@ public class LckHeadsetCamera : MonoBehaviour, IComparable<GPUComponentSet>
 
 	internal bool IsActive
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		private set { } //Length: 8
 	}
 
@@ -106,7 +95,6 @@ public class LckHeadsetCamera : MonoBehaviour, IComparable<GPUComponentSet>
 
 	private void DetectStereoModeIfNeeded() { }
 
-	[CompilerGenerated]
 	internal RenderTexture get_ActiveTargetTexture() { }
 
 	public string get_CameraId() { }
@@ -115,7 +103,6 @@ public class LckHeadsetCamera : MonoBehaviour, IComparable<GPUComponentSet>
 
 	public EyeSelection get_Eye() { }
 
-	[CompilerGenerated]
 	internal bool get_IsActive() { }
 
 	internal Material get_MaterialInstance() { }
@@ -148,14 +135,12 @@ public class LckHeadsetCamera : MonoBehaviour, IComparable<GPUComponentSet>
 
 	private void ReleaseIntermediateRT() { }
 
-	[CompilerGenerated]
 	private void set_ActiveTargetTexture(RenderTexture value) { }
 
 	public void set_CropMode(HeadsetCropMode value) { }
 
 	public void set_Eye(EyeSelection value) { }
 
-	[CompilerGenerated]
 	private void set_IsActive(bool value) { }
 
 	internal bool ShouldCaptureEye(Camera cam) { }

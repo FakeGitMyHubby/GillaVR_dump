@@ -1,6 +1,6 @@
 namespace UnityEngine.ProBuilder;
 
-internal sealed class ObjectPool`1 : T
+internal sealed class ObjectPool`1 : List<ScriptableRenderPass>
 {
 	private bool m_IsDisposed; //Field offset: 0x0
 	private Queue<T> m_Pool; //Field offset: 0x0

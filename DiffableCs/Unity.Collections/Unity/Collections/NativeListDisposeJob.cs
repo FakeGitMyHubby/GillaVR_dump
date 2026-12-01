@@ -1,8 +1,6 @@
 namespace Unity.Collections;
 
-[BurstCompile]
-[GenerateTestsForBurstCompatibility]
-internal struct NativeListDisposeJob : Func<T, object>
+internal struct NativeListDisposeJob : T
 {
 	internal NativeListDispose Data; //Field offset: 0x0
 

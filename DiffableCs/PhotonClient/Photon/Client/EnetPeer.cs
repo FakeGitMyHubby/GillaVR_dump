@@ -87,13 +87,10 @@ internal class EnetPeer : PeerBase
 
 	internal EnetPeer() { }
 
-	[CompilerGenerated]
 	private void <ExecuteCommand>b__86_0() { }
 
-	[CompilerGenerated]
 	private void <ExecuteCommand>b__86_1() { }
 
-	[CompilerGenerated]
 	private void <SendOutgoingCommands>b__64_0() { }
 
 	internal void ApplyRandomizedSequenceNumbers() { }

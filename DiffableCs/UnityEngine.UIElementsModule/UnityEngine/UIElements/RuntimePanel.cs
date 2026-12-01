@@ -1,25 +1,19 @@
 namespace UnityEngine.UIElements;
 
-internal class RuntimePanel : BaseRuntimePanel, T, U, T
+internal class RuntimePanel : BaseRuntimePanel, T, IEnumerator<TKey>, T
 {
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass2_0
 	{
-		[Nullable(0)]
 		public Action a; //Field offset: 0x10
 
 		public <>c__DisplayClass2_0() { }
 
-		[NullableContext(0)]
 		internal void <.ctor>b__0(FocusEvent e) { }
 
 	}
 
-	[Nullable(0)]
-	[NullableContext(1)]
-	private class EventCallbackWrapper : T2
+	private class EventCallbackWrapper : IEnumerator<T>
 	{
-		[CompilerGenerated]
 		private sealed class <>c__DisplayClass146_0
 		{
 			public Func<Vector2, Vector2> screenToPanelSpaceFunction; //Field offset: 0x10
@@ -30,37 +24,25 @@ internal class RuntimePanel : BaseRuntimePanel, T, U, T
 
 		}
 
-		[Nullable(0)]
 		public readonly EventCallback<FocusEvent> WrappedCallback; //Field offset: 0x10
 
-		[CompilerGenerated]
 		protected virtual Type EqualityContract
 		{
-			[CompilerGenerated]
 			 get { } //Length: 96
 		}
 
-		[NullableContext(0)]
 		internal EventCallbackWrapper(Action a) { }
 
-		[CompilerGenerated]
-		[NullableContext(2)]
 		public override bool Equals(object obj) { }
 
-		[CompilerGenerated]
-		[NullableContext(2)]
 		public virtual bool Equals(EventCallbackWrapper other) { }
 
-		[CompilerGenerated]
 		protected virtual Type get_EqualityContract() { }
 
-		[CompilerGenerated]
 		public override int GetHashCode() { }
 
-		[CompilerGenerated]
 		protected virtual bool PrintMembers(StringBuilder builder) { }
 
-		[CompilerGenerated]
 		public override string ToString() { }
 
 	}
@@ -172,7 +154,7 @@ internal class RuntimePanel : BaseRuntimePanel, T, U, T
 
 	internal override void Update() { }
 
-	private void UpdatePointerEventTarget(TPointerEvent e, IPointerEvent eventData, IEventHandler target, IEventHandler underPointer) { }
+	private void UpdatePointerEventTarget(TArg e, IPointerEvent eventData, IEventHandler target, IEventHandler underPointer) { }
 
 }
 

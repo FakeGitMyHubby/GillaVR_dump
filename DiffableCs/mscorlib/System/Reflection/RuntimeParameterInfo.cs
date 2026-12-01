@@ -1,8 +1,5 @@
 namespace System.Reflection;
 
-[ClassInterface(0)]
-[ComDefaultInterface(typeof(_ParameterInfo))]
-[ComVisible(True)]
 internal class RuntimeParameterInfo : ParameterInfo
 {
 	internal MarshalAsAttribute marshalAs; //Field offset: 0x40

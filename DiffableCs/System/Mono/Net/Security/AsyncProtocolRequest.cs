@@ -2,7 +2,6 @@ namespace Mono.Net.Security;
 
 internal abstract class AsyncProtocolRequest
 {
-	[CompilerGenerated]
 	private struct <ProcessOperation>d__24 : T
 	{
 		public int <>1__state; //Field offset: 0x0
@@ -16,13 +15,11 @@ internal abstract class AsyncProtocolRequest
 
 		private void MoveNext() { }
 
-		[DebuggerHidden]
 		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
-	[CompilerGenerated]
-	private struct <StartOperation>d__23 : TValue
+	private struct <StartOperation>d__23 : IEnumerator<Touch>
 	{
 		public int <>1__state; //Field offset: 0x0
 		public AsyncTaskMethodBuilder<AsyncProtocolResult> <>t__builder; //Field offset: 0x8
@@ -32,7 +29,6 @@ internal abstract class AsyncProtocolRequest
 
 		private void MoveNext() { }
 
-		[DebuggerHidden]
 		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
@@ -125,7 +121,6 @@ internal abstract class AsyncProtocolRequest
 
 		}
 
-		[UnmanagedFunctionPointer(2)]
 		public delegate unitytls_errorstate_create_t
 		{
 
@@ -135,7 +130,6 @@ internal abstract class AsyncProtocolRequest
 
 		}
 
-		[UnmanagedFunctionPointer(2)]
 		public delegate unitytls_errorstate_raise_error_t
 		{
 
@@ -145,7 +139,6 @@ internal abstract class AsyncProtocolRequest
 
 		}
 
-		[UnmanagedFunctionPointer(2)]
 		public delegate unitytls_key_free_t
 		{
 
@@ -155,7 +148,6 @@ internal abstract class AsyncProtocolRequest
 
 		}
 
-		[UnmanagedFunctionPointer(2)]
 		public delegate unitytls_key_get_ref_t
 		{
 
@@ -165,7 +157,6 @@ internal abstract class AsyncProtocolRequest
 
 		}
 
-		[UnmanagedFunctionPointer(2)]
 		public delegate unitytls_key_parse_der_t
 		{
 
@@ -175,7 +166,6 @@ internal abstract class AsyncProtocolRequest
 
 		}
 
-		[UnmanagedFunctionPointer(2)]
 		public delegate unitytls_key_parse_pem_t
 		{
 
@@ -185,7 +175,6 @@ internal abstract class AsyncProtocolRequest
 
 		}
 
-		[UnmanagedFunctionPointer(2)]
 		public delegate unitytls_random_generate_bytes_t
 		{
 
@@ -195,7 +184,6 @@ internal abstract class AsyncProtocolRequest
 
 		}
 
-		[UnmanagedFunctionPointer(2)]
 		public delegate unitytls_tlsctx_create_client_t
 		{
 
@@ -205,7 +193,6 @@ internal abstract class AsyncProtocolRequest
 
 		}
 
-		[UnmanagedFunctionPointer(2)]
 		public delegate unitytls_tlsctx_create_server_t
 		{
 
@@ -215,7 +202,6 @@ internal abstract class AsyncProtocolRequest
 
 		}
 
-		[UnmanagedFunctionPointer(2)]
 		public delegate unitytls_tlsctx_free_t
 		{
 
@@ -225,7 +211,6 @@ internal abstract class AsyncProtocolRequest
 
 		}
 
-		[UnmanagedFunctionPointer(2)]
 		public delegate unitytls_tlsctx_get_ciphersuite_t
 		{
 
@@ -235,7 +220,6 @@ internal abstract class AsyncProtocolRequest
 
 		}
 
-		[UnmanagedFunctionPointer(2)]
 		public delegate unitytls_tlsctx_get_protocol_t
 		{
 
@@ -245,7 +229,6 @@ internal abstract class AsyncProtocolRequest
 
 		}
 
-		[UnmanagedFunctionPointer(2)]
 		public delegate unitytls_tlsctx_notify_close_t
 		{
 
@@ -255,7 +238,6 @@ internal abstract class AsyncProtocolRequest
 
 		}
 
-		[UnmanagedFunctionPointer(2)]
 		public delegate unitytls_tlsctx_process_handshake_t
 		{
 
@@ -265,7 +247,6 @@ internal abstract class AsyncProtocolRequest
 
 		}
 
-		[UnmanagedFunctionPointer(2)]
 		public delegate unitytls_tlsctx_read_t
 		{
 
@@ -275,7 +256,6 @@ internal abstract class AsyncProtocolRequest
 
 		}
 
-		[UnmanagedFunctionPointer(2)]
 		public delegate unitytls_tlsctx_server_require_client_authentication_t
 		{
 
@@ -285,7 +265,6 @@ internal abstract class AsyncProtocolRequest
 
 		}
 
-		[UnmanagedFunctionPointer(2)]
 		public delegate unitytls_tlsctx_set_certificate_callback_t
 		{
 
@@ -295,7 +274,6 @@ internal abstract class AsyncProtocolRequest
 
 		}
 
-		[UnmanagedFunctionPointer(2)]
 		public delegate unitytls_tlsctx_set_supported_ciphersuites_t
 		{
 
@@ -305,7 +283,6 @@ internal abstract class AsyncProtocolRequest
 
 		}
 
-		[UnmanagedFunctionPointer(2)]
 		public delegate unitytls_tlsctx_set_trace_callback_t
 		{
 
@@ -315,7 +292,6 @@ internal abstract class AsyncProtocolRequest
 
 		}
 
-		[UnmanagedFunctionPointer(2)]
 		public delegate unitytls_tlsctx_set_x509verify_callback_t
 		{
 
@@ -325,7 +301,6 @@ internal abstract class AsyncProtocolRequest
 
 		}
 
-		[UnmanagedFunctionPointer(2)]
 		public delegate unitytls_tlsctx_write_t
 		{
 
@@ -335,7 +310,6 @@ internal abstract class AsyncProtocolRequest
 
 		}
 
-		[UnmanagedFunctionPointer(2)]
 		public delegate unitytls_x509_export_der_t
 		{
 
@@ -345,7 +319,6 @@ internal abstract class AsyncProtocolRequest
 
 		}
 
-		[UnmanagedFunctionPointer(2)]
 		public delegate unitytls_x509list_append_der_t
 		{
 
@@ -355,7 +328,6 @@ internal abstract class AsyncProtocolRequest
 
 		}
 
-		[UnmanagedFunctionPointer(2)]
 		public delegate unitytls_x509list_append_t
 		{
 
@@ -365,7 +337,6 @@ internal abstract class AsyncProtocolRequest
 
 		}
 
-		[UnmanagedFunctionPointer(2)]
 		public delegate unitytls_x509list_create_t
 		{
 
@@ -375,7 +346,6 @@ internal abstract class AsyncProtocolRequest
 
 		}
 
-		[UnmanagedFunctionPointer(2)]
 		public delegate unitytls_x509list_free_t
 		{
 
@@ -385,7 +355,6 @@ internal abstract class AsyncProtocolRequest
 
 		}
 
-		[UnmanagedFunctionPointer(2)]
 		public delegate unitytls_x509list_get_ref_t
 		{
 
@@ -395,7 +364,6 @@ internal abstract class AsyncProtocolRequest
 
 		}
 
-		[UnmanagedFunctionPointer(2)]
 		public delegate unitytls_x509list_get_x509_t
 		{
 
@@ -405,7 +373,6 @@ internal abstract class AsyncProtocolRequest
 
 		}
 
-		[UnmanagedFunctionPointer(2)]
 		public delegate unitytls_x509verify_default_ca_t
 		{
 
@@ -415,7 +382,6 @@ internal abstract class AsyncProtocolRequest
 
 		}
 
-		[UnmanagedFunctionPointer(2)]
 		public delegate unitytls_x509verify_explicit_ca_t
 		{
 
@@ -425,7 +391,6 @@ internal abstract class AsyncProtocolRequest
 
 		}
 
-		[UnmanagedFunctionPointer(2)]
 		public delegate unitytls_x509verify_result_to_string_t
 		{
 
@@ -475,11 +440,8 @@ internal abstract class AsyncProtocolRequest
 
 	}
 
-	[CompilerGenerated]
 	private readonly MobileAuthenticatedStream <Parent>k__BackingField; //Field offset: 0x10
-	[CompilerGenerated]
 	private readonly bool <RunSynchronously>k__BackingField; //Field offset: 0x18
-	[CompilerGenerated]
 	private int <UserResult>k__BackingField; //Field offset: 0x1C
 	private int Started; //Field offset: 0x20
 	private int RequestedSize; //Field offset: 0x24
@@ -493,21 +455,17 @@ internal abstract class AsyncProtocolRequest
 
 	public MobileAuthenticatedStream Parent
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
 	}
 
 	public bool RunSynchronously
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
 	}
 
 	public int UserResult
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		protected set { } //Length: 8
 	}
 
@@ -515,19 +473,14 @@ internal abstract class AsyncProtocolRequest
 
 	public string get_Name() { }
 
-	[CompilerGenerated]
 	public MobileAuthenticatedStream get_Parent() { }
 
-	[CompilerGenerated]
 	public bool get_RunSynchronously() { }
 
-	[CompilerGenerated]
 	public int get_UserResult() { }
 
-	[AsyncStateMachine(typeof(<InnerRead>d__25))]
 	private Task<Nullable<int>> InnerRead(CancellationToken cancellationToken) { }
 
-	[AsyncStateMachine(typeof(<ProcessOperation>d__24))]
 	private Task ProcessOperation(CancellationToken cancellationToken) { }
 
 	internal void RequestRead(int size) { }
@@ -536,10 +489,8 @@ internal abstract class AsyncProtocolRequest
 
 	protected abstract AsyncOperationStatus Run(AsyncOperationStatus status) { }
 
-	[CompilerGenerated]
 	protected void set_UserResult(int value) { }
 
-	[AsyncStateMachine(typeof(<StartOperation>d__23))]
 	internal Task<AsyncProtocolResult> StartOperation(CancellationToken cancellationToken) { }
 
 	public override string ToString() { }

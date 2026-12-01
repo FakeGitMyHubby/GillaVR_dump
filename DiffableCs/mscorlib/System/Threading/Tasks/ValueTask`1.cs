@@ -1,10 +1,7 @@
 namespace System.Threading.Tasks;
 
-[AsyncMethodBuilder(typeof(AsyncValueTaskMethodBuilder`1))]
-[IsReadOnly]
 public struct ValueTask`1 : T
 {
-	[CompilerGenerated]
 	private sealed class <>c
 	{
 		public static readonly <>c<TResult> <>9; //Field offset: 0x0

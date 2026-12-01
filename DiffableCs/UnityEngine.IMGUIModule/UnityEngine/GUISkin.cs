@@ -1,15 +1,9 @@
 namespace UnityEngine;
 
-[AssetFileNameExtension("guiskin", new IL2CPP_TYPE_STRING[] {})]
-[ExecuteInEditMode]
-[RequiredByNativeCode]
 public sealed class GUISkin : ScriptableObject
 {
-	[DebuggerDisplay("id={id}, groups={layoutGroups.Count}")]
-	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEngine.UIElementsModule"})]
 	internal sealed class LayoutCache
 	{
-		[CompilerGenerated]
 		private long <id>k__BackingField; //Field offset: 0x10
 		public GUILayoutGroup topLevel; //Field offset: 0x18
 		internal GenericStack layoutGroups; //Field offset: 0x20
@@ -17,7 +11,6 @@ public sealed class GUISkin : ScriptableObject
 
 		private long id
 		{
-			[CompilerGenerated]
 			 set { } //Length: 8
 		}
 
@@ -27,7 +20,6 @@ public sealed class GUISkin : ScriptableObject
 
 		public void ResetCursor() { }
 
-		[CompilerGenerated]
 		private void set_id(long value) { }
 
 	}
@@ -35,54 +27,31 @@ public sealed class GUISkin : ScriptableObject
 	internal static GUIStyle ms_Error; //Field offset: 0x0
 	internal static SkinChangedDelegate m_SkinChanged; //Field offset: 0x8
 	internal static GUISkin current; //Field offset: 0x10
-	[SerializeField]
 	private Font m_Font; //Field offset: 0x18
-	[SerializeField]
 	private GUIStyle m_box; //Field offset: 0x20
-	[SerializeField]
 	private GUIStyle m_button; //Field offset: 0x28
-	[SerializeField]
 	private GUIStyle m_toggle; //Field offset: 0x30
-	[SerializeField]
 	private GUIStyle m_label; //Field offset: 0x38
-	[SerializeField]
 	private GUIStyle m_textField; //Field offset: 0x40
-	[SerializeField]
 	private GUIStyle m_textArea; //Field offset: 0x48
-	[SerializeField]
 	private GUIStyle m_window; //Field offset: 0x50
-	[SerializeField]
 	private GUIStyle m_horizontalSlider; //Field offset: 0x58
-	[SerializeField]
 	private GUIStyle m_horizontalSliderThumb; //Field offset: 0x60
 	private GUIStyle m_horizontalSliderThumbExtent; //Field offset: 0x68
-	[SerializeField]
 	private GUIStyle m_verticalSlider; //Field offset: 0x70
-	[SerializeField]
 	private GUIStyle m_verticalSliderThumb; //Field offset: 0x78
 	private GUIStyle m_verticalSliderThumbExtent; //Field offset: 0x80
 	private GUIStyle m_SliderMixed; //Field offset: 0x88
-	[SerializeField]
 	private GUIStyle m_horizontalScrollbar; //Field offset: 0x90
-	[SerializeField]
 	private GUIStyle m_horizontalScrollbarThumb; //Field offset: 0x98
-	[SerializeField]
 	private GUIStyle m_horizontalScrollbarLeftButton; //Field offset: 0xA0
-	[SerializeField]
 	private GUIStyle m_horizontalScrollbarRightButton; //Field offset: 0xA8
-	[SerializeField]
 	private GUIStyle m_verticalScrollbar; //Field offset: 0xB0
-	[SerializeField]
 	private GUIStyle m_verticalScrollbarThumb; //Field offset: 0xB8
-	[SerializeField]
 	private GUIStyle m_verticalScrollbarUpButton; //Field offset: 0xC0
-	[SerializeField]
 	private GUIStyle m_verticalScrollbarDownButton; //Field offset: 0xC8
-	[SerializeField]
 	private GUIStyle m_ScrollView; //Field offset: 0xD0
-	[SerializeField]
 	internal GUIStyle[] m_CustomStyles; //Field offset: 0xD8
-	[SerializeField]
 	private GUISettings m_Settings; //Field offset: 0xE0
 	private Dictionary<string, GUIStyle> m_Styles; //Field offset: 0xE8
 

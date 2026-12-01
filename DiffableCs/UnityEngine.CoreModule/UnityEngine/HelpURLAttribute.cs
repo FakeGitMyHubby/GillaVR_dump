@@ -1,7 +1,5 @@
 namespace UnityEngine;
 
-[AttributeUsage(4, AllowMultiple = False)]
-[UsedByNativeCode]
 public class HelpURLAttribute : Attribute
 {
 	internal readonly string m_Url; //Field offset: 0x10

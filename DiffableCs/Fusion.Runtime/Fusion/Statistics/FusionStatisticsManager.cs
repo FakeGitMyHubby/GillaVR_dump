@@ -32,13 +32,10 @@ public class FusionStatisticsManager
 
 	internal FusionStatisticsManager(Simulation simulation) { }
 
-	[Conditional("DEBUG")]
 	internal void AddObjectStat(NetworkId id, FusionObjectStatType statType, float value) { }
 
-	[Conditional("DEBUG")]
 	internal void AddStat(FusionStatType statType, float value) { }
 
-	[Conditional("DEBUG")]
 	private void CollectAllocatorBucketsMemorySnapshot() { }
 
 	public LagCompensationStatisticsSnapshot get_LagCompensationSnapshot() { }
@@ -51,19 +48,14 @@ public class FusionStatisticsManager
 
 	public bool IsObjectMonitored(NetworkId id) { }
 
-	[Conditional("DEBUG")]
 	public void MonitorNetworkObject(NetworkId id) { }
 
-	[Conditional("DEBUG")]
 	internal void SetObjectStat(NetworkId id, FusionObjectStatType statType, float value) { }
 
-	[Conditional("DEBUG")]
 	internal void SetStat(FusionStatType statType, float value) { }
 
-	[Conditional("DEBUG")]
 	public void StopMonitorNetworkObject(NetworkId id) { }
 
-	[Conditional("DEBUG")]
 	internal void SwapSnapshots() { }
 
 }

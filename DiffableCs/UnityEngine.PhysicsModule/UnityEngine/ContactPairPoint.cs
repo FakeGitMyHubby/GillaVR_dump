@@ -1,7 +1,5 @@
 namespace UnityEngine;
 
-[IsReadOnly]
-[UsedByNativeCode]
 public struct ContactPairPoint
 {
 	internal readonly Vector3 m_Position; //Field offset: 0x0

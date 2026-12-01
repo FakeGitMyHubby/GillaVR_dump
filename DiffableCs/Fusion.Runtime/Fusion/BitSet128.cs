@@ -1,25 +1,20 @@
 namespace Fusion;
 
-[DefaultMember("Item")]
-[NetworkStructWeaved(4)]
-public struct BitSet128 : Action<LckResult>, T, Action<LckResult>, T
+public struct BitSet128 : T, IProperty<TAttribute>, T, IProperty<TSet>
 {
-	[CompilerGenerated]
-	[UnsafeValueType]
 	public struct <Bits>e__FixedBuffer
 	{
 		public ulong FixedElementField; //Field offset: 0x0
 
 	}
 
-	public struct Enumerator : T, Action<LckResult>, T
+	public struct Enumerator : IProperty<TValue>, T, IProperty<TContainer>
 	{
 		private ulong* _bits; //Field offset: 0x0
 		private int _bit; //Field offset: 0x8
 
 		public int Current
 		{
-			[IsReadOnly]
 			 get { } //Length: 8
 		}
 
@@ -32,7 +27,6 @@ public struct BitSet128 : Action<LckResult>, T, Action<LckResult>, T
 
 		public void Dispose() { }
 
-		[IsReadOnly]
 		public int get_Current() { }
 
 		public bool MoveNext() { }
@@ -56,19 +50,16 @@ public struct BitSet128 : Action<LckResult>, T, Action<LckResult>, T
 
 	public const int SIZE = null; //Field offset: 0x0
 	public const int CAPACITY = null; //Field offset: 0x0
-	[FixedBuffer(typeof(ulong), 2)]
 	public <Bits>e__FixedBuffer Bits; //Field offset: 0x0
 
 	public bool Item
 	{
-		[IsReadOnly]
 		 get { } //Length: 32
 		 set { } //Length: 224
 	}
 
 	public int Length
 	{
-		[IsReadOnly]
 		 get { } //Length: 8
 	}
 
@@ -76,42 +67,32 @@ public struct BitSet128 : Action<LckResult>, T, Action<LckResult>, T
 
 	public void AndNot(BitSet128 other) { }
 
-	[IsReadOnly]
 	public bool Any() { }
 
 	public void Clear(int bit) { }
 
 	public void ClearAll() { }
 
-	[IsReadOnly]
 	public bool Empty() { }
 
-	[IsReadOnly]
 	public bool Equals(BitSet128 other) { }
 
-	[IsReadOnly]
 	public override bool Equals(object obj) { }
 
 	public static BitSet128 FromArray(ulong[] values) { }
 
-	[IsReadOnly]
 	public bool get_Item(int index) { }
 
-	[IsReadOnly]
 	public int get_Length() { }
 
-	[IsReadOnly]
 	public Enumerator GetEnumerator() { }
 
-	[IsReadOnly]
 	public override int GetHashCode() { }
 
 	public Iterator GetIterator() { }
 
-	[IsReadOnly]
 	public int GetSetCount() { }
 
-	[IsReadOnly]
 	public bool IsSet(int bit) { }
 
 	public void Not() { }

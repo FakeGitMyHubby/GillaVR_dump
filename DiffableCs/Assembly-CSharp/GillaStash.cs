@@ -1,62 +1,90 @@
 //Type is in global namespace
 
-[ExecuteAlways]
 public class GillaStash : MonoBehaviour
 {
-	[CompilerGenerated]
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		[TupleElementNames(new IL2CPP_TYPE_STRING[] {"label", "count"})]
-		public static Func<ValueTuple<string, int>, string> <>9__138_0; //Field offset: 0x8
-		public static Func<Tile, string> <>9__142_0; //Field offset: 0x10
+		public static Func<ValueTuple<string, int>, string> <>9__156_0; //Field offset: 0x8
+		public static Func<Tile, string> <>9__160_0; //Field offset: 0x10
 
 		private static <>c() { }
 
 		public <>c() { }
 
-		internal string <Kinds>b__138_0(ValueTuple<string, int> i) { }
+		internal string <Kinds>b__156_0(ValueTuple<string, int> i) { }
 
-		internal string <MakeTiles>b__142_0(Tile t) { }
+		internal string <MakeTiles>b__160_0(Tile t) { }
 
 	}
 
-	[CompilerGenerated]
-	private sealed class <>c__DisplayClass129_0
+	private sealed class <>c__DisplayClass142_0
+	{
+		public GillaStash <>4__this; //Field offset: 0x10
+		public string label; //Field offset: 0x18
+
+		public <>c__DisplayClass142_0() { }
+
+		internal void <Eject>b__0(string refused, int number) { }
+
+		internal void <Eject>b__1(bool ok) { }
+
+	}
+
+	private sealed class <>c__DisplayClass144_0
+	{
+		public GillaStash <>4__this; //Field offset: 0x10
+		public string label; //Field offset: 0x18
+		public int number; //Field offset: 0x20
+
+		public <>c__DisplayClass144_0() { }
+
+		internal void <Numbered>b__0(bool ok) { }
+
+	}
+
+	private sealed class <>c__DisplayClass146_0
 	{
 		public string label; //Field offset: 0x10
 
-		public <>c__DisplayClass129_0() { }
+		public <>c__DisplayClass146_0() { }
 
-		internal bool <Eject>b__0(Tile x) { }
+		internal bool <Ejected>b__0(Tile x) { }
 
 	}
 
-	[CompilerGenerated]
-	private sealed class <>c__DisplayClass130_0
+	private sealed class <>c__DisplayClass148_0
 	{
 		public GillaItem item; //Field offset: 0x10
 
-		public <>c__DisplayClass130_0() { }
+		public <>c__DisplayClass148_0() { }
 
 		internal bool <TrayFull>b__0(Coming c) { }
 
 	}
 
-	[CompilerGenerated]
-	private struct <>c__DisplayClass134_0
+	private sealed class <>c__DisplayClass150_0
+	{
+		public int number; //Field offset: 0x10
+
+		public <>c__DisplayClass150_0() { }
+
+		internal void <Spawn>b__0(NetworkRunner r, NetworkObject o) { }
+
+	}
+
+	private struct <>c__DisplayClass152_0
 	{
 		public bool any; //Field offset: 0x0
 		public Bounds b; //Field offset: 0x4
 
 	}
 
-	[CompilerGenerated]
-	private sealed class <>c__DisplayClass33_0
+	private sealed class <>c__DisplayClass35_0
 	{
 		public string key; //Field offset: 0x10
 
-		public <>c__DisplayClass33_0() { }
+		public <>c__DisplayClass35_0() { }
 
 		internal bool <ShowWorn>b__0(ValueTuple<string, Renderer, Mesh> w) { }
 
@@ -82,8 +110,37 @@ public class GillaStash : MonoBehaviour
 		public Vector3 size; //Field offset: 0x28
 		public Vector3 spin; //Field offset: 0x34
 		public Quaternion turn; //Field offset: 0x40
+		public List<string> labels; //Field offset: 0x50
+		public PlayerRef me; //Field offset: 0x58
+		public int eats; //Field offset: 0x5C
+		public int proof; //Field offset: 0x60
 
 		public Going() { }
+
+	}
+
+	private class Owed
+	{
+		public List<string> labels; //Field offset: 0x10
+		public NetworkRunner runner; //Field offset: 0x18
+		public GillaItem item; //Field offset: 0x20
+		public GillaItemNet net; //Field offset: 0x28
+		public NetworkId id; //Field offset: 0x30
+		public PlayerRef me; //Field offset: 0x34
+		public int eats; //Field offset: 0x38
+		public int proof; //Field offset: 0x3C
+		public int goneTick; //Field offset: 0x40
+
+		public Owed() { }
+
+	}
+
+	private class OwedWatcher : MonoBehaviour
+	{
+
+		public OwedWatcher() { }
+
+		private void Update() { }
 
 	}
 
@@ -102,38 +159,7 @@ public class GillaStash : MonoBehaviour
 
 	}
 
-	private const float ModelSize = null; //Field offset: 0x0
-	private const float ModelOut = null; //Field offset: 0x0
-	private const int W = null; //Field offset: 0x0
-	private const int H = null; //Field offset: 0x0
-	private const int GridX = null; //Field offset: 0x0
-	private const int GridY = null; //Field offset: 0x0
-	private const int TileW = null; //Field offset: 0x0
-	private const float ModelDown = null; //Field offset: 0x0
-	private const int TileH = null; //Field offset: 0x0
-	private const float PopStagger = null; //Field offset: 0x0
-	private const int Rows = null; //Field offset: 0x0
-	private const int PerPage = null; //Field offset: 0x0
 	private static readonly RectInt InfoRect; //Field offset: 0x0
-	private const float GoingDown = null; //Field offset: 0x0
-	private const float PopSeconds = null; //Field offset: 0x0
-	private const int TileGap = null; //Field offset: 0x0
-	private const float ModelTilt = null; //Field offset: 0x0
-	private const int Cols = null; //Field offset: 0x0
-	private const float BayAbove = null; //Field offset: 0x0
-	private const float ShaftFloor = null; //Field offset: 0x0
-	private const float BayBelow = null; //Field offset: 0x0
-	private const float DenyEvery = null; //Field offset: 0x0
-	private const float ClunkEvery = null; //Field offset: 0x0
-	private const int TrayMost = null; //Field offset: 0x0
-	private const float CrowdAcross = null; //Field offset: 0x0
-	private const float OverOpening = null; //Field offset: 0x0
-	private const float PopUp = null; //Field offset: 0x0
-	private const float BayWide = null; //Field offset: 0x0
-	private const float PopOut = null; //Field offset: 0x0
-	private const float PushSpeed = null; //Field offset: 0x0
-	private const float CrowdOut = null; //Field offset: 0x0
-	private const float ClearAhead = null; //Field offset: 0x0
 	private static readonly RectInt PageRect; //Field offset: 0x10
 	private static readonly RectInt ButtonRect; //Field offset: 0x20
 	private static readonly RectInt PrevRect; //Field offset: 0x30
@@ -155,33 +181,23 @@ public class GillaStash : MonoBehaviour
 	private static readonly Color32[] BoltText; //Field offset: 0xA0
 	private static readonly Color32 CountTag; //Field offset: 0xA8
 	private static readonly Color32 CountTagPicked; //Field offset: 0xAC
-	public static readonly List<GillaStash> All; //Field offset: 0xB0
-	private static readonly Dictionary<string, GameObject> prefabs; //Field offset: 0xB8
-	private static float prefabsAt; //Field offset: 0xC0
-	public static bool OfflineForTest; //Field offset: 0xC4
-	[Header("Parts (GillaSetup.Stash builds them)")]
-	[Tooltip("The screen: a quad, its front -Z, scaled to the screen's size.")]
+	private static readonly List<Owed> owed; //Field offset: 0xB0
+	private static OwedWatcher watcher; //Field offset: 0xB8
+	public static readonly List<GillaStash> All; //Field offset: 0xC0
+	private static readonly Dictionary<string, GameObject> prefabs; //Field offset: 0xC8
+	private static float prefabsAt; //Field offset: 0xD0
+	public static bool OfflineForTest; //Field offset: 0xD4
 	public Renderer screen; //Field offset: 0x20
-	[Tooltip("The space in its hopper that takes what's dropped in: a box, this transform's scale its size.")]
 	public Transform hopper; //Field offset: 0x28
-	[Tooltip("Where what goes in is drawn down to.")]
 	public Transform chute; //Field offset: 0x30
-	[Tooltip("Where what's ejected comes from: the bay low on its front (it's pushed out of it, onto the floor in front).")]
 	public Transform tray; //Field offset: 0x38
-	[Tooltip("Its body, and which of its materials is its lamp's.")]
 	public Renderer body; //Field offset: 0x40
 	public int lampSlot; //Field offset: 0x48
-	[Tooltip("The points that poke its screen (the first-person ape's index fingertips).")]
 	public Transform[] fingertips; //Field offset: 0x50
-	[Tooltip("Assets/Gilla/Fonts: the title's (PixelOperatorHB8), everything else's (GillaLCD).")]
 	public TextAsset titleFont; //Field offset: 0x58
-	[Tooltip("Assets/Gilla/Fonts: the title's (PixelOperatorHB8), everything else's (GillaLCD).")]
 	public TextAsset textFont; //Field offset: 0x60
-	[Tooltip("It boots when your head comes this close (m) in front of it, and goes dark past WakeRange + 1.")]
 	public float wakeRange; //Field offset: 0x68
-	[Tooltip("Between one eject and the next (s).")]
 	public float ejectEvery; //Field offset: 0x6C
-	[Header("Sounds")]
 	public AudioClip[] putInSounds; //Field offset: 0x70
 	public AudioClip storedSound; //Field offset: 0x78
 	public AudioClip ejectSound; //Field offset: 0x80
@@ -191,41 +207,43 @@ public class GillaStash : MonoBehaviour
 	public AudioClip fillSound; //Field offset: 0xA0
 	public AudioClip bootSound; //Field offset: 0xA8
 	public AudioClip offSound; //Field offset: 0xB0
-	private readonly List<Going> going; //Field offset: 0xB8
-	private readonly List<Coming> coming; //Field offset: 0xC0
-	private readonly HashSet<GillaItem> refused; //Field offset: 0xC8
-	private readonly List<Tile> tiles; //Field offset: 0xD0
-	private Texture2D tex; //Field offset: 0xD8
-	private Color32[] px; //Field offset: 0xE0
-	private MaterialPropertyBlock block; //Field offset: 0xE8
-	private MaterialPropertyBlock lampBlock; //Field offset: 0xF0
-	private ScreenFont title; //Field offset: 0xF8
-	private ScreenFont text; //Field offset: 0x100
-	private Transform tileRoot; //Field offset: 0x108
-	private string selected; //Field offset: 0x110
-	private int page; //Field offset: 0x118
-	private int shownPage; //Field offset: 0x11C
-	private int shownCount; //Field offset: 0x120
-	private float awake; //Field offset: 0x124
-	private float holdFill; //Field offset: 0x128
-	private float nextEject; //Field offset: 0x12C
-	private float pressFlash; //Field offset: 0x130
-	private float bannerUntil; //Field offset: 0x134
-	private float work; //Field offset: 0x138
-	private float flash; //Field offset: 0x13C
-	private float clunkedAt; //Field offset: 0x140
-	private float deniedAt; //Field offset: 0x144
-	private bool wanted; //Field offset: 0x148
-	private bool mouseDown; //Field offset: 0x149
-	private bool dirty; //Field offset: 0x14A
-	private string banner; //Field offset: 0x150
-	private string hovered; //Field offset: 0x158
-	private string pressedThing; //Field offset: 0x160
-	private bool bannerBad; //Field offset: 0x168
-	private Vector3 overAt; //Field offset: 0x16C
-	private readonly bool[] down; //Field offset: 0x178
-	private readonly string[] downOn; //Field offset: 0x180
-	private Color lampColour; //Field offset: 0x188
+	private int shownOwed; //Field offset: 0xB8
+	private readonly List<Going> going; //Field offset: 0xC0
+	private readonly List<Coming> coming; //Field offset: 0xC8
+	private readonly HashSet<GillaItem> refused; //Field offset: 0xD0
+	private readonly List<Tile> tiles; //Field offset: 0xD8
+	private Texture2D tex; //Field offset: 0xE0
+	private Color32[] px; //Field offset: 0xE8
+	private MaterialPropertyBlock block; //Field offset: 0xF0
+	private MaterialPropertyBlock lampBlock; //Field offset: 0xF8
+	private ScreenFont title; //Field offset: 0x100
+	private ScreenFont text; //Field offset: 0x108
+	private Transform tileRoot; //Field offset: 0x110
+	private string selected; //Field offset: 0x118
+	private int page; //Field offset: 0x120
+	private int shownPage; //Field offset: 0x124
+	private int shownCount; //Field offset: 0x128
+	private float awake; //Field offset: 0x12C
+	private float holdFill; //Field offset: 0x130
+	private float nextEject; //Field offset: 0x134
+	private float pressFlash; //Field offset: 0x138
+	private float bannerUntil; //Field offset: 0x13C
+	private float work; //Field offset: 0x140
+	private float flash; //Field offset: 0x144
+	private float clunkedAt; //Field offset: 0x148
+	private float deniedAt; //Field offset: 0x14C
+	private bool wanted; //Field offset: 0x150
+	private bool mouseDown; //Field offset: 0x151
+	private bool dirty; //Field offset: 0x152
+	private string banner; //Field offset: 0x158
+	private string hovered; //Field offset: 0x160
+	private string pressedThing; //Field offset: 0x168
+	private bool bannerBad; //Field offset: 0x170
+	private Vector3 overAt; //Field offset: 0x174
+	private readonly bool[] down; //Field offset: 0x180
+	private readonly string[] downOn; //Field offset: 0x188
+	private Color lampColour; //Field offset: 0x190
+	private string ejecting; //Field offset: 0x1A0
 
 	public string Banner
 	{
@@ -257,6 +275,11 @@ public class GillaStash : MonoBehaviour
 		 get { } //Length: 4
 	}
 
+	private static int OwedCount
+	{
+		 get { } //Length: 436
+	}
+
 	public int Page
 	{
 		 get { } //Length: 8
@@ -265,6 +288,11 @@ public class GillaStash : MonoBehaviour
 	private int Pages
 	{
 		 get { } //Length: 140
+	}
+
+	public static int Saving
+	{
+		 get { } //Length: 76
 	}
 
 	public string Selected
@@ -286,17 +314,13 @@ public class GillaStash : MonoBehaviour
 
 	public GillaStash() { }
 
-	[CompilerGenerated]
-	internal static void <Learn>g__Add|114_0(GameObject p) { }
+	internal static void <Learn>g__Add|126_0(GameObject p) { }
 
-	[CompilerGenerated]
-	internal static void <Looks>g__Copy|144_0(Transform from, Mesh mesh, Material[] mats, ref <>c__DisplayClass144_0 unnamed_param_3) { }
+	internal static void <Looks>g__Copy|162_0(Transform from, Mesh mesh, Material[] mats, ref <>c__DisplayClass162_0 unnamed_param_3) { }
 
-	[CompilerGenerated]
-	private bool <Take>b__123_0(GillaItem i) { }
+	private bool <Take>b__136_0(GillaItem i) { }
 
-	[CompilerGenerated]
-	internal static void <WholeOf>g__Add|134_0(Bounds x, ref <>c__DisplayClass134_0 unnamed_param_1) { }
+	internal static void <WholeOf>g__Add|152_0(Bounds x, ref <>c__DisplayClass152_0 unnamed_param_1) { }
 
 	private static ValueTuple<string, string, int> About(string label) { }
 
@@ -305,6 +329,10 @@ public class GillaStash : MonoBehaviour
 	private void BoltIcon(int x, int y, int scale) { }
 
 	private static Color32 C(byte r, byte g, byte b) { }
+
+	private bool CanMake(string label, out string why) { }
+
+	private static void Confirm() { }
 
 	private static List<string> Contents(GillaItem item) { }
 
@@ -316,6 +344,8 @@ public class GillaStash : MonoBehaviour
 
 	public bool Eject() { }
 
+	private void Ejected(string label, bool ok, int number) { }
+
 	private static float Elastic(float k) { }
 
 	private void FillRect(RectInt r, Color32 c) { }
@@ -323,6 +353,8 @@ public class GillaStash : MonoBehaviour
 	private string Fit(string s, int width, int scale) { }
 
 	private void Fix() { }
+
+	private static void ForgetOwed() { }
 
 	public string get_Banner() { }
 
@@ -336,9 +368,13 @@ public class GillaStash : MonoBehaviour
 
 	public Vector3 get_OutOfItsFront() { }
 
+	private static int get_OwedCount() { }
+
 	public int get_Page() { }
 
 	private int get_Pages() { }
+
+	public static int get_Saving() { }
 
 	public string get_Selected() { }
 
@@ -376,13 +412,21 @@ public class GillaStash : MonoBehaviour
 
 	public GameObject ModelOf(int i) { }
 
+	private void Numbered(string label, string refused, int number) { }
+
 	private void OnChanged() { }
 
 	private void OnDisable() { }
 
 	private void OnEnable() { }
 
+	private static bool OnNetwork(GillaItem item) { }
+
 	private void Outline(RectInt r, Color32 c) { }
+
+	private static void Owe(Owed o) { }
+
+	private static bool OwnProof(GillaItem item) { }
 
 	public void Pick(int i) { }
 
@@ -406,7 +450,7 @@ public class GillaStash : MonoBehaviour
 
 	private void ShowTiles(float dt) { }
 
-	private bool Spawn(string label, out string why) { }
+	private bool Spawn(string label, int number, out string why) { }
 
 	private static void Spring(ref float p, ref float v, float target, float w, float z, float dt) { }
 

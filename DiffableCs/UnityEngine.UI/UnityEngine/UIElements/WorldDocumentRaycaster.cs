@@ -1,9 +1,7 @@
 namespace UnityEngine.UIElements;
 
-[AddComponentMenu("UI Toolkit/World Document Raycaster (UI Toolkit)")]
 public class WorldDocumentRaycaster : BaseRaycaster
 {
-	[SerializeField]
 	private Camera m_EventCamera; //Field offset: 0x28
 
 	public Camera camera

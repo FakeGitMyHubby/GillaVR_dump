@@ -1,6 +1,6 @@
 namespace System.Runtime.Serialization;
 
-internal class TypeHandleRefEqualityComparer : Func<uint, TMP_Text, TMP_FontAsset>
+internal class TypeHandleRefEqualityComparer : T
 {
 
 	public TypeHandleRefEqualityComparer() { }

@@ -1,9 +1,7 @@
 namespace Fusion;
 
-[HelpURL("https://doc.photonengine.com/fusion/v2/manual/scene-loading")]
-public class NetworkSceneManagerDefault : Behaviour, T
+public class NetworkSceneManagerDefault : Behaviour, List<GroupRole>
 {
-	[CompilerGenerated]
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
@@ -20,8 +18,7 @@ public class NetworkSceneManagerDefault : Behaviour, T
 
 	}
 
-	[CompilerGenerated]
-	private sealed class <LoadSceneCoroutine>d__40 : Func<MemberInfo, bool>, T, Func<Mesh, Color[]>
+	private sealed class <LoadSceneCoroutine>d__40 : T, List<GooglePlayGamesPlayFabIdPair>, T
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -40,17 +37,14 @@ public class NetworkSceneManagerDefault : Behaviour, T
 
 		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
-			[DebuggerHidden]
 			 get { } //Length: 8
 		}
 
 		private object System.Collections.IEnumerator.Current
 		{
-			[DebuggerHidden]
 			 get { } //Length: 8
 		}
 
-		[DebuggerHidden]
 		public <LoadSceneCoroutine>d__40(int <>1__state) { }
 
 		private void <>m__Finally1() { }
@@ -61,22 +55,17 @@ public class NetworkSceneManagerDefault : Behaviour, T
 
 		private bool MoveNext() { }
 
-		[DebuggerHidden]
 		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
-		[DebuggerHidden]
 		private object System.Collections.IEnumerator.get_Current() { }
 
-		[DebuggerHidden]
 		private void System.Collections.IEnumerator.Reset() { }
 
-		[DebuggerHidden]
 		private void System.IDisposable.Dispose() { }
 
 	}
 
-	[CompilerGenerated]
-	private sealed class <OnSceneLoaded>d__42 : T, Func<Mesh, Vector3[]>, T
+	private sealed class <OnSceneLoaded>d__42 : List<GooglePlayProductPurchase>, T, List<Graphic>
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -87,37 +76,29 @@ public class NetworkSceneManagerDefault : Behaviour, T
 
 		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
-			[DebuggerHidden]
 			 get { } //Length: 8
 		}
 
 		private object System.Collections.IEnumerator.Current
 		{
-			[DebuggerHidden]
 			 get { } //Length: 8
 		}
 
-		[DebuggerHidden]
 		public <OnSceneLoaded>d__42(int <>1__state) { }
 
 		private bool MoveNext() { }
 
-		[DebuggerHidden]
 		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
-		[DebuggerHidden]
 		private object System.Collections.IEnumerator.get_Current() { }
 
-		[DebuggerHidden]
 		private void System.Collections.IEnumerator.Reset() { }
 
-		[DebuggerHidden]
 		private void System.IDisposable.Dispose() { }
 
 	}
 
-	[CompilerGenerated]
-	private sealed class <StartWithMppmVirtualInstance>d__60 : T, Func<MarkToBaseAdjustmentRecord, uint>, T
+	private sealed class <StartWithMppmVirtualInstance>d__60 : List<GlyphRect>, T, List<GlyphRect>
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -125,37 +106,29 @@ public class NetworkSceneManagerDefault : Behaviour, T
 
 		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
-			[DebuggerHidden]
 			 get { } //Length: 8
 		}
 
 		private object System.Collections.IEnumerator.Current
 		{
-			[DebuggerHidden]
 			 get { } //Length: 8
 		}
 
-		[DebuggerHidden]
 		public <StartWithMppmVirtualInstance>d__60(int <>1__state) { }
 
 		private bool MoveNext() { }
 
-		[DebuggerHidden]
 		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
-		[DebuggerHidden]
 		private object System.Collections.IEnumerator.get_Current() { }
 
-		[DebuggerHidden]
 		private void System.Collections.IEnumerator.Reset() { }
 
-		[DebuggerHidden]
 		private void System.IDisposable.Dispose() { }
 
 	}
 
-	[IsReadOnly]
-	protected struct LoadingScope : T
+	protected struct LoadingScope : List<GooglePlayFabIdPair>
 	{
 		private readonly NetworkSceneManagerDefault _manager; //Field offset: 0x0
 
@@ -177,21 +150,14 @@ public class NetworkSceneManagerDefault : Behaviour, T
 	}
 
 	private static Dictionary<Scene, NetworkSceneManagerDefault> _allOwnedScenes; //Field offset: 0x0
-	[InlineHelp]
-	[ToggleLeft]
 	public bool IsSceneTakeOverEnabled; //Field offset: 0x20
-	[InlineHelp]
-	[ToggleLeft]
 	public bool LogSceneLoadErrors; //Field offset: 0x21
 	private List<MultiPeerSceneRoot> _multiPeerSceneRoots; //Field offset: 0x28
 	private MultiPeerSceneRoot _multiPeerActiveRoot; //Field offset: 0x30
 	private List<ICoroutine> _runningCoroutines; //Field offset: 0x38
 	private Scene _tempUnloadScene; //Field offset: 0x40
-	[CompilerGenerated]
 	private Scene <MultiPeerScene>k__BackingField; //Field offset: 0x48
-	[CompilerGenerated]
 	private Transform <MultiPeerDontDestroyOnLoadRoot>k__BackingField; //Field offset: 0x50
-	[CompilerGenerated]
 	private NetworkRunner <Runner>k__BackingField; //Field offset: 0x58
 	private bool _isLoading; //Field offset: 0x60
 
@@ -212,37 +178,28 @@ public class NetworkSceneManagerDefault : Behaviour, T
 
 	public Transform MultiPeerDontDestroyOnLoadRoot
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		private set { } //Length: 8
 	}
 
 	public Scene MultiPeerScene
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		private set { } //Length: 8
 	}
 
 	public NetworkRunner Runner
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		private set { } //Length: 8
 	}
 
 	public NetworkSceneManagerDefault() { }
 
-	[CompilerGenerated]
 	private bool <Shutdown>b__25_0(KeyValuePair<Scene, NetworkSceneManagerDefault> x) { }
 
-	[CompilerGenerated]
 	private void <StartTracedCoroutine>b__46_0(IAsyncOperation x) { }
 
-	[RuntimeInitializeOnLoadMethod(4)]
 	private static void ClearStatics() { }
 
 	private void DestroyAllRuntimeSpawnedObjectsInScene(Scene scene, SceneRef sceneRef) { }
@@ -257,13 +214,10 @@ public class NetworkSceneManagerDefault : Behaviour, T
 
 	public virtual Scene get_MainRunnerScene() { }
 
-	[CompilerGenerated]
 	public Transform get_MultiPeerDontDestroyOnLoadRoot() { }
 
-	[CompilerGenerated]
 	public Scene get_MultiPeerScene() { }
 
-	[CompilerGenerated]
 	public NetworkRunner get_Runner() { }
 
 	public SceneRef GetSceneRef(GameObject gameObject) { }
@@ -276,7 +230,6 @@ public class NetworkSceneManagerDefault : Behaviour, T
 
 	public virtual NetworkSceneAsyncOp LoadScene(SceneRef sceneRef, NetworkLoadSceneParameters parameters) { }
 
-	[IteratorStateMachine(typeof(<LoadSceneCoroutine>d__40))]
 	protected virtual IEnumerator LoadSceneCoroutine(SceneRef sceneRef, NetworkLoadSceneParameters sceneParams) { }
 
 	public virtual void MakeDontDestroyOnLoad(GameObject obj) { }
@@ -291,18 +244,14 @@ public class NetworkSceneManagerDefault : Behaviour, T
 
 	public virtual bool OnSceneInfoChanged(NetworkSceneInfo sceneInfo, NetworkSceneInfoChangeSource changeSource) { }
 
-	[IteratorStateMachine(typeof(<OnSceneLoaded>d__42))]
 	protected virtual IEnumerator OnSceneLoaded(SceneRef sceneRef, Scene scene, NetworkLoadSceneParameters sceneParams) { }
 
 	private static void OnSceneUnloaded(Scene s) { }
 
-	[CompilerGenerated]
 	private void set_MultiPeerDontDestroyOnLoadRoot(Transform value) { }
 
-	[CompilerGenerated]
 	private void set_MultiPeerScene(Scene value) { }
 
-	[CompilerGenerated]
 	private void set_Runner(NetworkRunner value) { }
 
 	public virtual void Shutdown() { }
@@ -315,7 +264,6 @@ public class NetworkSceneManagerDefault : Behaviour, T
 
 	public virtual NetworkSceneAsyncOp UnloadScene(SceneRef sceneRef) { }
 
-	[IteratorStateMachine(typeof(<UnloadSceneCoroutine>d__41))]
 	protected virtual IEnumerator UnloadSceneCoroutine(SceneRef sceneRef) { }
 
 }

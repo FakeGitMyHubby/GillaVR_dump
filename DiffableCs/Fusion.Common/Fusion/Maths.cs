@@ -12,7 +12,6 @@ public static class Maths
 	private static class MemoryTracking
 	{
 		public static FusionUnsafeTrackingMode Mode; //Field offset: 0x0
-		[NativeInteger]
 		public static ConcurrentDictionary<nint, FusionUnsafeAllocInfo> Entries; //Field offset: 0x8
 
 	}

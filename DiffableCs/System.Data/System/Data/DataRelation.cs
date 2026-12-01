@@ -1,7 +1,5 @@
 namespace System.Data;
 
-[DefaultProperty("RelationName")]
-[TypeConverter(typeof(RelationshipConverter))]
 public class DataRelation
 {
 	private static int s_objectTypeCount; //Field offset: 0x0
@@ -22,7 +20,6 @@ public class DataRelation
 	internal bool _createConstraints; //Field offset: 0x79
 	private bool _checkMultipleNested; //Field offset: 0x7A
 	private readonly int _objectID; //Field offset: 0x7C
-	[CompilerGenerated]
 	private PropertyChangedEventHandler PropertyChanging; //Field offset: 0x80
 
 	internal bool CheckMultipleNested
@@ -61,20 +58,16 @@ public class DataRelation
 		 get { } //Length: 24
 	}
 
-	[Browsable(False)]
-	[DesignerSerializationVisibility(0)]
 	public virtual DataSet DataSet
 	{
 		 get { } //Length: 24
 	}
 
-	[Browsable(False)]
 	public PropertyCollection ExtendedProperties
 	{
 		 get { } //Length: 112
 	}
 
-	[DefaultValue(False)]
 	public virtual bool Nested
 	{
 		 get { } //Length: 24
@@ -116,7 +109,6 @@ public class DataRelation
 		 get { } //Length: 24
 	}
 
-	[DefaultValue(null)]
 	public virtual string RelationName
 	{
 		 get { } //Length: 24
@@ -128,10 +120,8 @@ public class DataRelation
 
 	public DataRelation(string relationName, DataColumn[] parentColumns, DataColumn[] childColumns, bool createConstraints) { }
 
-	[Browsable(False)]
 	public DataRelation(string relationName, string parentTableName, string childTableName, string[] parentColumnNames, string[] childColumnNames, bool nested) { }
 
-	[Browsable(False)]
 	public DataRelation(string relationName, string parentTableName, string parentTableNamespace, string childTableName, string childTableNamespace, string[] parentColumnNames, string[] childColumnNames, bool nested) { }
 
 	internal void CheckNamespaceValidityForNestedRelations(string ns) { }

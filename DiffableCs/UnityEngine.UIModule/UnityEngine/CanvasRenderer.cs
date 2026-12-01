@@ -1,8 +1,5 @@
 namespace UnityEngine;
 
-[NativeClass("UI::CanvasRenderer")]
-[NativeHeader("Modules/UI/CanvasRenderer.h")]
-[UIModuleHelpURL("class-CanvasRenderer")]
 public sealed class CanvasRenderer : Component
 {
 
@@ -16,7 +13,6 @@ public sealed class CanvasRenderer : Component
 		 set { } //Length: 132
 	}
 
-	[NativeProperty("ShouldCull", False, 0)]
 	public bool cull
 	{
 		 get { } //Length: 120
@@ -60,7 +56,6 @@ public sealed class CanvasRenderer : Component
 
 	public static void CreateUIVertexStream(List<UIVertex> verts, List<Vector3> positions, List<Color32> colors, List<Vector4> uv0S, List<Vector4> uv1S, List<Vector4> uv2S, List<Vector4> uv3S, List<Vector3> normals, List<Vector4> tangents, List<Vector4> prevPositions, List<int> indices) { }
 
-	[StaticAccessor("UI", 2)]
 	private static void CreateUIVertexStreamInternal(List<UIVertex> verts, ReadOnlySpan<Vector3> positions, ReadOnlySpan<Color32> colors, ReadOnlySpan<Vector4> uv0S, ReadOnlySpan<Vector4> uv1S, ReadOnlySpan<Vector4> uv2S, ReadOnlySpan<Vector4> uv3S, ReadOnlySpan<Vector3> normals, ReadOnlySpan<Vector4> tangents, ReadOnlySpan<Vector4> prevPositions, ReadOnlySpan<int> indices) { }
 
 	private static void CreateUIVertexStreamInternal_Injected(ref BlittableListWrapper verts, ref ManagedSpanWrapper positions, ref ManagedSpanWrapper colors, ref ManagedSpanWrapper uv0S, ref ManagedSpanWrapper uv1S, ref ManagedSpanWrapper uv2S, ref ManagedSpanWrapper uv3S, ref ManagedSpanWrapper normals, ref ManagedSpanWrapper tangents, ref ManagedSpanWrapper prevPositions, ref ManagedSpanWrapper indices) { }
@@ -165,7 +160,6 @@ public sealed class CanvasRenderer : Component
 
 	public static void SplitUIVertexStreams(List<UIVertex> verts, List<Vector3> positions, List<Color32> colors, List<Vector4> uv0S, List<Vector4> uv1S, List<Vector4> uv2S, List<Vector4> uv3S, List<Vector3> normals, List<Vector4> tangents, List<Vector4> prevPositions, List<int> indices) { }
 
-	[StaticAccessor("UI", 2)]
 	private static void SplitUIVertexStreamsInternal(ReadOnlySpan<UIVertex> verts, List<Vector3> positions, List<Color32> colors, List<Vector4> uv0S, List<Vector4> uv1S, List<Vector4> uv2S, List<Vector4> uv3S, List<Vector3> normals, List<Vector4> tangents, List<Vector4> prevPositions) { }
 
 	private static void SplitUIVertexStreamsInternal_Injected(ref ManagedSpanWrapper verts, ref BlittableListWrapper positions, ref BlittableListWrapper colors, ref BlittableListWrapper uv0S, ref BlittableListWrapper uv1S, ref BlittableListWrapper uv2S, ref BlittableListWrapper uv3S, ref BlittableListWrapper normals, ref BlittableListWrapper tangents, ref BlittableListWrapper prevPositions) { }

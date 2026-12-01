@@ -1,7 +1,6 @@
 namespace Fusion;
 
-[IsReadOnly]
-public struct NetworkSceneLoadId : T
+public struct NetworkSceneLoadId : ImplicitPool<Entry>
 {
 	public const int SIZE = null; //Field offset: 0x0
 	public const int WORD_COUNT = null; //Field offset: 0x0

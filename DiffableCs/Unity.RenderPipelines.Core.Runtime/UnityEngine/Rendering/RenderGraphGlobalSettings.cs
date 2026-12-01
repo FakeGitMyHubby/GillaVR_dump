@@ -1,11 +1,7 @@
 namespace UnityEngine.Rendering;
 
-[CategoryInfo(Name = "Render Graph", Order = 50)]
-[ElementInfo(Order = 0)]
-[SupportedOnRenderPipeline(new IL2CPP_TYPE_IL2CPP_TYPE_INDEX[] {})]
-public class RenderGraphGlobalSettings : T
+public class RenderGraphGlobalSettings : IEquatable<FixedList64Bytes<T>>
 {
-	[DisplayInfo(name = "Rendering", order = 10)]
 	private class SettingsPanel : DebugDisplaySettingsPanel
 	{
 
@@ -13,16 +9,8 @@ public class RenderGraphGlobalSettings : T
 
 	}
 
-	[HideInInspector]
-	[SerializeField]
 	private Version m_version; //Field offset: 0x10
-	[RecreatePipelineOnChange]
-	[SerializeField]
-	[Tooltip("Enable caching of render graph compilation from one frame to another.")]
 	private bool m_EnableCompilationCaching; //Field offset: 0x14
-	[RecreatePipelineOnChange]
-	[SerializeField]
-	[Tooltip("Enable validity checks of render graph in Editor and Development mode. Always disabled in Release build.")]
 	private bool m_EnableValidityChecks; //Field offset: 0x15
 
 	public bool enableCompilationCaching

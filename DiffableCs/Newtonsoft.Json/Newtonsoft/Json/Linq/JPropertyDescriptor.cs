@@ -1,7 +1,5 @@
 namespace Newtonsoft.Json.Linq;
 
-[Nullable(0)]
-[NullableContext(1)]
 public class JPropertyDescriptor : PropertyDescriptor
 {
 
@@ -39,12 +37,10 @@ public class JPropertyDescriptor : PropertyDescriptor
 
 	public override Type get_PropertyType() { }
 
-	[NullableContext(2)]
 	public override object GetValue(object component) { }
 
 	public override void ResetValue(object component) { }
 
-	[NullableContext(2)]
 	public override void SetValue(object component, object value) { }
 
 	public override bool ShouldSerializeValue(object component) { }

@@ -1,7 +1,6 @@
 namespace UnityEngine.Rendering;
 
-[Obsolete("BatchRendererGroupGlobals and associated cbuffer are now set automatically by Unity. Setting it manually is no longer necessary or supported. #from(2023.1)")]
-public struct BatchRendererGroupGlobals : T
+public struct BatchRendererGroupGlobals : IEquatable<StyleEnum<T>>
 {
 	public const string kGlobalsPropertyName = null; //Field offset: 0x0
 	public static readonly int kGlobalsPropertyId; //Field offset: 0x0

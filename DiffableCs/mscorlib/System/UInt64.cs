@@ -1,8 +1,6 @@
 namespace System;
 
-[CLSCompliant(False)]
-[IsReadOnly]
-public struct ulong : T, K, T, K, T, TSet
+public struct ulong : T, ICollectionPropertyBag<TCollection, TElement>, T, ICollectionPropertyBag<TList, TElement>, T, ICollectionPropertyBag<TList, TElement>
 {
 	private readonly ulong m_value; //Field offset: 0x0
 
@@ -12,23 +10,18 @@ public struct ulong : T, K, T, K, T, TSet
 
 	public override bool Equals(object obj) { }
 
-	[NonVersionable]
 	public bool Equals(ulong obj) { }
 
 	public override int GetHashCode() { }
 
 	public TypeCode GetTypeCode() { }
 
-	[CLSCompliant(False)]
 	public static ulong Parse(ReadOnlySpan<char> s, NumberStyles style = null, IFormatProvider provider = null) { }
 
-	[CLSCompliant(False)]
 	public static ulong Parse(string s, NumberStyles style, IFormatProvider provider) { }
 
-	[CLSCompliant(False)]
 	public static ulong Parse(string s, IFormatProvider provider) { }
 
-	[CLSCompliant(False)]
 	public static ulong Parse(string s) { }
 
 	private bool System.IConvertible.ToBoolean(IFormatProvider provider) { }
@@ -71,10 +64,8 @@ public struct ulong : T, K, T, K, T, TSet
 
 	public bool TryFormat(Span<char> destination, out int charsWritten, ReadOnlySpan<char> format = null, IFormatProvider provider = null) { }
 
-	[CLSCompliant(False)]
 	public static bool TryParse(string s, out ulong result) { }
 
-	[CLSCompliant(False)]
 	public static bool TryParse(string s, NumberStyles style, IFormatProvider provider, out ulong result) { }
 
 }

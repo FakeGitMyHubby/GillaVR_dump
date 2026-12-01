@@ -1,10 +1,7 @@
 namespace UnityEngine.InputSystem;
 
-[DebuggerDisplay("{DebuggerDisplay(),nq}")]
-[DefaultMember("Item")]
 public abstract class InputControl
 {
-	[CompilerGenerated]
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
@@ -221,7 +218,6 @@ public abstract class InputControl
 
 	private string DebuggerDisplay() { }
 
-	[Conditional("UNITY_EDITOR")]
 	internal void EnsureOptimizationTypeHasNotChanged() { }
 
 	public virtual float EvaluateMagnitude(void* statePtr) { }
@@ -292,7 +288,7 @@ public abstract class InputControl
 
 	public InputControl GetChildControl(string path) { }
 
-	public TControl GetChildControl(string path) { }
+	public T GetChildControl(string path) { }
 
 	internal int GetDeviceIndex() { }
 
@@ -340,7 +336,7 @@ public abstract class InputControl
 
 	public InputControl TryGetChildControl(string path) { }
 
-	public TControl TryGetChildControl(string path) { }
+	public T TryGetChildControl(string path) { }
 
 	public virtual void WriteValueFromBufferIntoState(void* bufferPtr, int bufferSize, void* statePtr) { }
 

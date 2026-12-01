@@ -1,6 +1,5 @@
 namespace System.Threading.Tasks;
 
-[FriendAccessAllowed]
 internal enum CausalityTraceLevel : int
 {
 	Required = null,

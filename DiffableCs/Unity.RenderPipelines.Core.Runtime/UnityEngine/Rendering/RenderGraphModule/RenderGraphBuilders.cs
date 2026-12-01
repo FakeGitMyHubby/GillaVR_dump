@@ -1,6 +1,6 @@
 namespace UnityEngine.Rendering.RenderGraphModule;
 
-internal class RenderGraphBuilders : T7, T, T7, T, T9, T
+internal class RenderGraphBuilders : T, IEquatable<VolumeParameter<float>>, T, IEquatable<VolumeParameter<Texture>>, T, IEquatable<VolumeParameter<TextureCurve>>
 {
 	private RenderGraphPass m_RenderPass; //Field offset: 0x10
 	private RenderGraphResourceRegistry m_Resources; //Field offset: 0x18
@@ -19,28 +19,16 @@ internal class RenderGraphBuilders : T7, T, T7, T, T9, T
 
 	public void AllowPassCulling(bool value) { }
 
-	[Conditional("DEVELOPMENT_BUILD")]
-	[Conditional("UNITY_EDITOR")]
 	private void CheckFrameBufferFetchEmulationIsSupported(in TextureHandle tex) { }
 
-	[Conditional("DEVELOPMENT_BUILD")]
-	[Conditional("UNITY_EDITOR")]
 	private void CheckNotUseFragment(in TextureHandle tex) { }
 
-	[Conditional("DEVELOPMENT_BUILD")]
-	[Conditional("UNITY_EDITOR")]
 	private void CheckResource(in ResourceHandle res, bool checkTransientReadWrite = null) { }
 
-	[Conditional("DEVELOPMENT_BUILD")]
-	[Conditional("UNITY_EDITOR")]
 	private void CheckTextureUVOriginIsValid(in ResourceHandle handle, TextureResource texRes) { }
 
-	[Conditional("DEVELOPMENT_BUILD")]
-	[Conditional("UNITY_EDITOR")]
 	private void CheckUseFragment(in TextureHandle tex, bool isDepth) { }
 
-	[Conditional("DEVELOPMENT_BUILD")]
-	[Conditional("UNITY_EDITOR")]
 	private void CheckWriteTo(in ResourceHandle handle) { }
 
 	public BufferHandle CreateTransientBuffer(in BufferHandle computebuffer) { }
@@ -77,7 +65,7 @@ internal class RenderGraphBuilders : T7, T, T7, T, T9, T
 
 	public void SetRenderFunc(BaseRenderFunc<PassData, ComputeGraphContext> renderFunc) { }
 
-	public void SetRenderFunc(BaseRenderFunc<PassData, RasterGraphContext> renderFunc) { }
+	public void SetRenderFunc(BaseRenderFunc<ContextType, RasterGraphContext> renderFunc) { }
 
 	public void SetRenderFunc(BaseRenderFunc<PassData, UnsafeGraphContext> renderFunc) { }
 

@@ -1,6 +1,5 @@
 namespace System.Security.Authentication;
 
-[Flags]
 public enum SslProtocols : int
 {
 	None = null,

@@ -1,6 +1,5 @@
 namespace UnityEngine.SubsystemsImplementation;
 
-[NativeHeader("Modules/Subsystems/SubsystemManager.h")]
 public static class SubsystemDescriptorStore
 {
 	private static List<IntegratedSubsystemDescriptor> s_IntegratedDescriptors; //Field offset: 0x0
@@ -9,19 +8,17 @@ public static class SubsystemDescriptorStore
 
 	private static SubsystemDescriptorStore() { }
 
-	private static void AddDescriptorSubset(List<TBaseTypeInList> copyFrom, List<TQueryType> copyTo) { }
+	private static void AddDescriptorSubset(List<TQueryType> copyFrom, List<T> copyTo) { }
 
-	[RequiredByNativeCode]
 	internal static void ClearManagedDescriptors() { }
 
-	internal static void GetSubsystemDescriptors(List<T> descriptors) { }
+	internal static void GetSubsystemDescriptors(List<TBaseTypeInList> descriptors) { }
 
-	[RequiredByNativeCode]
 	internal static void InitializeManagedDescriptor(nint ptr, IntegratedSubsystemDescriptor desc) { }
 
 	internal static void RegisterDeprecatedDescriptor(SubsystemDescriptor descriptor) { }
 
-	internal static void RegisterDescriptor(TDescriptor descriptor, List<TBaseTypeInList> storeInList) { }
+	internal static void RegisterDescriptor(TBaseTypeInList descriptor, List<TQueryType> storeInList) { }
 
 	private static void ReportSingleSubsystemAnalytics(string id) { }
 

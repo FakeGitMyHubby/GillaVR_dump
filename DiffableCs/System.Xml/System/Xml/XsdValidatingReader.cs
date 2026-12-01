@@ -1,6 +1,6 @@
 namespace System.Xml;
 
-internal class XsdValidatingReader : XmlReader, Action<DeleteAppleResponse>, T, Action<DeleteDataConnectionResponse>
+internal class XsdValidatingReader : XmlReader, T, IList<XmlNode>, T
 {
 	private enum CachingReaderState : int
 	{

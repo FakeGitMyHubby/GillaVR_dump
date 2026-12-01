@@ -1,7 +1,6 @@
 namespace Mono.Security.Protocol.Ntlm;
 
-[Obsolete("Use of this API is highly discouraged, it selects legacy-mode LM/NTLM authentication, which sends your password in very weak encryption over the wire even if the server supports the more secure NTLMv2 / NTLMv2 Session. You need to use the new `Type3Message (Type2Message)' constructor to use the more secure NTLMv2 / NTLMv2 Session authentication modes. These require the Type 2 message from the server to compute the response.")]
-public class ChallengeResponse : T
+public class ChallengeResponse : PlayFabRequestEvent<ConsumePSNEntitlementsRequest>
 {
 	private static byte[] magic; //Field offset: 0x0
 	private static byte[] nullEncMagic; //Field offset: 0x8

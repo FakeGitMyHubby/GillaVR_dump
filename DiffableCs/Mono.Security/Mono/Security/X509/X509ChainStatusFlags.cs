@@ -1,6 +1,5 @@
 namespace Mono.Security.X509;
 
-[Flags]
 public enum X509ChainStatusFlags : int
 {
 	InvalidBasicConstraints = null,

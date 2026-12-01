@@ -2,15 +2,12 @@ namespace UnityEngine.InputSystem.Controls;
 
 public class KeyControl : ButtonControl
 {
-	[CompilerGenerated]
 	private Key <keyCode>k__BackingField; //Field offset: 0x140
 	private int m_ScanCode; //Field offset: 0x144
 
 	public Key keyCode
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		 set { } //Length: 8
 	}
 
@@ -21,14 +18,12 @@ public class KeyControl : ButtonControl
 
 	public KeyControl() { }
 
-	[CompilerGenerated]
 	public Key get_keyCode() { }
 
 	public int get_scanCode() { }
 
 	protected override void RefreshConfiguration() { }
 
-	[CompilerGenerated]
 	public void set_keyCode(Key value) { }
 
 }

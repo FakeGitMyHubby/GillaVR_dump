@@ -1,7 +1,6 @@
 namespace Fusion;
 
-[IsReadOnly]
-public struct MetaConstant212 : T
+public struct MetaConstant212 : Nullable<RpcInvokeInfo>
 {
 
 	public int ExpectedSize

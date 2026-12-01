@@ -1,6 +1,5 @@
 namespace System.ComponentModel;
 
-[AttributeUsage(32767)]
 public class CategoryAttribute : Attribute
 {
 	private static CategoryAttribute appearance; //Field offset: 0x0

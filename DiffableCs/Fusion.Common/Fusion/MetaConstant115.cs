@@ -1,7 +1,6 @@
 namespace Fusion;
 
-[IsReadOnly]
-public struct MetaConstant115 : IEnumerable<SimulationConnection>
+public struct MetaConstant115 : T
 {
 
 	public int ExpectedSize

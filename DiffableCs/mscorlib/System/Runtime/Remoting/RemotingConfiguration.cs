@@ -1,6 +1,5 @@
 namespace System.Runtime.Remoting;
 
-[ComVisible(True)]
 public static class RemotingConfiguration
 {
 	private static string applicationID; //Field offset: 0x0

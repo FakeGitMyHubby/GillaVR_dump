@@ -1,6 +1,5 @@
 namespace Fusion;
 
-[IsReadOnly]
 public struct RpcInfo
 {
 	public readonly Tick Tick; //Field offset: 0x0

@@ -1,8 +1,5 @@
 namespace Fusion;
 
-[DefaultMember("Item")]
-[IsByRefLike]
-[Obsolete("Types with embedded references are not supported in this version of your compiler.", True)]
 public struct NetworkLinkedListReadOnly`1
 {
 	private const int COUNT = null; //Field offset: 0x0
@@ -21,19 +18,16 @@ public struct NetworkLinkedListReadOnly`1
 
 	public int Capacity
 	{
-		[IsReadOnly]
 		 get { } //Length: 8
 	}
 
 	public int Count
 	{
-		[IsReadOnly]
 		 get { } //Length: 12
 	}
 
 	private int Head
 	{
-		[IsReadOnly]
 		 get { } //Length: 12
 	}
 
@@ -44,7 +38,6 @@ public struct NetworkLinkedListReadOnly`1
 
 	private int Tail
 	{
-		[IsReadOnly]
 		 get { } //Length: 12
 	}
 
@@ -58,18 +51,14 @@ public struct NetworkLinkedListReadOnly`1
 
 	public T Get(int index) { }
 
-	[IsReadOnly]
 	public int get_Capacity() { }
 
-	[IsReadOnly]
 	public int get_Count() { }
 
-	[IsReadOnly]
 	private int get_Head() { }
 
 	public T get_Item(int index) { }
 
-	[IsReadOnly]
 	private int get_Tail() { }
 
 	private int* GetEntryByListIndex(int listIndex) { }

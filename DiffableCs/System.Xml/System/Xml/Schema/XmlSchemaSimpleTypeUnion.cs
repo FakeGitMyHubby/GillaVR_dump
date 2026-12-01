@@ -6,19 +6,16 @@ public class XmlSchemaSimpleTypeUnion : XmlSchemaSimpleTypeContent
 	private XmlQualifiedName[] memberTypes; //Field offset: 0x58
 	private XmlSchemaSimpleType[] baseMemberTypes; //Field offset: 0x60
 
-	[XmlIgnore]
 	public XmlSchemaSimpleType[] BaseMemberTypes
 	{
 		 get { } //Length: 8
 	}
 
-	[XmlElement("simpleType", typeof(XmlSchemaSimpleType))]
 	public XmlSchemaObjectCollection BaseTypes
 	{
 		 get { } //Length: 8
 	}
 
-	[XmlAttribute("memberTypes")]
 	public XmlQualifiedName[] MemberTypes
 	{
 		 get { } //Length: 8

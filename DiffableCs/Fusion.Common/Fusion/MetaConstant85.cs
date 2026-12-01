@@ -1,7 +1,6 @@
 namespace Fusion;
 
-[IsReadOnly]
-public struct MetaConstant85 : IEnumerable<InstalledApplication>
+public struct MetaConstant85 : T
 {
 
 	public int ExpectedSize

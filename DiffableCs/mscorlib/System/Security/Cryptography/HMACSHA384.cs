@@ -1,6 +1,5 @@
 namespace System.Security.Cryptography;
 
-[ComVisible(True)]
 public class HMACSHA384 : HMAC
 {
 	private bool m_useLegacyBlockSize; //Field offset: 0x61

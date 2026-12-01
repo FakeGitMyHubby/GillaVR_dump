@@ -1,17 +1,14 @@
 namespace UnityEngine.UIElements;
 
-internal abstract class BaseVisualTreeUpdater : TValue, T
+internal abstract class BaseVisualTreeUpdater : IEnumerator<KeyValuePair<string, JToken>>, T
 {
 	private long frameCount; //Field offset: 0x10
-	[CompilerGenerated]
 	private Action<BaseVisualElementPanel> panelChanged; //Field offset: 0x18
 	private BaseVisualElementPanel m_Panel; //Field offset: 0x20
 
 	public event Action<BaseVisualElementPanel> panelChanged
 	{
-		[CompilerGenerated]
 		 add { } //Length: 176
-		[CompilerGenerated]
 		 remove { } //Length: 176
 	}
 
@@ -39,7 +36,6 @@ internal abstract class BaseVisualTreeUpdater : TValue, T
 
 	protected BaseVisualTreeUpdater() { }
 
-	[CompilerGenerated]
 	public void add_panelChanged(Action<BaseVisualElementPanel> value) { }
 
 	public void Dispose() { }
@@ -54,7 +50,6 @@ internal abstract class BaseVisualTreeUpdater : TValue, T
 
 	public abstract void OnVersionChanged(VisualElement ve, VersionChangeType versionChangeType) { }
 
-	[CompilerGenerated]
 	public void remove_panelChanged(Action<BaseVisualElementPanel> value) { }
 
 	public void set_panel(BaseVisualElementPanel value) { }

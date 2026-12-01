@@ -1,6 +1,6 @@
 namespace UnityEngine.UI;
 
-public interface ILayoutGroup : IEnumerable<T>
+public interface ILayoutGroup : T
 {
 
 }

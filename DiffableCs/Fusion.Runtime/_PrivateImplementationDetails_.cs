@@ -1,9 +1,8 @@
 //Type is in global namespace
 
-[CompilerGenerated]
 internal sealed class <PrivateImplementationDetails>
 {
-	internal class HitboxSnapshot : Action<bool, string>
+	internal class HitboxSnapshot : T
 	{
 		private const int HIGH_COLLIDERS_CAPACITY = null; //Field offset: 0x0
 		private HitboxCollider[] _colliders; //Field offset: 0x10

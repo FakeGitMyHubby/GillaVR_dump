@@ -1,9 +1,7 @@
 namespace UnityEngine.Rendering;
 
-internal struct SilhouettePlaneCache : IEnumerable<T>
+internal struct SilhouettePlaneCache : T
 {
-	[CompilerGenerated]
-	[UnsafeValueType]
 	public struct <_SrcOffset>e__FixedBuffer
 	{
 		public uint FixedElementField; //Field offset: 0x0

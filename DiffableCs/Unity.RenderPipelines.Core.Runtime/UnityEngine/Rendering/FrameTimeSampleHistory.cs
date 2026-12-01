@@ -2,7 +2,6 @@ namespace UnityEngine.Rendering;
 
 internal class FrameTimeSampleHistory
 {
-	[Obsolete("Mask field is not longer supported. Please use a BitField or implement your own Widget. #from(6000.2)")]
 	public class MaskField
 	{
 
@@ -29,7 +28,6 @@ internal class FrameTimeSampleHistory
 
 	public FrameTimeSampleHistory(int initialCapacity) { }
 
-	[CompilerGenerated]
 	internal static void <ComputeAggregateValues>g__ForEachSampleMember|12_0(ref FrameTimeSample aggregate, FrameTimeSample sample, Func<float, float, float> func) { }
 
 	internal void Add(FrameTimeSample sample) { }

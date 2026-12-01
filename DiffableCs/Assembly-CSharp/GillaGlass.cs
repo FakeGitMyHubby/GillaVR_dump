@@ -1,15 +1,19 @@
 //Type is in global namespace
 
-[DefaultExecutionOrder(-100)]
-[RequireComponent(typeof(BoxCollider), typeof(MeshRenderer))]
 public class GillaGlass : MonoBehaviour
 {
-	[CompilerGenerated]
-	private struct <>c__DisplayClass50_0
+	private struct <LivsOwnWay>d__40 : T
 	{
-		public Vector3 foot; //Field offset: 0x0
-		public GillaFuseBox <>4__this; //Field offset: 0x10
-		public Vector3 side; //Field offset: 0x18
+		public int <>1__state; //Field offset: 0x0
+		public AsyncTaskMethodBuilder<bool> <>t__builder; //Field offset: 0x8
+		public string file; //Field offset: 0x20
+		public string album; //Field offset: 0x28
+		public Action<bool, string> done; //Field offset: 0x30
+		private TaskAwaiter <>u__1; //Field offset: 0x38
+
+		private void MoveNext() { }
+
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
@@ -25,36 +29,16 @@ public class GillaGlass : MonoBehaviour
 
 	}
 
-	private const float ClearGap = null; //Field offset: 0x0
-	private const float Smooth = null; //Field offset: 0x0
-	private const float ClearFor = null; //Field offset: 0x0
-	private const float Lift = null; //Field offset: 0x0
-	private const float ShardLife = null; //Field offset: 0x0
-	private const float ShardFade = null; //Field offset: 0x0
-	private const float BreakFade = null; //Field offset: 0x0
-	private const float FadeSeconds = null; //Field offset: 0x0
 	private static readonly int FadeId; //Field offset: 0x0
-	private const int ShardLayer = null; //Field offset: 0x0
-	private const float Teleport = null; //Field offset: 0x0
 	private static readonly Dictionary<int, GillaGlass> panes; //Field offset: 0x8
 	private static readonly Dictionary<ValueTuple<Material, float>, Material> shardMats; //Field offset: 0x10
 	private static int notShards; //Field offset: 0x18
-	[Tooltip("How fast (m/s) you yourself, your body and not just a hand, have to be going into the glass to break it: a run, not a tap (whichever of you meets it first, head, body or a hand).")]
 	public float runSpeed; //Field offset: 0x20
-	[Tooltip("Seconds until a broken pane is back.")]
 	public float regrow; //Field offset: 0x24
-	[Tooltip("How many shards burst from where it was hit (two for each spoke of the crack, so an even number).")]
 	public int shardCount; //Field offset: 0x28
-	[Range(0.1, 1)]
-	[Tooltip("How far out from the hit the shards reach, as a share of the way to the pane's edge.")]
 	public float shardReach; //Field offset: 0x2C
-	[Range(0, 2)]
-	[Tooltip("How see-through the shards are next to the pane: 0.35 is about a third as solid as the glass they came from.")]
 	public float shardOpacity; //Field offset: 0x30
-	[Range(0.3, 1)]
-	[Tooltip("How much of your speed you keep, crashing through it.")]
 	public float slowTo; //Field offset: 0x34
-	[Tooltip("Played where it breaks (one of them, at a random pitch).")]
 	public AudioClip[] breakSounds; //Field offset: 0x38
 	private BoxCollider solid; //Field offset: 0x40
 	private MeshRenderer glass; //Field offset: 0x48
@@ -69,7 +53,6 @@ public class GillaGlass : MonoBehaviour
 	private Track handL; //Field offset: 0xA0
 	private Track handR; //Field offset: 0xBC
 	private Shard[] shards; //Field offset: 0xD8
-	[CompilerGenerated]
 	private string <LastBreak>k__BackingField; //Field offset: 0xE0
 
 	public bool IsBroken
@@ -79,9 +62,7 @@ public class GillaGlass : MonoBehaviour
 
 	public string LastBreak
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		private set { } //Length: 8
 	}
 
@@ -120,7 +101,6 @@ public class GillaGlass : MonoBehaviour
 
 	public bool get_IsBroken() { }
 
-	[CompilerGenerated]
 	public string get_LastBreak() { }
 
 	public int get_ShardsOut() { }
@@ -141,7 +121,6 @@ public class GillaGlass : MonoBehaviour
 
 	private void Piece(Shard s, Vector2[] poly, Vector3 c, Vector3 u, Vector3 w, float depth, Vector2 hit, Vector3 push, Vector3 side) { }
 
-	[CompilerGenerated]
 	private void set_LastBreak(string value) { }
 
 	private void SetFade(Renderer r, float f) { }

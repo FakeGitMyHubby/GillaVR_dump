@@ -1,13 +1,10 @@
 namespace UnityEngine.Rendering.Universal;
 
-[BurstCompile(FloatMode = 3, DisableSafetyChecks = True, OptimizeFor = 1)]
-internal struct ZBinningJob : AlignOfHelper<__Il2CppInt32Enum>
+internal struct ZBinningJob : T
 {
 	public const int batchSize = null; //Field offset: 0x0
 	public const int headerLength = null; //Field offset: 0x0
-	[NativeDisableParallelForRestriction]
 	public NativeArray<uint> bins; //Field offset: 0x0
-	[ReadOnly]
 	public NativeArray<float2> minMaxZs; //Field offset: 0x10
 	public float zBinScale; //Field offset: 0x20
 	public float zBinOffset; //Field offset: 0x24

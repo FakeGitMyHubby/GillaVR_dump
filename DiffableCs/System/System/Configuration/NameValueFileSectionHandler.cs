@@ -1,6 +1,6 @@
 namespace System.Configuration;
 
-public class NameValueFileSectionHandler : T7
+public class NameValueFileSectionHandler : T
 {
 
 	public NameValueFileSectionHandler() { }

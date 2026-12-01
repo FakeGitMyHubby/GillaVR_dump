@@ -1,6 +1,5 @@
 namespace UnityEngine.UIElements;
 
-[DefaultMember("Item")]
 public struct VisualElementStyleSheetSet : T
 {
 	private readonly VisualElement m_Element; //Field offset: 0x0

@@ -4,7 +4,6 @@ public class NetworkObjectBaker
 {
 	public struct _Indices
 	{
-		[CompilerGenerated]
 		private sealed class <>c
 		{
 			public static readonly <>c <>9; //Field offset: 0x0
@@ -18,57 +17,43 @@ public class NetworkObjectBaker
 
 		}
 
-		[FixedBuffer(typeof(ushort), 10)]
 		public <Value>e__FixedBuffer Value; //Field offset: 0x0
 
 	}
 
-	[IsReadOnly]
 	public struct Result
 	{
-		[CompilerGenerated]
 		private readonly bool <HadChanges>k__BackingField; //Field offset: 0x0
-		[CompilerGenerated]
 		private readonly int <ObjectCount>k__BackingField; //Field offset: 0x4
-		[CompilerGenerated]
 		private readonly int <BehaviourCount>k__BackingField; //Field offset: 0x8
 
 		public int BehaviourCount
 		{
-			[CompilerGenerated]
 			 get { } //Length: 8
 		}
 
 		public bool HadChanges
 		{
-			[CompilerGenerated]
 			 get { } //Length: 8
 		}
 
 		public int ObjectCount
 		{
-			[CompilerGenerated]
 			 get { } //Length: 8
 		}
 
 		public Result(bool dirty, int objectCount, int behaviourCount) { }
 
-		[CompilerGenerated]
 		public int get_BehaviourCount() { }
 
-		[CompilerGenerated]
 		public bool get_HadChanges() { }
 
-		[CompilerGenerated]
 		public int get_ObjectCount() { }
 
 	}
 
-	[IsReadOnly]
 	public struct TransformPath
 	{
-		[CompilerGenerated]
-		[UnsafeValueType]
 		public struct <Value>e__FixedBuffer
 		{
 			public ushort FixedElementField; //Field offset: 0x0
@@ -86,7 +71,7 @@ public class NetworkObjectBaker
 
 	}
 
-	public sealed class TransformPathCache : T, Func<GillaSplashPool, List<Footprint>>
+	public sealed class TransformPathCache : List<GillaWaterBalloon>, T
 	{
 		private Dictionary<Transform, TransformPath> _cache; //Field offset: 0x10
 		private List<ushort> _siblingIndexStack; //Field offset: 0x18

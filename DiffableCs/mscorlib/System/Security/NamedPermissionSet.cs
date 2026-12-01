@@ -1,6 +1,5 @@
 namespace System.Security;
 
-[ComVisible(True)]
 public sealed class NamedPermissionSet : PermissionSet
 {
 	private string name; //Field offset: 0x30
@@ -18,12 +17,10 @@ public sealed class NamedPermissionSet : PermissionSet
 
 	public NamedPermissionSet(string name) { }
 
-	[ComVisible(False)]
 	public override bool Equals(object obj) { }
 
 	public string get_Name() { }
 
-	[ComVisible(False)]
 	public override int GetHashCode() { }
 
 	public void set_Name(string value) { }

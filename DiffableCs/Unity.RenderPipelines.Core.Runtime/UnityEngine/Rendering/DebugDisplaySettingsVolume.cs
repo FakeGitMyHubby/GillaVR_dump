@@ -1,8 +1,7 @@
 namespace UnityEngine.Rendering;
 
-public class DebugDisplaySettingsVolume : T, T8, T
+public class DebugDisplaySettingsVolume : IEquatable<TKey>, T, IEquatable<U>
 {
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass1_0
 	{
 		public SettingsPanel <>4__this; //Field offset: 0x10
@@ -20,10 +19,8 @@ public class DebugDisplaySettingsVolume : T, T8, T
 
 	}
 
-	[DisplayInfo(name = "Volume", order = 2147483647)]
 	internal class SettingsPanel
 	{
-		[CompilerGenerated]
 		private sealed class <>c__DisplayClass8_1
 		{
 			public VolumeParameterChain chain; //Field offset: 0x10
@@ -88,7 +85,6 @@ public class DebugDisplaySettingsVolume : T, T8, T
 
 	internal static class WidgetFactory
 	{
-		[CompilerGenerated]
 		private sealed class <>c
 		{
 			public static readonly <>c <>9; //Field offset: 0x0
@@ -110,7 +106,6 @@ public class DebugDisplaySettingsVolume : T, T8, T
 
 		}
 
-		[CompilerGenerated]
 		private sealed class <>c__DisplayClass0_0
 		{
 			public SettingsPanel panel; //Field offset: 0x10
@@ -127,7 +122,6 @@ public class DebugDisplaySettingsVolume : T, T8, T
 
 		}
 
-		[CompilerGenerated]
 		private sealed class <>c__DisplayClass1_0
 		{
 			public SettingsPanel panel; //Field offset: 0x10
@@ -140,7 +134,6 @@ public class DebugDisplaySettingsVolume : T, T8, T
 
 		}
 
-		[CompilerGenerated]
 		private sealed class <>c__DisplayClass5_0
 		{
 			public List<IDebugDisplaySettingsPanelDisposable> panels; //Field offset: 0x10
@@ -151,7 +144,6 @@ public class DebugDisplaySettingsVolume : T, T8, T
 
 		}
 
-		[CompilerGenerated]
 		private sealed class <>c__DisplayClass8_0
 		{
 			public DebugDisplaySettingsVolume data; //Field offset: 0x10
@@ -192,14 +184,12 @@ public class DebugDisplaySettingsVolume : T, T8, T
 	}
 
 	private const string k_PanelTitle = null; //Field offset: 0x0
-	[CompilerGenerated]
 	private readonly IVolumeDebugSettings <volumeDebugSettings>k__BackingField; //Field offset: 0x10
 	private int m_SelectedComponentIndex; //Field offset: 0x18
 	private Camera m_SelectedCamera; //Field offset: 0x20
 	private VolumeComponent m_VolumeInterpolatedResults; //Field offset: 0x28
 	private bool m_StoreStackInterpolatedValues; //Field offset: 0x30
 	private ObservableList<Volume> m_InfluenceVolumes; //Field offset: 0x38
-	[TupleElementNames(new IL2CPP_TYPE_STRING[] {"volume", "weight"})]
 	private List<ValueTuple<Volume, float>> m_VolumesWeights; //Field offset: 0x40
 	internal int volumeComponentEnumIndex; //Field offset: 0x48
 
@@ -236,16 +226,13 @@ public class DebugDisplaySettingsVolume : T, T8, T
 		 get { } //Length: 148
 	}
 
-	[Obsolete("This property has been obsoleted and will be removed in a future version. #from(6000.2)")]
 	public IVolumeDebugSettings volumeDebugSettings
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
 	}
 
 	public DebugDisplaySettingsVolume() { }
 
-	[Obsolete("This constructor has been obsoleted and will be removed in a future version. #from(6000.2)")]
 	public DebugDisplaySettingsVolume(IVolumeDebugSettings volumeDebugSettings) { }
 
 	private static bool AreVolumesChanged(ObservableList<Volume> influenceVolumes, List<ValueTuple<Volume, float>> volumesWeights) { }
@@ -270,7 +257,6 @@ public class DebugDisplaySettingsVolume : T, T8, T
 
 	public List<ValueTuple<string, Type>> get_volumeComponentsPathAndType() { }
 
-	[CompilerGenerated]
 	public IVolumeDebugSettings get_volumeDebugSettings() { }
 
 	public ObservableList<Volume> GetVolumesList() { }

@@ -1,21 +1,14 @@
 namespace Newtonsoft.Json.Linq;
 
-[Nullable(0)]
-[NullableContext(1)]
-public class JTokenReader : JsonReader, ContainerPropertyBag<TransformOrigin>
+public class JTokenReader : JsonReader, T
 {
 	private readonly JToken _root; //Field offset: 0x78
-	[Nullable(2)]
 	private string _initialPath; //Field offset: 0x80
-	[Nullable(2)]
 	private JToken _parent; //Field offset: 0x88
-	[Nullable(2)]
 	private JToken _current; //Field offset: 0x90
 
-	[Nullable(2)]
 	public JToken CurrentToken
 	{
-		[NullableContext(2)]
 		 get { } //Length: 8
 	}
 
@@ -38,7 +31,6 @@ public class JTokenReader : JsonReader, ContainerPropertyBag<TransformOrigin>
 
 	public JTokenReader(JToken token, string initialPath) { }
 
-	[NullableContext(2)]
 	public JToken get_CurrentToken() { }
 
 	public override string get_Path() { }
@@ -59,7 +51,6 @@ public class JTokenReader : JsonReader, ContainerPropertyBag<TransformOrigin>
 
 	private bool ReadToEnd() { }
 
-	[NullableContext(2)]
 	private string SafeToString(object value) { }
 
 	private bool SetEnd(JContainer c) { }

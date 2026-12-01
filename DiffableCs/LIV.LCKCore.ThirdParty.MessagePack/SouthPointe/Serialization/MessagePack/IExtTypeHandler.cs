@@ -1,6 +1,6 @@
 namespace SouthPointe.Serialization.MessagePack;
 
-public interface IExtTypeHandler : T
+public interface IExtTypeHandler : PlayFabRequestEvent<LinkSteamAccountRequest>
 {
 
 	public sbyte ExtType

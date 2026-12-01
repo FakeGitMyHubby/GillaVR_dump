@@ -4,18 +4,14 @@ internal class TextureRegistry
 {
 	private struct Painter2DJob : T
 	{
-		[NativeDisableUnsafePtrRestriction]
 		public nint painterHandle; //Field offset: 0x0
-		[ReadOnly]
 		public TempMeshAllocator allocator; //Field offset: 0x8
-		[ReadOnly]
 		public NativeSlice<Painter2DJobData> jobParameters; //Field offset: 0x10
 
 		public void Execute(int i) { }
 
 	}
 
-	[CompilerGenerated]
 	private static readonly TextureRegistry <instance>k__BackingField; //Field offset: 0x0
 	private List<TextureInfo> m_Textures; //Field offset: 0x10
 	private Dictionary<Texture, TextureId> m_TextureToId; //Field offset: 0x18
@@ -23,7 +19,6 @@ internal class TextureRegistry
 
 	public static TextureRegistry instance
 	{
-		[CompilerGenerated]
 		 get { } //Length: 88
 	}
 
@@ -37,7 +32,6 @@ internal class TextureRegistry
 
 	public TextureId AllocAndAcquireDynamic() { }
 
-	[CompilerGenerated]
 	public static TextureRegistry get_instance() { }
 
 	public Texture GetTexture(TextureId id) { }

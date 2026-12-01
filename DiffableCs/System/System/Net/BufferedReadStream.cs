@@ -18,7 +18,6 @@ internal class BufferedReadStream : WebReadStream
 
 	public BufferedReadStream(WebOperation operation, Stream innerStream, BufferOffsetSize readBuffer) { }
 
-	[AsyncStateMachine(typeof(<ProcessReadAsync>d__2))]
 	protected override Task<int> ProcessReadAsync(byte[] buffer, int offset, int size, CancellationToken cancellationToken) { }
 
 	internal bool TryReadFromBuffer(byte[] buffer, int offset, int size, out int result) { }

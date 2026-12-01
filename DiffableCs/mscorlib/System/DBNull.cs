@@ -1,6 +1,6 @@
 namespace System;
 
-public sealed class DBNull : T, T
+public sealed class DBNull : T, Func<Stream, XmlReaderSettings, XmlParserContext, XmlReader>
 {
 	public static readonly DBNull Value; //Field offset: 0x0
 

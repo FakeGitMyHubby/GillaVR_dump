@@ -1,14 +1,11 @@
 namespace Fusion;
 
-[NetworkStructWeaved(1)]
-public struct NetworkObjectNestingKey : T, Action<SendAccountRecoveryEmailResult>
+public struct NetworkObjectNestingKey : IStyleValue<BackgroundRepeat>, T
 {
-	[DebuggerTypeProxy(typeof(DebuggerProxy))]
-	internal struct MigrationList : Action<RewardAdActivityResult>, T
+	internal struct MigrationList : T, IStyleValue<BackgroundPosition>
 	{
 		private class DebuggerProxy
 		{
-			[DebuggerBrowsable(3)]
 			public readonly NetworkObjectMeta[] Items; //Field offset: 0x10
 
 			public DebuggerProxy(AreaOfInterestList list) { }
@@ -77,34 +74,26 @@ public struct NetworkObjectNestingKey : T, Action<SendAccountRecoveryEmailResult
 
 	public bool IsNone
 	{
-		[IsReadOnly]
 		 get { } //Length: 16
 	}
 
 	public bool IsValid
 	{
-		[IsReadOnly]
 		 get { } //Length: 16
 	}
 
 	public NetworkObjectNestingKey(int value) { }
 
-	[IsReadOnly]
 	public bool Equals(NetworkObjectNestingKey other) { }
 
-	[IsReadOnly]
 	public override bool Equals(object obj) { }
 
-	[IsReadOnly]
 	public bool get_IsNone() { }
 
-	[IsReadOnly]
 	public bool get_IsValid() { }
 
-	[IsReadOnly]
 	public override int GetHashCode() { }
 
-	[IsReadOnly]
 	public override string ToString() { }
 
 }

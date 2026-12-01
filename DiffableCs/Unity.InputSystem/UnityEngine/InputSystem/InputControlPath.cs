@@ -1,9 +1,7 @@
 namespace UnityEngine.InputSystem;
 
-[Extension]
 public static class InputControlPath
 {
-	[CompilerGenerated]
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
@@ -17,7 +15,6 @@ public static class InputControlPath
 
 	}
 
-	[CompilerGenerated]
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
@@ -31,7 +28,6 @@ public static class InputControlPath
 
 	}
 
-	[Flags]
 	public enum HumanReadableStringOptions : int
 	{
 		None = null,
@@ -41,13 +37,13 @@ public static class InputControlPath
 
 	public struct ParsedPathComponent
 	{
-		private struct Enumerator : T11, T, T11
+		private struct Enumerator : T, IEquatable<PropertyName>, T
 		{
 			private readonly ulong* m_Indices; //Field offset: 0x0
 			private readonly int m_Count; //Field offset: 0x0
 			private int m_Current; //Field offset: 0x0
 
-			public TControl Current
+			public TList Current
 			{
 				 get { } //Length: 136
 			}
@@ -57,11 +53,11 @@ public static class InputControlPath
 				 get { } //Length: 56
 			}
 
-			public Enumerator(InputControlList<TControl> list) { }
+			public Enumerator(InputControlList<TList> list) { }
 
 			public void Dispose() { }
 
-			public TControl get_Current() { }
+			public TList get_Current() { }
 
 			public bool MoveNext() { }
 
@@ -164,7 +160,6 @@ public static class InputControlPath
 	public const char Separator = null; //Field offset: 0x0
 	internal const char SeparatorReplacement = null; //Field offset: 0x0
 
-	[Extension]
 	internal static string CleanSlashes(string pathComponent) { }
 
 	public static string Combine(InputControl parent, string path) { }
@@ -191,7 +186,6 @@ public static class InputControlPath
 
 	internal static bool MatchPathComponent(string component, string path, ref int indexInPath, PathComponentType componentType, int startIndexInComponent = null) { }
 
-	[IteratorStateMachine(typeof(<Parse>d__34))]
 	public static IEnumerable<ParsedPathComponent> Parse(string path) { }
 
 	private static bool PathComponentCanYieldMultipleMatches(string path, int indexInPath) { }

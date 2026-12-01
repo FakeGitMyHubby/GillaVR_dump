@@ -1,9 +1,7 @@
 namespace UnityEngine.UIElements.Layout;
 
-[DefaultMember("Item")]
 internal struct LayoutList`1 : T
 {
-	[Flags]
 	internal enum FlexStatus : int
 	{
 		IsDirty = null,

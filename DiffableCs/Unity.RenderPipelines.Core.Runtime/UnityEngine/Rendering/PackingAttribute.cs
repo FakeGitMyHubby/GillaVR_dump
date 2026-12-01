@@ -1,6 +1,5 @@
 namespace UnityEngine.Rendering;
 
-[AttributeUsage(256, AllowMultiple = True)]
 public class PackingAttribute : Attribute
 {
 	public string[] displayNames; //Field offset: 0x10

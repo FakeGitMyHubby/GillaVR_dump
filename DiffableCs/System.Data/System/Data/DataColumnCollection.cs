@@ -1,7 +1,5 @@
 namespace System.Data;
 
-[DefaultEvent("CollectionChanged")]
-[DefaultMember("Item")]
 public sealed class DataColumnCollection : InternalDataCollectionBase
 {
 	private readonly DataTable _table; //Field offset: 0x10
@@ -13,26 +11,19 @@ public sealed class DataColumnCollection : InternalDataCollectionBase
 	private DataColumn[] _columnsImplementingIChangeTracking; //Field offset: 0x40
 	private int _nColumnsImplementingIChangeTracking; //Field offset: 0x48
 	private int _nColumnsImplementingIRevertibleChangeTracking; //Field offset: 0x4C
-	[CompilerGenerated]
 	private CollectionChangeEventHandler CollectionChanged; //Field offset: 0x50
-	[CompilerGenerated]
 	private CollectionChangeEventHandler CollectionChanging; //Field offset: 0x58
-	[CompilerGenerated]
 	private CollectionChangeEventHandler ColumnPropertyChanged; //Field offset: 0x60
 
 	public event CollectionChangeEventHandler CollectionChanged
 	{
-		[CompilerGenerated]
 		 add { } //Length: 156
-		[CompilerGenerated]
 		 remove { } //Length: 156
 	}
 
 	internal event CollectionChangeEventHandler ColumnPropertyChanged
 	{
-		[CompilerGenerated]
 		 add { } //Length: 156
-		[CompilerGenerated]
 		 remove { } //Length: 156
 	}
 
@@ -75,10 +66,8 @@ public sealed class DataColumnCollection : InternalDataCollectionBase
 
 	public void Add(DataColumn column) { }
 
-	[CompilerGenerated]
 	public void add_CollectionChanged(CollectionChangeEventHandler value) { }
 
-	[CompilerGenerated]
 	internal void add_ColumnPropertyChanged(CollectionChangeEventHandler value) { }
 
 	internal void AddAt(int index, DataColumn column) { }
@@ -143,10 +132,8 @@ public sealed class DataColumnCollection : InternalDataCollectionBase
 
 	public void Remove(DataColumn column) { }
 
-	[CompilerGenerated]
 	public void remove_CollectionChanged(CollectionChangeEventHandler value) { }
 
-	[CompilerGenerated]
 	internal void remove_ColumnPropertyChanged(CollectionChangeEventHandler value) { }
 
 	private void RemoveColumnsImplementingIChangeTrackingList(DataColumn dataColumn) { }

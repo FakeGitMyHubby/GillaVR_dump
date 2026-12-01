@@ -1,7 +1,5 @@
 namespace UnityEngine.UIElements.StyleSheets;
 
-[Extension]
-[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIBuilderModule", "UnityEditor.UIToolkitAuthoringModule"})]
 internal static class StylePropertyUtil
 {
 	internal static readonly Dictionary<string, StylePropertyId> s_NameToId; //Field offset: 0x0
@@ -14,22 +12,18 @@ internal static class StylePropertyUtil
 
 	internal static Dictionary<string, StylePropertyId> propertyNameToStylePropertyId
 	{
-		[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIBuilderModule", "UnityEditor.UIToolkitAuthoringModule"})]
 		 get { } //Length: 88
 	}
 
 	internal static Dictionary<StylePropertyId, string> stylePropertyIdToPropertyName
 	{
-		[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIBuilderModule", "UnityEditor.UIToolkitAuthoringModule"})]
 		 get { } //Length: 88
 	}
 
 	private static StylePropertyUtil() { }
 
-	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIBuilderModule", "UnityEditor.UIToolkitAuthoringModule"})]
 	internal static Dictionary<string, StylePropertyId> get_propertyNameToStylePropertyId() { }
 
-	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIBuilderModule", "UnityEditor.UIToolkitAuthoringModule"})]
 	internal static Dictionary<StylePropertyId, string> get_stylePropertyIdToPropertyName() { }
 
 	public static bool IsAnimatable(StylePropertyId id) { }

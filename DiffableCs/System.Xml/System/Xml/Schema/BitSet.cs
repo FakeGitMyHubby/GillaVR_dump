@@ -1,6 +1,5 @@
 namespace System.Xml.Schema;
 
-[DefaultMember("Item")]
 internal sealed class BitSet
 {
 	private int count; //Field offset: 0x10

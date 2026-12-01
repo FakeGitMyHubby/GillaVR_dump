@@ -1,6 +1,5 @@
 namespace System.ComponentModel;
 
-[ComVisible(True)]
 public class TypeConverter
 {
 	private class ReflectedTypeData

@@ -1,10 +1,8 @@
 namespace System.Dynamic.Utils;
 
-[DefaultMember("Item")]
 internal sealed class CacheDict`2
 {
-	[CompilerGenerated]
-	private sealed class <GetExpandoEnumerator>d__51 : IComparable<T>, T, IComparable<T>
+	private sealed class <GetExpandoEnumerator>d__51 : T, List<RenderGraphPass>, T
 	{
 		private int <>1__state; //Field offset: 0x10
 		private KeyValuePair<string, object> <>2__current; //Field offset: 0x18
@@ -15,31 +13,24 @@ internal sealed class CacheDict`2
 
 		private KeyValuePair<string, object> System.Collections.Generic.IEnumerator<System.Collections.Generic.KeyValuePair<System.String,System.Object>>.Current
 		{
-			[DebuggerHidden]
 			 get { } //Length: 12
 		}
 
 		private object System.Collections.IEnumerator.Current
 		{
-			[DebuggerHidden]
 			 get { } //Length: 92
 		}
 
-		[DebuggerHidden]
 		public <GetExpandoEnumerator>d__51(int <>1__state) { }
 
 		private bool MoveNext() { }
 
-		[DebuggerHidden]
 		private KeyValuePair<string, object> System.Collections.Generic.IEnumerator<System.Collections.Generic.KeyValuePair<System.String,System.Object>>.get_Current() { }
 
-		[DebuggerHidden]
 		private object System.Collections.IEnumerator.get_Current() { }
 
-		[DebuggerHidden]
 		private void System.Collections.IEnumerator.Reset() { }
 
-		[DebuggerHidden]
 		private void System.IDisposable.Dispose() { }
 
 	}

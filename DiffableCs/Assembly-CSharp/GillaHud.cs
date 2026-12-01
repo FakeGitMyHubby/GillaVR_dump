@@ -2,7 +2,6 @@
 
 public class GillaHud : MonoBehaviour
 {
-	[CompilerGenerated]
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
@@ -19,8 +18,7 @@ public class GillaHud : MonoBehaviour
 
 	}
 
-	[CompilerGenerated]
-	private sealed class <>c__DisplayClass45_0
+	private sealed class <>c__DisplayClass48_0
 	{
 		public List<Vector3> balls; //Field offset: 0x10
 		public Vector3 at; //Field offset: 0x18
@@ -28,7 +26,7 @@ public class GillaHud : MonoBehaviour
 		public Vector3 from; //Field offset: 0x34
 		public List<float> sizes; //Field offset: 0x40
 
-		public <>c__DisplayClass45_0() { }
+		public <>c__DisplayClass48_0() { }
 
 		internal void <ShapeOf>g__Ball|0(Vector3 world, float r) { }
 
@@ -55,16 +53,6 @@ public class GillaHud : MonoBehaviour
 
 	}
 
-	public const int W = null; //Field offset: 0x0
-	public const int H = null; //Field offset: 0x0
-	public const float Ahead = null; //Field offset: 0x0
-	public const float Below = null; //Field offset: 0x0
-	public const float Wide = null; //Field offset: 0x0
-	public const float ShowFor = null; //Field offset: 0x0
-	public const float FadeIn = null; //Field offset: 0x0
-	public const float FadeOut = null; //Field offset: 0x0
-	public const float Every = null; //Field offset: 0x0
-	[CompilerGenerated]
 	private static GillaHud <Instance>k__BackingField; //Field offset: 0x0
 	private static readonly Color32[] Gold; //Field offset: 0x8
 	private static readonly Color32[] Lime; //Field offset: 0x10
@@ -74,11 +62,8 @@ public class GillaHud : MonoBehaviour
 	private static readonly Color32[] Grey; //Field offset: 0x30
 	private static readonly int BaseMap; //Field offset: 0x38
 	private static readonly int Alpha; //Field offset: 0x3C
-	[Tooltip("Gilla/Hud: drawn over everything, faded by _Alpha.")]
 	public Material material; //Field offset: 0x20
-	[Tooltip("Assets/Gilla/Fonts: the big line's (PixelOperatorHB8), the small one's (GillaLCD).")]
 	public TextAsset titleFont; //Field offset: 0x28
-	[Tooltip("Assets/Gilla/Fonts: the big line's (PixelOperatorHB8), the small one's (GillaLCD).")]
 	public TextAsset textFont; //Field offset: 0x30
 	private readonly Queue<Message> waiting; //Field offset: 0x38
 	private Message current; //Field offset: 0x40
@@ -94,35 +79,39 @@ public class GillaHud : MonoBehaviour
 	private Clock hunt; //Field offset: 0x8C
 	private Clock race; //Field offset: 0x98
 	private bool following; //Field offset: 0xA4
-	[CompilerGenerated]
 	private string <Last>k__BackingField; //Field offset: 0xA8
-	[CompilerGenerated]
 	private Action<string> Said; //Field offset: 0xB0
-	[CompilerGenerated]
 	private float <Shown>k__BackingField; //Field offset: 0xB8
+	private int mimicRound; //Field offset: 0xBC
+	private float mimicNext; //Field offset: 0xC0
+	private bool mimicWasMonster; //Field offset: 0xC4
 
 	public event Action<string> Said
 	{
-		[CompilerGenerated]
 		 add { } //Length: 176
-		[CompilerGenerated]
 		 remove { } //Length: 176
 	}
 
 	public static GillaHud Instance
 	{
-		[CompilerGenerated]
 		 get { } //Length: 88
-		[CompilerGenerated]
 		private set { } //Length: 104
 	}
 
 	public string Last
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		private set { } //Length: 8
+	}
+
+	public static string MimicBack
+	{
+		 get { } //Length: 144
+	}
+
+	public static string MimicBottom
+	{
+		 get { } //Length: 144
 	}
 
 	public Renderer Picture
@@ -137,9 +126,7 @@ public class GillaHud : MonoBehaviour
 
 	public float Shown
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		private set { } //Length: 8
 	}
 
@@ -147,7 +134,6 @@ public class GillaHud : MonoBehaviour
 
 	public GillaHud() { }
 
-	[CompilerGenerated]
 	public void add_Said(Action<string> value) { }
 
 	public void Alert(string top, string bottom, float lasts = null) { }
@@ -162,17 +148,18 @@ public class GillaHud : MonoBehaviour
 
 	private void Draw(Message m) { }
 
-	[CompilerGenerated]
 	public static GillaHud get_Instance() { }
 
-	[CompilerGenerated]
 	public string get_Last() { }
+
+	public static string get_MimicBack() { }
+
+	public static string get_MimicBottom() { }
 
 	public Renderer get_Picture() { }
 
 	public string get_Showing() { }
 
-	[CompilerGenerated]
 	public float get_Shown() { }
 
 	private void LetGoOfHunt() { }
@@ -184,6 +171,8 @@ public class GillaHud : MonoBehaviour
 	private void LookAtQuests() { }
 
 	private static int Measure(ScreenFont font, string s, int scale) { }
+
+	private void Mimic(GillaModeRound round, bool noTime = null) { }
 
 	private static string Minutes(int seconds) { }
 
@@ -197,23 +186,19 @@ public class GillaHud : MonoBehaviour
 
 	public void QuestClaimed(int coins, int xp, int levelsUp) { }
 
-	[CompilerGenerated]
 	public void remove_Said(Action<string> value) { }
 
-	[CompilerGenerated]
 	private static void set_Instance(GillaHud value) { }
 
-	[CompilerGenerated]
 	private void set_Last(string value) { }
 
-	[CompilerGenerated]
 	private void set_Shown(float value) { }
-
-	private void Show(string top, string bottom, Color32[] topColours, Color32[] bottomColours, bool hunt = null, float lasts = null) { }
 
 	public void Show(string top, string bottom) { }
 
-	public void TimeLeft(bool isRace, int key, float left, int role = null) { }
+	private void Show(string top, string bottom, Color32[] topColours, Color32[] bottomColours, bool hunt = null, float lasts = null) { }
+
+	public void TimeLeft(bool isRace, int key, float left, int role = null, bool noTime = null) { }
 
 	private void Update() { }
 

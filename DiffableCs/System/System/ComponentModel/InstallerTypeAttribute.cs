@@ -1,6 +1,5 @@
 namespace System.ComponentModel;
 
-[AttributeUsage(4)]
 public class InstallerTypeAttribute : Attribute
 {
 	private string _typeName; //Field offset: 0x10

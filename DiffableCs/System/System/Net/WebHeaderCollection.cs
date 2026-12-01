@@ -1,8 +1,6 @@
 namespace System.Net;
 
-[ComVisible(True)]
-[DefaultMember("Item")]
-public class WebHeaderCollection : NameValueCollection, T4
+public class WebHeaderCollection : NameValueCollection, T
 {
 	private enum EncodingType : int
 	{
@@ -13,7 +11,6 @@ public class WebHeaderCollection : NameValueCollection, T4
 	internal static class HeaderEncoding
 	{
 
-		[FriendAccessAllowed]
 		internal static string DecodeUtf8FromString(string input) { }
 
 		internal static int GetByteCount(string myString) { }

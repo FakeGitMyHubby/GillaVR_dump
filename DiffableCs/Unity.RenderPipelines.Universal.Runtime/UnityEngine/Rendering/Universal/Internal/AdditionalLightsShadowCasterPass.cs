@@ -2,7 +2,6 @@ namespace UnityEngine.Rendering.Universal.Internal;
 
 public class AdditionalLightsShadowCasterPass : ScriptableRenderPass
 {
-	[CompilerGenerated]
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
@@ -50,13 +49,11 @@ public class AdditionalLightsShadowCasterPass : ScriptableRenderPass
 
 	}
 
-	[Obsolete("AdditionalLightsShadowCasterPass.m_AdditionalShadowsBufferId was deprecated. Shadow slice matrix is now passed to the GPU using an entry in buffer m_AdditionalLightsWorldToShadow_SSBO #from(2021.1) #breakingFrom(2023.1)", True)]
 	public static int m_AdditionalShadowsBufferId; //Field offset: 0x0
 	private const string k_AdditionalLightShadowMapTextureName = null; //Field offset: 0x0
 	private const float k_LightTypeIdentifierInShadowParams_Point = null; //Field offset: 0x0
 	private const float k_LightTypeIdentifierInShadowParams_Spot = null; //Field offset: 0x0
 	private const int k_ShadowmapBufferBits = null; //Field offset: 0x0
-	[Obsolete("AdditionalLightsShadowCasterPass.m_AdditionalShadowsIndicesId was deprecated. Shadow slice index is now passed to the GPU using last member of an entry in buffer m_AdditionalShadowParams_SSBO #from(2021.1) #breakingFrom(2023.1)", True)]
 	public static int m_AdditionalShadowsIndicesId; //Field offset: 0x4
 	private static bool m_IssuedMessageAboutPointLightHardShadowResolutionTooSmall; //Field offset: 0x8
 	private static bool m_IssuedMessageAboutPointLightSoftShadowResolutionTooSmall; //Field offset: 0x9

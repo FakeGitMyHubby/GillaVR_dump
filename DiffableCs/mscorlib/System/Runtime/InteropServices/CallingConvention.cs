@@ -1,6 +1,5 @@
 namespace System.Runtime.InteropServices;
 
-[ComVisible(True)]
 public enum CallingConvention : int
 {
 	Winapi = null,

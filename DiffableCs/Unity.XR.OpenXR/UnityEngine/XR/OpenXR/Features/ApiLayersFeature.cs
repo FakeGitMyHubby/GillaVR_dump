@@ -2,7 +2,6 @@ namespace UnityEngine.XR.OpenXR.Features;
 
 public class ApiLayersFeature : OpenXRFeature
 {
-	[CompilerGenerated]
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
@@ -30,7 +29,6 @@ public class ApiLayersFeature : OpenXRFeature
 
 	public const string featureId = null; //Field offset: 0x0
 	private static List<ISupport> s_ApiLayersSupport; //Field offset: 0x0
-	[SerializeField]
 	private ApiLayers m_ApiLayers; //Field offset: 0x70
 
 	public ApiLayers apiLayers

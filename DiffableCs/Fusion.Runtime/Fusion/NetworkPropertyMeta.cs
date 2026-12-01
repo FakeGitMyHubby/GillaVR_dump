@@ -1,6 +1,5 @@
 namespace Fusion;
 
-[IsReadOnly]
 internal struct NetworkPropertyMeta
 {
 	public readonly int WordOffset; //Field offset: 0x0

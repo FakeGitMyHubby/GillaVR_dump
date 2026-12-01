@@ -21,7 +21,6 @@ public static class PollEventRouter
 
 	private static void Internal_UnregisterPollEventCallback() { }
 
-	[MonoPInvokeCallback(typeof(XrPollEventCallback))]
 	private static void OnXrPollEvent(XrEventDataBaseHeader* eventData) { }
 
 	private static void RegisterNativeCallback() { }

@@ -8,7 +8,6 @@ public class InputDevice : InputControl
 		EvaluateOnEveryRead = null,
 	}
 
-	[Flags]
 	internal enum DeviceFlags : int
 	{
 		UpdateBeforeRender = null,
@@ -57,7 +56,6 @@ public class InputDevice : InputControl
 		 get { } //Length: 16
 	}
 
-	[Obsolete("Use 'InputSystem.devices' instead. (UnityUpgradable) -> InputSystem.devices", False)]
 	public static ReadOnlyArray<InputDevice> all
 	{
 		 get { } //Length: 76
@@ -180,7 +178,7 @@ public class InputDevice : InputControl
 
 	internal void AddDeviceUsage(InternedString usage) { }
 
-	internal static TDevice Build(string layoutName = null, string layoutVariants = null, InputDeviceDescription deviceDescription = null, bool noPrecompiledLayouts = null) { }
+	internal static TValue Build(string layoutName = null, string layoutVariants = null, InputDeviceDescription deviceDescription = null, bool noPrecompiledLayouts = null) { }
 
 	internal void ClearDeviceUsages() { }
 
@@ -198,7 +196,7 @@ public class InputDevice : InputControl
 
 	protected virtual long ExecuteCommand(InputDeviceCommand* commandPtr) { }
 
-	public long ExecuteCommand(ref TCommand command) { }
+	public long ExecuteCommand(ref TControl command) { }
 
 	internal bool ExecuteDisableCommand() { }
 

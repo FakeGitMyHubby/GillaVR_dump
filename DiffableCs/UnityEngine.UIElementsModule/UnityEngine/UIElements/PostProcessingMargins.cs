@@ -2,41 +2,29 @@ namespace UnityEngine.UIElements;
 
 public struct PostProcessingMargins
 {
-	[DontCreateProperty]
-	[SerializeField]
 	private float m_Left; //Field offset: 0x0
-	[DontCreateProperty]
-	[SerializeField]
 	private float m_Top; //Field offset: 0x4
-	[DontCreateProperty]
-	[SerializeField]
 	private float m_Right; //Field offset: 0x8
-	[DontCreateProperty]
-	[SerializeField]
 	private float m_Bottom; //Field offset: 0xC
 
-	[CreateProperty]
 	public float bottom
 	{
 		 get { } //Length: 8
 		 set { } //Length: 8
 	}
 
-	[CreateProperty]
 	public float left
 	{
 		 get { } //Length: 8
 		 set { } //Length: 8
 	}
 
-	[CreateProperty]
 	public float right
 	{
 		 get { } //Length: 8
 		 set { } //Length: 8
 	}
 
-	[CreateProperty]
 	public float top
 	{
 		 get { } //Length: 8

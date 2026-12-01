@@ -1,8 +1,5 @@
 namespace UnityEngine;
 
-[NativeAsStruct]
-[NativeHeader("Runtime/Graphics/LightmapData.h")]
-[UsedByNativeCode]
 public sealed class LightmapData
 {
 	internal Texture2D m_Light; //Field offset: 0x10

@@ -1,14 +1,11 @@
 namespace UnityEngine;
 
-[Obsolete("Use SubsystemDescriptorWithProvider instead.", False)]
-public abstract class SubsystemDescriptor : T
+public abstract class SubsystemDescriptor : PlayFabRequestEvent<RedeemMicrosoftStoreInventoryItemsRequest>
 {
-	[CompilerGenerated]
 	private string <id>k__BackingField; //Field offset: 0x10
 
 	public string id
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
 	}
 
@@ -16,7 +13,6 @@ public abstract class SubsystemDescriptor : T
 
 	internal abstract ISubsystem CreateImpl() { }
 
-	[CompilerGenerated]
 	public string get_id() { }
 
 	private ISubsystem UnityEngine.ISubsystemDescriptor.Create() { }

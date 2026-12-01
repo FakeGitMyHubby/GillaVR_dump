@@ -1,6 +1,5 @@
 namespace Fusion;
 
-[AttributeUsage(256, AllowMultiple = True)]
 public class ErrorIfAttribute : DoIfAttributeBase
 {
 	public string Message; //Field offset: 0x48

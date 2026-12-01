@@ -2,7 +2,6 @@ namespace UnityEngine.UI;
 
 public static class LayoutUtility
 {
-	[CompilerGenerated]
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0

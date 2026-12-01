@@ -1,10 +1,7 @@
 namespace Newtonsoft.Json.Serialization;
 
-[Nullable(0)]
-[NullableContext(1)]
 internal class JsonSerializerInternalWriter : JsonSerializerInternalBase
 {
-	[Nullable(2)]
 	private Type _rootType; //Field offset: 0x38
 	private int _rootLevel; //Field offset: 0x40
 	private readonly List<object> _serializeStack; //Field offset: 0x48
@@ -13,12 +10,10 @@ internal class JsonSerializerInternalWriter : JsonSerializerInternalBase
 
 	private bool CalculatePropertyValues(JsonWriter writer, object value, JsonContainerContract contract, JsonProperty member, JsonProperty property, out JsonContract memberContract, out object memberValue) { }
 
-	[NullableContext(2)]
 	private bool CheckForCircularReference(JsonWriter writer, object value, JsonProperty property, JsonContract contract, JsonContainerContract containerContract, JsonProperty containerProperty) { }
 
 	private JsonContract GetContract(object value) { }
 
-	[NullableContext(2)]
 	private JsonContract GetContractSafe(object value) { }
 
 	private JsonSerializerProxy GetInternalSerializer() { }
@@ -43,10 +38,8 @@ internal class JsonSerializerInternalWriter : JsonSerializerInternalBase
 
 	private void OnSerializing(JsonWriter writer, JsonContract contract, object value) { }
 
-	[NullableContext(2)]
 	private Nullable<bool> ResolveIsReference(JsonContract contract, JsonProperty property, JsonContainerContract collectionContract, JsonProperty containerProperty) { }
 
-	[NullableContext(2)]
 	public void Serialize(JsonWriter jsonWriter, object value, Type objectType) { }
 
 	private void SerializeConvertable(JsonWriter writer, JsonConverter converter, object value, JsonContract contract, JsonContainerContract collectionContract, JsonProperty containerProperty) { }
@@ -69,21 +62,16 @@ internal class JsonSerializerInternalWriter : JsonSerializerInternalBase
 
 	private void SerializeString(JsonWriter writer, object value, JsonStringContract contract) { }
 
-	[NullableContext(2)]
 	private void SerializeValue(JsonWriter writer, object value, JsonContract valueContract, JsonProperty member, JsonContainerContract containerContract, JsonProperty containerProperty) { }
 
 	private bool ShouldSerialize(JsonWriter writer, JsonProperty property, object target) { }
 
-	[NullableContext(2)]
 	private bool ShouldWriteDynamicProperty(object memberValue) { }
 
-	[NullableContext(2)]
 	private bool ShouldWriteProperty(object memberValue, JsonObjectContract containerContract, JsonProperty property) { }
 
-	[NullableContext(2)]
 	private bool ShouldWriteReference(object value, JsonProperty property, JsonContract valueContract, JsonContainerContract collectionContract, JsonProperty containerProperty) { }
 
-	[NullableContext(2)]
 	private bool ShouldWriteType(TypeNameHandling typeNameHandlingFlag, JsonContract contract, JsonProperty member, JsonContainerContract containerContract, JsonProperty containerProperty) { }
 
 	internal static bool TryConvertToString(object value, Type type, out string s) { }

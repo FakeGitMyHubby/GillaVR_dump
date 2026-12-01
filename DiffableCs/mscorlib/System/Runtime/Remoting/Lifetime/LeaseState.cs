@@ -1,6 +1,5 @@
 namespace System.Runtime.Remoting.Lifetime;
 
-[ComVisible(True)]
 public enum LeaseState : int
 {
 	Null = null,

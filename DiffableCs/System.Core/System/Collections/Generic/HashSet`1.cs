@@ -1,10 +1,7 @@
 namespace System.Collections.Generic;
 
-[DebuggerDisplay("Count = {Count}")]
-[DebuggerTypeProxy(typeof(ICollectionDebugView`1))]
-public class HashSet`1 : IComparable<T>, T, IComparable<T>, T, IComparable<T>, T, IComparable<T>
+public class HashSet`1 : T, List<SerializedCommand>, T, List<SerializationErrorCallback>, T, List<SessionInfo>, T
 {
-	[CompilerGenerated]
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0

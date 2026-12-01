@@ -1,10 +1,8 @@
 namespace Liv.Lck.Core;
 
-[Preserve]
-public class LckCoreWrapper : T
+public class LckCoreWrapper : PlayFabRequestEvent<PublishDraftItemRequest>
 {
 
-	[Preserve]
 	public LckCoreWrapper() { }
 
 	private Task<Result<bool>> Liv.Lck.Core.ILckCore.CheckLoginCompletedAsync() { }

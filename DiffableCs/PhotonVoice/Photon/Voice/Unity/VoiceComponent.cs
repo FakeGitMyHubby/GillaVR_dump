@@ -1,6 +1,5 @@
 namespace Photon.Voice.Unity;
 
-[HelpURL("https://doc.photonengine.com/en-us/voice/v2")]
 public abstract class VoiceComponent : MonoBehaviour
 {
 	private VoiceComponentImpl impl; //Field offset: 0x20

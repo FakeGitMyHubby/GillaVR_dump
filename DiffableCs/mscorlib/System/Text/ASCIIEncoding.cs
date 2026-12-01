@@ -2,7 +2,6 @@ namespace System.Text;
 
 public class ASCIIEncoding : Encoding
 {
-	[CompilerGenerated]
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
@@ -25,7 +24,6 @@ public class ASCIIEncoding : Encoding
 
 	public override int GetByteCount(string chars) { }
 
-	[CLSCompliant(False)]
 	public override int GetByteCount(char* chars, int count) { }
 
 	internal override int GetByteCount(char* chars, int charCount, EncoderNLS encoder) { }
@@ -34,21 +32,18 @@ public class ASCIIEncoding : Encoding
 
 	public override int GetBytes(char[] chars, int charIndex, int charCount, byte[] bytes, int byteIndex) { }
 
-	[CLSCompliant(False)]
 	public override int GetBytes(char* chars, int charCount, byte* bytes, int byteCount) { }
 
 	internal override int GetBytes(char* chars, int charCount, byte* bytes, int byteCount, EncoderNLS encoder) { }
 
 	public override int GetCharCount(byte[] bytes, int index, int count) { }
 
-	[CLSCompliant(False)]
 	public override int GetCharCount(byte* bytes, int count) { }
 
 	internal override int GetCharCount(byte* bytes, int count, DecoderNLS decoder) { }
 
 	internal override int GetChars(byte* bytes, int byteCount, char* chars, int charCount, DecoderNLS decoder) { }
 
-	[CLSCompliant(False)]
 	public override int GetChars(byte* bytes, int byteCount, char* chars, int charCount) { }
 
 	public override int GetChars(byte[] bytes, int byteIndex, int byteCount, char[] chars, int charIndex) { }

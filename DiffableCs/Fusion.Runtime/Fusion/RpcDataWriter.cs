@@ -1,7 +1,5 @@
 namespace Fusion;
 
-[IsByRefLike]
-[Obsolete("Types with embedded references are not supported in this version of your compiler.", True)]
 internal struct RpcDataWriter
 {
 	private readonly Span<byte> _data; //Field offset: 0x0

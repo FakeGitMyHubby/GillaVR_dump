@@ -2,7 +2,6 @@ namespace Fusion.Statistics;
 
 public class FusionStatisticsForecastObjectStats : MonoBehaviour
 {
-	[CompilerGenerated]
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
@@ -19,15 +18,10 @@ public class FusionStatisticsForecastObjectStats : MonoBehaviour
 
 	}
 
-	[SerializeField]
 	private MultilineGraph _velocityCorrection; //Field offset: 0x20
-	[SerializeField]
 	private MultilineGraph _stallHeuristic; //Field offset: 0x28
-	[SerializeField]
 	private MultilineGraph _collisionEnterHeuristic; //Field offset: 0x30
-	[SerializeField]
 	private Text _title; //Field offset: 0x38
-	[SerializeField]
 	private Button _closeButton; //Field offset: 0x40
 	public NetworkId ID; //Field offset: 0x48
 	private BufferedDataReader<CollisionEnterData> _collisionEnterReader; //Field offset: 0x50

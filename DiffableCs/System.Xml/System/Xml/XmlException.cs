@@ -6,7 +6,6 @@ public class XmlException : SystemException
 	private string[] args; //Field offset: 0x98
 	private int lineNumber; //Field offset: 0xA0
 	private int linePosition; //Field offset: 0xA4
-	[OptionalField]
 	private string sourceUri; //Field offset: 0xA8
 	private string message; //Field offset: 0xB0
 

@@ -1,10 +1,8 @@
 namespace UnityEngine.InputSystem.Layouts;
 
-[DefaultMember("Item")]
 public class InputControlLayout
 {
-	[CompilerGenerated]
-	private sealed class <GetBaseLayouts>d__24 : T, <WaitForCompletion>d__15<T>, T, Action<T>, T
+	private sealed class <GetBaseLayouts>d__24 : IList<TContainer>, T, IList<TValue>, T, IList<IList<Vector2>>
 	{
 		private int <>1__state; //Field offset: 0x10
 		private InternedString <>2__current; //Field offset: 0x18
@@ -18,44 +16,34 @@ public class InputControlLayout
 
 		private InternedString System.Collections.Generic.IEnumerator<UnityEngine.InputSystem.Utilities.InternedString>.Current
 		{
-			[DebuggerHidden]
 			 get { } //Length: 12
 		}
 
 		private object System.Collections.IEnumerator.Current
 		{
-			[DebuggerHidden]
 			 get { } //Length: 92
 		}
 
-		[DebuggerHidden]
 		public <GetBaseLayouts>d__24(int <>1__state) { }
 
 		private bool MoveNext() { }
 
-		[DebuggerHidden]
 		private IEnumerator<InternedString> System.Collections.Generic.IEnumerable<UnityEngine.InputSystem.Utilities.InternedString>.GetEnumerator() { }
 
-		[DebuggerHidden]
 		private InternedString System.Collections.Generic.IEnumerator<UnityEngine.InputSystem.Utilities.InternedString>.get_Current() { }
 
-		[DebuggerHidden]
 		private IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
 
-		[DebuggerHidden]
 		private object System.Collections.IEnumerator.get_Current() { }
 
-		[DebuggerHidden]
 		private void System.Collections.IEnumerator.Reset() { }
 
-		[DebuggerHidden]
 		private void System.IDisposable.Dispose() { }
 
 	}
 
 	public class Builder
 	{
-		[CompilerGenerated]
 		private sealed class <>c
 		{
 			public static readonly <>c <>9; //Field offset: 0x0
@@ -69,18 +57,12 @@ public class InputControlLayout
 
 		}
 
-		[CompilerGenerated]
 		private string <name>k__BackingField; //Field offset: 0x10
-		[CompilerGenerated]
 		private string <displayName>k__BackingField; //Field offset: 0x18
-		[CompilerGenerated]
 		private Type <type>k__BackingField; //Field offset: 0x20
-		[CompilerGenerated]
 		private FourCC <stateFormat>k__BackingField; //Field offset: 0x28
-		[CompilerGenerated]
 		private int <stateSizeInBytes>k__BackingField; //Field offset: 0x2C
 		private string m_ExtendsLayout; //Field offset: 0x30
-		[CompilerGenerated]
 		private Nullable<bool> <updateBeforeRender>k__BackingField; //Field offset: 0x38
 		private int m_ControlCount; //Field offset: 0x3C
 		private ControlItem[] m_Controls; //Field offset: 0x40
@@ -92,9 +74,7 @@ public class InputControlLayout
 
 		public string displayName
 		{
-			[CompilerGenerated]
 			 get { } //Length: 8
-			[CompilerGenerated]
 			 set { } //Length: 8
 		}
 
@@ -106,41 +86,31 @@ public class InputControlLayout
 
 		public string name
 		{
-			[CompilerGenerated]
 			 get { } //Length: 8
-			[CompilerGenerated]
 			 set { } //Length: 8
 		}
 
 		public FourCC stateFormat
 		{
-			[CompilerGenerated]
 			 get { } //Length: 8
-			[CompilerGenerated]
 			 set { } //Length: 8
 		}
 
 		public int stateSizeInBytes
 		{
-			[CompilerGenerated]
 			 get { } //Length: 8
-			[CompilerGenerated]
 			 set { } //Length: 8
 		}
 
 		public Type type
 		{
-			[CompilerGenerated]
 			 get { } //Length: 8
-			[CompilerGenerated]
 			 set { } //Length: 8
 		}
 
 		public Nullable<bool> updateBeforeRender
 		{
-			[CompilerGenerated]
 			 get { } //Length: 8
-			[CompilerGenerated]
 			 set { } //Length: 8
 		}
 
@@ -154,44 +124,32 @@ public class InputControlLayout
 
 		public ReadOnlyArray<ControlItem> get_controls() { }
 
-		[CompilerGenerated]
 		public string get_displayName() { }
 
 		public string get_extendsLayout() { }
 
-		[CompilerGenerated]
 		public string get_name() { }
 
-		[CompilerGenerated]
 		public FourCC get_stateFormat() { }
 
-		[CompilerGenerated]
 		public int get_stateSizeInBytes() { }
 
-		[CompilerGenerated]
 		public Type get_type() { }
 
-		[CompilerGenerated]
 		public Nullable<bool> get_updateBeforeRender() { }
 
-		[CompilerGenerated]
 		public void set_displayName(string value) { }
 
 		public void set_extendsLayout(string value) { }
 
-		[CompilerGenerated]
 		public void set_name(string value) { }
 
-		[CompilerGenerated]
 		public void set_stateFormat(FourCC value) { }
 
-		[CompilerGenerated]
 		public void set_stateSizeInBytes(int value) { }
 
-		[CompilerGenerated]
 		public void set_type(Type value) { }
 
-		[CompilerGenerated]
 		public void set_updateBeforeRender(Nullable<bool> value) { }
 
 		public Builder WithDisplayName(string displayName) { }
@@ -218,7 +176,7 @@ public class InputControlLayout
 
 	}
 
-	internal struct CacheRefInstance : Action<TValue>
+	internal struct CacheRefInstance : T
 	{
 		public bool valid; //Field offset: 0x0
 
@@ -228,7 +186,6 @@ public class InputControlLayout
 
 	internal struct Collection
 	{
-		[CompilerGenerated]
 		private sealed class <>c
 		{
 			public static readonly <>c <>9; //Field offset: 0x0
@@ -291,7 +248,6 @@ public class InputControlLayout
 
 		public InternedString GetBaseLayoutName(InternedString layoutName) { }
 
-		[IteratorStateMachine(typeof(<GetBaseLayouts>d__24))]
 		public IEnumerable<InternedString> GetBaseLayouts(InternedString layout, bool includeSelf = null) { }
 
 		public Type GetControlTypeForLayout(InternedString layoutName) { }
@@ -318,102 +274,68 @@ public class InputControlLayout
 
 	public struct ControlItem
 	{
-		private class Select : T
+		private class Select : IList<T>
 		{
-			private SelectObservable<TSource, TResult> m_Observable; //Field offset: 0x0
-			private readonly IObserver<TResult> m_Observer; //Field offset: 0x0
+			private SelectObservable<TValue, TValue> m_Observable; //Field offset: 0x0
+			private readonly IObserver<TValue> m_Observer; //Field offset: 0x0
 
-			public Select(SelectObservable<TSource, TResult> observable, IObserver<TResult> observer) { }
+			public Select(SelectObservable<TValue, TValue> observable, IObserver<TValue> observer) { }
 
 			public void OnCompleted() { }
 
 			public void OnError(Exception error) { }
 
-			public void OnNext(TSource evt) { }
+			public void OnNext(TValue evt) { }
 
 		}
 
-		[CompilerGenerated]
 		private InternedString <name>k__BackingField; //Field offset: 0x0
-		[CompilerGenerated]
 		private InternedString <layout>k__BackingField; //Field offset: 0x10
-		[CompilerGenerated]
 		private InternedString <variants>k__BackingField; //Field offset: 0x20
-		[CompilerGenerated]
 		private string <useStateFrom>k__BackingField; //Field offset: 0x30
-		[CompilerGenerated]
 		private string <displayName>k__BackingField; //Field offset: 0x38
-		[CompilerGenerated]
 		private string <shortDisplayName>k__BackingField; //Field offset: 0x40
-		[CompilerGenerated]
 		private ReadOnlyArray<InternedString> <usages>k__BackingField; //Field offset: 0x48
-		[CompilerGenerated]
 		private ReadOnlyArray<InternedString> <aliases>k__BackingField; //Field offset: 0x58
-		[CompilerGenerated]
 		private ReadOnlyArray<NamedValue> <parameters>k__BackingField; //Field offset: 0x68
-		[CompilerGenerated]
 		private ReadOnlyArray<NameAndParameters> <processors>k__BackingField; //Field offset: 0x78
-		[CompilerGenerated]
 		private uint <offset>k__BackingField; //Field offset: 0x88
-		[CompilerGenerated]
 		private uint <bit>k__BackingField; //Field offset: 0x8C
-		[CompilerGenerated]
 		private uint <sizeInBits>k__BackingField; //Field offset: 0x90
-		[CompilerGenerated]
 		private FourCC <format>k__BackingField; //Field offset: 0x94
-		[CompilerGenerated]
 		private Flags <flags>k__BackingField; //Field offset: 0x98
-		[CompilerGenerated]
 		private int <arraySize>k__BackingField; //Field offset: 0x9C
-		[CompilerGenerated]
 		private PrimitiveValue <defaultState>k__BackingField; //Field offset: 0xA0
-		[CompilerGenerated]
 		private PrimitiveValue <minValue>k__BackingField; //Field offset: 0xB0
-		[CompilerGenerated]
 		private PrimitiveValue <maxValue>k__BackingField; //Field offset: 0xC0
 
 		public ReadOnlyArray<InternedString> aliases
 		{
-			[CompilerGenerated]
-			[IsReadOnly]
 			 get { } //Length: 12
-			[CompilerGenerated]
 			internal set { } //Length: 12
 		}
 
 		public int arraySize
 		{
-			[CompilerGenerated]
-			[IsReadOnly]
 			 get { } //Length: 8
-			[CompilerGenerated]
 			internal set { } //Length: 8
 		}
 
 		public uint bit
 		{
-			[CompilerGenerated]
-			[IsReadOnly]
 			 get { } //Length: 8
-			[CompilerGenerated]
 			internal set { } //Length: 8
 		}
 
 		public PrimitiveValue defaultState
 		{
-			[CompilerGenerated]
-			[IsReadOnly]
 			 get { } //Length: 12
-			[CompilerGenerated]
 			internal set { } //Length: 8
 		}
 
 		public string displayName
 		{
-			[CompilerGenerated]
-			[IsReadOnly]
 			 get { } //Length: 8
-			[CompilerGenerated]
 			internal set { } //Length: 8
 		}
 
@@ -425,19 +347,13 @@ public class InputControlLayout
 
 		private Flags flags
 		{
-			[CompilerGenerated]
-			[IsReadOnly]
 			 get { } //Length: 8
-			[CompilerGenerated]
 			 set { } //Length: 8
 		}
 
 		public FourCC format
 		{
-			[CompilerGenerated]
-			[IsReadOnly]
 			 get { } //Length: 8
-			[CompilerGenerated]
 			internal set { } //Length: 8
 		}
 
@@ -472,140 +388,90 @@ public class InputControlLayout
 
 		public InternedString layout
 		{
-			[CompilerGenerated]
-			[IsReadOnly]
 			 get { } //Length: 12
-			[CompilerGenerated]
 			internal set { } //Length: 12
 		}
 
 		public PrimitiveValue maxValue
 		{
-			[CompilerGenerated]
-			[IsReadOnly]
 			 get { } //Length: 12
-			[CompilerGenerated]
 			internal set { } //Length: 8
 		}
 
 		public PrimitiveValue minValue
 		{
-			[CompilerGenerated]
-			[IsReadOnly]
 			 get { } //Length: 12
-			[CompilerGenerated]
 			internal set { } //Length: 8
 		}
 
 		public InternedString name
 		{
-			[CompilerGenerated]
-			[IsReadOnly]
 			 get { } //Length: 12
-			[CompilerGenerated]
 			internal set { } //Length: 16
 		}
 
 		public uint offset
 		{
-			[CompilerGenerated]
-			[IsReadOnly]
 			 get { } //Length: 8
-			[CompilerGenerated]
 			internal set { } //Length: 8
 		}
 
 		public ReadOnlyArray<NamedValue> parameters
 		{
-			[CompilerGenerated]
-			[IsReadOnly]
 			 get { } //Length: 12
-			[CompilerGenerated]
 			internal set { } //Length: 12
 		}
 
 		public ReadOnlyArray<NameAndParameters> processors
 		{
-			[CompilerGenerated]
-			[IsReadOnly]
 			 get { } //Length: 12
-			[CompilerGenerated]
 			internal set { } //Length: 12
 		}
 
 		public string shortDisplayName
 		{
-			[CompilerGenerated]
-			[IsReadOnly]
 			 get { } //Length: 8
-			[CompilerGenerated]
 			internal set { } //Length: 8
 		}
 
 		public uint sizeInBits
 		{
-			[CompilerGenerated]
-			[IsReadOnly]
 			 get { } //Length: 8
-			[CompilerGenerated]
 			internal set { } //Length: 8
 		}
 
 		public ReadOnlyArray<InternedString> usages
 		{
-			[CompilerGenerated]
-			[IsReadOnly]
 			 get { } //Length: 12
-			[CompilerGenerated]
 			internal set { } //Length: 12
 		}
 
 		public string useStateFrom
 		{
-			[CompilerGenerated]
-			[IsReadOnly]
 			 get { } //Length: 8
-			[CompilerGenerated]
 			internal set { } //Length: 8
 		}
 
 		public InternedString variants
 		{
-			[CompilerGenerated]
-			[IsReadOnly]
 			 get { } //Length: 12
-			[CompilerGenerated]
 			internal set { } //Length: 12
 		}
 
-		[CompilerGenerated]
-		[IsReadOnly]
 		public ReadOnlyArray<InternedString> get_aliases() { }
 
-		[CompilerGenerated]
-		[IsReadOnly]
 		public int get_arraySize() { }
 
-		[CompilerGenerated]
-		[IsReadOnly]
 		public uint get_bit() { }
 
-		[CompilerGenerated]
-		[IsReadOnly]
 		public PrimitiveValue get_defaultState() { }
 
-		[CompilerGenerated]
-		[IsReadOnly]
 		public string get_displayName() { }
 
 		public bool get_dontReset() { }
 
-		[CompilerGenerated]
-		[IsReadOnly]
 		private Flags get_flags() { }
 
-		[CompilerGenerated]
-		[IsReadOnly]
 		public FourCC get_format() { }
 
 		public bool get_isArray() { }
@@ -618,77 +484,46 @@ public class InputControlLayout
 
 		public bool get_isSynthetic() { }
 
-		[CompilerGenerated]
-		[IsReadOnly]
 		public InternedString get_layout() { }
 
-		[CompilerGenerated]
-		[IsReadOnly]
 		public PrimitiveValue get_maxValue() { }
 
-		[CompilerGenerated]
-		[IsReadOnly]
 		public PrimitiveValue get_minValue() { }
 
-		[CompilerGenerated]
-		[IsReadOnly]
 		public InternedString get_name() { }
 
-		[CompilerGenerated]
-		[IsReadOnly]
 		public uint get_offset() { }
 
-		[CompilerGenerated]
-		[IsReadOnly]
 		public ReadOnlyArray<NamedValue> get_parameters() { }
 
-		[CompilerGenerated]
-		[IsReadOnly]
 		public ReadOnlyArray<NameAndParameters> get_processors() { }
 
-		[CompilerGenerated]
-		[IsReadOnly]
 		public string get_shortDisplayName() { }
 
-		[CompilerGenerated]
-		[IsReadOnly]
 		public uint get_sizeInBits() { }
 
-		[CompilerGenerated]
-		[IsReadOnly]
 		public ReadOnlyArray<InternedString> get_usages() { }
 
-		[CompilerGenerated]
-		[IsReadOnly]
 		public string get_useStateFrom() { }
 
-		[CompilerGenerated]
-		[IsReadOnly]
 		public InternedString get_variants() { }
 
 		public ControlItem Merge(ControlItem other) { }
 
-		[CompilerGenerated]
 		internal void set_aliases(ReadOnlyArray<InternedString> value) { }
 
-		[CompilerGenerated]
 		internal void set_arraySize(int value) { }
 
-		[CompilerGenerated]
 		internal void set_bit(uint value) { }
 
-		[CompilerGenerated]
 		internal void set_defaultState(PrimitiveValue value) { }
 
-		[CompilerGenerated]
 		internal void set_displayName(string value) { }
 
 		internal void set_dontReset(bool value) { }
 
-		[CompilerGenerated]
 		private void set_flags(Flags value) { }
 
-		[CompilerGenerated]
 		internal void set_format(FourCC value) { }
 
 		internal void set_isFirstDefinedInThisLayout(bool value) { }
@@ -699,47 +534,34 @@ public class InputControlLayout
 
 		internal void set_isSynthetic(bool value) { }
 
-		[CompilerGenerated]
 		internal void set_layout(InternedString value) { }
 
-		[CompilerGenerated]
 		internal void set_maxValue(PrimitiveValue value) { }
 
-		[CompilerGenerated]
 		internal void set_minValue(PrimitiveValue value) { }
 
-		[CompilerGenerated]
 		internal void set_name(InternedString value) { }
 
-		[CompilerGenerated]
 		internal void set_offset(uint value) { }
 
-		[CompilerGenerated]
 		internal void set_parameters(ReadOnlyArray<NamedValue> value) { }
 
-		[CompilerGenerated]
 		internal void set_processors(ReadOnlyArray<NameAndParameters> value) { }
 
-		[CompilerGenerated]
 		internal void set_shortDisplayName(string value) { }
 
-		[CompilerGenerated]
 		internal void set_sizeInBits(uint value) { }
 
-		[CompilerGenerated]
 		internal void set_usages(ReadOnlyArray<InternedString> value) { }
 
-		[CompilerGenerated]
 		internal void set_useStateFrom(string value) { }
 
-		[CompilerGenerated]
 		internal void set_variants(InternedString value) { }
 
 	}
 
 	private class ControlItemJson
 	{
-		[CompilerGenerated]
 		private sealed class <>c
 		{
 			public static readonly <>c <>9; //Field offset: 0x0
@@ -791,7 +613,6 @@ public class InputControlLayout
 
 	}
 
-	[Flags]
 	private enum Flags : int
 	{
 		IsGenericTypeOfDevice = null,
@@ -806,7 +627,6 @@ public class InputControlLayout
 	{
 		public struct ControlBuilder
 		{
-			[Flags]
 			private enum Flags : int
 			{
 				isModifyingExistingControl = null,
@@ -891,12 +711,10 @@ public class InputControlLayout
 
 	public class LayoutNotFoundException : Exception
 	{
-		[CompilerGenerated]
 		private readonly string <layout>k__BackingField; //Field offset: 0x90
 
 		public string layout
 		{
-			[CompilerGenerated]
 			 get { } //Length: 8
 		}
 
@@ -910,7 +728,6 @@ public class InputControlLayout
 
 		protected LayoutNotFoundException(SerializationInfo info, StreamingContext context) { }
 
-		[CompilerGenerated]
 		public string get_layout() { }
 
 	}
@@ -1048,7 +865,6 @@ public class InputControlLayout
 
 	private InputControlLayout(string name, Type type) { }
 
-	[CompilerGenerated]
 	private bool <MergeLayout>b__77_0(ControlItem x) { }
 
 	private static void AddControlItems(Type type, List<ControlItem> controlLayouts, string layoutName) { }

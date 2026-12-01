@@ -1,6 +1,6 @@
 namespace Fusion;
 
-public class NetworkObjectInitializerUnity : T
+public class NetworkObjectInitializerUnity : IStyleValue<List<T>>
 {
 
 	public NetworkObjectInitializerUnity() { }

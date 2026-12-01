@@ -1,7 +1,6 @@
 namespace System.ComponentModel;
 
-[DefaultMember("Item")]
-public class EventDescriptorCollection : T2, T, T2
+public class EventDescriptorCollection : IEqualityComparer<PluginContractKey>, T, IEqualityComparer<Scene>
 {
 	private static class CultureInfoMapper
 	{
@@ -22,14 +21,11 @@ public class EventDescriptorCollection : T2, T, T2
 	private bool _eventsOwned; //Field offset: 0x28
 	private bool _needSort; //Field offset: 0x29
 	private readonly bool _readOnly; //Field offset: 0x2A
-	[CompilerGenerated]
 	private int <Count>k__BackingField; //Field offset: 0x2C
 
 	public int Count
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		private set { } //Length: 8
 	}
 
@@ -94,7 +90,6 @@ public class EventDescriptorCollection : T2, T, T2
 
 	public virtual EventDescriptor Find(string name, bool ignoreCase) { }
 
-	[CompilerGenerated]
 	public int get_Count() { }
 
 	public virtual EventDescriptor get_Item(int index) { }
@@ -115,7 +110,6 @@ public class EventDescriptorCollection : T2, T, T2
 
 	public void RemoveAt(int index) { }
 
-	[CompilerGenerated]
 	private void set_Count(int value) { }
 
 	public virtual EventDescriptorCollection Sort(IComparer comparer) { }

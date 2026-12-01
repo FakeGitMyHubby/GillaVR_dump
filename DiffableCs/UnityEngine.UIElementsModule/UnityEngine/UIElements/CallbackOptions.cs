@@ -1,6 +1,5 @@
 namespace UnityEngine.UIElements;
 
-[Flags]
 public enum CallbackOptions : int
 {
 	Default = null,

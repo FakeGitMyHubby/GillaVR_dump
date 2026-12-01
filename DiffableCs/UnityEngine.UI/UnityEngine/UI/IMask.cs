@@ -1,7 +1,5 @@
 namespace UnityEngine.UI;
 
-[EditorBrowsable(1)]
-[Obsolete("Not supported anymore.", True)]
 public interface IMask
 {
 

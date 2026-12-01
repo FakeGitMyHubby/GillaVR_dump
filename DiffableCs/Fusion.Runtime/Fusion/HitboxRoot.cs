@@ -1,12 +1,7 @@
 namespace Fusion;
 
-[AddComponentMenu("Fusion/Lag Compensation/Hitbox Root")]
-[DisallowMultipleComponent]
-[HelpURL("https://doc.photonengine.com/fusion/v2/manual/advanced/lag-compensation")]
-[NetworkBehaviourWeaved(1)]
 public class HitboxRoot : NetworkBehaviour
 {
-	[Flags]
 	public enum ConfigFlags : int
 	{
 		ReinitializeHitboxesBeforeRegistration = null,
@@ -15,7 +10,7 @@ public class HitboxRoot : NetworkBehaviour
 		Default = null,
 	}
 
-	internal class HitboxComparerX : T
+	internal class HitboxComparerX : IPropertyBag<TContainer[]>
 	{
 
 		public HitboxComparerX() { }
@@ -24,7 +19,7 @@ public class HitboxRoot : NetworkBehaviour
 
 	}
 
-	internal class HitboxComparerY : Action<long>
+	internal class HitboxComparerY : T
 	{
 
 		public HitboxComparerY() { }
@@ -43,20 +38,11 @@ public class HitboxRoot : NetworkBehaviour
 
 	private const int WORD_COUNT = null; //Field offset: 0x0
 	public const int MAX_HITBOXES = null; //Field offset: 0x0
-	[InlineHelp]
 	public ConfigFlags Config; //Field offset: 0x68
-	[InlineHelp]
-	[Unit(16)]
 	public float BroadRadius; //Field offset: 0x6C
-	[InlineHelp]
 	public Vector3 Offset; //Field offset: 0x70
-	[InlineHelp]
 	public Color GizmosColor; //Field offset: 0x7C
-	[InlineHelp]
-	[Space(4)]
 	public Hitbox[] Hitboxes; //Field offset: 0x90
-	[CompilerGenerated]
-	[DebuggerBrowsable(0)]
 	private HitboxManager <Manager>k__BackingField; //Field offset: 0x98
 	internal Transform CachedTransform; //Field offset: 0xA0
 
@@ -73,9 +59,7 @@ public class HitboxRoot : NetworkBehaviour
 
 	public HitboxManager Manager
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		internal set { } //Length: 8
 	}
 
@@ -98,14 +82,12 @@ public class HitboxRoot : NetworkBehaviour
 
 	public bool get_InInterest() { }
 
-	[CompilerGenerated]
 	public HitboxManager get_Manager() { }
 
 	internal bool get_Registered() { }
 
 	internal Bounds GetBounds() { }
 
-	[EditorButton("Find Hitboxes", 1, 0, False)]
 	public void InitHitboxes() { }
 
 	public bool IsHitboxActive(Hitbox hitbox) { }
@@ -118,14 +100,12 @@ public class HitboxRoot : NetworkBehaviour
 
 	public void set_HitboxRootActive(bool value) { }
 
-	[CompilerGenerated]
 	internal void set_Manager(HitboxManager value) { }
 
 	public void SetHitboxActive(Hitbox hitbox, bool setActive) { }
 
 	internal void SetHitboxActiveFastUnchecked(Hitbox hitbox, bool setActive) { }
 
-	[EditorButton("Quick Set BroadRadius", 2, 0, True)]
 	public void SetMinBoundingRadius() { }
 
 }

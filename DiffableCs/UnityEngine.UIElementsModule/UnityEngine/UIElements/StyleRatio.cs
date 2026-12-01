@@ -1,6 +1,6 @@
 namespace UnityEngine.UIElements;
 
-public struct StyleRatio : TValue, T
+public struct StyleRatio : IEnumerator<T>, T
 {
 	private Ratio m_Value; //Field offset: 0x0
 	private StyleKeyword m_Keyword; //Field offset: 0x4

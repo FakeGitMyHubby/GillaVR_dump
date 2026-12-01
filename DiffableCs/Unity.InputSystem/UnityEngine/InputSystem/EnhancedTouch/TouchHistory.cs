@@ -1,9 +1,7 @@
 namespace UnityEngine.InputSystem.EnhancedTouch;
 
-[DefaultMember("Item")]
-public struct TouchHistory : T13, T, T13, T
+public struct TouchHistory : T, IEquatable<AdjustmentRule>, T, IEventWithResult<TResult>
 {
-	[CompilerGenerated]
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0

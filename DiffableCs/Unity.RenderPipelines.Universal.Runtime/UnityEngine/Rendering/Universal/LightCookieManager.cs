@@ -1,8 +1,7 @@
 namespace UnityEngine.Rendering.Universal;
 
-internal class LightCookieManager : AlignOfHelper<GeometryPoolHandle>
+internal class LightCookieManager : T
 {
-	[CompilerGenerated]
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
@@ -105,8 +104,6 @@ internal class LightCookieManager : AlignOfHelper<GeometryPoolHandle>
 
 	}
 
-	[DefaultMember("Item")]
-	[IsReadOnly]
 	private struct WorkSlice`1
 	{
 		private readonly T[] m_Data; //Field offset: 0x0
@@ -155,7 +152,6 @@ internal class LightCookieManager : AlignOfHelper<GeometryPoolHandle>
 	private int m_CookieSizeDivisor; //Field offset: 0x48
 	private uint m_PrevCookieRequestPixelCount; //Field offset: 0x4C
 	private int m_PrevWarnFrame; //Field offset: 0x50
-	[CompilerGenerated]
 	private bool <IsKeywordLightCookieEnabled>k__BackingField; //Field offset: 0x54
 
 	internal RTHandle AdditionalLightsCookieAtlasTexture
@@ -165,9 +161,7 @@ internal class LightCookieManager : AlignOfHelper<GeometryPoolHandle>
 
 	internal bool IsKeywordLightCookieEnabled
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		private set { } //Length: 8
 	}
 
@@ -195,7 +189,6 @@ internal class LightCookieManager : AlignOfHelper<GeometryPoolHandle>
 
 	internal RTHandle get_AdditionalLightsCookieAtlasTexture() { }
 
-	[CompilerGenerated]
 	internal bool get_IsKeywordLightCookieEnabled() { }
 
 	public int GetLightCookieShaderDataIndex(int visibleLightIndex) { }
@@ -208,7 +201,6 @@ internal class LightCookieManager : AlignOfHelper<GeometryPoolHandle>
 
 	public bool isInitialized() { }
 
-	[CompilerGenerated]
 	private void set_IsKeywordLightCookieEnabled(bool value) { }
 
 	public void Setup(CommandBuffer cmd, UniversalLightData lightData) { }

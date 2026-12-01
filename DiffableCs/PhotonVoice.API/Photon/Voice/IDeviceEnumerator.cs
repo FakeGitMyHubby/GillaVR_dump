@@ -1,6 +1,6 @@
 namespace Photon.Voice;
 
-public interface IDeviceEnumerator : T, IEnumerator<KVPair<TKey, TValue>>, T
+public interface IDeviceEnumerator : ParallelForJobStruct<RegisterNewMeshesJob>, T, ParallelForJobStruct<UpdateLODGroupDataJob>
 {
 
 	public string Error

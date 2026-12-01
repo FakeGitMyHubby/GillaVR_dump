@@ -1,6 +1,5 @@
 namespace System.Xml.Serialization;
 
-[AttributeUsage(10624, AllowMultiple = True)]
 public class XmlAnyElementAttribute : Attribute
 {
 	private string elementName; //Field offset: 0x10

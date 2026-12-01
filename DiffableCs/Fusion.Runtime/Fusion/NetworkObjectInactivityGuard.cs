@@ -1,6 +1,5 @@
 namespace Fusion;
 
-[AddComponentMenu(null)]
 internal class NetworkObjectInactivityGuard : Behaviour
 {
 	public NetworkObject Object; //Field offset: 0x20

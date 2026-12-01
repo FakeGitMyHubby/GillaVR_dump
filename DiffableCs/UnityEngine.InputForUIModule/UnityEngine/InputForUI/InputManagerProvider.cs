@@ -1,8 +1,7 @@
 namespace UnityEngine.InputForUI;
 
-internal class InputManagerProvider : T
+internal class InputManagerProvider : PlayFabRequestEvent<LoginWithEmailAddressRequest>
 {
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass8_0
 	{
 		public EventConsumer handler; //Field offset: 0x10
@@ -13,7 +12,7 @@ internal class InputManagerProvider : T
 
 	}
 
-	private struct ButtonEventsIterator : IEquatable<TKey>
+	private struct ButtonEventsIterator : T
 	{
 		private uint _mask; //Field offset: 0x0
 		private int _bit; //Field offset: 0x4
@@ -118,7 +117,7 @@ internal class InputManagerProvider : T
 
 	}
 
-	private class Input : T
+	private class Input : PlayFabRequestEvent<LoginWithEmailAddressRequest>
 	{
 
 		public string compositionString

@@ -1,6 +1,6 @@
 namespace System.Runtime.CompilerServices;
 
-public class StrongBox`1 : IComparable<T>
+public class StrongBox`1 : T
 {
 	public T Value; //Field offset: 0x0
 

@@ -1,6 +1,6 @@
 namespace Mono.Security.X509;
 
-public class X509Certificate : T
+public class X509Certificate : PlayFabRequestEvent<ConsumePS5EntitlementsRequest>
 {
 	private static string encoding_error; //Field offset: 0x0
 	internal const string OID_ECC = null; //Field offset: 0x0

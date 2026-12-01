@@ -1,7 +1,6 @@
 namespace UnityEngine.UIElements.Layout;
 
-[DefaultMember("Item")]
-internal struct LayoutNode : TValue
+internal struct LayoutNode : IEnumerator<Column>
 {
 	private readonly LayoutDataAccess m_Access; //Field offset: 0x0
 	private readonly UnmanagedDataHandle m_Handle; //Field offset: 0x38
@@ -160,7 +159,6 @@ internal struct LayoutNode : TValue
 		 set { } //Length: 108
 	}
 
-	[IsReadOnly]
 	private LayoutData ReadOnlyStyle
 	{
 		 get { } //Length: 184

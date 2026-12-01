@@ -2,7 +2,7 @@ namespace System.Runtime.Serialization;
 
 internal static class SerializationEventsCache
 {
-	private class DictionaryEnumerator : TValue, T
+	private class DictionaryEnumerator : IDictionary<object, object>, T
 	{
 		private MessageDictionary _methodDictionary; //Field offset: 0x10
 		private IDictionaryEnumerator _hashtableEnum; //Field offset: 0x18

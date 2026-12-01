@@ -1,6 +1,5 @@
 namespace System.Threading;
 
-[ComVisible(True)]
 public sealed class RegisteredWaitHandle : MarshalByRefObject
 {
 	private WaitHandle _waitObject; //Field offset: 0x18
@@ -17,7 +16,6 @@ public sealed class RegisteredWaitHandle : MarshalByRefObject
 
 	private void DoCallBack(object timedOut) { }
 
-	[ComVisible(True)]
 	public bool Unregister(WaitHandle waitObject) { }
 
 	internal void Wait(object state) { }

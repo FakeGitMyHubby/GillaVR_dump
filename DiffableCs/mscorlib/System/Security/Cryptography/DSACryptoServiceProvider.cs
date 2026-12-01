@@ -1,7 +1,6 @@
 namespace System.Security.Cryptography;
 
-[ComVisible(True)]
-public sealed class DSACryptoServiceProvider : DSA, PassData
+public sealed class DSACryptoServiceProvider : DSA, IDataReader<T>
 {
 	private const int PROV_DSS_DH = null; //Field offset: 0x0
 	private static bool useMachineKeyStore; //Field offset: 0x0
@@ -12,8 +11,6 @@ public sealed class DSACryptoServiceProvider : DSA, PassData
 	private bool m_disposed; //Field offset: 0x2B
 	private DSAManaged dsa; //Field offset: 0x30
 
-	[ComVisible(False)]
-	[MonoTODO("call into KeyPairPersistence to get details")]
 	public CspKeyContainerInfo CspKeyContainerInfo
 	{
 		 get { } //Length: 8
@@ -35,7 +32,6 @@ public sealed class DSACryptoServiceProvider : DSA, PassData
 		 set { } //Length: 8
 	}
 
-	[ComVisible(False)]
 	public bool PublicOnly
 	{
 		 get { } //Length: 24
@@ -68,7 +64,6 @@ public sealed class DSACryptoServiceProvider : DSA, PassData
 
 	protected override void Dispose(bool disposing) { }
 
-	[ComVisible(False)]
 	public byte[] ExportCspBlob(bool includePrivateParameters) { }
 
 	public override DSAParameters ExportParameters(bool includePrivateParameters) { }
@@ -93,7 +88,6 @@ public sealed class DSACryptoServiceProvider : DSA, PassData
 
 	protected override byte[] HashData(byte[] data, int offset, int count, HashAlgorithmName hashAlgorithm) { }
 
-	[ComVisible(False)]
 	public void ImportCspBlob(byte[] keyBlob) { }
 
 	public override void ImportParameters(DSAParameters parameters) { }

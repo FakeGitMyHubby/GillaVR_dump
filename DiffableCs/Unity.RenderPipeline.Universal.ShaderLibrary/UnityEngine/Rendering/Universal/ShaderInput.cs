@@ -12,7 +12,6 @@ public static class ShaderInput
 
 	}
 
-	[Obsolete("ShaderInput.ShadowData was deprecated. Shadow slice matrices and per-light shadow parameters are now passed to the GPU using entries in buffers m_AdditionalLightsWorldToShadow_SSBO and m_AdditionalShadowParams_SSBO. #from(2021.1) #breakingFrom(2023.1)", True)]
 	public struct ShadowData
 	{
 		public Matrix4x4 worldToShadowMatrix; //Field offset: 0x0

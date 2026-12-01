@@ -2,7 +2,6 @@ namespace System.Linq.Expressions.Interpreter;
 
 internal class LightLambda
 {
-	[CompilerGenerated]
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
@@ -140,37 +139,37 @@ internal class LightLambda
 
 	public object Run(object[] arguments) { }
 
-	internal TRet Run0() { }
+	internal T Run0() { }
 
-	internal TRet Run1(T0 arg0) { }
+	internal TRet Run1(TRet arg0) { }
 
-	internal TRet Run10(T0 arg0, T1 arg1, T2 arg2, T3 arg3, T4 arg4, T5 arg5, T6 arg6, T7 arg7, T8 arg8, T9 arg9) { }
+	internal T8 Run10(T7 arg0, T8 arg1, T0 arg2, T1 arg3, T2 arg4, T3 arg5, T4 arg6, T5 arg7, T6 arg8, T7 arg9) { }
 
-	internal TRet Run11(T0 arg0, T1 arg1, T2 arg2, T3 arg3, T4 arg4, T5 arg5, T6 arg6, T7 arg7, T8 arg8, T9 arg9, T10 arg10) { }
+	internal T9 Run11(T8 arg0, T9 arg1, T0 arg2, T1 arg3, T2 arg4, T3 arg5, T4 arg6, T5 arg7, T6 arg8, T7 arg9, T8 arg10) { }
 
-	internal TRet Run12(T0 arg0, T1 arg1, T2 arg2, T3 arg3, T4 arg4, T5 arg5, T6 arg6, T7 arg7, T8 arg8, T9 arg9, T10 arg10, T11 arg11) { }
+	internal T10 Run12(T9 arg0, T10 arg1, T0 arg2, T1 arg3, T2 arg4, T3 arg5, T4 arg6, T5 arg7, T6 arg8, T7 arg9, T8 arg10, T9 arg11) { }
 
-	internal TRet Run13(T0 arg0, T1 arg1, T2 arg2, T3 arg3, T4 arg4, T5 arg5, T6 arg6, T7 arg7, T8 arg8, T9 arg9, T10 arg10, T11 arg11, T12 arg12) { }
+	internal T11 Run13(T10 arg0, T11 arg1, T0 arg2, T1 arg3, T2 arg4, T3 arg5, T4 arg6, T5 arg7, T6 arg8, T7 arg9, T8 arg10, T9 arg11, T10 arg12) { }
 
-	internal TRet Run14(T0 arg0, T1 arg1, T2 arg2, T3 arg3, T4 arg4, T5 arg5, T6 arg6, T7 arg7, T8 arg8, T9 arg9, T10 arg10, T11 arg11, T12 arg12, T13 arg13) { }
+	internal T12 Run14(T11 arg0, T12 arg1, T0 arg2, T1 arg3, T2 arg4, T3 arg5, T4 arg6, T5 arg7, T6 arg8, T7 arg9, T8 arg10, T9 arg11, T10 arg12, T11 arg13) { }
 
-	internal TRet Run15(T0 arg0, T1 arg1, T2 arg2, T3 arg3, T4 arg4, T5 arg5, T6 arg6, T7 arg7, T8 arg8, T9 arg9, T10 arg10, T11 arg11, T12 arg12, T13 arg13, T14 arg14) { }
+	internal T13 Run15(T12 arg0, T13 arg1, T0 arg2, T1 arg3, T2 arg4, T3 arg5, T4 arg6, T5 arg7, T6 arg8, T7 arg9, T8 arg10, T9 arg11, T10 arg12, T11 arg13, T12 arg14) { }
 
-	internal TRet Run2(T0 arg0, T1 arg1) { }
+	internal T0 Run2(TRet arg0, T0 arg1) { }
 
-	internal TRet Run3(T0 arg0, T1 arg1, T2 arg2) { }
+	internal T1 Run3(T0 arg0, T1 arg1, T0 arg2) { }
 
-	internal TRet Run4(T0 arg0, T1 arg1, T2 arg2, T3 arg3) { }
+	internal T2 Run4(T1 arg0, T2 arg1, T0 arg2, T1 arg3) { }
 
-	internal TRet Run5(T0 arg0, T1 arg1, T2 arg2, T3 arg3, T4 arg4) { }
+	internal T3 Run5(T2 arg0, T3 arg1, T0 arg2, T1 arg3, T2 arg4) { }
 
-	internal TRet Run6(T0 arg0, T1 arg1, T2 arg2, T3 arg3, T4 arg4, T5 arg5) { }
+	internal T4 Run6(T3 arg0, T4 arg1, T0 arg2, T1 arg3, T2 arg4, T3 arg5) { }
 
-	internal TRet Run7(T0 arg0, T1 arg1, T2 arg2, T3 arg3, T4 arg4, T5 arg5, T6 arg6) { }
+	internal T5 Run7(T4 arg0, T5 arg1, T0 arg2, T1 arg3, T2 arg4, T3 arg5, T4 arg6) { }
 
-	internal TRet Run8(T0 arg0, T1 arg1, T2 arg2, T3 arg3, T4 arg4, T5 arg5, T6 arg6, T7 arg7) { }
+	internal T6 Run8(T5 arg0, T6 arg1, T0 arg2, T1 arg3, T2 arg4, T3 arg5, T4 arg6, T5 arg7) { }
 
-	internal TRet Run9(T0 arg0, T1 arg1, T2 arg2, T3 arg3, T4 arg4, T5 arg5, T6 arg6, T7 arg7, T8 arg8) { }
+	internal T7 Run9(T6 arg0, T7 arg1, T0 arg2, T1 arg3, T2 arg4, T3 arg5, T4 arg6, T5 arg7, T6 arg8) { }
 
 	public object RunVoid(object[] arguments) { }
 
@@ -178,35 +177,35 @@ internal class LightLambda
 
 	internal void RunVoid1(T0 arg0) { }
 
-	internal void RunVoid10(T0 arg0, T1 arg1, T2 arg2, T3 arg3, T4 arg4, T5 arg5, T6 arg6, T7 arg7, T8 arg8, T9 arg9) { }
+	internal void RunVoid10(T9 arg0, TRet arg1, T0 arg2, T1 arg3, T2 arg4, T3 arg5, T4 arg6, T5 arg7, T6 arg8, T7 arg9) { }
 
-	internal void RunVoid11(T0 arg0, T1 arg1, T2 arg2, T3 arg3, T4 arg4, T5 arg5, T6 arg6, T7 arg7, T8 arg8, T9 arg9, T10 arg10) { }
+	internal void RunVoid11(T10 arg0, TRet arg1, T0 arg2, T1 arg3, T2 arg4, T3 arg5, T4 arg6, T5 arg7, T6 arg8, T7 arg9, T8 arg10) { }
 
-	internal void RunVoid12(T0 arg0, T1 arg1, T2 arg2, T3 arg3, T4 arg4, T5 arg5, T6 arg6, T7 arg7, T8 arg8, T9 arg9, T10 arg10, T11 arg11) { }
+	internal void RunVoid12(T11 arg0, TRet arg1, T0 arg2, T1 arg3, T2 arg4, T3 arg5, T4 arg6, T5 arg7, T6 arg8, T7 arg9, T8 arg10, T9 arg11) { }
 
-	internal void RunVoid13(T0 arg0, T1 arg1, T2 arg2, T3 arg3, T4 arg4, T5 arg5, T6 arg6, T7 arg7, T8 arg8, T9 arg9, T10 arg10, T11 arg11, T12 arg12) { }
+	internal void RunVoid13(T12 arg0, TRet arg1, T0 arg2, T1 arg3, T2 arg4, T3 arg5, T4 arg6, T5 arg7, T6 arg8, T7 arg9, T8 arg10, T9 arg11, T10 arg12) { }
 
-	internal void RunVoid14(T0 arg0, T1 arg1, T2 arg2, T3 arg3, T4 arg4, T5 arg5, T6 arg6, T7 arg7, T8 arg8, T9 arg9, T10 arg10, T11 arg11, T12 arg12, T13 arg13) { }
+	internal void RunVoid14(T13 arg0, TRet arg1, T0 arg2, T1 arg3, T2 arg4, T3 arg5, T4 arg6, T5 arg7, T6 arg8, T7 arg9, T8 arg10, T9 arg11, T10 arg12, T11 arg13) { }
 
-	internal void RunVoid15(T0 arg0, T1 arg1, T2 arg2, T3 arg3, T4 arg4, T5 arg5, T6 arg6, T7 arg7, T8 arg8, T9 arg9, T10 arg10, T11 arg11, T12 arg12, T13 arg13, T14 arg14) { }
+	internal void RunVoid15(T14 arg0, TRet arg1, T0 arg2, T1 arg3, T2 arg4, T3 arg5, T4 arg6, T5 arg7, T6 arg8, T7 arg9, T8 arg10, T9 arg11, T10 arg12, T11 arg13, T12 arg14) { }
 
-	internal void RunVoid2(T0 arg0, T1 arg1) { }
+	internal void RunVoid2(T1 arg0, TRet arg1) { }
 
-	internal void RunVoid3(T0 arg0, T1 arg1, T2 arg2) { }
+	internal void RunVoid3(T2 arg0, TRet arg1, T0 arg2) { }
 
-	internal void RunVoid4(T0 arg0, T1 arg1, T2 arg2, T3 arg3) { }
+	internal void RunVoid4(T3 arg0, TRet arg1, T0 arg2, T1 arg3) { }
 
-	internal void RunVoid5(T0 arg0, T1 arg1, T2 arg2, T3 arg3, T4 arg4) { }
+	internal void RunVoid5(T4 arg0, TRet arg1, T0 arg2, T1 arg3, T2 arg4) { }
 
-	internal void RunVoid6(T0 arg0, T1 arg1, T2 arg2, T3 arg3, T4 arg4, T5 arg5) { }
+	internal void RunVoid6(T5 arg0, TRet arg1, T0 arg2, T1 arg3, T2 arg4, T3 arg5) { }
 
-	internal void RunVoid7(T0 arg0, T1 arg1, T2 arg2, T3 arg3, T4 arg4, T5 arg5, T6 arg6) { }
+	internal void RunVoid7(T6 arg0, TRet arg1, T0 arg2, T1 arg3, T2 arg4, T3 arg5, T4 arg6) { }
 
-	internal void RunVoid8(T0 arg0, T1 arg1, T2 arg2, T3 arg3, T4 arg4, T5 arg5, T6 arg6, T7 arg7) { }
+	internal void RunVoid8(T7 arg0, TRet arg1, T0 arg2, T1 arg3, T2 arg4, T3 arg5, T4 arg6, T5 arg7) { }
 
-	internal void RunVoid9(T0 arg0, T1 arg1, T2 arg2, T3 arg3, T4 arg4, T5 arg5, T6 arg6, T7 arg7, T8 arg8) { }
+	internal void RunVoid9(T8 arg0, TRet arg1, T0 arg2, T1 arg3, T2 arg4, T3 arg5, T4 arg6, T5 arg7, T6 arg8) { }
 
-	internal void RunVoidRef2(ref T0 arg0, ref T1 arg1) { }
+	internal void RunVoidRef2(ref T13 arg0, ref T14 arg1) { }
 
 }
 

@@ -1,6 +1,6 @@
 namespace UnityEngine.XR.OpenXR.NativeTypes;
 
-public struct XrExtent2Df : T
+public struct XrExtent2Df : List<SkinnedMeshRenderer>
 {
 	public float Width; //Field offset: 0x0
 	public float Height; //Field offset: 0x4

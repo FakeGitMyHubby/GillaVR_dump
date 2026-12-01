@@ -1,6 +1,6 @@
 namespace Liv.Lck;
 
-internal class LckAudioCaptureFMODAndUnity : MonoBehaviour, IComparable<BigInteger>
+internal class LckAudioCaptureFMODAndUnity : MonoBehaviour, T
 {
 	private GCHandle _mObjHandle; //Field offset: 0x20
 	private readonly AudioBuffer _tmpRemixBuffer; //Field offset: 0x28

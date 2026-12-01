@@ -1,7 +1,5 @@
 namespace Newtonsoft.Json.Converters;
 
-[Nullable(0)]
-[NullableContext(1)]
 public class XmlNodeConverter : JsonConverter
 {
 	internal static readonly List<IXmlNode> EmptyChildNodes; //Field offset: 0x0
@@ -12,48 +10,32 @@ public class XmlNodeConverter : JsonConverter
 	private const string SignificantWhitespaceName = null; //Field offset: 0x0
 	private const string DeclarationName = null; //Field offset: 0x0
 	private const string JsonNamespaceUri = null; //Field offset: 0x0
-	[CompilerGenerated]
-	[Nullable(2)]
 	private string <DeserializeRootElementName>k__BackingField; //Field offset: 0x10
-	[CompilerGenerated]
 	private bool <WriteArrayAttribute>k__BackingField; //Field offset: 0x18
-	[CompilerGenerated]
 	private bool <OmitRootObject>k__BackingField; //Field offset: 0x19
-	[CompilerGenerated]
 	private bool <EncodeSpecialCharacters>k__BackingField; //Field offset: 0x1A
 
-	[Nullable(2)]
 	public string DeserializeRootElementName
 	{
-		[CompilerGenerated]
-		[NullableContext(2)]
 		 get { } //Length: 8
-		[CompilerGenerated]
-		[NullableContext(2)]
 		 set { } //Length: 8
 	}
 
 	public bool EncodeSpecialCharacters
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		 set { } //Length: 8
 	}
 
 	public bool OmitRootObject
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		 set { } //Length: 8
 	}
 
 	public bool WriteArrayAttribute
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		 set { } //Length: 8
 	}
 
@@ -83,17 +65,12 @@ public class XmlNodeConverter : JsonConverter
 
 	private void DeserializeValue(JsonReader reader, IXmlDocument document, XmlNamespaceManager manager, string propertyName, IXmlNode currentNode) { }
 
-	[CompilerGenerated]
-	[NullableContext(2)]
 	public string get_DeserializeRootElementName() { }
 
-	[CompilerGenerated]
 	public bool get_EncodeSpecialCharacters() { }
 
-	[CompilerGenerated]
 	public bool get_OmitRootObject() { }
 
-	[CompilerGenerated]
 	public bool get_WriteArrayAttribute() { }
 
 	private string GetPropertyName(IXmlNode node, XmlNamespaceManager manager) { }
@@ -122,17 +99,12 @@ public class XmlNodeConverter : JsonConverter
 
 	private void SerializeNode(JsonWriter writer, IXmlNode node, XmlNamespaceManager manager, bool writePropertyName) { }
 
-	[CompilerGenerated]
-	[NullableContext(2)]
 	public void set_DeserializeRootElementName(string value) { }
 
-	[CompilerGenerated]
 	public void set_EncodeSpecialCharacters(bool value) { }
 
-	[CompilerGenerated]
 	public void set_OmitRootObject(bool value) { }
 
-	[CompilerGenerated]
 	public void set_WriteArrayAttribute(bool value) { }
 
 	private bool ShouldReadInto(JsonReader reader) { }

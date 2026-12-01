@@ -1,7 +1,6 @@
 namespace UnityEngine.Rendering;
 
-[DefaultMember("Item")]
-internal struct EmbeddedArray64`1 : T
+internal struct EmbeddedArray64`1 : List<VersionInfo>
 {
 	private FixedList64Bytes<T> m_FixedArray; //Field offset: 0x0
 	private UnsafeList<T> m_List; //Field offset: 0x0

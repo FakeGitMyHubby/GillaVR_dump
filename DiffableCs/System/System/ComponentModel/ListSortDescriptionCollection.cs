@@ -1,7 +1,6 @@
 namespace System.ComponentModel;
 
-[DefaultMember("Item")]
-public class ListSortDescriptionCollection : T2, T, T2
+public class ListSortDescriptionCollection : IEqualityComparer<ElementPropertyPair>, T, IEquatable<TFirst>
 {
 	private ArrayList _sorts; //Field offset: 0x10
 

@@ -23,10 +23,8 @@ public sealed class ExceptionDispatchInfo
 
 	public Exception get_SourceException() { }
 
-	[StackTraceHidden]
 	public void Throw() { }
 
-	[StackTraceHidden]
 	public static void Throw(Exception source) { }
 
 }

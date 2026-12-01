@@ -41,7 +41,7 @@ internal sealed class ExpressionStringBuilder : ExpressionVisitor
 
 	protected internal override Expression VisitDefault(DefaultExpression node) { }
 
-	private void VisitExpressions(char open, ReadOnlyCollection<T> expressions, char close) { }
+	private void VisitExpressions(char open, ReadOnlyCollection<TDelegate> expressions, char close) { }
 
 	private void VisitExpressions(char open, ReadOnlyCollection<T> expressions, char close, string seperator) { }
 

@@ -1,10 +1,8 @@
 namespace Liv.Lck;
 
-[DefaultExecutionOrder(-900)]
 public class LckServiceInitializer : MonoBehaviour
 {
-	[CompilerGenerated]
-	private struct <SetEchoEnabledAsync>d__94 : T
+	private struct <SetEchoEnabledAsync>d__94 : List<Vertex>
 	{
 		public int <>1__state; //Field offset: 0x0
 		public AsyncTaskMethodBuilder<LckResult> <>t__builder; //Field offset: 0x8
@@ -14,12 +12,10 @@ public class LckServiceInitializer : MonoBehaviour
 
 		private void MoveNext() { }
 
-		[DebuggerHidden]
 		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
-	[SerializeReference]
 	private LckQualityConfig _qualityConfig; //Field offset: 0x20
 
 	public LckServiceInitializer() { }

@@ -1,6 +1,6 @@
 namespace Liv.Lck;
 
-internal class LckAudioCapture : MonoBehaviour, IComparable<ValueTuple<T1, T2, T3, T4, T5, T6>>
+internal class LckAudioCapture : MonoBehaviour, T
 {
 	private bool _captureAudio; //Field offset: 0x20
 	private AudioBuffer _audioBuffer; //Field offset: 0x28

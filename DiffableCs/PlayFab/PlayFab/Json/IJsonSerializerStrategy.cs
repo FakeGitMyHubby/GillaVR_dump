@@ -1,6 +1,5 @@
 namespace PlayFab.Json;
 
-[GeneratedCode("simple-json", "1.0.0")]
 public interface IJsonSerializerStrategy
 {
 

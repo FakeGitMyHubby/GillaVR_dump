@@ -1,6 +1,5 @@
 namespace UnityEngine.Experimental.Rendering;
 
-[IsReadOnly]
 internal struct XRView
 {
 	internal readonly Matrix4x4 projMatrix; //Field offset: 0x0

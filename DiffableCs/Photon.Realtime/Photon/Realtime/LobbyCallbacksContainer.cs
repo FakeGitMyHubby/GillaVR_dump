@@ -1,6 +1,6 @@
 namespace Photon.Realtime;
 
-internal class LobbyCallbacksContainer : IEnumerator<PlayerRef>
+internal class LobbyCallbacksContainer : T
 {
 	private readonly RealtimeClient client; //Field offset: 0x28
 

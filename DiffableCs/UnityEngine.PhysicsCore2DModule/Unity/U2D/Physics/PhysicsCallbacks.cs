@@ -1,26 +1,21 @@
 namespace Unity.U2D.Physics;
 
-[IsReadOnly]
-[MovedFrom(True, "UnityEngine.LowLevelPhysics2D", "UnityEngine.Physics2DModule", null)]
 public struct PhysicsCallbacks
 {
-	[IsReadOnly]
-	public struct BodyUpdateCallbackTargets : T
+	public struct BodyUpdateCallbackTargets : PlayFabRequestEvent<GetTradeStatusRequest>
 	{
-		public struct SetBitIterator : IEquatable<T>, T, IEquatable<T>, T, IEquatable<T>
+		public struct SetBitIterator : T, PlayFabRequestEvent<GetTimeRequest>, T, PlayFabRequestEvent<GetToxModRequest>, T
 		{
 			private int m_BitIndex; //Field offset: 0x0
 			private ulong bitMask; //Field offset: 0x8
 
 			private int System.Collections.Generic.IEnumerator<System.Int32>.Current
 			{
-				[IsReadOnly]
 				 get { } //Length: 8
 			}
 
 			private object System.Collections.IEnumerator.Current
 			{
-				[IsReadOnly]
 				 get { } //Length: 40
 			}
 
@@ -28,19 +23,16 @@ public struct PhysicsCallbacks
 
 			public IEnumerator<int> GetEnumerator() { }
 
-			[IsReadOnly]
 			private int System.Collections.Generic.IEnumerator<System.Int32>.get_Current() { }
 
 			private IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
 
-			[IsReadOnly]
 			private object System.Collections.IEnumerator.get_Current() { }
 
 			private bool System.Collections.IEnumerator.MoveNext() { }
 
 			private void System.Collections.IEnumerator.Reset() { }
 
-			[IsReadOnly]
 			private void System.IDisposable.Dispose() { }
 
 		}
@@ -58,10 +50,8 @@ public struct PhysicsCallbacks
 
 	}
 
-	[IsReadOnly]
-	public struct ContactCallbackTargets : T
+	public struct ContactCallbackTargets : PlayFabRequestEvent<GetTransactionHistoryRequest>
 	{
-		[IsReadOnly]
 		public struct ContactBeginTarget
 		{
 			private readonly ContactBeginEvent m_BeginEvent; //Field offset: 0x0
@@ -89,7 +79,6 @@ public struct PhysicsCallbacks
 
 		}
 
-		[IsReadOnly]
 		public struct TriggerEndTarget
 		{
 			private readonly TriggerEndEvent m_EndEvent; //Field offset: 0x0
@@ -200,7 +189,6 @@ public struct PhysicsCallbacks
 
 	}
 
-	[IsReadOnly]
 	public struct JointThresholdTarget
 	{
 		private readonly JointThresholdEvent m_JointThresholdEvent; //Field offset: 0x0
@@ -221,10 +209,8 @@ public struct PhysicsCallbacks
 
 	}
 
-	[IsReadOnly]
-	public struct TriggerCallbackTargets : IEquatable<T>
+	public struct TriggerCallbackTargets : T
 	{
-		[IsReadOnly]
 		public struct BodyUpdateTarget
 		{
 			private readonly BodyUpdateEvent m_BodyUpdateEvent; //Field offset: 0x0
@@ -245,7 +231,6 @@ public struct PhysicsCallbacks
 
 		}
 
-		[IsReadOnly]
 		public struct TriggerBeginTarget
 		{
 			private readonly TriggerBeginEvent m_BeginEvent; //Field offset: 0x0

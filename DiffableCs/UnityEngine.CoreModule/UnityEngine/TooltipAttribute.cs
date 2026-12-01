@@ -1,6 +1,5 @@
 namespace UnityEngine;
 
-[AttributeUsage(32767, Inherited = True, AllowMultiple = False)]
 public class TooltipAttribute : PropertyAttribute
 {
 	public readonly string tooltip; //Field offset: 0x18

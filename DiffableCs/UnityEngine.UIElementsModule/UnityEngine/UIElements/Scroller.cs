@@ -2,7 +2,6 @@ namespace UnityEngine.UIElements;
 
 public class Scroller : VisualElement
 {
-	[CompilerGenerated]
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
@@ -26,16 +25,11 @@ public class Scroller : VisualElement
 	public static readonly string sliderUssClassName; //Field offset: 0x278
 	public static readonly string lowButtonUssClassName; //Field offset: 0x280
 	public static readonly string highButtonUssClassName; //Field offset: 0x288
-	[CompilerGenerated]
 	private Action<float> valueChanged; //Field offset: 0x1B0
-	[CompilerGenerated]
 	private readonly Slider <slider>k__BackingField; //Field offset: 0x1B8
-	[CompilerGenerated]
 	private readonly RepeatButton <lowButton>k__BackingField; //Field offset: 0x1C0
-	[CompilerGenerated]
 	private readonly RepeatButton <highButton>k__BackingField; //Field offset: 0x1C8
 
-	[CreateProperty]
 	public SliderDirection direction
 	{
 		 get { } //Length: 188
@@ -44,11 +38,9 @@ public class Scroller : VisualElement
 
 	public RepeatButton highButton
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
 	}
 
-	[CreateProperty]
 	public float highValue
 	{
 		 get { } //Length: 72
@@ -57,11 +49,9 @@ public class Scroller : VisualElement
 
 	public RepeatButton lowButton
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
 	}
 
-	[CreateProperty]
 	public float lowValue
 	{
 		 get { } //Length: 72
@@ -70,11 +60,9 @@ public class Scroller : VisualElement
 
 	public Slider slider
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
 	}
 
-	[CreateProperty]
 	public float value
 	{
 		 get { } //Length: 32
@@ -89,17 +77,14 @@ public class Scroller : VisualElement
 
 	public SliderDirection get_direction() { }
 
-	[CompilerGenerated]
 	public RepeatButton get_highButton() { }
 
 	public float get_highValue() { }
 
-	[CompilerGenerated]
 	public RepeatButton get_lowButton() { }
 
 	public float get_lowValue() { }
 
-	[CompilerGenerated]
 	public Slider get_slider() { }
 
 	public float get_value() { }

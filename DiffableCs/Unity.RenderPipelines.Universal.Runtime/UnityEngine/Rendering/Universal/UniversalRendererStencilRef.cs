@@ -1,6 +1,5 @@
 namespace UnityEngine.Rendering.Universal;
 
-[Flags]
 public enum UniversalRendererStencilRef : int
 {
 	CrossFadeStencilRef_0 = null,

@@ -1,6 +1,5 @@
 namespace System.Linq.Expressions.Interpreter;
 
-[IsReadOnly]
 internal struct InterpretedFrameInfo
 {
 	private readonly string _methodName; //Field offset: 0x0

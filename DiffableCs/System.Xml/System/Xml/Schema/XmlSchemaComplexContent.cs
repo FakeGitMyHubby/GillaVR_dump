@@ -6,21 +6,17 @@ public class XmlSchemaComplexContent : XmlSchemaContentModel
 	private bool isMixed; //Field offset: 0x58
 	private bool hasMixedAttribute; //Field offset: 0x59
 
-	[XmlElement("restriction", typeof(XmlSchemaComplexContentRestriction))]
-	[XmlElement("extension", typeof(XmlSchemaComplexContentExtension))]
 	public override XmlSchemaContent Content
 	{
 		 get { } //Length: 8
 		 set { } //Length: 8
 	}
 
-	[XmlIgnore]
 	internal bool HasMixedAttribute
 	{
 		 get { } //Length: 8
 	}
 
-	[XmlAttribute("mixed")]
 	public bool IsMixed
 	{
 		 get { } //Length: 8

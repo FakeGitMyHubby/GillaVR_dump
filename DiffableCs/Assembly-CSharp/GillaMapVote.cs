@@ -1,36 +1,43 @@
 //Type is in global namespace
 
-[ExecuteAlways]
 public class GillaMapVote : MonoBehaviour
 {
-	[CompilerGenerated]
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
 		public static Func<Renderer, Canvas> <>9__65_0; //Field offset: 0x8
 		public static Func<MapEntry, Color32[]> <>9__65_1; //Field offset: 0x10
 		public static Func<MapEntry, bool> <>9__67_0; //Field offset: 0x18
-		public static Func<KeyValuePair<PlayerRef, byte>, int> <>9__105_1; //Field offset: 0x20
-		public static Func<int, int> <>9__105_2; //Field offset: 0x28
-		public static Func<KeyValuePair<PlayerRef, byte>, bool> <>9__106_0; //Field offset: 0x30
-		public static Func<KeyValuePair<PlayerRef, byte>, int> <>9__106_1; //Field offset: 0x38
-		public static Func<int, int> <>9__106_2; //Field offset: 0x40
+		public static Func<KeyValuePair<PlayerRef, byte>, int> <>9__112_0; //Field offset: 0x20
+		public static Func<int, int> <>9__112_1; //Field offset: 0x28
+		public static Func<KeyValuePair<PlayerRef, byte>, int> <>9__125_1; //Field offset: 0x30
+		public static Func<int, int> <>9__125_2; //Field offset: 0x38
+		public static Func<KeyValuePair<PlayerRef, byte>, bool> <>9__126_0; //Field offset: 0x40
+		public static Func<KeyValuePair<PlayerRef, byte>, int> <>9__126_1; //Field offset: 0x48
+		public static Func<int, int> <>9__126_2; //Field offset: 0x50
+		public static Func<byte, string> <>9__138_1; //Field offset: 0x58
 
 		private static <>c() { }
 
 		public <>c() { }
 
-		internal bool <ApeNumber>b__106_0(KeyValuePair<PlayerRef, byte> kv) { }
+		internal bool <ApeNumber>b__126_0(KeyValuePair<PlayerRef, byte> kv) { }
 
-		internal int <ApeNumber>b__106_1(KeyValuePair<PlayerRef, byte> kv) { }
+		internal int <ApeNumber>b__126_1(KeyValuePair<PlayerRef, byte> kv) { }
 
-		internal int <ApeNumber>b__106_2(int i) { }
+		internal int <ApeNumber>b__126_2(int i) { }
+
+		internal int <EveryoneNumber>b__112_0(KeyValuePair<PlayerRef, byte> kv) { }
+
+		internal int <EveryoneNumber>b__112_1(int i) { }
 
 		internal bool <LeftMode>b__67_0(MapEntry m) { }
 
-		internal int <MonsterIndex>b__105_1(KeyValuePair<PlayerRef, byte> kv) { }
+		internal string <ModePickWords>b__138_1(byte m) { }
 
-		internal int <MonsterIndex>b__105_2(int i) { }
+		internal int <MonsterIndex>b__125_1(KeyValuePair<PlayerRef, byte> kv) { }
+
+		internal int <MonsterIndex>b__125_2(int i) { }
 
 		internal Canvas <OnEnable>b__65_0(Renderer r) { }
 
@@ -38,52 +45,63 @@ public class GillaMapVote : MonoBehaviour
 
 	}
 
-	[CompilerGenerated]
-	private sealed class <>c__DisplayClass105_0
+	private sealed class <>c__DisplayClass125_0
 	{
 		public GillaModeRound round; //Field offset: 0x10
 
-		public <>c__DisplayClass105_0() { }
+		public <>c__DisplayClass125_0() { }
 
 		internal bool <MonsterIndex>b__0(KeyValuePair<PlayerRef, byte> kv) { }
 
 	}
 
-	[CompilerGenerated]
-	private sealed class <Start>d__58 : T, T, T
+	private sealed class <>c__DisplayClass128_0
+	{
+		public GillaModeRound round; //Field offset: 0x10
+
+		public <>c__DisplayClass128_0() { }
+
+		internal string <Draw>b__0(int m) { }
+
+	}
+
+	private sealed class <>c__DisplayClass138_0
+	{
+		public int players; //Field offset: 0x10
+
+		public <>c__DisplayClass138_0() { }
+
+		internal bool <ModePickWords>b__0(byte m) { }
+
+	}
+
+	private sealed class <Start>d__59 : T, Func<LckServiceProvider, TService>, T
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
 		public GillaLoading <>4__this; //Field offset: 0x20
-		private int <i>5__2; //Field offset: 0x28
+		private int <ringStrip>5__2; //Field offset: 0x28
 
 		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
-			[DebuggerHidden]
 			 get { } //Length: 8
 		}
 
 		private object System.Collections.IEnumerator.Current
 		{
-			[DebuggerHidden]
 			 get { } //Length: 8
 		}
 
-		[DebuggerHidden]
-		public <Start>d__58(int <>1__state) { }
+		public <Start>d__59(int <>1__state) { }
 
 		private bool MoveNext() { }
 
-		[DebuggerHidden]
 		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
-		[DebuggerHidden]
 		private object System.Collections.IEnumerator.get_Current() { }
 
-		[DebuggerHidden]
 		private void System.Collections.IEnumerator.Reset() { }
 
-		[DebuggerHidden]
 		private void System.IDisposable.Dispose() { }
 
 	}
@@ -120,33 +138,16 @@ public class GillaMapVote : MonoBehaviour
 	public class MapEntry
 	{
 		public string label; //Field offset: 0x10
-		[Tooltip("A picture of it (readable: drawn into its panel).")]
 		public Texture2D preview; //Field offset: 0x18
-		[Tooltip("Its cover art, Lethal Ape Redux's way (a shot of it, its name big across it), full colour on its panel over where the picture is (GillaSetup.MapCover); with none, the picture's drawn on the screen.")]
 		public Texture2D cover; //Field offset: 0x20
-		[Tooltip("Where the apes start, one each in turn.")]
 		public Transform[] apeSpawns; //Field offset: 0x28
-		[Tooltip("Where the monster starts.")]
 		public Transform monsterSpawn; //Field offset: 0x30
 
 		public MapEntry() { }
 
 	}
 
-	public const string TheirTurnLineTwo = null; //Field offset: 0x0
-	private const int PH = null; //Field offset: 0x0
-	private const int PW = null; //Field offset: 0x0
-	private const string TheirTurn = null; //Field offset: 0x0
-	public const string TheirTurnLine = null; //Field offset: 0x0
-	public const string TogetherIn = null; //Field offset: 0x0
-	[CompilerGenerated]
 	private static GillaMapVote <Instance>k__BackingField; //Field offset: 0x0
-	private const int Solid = null; //Field offset: 0x0
-	private const int BW = null; //Field offset: 0x0
-	public const float DoorStep = null; //Field offset: 0x0
-	public const float MonsterApart = null; //Field offset: 0x0
-	private const int MostLamps = null; //Field offset: 0x0
-	private const int BH = null; //Field offset: 0x0
 	private static readonly int BaseMap; //Field offset: 0x8
 	private static readonly Color32 Black; //Field offset: 0xC
 	private static readonly Color32 Scan; //Field offset: 0x10
@@ -159,43 +160,34 @@ public class GillaMapVote : MonoBehaviour
 	private static readonly Color32[] WhiteText; //Field offset: 0x30
 	private static readonly Color32[] PickedText; //Field offset: 0x38
 	private static readonly Color32[] DimText; //Field offset: 0x40
-	[CompilerGenerated]
-	private static int <RoundsPlayed>k__BackingField; //Field offset: 0x48
-	private static readonly Vector3[] Around; //Field offset: 0x50
-	private static readonly string[] GillaFigure; //Field offset: 0x58
-	private static readonly Color32 MonsterRed; //Field offset: 0x60
-	private static readonly Color32 MonsterFace; //Field offset: 0x64
-	private static readonly Color32 GillaWhite; //Field offset: 0x68
-	private static readonly Color32 GillaFace; //Field offset: 0x6C
-	private static readonly Color32 Infected; //Field offset: 0x70
-	private static readonly Color32 InfectedFace; //Field offset: 0x74
-	private static MaterialPropertyBlock coverBlock; //Field offset: 0x78
-	private static readonly int BaseColor; //Field offset: 0x80
-	[Header("Parts (GillaSetup.MapVote builds them)")]
+	private static readonly byte[] PanelModes; //Field offset: 0x48
+	private static int <RoundsPlayed>k__BackingField; //Field offset: 0x50
+	private static readonly Vector3[] Around; //Field offset: 0x58
+	private static int <Mimicked>k__BackingField; //Field offset: 0x60
+	private static int <MimicHid>k__BackingField; //Field offset: 0x64
+	private static readonly string[] GillaFigure; //Field offset: 0x68
+	private static readonly Color32 MonsterRed; //Field offset: 0x70
+	private static readonly Color32 MonsterFace; //Field offset: 0x74
+	private static readonly Color32 GillaWhite; //Field offset: 0x78
+	private static readonly Color32 GillaFace; //Field offset: 0x7C
+	private static readonly Color32 Infected; //Field offset: 0x80
+	private static readonly Color32 InfectedFace; //Field offset: 0x84
+	private static MaterialPropertyBlock coverBlock; //Field offset: 0x88
+	private static readonly int BaseColor; //Field offset: 0x90
 	public MapEntry[] maps; //Field offset: 0x20
-	[Tooltip("Poke one to vote for its map (the same order as the maps).")]
 	public PressKey[] panels; //Field offset: 0x28
 	public Renderer[] panelScreens; //Field offset: 0x30
-	[Tooltip("Each panel's cover: a quad over its screen's picture (the same order).")]
 	public Renderer[] panelCovers; //Field offset: 0x38
-	[Tooltip("The board over them.")]
 	public Renderer board; //Field offset: 0x40
-	[Tooltip("Where you're put back in the lobby.")]
 	public Transform lobby; //Field offset: 0x48
-	[Tooltip("The round on the network (Gilla_ModeRound): the room's master client spawns it.")]
 	public NetworkObject roundPrefab; //Field offset: 0x50
-	[Tooltip("Assets/Gilla/Fonts: the titles' (PixelOperatorHB8), everything else's (GillaLCD).")]
 	public TextAsset titleFont; //Field offset: 0x58
-	[Tooltip("Assets/Gilla/Fonts: the titles' (PixelOperatorHB8), everything else's (GillaLCD).")]
 	public TextAsset textFont; //Field offset: 0x60
-	[Tooltip("The monster the hunter plays (MonsterCatalog's name) if they haven't picked another on GILLA-LAB's MONSTERS tab (MonsterChoice).")]
 	public string monsterName; //Field offset: 0x68
 	public AudioClip tickSound; //Field offset: 0x70
 	public AudioClip startSound; //Field offset: 0x78
 	public AudioClip apesWinSound; //Field offset: 0x80
-	[CompilerGenerated]
 	private string <ShownLine>k__BackingField; //Field offset: 0x88
-	[CompilerGenerated]
 	private string <ShownWords>k__BackingField; //Field offset: 0x90
 	private Canvas boardCanvas; //Field offset: 0x98
 	private Canvas[] panelCanvas; //Field offset: 0xA0
@@ -214,6 +206,9 @@ public class GillaMapVote : MonoBehaviour
 	private float nextCheck; //Field offset: 0xE0
 	private float nextDraw; //Field offset: 0xE4
 	private string drawn; //Field offset: 0xE8
+	private bool mimicWasDown; //Field offset: 0xF0
+	private float mimicSwitchedAt; //Field offset: 0xF4
+	private Transform mimicStart; //Field offset: 0xF8
 
 	public static bool HuntingApes
 	{
@@ -227,10 +222,25 @@ public class GillaMapVote : MonoBehaviour
 
 	public static GillaMapVote Instance
 	{
-		[CompilerGenerated]
 		 get { } //Length: 88
-		[CompilerGenerated]
 		private set { } //Length: 104
+	}
+
+	public static string MimicButtonName
+	{
+		 get { } //Length: 8
+	}
+
+	public static int MimicHid
+	{
+		 get { } //Length: 88
+		private set { } //Length: 92
+	}
+
+	public static int Mimicked
+	{
+		 get { } //Length: 88
+		private set { } //Length: 92
 	}
 
 	public static bool OutOfHunt
@@ -240,25 +250,19 @@ public class GillaMapVote : MonoBehaviour
 
 	public static int RoundsPlayed
 	{
-		[CompilerGenerated]
 		 get { } //Length: 88
-		[CompilerGenerated]
 		private set { } //Length: 92
 	}
 
 	public string ShownLine
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		private set { } //Length: 8
 	}
 
 	public string ShownWords
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		private set { } //Length: 8
 	}
 
@@ -266,8 +270,9 @@ public class GillaMapVote : MonoBehaviour
 
 	public GillaMapVote() { }
 
-	[CompilerGenerated]
-	internal static Color32 <DrawModePanel>g__Shade|118_0(Color32 c32, ref <>c__DisplayClass118_0 unnamed_param_1) { }
+	internal static Color32 <DrawModePanel>g__Shade|140_0(Color32 c32, ref <>c__DisplayClass140_0 unnamed_param_1) { }
+
+	private bool <OnPanels>b__71_0(int m) { }
 
 	private void Announce(GillaModeRound round) { }
 
@@ -291,7 +296,11 @@ public class GillaMapVote : MonoBehaviour
 
 	private void DrawModePanel(Canvas c, int i, GillaModeRound round, byte myMode) { }
 
-	private static void Figure(Canvas c, string[] rows, int x, int y, int scale, Color32 colour, Color32 face) { }
+	private void DrawModesCard(Canvas c, int i, GillaModeRound round) { }
+
+	private static int EveryoneNumber(GillaModeRound round, PlayerRef me) { }
+
+	private static void Figure(Canvas c, string[] rows, int x, int y, int scale, Color32 colour, Color32 face, Nullable<Color32> eyes = null) { }
 
 	private static Vector3 Flat(Vector3 v) { }
 
@@ -301,18 +310,20 @@ public class GillaMapVote : MonoBehaviour
 
 	public static bool get_InHunt() { }
 
-	[CompilerGenerated]
 	public static GillaMapVote get_Instance() { }
+
+	public static string get_MimicButtonName() { }
+
+	public static int get_MimicHid() { }
+
+	public static int get_Mimicked() { }
 
 	public static bool get_OutOfHunt() { }
 
-	[CompilerGenerated]
 	public static int get_RoundsPlayed() { }
 
-	[CompilerGenerated]
 	public string get_ShownLine() { }
 
-	[CompilerGenerated]
 	public string get_ShownWords() { }
 
 	private void GoIn(GillaModeRound round, bool hunter, int number) { }
@@ -325,9 +336,17 @@ public class GillaMapVote : MonoBehaviour
 
 	private void MakeRound(NetworkRunner runner) { }
 
+	public int MapOnPanel(int panel) { }
+
+	private static bool MimicButton() { }
+
+	private void Mimicking() { }
+
 	public static string ModeLabel(int mode) { }
 
 	public static int ModeOf(int panel, int count) { }
+
+	private string ModePickWords(GillaModeRound round, string next) { }
 
 	private static int MonsterIndex(GillaModeRound round, PlayerRef me) { }
 
@@ -347,20 +366,22 @@ public class GillaMapVote : MonoBehaviour
 
 	private void OnPanel(PressKey key) { }
 
+	private int[] OnPanels(GillaModeRound round) { }
+
 	public void PickMode(int mode) { }
 
 	private void PlayedOne(GillaModeRound round, PlayerRef me) { }
 
-	[CompilerGenerated]
 	private static void set_Instance(GillaMapVote value) { }
 
-	[CompilerGenerated]
+	private static void set_MimicHid(int value) { }
+
+	private static void set_Mimicked(int value) { }
+
 	private static void set_RoundsPlayed(int value) { }
 
-	[CompilerGenerated]
 	private void set_ShownLine(string value) { }
 
-	[CompilerGenerated]
 	private void set_ShownWords(string value) { }
 
 	internal static bool ShowCover(Renderer quad, Texture2D cover, float bright) { }

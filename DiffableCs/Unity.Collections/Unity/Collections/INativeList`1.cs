@@ -1,7 +1,6 @@
 namespace Unity.Collections;
 
-[DefaultMember("Item")]
-public interface INativeList`1 : T
+public interface INativeList`1 : List<ValueTuple<string, bool>>
 {
 
 	public int Capacity

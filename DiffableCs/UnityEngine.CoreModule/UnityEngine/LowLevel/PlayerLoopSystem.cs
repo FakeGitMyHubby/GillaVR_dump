@@ -1,6 +1,5 @@
 namespace UnityEngine.LowLevel;
 
-[MovedFrom("UnityEngine.Experimental.LowLevel")]
 public struct PlayerLoopSystem
 {
 	private struct NativeOwnedMemory

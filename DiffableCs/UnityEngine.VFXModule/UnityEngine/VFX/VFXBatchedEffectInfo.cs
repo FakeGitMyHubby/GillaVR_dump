@@ -1,6 +1,5 @@
 namespace UnityEngine.VFX;
 
-[RequiredByNativeCode]
 public struct VFXBatchedEffectInfo
 {
 	public VisualEffectAsset vfxAsset; //Field offset: 0x0

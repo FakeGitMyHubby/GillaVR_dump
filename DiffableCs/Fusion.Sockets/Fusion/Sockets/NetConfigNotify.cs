@@ -10,7 +10,6 @@ public struct NetConfigNotify
 
 	public int AckMaskBits
 	{
-		[IsReadOnly]
 		 get { } //Length: 12
 	}
 
@@ -21,16 +20,13 @@ public struct NetConfigNotify
 
 	public int SequenceBounds
 	{
-		[IsReadOnly]
 		 get { } //Length: 12
 	}
 
-	[IsReadOnly]
 	public int get_AckMaskBits() { }
 
 	public static NetConfigNotify get_Defaults() { }
 
-	[IsReadOnly]
 	public int get_SequenceBounds() { }
 
 }

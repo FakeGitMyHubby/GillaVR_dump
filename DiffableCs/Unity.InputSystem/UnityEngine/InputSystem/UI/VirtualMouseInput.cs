@@ -1,10 +1,7 @@
 namespace UnityEngine.InputSystem.UI;
 
-[AddComponentMenu("Input/Virtual Mouse")]
-[HelpURL("https://docs.unity3d.com/Packages/com.unity.inputsystem@1.19/manual/UISupport.html#virtual-mouse-cursor-control")]
 public class VirtualMouseInput : MonoBehaviour
 {
-	[CompilerGenerated]
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
@@ -18,44 +15,17 @@ public class VirtualMouseInput : MonoBehaviour
 
 	}
 
-	[Header("Cursor")]
-	[SerializeField]
-	[Tooltip("Whether the component should set the cursor position of the hardware mouse cursor, if one is available. If so, the software cursor pointed (to by 'Cursor Graphic') will be hidden.")]
 	private CursorMode m_CursorMode; //Field offset: 0x20
-	[SerializeField]
-	[Tooltip("The graphic that represents the software cursor. This is hidden if a hardware cursor (see 'Cursor Mode') is used.")]
 	private Graphic m_CursorGraphic; //Field offset: 0x28
-	[SerializeField]
-	[Tooltip("The transform for the software cursor. Will only be set if a software cursor is used (see 'Cursor Mode'). Moving the cursor updates the anchored position of the transform.")]
 	private RectTransform m_CursorTransform; //Field offset: 0x30
-	[Header("Motion")]
-	[SerializeField]
-	[Tooltip("Speed in pixels per second with which to move the cursor. Scaled by the input from 'Stick Action'.")]
 	private float m_CursorSpeed; //Field offset: 0x38
-	[SerializeField]
-	[Tooltip("Scale factor to apply to 'Scroll Wheel Action' when setting the mouse 'scrollWheel' control.")]
 	private float m_ScrollSpeed; //Field offset: 0x3C
-	[SerializeField]
-	[Space(10)]
-	[Tooltip("Vector2 action that moves the cursor left/right (X) and up/down (Y) on screen.")]
 	private InputActionProperty m_StickAction; //Field offset: 0x40
-	[SerializeField]
-	[Tooltip("Button action that triggers a left-click on the mouse.")]
 	private InputActionProperty m_LeftButtonAction; //Field offset: 0x58
-	[SerializeField]
-	[Tooltip("Button action that triggers a middle-click on the mouse.")]
 	private InputActionProperty m_MiddleButtonAction; //Field offset: 0x70
-	[SerializeField]
-	[Tooltip("Button action that triggers a right-click on the mouse.")]
 	private InputActionProperty m_RightButtonAction; //Field offset: 0x88
-	[SerializeField]
-	[Tooltip("Button action that triggers a forward button (button #4) click on the mouse.")]
 	private InputActionProperty m_ForwardButtonAction; //Field offset: 0xA0
-	[SerializeField]
-	[Tooltip("Button action that triggers a back button (button #5) click on the mouse.")]
 	private InputActionProperty m_BackButtonAction; //Field offset: 0xB8
-	[SerializeField]
-	[Tooltip("Vector2 action that feeds into the mouse 'scrollWheel' action (scaled by 'Scroll Speed').")]
 	private InputActionProperty m_ScrollWheelAction; //Field offset: 0xD0
 	private Canvas m_Canvas; //Field offset: 0xE8
 	private CanvasScaler m_CanvasScaler; //Field offset: 0xF0

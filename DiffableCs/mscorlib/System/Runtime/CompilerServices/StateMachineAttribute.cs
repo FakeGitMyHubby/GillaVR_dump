@@ -1,20 +1,16 @@
 namespace System.Runtime.CompilerServices;
 
-[AttributeUsage(64, Inherited = False, AllowMultiple = False)]
 public class StateMachineAttribute : Attribute
 {
-	[CompilerGenerated]
 	private readonly Type <StateMachineType>k__BackingField; //Field offset: 0x10
 
 	public Type StateMachineType
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
 	}
 
 	public StateMachineAttribute(Type stateMachineType) { }
 
-	[CompilerGenerated]
 	public Type get_StateMachineType() { }
 
 }

@@ -1,6 +1,5 @@
 namespace Photon.Voice.Unity.UtilityScripts;
 
-[RequireComponent(typeof(VoiceConnection))]
 public class PhotonVoiceLagSimulationGui : MonoBehaviour
 {
 	private VoiceConnection voiceConnection; //Field offset: 0x20

@@ -1,9 +1,6 @@
 namespace System.Collections;
 
-[DebuggerDisplay("Count = {Count}")]
-[DebuggerTypeProxy(typeof(HashtableDebugView))]
-[DefaultMember("Item")]
-public class Hashtable : T, T, T, T, T, T
+public class Hashtable : IEnumerable<IProperty<TContainer>>, T, IEnumerable<IProperty<TSet>>, T, IEnumerable<IProperty<TSet>>, T
 {
 	internal class ArrayListDebugView
 	{
@@ -18,7 +15,7 @@ public class Hashtable : T, T, T, T, T, T
 
 	}
 
-	private class HashtableEnumerator : T, T, T
+	private class HashtableEnumerator : T, IEnumerable<IProperty<TContainer>>, T
 	{
 		private Hashtable _hashtable; //Field offset: 0x10
 		private int _bucket; //Field offset: 0x18
@@ -66,7 +63,7 @@ public class Hashtable : T, T, T, T, T, T
 
 	}
 
-	private class KeyCollection : T, T
+	private class KeyCollection : IEnumerable<TResult2>, T
 	{
 		private Hashtable _hashtable; //Field offset: 0x10
 
@@ -99,8 +96,7 @@ public class Hashtable : T, T, T, T, T, T
 
 	}
 
-	[DefaultMember("Item")]
-	private class SyncHashtable : Hashtable, T
+	private class SyncHashtable : Hashtable, IEnumerable<TValue>
 	{
 		protected Hashtable _table; //Field offset: 0x50
 
@@ -191,7 +187,7 @@ public class Hashtable : T, T, T, T, T, T
 
 	}
 
-	private class ValueCollection : T, T
+	private class ValueCollection : IEnumerable<TElement>, T
 	{
 		private Hashtable _hashtable; //Field offset: 0x10
 
@@ -301,7 +297,6 @@ public class Hashtable : T, T, T, T, T, T
 
 	public virtual void Add(object key, object value) { }
 
-	[ReliabilityContract(3, 2)]
 	public virtual void Clear() { }
 
 	public virtual object Clone() { }
@@ -358,7 +353,6 @@ public class Hashtable : T, T, T, T, T, T
 
 	private void rehash() { }
 
-	[ReliabilityContract(3, 1)]
 	public virtual void Remove(object key) { }
 
 	public virtual void set_Item(object key, object value) { }

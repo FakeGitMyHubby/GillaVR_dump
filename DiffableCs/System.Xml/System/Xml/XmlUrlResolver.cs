@@ -27,7 +27,6 @@ public class XmlUrlResolver : XmlResolver
 
 	public override object GetEntity(Uri absoluteUri, string role, Type ofObjectToReturn) { }
 
-	[AsyncStateMachine(typeof(<GetEntityAsync>d__15))]
 	public override Task<object> GetEntityAsync(Uri absoluteUri, string role, Type ofObjectToReturn) { }
 
 	public override Uri ResolveUri(Uri baseUri, string relativeUri) { }

@@ -34,7 +34,6 @@ public struct StartGameArgs
 	public CancellationToken StartGameCancellationToken; //Field offset: 0x1C8
 	public Nullable<bool> UseCachedRegions; //Field offset: 0x1D0
 
-	[IsReadOnly]
 	public override string ToString() { }
 
 }

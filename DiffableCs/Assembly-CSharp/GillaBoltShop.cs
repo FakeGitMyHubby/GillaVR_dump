@@ -1,14 +1,49 @@
 //Type is in global namespace
 
-[ExecuteAlways]
 public class GillaBoltShop : MonoBehaviour
 {
-	[CompilerGenerated]
-	private sealed class <>c__DisplayClass79_0
+	private sealed class <>c__DisplayClass121_0
+	{
+		public GillaBoltShop <>4__this; //Field offset: 0x10
+		public Item item; //Field offset: 0x18
+		public int index; //Field offset: 0x20
+
+		public <>c__DisplayClass121_0() { }
+
+		internal void <Buy>b__0(string refused, int serial) { }
+
+	}
+
+	private sealed class <>c__DisplayClass132_0
+	{
+		public int serial; //Field offset: 0x10
+
+		public <>c__DisplayClass132_0() { }
+
+		internal void <Spawn>b__0(NetworkRunner r, NetworkObject o) { }
+
+	}
+
+	private struct <>c__DisplayClass134_0
+	{
+		public Quaternion lie; //Field offset: 0x0
+		public Vector3 half; //Field offset: 0x10
+
+	}
+
+	private struct <>c__DisplayClass135_0
+	{
+		public Transform root; //Field offset: 0x0
+		public bool any; //Field offset: 0x8
+		public Bounds b; //Field offset: 0xC
+
+	}
+
+	private sealed class <>c__DisplayClass80_0
 	{
 		public Vector3 mouth; //Field offset: 0x10
 
-		public <>c__DisplayClass79_0() { }
+		public <>c__DisplayClass80_0() { }
 
 		internal void <Sprung>b__0() { }
 
@@ -22,6 +57,7 @@ public class GillaBoltShop : MonoBehaviour
 		public string line2; //Field offset: 0x28
 		public int price; //Field offset: 0x30
 		public float tileSize; //Field offset: 0x34
+		public int level; //Field offset: 0x38
 
 		public Item() { }
 
@@ -42,65 +78,41 @@ public class GillaBoltShop : MonoBehaviour
 	}
 
 	public static readonly Item[] Catalog; //Field offset: 0x0
-	private const int GridX = null; //Field offset: 0x0
-	private const int Rows = null; //Field offset: 0x0
-	private const int GridY = null; //Field offset: 0x0
-	private const int TileW = null; //Field offset: 0x0
-	private const int TileH = null; //Field offset: 0x0
-	private const int TileGap = null; //Field offset: 0x0
-	private const int Cols = null; //Field offset: 0x0
-	private const float PopSeconds = null; //Field offset: 0x0
-	private const float PopStagger = null; //Field offset: 0x0
-	private const float GlideRate = null; //Field offset: 0x0
-	private const float ModelSize = null; //Field offset: 0x0
-	private const float ModelOut = null; //Field offset: 0x0
-	private const float ModelDown = null; //Field offset: 0x0
-	private const float ModelTilt = null; //Field offset: 0x0
-	public const float SellsBack = null; //Field offset: 0x0
-	private const int H = null; //Field offset: 0x0
-	private const int W = null; //Field offset: 0x0
-	private static readonly RectInt InfoRect; //Field offset: 0x8
-	private static readonly RectInt WalletRect; //Field offset: 0x18
-	private static readonly RectInt ButtonRect; //Field offset: 0x28
-	private static readonly int BaseMap; //Field offset: 0x38
-	private static readonly Color32 Black; //Field offset: 0x3C
-	private static readonly Color32 Scan; //Field offset: 0x40
-	private static readonly Color32 Line; //Field offset: 0x44
-	private static readonly Color32 Dim; //Field offset: 0x48
-	private static readonly Color32 Dark; //Field offset: 0x4C
-	private static readonly Color32 Bright; //Field offset: 0x50
-	private static readonly Color32 Warn; //Field offset: 0x54
-	private static readonly Color32 Grey; //Field offset: 0x58
-	private static readonly Color32[] Plain; //Field offset: 0x60
-	private static readonly Color32[] Picked; //Field offset: 0x68
-	private static readonly Color32[] DimText; //Field offset: 0x70
-	private static readonly Color32[] Warning; //Field offset: 0x78
-	private static readonly Color32[] DarkText; //Field offset: 0x80
-	private static readonly Color32[] BoltText; //Field offset: 0x88
-	private static readonly Color32 BoltTag; //Field offset: 0x90
-	private static readonly Color32 BoltTagPicked; //Field offset: 0x94
-	[Header("Parts (GillaSetup.Recycler builds them)")]
-	[Tooltip("The screen: a quad, its front -Z, scaled to the screen's size.")]
+	public static readonly Item[] Retired; //Field offset: 0x8
+	private static readonly int TileW; //Field offset: 0x10
+	private static readonly RectInt InfoRect; //Field offset: 0x14
+	private static readonly RectInt WalletRect; //Field offset: 0x24
+	private static readonly RectInt ButtonRect; //Field offset: 0x34
+	private static readonly RectInt PageRect; //Field offset: 0x44
+	private static readonly int BaseMap; //Field offset: 0x54
+	private static readonly Color32 Black; //Field offset: 0x58
+	private static readonly Color32 Scan; //Field offset: 0x5C
+	private static readonly Color32 Line; //Field offset: 0x60
+	private static readonly Color32 Dim; //Field offset: 0x64
+	private static readonly Color32 Dark; //Field offset: 0x68
+	private static readonly Color32 Bright; //Field offset: 0x6C
+	private static readonly Color32 Warn; //Field offset: 0x70
+	private static readonly Color32 Grey; //Field offset: 0x74
+	private static readonly Color32[] Plain; //Field offset: 0x78
+	private static readonly Color32[] Picked; //Field offset: 0x80
+	private static readonly Color32[] DimText; //Field offset: 0x88
+	private static readonly Color32[] Warning; //Field offset: 0x90
+	private static readonly Color32[] DarkText; //Field offset: 0x98
+	private static readonly Color32[] BoltText; //Field offset: 0xA0
+	private static readonly Color32 BoltTag; //Field offset: 0xA8
+	private static readonly Color32 BoltTagPicked; //Field offset: 0xAC
 	public Renderer screen; //Field offset: 0x20
-	[Tooltip("Where what's bought drops in: the recycler's tray.")]
 	public Transform tray; //Field offset: 0x28
-	[Tooltip("The points that poke it (the first-person ape's index fingertips); if none, the old BUY key's.")]
 	public Transform[] fingertips; //Field offset: 0x30
 	public TextAsset titleFont; //Field offset: 0x38
 	public TextAsset textFont; //Field offset: 0x40
 	public AudioClip buySound; //Field offset: 0x48
 	public AudioClip denySound; //Field offset: 0x50
-	[Tooltip("A tile poked, a finger coming over one, the button starting to fill.")]
 	public AudioClip clickSound; //Field offset: 0x58
-	[Tooltip("A tile poked, a finger coming over one, the button starting to fill.")]
 	public AudioClip hoverSound; //Field offset: 0x60
-	[Tooltip("A tile poked, a finger coming over one, the button starting to fill.")]
 	public AudioClip fillSound; //Field offset: 0x68
-	[Tooltip("It boots when your head comes this close (m) in front of it, and goes dark past WakeRange + 1.")]
 	public float wakeRange; //Field offset: 0x70
-	[Tooltip("Between one buy and the next (s): a held finger doesn't empty your bolts.")]
 	public float buyEvery; //Field offset: 0x74
-	[Header("Its first keys (hidden as it starts: the tiles and the button took over)")]
 	public PressKey buyKey; //Field offset: 0x78
 	public Renderer buyCap; //Field offset: 0x80
 	public PressKey nextKey; //Field offset: 0x88
@@ -114,14 +126,15 @@ public class GillaBoltShop : MonoBehaviour
 	private Transform tileRoot; //Field offset: 0xC8
 	private readonly List<Tile> tiles; //Field offset: 0xD0
 	private int selected; //Field offset: 0xD8
-	private float awake; //Field offset: 0xDC
-	private float holdFill; //Field offset: 0xE0
-	private float nextBuy; //Field offset: 0xE4
-	private float pressFlash; //Field offset: 0xE8
-	private float bannerUntil; //Field offset: 0xEC
-	private bool wanted; //Field offset: 0xF0
-	private bool mouseDown; //Field offset: 0xF1
-	private bool dirty; //Field offset: 0xF2
+	private int page; //Field offset: 0xDC
+	private float awake; //Field offset: 0xE0
+	private float holdFill; //Field offset: 0xE4
+	private float nextBuy; //Field offset: 0xE8
+	private float pressFlash; //Field offset: 0xEC
+	private float bannerUntil; //Field offset: 0xF0
+	private bool wanted; //Field offset: 0xF4
+	private bool mouseDown; //Field offset: 0xF5
+	private bool dirty; //Field offset: 0xF6
 	private string banner; //Field offset: 0xF8
 	private string hovered; //Field offset: 0x100
 	private string pressedThing; //Field offset: 0x108
@@ -130,6 +143,8 @@ public class GillaBoltShop : MonoBehaviour
 	private readonly bool[] down; //Field offset: 0x120
 	private readonly string[] downOn; //Field offset: 0x128
 	private int shownBolts; //Field offset: 0x130
+	private string buying; //Field offset: 0x138
+	private float buyingSince; //Field offset: 0x140
 
 	public string Banner
 	{
@@ -138,12 +153,37 @@ public class GillaBoltShop : MonoBehaviour
 
 	public Vector3 ButtonAt
 	{
-		 get { } //Length: 348
+		 get { } //Length: 352
 	}
 
 	public bool IsOn
 	{
 		 get { } //Length: 20
+	}
+
+	public static IEnumerable<Item> Known
+	{
+		 get { } //Length: 112
+	}
+
+	private static bool Online
+	{
+		 get { } //Length: 272
+	}
+
+	public int Page
+	{
+		 get { } //Length: 8
+	}
+
+	public static int Pages
+	{
+		 get { } //Length: 136
+	}
+
+	private static int PlayerLevel
+	{
+		 get { } //Length: 8
 	}
 
 	public int Selected
@@ -160,11 +200,17 @@ public class GillaBoltShop : MonoBehaviour
 
 	public GillaBoltShop() { }
 
+	internal static float <PutClear>g__Reach|134_0(Vector3 d, ref <>c__DisplayClass134_0 unnamed_param_1) { }
+
+	internal static void <ShapeOf>g__Box|135_0(Transform t, Vector3 c, Vector3 e, ref <>c__DisplayClass135_0 unnamed_param_3) { }
+
 	private void BoltIcon(int x, int y, int scale, bool onTag = null) { }
 
 	public bool Buy() { }
 
 	private static Color32 C(byte r, byte g, byte b) { }
+
+	private bool CanSpawn(Item item, out string why) { }
 
 	private void Draw() { }
 
@@ -178,11 +224,23 @@ public class GillaBoltShop : MonoBehaviour
 
 	private string Fit(string s, int width, int scale) { }
 
+	private static Quaternion Flat(Vector3 size, Vector3 along, Vector3 front) { }
+
 	public string get_Banner() { }
 
 	public Vector3 get_ButtonAt() { }
 
 	public bool get_IsOn() { }
+
+	public static IEnumerable<Item> get_Known() { }
+
+	private static bool get_Online() { }
+
+	public int get_Page() { }
+
+	public static int get_Pages() { }
+
+	private static int get_PlayerLevel() { }
 
 	public int get_Selected() { }
 
@@ -194,6 +252,8 @@ public class GillaBoltShop : MonoBehaviour
 
 	private static bool Inside(RectInt r, Vector2Int p) { }
 
+	public static bool Locked(Item item) { }
+
 	private static GameObject Looks(GameObject prefab) { }
 
 	private Tile MakeTile(int i) { }
@@ -202,13 +262,21 @@ public class GillaBoltShop : MonoBehaviour
 
 	public GameObject ModelOf(int i) { }
 
+	public static string NameOf(string label) { }
+
 	private void OnCoins() { }
 
 	private void OnDisable() { }
 
 	private void OnEnable() { }
 
+	private void OnNextKey(PressKey key) { }
+
 	private void Outline(RectInt r, Color32 c) { }
+
+	public static int PageOf(int i) { }
+
+	private void Paid(Item item, int index, string refused, int serial) { }
 
 	private static int PaysBack(Item item) { }
 
@@ -220,6 +288,10 @@ public class GillaBoltShop : MonoBehaviour
 
 	private void Press(string thing, int finger) { }
 
+	private void PutClear(GameObject prefab, bool upright, ref Vector3 at, ref Quaternion turn) { }
+
+	private static string RefusalWords(Item item, string refused) { }
+
 	private void Say(string s, bool bad) { }
 
 	private static Vector3 Scale(Transform t, Transform top) { }
@@ -230,9 +302,13 @@ public class GillaBoltShop : MonoBehaviour
 
 	private void Set(int x, int y, Color32 c) { }
 
+	private static bool ShapeOf(GameObject prefab, out Vector3 mid, out Vector3 size) { }
+
+	private void ShowPage(int p) { }
+
 	private void ShowTiles(float dt) { }
 
-	private bool Spawn(Item item, out string why) { }
+	private bool Spawn(Item item, int serial, out string why) { }
 
 	private static void Spring(ref float p, ref float v, float target, float w, float z, float dt) { }
 
@@ -253,6 +329,8 @@ public class GillaBoltShop : MonoBehaviour
 	private Vector2Int ToPixel(Vector3 local) { }
 
 	private void Touch(float dt) { }
+
+	public void TurnPage() { }
 
 	private void Update() { }
 

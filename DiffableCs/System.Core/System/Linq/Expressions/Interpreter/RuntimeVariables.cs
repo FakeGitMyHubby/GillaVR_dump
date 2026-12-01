@@ -1,6 +1,6 @@
 namespace System.Linq.Expressions.Interpreter;
 
-internal sealed class RuntimeVariables : T
+internal sealed class RuntimeVariables : List<RaycastResult>
 {
 	private readonly IStrongBox[] _boxes; //Field offset: 0x10
 

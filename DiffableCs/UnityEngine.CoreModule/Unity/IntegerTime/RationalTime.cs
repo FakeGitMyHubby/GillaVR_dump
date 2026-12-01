@@ -1,6 +1,5 @@
 namespace Unity.IntegerTime;
 
-[NativeHeader("Runtime/Input/RationalTime.h")]
 public struct RationalTime
 {
 	internal delegate PanicFunction_
@@ -12,9 +11,7 @@ public struct RationalTime
 
 	}
 
-	[SerializeField]
 	private long m_Count; //Field offset: 0x0
-	[SerializeField]
 	private TicksPerSecond m_TicksPerSecond; //Field offset: 0x8
 
 	public long Count

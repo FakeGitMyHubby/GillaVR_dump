@@ -1,7 +1,6 @@
 namespace System;
 
-[IsReadOnly]
-public struct DateTime : T, T, T, T, T, T, T
+public struct DateTime : T, Func<Stream, XmlReaderSettings, XmlParserContext, XmlReader>, T, Func<string, string, Action<bool, string>, Task>, T, Func<Vector3, Vector3, T, EventBase>, T
 {
 	private const long TicksPerMillisecond = null; //Field offset: 0x0
 	private const string DateDataField = null; //Field offset: 0x0

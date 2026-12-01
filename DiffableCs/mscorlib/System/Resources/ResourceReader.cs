@@ -1,7 +1,6 @@
 namespace System.Resources;
 
-[ComVisible(True)]
-public sealed class ResourceReader : TKey, T, TKey
+public sealed class ResourceReader : IElementReaderWriter<T>, T, IElementReaderWriter<T>
 {
 	internal class ResourceManagerMediator
 	{

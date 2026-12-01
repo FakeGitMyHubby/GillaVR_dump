@@ -1,22 +1,16 @@
 namespace Newtonsoft.Json.Converters;
 
-[Nullable(0)]
-[NullableContext(2)]
-internal class XObjectWrapper : DelegateEnumerator<TResult>
+internal class XObjectWrapper : T
 {
 	private readonly XObject _xmlObject; //Field offset: 0x10
 
-	[Nullable(1)]
 	public virtual List<IXmlNode> Attributes
 	{
-		[NullableContext(1)]
 		 get { } //Length: 88
 	}
 
-	[Nullable(1)]
 	public virtual List<IXmlNode> ChildNodes
 	{
-		[NullableContext(1)]
 		 get { } //Length: 88
 	}
 
@@ -53,13 +47,10 @@ internal class XObjectWrapper : DelegateEnumerator<TResult>
 
 	public XObjectWrapper(XObject xmlObject) { }
 
-	[NullableContext(1)]
 	public virtual IXmlNode AppendChild(IXmlNode newChild) { }
 
-	[NullableContext(1)]
 	public virtual List<IXmlNode> get_Attributes() { }
 
-	[NullableContext(1)]
 	public virtual List<IXmlNode> get_ChildNodes() { }
 
 	public virtual string get_LocalName() { }

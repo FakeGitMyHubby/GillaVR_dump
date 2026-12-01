@@ -1,7 +1,5 @@
 namespace UnityEngine.Rendering;
 
-[NativeHeader("Editor/Src/Graphics/ShaderCompilerData.h")]
-[UsedByNativeCode]
 public struct ShaderKeywordSet
 {
 	internal static class BindingsMarshaller
@@ -18,14 +16,12 @@ public struct ShaderKeywordSet
 
 	private void CheckKeywordCompatible(ShaderKeyword keyword) { }
 
-	[FreeFunction("keywords::GetEnabledKeywords")]
 	private static ShaderKeyword[] GetEnabledKeywords(ShaderKeywordSet state) { }
 
 	private static ShaderKeyword[] GetEnabledKeywords_Injected(in ShaderKeywordSet state) { }
 
 	public bool IsEnabled(ShaderKeyword keyword) { }
 
-	[FreeFunction("keywords::IsKeywordEnabled")]
 	private static bool IsKeywordNameEnabled(ShaderKeywordSet state, string name) { }
 
 	private static bool IsKeywordNameEnabled_Injected(in ShaderKeywordSet state, ref ManagedSpanWrapper name) { }

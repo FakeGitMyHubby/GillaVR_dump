@@ -2,13 +2,9 @@ namespace System.Threading;
 
 public sealed class Thread : CriticalFinalizerObject
 {
-	[ThreadStatic]
 	private static LocalDataStoreHolder s_LocalDataStore; //Field offset: 0x80000000
-	[ThreadStatic]
 	internal static CultureInfo m_CurrentCulture; //Field offset: 0x80000008
-	[ThreadStatic]
 	internal static CultureInfo m_CurrentUICulture; //Field offset: 0x80000010
-	[ThreadStatic]
 	private static Thread current_thread; //Field offset: 0x80000018
 	private static LocalDataStoreMgr s_LocalDataStoreMgr; //Field offset: 0x0
 	private static AsyncLocal<CultureInfo> s_asyncLocalCurrentCulture; //Field offset: 0x8
@@ -34,7 +30,6 @@ public sealed class Thread : CriticalFinalizerObject
 
 	public static Thread CurrentThread
 	{
-		[ReliabilityContract(3, 1)]
 		 get { } //Length: 92
 	}
 
@@ -76,7 +71,6 @@ public sealed class Thread : CriticalFinalizerObject
 
 	public int ManagedThreadId
 	{
-		[ReliabilityContract(3, 2)]
 		 get { } //Length: 44
 	}
 
@@ -89,24 +83,20 @@ public sealed class Thread : CriticalFinalizerObject
 
 	public Thread(ParameterizedThreadStart start, int maxStackSize) { }
 
-	[ReliabilityContract(3, 1)]
 	public static void BeginCriticalRegion() { }
 
 	private static void ClrState(InternalThread thread, ThreadState clr) { }
 
 	private void ConstructInternalThread() { }
 
-	[ReliabilityContract(3, 2)]
 	public static void EndCriticalRegion() { }
 
-	[ReliabilityContract(3, 2)]
 	protected override void Finalize() { }
 
 	public static Context get_CurrentContext() { }
 
 	public CultureInfo get_CurrentCulture() { }
 
-	[ReliabilityContract(3, 1)]
 	public static Thread get_CurrentThread() { }
 
 	internal static int get_CurrentThreadId() { }
@@ -121,7 +111,6 @@ public sealed class Thread : CriticalFinalizerObject
 
 	internal bool get_IsThreadPoolThreadInternal() { }
 
-	[ReliabilityContract(3, 2)]
 	public int get_ManagedThreadId() { }
 
 	private CultureInfo GetCurrentCultureNoAppX() { }
@@ -134,13 +123,10 @@ public sealed class Thread : CriticalFinalizerObject
 
 	public static int GetDomainID() { }
 
-	[ReliabilityContract(3, 2)]
 	internal Reader GetExecutionContextReader() { }
 
-	[ComVisible(False)]
 	public override int GetHashCode() { }
 
-	[ReliabilityContract(3, 1)]
 	internal ExecutionContext GetMutableExecutionContext() { }
 
 	private static int GetProcessDefaultStackSize(int maxStackSize) { }
@@ -159,10 +145,8 @@ public sealed class Thread : CriticalFinalizerObject
 
 	public void set_Name(string value) { }
 
-	[ReliabilityContract(3, 2)]
 	internal void SetExecutionContext(Reader value, bool belongsToCurrentScope) { }
 
-	[ReliabilityContract(3, 2)]
 	internal void SetExecutionContext(ExecutionContext value, bool belongsToCurrentScope) { }
 
 	private static void SetName_icall(InternalThread thread, char* name, int nameLength) { }
@@ -179,7 +163,6 @@ public sealed class Thread : CriticalFinalizerObject
 
 	private static void SleepInternal(int millisecondsTimeout) { }
 
-	[ReliabilityContract(3, 2)]
 	public static void SpinWait(int iterations) { }
 
 	private static void SpinWait_nop() { }

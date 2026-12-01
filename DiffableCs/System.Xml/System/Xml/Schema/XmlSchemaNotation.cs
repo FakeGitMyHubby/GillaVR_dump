@@ -7,35 +7,30 @@ public class XmlSchemaNotation : XmlSchemaAnnotated
 	private string systemId; //Field offset: 0x60
 	private XmlQualifiedName qname; //Field offset: 0x68
 
-	[XmlAttribute("name")]
 	public string Name
 	{
 		 get { } //Length: 8
 		 set { } //Length: 8
 	}
 
-	[XmlIgnore]
 	internal override string NameAttribute
 	{
 		 get { } //Length: 8
 		 set { } //Length: 8
 	}
 
-	[XmlAttribute("public")]
 	public string Public
 	{
 		 get { } //Length: 8
 		 set { } //Length: 8
 	}
 
-	[XmlIgnore]
 	internal XmlQualifiedName QualifiedName
 	{
 		 get { } //Length: 8
 		 set { } //Length: 8
 	}
 
-	[XmlAttribute("system")]
 	public string System
 	{
 		 get { } //Length: 8

@@ -1,6 +1,5 @@
 namespace System.Threading;
 
-[ComVisible(True)]
 public abstract class WaitHandle : MarshalByRefObject, T
 {
 	public const int WaitTimeout = null; //Field offset: 0x0
@@ -16,7 +15,6 @@ public abstract class WaitHandle : MarshalByRefObject, T
 	internal SafeWaitHandle safeWaitHandle; //Field offset: 0x20
 	internal bool hasThreadAffinity; //Field offset: 0x28
 
-	[Obsolete("Use the SafeWaitHandle property instead.")]
 	public virtual nint Handle
 	{
 		 get { } //Length: 128
@@ -25,7 +23,6 @@ public abstract class WaitHandle : MarshalByRefObject, T
 
 	public SafeWaitHandle SafeWaitHandle
 	{
-		[ReliabilityContract(3, 1)]
 		 get { } //Length: 184
 	}
 
@@ -41,7 +38,6 @@ public abstract class WaitHandle : MarshalByRefObject, T
 
 	public virtual nint get_Handle() { }
 
-	[ReliabilityContract(3, 1)]
 	public SafeWaitHandle get_SafeWaitHandle() { }
 
 	private void Init() { }
@@ -58,10 +54,8 @@ public abstract class WaitHandle : MarshalByRefObject, T
 
 	internal static int Wait_internal(nint* handles, int numHandles, bool waitAll, int ms) { }
 
-	[ReliabilityContract(3, 1)]
 	public static int WaitAny(WaitHandle[] waitHandles, TimeSpan timeout, bool exitContext) { }
 
-	[ReliabilityContract(3, 1)]
 	public static int WaitAny(WaitHandle[] waitHandles, int millisecondsTimeout, bool exitContext) { }
 
 	private static int WaitMultiple(WaitHandle[] waitHandles, int millisecondsTimeout, bool exitContext, bool WaitAll) { }

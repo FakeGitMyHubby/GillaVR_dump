@@ -1,12 +1,8 @@
 namespace UnityEngine.ProBuilder;
 
-[DefaultMember("Item")]
-internal sealed class ColorPalette : ScriptableObject, IComparable<T>
+internal sealed class ColorPalette : ScriptableObject, T
 {
-	[CompilerGenerated]
 	private Color <current>k__BackingField; //Field offset: 0x18
-	[FormerlySerializedAs("colors")]
-	[SerializeField]
 	private List<Color> m_Colors; //Field offset: 0x28
 
 	public ReadOnlyCollection<Color> colors
@@ -21,9 +17,7 @@ internal sealed class ColorPalette : ScriptableObject, IComparable<T>
 
 	public Color current
 	{
-		[CompilerGenerated]
 		 get { } //Length: 12
-		[CompilerGenerated]
 		 set { } //Length: 12
 	}
 
@@ -39,12 +33,10 @@ internal sealed class ColorPalette : ScriptableObject, IComparable<T>
 
 	public int get_Count() { }
 
-	[CompilerGenerated]
 	public Color get_current() { }
 
 	public Color get_Item(int i) { }
 
-	[CompilerGenerated]
 	public void set_current(Color value) { }
 
 	public void set_Item(int i, Color value) { }

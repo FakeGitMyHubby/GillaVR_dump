@@ -1,44 +1,51 @@
 namespace Liv.Lck.Encoding;
 
-internal class LckEncoder : T, IComparable<Cell>
+internal class LckEncoder : List<XRFeatureDescriptor>, T
 {
-	[CompilerGenerated]
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
 		public static Func<LckEncodedPacketHandler, bool> <>9__30_0; //Field offset: 0x8
-		[TupleElementNames(new IL2CPP_TYPE_STRING[] {"track", "trackIndex"})]
-		public static Func<TrackInfo, int, ValueTuple<TrackInfo, int>> <>9__50_0; //Field offset: 0x10
+		public static Func<TrackInfo, int, ValueTuple<TrackInfo, int>> <>9__51_0; //Field offset: 0x10
 
 		private static <>c() { }
 
 		public <>c() { }
 
-		internal ValueTuple<TrackInfo, int> <InitCameraRenderData>b__50_0(TrackInfo track, int trackIndex) { }
+		internal ValueTuple<TrackInfo, int> <InitCameraRenderData>b__51_0(TrackInfo track, int trackIndex) { }
 
 		internal bool <IsPaused>b__30_0(LckEncodedPacketHandler encodedPacketHandler) { }
 
 	}
 
-	[CompilerGenerated]
-	private struct <ReleaseEncoderAsync>d__32 : T
+	private sealed class <>c__DisplayClass37_0
+	{
+		public LckEncoder <>4__this; //Field offset: 0x10
+		public Action afterNativeStop; //Field offset: 0x18
+
+		public <>c__DisplayClass37_0() { }
+
+		internal LckResult <StopEncoderInternal>b__0() { }
+
+	}
+
+	private struct <ReleaseEncoderAsync>d__33 : List<XRDisplaySubsystemDescriptor>
 	{
 		public int <>1__state; //Field offset: 0x0
 		public AsyncTaskMethodBuilder<LckResult> <>t__builder; //Field offset: 0x8
 		public LckEncoder <>4__this; //Field offset: 0x20
 		public EncoderConsumer consumer; //Field offset: 0x28
 		public IEnumerable<LckEncodedPacketHandler> handlers; //Field offset: 0x30
-		private TaskAwaiter<LckResult> <>u__1; //Field offset: 0x38
+		public Action afterNativeStop; //Field offset: 0x38
+		private TaskAwaiter<LckResult> <>u__1; //Field offset: 0x40
 
 		private void MoveNext() { }
 
-		[DebuggerHidden]
 		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
-	[CompilerGenerated]
-	private sealed class <Update>d__11 : T, IComparable<Version>, T
+	private sealed class <Update>d__11 : List<VolumeStack>, T, List<X509Extension>
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -46,31 +53,24 @@ internal class LckEncoder : T, IComparable<Cell>
 
 		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
-			[DebuggerHidden]
 			 get { } //Length: 8
 		}
 
 		private object System.Collections.IEnumerator.Current
 		{
-			[DebuggerHidden]
 			 get { } //Length: 8
 		}
 
-		[DebuggerHidden]
 		public <Update>d__11(int <>1__state) { }
 
 		private bool MoveNext() { }
 
-		[DebuggerHidden]
 		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
-		[DebuggerHidden]
 		private object System.Collections.IEnumerator.get_Current() { }
 
-		[DebuggerHidden]
 		private void System.Collections.IEnumerator.Reset() { }
 
-		[DebuggerHidden]
 		private void System.IDisposable.Dispose() { }
 
 	}
@@ -85,7 +85,6 @@ internal class LckEncoder : T, IComparable<Cell>
 	private static readonly ProfilerMarker _allocateFrameSubmissionMarker; //Field offset: 0x0
 	private static readonly ProfilerMarker _commandBufferMarker; //Field offset: 0x8
 	private static readonly ProfilerMarker _releaseNativeRenderBufferMarker; //Field offset: 0x10
-	[CompilerGenerated]
 	private static ILckCaptureErrorDispatcher <CaptureErrorDispatcher>k__BackingField; //Field offset: 0x18
 	private readonly ILckOutputConfigurer _outputConfigurer; //Field offset: 0x10
 	private readonly ILckVideoTextureProvider _videoTextureProvider; //Field offset: 0x18
@@ -110,15 +109,12 @@ internal class LckEncoder : T, IComparable<Cell>
 
 	private static ILckCaptureErrorDispatcher CaptureErrorDispatcher
 	{
-		[CompilerGenerated]
 		 get { } //Length: 88
-		[CompilerGenerated]
 		 set { } //Length: 96
 	}
 
 	private static LckEncoder() { }
 
-	[Preserve]
 	public LckEncoder(ILckOutputConfigurer outputConfigurer, ILckVideoTextureProvider videoTextureProvider, ILckEventBus eventBus, ILckTelemetryClient telemetryClient, ILckCaptureErrorDispatcher captureErrorDispatcher) { }
 
 	public LckResult AcquireEncoder(EncoderConsumer consumer, CameraTrackDescriptor descriptor, IEnumerable<LckEncodedPacketHandler> handlers) { }
@@ -143,7 +139,6 @@ internal class LckEncoder : T, IComparable<Cell>
 
 	private LckResult FinalizeEncoderStop() { }
 
-	[CompilerGenerated]
 	private static ILckCaptureErrorDispatcher get_CaptureErrorDispatcher() { }
 
 	public int GetAudioFrameSize() { }
@@ -162,12 +157,12 @@ internal class LckEncoder : T, IComparable<Cell>
 
 	public bool IsPaused() { }
 
-	[MonoPInvokeCallback(typeof(CaptureErrorCallback))]
 	private static void OnNativeCaptureError(CaptureErrorType errorType, string errorMessage) { }
 
 	private void ProvideDataToEncoder(float videoTime, AudioBuffer audioData, bool encodeVideo) { }
 
-	[AsyncStateMachine(typeof(<ReleaseEncoderAsync>d__32))]
+	public Task<LckResult> ReleaseEncoderAsync(EncoderConsumer consumer, IEnumerable<LckEncodedPacketHandler> handlers, Action afterNativeStop) { }
+
 	public Task<LckResult> ReleaseEncoderAsync(EncoderConsumer consumer, IEnumerable<LckEncodedPacketHandler> handlers) { }
 
 	public void ReleaseNativeRenderBuffers() { }
@@ -176,15 +171,13 @@ internal class LckEncoder : T, IComparable<Cell>
 
 	private void RemoveEncodedPacketHandler(LckEncodedPacketHandler handler) { }
 
-	[CompilerGenerated]
 	private static void set_CaptureErrorDispatcher(ILckCaptureErrorDispatcher value) { }
 
 	public void SetLogLevel(LogLevel logLevel) { }
 
 	private LckResult StartEncoderInternal(CameraTrackDescriptor cameraTrackDescriptor, IEnumerable<LckEncodedPacketHandler> initialHandlers = null) { }
 
-	[AsyncStateMachine(typeof(<StopEncoderInternal>d__36))]
-	private Task<LckResult> StopEncoderInternal() { }
+	private Task<LckResult> StopEncoderInternal(Action afterNativeStop = null) { }
 
 	private LckResult StopNativeEncoder() { }
 

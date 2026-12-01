@@ -8,7 +8,6 @@ internal struct IndirectBufferContext
 
 		private static nint GetFunctionPointer() { }
 
-		[BurstDiscard]
 		private static void GetFunctionPointerDiscard(ref nint unnamed_param_0) { }
 
 		public static void Invoke(float lodBias, float meshLodThreshold, BatchCullingContext* context, ReceiverPlanes* receiverPlanes, ReceiverSphereCuller* receiverSphereCuller, FrustumPlaneCuller* frustumPlaneCuller, float* screenRelativeMetric, float* meshLodConstant) { }

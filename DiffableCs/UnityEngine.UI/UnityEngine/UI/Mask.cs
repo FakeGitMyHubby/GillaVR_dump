@@ -1,14 +1,8 @@
 namespace UnityEngine.UI;
 
-[AddComponentMenu("UI (Canvas)/Mask", 13)]
-[DisallowMultipleComponent]
-[ExecuteAlways]
-[RequireComponent(typeof(RectTransform))]
-[UGUIHelpURL("Mask")]
-public class Mask : UIBehaviour, T, IEnumerable<T>
+public class Mask : UIBehaviour, Message<T>, T
 {
 	private RectTransform m_RectTransform; //Field offset: 0x20
-	[SerializeField]
 	private bool m_ShowMaskGraphic; //Field offset: 0x28
 	private Graphic m_Graphic; //Field offset: 0x30
 	private Material m_MaskMaterial; //Field offset: 0x38
@@ -48,7 +42,6 @@ public class Mask : UIBehaviour, T, IEnumerable<T>
 
 	protected override void OnEnable() { }
 
-	[Obsolete("Not used anymore.")]
 	public virtual void OnSiblingGraphicEnabledDisabled() { }
 
 	public void set_showMaskGraphic(bool value) { }

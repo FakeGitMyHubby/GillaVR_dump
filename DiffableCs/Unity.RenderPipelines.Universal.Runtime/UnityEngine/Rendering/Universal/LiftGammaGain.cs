@@ -1,8 +1,6 @@
 namespace UnityEngine.Rendering.Universal;
 
-[SupportedOnRenderPipeline(typeof(UniversalRenderPipelineAsset))]
-[VolumeComponentMenu("Post-processing/Lift, Gamma, Gain")]
-public sealed class LiftGammaGain : VolumeComponent, T
+public sealed class LiftGammaGain : VolumeComponent, KeyValuePair<LifecycleScopeKey, __Canon>
 {
 	public Vector4Parameter lift; //Field offset: 0x38
 	public Vector4Parameter gamma; //Field offset: 0x40
@@ -12,7 +10,6 @@ public sealed class LiftGammaGain : VolumeComponent, T
 
 	public bool IsActive() { }
 
-	[Obsolete("Unused. #from(2023.1)")]
 	public bool IsTileCompatible() { }
 
 }

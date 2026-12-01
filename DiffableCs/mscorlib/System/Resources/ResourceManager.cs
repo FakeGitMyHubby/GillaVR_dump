@@ -1,10 +1,8 @@
 namespace System.Resources;
 
-[ComVisible(True)]
 public class ResourceManager
 {
-	[CompilerGenerated]
-	private sealed class <GetEnumerator>d__5 : T, T, T
+	private sealed class <GetEnumerator>d__5 : IElementReaderWriter<T>, T, IElementReaderWriter<K>
 	{
 		private int <>1__state; //Field offset: 0x10
 		private CultureInfo <>2__current; //Field offset: 0x18
@@ -14,31 +12,24 @@ public class ResourceManager
 
 		private CultureInfo System.Collections.Generic.IEnumerator<System.Globalization.CultureInfo>.Current
 		{
-			[DebuggerHidden]
 			 get { } //Length: 8
 		}
 
 		private object System.Collections.IEnumerator.Current
 		{
-			[DebuggerHidden]
 			 get { } //Length: 8
 		}
 
-		[DebuggerHidden]
 		public <GetEnumerator>d__5(int <>1__state) { }
 
 		private bool MoveNext() { }
 
-		[DebuggerHidden]
 		private CultureInfo System.Collections.Generic.IEnumerator<System.Globalization.CultureInfo>.get_Current() { }
 
-		[DebuggerHidden]
 		private object System.Collections.IEnumerator.get_Current() { }
 
-		[DebuggerHidden]
 		private void System.Collections.IEnumerator.Reset() { }
 
-		[DebuggerHidden]
 		private void System.IDisposable.Dispose() { }
 
 	}
@@ -60,7 +51,6 @@ public class ResourceManager
 	internal static readonly string MscorlibName; //Field offset: 0x20
 	internal static readonly int DEBUG; //Field offset: 0x28
 	protected string BaseNameField; //Field offset: 0x10
-	[Obsolete("call InternalGetResourceSet instead")]
 	protected Hashtable ResourceSets; //Field offset: 0x18
 	private Dictionary<string, ResourceSet> _resourceSets; //Field offset: 0x20
 	private string moduleDir; //Field offset: 0x28
@@ -71,17 +61,11 @@ public class ResourceManager
 	private CultureNameResourceSetPair _lastUsedResourceCache; //Field offset: 0x50
 	private bool _ignoreCase; //Field offset: 0x58
 	private bool UseManifest; //Field offset: 0x59
-	[OptionalField(VersionAdded = 1)]
 	private bool UseSatelliteAssem; //Field offset: 0x5A
-	[OptionalField]
 	private UltimateResourceFallbackLocation _fallbackLoc; //Field offset: 0x5C
-	[OptionalField]
 	private Version _satelliteContractVersion; //Field offset: 0x60
-	[OptionalField]
 	private bool _lookedForSatelliteContractVersion; //Field offset: 0x68
-	[OptionalField(VersionAdded = 1)]
 	private Assembly _callingAssembly; //Field offset: 0x70
-	[OptionalField(VersionAdded = 4)]
 	private RuntimeAssembly m_callingAssembly; //Field offset: 0x78
 	private IResourceGroveler resourceGroveler; //Field offset: 0x80
 
@@ -138,13 +122,10 @@ public class ResourceManager
 
 	private ResourceSet InternalGetResourceSet(CultureInfo requestedCulture, bool createIfNotExists, bool tryParents, ref StackCrawlMark stackMark) { }
 
-	[OnDeserialized]
 	private void OnDeserialized(StreamingContext ctx) { }
 
-	[OnDeserializing]
 	private void OnDeserializing(StreamingContext ctx) { }
 
-	[OnSerializing]
 	private void OnSerializing(StreamingContext ctx) { }
 
 	private void SetAppXConfiguration() { }

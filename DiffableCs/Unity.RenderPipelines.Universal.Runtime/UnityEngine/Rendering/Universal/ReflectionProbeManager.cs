@@ -1,9 +1,7 @@
 namespace UnityEngine.Rendering.Universal;
 
-internal struct ReflectionProbeManager : AlignOfHelper<InternalMeshLodRendererSettings>
+internal struct ReflectionProbeManager : T
 {
-	[CompilerGenerated]
-	[UnsafeValueType]
 	public struct <levels>e__FixedBuffer
 	{
 		public int FixedElementField; //Field offset: 0x0
@@ -12,8 +10,6 @@ internal struct ReflectionProbeManager : AlignOfHelper<InternalMeshLodRendererSe
 
 	private struct CachedProbe
 	{
-		[CompilerGenerated]
-		[UnsafeValueType]
 		public struct <dataIndices>e__FixedBuffer
 		{
 			public int FixedElementField; //Field offset: 0x0
@@ -39,9 +35,7 @@ internal struct ReflectionProbeManager : AlignOfHelper<InternalMeshLodRendererSe
 		public Hash128 imageContentsHash; //Field offset: 0x8
 		public int size; //Field offset: 0x18
 		public int mipCount; //Field offset: 0x1C
-		[FixedBuffer(typeof(int), 7)]
 		public <dataIndices>e__FixedBuffer dataIndices; //Field offset: 0x20
-		[FixedBuffer(typeof(int), 7)]
 		public <levels>e__FixedBuffer levels; //Field offset: 0x3C
 		public Texture texture; //Field offset: 0x58
 		public int lastUsed; //Field offset: 0x60

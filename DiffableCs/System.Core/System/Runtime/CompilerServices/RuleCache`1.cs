@@ -1,7 +1,5 @@
 namespace System.Runtime.CompilerServices;
 
-[DebuggerStepThrough]
-[EditorBrowsable(1)]
 public class RuleCache`1
 {
 	private T[] _rules; //Field offset: 0x0

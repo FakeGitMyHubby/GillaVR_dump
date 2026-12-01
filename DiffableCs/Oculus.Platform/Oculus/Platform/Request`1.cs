@@ -1,10 +1,8 @@
 namespace Oculus.Platform;
 
-[Preserve]
 public class Request`1 : Request
 {
-	[CompilerGenerated]
-	private struct <InitAsync>d__1 : IEnumerable<KeyValuePair<TKey, TValue>>
+	private struct <InitAsync>d__1 : T
 	{
 		public int <>1__state; //Field offset: 0x0
 		public AsyncTaskMethodBuilder<HorizonStatus> <>t__builder; //Field offset: 0x8
@@ -13,7 +11,6 @@ public class Request`1 : Request
 
 		private void MoveNext() { }
 
-		[DebuggerHidden]
 		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
@@ -33,7 +30,6 @@ public class Request`1 : Request
 
 	private void Deliver(Message<T> typedMessage) { }
 
-	[AsyncStateMachine(typeof(<Gen>d__9))]
 	public Task<Message<T>> Gen() { }
 
 	public bool get_HasCallback() { }

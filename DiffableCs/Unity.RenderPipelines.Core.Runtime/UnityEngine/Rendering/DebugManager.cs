@@ -2,7 +2,6 @@ namespace UnityEngine.Rendering;
 
 public sealed class DebugManager
 {
-	[CompilerGenerated]
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
@@ -21,7 +20,6 @@ public sealed class DebugManager
 
 	}
 
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass6_0
 	{
 		public Type type; //Field offset: 0x0
@@ -62,7 +60,6 @@ public sealed class DebugManager
 	private const string k_AnyTouch = null; //Field offset: 0x0
 	private const string k_MultiplierBtn = null; //Field offset: 0x0
 	private const string k_DPadHorizontal = null; //Field offset: 0x0
-	[CompilerGenerated]
 	private static Action<UIMode, bool> windowStateChanged; //Field offset: 0x0
 	private const string k_DebugNextBtn = null; //Field offset: 0x0
 	private const string k_DebugPreviousBtn = null; //Field offset: 0x0
@@ -77,46 +74,34 @@ public sealed class DebugManager
 	private readonly UIState m_RuntimeUIState; //Field offset: 0x38
 	private ReadOnlyCollection<Panel> m_ReadOnlyPanels; //Field offset: 0x40
 	private readonly List<Panel> m_Panels; //Field offset: 0x48
-	[CompilerGenerated]
 	private Action<bool> onDisplayRuntimeUIChanged; //Field offset: 0x50
-	[CompilerGenerated]
 	private Action onSetDirty; //Field offset: 0x58
-	[CompilerGenerated]
 	private Action resetData; //Field offset: 0x60
 	public bool refreshEditorRequested; //Field offset: 0x68
 	private string m_RequestedPanel; //Field offset: 0x70
-	[CompilerGenerated]
 	private Widget <selectedWidget>k__BackingField; //Field offset: 0x78
 
 	public event Action<bool> onDisplayRuntimeUIChanged
 	{
-		[CompilerGenerated]
 		 add { } //Length: 176
-		[CompilerGenerated]
 		 remove { } //Length: 176
 	}
 
 	public event Action onSetDirty
 	{
-		[CompilerGenerated]
 		 add { } //Length: 156
-		[CompilerGenerated]
 		 remove { } //Length: 156
 	}
 
 	private event Action resetData
 	{
-		[CompilerGenerated]
 		 add { } //Length: 156
-		[CompilerGenerated]
 		 remove { } //Length: 156
 	}
 
 	public static event Action<UIMode, bool> windowStateChanged
 	{
-		[CompilerGenerated]
 		 add { } //Length: 240
-		[CompilerGenerated]
 		 remove { } //Length: 240
 	}
 
@@ -161,9 +146,7 @@ public sealed class DebugManager
 
 	internal Widget selectedWidget
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		 set { } //Length: 8
 	}
 
@@ -171,22 +154,16 @@ public sealed class DebugManager
 
 	private DebugManager() { }
 
-	[CompilerGenerated]
 	private void <RegisterDebugInputs>b__14_0(CallbackContext _) { }
 
-	[CompilerGenerated]
 	private void <RegisterDebugInputs>b__14_1(CallbackContext ctx) { }
 
-	[CompilerGenerated]
 	public void add_onDisplayRuntimeUIChanged(Action<bool> value) { }
 
-	[CompilerGenerated]
 	public void add_onSetDirty(Action value) { }
 
-	[CompilerGenerated]
 	private void add_resetData(Action value) { }
 
-	[CompilerGenerated]
 	public static void add_windowStateChanged(Action<UIMode, bool> value) { }
 
 	internal void DisableInputCallbacks() { }
@@ -213,7 +190,6 @@ public sealed class DebugManager
 
 	public ReadOnlyCollection<Panel> get_panels() { }
 
-	[CompilerGenerated]
 	internal Widget get_selectedWidget() { }
 
 	private Widget GetItem(string queryPath, IContainer container) { }
@@ -230,19 +206,16 @@ public sealed class DebugManager
 
 	internal string GetRequestedEditorWindowPanel() { }
 
-	[Obsolete("This method is unused. #from(6000.5)")]
 	public int GetState() { }
 
 	private void OnPanelDirty(Panel panel) { }
 
-	[Obsolete("Method is obsolete. Use PanelDisplayName instead. #from(6000.4) (UnityUpgradable) -> PanelDisplayName", True)]
 	public string PanelDiplayName(int panelIndex) { }
 
 	public string PanelDisplayName(int panelIndex) { }
 
 	public int PanelIndex(string displayName) { }
 
-	[Obsolete("This method is obsolete. #from(6000.5)")]
 	public void ReDrawOnScreenDebug() { }
 
 	public void RefreshEditor() { }
@@ -251,16 +224,12 @@ public sealed class DebugManager
 
 	private void RegisterDebugInputs() { }
 
-	[CompilerGenerated]
 	public void remove_onDisplayRuntimeUIChanged(Action<bool> value) { }
 
-	[CompilerGenerated]
 	public void remove_onSetDirty(Action value) { }
 
-	[CompilerGenerated]
 	private void remove_resetData(Action value) { }
 
-	[CompilerGenerated]
 	public static void remove_windowStateChanged(Action<UIMode, bool> value) { }
 
 	public void RemovePanel(Panel panel) { }
@@ -269,7 +238,6 @@ public sealed class DebugManager
 
 	public void RequestEditorWindowPanel(string panelName) { }
 
-	[Obsolete("Use RequestEditorWindowPanelName instead. #from(6000.5)")]
 	public void RequestEditorWindowPanelIndex(int index) { }
 
 	public void Reset() { }
@@ -282,10 +250,8 @@ public sealed class DebugManager
 
 	public void set_enableRuntimeUI(bool value) { }
 
-	[CompilerGenerated]
 	internal void set_selectedWidget(Widget value) { }
 
-	[Obsolete("Use DebugManager.instance.displayEditorUI property instead. #from(2023.1)")]
 	public void ToggleEditorUI(bool open) { }
 
 	internal void TogglePersistent() { }

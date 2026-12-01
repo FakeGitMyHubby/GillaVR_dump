@@ -1,14 +1,11 @@
 namespace UnityEngine.Rendering.Universal;
 
-[Extension]
 internal static class NativeArrayExtensions
 {
 
-	[Extension]
-	public static T UnsafeElementAt(NativeArray<T> array, int index) { }
+	public static RequestData UnsafeElementAt(NativeArray<RequestData> array, int index) { }
 
-	[Extension]
-	public static T UnsafeElementAtMutable(NativeArray<T> array, int index) { }
+	public static RequestData UnsafeElementAtMutable(NativeArray<RequestData> array, int index) { }
 
 }
 

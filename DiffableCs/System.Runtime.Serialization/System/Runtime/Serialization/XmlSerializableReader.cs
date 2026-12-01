@@ -1,7 +1,6 @@
 namespace System.Runtime.Serialization;
 
-[DefaultMember("Item")]
-internal class XmlSerializableReader : XmlReader, Func<Vector3, ValueTuple<PointerEvent, int, float>, EventBase>, T
+internal class XmlSerializableReader : XmlReader, T, List<MatchmakingQueueConfig>
 {
 	private XmlReaderDelegator xmlReader; //Field offset: 0x10
 	private int startDepth; //Field offset: 0x18

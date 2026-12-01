@@ -1,6 +1,6 @@
 namespace UnityEngine.Rendering.Universal;
 
-internal class DebugRenderSetup : T
+internal class DebugRenderSetup : KeyValuePair<int, StreamableCellDesc>
 {
 	private readonly DebugHandler m_DebugHandler; //Field offset: 0x10
 	private readonly FilteringSettings m_FilteringSettings; //Field offset: 0x18

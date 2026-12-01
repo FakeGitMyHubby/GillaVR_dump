@@ -1,17 +1,14 @@
 namespace Fusion;
 
-[NetworkStructWeaved(4)]
-public struct NetworkPrefabRef : Action<RequestMultiplayerServerResponse>, T, Action<RequestPartyServiceResponse>
+public struct NetworkPrefabRef : T, IStyleValue<TValue>, T
 {
-	[CompilerGenerated]
-	[UnsafeValueType]
 	public struct <RawGuidValue>e__FixedBuffer
 	{
 		public long FixedElementField; //Field offset: 0x0
 
 	}
 
-	public sealed class EqualityComparer : T
+	public sealed class EqualityComparer : IStyleValue<TValue>
 	{
 
 		public EqualityComparer() { }
@@ -32,7 +29,6 @@ public struct NetworkPrefabRef : Action<RequestMultiplayerServerResponse>, T, Ac
 	internal const int BYTE_OF__DATA1 = null; //Field offset: 0x0
 	internal const int BYTE_COUNT_OF__DATA1 = null; //Field offset: 0x0
 	private const uint __STATIC_ASSERT_ENSURE_PERFECT_FIT = null; //Field offset: 0x0
-	[FixedBuffer(typeof(long), 2)]
 	public <RawGuidValue>e__FixedBuffer RawGuidValue; //Field offset: 0x0
 	private long _data0; //Field offset: 0x0
 	private long _data1; //Field offset: 0x8
@@ -44,7 +40,6 @@ public struct NetworkPrefabRef : Action<RequestMultiplayerServerResponse>, T, Ac
 
 	public bool IsValid
 	{
-		[IsReadOnly]
 		 get { } //Length: 32
 	}
 
@@ -56,21 +51,16 @@ public struct NetworkPrefabRef : Action<RequestMultiplayerServerResponse>, T, Ac
 
 	public NetworkPrefabRef(byte* guid) { }
 
-	[IsReadOnly]
 	public int CompareTo(NetworkPrefabRef other) { }
 
-	[IsReadOnly]
 	public override bool Equals(object obj) { }
 
-	[IsReadOnly]
 	public bool Equals(NetworkPrefabRef other) { }
 
 	public static NetworkPrefabRef get_Empty() { }
 
-	[IsReadOnly]
 	public bool get_IsValid() { }
 
-	[IsReadOnly]
 	public override int GetHashCode() { }
 
 	public static bool op_Equality(NetworkPrefabRef a, NetworkPrefabRef b) { }
@@ -85,13 +75,10 @@ public struct NetworkPrefabRef : Action<RequestMultiplayerServerResponse>, T, Ac
 
 	public static NetworkPrefabRef Parse(string str) { }
 
-	[IsReadOnly]
 	public override string ToString() { }
 
-	[IsReadOnly]
 	public string ToString(string format) { }
 
-	[IsReadOnly]
 	public string ToUnityGuidString() { }
 
 	public static bool TryParse(string str, out NetworkPrefabRef guid) { }

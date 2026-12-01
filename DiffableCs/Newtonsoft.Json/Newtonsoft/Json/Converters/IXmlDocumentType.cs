@@ -1,7 +1,6 @@
 namespace Newtonsoft.Json.Converters;
 
-[NullableContext(2)]
-internal interface IXmlDocumentType : DefaultKeyGetter<int>
+internal interface IXmlDocumentType : T
 {
 
 	public string InternalSubset
@@ -9,10 +8,8 @@ internal interface IXmlDocumentType : DefaultKeyGetter<int>
 		 get { } //Length: 0
 	}
 
-	[Nullable(1)]
 	public string Name
 	{
-		[NullableContext(1)]
 		 get { } //Length: 0
 	}
 
@@ -28,7 +25,6 @@ internal interface IXmlDocumentType : DefaultKeyGetter<int>
 
 	public string get_InternalSubset() { }
 
-	[NullableContext(1)]
 	public string get_Name() { }
 
 	public string get_Public() { }

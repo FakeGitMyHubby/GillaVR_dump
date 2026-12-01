@@ -1,6 +1,5 @@
 //Type is in global namespace
 
-[CompilerGenerated]
 internal sealed class <PrivateImplementationDetails>
 {
 	internal struct __StaticArrayInitTypeSize=7272
@@ -8,24 +7,13 @@ internal sealed class <PrivateImplementationDetails>
 
 	}
 
-	[BurstCompile(DisableSafetyChecks = True, OptimizeFor = 1)]
-	internal struct RadixSortBucketSortJob`1 : T
+	internal struct RadixSortBucketSortJob`1 : List<Draw>
 	{
-		[ReadOnly]
 		public int radix; //Field offset: 0x0
-		[ReadOnly]
 		public int batchSize; //Field offset: 0x0
-		[ReadOnly]
 		public ParallelSortValueType valueType; //Field offset: 0x0
-		[NativeDisableContainerSafetyRestriction]
-		[NoAlias]
-		[ReadOnly]
 		public NativeArray<T> array; //Field offset: 0x0
-		[NativeDisableContainerSafetyRestriction]
-		[NoAlias]
 		public NativeArray<int> indices; //Field offset: 0x0
-		[NativeDisableContainerSafetyRestriction]
-		[NoAlias]
 		public NativeArray<T> arraySorted; //Field offset: 0x0
 
 		public void Execute(int index) { }

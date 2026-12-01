@@ -1,6 +1,6 @@
 namespace System.Net;
 
-internal abstract class ProxyChain : T, T4, T
+internal abstract class ProxyChain : IEquatable<T>, T, IEquatable<T>
 {
 	private class ThreadContext
 	{

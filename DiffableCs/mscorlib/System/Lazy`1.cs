@@ -1,7 +1,5 @@
 namespace System;
 
-[DebuggerDisplay("ThreadSafetyMode={Mode}, IsValueCreated={IsValueCreated}, IsValueFaulted={IsValueFaulted}, Value={ValueForDebugDisplay}")]
-[DebuggerTypeProxy(typeof(LazyDebugView`1))]
 public class Lazy`1
 {
 	private LazyHelper _state; //Field offset: 0x0
@@ -13,7 +11,6 @@ public class Lazy`1
 		 get { } //Length: 28
 	}
 
-	[DebuggerBrowsable(0)]
 	public T Value
 	{
 		 get { } //Length: 72

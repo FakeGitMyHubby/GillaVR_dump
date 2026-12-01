@@ -9,7 +9,7 @@ public struct NetConnectionMap
 		Used = null,
 	}
 
-	public class EqualityComparer : T
+	public class EqualityComparer : NativeArray<VisibleLight>
 	{
 
 		public EqualityComparer() { }
@@ -40,25 +40,21 @@ public struct NetConnectionMap
 
 	public NetConnection* ConnectionsBuffer
 	{
-		[IsReadOnly]
 		 get { } //Length: 8
 	}
 
 	public int Count
 	{
-		[IsReadOnly]
 		 get { } //Length: 16
 	}
 
 	public int CountUsed
 	{
-		[IsReadOnly]
 		 get { } //Length: 8
 	}
 
 	public bool Full
 	{
-		[IsReadOnly]
 		 get { } //Length: 28
 	}
 
@@ -76,16 +72,12 @@ public struct NetConnectionMap
 
 	private ulong FindInsertionIndex(long value) { }
 
-	[IsReadOnly]
 	public NetConnection* get_ConnectionsBuffer() { }
 
-	[IsReadOnly]
 	public int get_Count() { }
 
-	[IsReadOnly]
 	public int get_CountUsed() { }
 
-	[IsReadOnly]
 	public bool get_Full() { }
 
 	public NetConnection* Insert(NetAddress address, byte[] uniqueId, out NetAddress remappedFrom) { }

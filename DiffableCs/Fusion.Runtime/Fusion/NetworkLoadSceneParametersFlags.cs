@@ -1,6 +1,5 @@
 namespace Fusion;
 
-[Flags]
 internal enum NetworkLoadSceneParametersFlags : byte
 {
 	Single = null,

@@ -1,6 +1,5 @@
 namespace UnityEngine.UIElements;
 
-[Extension]
 public static class UQueryExtensions
 {
 	private static UQueryState<VisualElement> SingleElementEmptyQuery; //Field offset: 0x0
@@ -14,11 +13,9 @@ public static class UQueryExtensions
 
 	private static UQueryExtensions() { }
 
-	[Extension]
 	public static VisualElement Q(VisualElement e, string name = null, string[] classes) { }
 
-	[Extension]
-	public static UQueryBuilder<T> Query(VisualElement e, string name = null, string[] classes) { }
+	public static UQueryBuilder<T2> Query(VisualElement e, string name = null, string[] classes) { }
 
 }
 

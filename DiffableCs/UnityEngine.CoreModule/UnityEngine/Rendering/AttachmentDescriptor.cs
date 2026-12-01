@@ -1,6 +1,6 @@
 namespace UnityEngine.Rendering;
 
-public struct AttachmentDescriptor : AlignOfHelper<UnsafeList<short>>
+public struct AttachmentDescriptor : T
 {
 	private RenderBufferLoadAction m_LoadAction; //Field offset: 0x0
 	private RenderBufferStoreAction m_StoreAction; //Field offset: 0x4

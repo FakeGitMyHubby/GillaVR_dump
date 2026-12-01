@@ -1,9 +1,7 @@
 namespace UnityEngine.InputForUI;
 
-[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEngine.UIElementsModule"})]
 internal static class EventProvider
 {
-	[CompilerGenerated]
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
@@ -17,7 +15,6 @@ internal static class EventProvider
 
 	}
 
-	[CompilerGenerated]
 	private static class <>O
 	{
 		public static Action<bool> <0>__OnFocusChanged; //Field offset: 0x0
@@ -63,7 +60,6 @@ internal static class EventProvider
 
 	private static void Initialize() { }
 
-	[RequiredByNativeCode]
 	internal static void NotifyUpdate() { }
 
 	private static void OnFocusChanged(bool focus) { }

@@ -1,9 +1,8 @@
 namespace UnityEngine.Rendering;
 
-internal class GPUInstanceDataBuffer : IEnumerable<TResult>
+internal class GPUInstanceDataBuffer : T
 {
-	[CompilerGenerated]
-	private sealed class <GetEnumerator>d__15 : IEnumerable<TSource>, T, IEnumerable<TSource>
+	private sealed class <GetEnumerator>d__15 : T, List<RepeatRectUV>, T
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -13,36 +12,28 @@ internal class GPUInstanceDataBuffer : IEnumerable<TResult>
 
 		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
-			[DebuggerHidden]
 			 get { } //Length: 8
 		}
 
 		private object System.Collections.IEnumerator.Current
 		{
-			[DebuggerHidden]
 			 get { } //Length: 8
 		}
 
-		[DebuggerHidden]
 		public <GetEnumerator>d__15(int <>1__state) { }
 
 		private bool MoveNext() { }
 
-		[DebuggerHidden]
 		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
-		[DebuggerHidden]
 		private object System.Collections.IEnumerator.get_Current() { }
 
-		[DebuggerHidden]
 		private void System.Collections.IEnumerator.Reset() { }
 
-		[DebuggerHidden]
 		private void System.IDisposable.Dispose() { }
 
 	}
 
-	[IsReadOnly]
 	internal struct ArchetypeIndex
 	{
 		public readonly int index; //Field offset: 0x0
@@ -52,7 +43,6 @@ internal class GPUInstanceDataBuffer : IEnumerable<TResult>
 
 	}
 
-	[IsReadOnly]
 	internal struct ComponentIndex
 	{
 		public readonly int index; //Field offset: 0x0
@@ -92,7 +82,6 @@ internal class GPUInstanceDataBuffer : IEnumerable<TResult>
 
 	}
 
-	[IsReadOnly]
 	internal struct ReadOnly
 	{
 		public readonly ReadOnly layout; //Field offset: 0x0

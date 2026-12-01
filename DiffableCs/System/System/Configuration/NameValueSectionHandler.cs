@@ -1,6 +1,6 @@
 namespace System.Configuration;
 
-public class NameValueSectionHandler : T
+public class NameValueSectionHandler : IEquatable<T>
 {
 
 	protected virtual string KeyAttributeName

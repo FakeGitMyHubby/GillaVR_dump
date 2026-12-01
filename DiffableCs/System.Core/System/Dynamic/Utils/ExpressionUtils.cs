@@ -1,6 +1,5 @@
 namespace System.Dynamic.Utils;
 
-[Extension]
 internal static class ExpressionUtils
 {
 
@@ -22,7 +21,6 @@ internal static class ExpressionUtils
 
 	public static void ValidateArgumentCount(MethodBase method, ExpressionType nodeKind, int count, ParameterInfo[] pis) { }
 
-	[Extension]
 	public static void ValidateArgumentCount(LambdaExpression lambda) { }
 
 	public static void ValidateArgumentTypes(MethodBase method, ExpressionType nodeKind, ref ReadOnlyCollection<Expression> arguments, string methodParamName) { }

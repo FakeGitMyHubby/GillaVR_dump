@@ -1,6 +1,5 @@
 namespace UnityEngine.UIElements;
 
-[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIBuilderModule"})]
 internal struct ComputedStyle
 {
 	public StyleDataRef<InheritedData> inheritedData; //Field offset: 0x0

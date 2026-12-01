@@ -1,13 +1,11 @@
 namespace UnityEngine.SubsystemsImplementation;
 
-public abstract class SubsystemDescriptorWithProvider : IEquatable<HierarchyNodeType>
+public abstract class SubsystemDescriptorWithProvider : T
 {
-	[CompilerGenerated]
 	private string <id>k__BackingField; //Field offset: 0x10
 
 	public string id
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
 	}
 
@@ -15,7 +13,6 @@ public abstract class SubsystemDescriptorWithProvider : IEquatable<HierarchyNode
 
 	internal abstract ISubsystem CreateImpl() { }
 
-	[CompilerGenerated]
 	public string get_id() { }
 
 	private ISubsystem UnityEngine.ISubsystemDescriptor.Create() { }

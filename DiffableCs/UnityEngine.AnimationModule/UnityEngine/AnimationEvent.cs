@@ -1,6 +1,5 @@
 namespace UnityEngine;
 
-[RequiredByNativeCode]
 public sealed class AnimationEvent
 {
 	internal float m_Time; //Field offset: 0x10
@@ -20,16 +19,30 @@ public sealed class AnimationEvent
 		 get { } //Length: 128
 	}
 
+	public string functionName
+	{
+		 get { } //Length: 8
+	}
+
 	public bool isFiredByAnimator
 	{
 		 get { } //Length: 16
+	}
+
+	public float time
+	{
+		 get { } //Length: 8
 	}
 
 	public AnimationEvent() { }
 
 	public AnimatorClipInfo get_animatorClipInfo() { }
 
+	public string get_functionName() { }
+
 	public bool get_isFiredByAnimator() { }
+
+	public float get_time() { }
 
 }
 

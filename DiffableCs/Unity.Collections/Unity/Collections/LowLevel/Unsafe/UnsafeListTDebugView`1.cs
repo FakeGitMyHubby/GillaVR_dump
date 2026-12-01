@@ -2,16 +2,16 @@ namespace Unity.Collections.LowLevel.Unsafe;
 
 internal sealed class UnsafeListTDebugView`1
 {
-	private UnsafeList<T> Data; //Field offset: 0x0
+	private UnsafeList<U> Data; //Field offset: 0x0
 
-	public T[] Items
+	public U[] Items
 	{
 		 get { } //Length: 412
 	}
 
-	public UnsafeListTDebugView`1(UnsafeList<T> data) { }
+	public UnsafeListTDebugView`1(UnsafeList<U> data) { }
 
-	public T[] get_Items() { }
+	public U[] get_Items() { }
 
 }
 

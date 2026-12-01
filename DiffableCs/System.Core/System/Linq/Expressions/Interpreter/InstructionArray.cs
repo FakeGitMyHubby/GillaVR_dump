@@ -1,7 +1,5 @@
 namespace System.Linq.Expressions.Interpreter;
 
-[DebuggerTypeProxy(typeof(DebugView))]
-[IsReadOnly]
 internal struct InstructionArray
 {
 	private sealed class IncrementDouble : IncrementInstruction

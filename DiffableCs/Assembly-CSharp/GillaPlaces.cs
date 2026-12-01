@@ -2,32 +2,37 @@
 
 public class GillaPlaces : MonoBehaviour
 {
-	[CompilerGenerated]
-	private sealed class <>c__DisplayClass190_0
+	private sealed class <>c__DisplayClass52_0
 	{
-		public Vector3 hole; //Field offset: 0x10
-		public Dismemberment keepOff; //Field offset: 0x20
+		public float now; //Field offset: 0x10
+		public int who; //Field offset: 0x14
 
-		public <>c__DisplayClass190_0() { }
+		public <>c__DisplayClass52_0() { }
 
-		internal void <Bled>b__0() { }
+		internal bool <ThirdQuickHit>b__0(ValueTuple<int, float> h) { }
+
+		internal bool <ThirdQuickHit>b__1(ValueTuple<int, float> h) { }
 
 	}
 
 	private static GillaPlaces instance; //Field offset: 0x0
-	[Tooltip("Smaller first: a point in two areas is in the first one's place.")]
+	private static Nullable<Bounds> school; //Field offset: 0x8
+	private static Transform schoolMeasured; //Field offset: 0x28
+	private static float schoolLookedAt; //Field offset: 0x30
 	public Place[] places; //Field offset: 0x20
 	private int current; //Field offset: 0x28
 
 	public static int Current
 	{
-		 get { } //Length: 160
+		 get { } //Length: 196
 	}
 
 	public static string CurrentName
 	{
-		 get { } //Length: 208
+		 get { } //Length: 332
 	}
+
+	private static GillaPlaces() { }
 
 	public GillaPlaces() { }
 
@@ -41,15 +46,21 @@ public class GillaPlaces : MonoBehaviour
 
 	private int Find(Vector3 at) { }
 
+	private static void ForgetSchool() { }
+
 	public static int get_Current() { }
 
 	public static string get_CurrentName() { }
 
 	public bool InMode(Vector3 at, out Lobby mode) { }
 
+	public static bool InSchool(Vector3 at) { }
+
 	private void KeepOut() { }
 
 	private void LateUpdate() { }
+
+	private static void MeasureSchool() { }
 
 	private void OnDestroy() { }
 

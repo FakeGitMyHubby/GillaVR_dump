@@ -1,18 +1,14 @@
 namespace UnityEngine.ProBuilder;
 
-[EditorBrowsable(1)]
-public class SceneSelection : IComparable<T>
+public class SceneSelection : T
 {
 	public GameObject gameObject; //Field offset: 0x10
 	public ProBuilderMesh mesh; //Field offset: 0x18
 	private List<int> m_Vertices; //Field offset: 0x20
 	private List<Edge> m_Edges; //Field offset: 0x28
 	private List<Face> m_Faces; //Field offset: 0x30
-	[Obsolete("Use SetSingleVertex")]
 	public int vertex; //Field offset: 0x38
-	[Obsolete("Use SetSingleEdge")]
 	public Edge edge; //Field offset: 0x3C
-	[Obsolete("Use SetSingleFace")]
 	public Face face; //Field offset: 0x48
 
 	public List<Edge> edges

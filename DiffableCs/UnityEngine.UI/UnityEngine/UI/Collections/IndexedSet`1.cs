@@ -1,7 +1,6 @@
 namespace UnityEngine.UI.Collections;
 
-[DefaultMember("Item")]
-internal class IndexedSet`1 : T, IEnumerable<TSource>, T, IEnumerable<TSource>
+internal class IndexedSet`1 : Message<SendInvitesResult>, T, Message<ShareMediaResult>, T
 {
 	private readonly List<T> m_List; //Field offset: 0x0
 	private Dictionary<T, int> m_Dictionary; //Field offset: 0x0

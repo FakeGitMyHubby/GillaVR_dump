@@ -1,15 +1,7 @@
 //Type is in global namespace
 
-[DefaultExecutionOrder(50)]
 public class TornArm : MonoBehaviour
 {
-	public const int Upper = null; //Field offset: 0x0
-	public const int Fore = null; //Field offset: 0x0
-	public const int Palm = null; //Field offset: 0x0
-	public const int Links = null; //Field offset: 0x0
-	private const float Jumped = null; //Field offset: 0x0
-	private const float Trailing = null; //Field offset: 0x0
-	private const float Rolls = null; //Field offset: 0x0
 	private static readonly Dictionary<Mesh, bool[]> skinnedOn; //Field offset: 0x0
 	private readonly Transform[] links; //Field offset: 0x20
 	private readonly Rigidbody[] bodies; //Field offset: 0x28
@@ -25,7 +17,6 @@ public class TornArm : MonoBehaviour
 	private float heldRoll; //Field offset: 0x78
 	private Vector3 hingeOnUpper; //Field offset: 0x7C
 	private Vector3 hingeOnFore; //Field offset: 0x88
-	[CompilerGenerated]
 	private TornPiece <Piece>k__BackingField; //Field offset: 0x98
 
 	public Transform HeldLink
@@ -45,9 +36,7 @@ public class TornArm : MonoBehaviour
 
 	public TornPiece Piece
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		private set { } //Length: 8
 	}
 
@@ -74,7 +63,6 @@ public class TornArm : MonoBehaviour
 
 	public Vector3 get_MiddleNow() { }
 
-	[CompilerGenerated]
 	public TornPiece get_Piece() { }
 
 	public Bounds get_WorldBox() { }
@@ -105,7 +93,6 @@ public class TornArm : MonoBehaviour
 
 	private Quaternion Rolled(Quaternion turned, float dt) { }
 
-	[CompilerGenerated]
 	private void set_Piece(TornPiece value) { }
 
 	public Collider Shape(int i) { }

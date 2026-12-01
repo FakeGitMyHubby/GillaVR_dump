@@ -1,6 +1,5 @@
 namespace Photon.Client;
 
-[DefaultMember("Item")]
 public class PhotonHashtable
 {
 	private static readonly object[] boxedByte; //Field offset: 0x0

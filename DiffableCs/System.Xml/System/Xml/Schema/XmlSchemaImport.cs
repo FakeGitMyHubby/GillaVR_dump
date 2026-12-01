@@ -5,7 +5,6 @@ public class XmlSchemaImport : XmlSchemaExternal
 	private string ns; //Field offset: 0x68
 	private XmlSchemaAnnotation annotation; //Field offset: 0x70
 
-	[XmlAttribute("namespace", DataType = "anyURI")]
 	public string Namespace
 	{
 		 get { } //Length: 8

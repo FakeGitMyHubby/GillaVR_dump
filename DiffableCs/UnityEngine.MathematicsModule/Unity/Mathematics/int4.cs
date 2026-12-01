@@ -1,9 +1,6 @@
 namespace Unity.Mathematics;
 
-[DebuggerTypeProxy(typeof(DebuggerProxy))]
-[DefaultMember("Item")]
-[Il2CppEagerStaticClassConstruction]
-public struct int4 : IEquatable<ValueTuple<T1, T2, T3, T4>>, T
+public struct int4 : T, PlayFabRequestEvent<LoginWithPSNRequest>
 {
 	internal sealed class DebuggerProxy
 	{
@@ -20,13 +17,11 @@ public struct int4 : IEquatable<ValueTuple<T1, T2, T3, T4>>, T
 		 get { } //Length: 8
 	}
 
-	[EditorBrowsable(1)]
 	public int2 xy
 	{
 		 get { } //Length: 8
 	}
 
-	[EditorBrowsable(1)]
 	public int2 zw
 	{
 		 get { } //Length: 8

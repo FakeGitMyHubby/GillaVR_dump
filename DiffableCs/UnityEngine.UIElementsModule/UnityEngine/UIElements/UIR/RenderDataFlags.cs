@@ -1,6 +1,5 @@
 namespace UnityEngine.UIElements.UIR;
 
-[Flags]
 internal enum RenderDataFlags : int
 {
 	IsGroupTransform = null,

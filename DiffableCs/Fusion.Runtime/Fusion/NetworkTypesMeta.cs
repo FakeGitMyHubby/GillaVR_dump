@@ -2,7 +2,6 @@ namespace Fusion;
 
 internal class NetworkTypesMeta
 {
-	[CompilerGenerated]
 	private struct <>c__DisplayClass16_0
 	{
 		public HashSet<uint> partialInvokers; //Field offset: 0x0
@@ -11,7 +10,6 @@ internal class NetworkTypesMeta
 
 	}
 
-	[IsReadOnly]
 	internal struct AnimatorData
 	{
 		public readonly int Param32Count; //Field offset: 0x0
@@ -34,8 +32,6 @@ internal class NetworkTypesMeta
 
 	private class GenericRpcInvoker
 	{
-		[CompilerGenerated]
-		[DebuggerBrowsable(0)]
 		private MethodInfo <method>P; //Field offset: 0x10
 		private Dictionary<Type, RpcInvokeDelegate> Cache; //Field offset: 0x18
 
@@ -65,17 +61,14 @@ internal class NetworkTypesMeta
 
 	public NetworkTypesMeta() { }
 
-	[CompilerGenerated]
 	internal static int <AddStruct>g__GetWordCount|21_0(Type t, ref <>c__DisplayClass21_0 unnamed_param_1) { }
 
-	[CompilerGenerated]
 	internal static void <CreateFromLoadedAssemblies>g__AddRpcs|16_0(Type type, NetworkTypesMeta meta, ref <>c__DisplayClass16_0 unnamed_param_2) { }
 
 	public void AddBehaviour(Type type) { }
 
 	public void AddInput(Type type) { }
 
-	[Conditional("FUSION_UNITY")]
 	public void AddStruct(Type type) { }
 
 	public static NetworkTypesMeta CreateFromLoadedAssemblies() { }

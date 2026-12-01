@@ -1,6 +1,5 @@
 namespace Fusion;
 
-[Flags]
 internal enum SimulationBehaviourRuntimeFlags : int
 {
 	IsGlobal = null,

@@ -2,8 +2,7 @@ namespace Liv.Lck.Echo;
 
 internal static class LckNativeEchoApi
 {
-	[CompilerGenerated]
-	private struct <SetEnabledAsync>d__22 : IComparer<T>
+	private struct <SetEnabledAsync>d__22 : T
 	{
 		public int <>1__state; //Field offset: 0x0
 		public AsyncTaskMethodBuilder<LckResult> <>t__builder; //Field offset: 0x8
@@ -13,7 +12,6 @@ internal static class LckNativeEchoApi
 
 		private void MoveNext() { }
 
-		[DebuggerHidden]
 		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}

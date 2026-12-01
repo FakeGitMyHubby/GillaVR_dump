@@ -1,6 +1,6 @@
 namespace Fusion;
 
-public struct ElementReaderWriterUnmanaged`2 : Action<ListGroupInvitationsResponse>
+public struct ElementReaderWriterUnmanaged`2 : T
 {
 	private static IElementReaderWriter<T> Instance; //Field offset: 0x0
 

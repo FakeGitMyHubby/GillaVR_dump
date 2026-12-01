@@ -2,7 +2,6 @@ namespace Fusion;
 
 public abstract class FusionGlobalScriptableObject`1 : FusionGlobalScriptableObject
 {
-	[CompilerGenerated]
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
@@ -18,8 +17,7 @@ public abstract class FusionGlobalScriptableObject`1 : FusionGlobalScriptableObj
 
 	}
 
-	[CompilerGenerated]
-	private sealed class <GetGlobalAsyncInternal>d__18 : IEnumerator<TResult>
+	private sealed class <GetGlobalAsyncInternal>d__18 : T
 	{
 		public int <>1__state; //Field offset: 0x0
 		public AsyncTaskMethodBuilder<T> <>t__builder; //Field offset: 0x0
@@ -31,15 +29,12 @@ public abstract class FusionGlobalScriptableObject`1 : FusionGlobalScriptableObj
 
 		private void MoveNext() { }
 
-		[DebuggerHidden]
 		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
 	private static T s_instance; //Field offset: 0x0
 	private static FusionGlobalScriptableObjectUnloadDelegate s_unloadHandler; //Field offset: 0x0
-	[CompilerGenerated]
-	[DebuggerBrowsable(0)]
 	private bool <IsGlobal>k__BackingField; //Field offset: 0x0
 
 	protected static T GlobalInternal
@@ -50,9 +45,7 @@ public abstract class FusionGlobalScriptableObject`1 : FusionGlobalScriptableObj
 
 	public bool IsGlobal
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		private set { } //Length: 8
 	}
 
@@ -72,21 +65,16 @@ public abstract class FusionGlobalScriptableObject`1 : FusionGlobalScriptableObj
 
 	protected static T get_GlobalInternal() { }
 
-	[CompilerGenerated]
 	public bool get_IsGlobal() { }
 
 	protected static bool get_IsGlobalLoadedInternal() { }
 
 	private static string get_LogPrefix() { }
 
-	[AsyncStateMachine(typeof(<GetGlobalAsyncInternal>d__18))]
-	[DebuggerStepThrough]
 	protected static Task<T> GetGlobalAsyncInternal() { }
 
 	private static T GetOrLoadGlobalInstance() { }
 
-	[AsyncStateMachine(typeof(<GetOrLoadGlobalInstanceAsync>d__21))]
-	[DebuggerStepThrough]
 	private static Task<T> GetOrLoadGlobalInstanceAsync() { }
 
 	protected virtual void OnDisable() { }
@@ -97,7 +85,6 @@ public abstract class FusionGlobalScriptableObject`1 : FusionGlobalScriptableObj
 
 	protected static void set_GlobalInternal(T value) { }
 
-	[CompilerGenerated]
 	private void set_IsGlobal(bool value) { }
 
 	private static void SetGlobalInternal(T value, FusionGlobalScriptableObjectUnloadDelegate unloadHandler) { }

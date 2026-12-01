@@ -1,6 +1,5 @@
 namespace System.Net;
 
-[DefaultMember("Item")]
 public class SocketAddress
 {
 	internal const int IPv6AddressSize = null; //Field offset: 0x0

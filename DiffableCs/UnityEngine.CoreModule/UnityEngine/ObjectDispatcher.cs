@@ -1,9 +1,6 @@
 namespace UnityEngine;
 
-[NativeHeader("Runtime/Misc/ObjectDispatcher.h")]
-[RequiredByNativeCode]
-[StaticAccessor("GetObjectDispatcher()", 0)]
-internal sealed class ObjectDispatcher : T
+internal sealed class ObjectDispatcher : JobWrapper<T>
 {
 	internal static class BindingsMarshaller
 	{
@@ -19,7 +16,6 @@ internal sealed class ObjectDispatcher : T
 		Hierarchy = null,
 	}
 
-	[Flags]
 	public enum TypeTrackingFlags : int
 	{
 		SceneObjects = null,
@@ -51,7 +47,6 @@ internal sealed class ObjectDispatcher : T
 
 	private static nint CreateDispatchSystemHandle() { }
 
-	[NativeMethod(IsThreadSafe = True)]
 	private static void DestroyDispatchSystemHandle(nint ptr) { }
 
 	private void DispatchCallback(Component[] components) { }

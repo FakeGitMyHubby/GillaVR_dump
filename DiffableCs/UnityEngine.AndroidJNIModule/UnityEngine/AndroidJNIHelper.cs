@@ -1,9 +1,5 @@
 namespace UnityEngine;
 
-[NativeConditional("PLATFORM_ANDROID")]
-[NativeHeader("Modules/AndroidJNI/Public/AndroidJNIBindingsHelpers.h")]
-[StaticAccessor("AndroidJNIBindingsHelpers", 2)]
-[UsedByNativeCode]
 public static class AndroidJNIHelper
 {
 
@@ -31,7 +27,7 @@ public static class AndroidJNIHelper
 
 	private static nint Box(jvalue val, string boxedClass, string signature) { }
 
-	public static ArrayType ConvertFromJNIArray(nint array) { }
+	public static Tstruct ConvertFromJNIArray(nint array) { }
 
 	public static nint ConvertToJNIArray(Array array) { }
 

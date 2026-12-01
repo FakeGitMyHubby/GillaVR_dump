@@ -12,7 +12,6 @@ public interface ITextElement
 
 	public EntityId GetEntityId() { }
 
-	[Obsolete("GetInstanceID() is obsolete, use GetEntityId() instead.", True)]
 	public int GetInstanceID() { }
 
 	public void Rebuild(CanvasUpdate update) { }

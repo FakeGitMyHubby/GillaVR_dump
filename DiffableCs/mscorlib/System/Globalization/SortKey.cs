@@ -1,6 +1,5 @@
 namespace System.Globalization;
 
-[ComVisible(True)]
 public class SortKey
 {
 	private readonly string source; //Field offset: 0x10

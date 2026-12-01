@@ -1,7 +1,6 @@
 namespace System;
 
-[IsReadOnly]
-public struct char : T, T, T, Tstruct
+public struct char : T, Func<MaterialDefinition, MaterialDefinition, bool>, T, Func<NetworkRunner, SceneRef, NetworkSceneAsyncOp>
 {
 	private static readonly byte[] s_categoryForLatin1; //Field offset: 0x0
 	private readonly char m_value; //Field offset: 0x0
@@ -30,7 +29,6 @@ public struct char : T, T, T, Tstruct
 
 	public override bool Equals(object obj) { }
 
-	[NonVersionable]
 	public bool Equals(char obj) { }
 
 	public override int GetHashCode() { }

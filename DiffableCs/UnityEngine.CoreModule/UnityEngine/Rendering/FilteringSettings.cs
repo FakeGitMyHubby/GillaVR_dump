@@ -1,6 +1,6 @@
 namespace UnityEngine.Rendering;
 
-public struct FilteringSettings : AlignOfHelper<UnsafeList<InternalMeshRendererSettings>>
+public struct FilteringSettings : T
 {
 	private RenderQueueRange m_RenderQueueRange; //Field offset: 0x0
 	private int m_LayerMask; //Field offset: 0x8

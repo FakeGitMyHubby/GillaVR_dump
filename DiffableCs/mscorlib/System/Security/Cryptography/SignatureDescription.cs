@@ -1,6 +1,5 @@
 namespace System.Security.Cryptography;
 
-[ComVisible(True)]
 public class SignatureDescription
 {
 	private string _strKey; //Field offset: 0x10

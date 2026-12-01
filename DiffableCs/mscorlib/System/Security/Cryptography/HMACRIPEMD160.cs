@@ -1,6 +1,5 @@
 namespace System.Security.Cryptography;
 
-[ComVisible(True)]
 public class HMACRIPEMD160 : HMAC
 {
 

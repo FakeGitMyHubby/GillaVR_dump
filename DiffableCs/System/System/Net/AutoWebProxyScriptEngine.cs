@@ -2,24 +2,18 @@ namespace System.Net;
 
 internal class AutoWebProxyScriptEngine
 {
-	[CompilerGenerated]
 	private Uri <AutomaticConfigurationScript>k__BackingField; //Field offset: 0x10
-	[CompilerGenerated]
 	private bool <AutomaticallyDetectSettings>k__BackingField; //Field offset: 0x18
 
 	public bool AutomaticallyDetectSettings
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		 set { } //Length: 8
 	}
 
 	public Uri AutomaticConfigurationScript
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		 set { } //Length: 8
 	}
 
@@ -31,20 +25,16 @@ internal class AutoWebProxyScriptEngine
 
 	public void Close() { }
 
-	[CompilerGenerated]
 	public bool get_AutomaticallyDetectSettings() { }
 
-	[CompilerGenerated]
 	public Uri get_AutomaticConfigurationScript() { }
 
 	public bool GetProxies(Uri destination, out IList<string> proxyList) { }
 
 	public bool GetProxies(Uri destination, out IList<string> proxyList, ref int syncStatus) { }
 
-	[CompilerGenerated]
 	public void set_AutomaticallyDetectSettings(bool value) { }
 
-	[CompilerGenerated]
 	public void set_AutomaticConfigurationScript(Uri value) { }
 
 }

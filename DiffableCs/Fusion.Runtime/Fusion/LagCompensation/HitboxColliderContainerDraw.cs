@@ -1,9 +1,8 @@
 namespace Fusion.LagCompensation;
 
-public class HitboxColliderContainerDraw : T, Action<GlyphsEnumerable>
+public class HitboxColliderContainerDraw : IntegratedSubsystem<XRMeshSubsystemDescriptor>, T
 {
-	[CompilerGenerated]
-	private sealed class <GetEnumerator>d__3 : T, Action<Record>, T
+	private sealed class <GetEnumerator>d__3 : InputFeatureUsage<Vector3>, T, InputProcessor<TControl>
 	{
 		private int <>1__state; //Field offset: 0x10
 		private HitboxColliderContainerDraw <>2__current; //Field offset: 0x18
@@ -12,31 +11,24 @@ public class HitboxColliderContainerDraw : T, Action<GlyphsEnumerable>
 
 		private HitboxColliderContainerDraw System.Collections.Generic.IEnumerator<Fusion.LagCompensation.HitboxColliderContainerDraw>.Current
 		{
-			[DebuggerHidden]
 			 get { } //Length: 8
 		}
 
 		private object System.Collections.IEnumerator.Current
 		{
-			[DebuggerHidden]
 			 get { } //Length: 8
 		}
 
-		[DebuggerHidden]
 		public <GetEnumerator>d__3(int <>1__state) { }
 
 		private bool MoveNext() { }
 
-		[DebuggerHidden]
 		private HitboxColliderContainerDraw System.Collections.Generic.IEnumerator<Fusion.LagCompensation.HitboxColliderContainerDraw>.get_Current() { }
 
-		[DebuggerHidden]
 		private object System.Collections.IEnumerator.get_Current() { }
 
-		[DebuggerHidden]
 		private void System.Collections.IEnumerator.Reset() { }
 
-		[DebuggerHidden]
 		private void System.IDisposable.Dispose() { }
 
 	}
@@ -46,7 +38,6 @@ public class HitboxColliderContainerDraw : T, Action<GlyphsEnumerable>
 
 	public HitboxColliderContainerDraw() { }
 
-	[IteratorStateMachine(typeof(<GetEnumerator>d__2))]
 	public IEnumerator<ColliderDrawInfo> GetEnumerator() { }
 
 	private IEnumerator System.Collections.IEnumerable.GetEnumerator() { }

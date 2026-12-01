@@ -1,8 +1,5 @@
 namespace UnityEngine;
 
-[NativeClass("Unity::CharacterJoint")]
-[NativeHeader("Modules/Physics/CharacterJoint.h")]
-[RequireComponent(typeof(Rigidbody))]
 public class CharacterJoint : Joint
 {
 

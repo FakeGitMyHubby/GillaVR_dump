@@ -1,7 +1,6 @@
 namespace System.Security.Cryptography;
 
-[ComVisible(True)]
-public sealed class CryptoAPITransform : T, T
+public sealed class CryptoAPITransform : IDataReader<T>, T
 {
 	private bool m_disposed; //Field offset: 0x10
 
@@ -48,7 +47,6 @@ public sealed class CryptoAPITransform : T, T
 
 	public int get_OutputBlockSize() { }
 
-	[ComVisible(False)]
 	public void Reset() { }
 
 	public int TransformBlock(byte[] inputBuffer, int inputOffset, int inputCount, byte[] outputBuffer, int outputOffset) { }

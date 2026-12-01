@@ -1,9 +1,6 @@
 namespace Unity.Mathematics;
 
-[DebuggerTypeProxy(typeof(DebuggerProxy))]
-[DefaultMember("Item")]
-[Il2CppEagerStaticClassConstruction]
-public struct int2 : IEquatable<ReadOnlyMemory<T>>, T
+public struct int2 : T, PlayFabRequestEvent<LoginWithOpenIdConnectRequest>
 {
 	internal sealed class DebuggerProxy
 	{
@@ -13,7 +10,6 @@ public struct int2 : IEquatable<ReadOnlyMemory<T>>, T
 	public int x; //Field offset: 0x0
 	public int y; //Field offset: 0x4
 
-	[EditorBrowsable(1)]
 	public int4 xyxy
 	{
 		 get { } //Length: 12

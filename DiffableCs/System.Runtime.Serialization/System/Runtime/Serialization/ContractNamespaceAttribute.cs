@@ -1,6 +1,5 @@
 namespace System.Runtime.Serialization;
 
-[AttributeUsage(3, Inherited = False, AllowMultiple = True)]
 public sealed class ContractNamespaceAttribute : Attribute
 {
 	private string clrNamespace; //Field offset: 0x10

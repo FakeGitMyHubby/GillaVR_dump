@@ -1,7 +1,6 @@
 namespace System.Runtime.Remoting.Activation;
 
-[ComVisible(True)]
-public interface IConstructionCallMessage : T, T1, T
+public interface IConstructionCallMessage : T, IDictionary<T, TValue>, T
 {
 
 	public Type ActivationType

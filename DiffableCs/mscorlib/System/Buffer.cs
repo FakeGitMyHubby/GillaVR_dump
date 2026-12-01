@@ -1,6 +1,5 @@
 namespace System;
 
-[ComVisible(True)]
 public static class Buffer
 {
 
@@ -16,7 +15,6 @@ public static class Buffer
 
 	internal static void InternalMemcpy(byte* dest, byte* src, int count) { }
 
-	[ReliabilityContract(3, 2)]
 	internal static void Memcpy(byte* pDest, int destIndex, byte[] src, int srcIndex, int len) { }
 
 	internal static void Memcpy(byte* dest, byte* src, int len) { }
@@ -31,7 +29,6 @@ public static class Buffer
 
 	internal static void Memmove(ref T destination, ref T source, ulong elementCount) { }
 
-	[CLSCompliant(False)]
 	public static void MemoryCopy(void* source, void* destination, long destinationSizeInBytes, long sourceBytesToCopy) { }
 
 	internal static void ZeroMemory(byte* src, long len) { }

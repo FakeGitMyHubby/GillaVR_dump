@@ -1,10 +1,5 @@
 namespace UnityEngine;
 
-[NativeHeader("Runtime/Graphics/GraphicsScriptBindings.h")]
-[NativeHeader("Runtime/Camera/Camera.h")]
-[NativeHeader("Runtime/Graphics/RenderTexture.h")]
-[NativeHeader("Runtime/Graphics/RenderBufferManager.h")]
-[UsedByNativeCode]
 public class RenderTexture : Texture
 {
 
@@ -84,7 +79,6 @@ public class RenderTexture : Texture
 		 set { } //Length: 128
 	}
 
-	[NativeProperty("SRGBReadWrite")]
 	public bool sRGB
 	{
 		 get { } //Length: 120
@@ -101,7 +95,6 @@ public class RenderTexture : Texture
 		 get { } //Length: 120
 	}
 
-	[NativeProperty("MipMap")]
 	public bool useMipMap
 	{
 		 get { } //Length: 120
@@ -120,37 +113,28 @@ public class RenderTexture : Texture
 		 set { } //Length: 128
 	}
 
-	[ExcludeFromDocs]
 	public RenderTexture(int width, int height, int depth, RenderTextureFormat format) { }
 
 	public RenderTexture(RenderTexture textureToCopy) { }
 
-	[ExcludeFromDocs]
 	public RenderTexture(int width, int height, int depth, DefaultFormat format) { }
 
-	[ExcludeFromDocs]
 	public RenderTexture(int width, int height, int depth, GraphicsFormat format) { }
 
-	[ExcludeFromDocs]
 	public RenderTexture(int width, int height, int depth, GraphicsFormat format, int mipCount) { }
 
-	[ExcludeFromDocs]
 	public RenderTexture(int width, int height, GraphicsFormat colorFormat, GraphicsFormat depthStencilFormat, int mipCount) { }
 
-	[ExcludeFromDocs]
 	public RenderTexture(int width, int height, GraphicsFormat colorFormat, GraphicsFormat depthStencilFormat) { }
 
 	public RenderTexture(int width, int height, int depth, RenderTextureFormat format, RenderTextureReadWrite readWrite) { }
 
-	[ExcludeFromDocs]
 	public RenderTexture(int width, int height, int depth) { }
 
-	[ExcludeFromDocs]
 	public RenderTexture(int width, int height, int depth, RenderTextureFormat format, int mipCount) { }
 
 	public RenderTexture(RenderTextureDescriptor desc) { }
 
-	[RequiredByNativeCode]
 	protected internal RenderTexture() { }
 
 	public void ApplyDynamicScale() { }
@@ -221,17 +205,14 @@ public class RenderTexture : Texture
 
 	private static int get_width_Injected(nint _unity_self) { }
 
-	[FreeFunction("RenderTexture::GetActiveAsRenderTexture")]
 	private static RenderTexture GetActive() { }
 
 	private static nint GetActive_Injected() { }
 
-	[FreeFunction(Name = "RenderTextureScripting::GetColorBuffer", HasExplicitThis = True)]
 	private RenderBuffer GetColorBuffer() { }
 
 	private static void GetColorBuffer_Injected(nint _unity_self, out RenderBuffer ret) { }
 
-	[NativeName("GetColorFormat")]
 	private GraphicsFormat GetColorFormat(bool suppressWarnings) { }
 
 	private static GraphicsFormat GetColorFormat_Injected(nint _unity_self, bool suppressWarnings) { }
@@ -242,7 +223,6 @@ public class RenderTexture : Texture
 
 	internal static GraphicsFormat GetDefaultDepthStencilFormat(DefaultFormat format, int depth) { }
 
-	[FreeFunction(Name = "RenderTextureScripting::GetDepthBuffer", HasExplicitThis = True)]
 	private RenderBuffer GetDepthBuffer() { }
 
 	private static void GetDepthBuffer_Injected(nint _unity_self, out RenderBuffer ret) { }
@@ -257,7 +237,6 @@ public class RenderTexture : Texture
 
 	internal static GraphicsFormat GetDepthStencilFormatLegacy(int depthBits, GraphicsFormat colorFormat) { }
 
-	[NativeName("GetRenderTextureDesc")]
 	private RenderTextureDescriptor GetDescriptor() { }
 
 	private static void GetDescriptor_Injected(nint _unity_self, out RenderTextureDescriptor ret) { }
@@ -272,14 +251,12 @@ public class RenderTexture : Texture
 
 	public static RenderTexture GetTemporary(RenderTextureDescriptor desc) { }
 
-	[FreeFunction("GetRenderBufferManager().GetTextures().GetTempBuffer")]
 	private static RenderTexture GetTemporary_Internal(RenderTextureDescriptor desc) { }
 
 	private static nint GetTemporary_Internal_Injected(in RenderTextureDescriptor desc) { }
 
 	private void Initialize(int width, int height, int depth, RenderTextureFormat format, RenderTextureReadWrite readWrite, int mipCount) { }
 
-	[FreeFunction("RenderTextureScripting::Create")]
 	private static void Internal_Create(RenderTexture rt) { }
 
 	public bool IsCreated() { }
@@ -290,7 +267,6 @@ public class RenderTexture : Texture
 
 	private static void Release_Injected(nint _unity_self) { }
 
-	[FreeFunction("GetRenderBufferManager().GetTextures().ReleaseTempBuffer")]
 	public static void ReleaseTemporary(RenderTexture temp) { }
 
 	private static void ReleaseTemporary_Injected(nint temp) { }
@@ -339,12 +315,10 @@ public class RenderTexture : Texture
 
 	private static void set_width_Injected(nint _unity_self, int value) { }
 
-	[FreeFunction("RenderTextureScripting::SetActive")]
 	private static void SetActive(RenderTexture rt) { }
 
 	private static void SetActive_Injected(nint rt) { }
 
-	[NativeName("SetColorFormat")]
 	private void SetColorFormat(GraphicsFormat format) { }
 
 	private static void SetColorFormat_Injected(nint _unity_self, GraphicsFormat format) { }
@@ -353,7 +327,6 @@ public class RenderTexture : Texture
 
 	private static void SetMipMapCount_Injected(nint _unity_self, int count) { }
 
-	[NativeName("SetRenderTextureDescFromScript")]
 	private void SetRenderTextureDescriptor(RenderTextureDescriptor desc) { }
 
 	private static void SetRenderTextureDescriptor_Injected(nint _unity_self, in RenderTextureDescriptor desc) { }

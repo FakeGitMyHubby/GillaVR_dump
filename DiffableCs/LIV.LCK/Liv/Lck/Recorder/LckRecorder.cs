@@ -1,34 +1,44 @@
 namespace Liv.Lck.Recorder;
 
-internal class LckRecorder : IDictionary<Type, IDictionary<string, KeyValuePair<Type, SetDelegate>>>, T, IElementReaderWriter<T>
+internal class LckRecorder : T, List<Paying>, T
 {
-	[CompilerGenerated]
-	private sealed class <>c__DisplayClass39_0
+	private sealed class <>c__DisplayClass38_0
+	{
+		public LckRecorder <>4__this; //Field offset: 0x10
+		public LckResult earlyMuxerResult; //Field offset: 0x18
+		public string recordedTo; //Field offset: 0x20
+		public string album; //Field offset: 0x28
+
+		public <>c__DisplayClass38_0() { }
+
+		internal void <StopRecordingAsync>b__0() { }
+
+	}
+
+	private sealed class <>c__DisplayClass40_0
 	{
 		public Task task; //Field offset: 0x10
 		public LckRecorder <>4__this; //Field offset: 0x18
 
-		public <>c__DisplayClass39_0() { }
+		public <>c__DisplayClass40_0() { }
 
 		internal bool <CopyRecordingToGalleryWhenReady>b__1() { }
 
 	}
 
-	[CompilerGenerated]
-	private sealed class <>c__DisplayClass39_1
+	private sealed class <>c__DisplayClass40_1
 	{
 		public bool success; //Field offset: 0x10
 		public string path; //Field offset: 0x18
 		public LckRecorder <>4__this; //Field offset: 0x20
 
-		public <>c__DisplayClass39_1() { }
+		public <>c__DisplayClass40_1() { }
 
 		internal void <CopyRecordingToGalleryWhenReady>b__2() { }
 
 	}
 
-	[CompilerGenerated]
-	private sealed class <CopyRecordingToGalleryWhenReady>d__39 : T, IDictionary<TKey, TValue>, T
+	private sealed class <CopyRecordingToGalleryWhenReady>d__40 : List<Outfit>, T, List<Outfit>
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -37,76 +47,60 @@ internal class LckRecorder : IDictionary<Type, IDictionary<string, KeyValuePair<
 
 		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
-			[DebuggerHidden]
 			 get { } //Length: 8
 		}
 
 		private object System.Collections.IEnumerator.Current
 		{
-			[DebuggerHidden]
 			 get { } //Length: 8
 		}
 
-		[DebuggerHidden]
-		public <CopyRecordingToGalleryWhenReady>d__39(int <>1__state) { }
+		public <CopyRecordingToGalleryWhenReady>d__40(int <>1__state) { }
 
 		private void <>m__Finally1() { }
 
 		private bool MoveNext() { }
 
-		[DebuggerHidden]
 		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
-		[DebuggerHidden]
 		private object System.Collections.IEnumerator.get_Current() { }
 
-		[DebuggerHidden]
 		private void System.Collections.IEnumerator.Reset() { }
 
-		[DebuggerHidden]
 		private void System.IDisposable.Dispose() { }
 
 	}
 
-	[CompilerGenerated]
-	private sealed class <OpenStoreAppCoroutine>d__4 : IDictionary<K, V>, T, IDictionary<TKey, TValue>
+	private sealed class <OpenStoreAppCoroutine>d__4 : T, List<Row>, T
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
 
 		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
-			[DebuggerHidden]
 			 get { } //Length: 8
 		}
 
 		private object System.Collections.IEnumerator.Current
 		{
-			[DebuggerHidden]
 			 get { } //Length: 8
 		}
 
-		[DebuggerHidden]
 		public <OpenStoreAppCoroutine>d__4(int <>1__state) { }
 
 		private bool MoveNext() { }
 
-		[DebuggerHidden]
 		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
-		[DebuggerHidden]
 		private object System.Collections.IEnumerator.get_Current() { }
 
-		[DebuggerHidden]
 		private void System.Collections.IEnumerator.Reset() { }
 
-		[DebuggerHidden]
 		private void System.IDisposable.Dispose() { }
 
 	}
 
-	[CompilerGenerated]
-	private struct <StartNativeMuxerAsync>d__32 : IDictionary<string, KeyValuePair<Type, SetDelegate>>
+	private struct <StartNativeMuxerAsync>d__32 : T
 	{
 		public int <>1__state; //Field offset: 0x0
 		public AsyncTaskMethodBuilder<LckResult> <>t__builder; //Field offset: 0x8
@@ -115,13 +109,11 @@ internal class LckRecorder : IDictionary<Type, IDictionary<string, KeyValuePair<
 
 		private void MoveNext() { }
 
-		[DebuggerHidden]
 		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
-	[CompilerGenerated]
-	private struct <StartRecordingAsync>d__33 : T
+	private struct <StartRecordingAsync>d__33 : List<Limb>
 	{
 		public int <>1__state; //Field offset: 0x0
 		public AsyncTaskMethodBuilder <>t__builder; //Field offset: 0x8
@@ -133,13 +125,11 @@ internal class LckRecorder : IDictionary<Type, IDictionary<string, KeyValuePair<
 
 		private void MoveNext() { }
 
-		[DebuggerHidden]
 		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
-	[CompilerGenerated]
-	private struct <StopNativeMuxerAsync>d__36 : IDictionary<string, string>
+	private struct <StopNativeMuxerAsync>d__36 : T
 	{
 		public int <>1__state; //Field offset: 0x0
 		public AsyncTaskMethodBuilder<LckResult> <>t__builder; //Field offset: 0x8
@@ -148,7 +138,6 @@ internal class LckRecorder : IDictionary<Type, IDictionary<string, KeyValuePair<
 
 		private void MoveNext() { }
 
-		[DebuggerHidden]
 		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
@@ -172,7 +161,6 @@ internal class LckRecorder : IDictionary<Type, IDictionary<string, KeyValuePair<
 	private LckEncodedPacketHandler _recordingPacketHandler; //Field offset: 0xA8
 	private Dictionary<string, object> _recordingTelemetryContext; //Field offset: 0xC0
 	private bool _disposed; //Field offset: 0xC8
-	[CompilerGenerated]
 	private LckCaptureState <CurrentCaptureState>k__BackingField; //Field offset: 0xCC
 	private WaitForSeconds _copyVideoSpinWait; //Field offset: 0xD0
 
@@ -183,30 +171,20 @@ internal class LckRecorder : IDictionary<Type, IDictionary<string, KeyValuePair<
 
 	public LckCaptureState CurrentCaptureState
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		private set { } //Length: 8
 	}
 
 	private static LckRecorder() { }
 
-	[Preserve]
 	public LckRecorder(ILckNativeRecordingService nativeRecordingService, ILckEncoder encoder, ILckOutputConfigurer outputConfigurer, ILckStorageWatcher storageWatcher, ILckEventBus eventBus, ILckTelemetryClient telemetryClient, ILckTelemetryContextProvider telemetryContextProvider) { }
 
-	[CompilerGenerated]
-	private void <CopyRecordingToGalleryWhenReady>b__39_0(bool success, string path) { }
+	private void <CopyRecordingToGalleryWhenReady>b__40_0(bool success, string path) { }
 
-	[CompilerGenerated]
 	private LckResult <StartNativeMuxerAsync>b__32_0() { }
 
-	[CompilerGenerated]
 	private float <StartRecordingAsync>b__33_0() { }
 
-	[CompilerGenerated]
-	private LckResult <StopNativeMuxerAsync>b__36_0() { }
-
-	[IteratorStateMachine(typeof(<CopyRecordingToGalleryWhenReady>d__39))]
 	private IEnumerator CopyRecordingToGalleryWhenReady() { }
 
 	private MuxerConfig CreateMuxerConfig() { }
@@ -215,7 +193,6 @@ internal class LckRecorder : IDictionary<Type, IDictionary<string, KeyValuePair<
 
 	private float get_ActualRecordingDurationSeconds() { }
 
-	[CompilerGenerated]
 	public LckCaptureState get_CurrentCaptureState() { }
 
 	public LckResult<TimeSpan> GetRecordingDuration() { }
@@ -236,27 +213,24 @@ internal class LckRecorder : IDictionary<Type, IDictionary<string, KeyValuePair<
 
 	private void SendRecordingStoppedTelemetry() { }
 
-	[CompilerGenerated]
 	private void set_CurrentCaptureState(LckCaptureState value) { }
 
 	public void SetLogLevel(LogLevel logLevel) { }
 
-	[AsyncStateMachine(typeof(<StartNativeMuxerAsync>d__32))]
 	private Task<LckResult> StartNativeMuxerAsync() { }
 
 	public LckResult StartRecording() { }
 
-	[AsyncStateMachine(typeof(<StartRecordingAsync>d__33))]
 	private Task StartRecordingAsync() { }
 
 	private void StartRecordingProcess() { }
 
-	[AsyncStateMachine(typeof(<StopNativeMuxerAsync>d__36))]
 	private Task<LckResult> StopNativeMuxerAsync() { }
+
+	private LckResult StopNativeMuxerNow() { }
 
 	public LckResult StopRecording(StopReason stopReason) { }
 
-	[AsyncStateMachine(typeof(<StopRecordingAsync>d__37))]
 	private Task StopRecordingAsync() { }
 
 	private void StopRecordingProcess() { }

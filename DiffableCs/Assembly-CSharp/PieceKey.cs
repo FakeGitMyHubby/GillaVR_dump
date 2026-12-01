@@ -1,11 +1,7 @@
 //Type is in global namespace
 
-public struct PieceKey : TValue
+public struct PieceKey : T
 {
-	public const byte Half = null; //Field offset: 0x0
-	public const byte Part = null; //Field offset: 0x0
-	public const byte Sawn = null; //Field offset: 0x0
-	public const byte SawnBody = null; //Field offset: 0x0
 	public byte kind; //Field offset: 0x0
 	public byte part; //Field offset: 0x1
 	public int id; //Field offset: 0x4

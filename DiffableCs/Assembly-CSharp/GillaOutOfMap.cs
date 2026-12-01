@@ -2,14 +2,14 @@
 
 public class GillaOutOfMap : MonoBehaviour
 {
-	[CompilerGenerated]
-	private sealed class <>c__DisplayClass47_0
+	private sealed class <>c__DisplayClass53_0
 	{
 		public Vector3 pop; //Field offset: 0x10
+		public bool wait; //Field offset: 0x1C
 
-		public <>c__DisplayClass47_0() { }
+		public <>c__DisplayClass53_0() { }
 
-		internal void <Drop>b__0(NetworkRunner r, NetworkObject o) { }
+		internal void <DropOne>b__0(NetworkRunner r, NetworkObject o) { }
 
 	}
 
@@ -31,19 +31,9 @@ public class GillaOutOfMap : MonoBehaviour
 
 	}
 
-	public const float LookEvery = null; //Field offset: 0x0
-	public const float OutFor = null; //Field offset: 0x0
-	public const float Reach = null; //Field offset: 0x0
-	private const float KeepEvery = null; //Field offset: 0x0
-	private const int Kept = null; //Field offset: 0x0
-	private const float BeforeOut = null; //Field offset: 0x0
-	private const float FloorWithin = null; //Field offset: 0x0
-	public const int NotSolid = null; //Field offset: 0x0
 	private static readonly Vector3[] Ways; //Field offset: 0x0
 	private static readonly Collider[] touching; //Field offset: 0x8
-	[CompilerGenerated]
 	private static int <PutBacks>k__BackingField; //Field offset: 0x10
-	[CompilerGenerated]
 	private static Reading <Last>k__BackingField; //Field offset: 0x14
 	public static bool CheckInTests; //Field offset: 0x24
 	private Player gt; //Field offset: 0x20
@@ -57,17 +47,13 @@ public class GillaOutOfMap : MonoBehaviour
 
 	public static Reading Last
 	{
-		[CompilerGenerated]
 		 get { } //Length: 92
-		[CompilerGenerated]
 		private set { } //Length: 108
 	}
 
 	public static int PutBacks
 	{
-		[CompilerGenerated]
 		 get { } //Length: 88
-		[CompilerGenerated]
 		private set { } //Length: 92
 	}
 
@@ -77,18 +63,14 @@ public class GillaOutOfMap : MonoBehaviour
 
 	private static void Attach() { }
 
-	[RuntimeInitializeOnLoadMethod(0)]
 	private static void Boot() { }
 
 	private void DropAfter(float after) { }
 
-	[RuntimeInitializeOnLoadMethod(4)]
 	private static void Forget() { }
 
-	[CompilerGenerated]
 	public static Reading get_Last() { }
 
-	[CompilerGenerated]
 	public static int get_PutBacks() { }
 
 	private void Keep(Vector3 eyes, int mask) { }
@@ -105,10 +87,8 @@ public class GillaOutOfMap : MonoBehaviour
 
 	public static Reading Read(Vector3 eyes, int mask) { }
 
-	[CompilerGenerated]
 	private static void set_Last(Reading value) { }
 
-	[CompilerGenerated]
 	private static void set_PutBacks(int value) { }
 
 	private void Show() { }

@@ -2,7 +2,6 @@ namespace Photon.Realtime;
 
 public class EventBetter
 {
-	[CompilerGenerated]
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
@@ -19,10 +18,9 @@ public class EventBetter
 
 	}
 
-	[CompilerGenerated]
 	private sealed class <>c__1`1
 	{
-		public static readonly <>c__1<MessageType> <>9; //Field offset: 0x0
+		public static readonly <>c__1<ParamType> <>9; //Field offset: 0x0
 		public static Func<EventEntry, int, Object, bool> <>9__1_0; //Field offset: 0x0
 
 		private static <>c__1`1() { }
@@ -73,12 +71,10 @@ public class EventBetter
 
 		public void SetFlag(int i, HandlerFlags flag, bool value) { }
 
-		[Conditional("SUPPORTED_UNITY")]
 		private void UnityAssertListSize() { }
 
 	}
 
-	[Flags]
 	private enum HandlerFlags : int
 	{
 		None = null,
@@ -88,37 +84,28 @@ public class EventBetter
 		IsUnityObject = null,
 	}
 
-	private class ManualHandlerDisposable : IEnumerator<SimulationConnection>
+	private class ManualHandlerDisposable : T
 	{
-		[CompilerGenerated]
 		private Type <MessageType>k__BackingField; //Field offset: 0x10
-		[CompilerGenerated]
 		private Delegate <Handler>k__BackingField; //Field offset: 0x18
-		[CompilerGenerated]
 		private EventBetter <EventBetterInstance>k__BackingField; //Field offset: 0x20
 		private object disposeLock; //Field offset: 0x28
 
 		public EventBetter EventBetterInstance
 		{
-			[CompilerGenerated]
 			 get { } //Length: 8
-			[CompilerGenerated]
 			 set { } //Length: 8
 		}
 
 		public Delegate Handler
 		{
-			[CompilerGenerated]
 			 get { } //Length: 8
-			[CompilerGenerated]
 			 set { } //Length: 8
 		}
 
 		public Type MessageType
 		{
-			[CompilerGenerated]
 			 get { } //Length: 8
-			[CompilerGenerated]
 			 set { } //Length: 8
 		}
 
@@ -126,22 +113,16 @@ public class EventBetter
 
 		public void Dispose() { }
 
-		[CompilerGenerated]
 		public EventBetter get_EventBetterInstance() { }
 
-		[CompilerGenerated]
 		public Delegate get_Handler() { }
 
-		[CompilerGenerated]
 		public Type get_MessageType() { }
 
-		[CompilerGenerated]
 		public void set_EventBetterInstance(EventBetter value) { }
 
-		[CompilerGenerated]
 		public void set_Handler(Delegate value) { }
 
-		[CompilerGenerated]
 		public void set_MessageType(Type value) { }
 
 	}
@@ -164,23 +145,20 @@ public class EventBetter
 
 	}
 
-	public class YieldListener`1 : IEnumerator<RemoteVoiceInfo>, T
+	public class YieldListener`1 : T, PlayFabRequestEvent<CreateBuildWithCustomContainerRequest>
 	{
 		private Delegate handler; //Field offset: 0x0
-		[CompilerGenerated]
-		private List<MessageType> <Messages>k__BackingField; //Field offset: 0x0
+		private List<ParamType> <Messages>k__BackingField; //Field offset: 0x0
 		internal EventBetter EventBetterInstance; //Field offset: 0x0
 
-		internal MessageType First
+		internal ParamType First
 		{
 			 get { } //Length: 44
 		}
 
-		internal List<MessageType> Messages
+		internal List<ParamType> Messages
 		{
-			[CompilerGenerated]
 			 get { } //Length: 8
-			[CompilerGenerated]
 			private set { } //Length: 8
 		}
 
@@ -191,20 +169,17 @@ public class EventBetter
 
 		internal YieldListener`1() { }
 
-		[CompilerGenerated]
-		private void <.ctor>b__8_0(MessageType msg) { }
+		private void <.ctor>b__8_0(ParamType msg) { }
 
 		public void Dispose() { }
 
-		internal MessageType get_First() { }
+		internal ParamType get_First() { }
 
-		[CompilerGenerated]
-		internal List<MessageType> get_Messages() { }
+		internal List<ParamType> get_Messages() { }
 
-		private void OnMessage(MessageType msg) { }
+		private void OnMessage(ParamType msg) { }
 
-		[CompilerGenerated]
-		private void set_Messages(List<MessageType> value) { }
+		private void set_Messages(List<ParamType> value) { }
 
 		private object System.Collections.IEnumerator.get_Current() { }
 
@@ -226,7 +201,7 @@ public class EventBetter
 
 	private static object GetAliveTarget(object target) { }
 
-	public void Listen(ListenerType listener, Action<MessageType> handler, bool once = null, bool exculdeInactive = null) { }
+	public void Listen(T listener, Action<T> handler, bool once = null, bool exculdeInactive = null) { }
 
 	public IDisposable ListenManual(Action<MessageType> handler) { }
 
@@ -234,11 +209,11 @@ public class EventBetter
 
 	public bool Raise(MessageType message) { }
 
-	private bool RaiseInternal(T message) { }
+	private bool RaiseInternal(MessageType message) { }
 
-	private Delegate RegisterInternal(ListenerType listener, Action<MessageType> handler, HandlerFlags flags) { }
+	private Delegate RegisterInternal(MessageType listener, Action<T> handler, HandlerFlags flags) { }
 
-	private Delegate RegisterInternal(object listener, Action<T> handler, HandlerFlags flags) { }
+	private Delegate RegisterInternal(object listener, Action<ListenerType> handler, HandlerFlags flags) { }
 
 	public void RemoveUnusedHandlers() { }
 
@@ -250,9 +225,9 @@ public class EventBetter
 
 	private bool UnlistenHandler(Type messageType, Delegate handler) { }
 
-	private bool UnregisterInternal(Type messageType, ParamType param, Func<EventEntry, int, ParamType, bool> predicate) { }
+	private bool UnregisterInternal(Type messageType, MessageType param, Func<EventEntry, int, MessageType, bool> predicate) { }
 
-	private bool UnregisterInternal(EventEntry entry, ParamType param, Func<EventEntry, int, ParamType, bool> predicate) { }
+	private bool UnregisterInternal(EventEntry entry, T param, Func<EventEntry, int, T, bool> predicate) { }
 
 }
 

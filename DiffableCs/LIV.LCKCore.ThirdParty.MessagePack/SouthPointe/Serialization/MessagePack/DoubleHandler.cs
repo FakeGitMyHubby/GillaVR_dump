@@ -1,6 +1,6 @@
 namespace SouthPointe.Serialization.MessagePack;
 
-public class DoubleHandler : IEquatable<T>
+public class DoubleHandler : T
 {
 
 	public DoubleHandler() { }

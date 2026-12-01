@@ -2,10 +2,9 @@ namespace System.Linq.Expressions.Interpreter;
 
 internal abstract class AddInstruction : Instruction
 {
-	[CompilerGenerated]
 	private sealed class <>c__3`2
 	{
-		public static readonly <>c__3<T1, T2> <>9; //Field offset: 0x0
+		public static readonly <>c__3<T2, R> <>9; //Field offset: 0x0
 		public static Func<object, object> <>9__3_0; //Field offset: 0x0
 
 		private static <>c__3`2() { }

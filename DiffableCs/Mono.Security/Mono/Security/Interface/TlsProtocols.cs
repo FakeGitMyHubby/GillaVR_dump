@@ -1,6 +1,5 @@
 namespace Mono.Security.Interface;
 
-[Flags]
 public enum TlsProtocols : int
 {
 	Zero = null,

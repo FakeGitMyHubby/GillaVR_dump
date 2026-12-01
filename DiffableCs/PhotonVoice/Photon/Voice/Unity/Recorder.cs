@@ -1,11 +1,7 @@
 namespace Photon.Voice.Unity;
 
-[AddComponentMenu("Photon Voice/Recorder")]
-[DisallowMultipleComponent]
-[HelpURL("https://doc.photonengine.com/en-us/voice/v2/getting-started/recorder")]
 public class Recorder : VoiceComponent
 {
-	[CompilerGenerated]
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
@@ -44,61 +40,35 @@ public class Recorder : VoiceComponent
 
 	public const int MIN_OPUS_BITRATE = null; //Field offset: 0x0
 	public const int MAX_OPUS_BITRATE = null; //Field offset: 0x0
-	[SerializeField]
 	private bool voiceDetection; //Field offset: 0x28
-	[SerializeField]
 	private float voiceDetectionThreshold; //Field offset: 0x2C
-	[SerializeField]
 	private int voiceDetectionDelayMs; //Field offset: 0x30
 	private object userData; //Field offset: 0x38
 	private LocalVoice voice; //Field offset: 0x40
 	private IAudioDesc inputSource; //Field offset: 0x48
 	private VoiceConnection voiceConnection; //Field offset: 0x50
-	[FormerlySerializedAs("audioGroup")]
-	[SerializeField]
 	private byte interestGroup; //Field offset: 0x58
-	[SerializeField]
 	private bool useTargetPlayers; //Field offset: 0x59
-	[SerializeField]
 	private int[] targetPlayers; //Field offset: 0x60
-	[SerializeField]
 	private bool debugEchoMode; //Field offset: 0x68
-	[SerializeField]
 	private bool reliableMode; //Field offset: 0x69
-	[SerializeField]
 	private bool encrypt; //Field offset: 0x6A
-	[SerializeField]
 	private bool transmitEnabled; //Field offset: 0x6B
-	[SerializeField]
 	private SamplingRate samplingRate; //Field offset: 0x6C
-	[SerializeField]
 	private FrameDuration frameDuration; //Field offset: 0x70
-	[Range(6000, 510000)]
-	[SerializeField]
 	private int bitrate; //Field offset: 0x74
-	[SerializeField]
 	private InputSourceType sourceType; //Field offset: 0x78
-	[SerializeField]
 	private MicType microphoneType; //Field offset: 0x7C
-	[SerializeField]
 	private AudioClip audioClip; //Field offset: 0x80
-	[SerializeField]
 	private bool loopAudioClip; //Field offset: 0x88
-	[SerializeField]
 	private bool recordingEnabled; //Field offset: 0x89
 	private Func<IAudioDesc> inputFactory; //Field offset: 0x90
-	[SerializeField]
 	private AudioSessionParameters audioSessionParameters; //Field offset: 0x98
-	[SerializeField]
 	private AndroidAudioInParameters androidMicrophoneSettings; //Field offset: 0xA8
 	private bool isPausedOrInBackground; //Field offset: 0xAB
-	[SerializeField]
 	private bool stopRecordingWhenPaused; //Field offset: 0xAC
-	[SerializeField]
 	private bool useOnAudioFilterRead; //Field offset: 0xAD
-	[SerializeField]
 	private bool useMicrophoneTypeFallback; //Field offset: 0xAE
-	[SerializeField]
 	private bool recordWhenJoined; //Field offset: 0xAF
 	private DeviceInfo microphoneDevice; //Field offset: 0xB0
 	private int microphoneDeviceChangePending; //Field offset: 0xD8

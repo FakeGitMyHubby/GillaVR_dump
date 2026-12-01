@@ -1,31 +1,25 @@
 namespace Fusion.Sockets;
 
-public struct NetBitBuffer : IEnumerable<Record<TValue>>, T
+public struct NetBitBuffer : T, NativeArray<GPUDrivenMeshData>
 {
 	internal static class SubnetMask
 	{
-		[CompilerGenerated]
-		[DebuggerBrowsable(0)]
 		private static NetAddress[] <SubnetMasks>k__BackingField; //Field offset: 0x0
 
 		public static NetAddress[] SubnetMasks
 		{
-			[CompilerGenerated]
 			 get { } //Length: 88
-			[CompilerGenerated]
 			private set { } //Length: 104
 		}
 
 		private static SubnetMask() { }
 
-		[CompilerGenerated]
 		public static NetAddress[] get_SubnetMasks() { }
 
 		public static NetAddress GetNetworkAddress(NetAddress netAddress, NetAddress subnetMask) { }
 
 		public static bool IsSameSubNet(NetAddress addressA, NetAddress addressB, NetAddress[] subnetMasks = null) { }
 
-		[CompilerGenerated]
 		private static void set_SubnetMasks(NetAddress[] value) { }
 
 	}
@@ -48,96 +42,81 @@ public struct NetBitBuffer : IEnumerable<Record<TValue>>, T
 
 	public int BytesRemaining
 	{
-		[IsReadOnly]
 		 get { } //Length: 104
 	}
 
 	public ulong* Data
 	{
-		[IsReadOnly]
 		 get { } //Length: 8
 		internal set { } //Length: 8
 	}
 
 	public bool Done
 	{
-		[IsReadOnly]
 		 get { } //Length: 16
 	}
 
 	public bool DoneOrOverflow
 	{
-		[IsReadOnly]
 		 get { } //Length: 16
 	}
 
 	internal short Group
 	{
-		[IsReadOnly]
 		 get { } //Length: 12
 		 set { } //Length: 16
 	}
 
 	public bool IsOnEvenByte
 	{
-		[IsReadOnly]
 		 get { } //Length: 16
 	}
 
 	public int LengthBits
 	{
-		[IsReadOnly]
 		 get { } //Length: 8
 	}
 
 	public int LengthBytes
 	{
-		[IsReadOnly]
 		 get { } //Length: 8
 		internal set { } //Length: 104
 	}
 
 	public bool MoreToRead
 	{
-		[IsReadOnly]
 		 get { } //Length: 16
 	}
 
 	public int OffsetBits
 	{
-		[IsReadOnly]
 		 get { } //Length: 8
 		internal set { } //Length: 108
 	}
 
 	public int OffsetBitsUnsafe
 	{
-		[IsReadOnly]
 		 get { } //Length: 8
 		 set { } //Length: 8
 	}
 
 	public int OffsetBytes
 	{
-		[IsReadOnly]
 		 get { } //Length: 224
 	}
 
 	public bool Overflow
 	{
-		[IsReadOnly]
 		 get { } //Length: 16
 	}
 
 	internal bool OverflowOrLessThanOneByteRemaining
 	{
-		[IsReadOnly]
 		 get { } //Length: 20
 	}
 
 	internal NetPacketType PacketType
 	{
-		[IsReadOnly]
 		 get { } //Length: 12
 		 set { } //Length: 12
 	}
@@ -160,49 +139,34 @@ public struct NetBitBuffer : IEnumerable<Record<TValue>>, T
 
 	private void Fusion.ILogDumpable.Dump(StringBuilder builder) { }
 
-	[IsReadOnly]
 	public int get_BytesRemaining() { }
 
-	[IsReadOnly]
 	public ulong* get_Data() { }
 
-	[IsReadOnly]
 	public bool get_Done() { }
 
-	[IsReadOnly]
 	public bool get_DoneOrOverflow() { }
 
-	[IsReadOnly]
 	internal short get_Group() { }
 
-	[IsReadOnly]
 	public bool get_IsOnEvenByte() { }
 
-	[IsReadOnly]
 	public int get_LengthBits() { }
 
-	[IsReadOnly]
 	public int get_LengthBytes() { }
 
-	[IsReadOnly]
 	public bool get_MoreToRead() { }
 
-	[IsReadOnly]
 	public int get_OffsetBits() { }
 
-	[IsReadOnly]
 	public int get_OffsetBitsUnsafe() { }
 
-	[IsReadOnly]
 	public int get_OffsetBytes() { }
 
-	[IsReadOnly]
 	public bool get_Overflow() { }
 
-	[IsReadOnly]
 	internal bool get_OverflowOrLessThanOneByteRemaining() { }
 
-	[IsReadOnly]
 	internal NetPacketType get_PacketType() { }
 
 	internal Span<byte> GetData(NetBitBufferRange range) { }

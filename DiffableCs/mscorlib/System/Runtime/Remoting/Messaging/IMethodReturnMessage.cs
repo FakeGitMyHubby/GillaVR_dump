@@ -1,7 +1,6 @@
 namespace System.Runtime.Remoting.Messaging;
 
-[ComVisible(True)]
-public interface IMethodReturnMessage : T, T
+public interface IMethodReturnMessage : T, IDictionary<TElement, TDictionary>
 {
 
 	public Exception Exception

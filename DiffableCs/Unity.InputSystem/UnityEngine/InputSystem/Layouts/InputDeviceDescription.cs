@@ -1,27 +1,20 @@
 namespace UnityEngine.InputSystem.Layouts;
 
-public struct InputDeviceDescription : T
+public struct InputDeviceDescription : IList<ValueTuple<string, ulong>>
 {
-	internal struct RefInstance : T
+	internal struct RefInstance : IList<IList<Vector3>>
 	{
 
 		public void Dispose() { }
 
 	}
 
-	[SerializeField]
 	private string m_InterfaceName; //Field offset: 0x0
-	[SerializeField]
 	private string m_DeviceClass; //Field offset: 0x8
-	[SerializeField]
 	private string m_Manufacturer; //Field offset: 0x10
-	[SerializeField]
 	private string m_Product; //Field offset: 0x18
-	[SerializeField]
 	private string m_Serial; //Field offset: 0x20
-	[SerializeField]
 	private string m_Version; //Field offset: 0x28
-	[SerializeField]
 	private string m_Capabilities; //Field offset: 0x30
 
 	public string capabilities

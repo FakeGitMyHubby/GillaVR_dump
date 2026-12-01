@@ -1,13 +1,8 @@
 namespace UnityEngine;
 
-[NativeHeader("Runtime/Utilities/Hash128.h")]
-[NativeHeader("Runtime/Export/Hashing/Hash128.bindings.h")]
-[UsedByNativeCode]
-public struct Hash128 : T, Action<bool, bool, int>, T
+public struct Hash128 : JobParallelForBatchProducer<FindDrawInstancesJob>, T, JobParallelForBatchProducer<FindMaterialDrawInstancesJob>
 {
-	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.GraphToolkitModule", "UnityEditor.BurstModule"})]
 	internal ulong u64_0; //Field offset: 0x0
-	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.GraphToolkitModule", "UnityEditor.BurstModule"})]
 	internal ulong u64_1; //Field offset: 0x8
 
 	public Hash128(ulong u64_0, ulong u64_1) { }
@@ -24,7 +19,6 @@ public struct Hash128 : T, Action<bool, bool, int>, T
 
 	public static Hash128 Compute(int val) { }
 
-	[FreeFunction("ComputeHash128FromScriptPointer", IsThreadSafe = True)]
 	private static void ComputeFromPtr(nint data, int start, int count, int elemSize, ref Hash128 hash) { }
 
 	public override bool Equals(object obj) { }
@@ -33,7 +27,6 @@ public struct Hash128 : T, Action<bool, bool, int>, T
 
 	public override int GetHashCode() { }
 
-	[FreeFunction("Hash128ToString", IsThreadSafe = True)]
 	private static string Hash128ToStringImpl(Hash128 hash) { }
 
 	private static void Hash128ToStringImpl_Injected(in Hash128 hash, out ManagedSpanWrapper ret) { }

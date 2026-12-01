@@ -1,6 +1,6 @@
 namespace Fusion.Sockets;
 
-internal class NetSocketHybrid : T
+internal class NetSocketHybrid : NativeArray<XrSpatialCapabilityFeatureEXT>
 {
 	private NetSocket _relayNetSocketRef; //Field offset: 0x10
 	private NetAddress _relayAddress; //Field offset: 0x18

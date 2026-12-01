@@ -1,6 +1,6 @@
 namespace SouthPointe.Serialization.MessagePack;
 
-public class TimeSpanHandler : T
+public class TimeSpanHandler : PlayFabRequestEvent<ListAssetSummariesRequest>
 {
 	private readonly SerializationContext context; //Field offset: 0x10
 	private ITypeHandler longHandler; //Field offset: 0x18

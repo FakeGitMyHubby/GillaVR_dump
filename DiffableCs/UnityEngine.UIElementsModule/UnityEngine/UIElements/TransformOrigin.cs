@@ -4,29 +4,23 @@ public struct TransformOrigin : T
 {
 	private class ZProperty
 	{
-		[CompilerGenerated]
 		private readonly string <Name>k__BackingField; //Field offset: 0x18
-		[CompilerGenerated]
 		private readonly bool <IsReadOnly>k__BackingField; //Field offset: 0x20
 
 		public override bool IsReadOnly
 		{
-			[CompilerGenerated]
 			 get { } //Length: 8
 		}
 
 		public override string Name
 		{
-			[CompilerGenerated]
 			 get { } //Length: 8
 		}
 
 		public ZProperty() { }
 
-		[CompilerGenerated]
 		public override bool get_IsReadOnly() { }
 
-		[CompilerGenerated]
 		public override string get_Name() { }
 
 		public override float GetValue(ref TransformOrigin container) { }
@@ -35,11 +29,8 @@ public struct TransformOrigin : T
 
 	}
 
-	[SerializeField]
 	private Length m_X; //Field offset: 0x0
-	[SerializeField]
 	private Length m_Y; //Field offset: 0x8
-	[SerializeField]
 	private float m_Z; //Field offset: 0x10
 
 	public Length x

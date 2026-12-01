@@ -1,6 +1,6 @@
 namespace Fusion;
 
-internal interface IIntrusiveLinkedListPtr`1 : IEnumerator<TResult>
+internal interface IIntrusiveLinkedListPtr`1 : T
 {
 
 	public void AddFirst(T* item) { }

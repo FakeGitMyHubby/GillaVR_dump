@@ -1,20 +1,11 @@
 namespace UnityEngine.TextCore;
 
-[UsedByNativeCode]
-public struct GlyphRect : IEquatable<AnimationCurve>
+public struct GlyphRect : T
 {
 	private static readonly GlyphRect s_ZeroGlyphRect; //Field offset: 0x0
-	[NativeName("x")]
-	[SerializeField]
 	private int m_X; //Field offset: 0x0
-	[NativeName("y")]
-	[SerializeField]
 	private int m_Y; //Field offset: 0x4
-	[NativeName("width")]
-	[SerializeField]
 	private int m_Width; //Field offset: 0x8
-	[NativeName("height")]
-	[SerializeField]
 	private int m_Height; //Field offset: 0xC
 
 	public int height

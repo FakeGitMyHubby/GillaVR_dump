@@ -2,8 +2,7 @@ namespace Liv.Lck.Streaming;
 
 public class LckMissingTrackingIdState : LckStreamingBaseState
 {
-	[CompilerGenerated]
-	private struct <SwitchStateAfterDelay>d__1 : T
+	private struct <SwitchStateAfterDelay>d__1 : List<VisualElement>
 	{
 		public int <>1__state; //Field offset: 0x0
 		public AsyncTaskMethodBuilder <>t__builder; //Field offset: 0x8
@@ -13,7 +12,6 @@ public class LckMissingTrackingIdState : LckStreamingBaseState
 
 		private void MoveNext() { }
 
-		[DebuggerHidden]
 		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
@@ -23,7 +21,6 @@ public class LckMissingTrackingIdState : LckStreamingBaseState
 
 	public override void EnterState(LckStreamingController controller) { }
 
-	[AsyncStateMachine(typeof(<SwitchStateAfterDelay>d__1))]
 	private Task SwitchStateAfterDelay(LckStreamingController controller, CancellationToken cancellationToken) { }
 
 }

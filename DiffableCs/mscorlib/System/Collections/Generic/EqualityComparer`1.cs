@@ -1,7 +1,6 @@
 namespace System.Collections.Generic;
 
-[TypeDependency("System.Collections.Generic.ObjectEqualityComparer`1")]
-public abstract class EqualityComparer`1 : TResult, T
+public abstract class EqualityComparer`1 : IEnumerable<JObject>, T
 {
 	private static EqualityComparer<T> defaultComparer; //Field offset: 0x0
 

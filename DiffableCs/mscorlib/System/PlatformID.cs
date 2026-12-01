@@ -1,6 +1,5 @@
 namespace System;
 
-[ComVisible(True)]
 public enum PlatformID : int
 {
 	Win32S = null,

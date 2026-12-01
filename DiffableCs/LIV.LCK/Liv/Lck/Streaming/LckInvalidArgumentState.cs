@@ -2,8 +2,7 @@ namespace Liv.Lck.Streaming;
 
 public class LckInvalidArgumentState : LckStreamingBaseState
 {
-	[CompilerGenerated]
-	private struct <CheckInternalError>d__2 : IComparable<SemVer>
+	private struct <CheckInternalError>d__2 : T
 	{
 		public int <>1__state; //Field offset: 0x0
 		public AsyncTaskMethodBuilder <>t__builder; //Field offset: 0x8
@@ -14,7 +13,6 @@ public class LckInvalidArgumentState : LckStreamingBaseState
 
 		private void MoveNext() { }
 
-		[DebuggerHidden]
 		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
@@ -24,7 +22,6 @@ public class LckInvalidArgumentState : LckStreamingBaseState
 
 	public override void EnterState(LckStreamingController controller) { }
 
-	[AsyncStateMachine(typeof(<SwitchStateAfterDelay>d__1))]
 	private Task SwitchStateAfterDelay(LckStreamingController controller, CancellationToken cancellationToken) { }
 
 }

@@ -2,24 +2,20 @@
 
 public class GillaLivCameraRemote : MonoBehaviour
 {
-	private static readonly Dictionary<int, GillaLivCameraRemote> byPlayer; //Field offset: 0x0
-	private const int W = null; //Field offset: 0x0
-	private const int H = null; //Field offset: 0x0
-	private const float FarthestInHand = null; //Field offset: 0x0
-	private const float FarthestOut = null; //Field offset: 0x0
-	private const int LongestName = null; //Field offset: 0x0
-	private static ScreenFont titleFont; //Field offset: 0x8
-	private static ScreenFont textFont; //Field offset: 0x10
-	private static TextAsset titleFrom; //Field offset: 0x18
-	private static TextAsset textFrom; //Field offset: 0x20
-	private static readonly int BaseMap; //Field offset: 0x28
-	private static readonly int PreviewOn; //Field offset: 0x2C
-	private static readonly int BaseColor; //Field offset: 0x30
-	private static readonly Color32[] Silver; //Field offset: 0x38
-	private static readonly Color32[] Orange; //Field offset: 0x40
-	private static readonly Color32[] Lime; //Field offset: 0x48
-	private static readonly Color32[] Red; //Field offset: 0x50
-	private static readonly Color32 Shadow; //Field offset: 0x58
+	public static readonly bool ShowOthers; //Field offset: 0x0
+	private static readonly Dictionary<int, GillaLivCameraRemote> byPlayer; //Field offset: 0x8
+	private static ScreenFont titleFont; //Field offset: 0x10
+	private static ScreenFont textFont; //Field offset: 0x18
+	private static TextAsset titleFrom; //Field offset: 0x20
+	private static TextAsset textFrom; //Field offset: 0x28
+	private static readonly int BaseMap; //Field offset: 0x30
+	private static readonly int PreviewOn; //Field offset: 0x34
+	private static readonly int BaseColor; //Field offset: 0x38
+	private static readonly Color32[] Silver; //Field offset: 0x40
+	private static readonly Color32[] Orange; //Field offset: 0x48
+	private static readonly Color32[] Lime; //Field offset: 0x50
+	private static readonly Color32[] Red; //Field offset: 0x58
+	private static readonly Color32 Shadow; //Field offset: 0x60
 	private int player; //Field offset: 0x20
 	private Func<bool, Transform> handOf; //Field offset: 0x28
 	private readonly List<Renderer> looks; //Field offset: 0x30
@@ -79,7 +75,6 @@ public class GillaLivCameraRemote : MonoBehaviour
 
 	public static void Drop(int player) { }
 
-	[RuntimeInitializeOnLoadMethod(4)]
 	private static void Fresh() { }
 
 	private static Color32 G(byte v) { }

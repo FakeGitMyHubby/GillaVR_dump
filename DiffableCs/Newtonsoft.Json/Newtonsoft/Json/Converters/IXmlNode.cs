@@ -1,20 +1,15 @@
 namespace Newtonsoft.Json.Converters;
 
-[NullableContext(2)]
 internal interface IXmlNode
 {
 
-	[Nullable(1)]
 	public List<IXmlNode> Attributes
 	{
-		[NullableContext(1)]
 		 get { } //Length: 0
 	}
 
-	[Nullable(1)]
 	public List<IXmlNode> ChildNodes
 	{
-		[NullableContext(1)]
 		 get { } //Length: 0
 	}
 
@@ -49,13 +44,10 @@ internal interface IXmlNode
 		 get { } //Length: 0
 	}
 
-	[NullableContext(1)]
 	public IXmlNode AppendChild(IXmlNode newChild) { }
 
-	[NullableContext(1)]
 	public List<IXmlNode> get_Attributes() { }
 
-	[NullableContext(1)]
 	public List<IXmlNode> get_ChildNodes() { }
 
 	public string get_LocalName() { }

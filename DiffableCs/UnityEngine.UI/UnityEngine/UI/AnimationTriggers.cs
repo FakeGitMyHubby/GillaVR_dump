@@ -7,20 +7,10 @@ public class AnimationTriggers
 	private const string kDefaultPressedAnimName = null; //Field offset: 0x0
 	private const string kDefaultSelectedAnimName = null; //Field offset: 0x0
 	private const string kDefaultDisabledAnimName = null; //Field offset: 0x0
-	[FormerlySerializedAs("normalTrigger")]
-	[SerializeField]
 	private string m_NormalTrigger; //Field offset: 0x10
-	[FormerlySerializedAs("highlightedTrigger")]
-	[SerializeField]
 	private string m_HighlightedTrigger; //Field offset: 0x18
-	[FormerlySerializedAs("pressedTrigger")]
-	[SerializeField]
 	private string m_PressedTrigger; //Field offset: 0x20
-	[FormerlySerializedAs("m_HighlightedTrigger")]
-	[SerializeField]
 	private string m_SelectedTrigger; //Field offset: 0x28
-	[FormerlySerializedAs("disabledTrigger")]
-	[SerializeField]
 	private string m_DisabledTrigger; //Field offset: 0x30
 
 	public string disabledTrigger

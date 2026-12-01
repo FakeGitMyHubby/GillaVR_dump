@@ -1,6 +1,5 @@
 namespace UnityEngine.TextCore.Text;
 
-[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEngine.IMGUIModule"})]
 internal static class MaterialManager
 {
 	private static Dictionary<long, Material> s_FallbackMaterials; //Field offset: 0x0

@@ -2,13 +2,9 @@ namespace TMPro;
 
 public struct TMP_GlyphValueRecord
 {
-	[SerializeField]
 	internal float m_XPlacement; //Field offset: 0x0
-	[SerializeField]
 	internal float m_YPlacement; //Field offset: 0x4
-	[SerializeField]
 	internal float m_XAdvance; //Field offset: 0x8
-	[SerializeField]
 	internal float m_YAdvance; //Field offset: 0xC
 
 	public float xAdvance

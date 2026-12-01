@@ -2,28 +2,26 @@
 
 public class GillaOfflineReport : MonoBehaviour
 {
-	[CompilerGenerated]
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static MatchEvaluator <>9__15_0; //Field offset: 0x8
+		public static MatchEvaluator <>9__17_0; //Field offset: 0x8
 
 		private static <>c() { }
 
 		public <>c() { }
 
-		internal string <Scrub>b__15_0(Match m) { }
+		internal string <DimTheme>b__17_0(Match layer) { }
 
 	}
 
-	[CompilerGenerated]
-	private sealed class <>c__DisplayClass26_0
+	private sealed class <>c__DisplayClass38_0
 	{
-		public float now; //Field offset: 0x10
+		public float leanList; //Field offset: 0x10
 
-		public <>c__DisplayClass26_0() { }
+		public <>c__DisplayClass38_0() { }
 
-		internal bool <NoteDrop>b__0(float t) { }
+		internal bool <ClampRows>b__0(float cell) { }
 
 	}
 
@@ -42,31 +40,35 @@ public class GillaOfflineReport : MonoBehaviour
 
 	public class Decider
 	{
-		public const float Look = null; //Field offset: 0x0
-		public const float FailAfter = null; //Field offset: 0x0
-		public const float WaitAfter = null; //Field offset: 0x0
-		public const float BlankAfter = null; //Field offset: 0x0
-		public const float PutAway = null; //Field offset: 0x0
-		public const int MostOut = null; //Field offset: 0x0
-		public const int MostBack = null; //Field offset: 0x0
-		public const string NoReason = null; //Field offset: 0x0
-		private float outSince; //Field offset: 0x10
-		private float lastLook; //Field offset: 0x14
+		private float dotBuffer; //Field offset: 0x10
+		private float swaySpot; //Field offset: 0x14
 		private string why; //Field offset: 0x18
-		private string whyStep; //Field offset: 0x20
-		private string told; //Field offset: 0x28
-		private string toldStep; //Field offset: 0x30
-		private int outSent; //Field offset: 0x38
-		private int backSent; //Field offset: 0x3C
+		private string lowerGlow; //Field offset: 0x20
+		private string stepRope; //Field offset: 0x28
+		private string edgeArm; //Field offset: 0x30
+		private int phaseRope; //Field offset: 0x38
+		private int rowRows; //Field offset: 0x3C
 		private readonly HashSet<string> sent; //Field offset: 0x40
 
 		public Decider() { }
 
+		private static int HideMeshTimer(float dot) { }
+
 		private static int Mathf0(float secs) { }
+
+		private void MoveBeam() { }
+
+		private static int PairBuffer(float weight) { }
+
+		private void ResizeSlotsKnob() { }
 
 		private void Restart() { }
 
+		public static bool SplitTrailRope(string ratio) { }
+
 		public Report Step(bool inRoom, string shown, string step, bool skip, float now) { }
+
+		public static bool TickFrameBorder(string dot) { }
 
 		public static bool Waiting(string reason) { }
 
@@ -83,47 +85,78 @@ public class GillaOfflineReport : MonoBehaviour
 
 	}
 
-	public const string Url = null; //Field offset: 0x0
-	public static string TestUrl; //Field offset: 0x0
-	[CompilerGenerated]
-	private static string <LastSent>k__BackingField; //Field offset: 0x8
-	private readonly Decider decider; //Field offset: 0x20
-	private float nextLook; //Field offset: 0x28
+	private static string <LastSent>k__BackingField; //Field offset: 0x0
+	public static string TestUrl; //Field offset: 0x8
+	public static string frameList; //Field offset: 0x10
+	private static string <DustGloss>k__BackingField; //Field offset: 0x18
+	private readonly Decider gapTimer; //Field offset: 0x20
+	private float arcGrid; //Field offset: 0x28
+	private readonly Decider decider; //Field offset: 0x30
+	private float nextLook; //Field offset: 0x38
+
+	public static string DustGloss
+	{
+		 get { } //Length: 88
+		private set { } //Length: 96
+	}
 
 	public static string LastSent
 	{
-		[CompilerGenerated]
-		 get { } //Length: 88
-		[CompilerGenerated]
-		private set { } //Length: 96
+		 get { } //Length: 124
+		private set { } //Length: 120
 	}
 
 	private static GillaOfflineReport() { }
 
 	public GillaOfflineReport() { }
 
-	[RuntimeInitializeOnLoadMethod(0)]
 	private static void Boot() { }
+
+	private static string CurveLamp(NetworkBootstrap rows) { }
+
+	public static string DetailFor(string step) { }
 
 	private static string DetailNow(Report r) { }
 
-	[RuntimeInitializeOnLoadMethod(4)]
+	public static string DimTheme(string step) { }
+
+	private static string FitChunk(NetworkBootstrap range) { }
+
 	private static void Forget() { }
 
-	[CompilerGenerated]
+	public static string get_DustGloss() { }
+
 	public static string get_LastSent() { }
+
+	public static GillaOfflineReport KeepGloss() { }
+
+	public static GillaOfflineReport LowerCell() { }
 
 	public static GillaOfflineReport Make() { }
 
+	private static string PullPlane(Report weight) { }
+
+	private static string QueueSpan(Report pad) { }
+
+	public static string RaiseArm(string depth) { }
+
+	public static string RollRig(string page) { }
+
 	public static string Scrub(string s) { }
 
-	[IteratorStateMachine(typeof(<Send>d__16))]
 	private IEnumerator Send(Report r) { }
 
-	[CompilerGenerated]
+	private static void set_DustGloss(string rows) { }
+
 	private static void set_LastSent(string value) { }
 
 	private static string StepNow(NetworkBootstrap boot) { }
+
+	private IEnumerator TakeBoundsColumn(Report pace) { }
+
+	public static string TakeDrift(string index) { }
+
+	private IEnumerator TurnBeam(Report gap) { }
 
 	private void Update() { }
 

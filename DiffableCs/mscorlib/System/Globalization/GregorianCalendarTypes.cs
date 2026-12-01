@@ -1,6 +1,5 @@
 namespace System.Globalization;
 
-[ComVisible(True)]
 public enum GregorianCalendarTypes : int
 {
 	Localized = null,

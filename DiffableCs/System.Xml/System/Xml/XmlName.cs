@@ -1,6 +1,6 @@
 namespace System.Xml;
 
-internal class XmlName : Action<CustomRenderTexture>
+internal class XmlName : T
 {
 	private string prefix; //Field offset: 0x10
 	private string localName; //Field offset: 0x18

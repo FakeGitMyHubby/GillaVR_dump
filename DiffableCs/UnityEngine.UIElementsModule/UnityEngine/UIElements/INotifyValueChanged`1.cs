@@ -3,17 +3,17 @@ namespace UnityEngine.UIElements;
 public interface INotifyValueChanged`1
 {
 
-	public T value
+	public TValueType value
 	{
 		 get { } //Length: 0
 		 set { } //Length: 0
 	}
 
-	public T get_value() { }
+	public TValueType get_value() { }
 
-	public void set_value(T value) { }
+	public void set_value(TValueType value) { }
 
-	public void SetValueWithoutNotify(T newValue) { }
+	public void SetValueWithoutNotify(TValueType newValue) { }
 
 }
 

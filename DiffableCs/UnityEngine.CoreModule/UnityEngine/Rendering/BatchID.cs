@@ -1,9 +1,6 @@
 namespace UnityEngine.Rendering;
 
-[NativeClass("BatchID")]
-[NativeHeader("Runtime/Camera/BatchRendererGroup.h")]
-[RequiredByNativeCode(Optional = True, GenerateProxy = True)]
-public struct BatchID : T
+public struct BatchID : KeyValuePair<AudioSpeakerMode, int>
 {
 	public static readonly BatchID Null; //Field offset: 0x0
 	public uint value; //Field offset: 0x0

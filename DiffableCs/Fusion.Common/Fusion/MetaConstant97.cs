@@ -1,7 +1,6 @@
 namespace Fusion;
 
-[IsReadOnly]
-public struct MetaConstant97 : IEnumerable<KeyCode>
+public struct MetaConstant97 : T
 {
 
 	public int ExpectedSize

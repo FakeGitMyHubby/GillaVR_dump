@@ -1,11 +1,6 @@
 namespace UnityEngine.Experimental.Playables;
 
-[NativeHeader("Runtime/Director/Core/HPlayable.h")]
-[NativeHeader("Runtime/Camera//Director/CameraPlayable.h")]
-[NativeHeader("Runtime/Export/Director/CameraPlayable.bindings.h")]
-[RequiredByNativeCode]
-[StaticAccessor("CameraPlayableBindings", 2)]
-public struct CameraPlayable : AlignOfHelper<UnsafeList<GPUComponentHandle>>
+public struct CameraPlayable : T
 {
 	private PlayableHandle m_Handle; //Field offset: 0x0
 

@@ -5,7 +5,6 @@ public class PhotonClientWebSocket : PhotonSocket
 	private ClientWebSocket clientWebSocket; //Field offset: 0x60
 	private Task sendTask; //Field offset: 0x68
 
-	[Preserve]
 	public PhotonClientWebSocket(PeerBase peerBase) { }
 
 	private void AsyncConnectAndReceive() { }

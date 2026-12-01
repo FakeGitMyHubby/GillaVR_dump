@@ -1,13 +1,12 @@
 namespace UnityEngine.Rendering.UnifiedRayTracing;
 
-internal struct GeometryPoolHandle : IEnumerator<TypeInfo>
+internal struct GeometryPoolHandle : T
 {
 	public static readonly GeometryPoolHandle Invalid; //Field offset: 0x0
 	public int index; //Field offset: 0x0
 
 	public bool valid
 	{
-		[IsReadOnly]
 		 get { } //Length: 16
 	}
 
@@ -15,7 +14,6 @@ internal struct GeometryPoolHandle : IEnumerator<TypeInfo>
 
 	public bool Equals(GeometryPoolHandle other) { }
 
-	[IsReadOnly]
 	public bool get_valid() { }
 
 }

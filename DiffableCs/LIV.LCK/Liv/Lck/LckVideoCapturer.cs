@@ -1,8 +1,7 @@
 namespace Liv.Lck;
 
-internal class LckVideoCapturer : T, IComparable<RefreshRate>
+internal class LckVideoCapturer : List<VirtualMachineSummary>, T
 {
-	[CompilerGenerated]
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
@@ -29,41 +28,31 @@ internal class LckVideoCapturer : T, IComparable<RefreshRate>
 	private bool _captureFrame; //Field offset: 0x40
 	private double _captureTimeOverflow; //Field offset: 0x48
 	private double _targetSecondsPerCapture; //Field offset: 0x50
-	[CompilerGenerated]
 	private bool <ForceCaptureAllFrames>k__BackingField; //Field offset: 0x58
-	[CompilerGenerated]
 	private bool <IsCapturing>k__BackingField; //Field offset: 0x59
 
 	public bool ForceCaptureAllFrames
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		 set { } //Length: 8
 	}
 
 	public bool IsCapturing
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		private set { } //Length: 8
 	}
 
-	[Preserve]
 	public LckVideoCapturer(ILckVideoTextureProvider videoTextureProvider, ILckActiveCameraConfigurer activeCameraConfigurer, ILckPreviewer previewer, ILckEncoder encoder, ILckOutputConfigurer outputConfigurer, ILckEventBus eventBus) { }
 
 	private bool CaptureCanBeCulled() { }
 
-	[IteratorStateMachine(typeof(<CaptureLoopCoroutine>d__24))]
 	private IEnumerator CaptureLoopCoroutine() { }
 
 	public void Dispose() { }
 
-	[CompilerGenerated]
 	public bool get_ForceCaptureAllFrames() { }
 
-	[CompilerGenerated]
 	public bool get_IsCapturing() { }
 
 	private void HandleCameraFrame(ILckCamera activeCamera) { }
@@ -76,10 +65,8 @@ internal class LckVideoCapturer : T, IComparable<RefreshRate>
 
 	private void PrepareCameraForCapture(ILckCamera camera) { }
 
-	[CompilerGenerated]
 	public void set_ForceCaptureAllFrames(bool value) { }
 
-	[CompilerGenerated]
 	private void set_IsCapturing(bool value) { }
 
 	private void SetTargetCaptureFramerate(uint targetCaptureFramerate) { }

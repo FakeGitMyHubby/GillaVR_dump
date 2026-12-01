@@ -1,8 +1,7 @@
 namespace System.IO;
 
-public abstract class Stream : MarshalByRefObject, TResult
+public abstract class Stream : MarshalByRefObject, IEnumerable<PlayerRef>
 {
-	[CompilerGenerated]
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
@@ -16,7 +15,6 @@ public abstract class Stream : MarshalByRefObject, TResult
 
 	}
 
-	[CompilerGenerated]
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
@@ -54,8 +52,7 @@ public abstract class Stream : MarshalByRefObject, TResult
 
 	}
 
-	[CompilerGenerated]
-	private struct <FinishWriteAsync>d__57 : T
+	private struct <FinishWriteAsync>d__57 : IEnumerable<PlayableBinding>
 	{
 		public int <>1__state; //Field offset: 0x0
 		public AsyncTaskMethodBuilder <>t__builder; //Field offset: 0x8
@@ -65,7 +62,6 @@ public abstract class Stream : MarshalByRefObject, TResult
 
 		private void MoveNext() { }
 
-		[DebuggerHidden]
 		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
@@ -166,7 +162,7 @@ public abstract class Stream : MarshalByRefObject, TResult
 
 	}
 
-	private sealed class ReadWriteTask : TSource
+	private sealed class ReadWriteTask : IEnumerable<ParameterExpression>
 	{
 		private static ContextCallback s_invokeAsyncCallback; //Field offset: 0x0
 		internal readonly bool _isRead; //Field offset: 0x54
@@ -197,7 +193,6 @@ public abstract class Stream : MarshalByRefObject, TResult
 
 	private sealed class SynchronousAsyncResult : T
 	{
-		[CompilerGenerated]
 		private sealed class <>c
 		{
 			public static readonly <>c <>9; //Field offset: 0x0
@@ -320,8 +315,6 @@ public abstract class Stream : MarshalByRefObject, TResult
 
 	protected Stream() { }
 
-	[AsyncStateMachine(typeof(<<ReadAsync>g__FinishReadAsync|44_0>d))]
-	[CompilerGenerated]
 	internal static ValueTask<int> <ReadAsync>g__FinishReadAsync|44_0(Task<int> readTask, byte[] localBuffer, Memory<byte> localDestination) { }
 
 	private Task<int> BeginEndReadAsync(byte[] buffer, int offset, int count) { }
@@ -362,7 +355,6 @@ public abstract class Stream : MarshalByRefObject, TResult
 
 	private void FinishTrackingAsyncOperation() { }
 
-	[AsyncStateMachine(typeof(<FinishWriteAsync>d__57))]
 	private Task FinishWriteAsync(Task writeTask, byte[] localBuffer) { }
 
 	public abstract void Flush() { }

@@ -1,9 +1,9 @@
 namespace System.Linq;
 
-public interface IOrderedEnumerable`1 : IAudioOut<float>, T
+public interface IOrderedEnumerable`1 : T, List<OccluderSubviewUpdate>
 {
 
-	public IOrderedEnumerable<TElement> CreateOrderedEnumerable(Func<TElement, TKey> keySelector, IComparer<TKey> comparer, bool descending) { }
+	public IOrderedEnumerable<TElement> CreateOrderedEnumerable(Func<TElement, TElement> keySelector, IComparer<TElement> comparer, bool descending) { }
 
 }
 

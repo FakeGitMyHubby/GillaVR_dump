@@ -12,7 +12,6 @@ public class OpusDecoderAsync`1
 
 	protected void dataCallback(nint p, int count, bool endOfStream) { }
 
-	[MonoPInvokeCallback(typeof(System.Action`4<System.IntPtr, System.IntPtr, System.Int32, System.Boolean>))]
 	public static void DataCallbackStatic(nint handle, nint p, int count, bool endOfStream) { }
 
 	public override void Dispose() { }

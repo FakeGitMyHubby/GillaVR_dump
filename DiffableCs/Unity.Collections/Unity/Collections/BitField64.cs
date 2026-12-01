@@ -1,15 +1,11 @@
 namespace Unity.Collections;
 
-[DebuggerTypeProxy(typeof(BitField64DebugView))]
-[GenerateTestsForBurstCompatibility]
 public struct BitField64
 {
 	public ulong Value; //Field offset: 0x0
 
 	public BitField64(ulong initialValue = null) { }
 
-	[Conditional("ENABLE_UNITY_COLLECTIONS_CHECKS")]
-	[Conditional("UNITY_DOTS_DEBUG")]
 	private static void CheckArgs(int pos, int numBits) { }
 
 	public void Clear() { }

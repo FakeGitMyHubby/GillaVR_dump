@@ -8,20 +8,16 @@ internal class AttributeHelperEngine
 
 	private static AttributeHelperEngine() { }
 
-	[RequiredByNativeCode]
 	private static int CheckIsEditorScript(Type klass) { }
 
 	private static T GetCustomAttributeOfType(Type klass) { }
 
-	[RequiredByNativeCode]
 	private static int GetDefaultExecutionOrderFor(Type klass) { }
 
 	private static int GetExecuteMode(Type klass) { }
 
-	[RequiredByNativeCode]
 	private static Type GetParentTypeDisallowingMultipleInclusion(Type type) { }
 
-	[RequiredByNativeCode]
 	private static Type[] GetRequiredComponents(Type klass) { }
 
 }

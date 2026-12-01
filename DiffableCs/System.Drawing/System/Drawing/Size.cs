@@ -1,6 +1,6 @@
 namespace System.Drawing;
 
-public struct Size : T
+public struct Size : PlayFabRequestEvent<ListContainerImagesRequest>
 {
 	private int width; //Field offset: 0x0
 	private int height; //Field offset: 0x4

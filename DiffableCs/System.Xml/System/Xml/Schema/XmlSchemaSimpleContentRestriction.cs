@@ -8,46 +8,29 @@ public class XmlSchemaSimpleContentRestriction : XmlSchemaContent
 	private XmlSchemaObjectCollection attributes; //Field offset: 0x68
 	private XmlSchemaAnyAttribute anyAttribute; //Field offset: 0x70
 
-	[XmlElement("anyAttribute")]
 	public XmlSchemaAnyAttribute AnyAttribute
 	{
 		 get { } //Length: 8
 		 set { } //Length: 8
 	}
 
-	[XmlElement("attributeGroup", typeof(XmlSchemaAttributeGroupRef))]
-	[XmlElement("attribute", typeof(XmlSchemaAttribute))]
 	public XmlSchemaObjectCollection Attributes
 	{
 		 get { } //Length: 8
 	}
 
-	[XmlElement("simpleType", typeof(XmlSchemaSimpleType))]
 	public XmlSchemaSimpleType BaseType
 	{
 		 get { } //Length: 8
 		 set { } //Length: 8
 	}
 
-	[XmlAttribute("base")]
 	public XmlQualifiedName BaseTypeName
 	{
 		 get { } //Length: 8
 		 set { } //Length: 160
 	}
 
-	[XmlElement("minLength", typeof(XmlSchemaMinLengthFacet))]
-	[XmlElement("whiteSpace", typeof(XmlSchemaWhiteSpaceFacet))]
-	[XmlElement("fractionDigits", typeof(XmlSchemaFractionDigitsFacet))]
-	[XmlElement("totalDigits", typeof(XmlSchemaTotalDigitsFacet))]
-	[XmlElement("minExclusive", typeof(XmlSchemaMinExclusiveFacet))]
-	[XmlElement("minInclusive", typeof(XmlSchemaMinInclusiveFacet))]
-	[XmlElement("maxExclusive", typeof(XmlSchemaMaxExclusiveFacet))]
-	[XmlElement("maxInclusive", typeof(XmlSchemaMaxInclusiveFacet))]
-	[XmlElement("enumeration", typeof(XmlSchemaEnumerationFacet))]
-	[XmlElement("length", typeof(XmlSchemaLengthFacet))]
-	[XmlElement("pattern", typeof(XmlSchemaPatternFacet))]
-	[XmlElement("maxLength", typeof(XmlSchemaMaxLengthFacet))]
 	public XmlSchemaObjectCollection Facets
 	{
 		 get { } //Length: 8

@@ -34,13 +34,13 @@ public struct UQueryBuilder`1 : T
 
 	private void AddType() { }
 
-	public UQueryState<T> Build() { }
+	public UQueryState<T2> Build() { }
 
-	public UQueryBuilder<T> Class(string classname) { }
+	public UQueryBuilder<T2> Class(string classname) { }
 
 	private bool CurrentSelectorEmpty() { }
 
-	public bool Equals(UQueryBuilder<T> other) { }
+	public bool Equals(UQueryBuilder<T2> other) { }
 
 	public override bool Equals(object obj) { }
 
@@ -54,11 +54,11 @@ public struct UQueryBuilder`1 : T
 
 	public override int GetHashCode() { }
 
-	public UQueryBuilder<T> Name(string id) { }
+	public UQueryBuilder<T2> Name(string id) { }
 
-	public UQueryBuilder<T2> OfType(string name = null, string[] classes) { }
+	public UQueryBuilder<T> OfType(string name = null, string[] classes) { }
 
-	internal UQueryBuilder<T> SingleBaseType() { }
+	internal UQueryBuilder<T2> SingleBaseType() { }
 
 }
 

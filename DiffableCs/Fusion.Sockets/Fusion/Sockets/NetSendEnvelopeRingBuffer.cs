@@ -10,13 +10,11 @@ internal struct NetSendEnvelopeRingBuffer
 
 	public bool IsEmpty
 	{
-		[IsReadOnly]
 		 get { } //Length: 16
 	}
 
 	public bool IsFull
 	{
-		[IsReadOnly]
 		 get { } //Length: 20
 	}
 
@@ -24,10 +22,8 @@ internal struct NetSendEnvelopeRingBuffer
 
 	public void Dispose() { }
 
-	[IsReadOnly]
 	public bool get_IsEmpty() { }
 
-	[IsReadOnly]
 	public bool get_IsFull() { }
 
 	public NetSendEnvelope Peek() { }

@@ -1,9 +1,7 @@
 namespace UnityEngine.Rendering;
 
-public class RenderPipelineGraphicsSettingsContainer : T8
+public class RenderPipelineGraphicsSettingsContainer : T
 {
-	[HideInInspector]
-	[SerializeField]
 	private RenderPipelineGraphicsSettingsCollection m_RuntimeSettings; //Field offset: 0x10
 
 	public List<IRenderPipelineGraphicsSettings> settingsList

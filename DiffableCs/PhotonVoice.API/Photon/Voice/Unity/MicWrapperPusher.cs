@@ -1,6 +1,6 @@
 namespace Photon.Voice.Unity;
 
-public class MicWrapperPusher : T, IEnumerator<JToken>, T
+public class MicWrapperPusher : PlayFabRequestEvent<ConsumeMicrosoftStoreEntitlementsRequest>, T, PlayFabRequestEvent<ConsumeMicrosoftStoreEntitlementsRequest>
 {
 	private class DataCallback : AndroidJavaProxy
 	{
@@ -26,7 +26,6 @@ public class MicWrapperPusher : T, IEnumerator<JToken>, T
 	private MicWrapperPusherOnAudioFilterRead onRead; //Field offset: 0x30
 	private int sampleRate; //Field offset: 0x38
 	private int channels; //Field offset: 0x3C
-	[CompilerGenerated]
 	private string <Error>k__BackingField; //Field offset: 0x40
 
 	public int Channels
@@ -36,9 +35,7 @@ public class MicWrapperPusher : T, IEnumerator<JToken>, T
 
 	public string Error
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		private set { } //Length: 8
 	}
 
@@ -53,12 +50,10 @@ public class MicWrapperPusher : T, IEnumerator<JToken>, T
 
 	public int get_Channels() { }
 
-	[CompilerGenerated]
 	public string get_Error() { }
 
 	public int get_SamplingRate() { }
 
-	[CompilerGenerated]
 	private void set_Error(string value) { }
 
 	public void SetCallback(Action<float[]> callback, ObjectFactory<float[], int> bufferFactory, int optimalFrameSize) { }

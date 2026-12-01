@@ -1,7 +1,6 @@
 namespace Fusion;
 
-[IsReadOnly]
-public struct MetaConstant194 : T
+public struct MetaConstant194 : Nullable<RegexPrefix>
 {
 
 	public int ExpectedSize

@@ -1,9 +1,6 @@
 namespace System;
 
-[DebuggerDisplay("{ToString(),raw}")]
-[DebuggerTypeProxy(typeof(MemoryDebugView`1))]
-[IsReadOnly]
-public struct ReadOnlyMemory`1 : T
+public struct ReadOnlyMemory`1 : HashSet<TKey>
 {
 	private readonly object _object; //Field offset: 0x0
 	private readonly int _index; //Field offset: 0x0

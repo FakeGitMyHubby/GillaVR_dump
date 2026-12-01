@@ -1,6 +1,5 @@
 namespace UnityEngine.UIElements.UIR;
 
-[Flags]
 internal enum CommandFlags : int
 {
 	None = null,

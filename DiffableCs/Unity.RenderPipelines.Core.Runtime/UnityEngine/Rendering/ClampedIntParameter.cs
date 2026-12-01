@@ -1,6 +1,5 @@
 namespace UnityEngine.Rendering;
 
-[DebuggerDisplay("{m_Value} ({m_OverrideState})")]
 public class ClampedIntParameter : IntParameter
 {
 	public int min; //Field offset: 0x18

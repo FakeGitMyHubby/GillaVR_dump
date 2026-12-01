@@ -1,9 +1,7 @@
 namespace Fusion;
 
-[NetworkStructWeaved(1)]
-public struct NetworkId : T, Action<RemoveSharedGroupMembersResult>, T, Action<RenderChainCommand>
+public struct NetworkId : IStyleValue<FontDefinition>, T, IStyleDataGroup<TransformData>, T
 {
-	[CompilerGenerated]
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
@@ -18,8 +16,6 @@ public struct NetworkId : T, Action<RemoveSharedGroupMembersResult>, T, Action<R
 
 	public const int BLOCK_SIZE = null; //Field offset: 0x0
 	public const int ALIGNMENT = null; //Field offset: 0x0
-	[CompilerGenerated]
-	[DebuggerBrowsable(0)]
 	private static readonly EqualityComparer <Comparer>k__BackingField; //Field offset: 0x0
 	internal const int MAX_RESERVED_ID = null; //Field offset: 0x0
 	private const uint RAW_RUNTIME_CONFIG = null; //Field offset: 0x0
@@ -35,19 +31,16 @@ public struct NetworkId : T, Action<RemoveSharedGroupMembersResult>, T, Action<R
 
 	public static EqualityComparer Comparer
 	{
-		[CompilerGenerated]
 		 get { } //Length: 88
 	}
 
 	public bool IsReserved
 	{
-		[IsReadOnly]
 		 get { } //Length: 20
 	}
 
 	public bool IsValid
 	{
-		[IsReadOnly]
 		 get { } //Length: 16
 	}
 
@@ -77,21 +70,16 @@ public struct NetworkId : T, Action<RemoveSharedGroupMembersResult>, T, Action<R
 
 	public int CompareTo(NetworkId other) { }
 
-	[IsReadOnly]
 	public override bool Equals(object obj) { }
 
-	[IsReadOnly]
 	public bool Equals(NetworkId other) { }
 
 	public static NetworkId FromRaw(uint value) { }
 
-	[CompilerGenerated]
 	public static EqualityComparer get_Comparer() { }
 
-	[IsReadOnly]
 	public bool get_IsReserved() { }
 
-	[IsReadOnly]
 	public bool get_IsValid() { }
 
 	public static NetworkId get_None() { }
@@ -102,7 +90,6 @@ public struct NetworkId : T, Action<RemoveSharedGroupMembersResult>, T, Action<R
 
 	internal static NetworkId get_SceneInfo() { }
 
-	[IsReadOnly]
 	public override int GetHashCode() { }
 
 	public static bool op_Equality(NetworkId a, NetworkId b) { }
@@ -117,7 +104,6 @@ public struct NetworkId : T, Action<RemoveSharedGroupMembersResult>, T, Action<R
 
 	public string ToNamePrefixString() { }
 
-	[IsReadOnly]
 	public override string ToString() { }
 
 	internal static Nullable<NetworkId> TryRead(NetBitBuffer* buffer) { }

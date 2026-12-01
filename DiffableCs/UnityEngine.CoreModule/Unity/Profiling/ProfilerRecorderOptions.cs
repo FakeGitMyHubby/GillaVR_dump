@@ -1,6 +1,5 @@
 namespace Unity.Profiling;
 
-[Flags]
 public enum ProfilerRecorderOptions : int
 {
 	None = null,

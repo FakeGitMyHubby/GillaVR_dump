@@ -1,6 +1,6 @@
 namespace System;
 
-public struct ValueTuple : TSrcValue, T, TSrcValue, T, TElement, T, T
+public struct ValueTuple : ICollectionPropertyBag<TKey, KeyValuePair<TValue, TDictionary>>, T, ICollectionPropertyBag<TSet, TElement>, T, ICollection<TContainer>, T, ICollection<TKey>
 {
 
 	private int System.Runtime.CompilerServices.ITuple.Length
@@ -24,7 +24,7 @@ public struct ValueTuple : TSrcValue, T, TSrcValue, T, TElement, T, T
 
 	public int CompareTo(ValueTuple other) { }
 
-	public static ValueTuple<T1, T2> Create(T1 item1, T2 item2) { }
+	public static ValueTuple<T3, T4> Create(T3 item1, T4 item2) { }
 
 	public override bool Equals(object obj) { }
 

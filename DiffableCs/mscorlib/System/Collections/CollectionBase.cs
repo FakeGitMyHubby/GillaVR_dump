@@ -1,6 +1,6 @@
 namespace System.Collections;
 
-public abstract class CollectionBase : T, TSource, T
+public abstract class CollectionBase : T, IEnumerable<T>, T
 {
 	private ArrayList _list; //Field offset: 0x10
 

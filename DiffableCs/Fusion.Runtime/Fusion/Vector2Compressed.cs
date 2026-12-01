@@ -1,7 +1,6 @@
 namespace Fusion;
 
-[NetworkStructWeaved(2)]
-public struct Vector2Compressed : Action<ListContainerImagesResponse>, T
+public struct Vector2Compressed : T, IProperty<MaterialDefinition>
 {
 	public const int SIZE = null; //Field offset: 0x0
 	public const int WORD_COUNT = null; //Field offset: 0x0
@@ -15,31 +14,24 @@ public struct Vector2Compressed : Action<ListContainerImagesResponse>, T
 
 	public float X
 	{
-		[IsReadOnly]
 		 get { } //Length: 96
 		 set { } //Length: 144
 	}
 
 	public float Y
 	{
-		[IsReadOnly]
 		 get { } //Length: 96
 		 set { } //Length: 144
 	}
 
-	[IsReadOnly]
 	public bool Equals(Vector2Compressed other) { }
 
-	[IsReadOnly]
 	public override bool Equals(object obj) { }
 
-	[IsReadOnly]
 	public float get_X() { }
 
-	[IsReadOnly]
 	public float get_Y() { }
 
-	[IsReadOnly]
 	public override int GetHashCode() { }
 
 	public static bool op_Equality(Vector2Compressed left, Vector2Compressed right) { }

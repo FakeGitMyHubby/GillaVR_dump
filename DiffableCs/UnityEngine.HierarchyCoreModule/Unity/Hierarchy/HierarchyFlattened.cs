@@ -1,10 +1,6 @@
 namespace Unity.Hierarchy;
 
-[DefaultMember("Item")]
-[NativeHeader("Modules/HierarchyCore/HierarchyFlattenedBindings.h")]
-[NativeHeader("Modules/HierarchyCore/Public/HierarchyFlattened.h")]
-[RequiredByNativeCode]
-public sealed class HierarchyFlattened : T
+public sealed class HierarchyFlattened : PlayFabRequestEvent<PurchaseItemRequest>
 {
 	private nint m_Ptr; //Field offset: 0x10
 	internal readonly Hierarchy m_Hierarchy; //Field offset: 0x18
@@ -14,10 +10,8 @@ public sealed class HierarchyFlattened : T
 
 	private HierarchyFlattened(nint nativePtr, Hierarchy hierarchy, nint flattenedNodesPtr, int flattenedNodesCount, int version) { }
 
-	[RequiredByNativeCode]
 	private static nint CreateHierarchyFlattened(nint nativePtr, nint hierarchyPtr, nint flattenedNodesPtr, int flattenedNodesCount, int version) { }
 
-	[FreeFunction("HierarchyFlattenedBindings::Destroy", IsThreadSafe = True)]
 	private static void Destroy(nint nativePtr) { }
 
 	public void Dispose() { }
@@ -28,7 +22,6 @@ public sealed class HierarchyFlattened : T
 
 	internal static HierarchyFlattened FromIntPtr(nint handlePtr) { }
 
-	[RequiredByNativeCode]
 	private static void UpdateHierarchyFlattened(nint handlePtr, nint flattenedNodesPtr, int flattenedNodesCount, int version) { }
 
 }

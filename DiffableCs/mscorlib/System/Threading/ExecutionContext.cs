@@ -1,6 +1,6 @@
 namespace System.Threading;
 
-public sealed class ExecutionContext : T, TSource
+public sealed class ExecutionContext : T, IConstructor<Dictionary<TValue, TContainer>>
 {
 	private class FinalizationHelper
 	{
@@ -113,17 +113,13 @@ public sealed class ExecutionContext : T, TSource
 
 	internal SynchronizationContext SynchronizationContext
 	{
-		[ReliabilityContract(3, 2)]
 		 get { } //Length: 8
-		[ReliabilityContract(3, 2)]
 		 set { } //Length: 8
 	}
 
 	internal SynchronizationContext SynchronizationContextNoFlow
 	{
-		[ReliabilityContract(3, 2)]
 		 get { } //Length: 8
-		[ReliabilityContract(3, 2)]
 		 set { } //Length: 8
 	}
 
@@ -131,10 +127,8 @@ public sealed class ExecutionContext : T, TSource
 
 	private ExecutionContext(SerializationInfo info, StreamingContext context) { }
 
-	[ReliabilityContract(3, 2)]
 	internal ExecutionContext() { }
 
-	[ReliabilityContract(3, 2)]
 	internal ExecutionContext(bool isPreAllocatedDefault) { }
 
 	internal static ExecutionContext Capture(ref StackCrawlMark stackMark, CaptureOptions options) { }
@@ -151,7 +145,6 @@ public sealed class ExecutionContext : T, TSource
 
 	internal static void EstablishCopyOnWriteScope(ref ExecutionContextSwitcher ecsw) { }
 
-	[FriendAccessAllowed]
 	internal static ExecutionContext FastCapture() { }
 
 	internal IllogicalCallContext get_IllogicalCallContext() { }
@@ -164,10 +157,8 @@ public sealed class ExecutionContext : T, TSource
 
 	internal LogicalCallContext get_LogicalCallContext() { }
 
-	[ReliabilityContract(3, 2)]
 	internal SynchronizationContext get_SynchronizationContext() { }
 
-	[ReliabilityContract(3, 2)]
 	internal SynchronizationContext get_SynchronizationContextNoFlow() { }
 
 	internal static object GetLocalValue(IAsyncLocal local) { }
@@ -178,17 +169,14 @@ public sealed class ExecutionContext : T, TSource
 
 	public static bool IsFlowSuppressed() { }
 
-	[HandleProcessCorruptedStateExceptions]
 	internal static void OnAsyncLocalContextChanged(ExecutionContext previous, ExecutionContext current) { }
 
 	public static void Run(ExecutionContext executionContext, ContextCallback callback, object state) { }
 
-	[FriendAccessAllowed]
 	internal static void Run(ExecutionContext executionContext, ContextCallback callback, object state, bool preserveSyncCtx) { }
 
 	internal static void RunInternal(ExecutionContext executionContext, ContextCallback callback, object state) { }
 
-	[HandleProcessCorruptedStateExceptions]
 	internal static void RunInternal(ExecutionContext executionContext, ContextCallback callback, object state, bool preserveSyncCtx) { }
 
 	internal void set_IllogicalCallContext(IllogicalCallContext value) { }
@@ -199,13 +187,10 @@ public sealed class ExecutionContext : T, TSource
 
 	internal void set_LogicalCallContext(LogicalCallContext value) { }
 
-	[ReliabilityContract(3, 2)]
 	internal void set_SynchronizationContext(SynchronizationContext value) { }
 
-	[ReliabilityContract(3, 2)]
 	internal void set_SynchronizationContextNoFlow(SynchronizationContext value) { }
 
-	[HandleProcessCorruptedStateExceptions]
 	internal static ExecutionContextSwitcher SetExecutionContext(ExecutionContext executionContext, bool preserveSyncCtx) { }
 
 	internal static void SetLocalValue(IAsyncLocal local, object newValue, bool needChangeNotifications) { }

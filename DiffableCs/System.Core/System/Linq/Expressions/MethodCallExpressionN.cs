@@ -1,6 +1,6 @@
 namespace System.Linq.Expressions;
 
-internal sealed class MethodCallExpressionN : MethodCallExpression, ICollection<KeyValuePair<TKey, TValue>>
+internal sealed class MethodCallExpressionN : MethodCallExpression, T
 {
 	private IReadOnlyList<Expression> _arguments; //Field offset: 0x18
 

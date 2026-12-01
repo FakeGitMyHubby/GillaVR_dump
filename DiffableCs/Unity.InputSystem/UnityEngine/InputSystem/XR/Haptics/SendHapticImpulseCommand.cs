@@ -1,6 +1,6 @@
 namespace UnityEngine.InputSystem.XR.Haptics;
 
-public struct SendHapticImpulseCommand : T
+public struct SendHapticImpulseCommand : IEquatable<uint2>
 {
 	private const int kSize = null; //Field offset: 0x0
 	private InputDeviceCommand baseCommand; //Field offset: 0x0

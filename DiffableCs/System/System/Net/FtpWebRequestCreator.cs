@@ -1,6 +1,6 @@
 namespace System.Net;
 
-internal class FtpWebRequestCreator : T4
+internal class FtpWebRequestCreator : T
 {
 
 	internal FtpWebRequestCreator() { }

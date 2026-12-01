@@ -1,8 +1,6 @@
 namespace System.Collections;
 
-[DebuggerDisplay("Count = {Count}")]
-[DebuggerTypeProxy(typeof(QueueDebugView))]
-public class Queue : TOutputType, T, T
+public class Queue : IEnumerable<TOutput>, T, IEnumerable<T>
 {
 	private class DictionaryNode
 	{
@@ -14,7 +12,7 @@ public class Queue : TOutputType, T, T
 
 	}
 
-	private class QueueEnumerator : TSource, T
+	private class QueueEnumerator : IEnumerable<TValue>, T
 	{
 		private Queue _q; //Field offset: 0x10
 		private int _index; //Field offset: 0x18

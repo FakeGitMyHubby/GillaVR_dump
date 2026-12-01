@@ -1,7 +1,6 @@
 namespace UnityEngine;
 
-[NativeHeader("Runtime/Graphics/RefreshRate.h")]
-public struct RefreshRate : T, Action<byte[], Exception, AsyncOperation>
+public struct RefreshRate : JobFilterProducer<T>, T
 {
 	public uint numerator; //Field offset: 0x0
 	public uint denominator; //Field offset: 0x4

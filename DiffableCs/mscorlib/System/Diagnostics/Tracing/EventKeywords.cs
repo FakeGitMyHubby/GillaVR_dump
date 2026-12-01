@@ -1,6 +1,5 @@
 namespace System.Diagnostics.Tracing;
 
-[Flags]
 public enum EventKeywords : long
 {
 	None = null,

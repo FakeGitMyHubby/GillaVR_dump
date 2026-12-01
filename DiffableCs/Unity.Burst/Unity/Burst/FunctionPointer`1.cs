@@ -1,9 +1,7 @@
 namespace Unity.Burst;
 
-[IsReadOnly]
-public struct FunctionPointer`1 : IElementReaderWriter<TValueType>
+public struct FunctionPointer`1 : T
 {
-	[NativeDisableUnsafePtrRestriction]
 	private readonly nint _ptr; //Field offset: 0x0
 
 	public T Invoke
@@ -23,7 +21,6 @@ public struct FunctionPointer`1 : IElementReaderWriter<TValueType>
 
 	public FunctionPointer`1(nint ptr) { }
 
-	[Conditional("ENABLE_UNITY_COLLECTIONS_CHECKS")]
 	private void CheckIsCreated() { }
 
 	public T get_Invoke() { }

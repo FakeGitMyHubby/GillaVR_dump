@@ -1,8 +1,6 @@
 namespace UnityEngine;
 
-[NativeHeader("Modules/TextRendering/TextGenerator.h")]
-[UsedByNativeCode]
-public sealed class TextGenerator : T
+public sealed class TextGenerator : PlayFabRequestEvent<RemoveMatchmakingQueueRequest>
 {
 	internal nint m_Ptr; //Field offset: 0x10
 	private string m_LastString; //Field offset: 0x18
@@ -99,10 +97,8 @@ public sealed class TextGenerator : T
 
 	private static void GetVerticesInternal_Injected(nint _unity_self, out BlittableListWrapper vertices) { }
 
-	[NativeMethod(IsThreadSafe = True)]
 	private static nint Internal_Create() { }
 
-	[NativeMethod(IsThreadSafe = True)]
 	private static void Internal_Destroy(nint ptr) { }
 
 	public void Invalidate() { }

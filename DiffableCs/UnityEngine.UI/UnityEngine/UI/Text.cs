@@ -1,15 +1,9 @@
 namespace UnityEngine.UI;
 
-[AddComponentMenu("UI (Canvas)/Legacy/Text", 100)]
-[RequireComponent(typeof(CanvasRenderer))]
-[UGUIHelpURL("Text")]
-public class Text : MaskableGraphic, IEnumerable<TSource>
+public class Text : MaskableGraphic, T
 {
 	protected static Material s_DefaultText; //Field offset: 0x0
-	[SerializeField]
 	private FontData m_FontData; //Field offset: 0xD8
-	[SerializeField]
-	[TextArea(3, 10)]
 	protected string m_Text; //Field offset: 0xE0
 	private TextGenerator m_TextCache; //Field offset: 0xE8
 	private TextGenerator m_TextCacheForLayout; //Field offset: 0xF0

@@ -1,7 +1,6 @@
 namespace UnityEngine.Rendering.RenderGraphModule;
 
-[MovedFrom(True, "UnityEngine.Experimental.Rendering.RenderGraphModule", "UnityEngine.Rendering.RenderGraphModule", null)]
-public struct RasterGraphContext : T9
+public struct RasterGraphContext : T
 {
 	internal static RasterCommandBuffer rastercmd; //Field offset: 0x0
 	private InternalRenderGraphContext wrappedContext; //Field offset: 0x0
@@ -25,7 +24,6 @@ public struct RasterGraphContext : T9
 
 	public RenderGraphObjectPool get_renderGraphPool() { }
 
-	[IsReadOnly]
 	public TextureUVOrigin GetTextureUVOrigin(in TextureHandle textureHandle) { }
 
 	private TextureUVOrigin UnityEngine.Rendering.RenderGraphModule.IDerivedRendergraphContext.GetTextureUVOrigin(in TextureHandle textureHandle) { }

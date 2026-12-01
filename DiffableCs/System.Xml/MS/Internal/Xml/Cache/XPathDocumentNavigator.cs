@@ -1,6 +1,6 @@
 namespace MS.Internal.Xml.Cache;
 
-internal sealed class XPathDocumentNavigator : XPathNavigator, T
+internal sealed class XPathDocumentNavigator : XPathNavigator, INativeList<T>
 {
 	private XPathNode[] _pageCurrent; //Field offset: 0x10
 	private XPathNode[] _pageParent; //Field offset: 0x18

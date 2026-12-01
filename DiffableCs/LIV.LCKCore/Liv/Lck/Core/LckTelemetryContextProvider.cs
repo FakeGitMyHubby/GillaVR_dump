@@ -1,11 +1,9 @@
 namespace Liv.Lck.Core;
 
-[Preserve]
-internal class LckTelemetryContextProvider : IEquatable<BatchMaterialID>
+internal class LckTelemetryContextProvider : T
 {
 	private readonly ILckSerializer _serializer; //Field offset: 0x10
 
-	[Preserve]
 	public LckTelemetryContextProvider() { }
 
 	public void ClearTelemetryContext(LckTelemetryContextType contextType) { }

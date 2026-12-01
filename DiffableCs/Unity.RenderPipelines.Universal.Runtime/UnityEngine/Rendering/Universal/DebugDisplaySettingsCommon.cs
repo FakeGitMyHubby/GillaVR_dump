@@ -1,8 +1,7 @@
 namespace UnityEngine.Rendering.Universal;
 
-internal class DebugDisplaySettingsCommon : AlignOfHelper<byte>, T, AlignOfHelper<ConvertMeshJobData>
+internal class DebugDisplaySettingsCommon : T, KeyValuePair<ConverterKey, __Canon>, T
 {
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass0_0
 	{
 		public string panelName; //Field offset: 0x10

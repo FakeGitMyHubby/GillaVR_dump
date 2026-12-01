@@ -1,6 +1,6 @@
 namespace PlayFab;
 
-public interface ITransportPlugin : T
+public interface ITransportPlugin : IObservable<TParameterList>
 {
 
 	public bool IsInitialized

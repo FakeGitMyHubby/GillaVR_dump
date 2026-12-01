@@ -1,9 +1,8 @@
 namespace UnityEngine.InputForUI;
 
-[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEngine.UIElementsModule"})]
 internal struct EventModifiers
 {
-	private struct MapAsEventModifiers : T
+	private struct MapAsEventModifiers : PlayFabRequestEvent<ListUsersCharactersRequest>
 	{
 
 		public EventModifiers Map(ref TEventType ev) { }

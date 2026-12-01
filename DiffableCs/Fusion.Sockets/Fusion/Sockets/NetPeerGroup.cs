@@ -2,8 +2,7 @@ namespace Fusion.Sockets;
 
 public struct NetPeerGroup
 {
-	[DebuggerTypeProxy(typeof(DebuggerProxy))]
-	internal struct List : T, IEnumerable<ValueTuple<Ray, Camera, bool>>
+	internal struct List : NativeArray<VisibleReflectionProbe>, T
 	{
 		public struct Iterator
 		{
@@ -13,22 +12,18 @@ public struct NetPeerGroup
 
 			public NetConnection* Current
 			{
-				[IsReadOnly]
 				 get { } //Length: 64
 			}
 
 			public bool IsValid
 			{
-				[IsReadOnly]
 				 get { } //Length: 32
 			}
 
 			public Iterator(NetConnectionMap* map) { }
 
-			[IsReadOnly]
 			public NetConnection* get_Current() { }
 
-			[IsReadOnly]
 			public bool get_IsValid() { }
 
 			public bool Next() { }
@@ -106,19 +101,16 @@ public struct NetPeerGroup
 
 	public int ConnectionCount
 	{
-		[IsReadOnly]
 		 get { } //Length: 12
 	}
 
 	public int Group
 	{
-		[IsReadOnly]
 		 get { } //Length: 8
 	}
 
 	public double Time
 	{
-		[IsReadOnly]
 		 get { } //Length: 196
 	}
 
@@ -140,13 +132,10 @@ public struct NetPeerGroup
 
 	internal static void Dispose(NetPeerGroup* g, INetPeerGroupCallbacks callbacks) { }
 
-	[IsReadOnly]
 	public int get_ConnectionCount() { }
 
-	[IsReadOnly]
 	public int get_Group() { }
 
-	[IsReadOnly]
 	public double get_Time() { }
 
 	public static double GetConnectionIdleTime(NetPeerGroup* g, NetConnection* c) { }
@@ -201,11 +190,11 @@ public struct NetPeerGroup
 
 	private static void Send(NetPeerGroup* g, NetConnection* c, NetBitBuffer* b) { }
 
-	private static bool SendCommand(NetPeerGroup* g, NetConnection* c, T cmd) { }
+	private static bool SendCommand(NetPeerGroup* g, NetConnection* c, K cmd) { }
 
 	private static void SendCommandConnect(NetPeerGroup* g, INetPeerGroupCallbacks cb, NetConnection* c) { }
 
-	private static bool SendCommandUnconnected(NetPeerGroup* g, NetAddress address, T cmd) { }
+	private static bool SendCommandUnconnected(NetPeerGroup* g, NetAddress address, K cmd) { }
 
 	public static void SendReliable(NetPeerGroup* g, NetConnection* c, ReadOnlySpan<byte> data1, ReadOnlySpan<byte> data2, bool progress = null) { }
 

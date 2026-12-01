@@ -1,8 +1,7 @@
 namespace UnityEngine.UIElements;
 
-public class TextElement : BindableElement, T, TElement, T
+public class TextElement : BindableElement, T, IEnumerator<TValue>, T
 {
-	[CompilerGenerated]
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
@@ -21,14 +20,12 @@ public class TextElement : BindableElement, T, TElement, T
 
 	}
 
-	[CompilerGenerated]
 	private static class <>O
 	{
 		public static Action<MeshGenerationContext> <0>__OnGenerateVisualContent; //Field offset: 0x0
 
 	}
 
-	[IsReadOnly]
 	public struct GlyphsEnumerable
 	{
 		public readonly int Count; //Field offset: 0x0
@@ -70,22 +67,17 @@ public class TextElement : BindableElement, T, TElement, T
 	internal static readonly BindingId selectAllOnFocusProperty; //Field offset: 0xC90
 	internal static readonly BindingId selectAllOnMouseUpProperty; //Field offset: 0xD28
 	internal static readonly BindingId selectionProperty; //Field offset: 0xDC0
-	[CompilerGenerated]
 	private Action<GlyphsEnumerable> <PostProcessTextVertices>k__BackingField; //Field offset: 0x1C0
-	[CompilerGenerated]
 	private UITKTextHandle <uitkTextHandle>k__BackingField; //Field offset: 0x1C8
 	private string m_Text; //Field offset: 0x1D0
 	private bool m_EnableRichText; //Field offset: 0x1D8
 	private bool m_EmojiFallbackSupport; //Field offset: 0x1D9
 	private bool m_ParseEscapeSequences; //Field offset: 0x1DA
 	private bool m_DisplayTooltipWhenElided; //Field offset: 0x1DB
-	[CompilerGenerated]
 	private bool <isElided>k__BackingField; //Field offset: 0x1DC
 	internal string elidedText; //Field offset: 0x1E0
 	private bool m_WasElided; //Field offset: 0x1E8
-	[CompilerGenerated]
 	private FontAsset <cachedFontAsset>k__BackingField; //Field offset: 0x1F0
-	[CompilerGenerated]
 	private TextEditingManipulator <editingManipulator>k__BackingField; //Field offset: 0x1F8
 	internal bool isInputField; //Field offset: 0x200
 	private bool m_Multiline; //Field offset: 0x201
@@ -97,21 +89,13 @@ public class TextElement : BindableElement, T, TElement, T
 	private bool m_IsReadOnly; //Field offset: 0x21E
 	private int m_MaxLength; //Field offset: 0x220
 	private string m_PlaceholderText; //Field offset: 0x228
-	[CompilerGenerated]
 	private bool <UnityEngine.UIElements.ITextEdition.isDelayed>k__BackingField; //Field offset: 0x230
-	[CompilerGenerated]
 	private Func<char, bool> <UnityEngine.UIElements.ITextEdition.AcceptCharacter>k__BackingField; //Field offset: 0x238
-	[CompilerGenerated]
 	private Action<bool> <UnityEngine.UIElements.ITextEdition.UpdateScrollOffset>k__BackingField; //Field offset: 0x240
-	[CompilerGenerated]
 	private Action <UnityEngine.UIElements.ITextEdition.UpdateValueFromText>k__BackingField; //Field offset: 0x248
-	[CompilerGenerated]
 	private Action <UnityEngine.UIElements.ITextEdition.UpdateTextFromValue>k__BackingField; //Field offset: 0x250
-	[CompilerGenerated]
 	private Action <UnityEngine.UIElements.ITextEdition.MoveFocusToCompositeRoot>k__BackingField; //Field offset: 0x258
-	[CompilerGenerated]
 	private Action <OnPlaceholderChanged>k__BackingField; //Field offset: 0x260
-	[CompilerGenerated]
 	private Func<string> <UnityEngine.UIElements.ITextEdition.GetDefaultValueType>k__BackingField; //Field offset: 0x268
 	private string m_RenderedText; //Field offset: 0x270
 	private string m_OriginalText; //Field offset: 0x278
@@ -129,7 +113,6 @@ public class TextElement : BindableElement, T, TElement, T
 	private Color m_CursorColor; //Field offset: 0x2A8
 	private float m_CursorWidth; //Field offset: 0x2B8
 
-	[CreateProperty]
 	private bool autoCorrection
 	{
 		 get { } //Length: 160
@@ -138,9 +121,7 @@ public class TextElement : BindableElement, T, TElement, T
 
 	internal FontAsset cachedFontAsset
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		private set { } //Length: 16
 	}
 
@@ -150,27 +131,23 @@ public class TextElement : BindableElement, T, TElement, T
 		 set { } //Length: 104
 	}
 
-	[CreateProperty]
 	private int cursorIndex
 	{
 		 get { } //Length: 160
 		 set { } //Length: 168
 	}
 
-	[CreateProperty(ReadOnly = True)]
 	private Vector2 cursorPosition
 	{
 		 get { } //Length: 160
 	}
 
-	[CreateProperty]
 	public bool displayTooltipWhenElided
 	{
 		 get { } //Length: 8
 		 set { } //Length: 148
 	}
 
-	[CreateProperty]
 	internal bool doubleClickSelectsWord
 	{
 		 get { } //Length: 160
@@ -179,9 +156,7 @@ public class TextElement : BindableElement, T, TElement, T
 
 	internal TextEditingManipulator editingManipulator
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		private set { } //Length: 16
 	}
 
@@ -195,14 +170,12 @@ public class TextElement : BindableElement, T, TElement, T
 		 get { } //Length: 180
 	}
 
-	[CreateProperty]
 	public bool emojiFallbackSupport
 	{
 		 get { } //Length: 8
 		 set { } //Length: 144
 	}
 
-	[CreateProperty]
 	public bool enableRichText
 	{
 		 get { } //Length: 8
@@ -214,65 +187,54 @@ public class TextElement : BindableElement, T, TElement, T
 		 get { } //Length: 60
 	}
 
-	[CreateProperty]
 	private bool hideMobileInput
 	{
 		 get { } //Length: 160
 		 set { } //Length: 168
 	}
 
-	[CreateProperty]
 	private bool hideSoftKeyboard
 	{
 		 get { } //Length: 160
 		 set { } //Length: 168
 	}
 
-	[CreateProperty(ReadOnly = True)]
 	public bool isElided
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		private set { } //Length: 8
 	}
 
-	[CreateProperty]
 	private bool isPassword
 	{
 		 get { } //Length: 160
 		 set { } //Length: 168
 	}
 
-	[CreateProperty]
 	private bool isReadOnly
 	{
 		 get { } //Length: 160
 		 set { } //Length: 168
 	}
 
-	[CreateProperty]
 	internal bool isSelectable
 	{
 		 get { } //Length: 156
 		 set { } //Length: 168
 	}
 
-	[CreateProperty]
 	private TouchScreenKeyboardType keyboardType
 	{
 		 get { } //Length: 160
 		 set { } //Length: 168
 	}
 
-	[CreateProperty]
 	private char maskChar
 	{
 		 get { } //Length: 160
 		 set { } //Length: 168
 	}
 
-	[CreateProperty]
 	private int maxLength
 	{
 		 get { } //Length: 160
@@ -286,13 +248,10 @@ public class TextElement : BindableElement, T, TElement, T
 
 	internal Action OnPlaceholderChanged
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		 set { } //Length: 16
 	}
 
-	[CreateProperty]
 	public bool parseEscapeSequences
 	{
 		 get { } //Length: 8
@@ -301,7 +260,6 @@ public class TextElement : BindableElement, T, TElement, T
 
 	public Action<GlyphsEnumerable> PostProcessTextVertices
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
 	}
 
@@ -315,21 +273,18 @@ public class TextElement : BindableElement, T, TElement, T
 		 get { } //Length: 172
 	}
 
-	[CreateProperty]
 	private bool selectAllOnFocus
 	{
 		 get { } //Length: 160
 		 set { } //Length: 168
 	}
 
-	[CreateProperty]
 	private bool selectAllOnMouseUp
 	{
 		 get { } //Length: 160
 		 set { } //Length: 168
 	}
 
-	[CreateProperty]
 	private int selectIndex
 	{
 		 get { } //Length: 160
@@ -338,11 +293,9 @@ public class TextElement : BindableElement, T, TElement, T
 
 	internal TextSelectingManipulator selectingManipulator
 	{
-		[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIBuilderModule"})]
 		 get { } //Length: 112
 	}
 
-	[CreateProperty(ReadOnly = True)]
 	public ITextSelection selection
 	{
 		 get { } //Length: 4
@@ -359,14 +312,12 @@ public class TextElement : BindableElement, T, TElement, T
 		 get { } //Length: 60
 	}
 
-	[CreateProperty]
 	public virtual string text
 	{
 		 get { } //Length: 148
 		 set { } //Length: 168
 	}
 
-	[CreateProperty]
 	internal bool tripleClickSelectsLine
 	{
 		 get { } //Length: 160
@@ -375,9 +326,7 @@ public class TextElement : BindableElement, T, TElement, T
 
 	internal UITKTextHandle uitkTextHandle
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		 set { } //Length: 16
 	}
 
@@ -389,9 +338,7 @@ public class TextElement : BindableElement, T, TElement, T
 
 	private Func<char, bool> UnityEngine.UIElements.ITextEdition.AcceptCharacter
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		 set { } //Length: 16
 	}
 
@@ -403,9 +350,7 @@ public class TextElement : BindableElement, T, TElement, T
 
 	private Func<string> UnityEngine.UIElements.ITextEdition.GetDefaultValueType
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		 set { } //Length: 16
 	}
 
@@ -429,9 +374,7 @@ public class TextElement : BindableElement, T, TElement, T
 
 	private bool UnityEngine.UIElements.ITextEdition.isDelayed
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		 set { } //Length: 8
 	}
 
@@ -467,9 +410,7 @@ public class TextElement : BindableElement, T, TElement, T
 
 	private Action UnityEngine.UIElements.ITextEdition.MoveFocusToCompositeRoot
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		 set { } //Length: 16
 	}
 
@@ -492,25 +433,19 @@ public class TextElement : BindableElement, T, TElement, T
 
 	private Action<bool> UnityEngine.UIElements.ITextEdition.UpdateScrollOffset
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		 set { } //Length: 16
 	}
 
 	private Action UnityEngine.UIElements.ITextEdition.UpdateTextFromValue
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		 set { } //Length: 16
 	}
 
 	private Action UnityEngine.UIElements.ITextEdition.UpdateValueFromText
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		 set { } //Length: 16
 	}
 
@@ -571,7 +506,6 @@ public class TextElement : BindableElement, T, TElement, T
 		 set { } //Length: 132
 	}
 
-	[CreateProperty]
 	private string value
 	{
 		 get { } //Length: 148
@@ -608,7 +542,6 @@ public class TextElement : BindableElement, T, TElement, T
 
 	private bool get_autoCorrection() { }
 
-	[CompilerGenerated]
 	internal FontAsset get_cachedFontAsset() { }
 
 	internal Color get_cursorColor() { }
@@ -621,7 +554,6 @@ public class TextElement : BindableElement, T, TElement, T
 
 	internal bool get_doubleClickSelectsWord() { }
 
-	[CompilerGenerated]
 	internal TextEditingManipulator get_editingManipulator() { }
 
 	internal ITextEdition get_edition() { }
@@ -638,7 +570,6 @@ public class TextElement : BindableElement, T, TElement, T
 
 	private bool get_hideSoftKeyboard() { }
 
-	[CompilerGenerated]
 	public bool get_isElided() { }
 
 	private bool get_isPassword() { }
@@ -655,12 +586,10 @@ public class TextElement : BindableElement, T, TElement, T
 
 	internal bool get_needsPlaceholderIfTextIsEmpty() { }
 
-	[CompilerGenerated]
 	internal Action get_OnPlaceholderChanged() { }
 
 	public bool get_parseEscapeSequences() { }
 
-	[CompilerGenerated]
 	public Action<GlyphsEnumerable> get_PostProcessTextVertices() { }
 
 	internal RenderedText get_renderedText() { }
@@ -673,7 +602,6 @@ public class TextElement : BindableElement, T, TElement, T
 
 	private int get_selectIndex() { }
 
-	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIBuilderModule"})]
 	internal TextSelectingManipulator get_selectingManipulator() { }
 
 	public ITextSelection get_selection() { }
@@ -686,7 +614,6 @@ public class TextElement : BindableElement, T, TElement, T
 
 	internal bool get_tripleClickSelectsLine() { }
 
-	[CompilerGenerated]
 	internal UITKTextHandle get_uitkTextHandle() { }
 
 	private string get_value() { }
@@ -695,7 +622,6 @@ public class TextElement : BindableElement, T, TElement, T
 
 	private int GetLastCharacterAt(int lineIndex) { }
 
-	[EventInterest(new IL2CPP_TYPE_IL2CPP_TYPE_INDEX[] {typeof(ContextualMenuPopulateEvent), typeof(KeyDownEvent), typeof(KeyUpEvent), typeof(ValidateCommandEvent), typeof(ExecuteCommandEvent), typeof(FocusEvent), typeof(BlurEvent), typeof(FocusInEvent), typeof(FocusOutEvent), typeof(PointerDownEvent), typeof(PointerUpEvent), typeof(PointerMoveEvent), typeof(NavigationMoveEvent), typeof(NavigationSubmitEvent), typeof(NavigationCancelEvent), typeof(IMEEvent), typeof(GeometryChangedEvent), typeof(AttachToPanelEvent), typeof(DetachFromPanelEvent)})]
 	protected override void HandleEventBubbleUp(EventBase evt) { }
 
 	public void MarkDirtyText() { }
@@ -722,7 +648,6 @@ public class TextElement : BindableElement, T, TElement, T
 
 	private void set_autoCorrection(bool value) { }
 
-	[CompilerGenerated]
 	private void set_cachedFontAsset(FontAsset value) { }
 
 	internal void set_cursorColor(Color value) { }
@@ -733,7 +658,6 @@ public class TextElement : BindableElement, T, TElement, T
 
 	internal void set_doubleClickSelectsWord(bool value) { }
 
-	[CompilerGenerated]
 	private void set_editingManipulator(TextEditingManipulator value) { }
 
 	public void set_emojiFallbackSupport(bool value) { }
@@ -744,7 +668,6 @@ public class TextElement : BindableElement, T, TElement, T
 
 	private void set_hideSoftKeyboard(bool value) { }
 
-	[CompilerGenerated]
 	private void set_isElided(bool value) { }
 
 	private void set_isPassword(bool value) { }
@@ -759,7 +682,6 @@ public class TextElement : BindableElement, T, TElement, T
 
 	private void set_maxLength(int value) { }
 
-	[CompilerGenerated]
 	internal void set_OnPlaceholderChanged(Action value) { }
 
 	public void set_parseEscapeSequences(bool value) { }
@@ -776,7 +698,6 @@ public class TextElement : BindableElement, T, TElement, T
 
 	internal void set_tripleClickSelectsLine(bool value) { }
 
-	[CompilerGenerated]
 	internal void set_uitkTextHandle(UITKTextHandle value) { }
 
 	private void set_value(string value) { }
@@ -793,12 +714,10 @@ public class TextElement : BindableElement, T, TElement, T
 
 	private string UnityEngine.UIElements.ITextEdition.CullString(string s) { }
 
-	[CompilerGenerated]
 	private Func<char, bool> UnityEngine.UIElements.ITextEdition.get_AcceptCharacter() { }
 
 	private bool UnityEngine.UIElements.ITextEdition.get_autoCorrection() { }
 
-	[CompilerGenerated]
 	private Func<string> UnityEngine.UIElements.ITextEdition.get_GetDefaultValueType() { }
 
 	private bool UnityEngine.UIElements.ITextEdition.get_hideMobileInput() { }
@@ -807,7 +726,6 @@ public class TextElement : BindableElement, T, TElement, T
 
 	private bool UnityEngine.UIElements.ITextEdition.get_hideSoftKeyboard() { }
 
-	[CompilerGenerated]
 	private bool UnityEngine.UIElements.ITextEdition.get_isDelayed() { }
 
 	private bool UnityEngine.UIElements.ITextEdition.get_isPassword() { }
@@ -820,7 +738,6 @@ public class TextElement : BindableElement, T, TElement, T
 
 	private int UnityEngine.UIElements.ITextEdition.get_maxLength() { }
 
-	[CompilerGenerated]
 	private Action UnityEngine.UIElements.ITextEdition.get_MoveFocusToCompositeRoot() { }
 
 	private bool UnityEngine.UIElements.ITextEdition.get_multiline() { }
@@ -829,25 +746,20 @@ public class TextElement : BindableElement, T, TElement, T
 
 	private TouchScreenKeyboard UnityEngine.UIElements.ITextEdition.get_touchScreenKeyboard() { }
 
-	[CompilerGenerated]
 	private Action<bool> UnityEngine.UIElements.ITextEdition.get_UpdateScrollOffset() { }
 
-	[CompilerGenerated]
 	private Action UnityEngine.UIElements.ITextEdition.get_UpdateTextFromValue() { }
 
-	[CompilerGenerated]
 	private Action UnityEngine.UIElements.ITextEdition.get_UpdateValueFromText() { }
 
 	private void UnityEngine.UIElements.ITextEdition.RestoreValueAndText() { }
 
 	private void UnityEngine.UIElements.ITextEdition.SaveValueAndText() { }
 
-	[CompilerGenerated]
 	private void UnityEngine.UIElements.ITextEdition.set_AcceptCharacter(Func<char, bool> value) { }
 
 	private void UnityEngine.UIElements.ITextEdition.set_autoCorrection(bool value) { }
 
-	[CompilerGenerated]
 	private void UnityEngine.UIElements.ITextEdition.set_GetDefaultValueType(Func<string> value) { }
 
 	private void UnityEngine.UIElements.ITextEdition.set_hideMobileInput(bool value) { }
@@ -856,7 +768,6 @@ public class TextElement : BindableElement, T, TElement, T
 
 	private void UnityEngine.UIElements.ITextEdition.set_hideSoftKeyboard(bool value) { }
 
-	[CompilerGenerated]
 	private void UnityEngine.UIElements.ITextEdition.set_isDelayed(bool value) { }
 
 	private void UnityEngine.UIElements.ITextEdition.set_isPassword(bool value) { }
@@ -869,20 +780,16 @@ public class TextElement : BindableElement, T, TElement, T
 
 	private void UnityEngine.UIElements.ITextEdition.set_maxLength(int value) { }
 
-	[CompilerGenerated]
 	private void UnityEngine.UIElements.ITextEdition.set_MoveFocusToCompositeRoot(Action value) { }
 
 	private void UnityEngine.UIElements.ITextEdition.set_multiline(bool value) { }
 
 	private void UnityEngine.UIElements.ITextEdition.set_placeholder(string value) { }
 
-	[CompilerGenerated]
 	private void UnityEngine.UIElements.ITextEdition.set_UpdateScrollOffset(Action<bool> value) { }
 
-	[CompilerGenerated]
 	private void UnityEngine.UIElements.ITextEdition.set_UpdateTextFromValue(Action value) { }
 
-	[CompilerGenerated]
 	private void UnityEngine.UIElements.ITextEdition.set_UpdateValueFromText(Action value) { }
 
 	private void UnityEngine.UIElements.ITextEdition.UpdateText(string value) { }

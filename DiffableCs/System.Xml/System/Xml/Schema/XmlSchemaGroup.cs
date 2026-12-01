@@ -9,50 +9,41 @@ public class XmlSchemaGroup : XmlSchemaAnnotated
 	private XmlSchemaGroup redefined; //Field offset: 0x70
 	private int selfReferenceCount; //Field offset: 0x78
 
-	[XmlIgnore]
 	internal XmlSchemaParticle CanonicalParticle
 	{
 		 get { } //Length: 8
 		 set { } //Length: 8
 	}
 
-	[XmlAttribute("name")]
 	public string Name
 	{
 		 get { } //Length: 8
 		 set { } //Length: 8
 	}
 
-	[XmlIgnore]
 	internal override string NameAttribute
 	{
 		 get { } //Length: 8
 		 set { } //Length: 8
 	}
 
-	[XmlElement("choice", typeof(XmlSchemaChoice))]
-	[XmlElement("all", typeof(XmlSchemaAll))]
-	[XmlElement("sequence", typeof(XmlSchemaSequence))]
 	public XmlSchemaGroupBase Particle
 	{
 		 get { } //Length: 8
 		 set { } //Length: 8
 	}
 
-	[XmlIgnore]
 	public XmlQualifiedName QualifiedName
 	{
 		 get { } //Length: 8
 	}
 
-	[XmlIgnore]
 	internal XmlSchemaGroup Redefined
 	{
 		 get { } //Length: 8
 		 set { } //Length: 8
 	}
 
-	[XmlIgnore]
 	internal int SelfReferenceCount
 	{
 		 get { } //Length: 8

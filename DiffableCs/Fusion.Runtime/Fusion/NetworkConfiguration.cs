@@ -1,6 +1,6 @@
 namespace Fusion;
 
-public class NetworkConfiguration : T
+public class NetworkConfiguration : InputControl<Vector2>
 {
 	public enum SimulationTimeMode : int
 	{
@@ -8,17 +8,10 @@ public class NetworkConfiguration : T
 		DeltaTime = null,
 	}
 
-	[InlineHelp]
-	[Unit(2)]
 	public double ConnectionTimeout; //Field offset: 0x10
-	[InlineHelp]
-	[Unit(2)]
 	public double ConnectionShutdownTime; //Field offset: 0x18
-	[InlineHelp]
 	public ReliableDataTransfers ReliableDataTransferModes; //Field offset: 0x20
-	[HideInInspector]
 	public int GameChannelSendCount; //Field offset: 0x24
-	[HideInInspector]
 	public int GameReliableChannelSendCount; //Field offset: 0x28
 
 	public int ConnectAttempts

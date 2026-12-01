@@ -1,15 +1,12 @@
 namespace UnityEngine.Rendering.RenderGraphModule.NativeRenderPassCompiler;
 
-internal class CompilerContextData : T9
+internal class CompilerContextData : T
 {
-	[IsByRefLike]
-	[Obsolete("Types with embedded references are not supported in this version of your compiler.", True)]
 	public struct PassIterator
 	{
 		private readonly CompilerContextData m_Ctx; //Field offset: 0x0
 		private int m_Index; //Field offset: 0x8
 
-		[IsReadOnly]
 		public PassData Current
 		{
 			 get { } //Length: 88

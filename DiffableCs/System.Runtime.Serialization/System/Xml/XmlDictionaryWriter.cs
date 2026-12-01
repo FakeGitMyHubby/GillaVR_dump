@@ -2,7 +2,7 @@ namespace System.Xml;
 
 public abstract class XmlDictionaryWriter : XmlWriter
 {
-	private class EmptyStringDictionary : Func<TextShadow, TextShadow, bool>
+	private class EmptyStringDictionary : T
 	{
 		private XmlDictionaryString empty; //Field offset: 0x10
 

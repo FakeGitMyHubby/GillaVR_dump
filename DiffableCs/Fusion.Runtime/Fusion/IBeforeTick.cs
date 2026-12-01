@@ -1,6 +1,6 @@
 namespace Fusion;
 
-public interface IBeforeTick : T
+public interface IBeforeTick : IPropertyAccept<Cursor>
 {
 
 	public void BeforeTick() { }

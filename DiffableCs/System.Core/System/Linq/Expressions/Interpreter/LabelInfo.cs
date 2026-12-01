@@ -2,8 +2,7 @@ namespace System.Linq.Expressions.Interpreter;
 
 internal sealed class LabelInfo
 {
-	[CompilerGenerated]
-	private sealed class <GetStackTraceDebugInfo>d__29 : IComparable<TValue>, T, IComparable<T>, T, IComparable<TKey>
+	private sealed class <GetStackTraceDebugInfo>d__29 : T, List<QualityOptionOverride>, T, List<RaycastHit2D>, T
 	{
 		private int <>1__state; //Field offset: 0x10
 		private InterpretedFrameInfo <>2__current; //Field offset: 0x18
@@ -13,37 +12,28 @@ internal sealed class LabelInfo
 
 		private InterpretedFrameInfo System.Collections.Generic.IEnumerator<System.Linq.Expressions.Interpreter.InterpretedFrameInfo>.Current
 		{
-			[DebuggerHidden]
 			 get { } //Length: 12
 		}
 
 		private object System.Collections.IEnumerator.Current
 		{
-			[DebuggerHidden]
 			 get { } //Length: 92
 		}
 
-		[DebuggerHidden]
 		public <GetStackTraceDebugInfo>d__29(int <>1__state) { }
 
 		private bool MoveNext() { }
 
-		[DebuggerHidden]
 		private IEnumerator<InterpretedFrameInfo> System.Collections.Generic.IEnumerable<System.Linq.Expressions.Interpreter.InterpretedFrameInfo>.GetEnumerator() { }
 
-		[DebuggerHidden]
 		private InterpretedFrameInfo System.Collections.Generic.IEnumerator<System.Linq.Expressions.Interpreter.InterpretedFrameInfo>.get_Current() { }
 
-		[DebuggerHidden]
 		private IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
 
-		[DebuggerHidden]
 		private object System.Collections.IEnumerator.get_Current() { }
 
-		[DebuggerHidden]
 		private void System.Collections.IEnumerator.Reset() { }
 
-		[DebuggerHidden]
 		private void System.IDisposable.Dispose() { }
 
 	}

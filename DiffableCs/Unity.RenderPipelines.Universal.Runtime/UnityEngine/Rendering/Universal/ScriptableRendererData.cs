@@ -2,7 +2,6 @@ namespace UnityEngine.Rendering.Universal;
 
 public abstract class ScriptableRendererData : ScriptableObject
 {
-	[CompilerGenerated]
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
@@ -31,39 +30,26 @@ public abstract class ScriptableRendererData : ScriptableObject
 
 	}
 
-	[Obsolete("Moved to UniversalRenderPipelineDebugShaders on GraphicsSettings. #from(2023.3)")]
-	[ReloadGroup]
 	public sealed class DebugShaderResources
 	{
-		[Obsolete("Moved to UniversalRenderPipelineDebugShaders on GraphicsSettings. #from(2023.3)")]
-		[Reload("Shaders/Debug/DebugReplacement.shader", 1)]
 		public Shader debugReplacementPS; //Field offset: 0x10
-		[Obsolete("Moved to UniversalRenderPipelineDebugShaders on GraphicsSettings. #from(2023.3)")]
-		[Reload("Shaders/Debug/HDRDebugView.shader", 1)]
 		public Shader hdrDebugViewPS; //Field offset: 0x18
 
 		public DebugShaderResources() { }
 
 	}
 
-	[Obsolete("Moved to UniversalRenderPipelineDebugShaders on GraphicsSettings. #from(2023.3)")]
 	public DebugShaderResources debugShaders; //Field offset: 0x18
-	[Obsolete("Probe volume debug resource are now in the ProbeVolumeDebugResources class. #from(2023.3)")]
 	public ProbeVolumeResources probeVolumeResources; //Field offset: 0x20
-	[CompilerGenerated]
 	private bool <isInvalidated>k__BackingField; //Field offset: 0x28
-	[SerializeField]
 	internal List<ScriptableRendererFeature> m_RendererFeatures; //Field offset: 0x30
-	[SerializeField]
 	internal List<long> m_RendererFeatureMap; //Field offset: 0x38
 	private bool m_StripShadowsOffVariants; //Field offset: 0x40
 	private bool m_StripAdditionalLightOffVariants; //Field offset: 0x41
 
 	internal bool isInvalidated
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		 set { } //Length: 8
 	}
 
@@ -84,7 +70,6 @@ public abstract class ScriptableRendererData : ScriptableObject
 		 set { } //Length: 8
 	}
 
-	[Obsolete("Native Render Pass is automatically enabled through Render Graph, useNativeRenderPass is not considered anymore. #from(6000.5)")]
 	public bool useNativeRenderPass
 	{
 		 get { } //Length: 8
@@ -95,7 +80,6 @@ public abstract class ScriptableRendererData : ScriptableObject
 
 	protected abstract ScriptableRenderer Create() { }
 
-	[CompilerGenerated]
 	internal bool get_isInvalidated() { }
 
 	public List<ScriptableRendererFeature> get_rendererFeatures() { }
@@ -112,7 +96,6 @@ public abstract class ScriptableRendererData : ScriptableObject
 
 	protected virtual void OnValidate() { }
 
-	[CompilerGenerated]
 	internal void set_isInvalidated(bool value) { }
 
 	internal virtual void set_stripAdditionalLightOffVariants(bool value) { }

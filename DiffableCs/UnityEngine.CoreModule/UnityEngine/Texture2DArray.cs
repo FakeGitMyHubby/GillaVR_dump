@@ -1,13 +1,10 @@
 namespace UnityEngine;
 
-[ExcludeFromPreset]
-[NativeHeader("Runtime/Graphics/Texture2DArray.h")]
 public sealed class Texture2DArray : Texture
 {
 
 	public static int allSlices
 	{
-		[NativeName("GetAllTextureLayersIdentifier")]
 		 get { } //Length: 40
 	}
 
@@ -16,10 +13,8 @@ public sealed class Texture2DArray : Texture
 		 get { } //Length: 120
 	}
 
-	[ExcludeFromDocs]
 	public Texture2DArray(int width, int height, int depth, GraphicsFormat format, TextureCreationFlags flags, int mipCount) { }
 
-	[ExcludeFromDocs]
 	public Texture2DArray(int width, int height, int depth, TextureFormat textureFormat, bool mipChain) { }
 
 	public Texture2DArray(int width, int height, int depth, TextureFormat textureFormat, bool mipChain, bool linear) { }
@@ -30,24 +25,18 @@ public sealed class Texture2DArray : Texture
 
 	public Texture2DArray(int width, int height, int depth, TextureFormat textureFormat, int mipCount, bool linear, bool createUninitialized) { }
 
-	[ExcludeFromDocs]
 	public Texture2DArray(int width, int height, int depth, DefaultFormat format, TextureCreationFlags flags) { }
 
-	[ExcludeFromDocs]
 	public Texture2DArray(int width, int height, int depth, DefaultFormat format, TextureCreationFlags flags, int mipCount) { }
 
-	[ExcludeFromDocs]
 	public Texture2DArray(int width, int height, int depth, DefaultFormat format, TextureCreationFlags flags, int mipCount, MipmapLimitDescriptor mipmapLimitDescriptor) { }
 
-	[RequiredByNativeCode]
 	public Texture2DArray(int width, int height, int depth, GraphicsFormat format, TextureCreationFlags flags) { }
 
 	public Texture2DArray(int width, int height, int depth, TextureFormat textureFormat, int mipCount, bool linear, bool createUninitialized, MipmapLimitDescriptor mipmapLimitDescriptor) { }
 
-	[ExcludeFromDocs]
 	public Texture2DArray(int width, int height, int depth, GraphicsFormat format, TextureCreationFlags flags, int mipCount, MipmapLimitDescriptor mipmapLimitDescriptor) { }
 
-	[NativeName("GetAllTextureLayersIdentifier")]
 	public static int get_allSlices() { }
 
 	public override bool get_isReadable() { }
@@ -56,7 +45,6 @@ public sealed class Texture2DArray : Texture
 
 	private static void Internal_Create(Texture2DArray mono, int w, int h, int d, int mipCount, GraphicsFormat format, TextureColorSpace colorSpace, TextureCreationFlags flags, bool ignoreMipmapLimit, string mipmapLimitGroupName) { }
 
-	[FreeFunction("Texture2DArrayScripting::Create")]
 	private static bool Internal_CreateImpl(Texture2DArray mono, int w, int h, int d, int mipCount, GraphicsFormat format, TextureColorSpace colorSpace, TextureCreationFlags flags, bool ignoreMipmapLimit, string mipmapLimitGroupName) { }
 
 	private static bool Internal_CreateImpl_Injected(Texture2DArray mono, int w, int h, int d, int mipCount, GraphicsFormat format, TextureColorSpace colorSpace, TextureCreationFlags flags, bool ignoreMipmapLimit, ref ManagedSpanWrapper mipmapLimitGroupName) { }

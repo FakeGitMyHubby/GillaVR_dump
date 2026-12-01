@@ -1,9 +1,8 @@
 namespace System.Xml;
 
-[DefaultMember("Item")]
 internal abstract class XmlBaseReader : XmlDictionaryReader
 {
-	private class AttributeSorter : T
+	private class AttributeSorter : List<LifecycleMethodData>
 	{
 		private object[] indeces; //Field offset: 0x10
 		private XmlAttributeNode[] attributeNodes; //Field offset: 0x18

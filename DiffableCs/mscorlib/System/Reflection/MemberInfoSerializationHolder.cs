@@ -1,6 +1,6 @@
 namespace System.Reflection;
 
-internal class MemberInfoSerializationHolder : TSource, T
+internal class MemberInfoSerializationHolder : IElementReaderWriter<K>, T
 {
 	private string m_memberName; //Field offset: 0x10
 	private RuntimeType m_reflectedType; //Field offset: 0x18

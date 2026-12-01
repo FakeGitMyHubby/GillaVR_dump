@@ -1,7 +1,5 @@
 namespace UnityEngine.Rendering;
 
-[MovedFrom("UnityEngine.Rendering.RendererUtils")]
-[NativeHeader("Runtime/Graphics/ScriptableRenderLoop/RendererList.h")]
 public struct RendererList
 {
 	public static readonly RendererList nullRendererList; //Field offset: 0x0

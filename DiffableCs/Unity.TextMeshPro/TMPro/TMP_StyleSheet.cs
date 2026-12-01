@@ -1,10 +1,7 @@
 namespace TMPro;
 
-[ExcludeFromPreset]
-[TMPHelpURL("StyleSheets")]
 public class TMP_StyleSheet : ScriptableObject
 {
-	[SerializeField]
 	private List<TMP_Style> m_StyleList; //Field offset: 0x18
 	private Dictionary<int, TMP_Style> m_StyleLookupDictionary; //Field offset: 0x20
 

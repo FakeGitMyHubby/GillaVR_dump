@@ -1,7 +1,5 @@
 namespace UnityEngine.Rendering.Universal;
 
-[Flags]
-[Obsolete("Use RenderingLayerMask instead. #from(6000.2)")]
 public enum LightLayerEnum : int
 {
 	Nothing = null,

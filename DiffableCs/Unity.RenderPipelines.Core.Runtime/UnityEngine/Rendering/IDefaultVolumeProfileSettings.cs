@@ -1,6 +1,6 @@
 namespace UnityEngine.Rendering;
 
-public interface IDefaultVolumeProfileSettings : T
+public interface IDefaultVolumeProfileSettings : IEquatable<ReadOnlyMemory<T>>
 {
 
 	private bool UnityEngine.Rendering.IRenderPipelineGraphicsSettings.isAvailableInPlayerBuild

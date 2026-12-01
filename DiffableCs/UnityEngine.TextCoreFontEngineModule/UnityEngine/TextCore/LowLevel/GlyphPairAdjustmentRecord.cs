@@ -1,16 +1,9 @@
 namespace UnityEngine.TextCore.LowLevel;
 
-[DebuggerDisplay("First glyphIndex = {m_FirstAdjustmentRecord.m_GlyphIndex},  Second glyphIndex = {m_SecondAdjustmentRecord.m_GlyphIndex}")]
-[UsedByNativeCode]
-public struct GlyphPairAdjustmentRecord : IEquatable<AnimationMotionXToDeltaPlayable>
+public struct GlyphPairAdjustmentRecord : T
 {
-	[NativeName("firstAdjustmentRecord")]
-	[SerializeField]
 	private GlyphAdjustmentRecord m_FirstAdjustmentRecord; //Field offset: 0x0
-	[NativeName("secondAdjustmentRecord")]
-	[SerializeField]
 	private GlyphAdjustmentRecord m_SecondAdjustmentRecord; //Field offset: 0x14
-	[SerializeField]
 	private FontFeatureLookupFlags m_FeatureLookupFlags; //Field offset: 0x28
 
 	public FontFeatureLookupFlags featureLookupFlags
@@ -31,10 +24,8 @@ public struct GlyphPairAdjustmentRecord : IEquatable<AnimationMotionXToDeltaPlay
 
 	public GlyphPairAdjustmentRecord(GlyphAdjustmentRecord firstAdjustmentRecord, GlyphAdjustmentRecord secondAdjustmentRecord) { }
 
-	[ExcludeFromDocs]
 	public override bool Equals(object obj) { }
 
-	[ExcludeFromDocs]
 	public bool Equals(GlyphPairAdjustmentRecord other) { }
 
 	public FontFeatureLookupFlags get_featureLookupFlags() { }
@@ -43,7 +34,6 @@ public struct GlyphPairAdjustmentRecord : IEquatable<AnimationMotionXToDeltaPlay
 
 	public GlyphAdjustmentRecord get_secondAdjustmentRecord() { }
 
-	[ExcludeFromDocs]
 	public override int GetHashCode() { }
 
 	public void set_firstAdjustmentRecord(GlyphAdjustmentRecord value) { }

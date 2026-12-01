@@ -1,6 +1,5 @@
 namespace System.Reflection;
 
-[ComVisible(True)]
 public class LocalVariableInfo
 {
 	internal Type type; //Field offset: 0x10

@@ -1,6 +1,5 @@
 namespace Unity.Mathematics;
 
-[Il2CppEagerStaticClassConstruction]
 public static class math
 {
 	public enum RotationOrder : byte

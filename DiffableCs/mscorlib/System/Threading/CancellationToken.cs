@@ -1,7 +1,5 @@
 namespace System.Threading;
 
-[DebuggerDisplay("IsCancellationRequested = {IsCancellationRequested}")]
-[IsReadOnly]
 public struct CancellationToken
 {
 	private struct DecCalc
@@ -67,7 +65,6 @@ public struct CancellationToken
 
 		}
 
-		[Flags]
 		internal enum DisplayNameFormat : int
 		{
 			Default = null,

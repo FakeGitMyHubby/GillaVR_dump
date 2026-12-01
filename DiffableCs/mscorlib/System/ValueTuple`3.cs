@@ -1,23 +1,23 @@
 namespace System;
 
-public struct ValueTuple`3 : T, T, T, T, T, T, T
+public struct ValueTuple`3 : T, ICollection<T>, T, ICollection<V>, T, ICollection<InstalledApplication>, T
 {
 	public T1 Item1; //Field offset: 0x0
 	public T2 Item2; //Field offset: 0x0
-	public T3 Item3; //Field offset: 0x0
+	public T1 Item3; //Field offset: 0x0
 
 	private int System.Runtime.CompilerServices.ITuple.Length
 	{
-		 get { } //Length: 8
+		 get { } //Length: 1232
 	}
 
-	public ValueTuple`3(T1 item1, T2 item2, T3 item3) { }
+	public ValueTuple`3(T1 item1, T2 item2, T1 item3) { }
 
-	public int CompareTo(ValueTuple<T1, T2, T3> other) { }
+	public int CompareTo(ValueTuple<T1, T2, T1> other) { }
 
 	public override bool Equals(object obj) { }
 
-	public bool Equals(ValueTuple<T1, T2, T3> other) { }
+	public bool Equals(ValueTuple<T1, T2, T1> other) { }
 
 	public override int GetHashCode() { }
 

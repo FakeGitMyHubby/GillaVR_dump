@@ -8,13 +8,10 @@ public static class StackTraceUtility
 
 	internal static string ExtractFormattedStackTrace(StackTrace stackFrames) { }
 
-	[RequiredByNativeCode]
 	public static string ExtractStackTrace() { }
 
-	[RequiredByNativeCode]
 	internal static void ExtractStringFromExceptionInternal(object exceptiono, out string message, out string stackTrace) { }
 
-	[RequiredByNativeCode]
 	internal static void SetProjectFolder(string folder) { }
 
 }

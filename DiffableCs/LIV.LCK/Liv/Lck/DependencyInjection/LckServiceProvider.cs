@@ -1,8 +1,7 @@
 namespace Liv.Lck.DependencyInjection;
 
-public class LckServiceProvider : T
+public class LckServiceProvider : List<VisualElement>
 {
-	[CompilerGenerated]
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0

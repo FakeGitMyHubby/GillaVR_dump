@@ -2,7 +2,6 @@ namespace UnityEngine.UIElements;
 
 internal static class UIToolkitConverters
 {
-	[CompilerGenerated]
 	private static class <>O
 	{
 		public static TypeConverter<StyleEnum<Align>, Align> <0>__ConvertStyleAlignEnumToAlign; //Field offset: 0x0

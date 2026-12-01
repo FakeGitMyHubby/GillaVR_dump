@@ -1,7 +1,6 @@
 namespace UnityEngine.Rendering.RenderGraphModule;
 
-[MovedFrom(True, "UnityEngine.Experimental.Rendering.RenderGraphModule", "UnityEngine.Rendering.RenderGraphModule", null)]
-public interface IBaseRenderGraphBuilder : T
+public interface IBaseRenderGraphBuilder : IEquatable<VolumeParameter<BloomDownscaleMode>>
 {
 
 	public void AllowGlobalStateModification(bool value) { }

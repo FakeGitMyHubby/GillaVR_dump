@@ -1,6 +1,6 @@
 namespace UnityEngine.XR.OpenXR.NativeTypes;
 
-public struct XrVector2f : IComparable<FixedList4096Bytes<T>>
+public struct XrVector2f : T
 {
 	public float X; //Field offset: 0x0
 	public float Y; //Field offset: 0x4

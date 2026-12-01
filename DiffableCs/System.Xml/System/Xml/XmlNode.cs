@@ -1,8 +1,6 @@
 namespace System.Xml;
 
-[DebuggerDisplay("{debuggerDisplayProxy}")]
-[DefaultMember("Item")]
-public abstract class XmlNode : T, Action<CreateTelemetryKeyResponse>
+public abstract class XmlNode : INamedProperties<TElement>, T
 {
 	internal XmlNode parentNode; //Field offset: 0x10
 

@@ -49,7 +49,7 @@ public class TMP_TextInfo
 
 	public static void Resize(ref T[] array, int size) { }
 
-	public static void Resize(ref T[] array, int size, bool isBlockAllocated) { }
+	public static void Resize(ref TAsset[] array, int size, bool isBlockAllocated) { }
 
 }
 

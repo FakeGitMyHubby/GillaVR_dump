@@ -2,15 +2,12 @@ namespace Photon.Client;
 
 internal class EnetChannel
 {
-	[DebuggerDisplay("{DebuggerDisplay,nq}")]
 	private struct Node
 	{
 		public bool Used; //Field offset: 0x0
 		public K Key; //Field offset: 0x0
 		public V Val; //Field offset: 0x0
-		[DebuggerBrowsable(0)]
 		public int Next; //Field offset: 0x0
-		[DebuggerBrowsable(0)]
 		public uint Hash; //Field offset: 0x0
 
 		private string DebuggerDisplay

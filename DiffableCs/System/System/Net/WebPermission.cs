@@ -1,13 +1,11 @@
 namespace System.Net;
 
-public sealed class WebPermission : CodeAccessPermission, T
+public sealed class WebPermission : CodeAccessPermission, IEquatable<T>
 {
 	internal const string MatchAll = null; //Field offset: 0x0
 	private static Regex s_MatchAllRegex; //Field offset: 0x0
 	private bool m_noRestriction; //Field offset: 0x10
-	[OptionalField]
 	private bool m_UnrestrictedConnect; //Field offset: 0x11
-	[OptionalField]
 	private bool m_UnrestrictedAccept; //Field offset: 0x12
 	private ArrayList m_connectList; //Field offset: 0x18
 	private ArrayList m_acceptList; //Field offset: 0x20

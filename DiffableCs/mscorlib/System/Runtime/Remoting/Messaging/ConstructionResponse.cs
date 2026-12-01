@@ -1,8 +1,6 @@
 namespace System.Runtime.Remoting.Messaging;
 
-[CLSCompliant(False)]
-[ComVisible(True)]
-public class ConstructionResponse : MethodResponse, TStyleProfiler, T, TTraversal, T
+public class ConstructionResponse : MethodResponse, IDictionary<T, D>, T, IDictionary<TValue, TDictionary>, T
 {
 
 	public override IDictionary Properties

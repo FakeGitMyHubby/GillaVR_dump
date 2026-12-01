@@ -1,9 +1,8 @@
 namespace Fusion;
 
-public class NetworkDelegates : Action<UnlinkGoogleAccountResult>, T
+public class NetworkDelegates : T, ITypeMath<float>
 {
-	[CompilerGenerated]
-	private sealed class <StartGameModeSinglePlayer>d__485 : T
+	private sealed class <StartGameModeSinglePlayer>d__485 : ITypeMath<TPriority>
 	{
 		public int <>1__state; //Field offset: 0x10
 		public AsyncTaskMethodBuilder<StartGameResult> <>t__builder; //Field offset: 0x18
@@ -24,7 +23,6 @@ public class NetworkDelegates : Action<UnlinkGoogleAccountResult>, T
 
 		private void MoveNext() { }
 
-		[DebuggerHidden]
 		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}

@@ -2,7 +2,6 @@ namespace System.Runtime.CompilerServices;
 
 internal struct AsyncMethodBuilderCore
 {
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass5_0
 	{
 		public Task innerTask; //Field offset: 0x10
@@ -14,8 +13,7 @@ internal struct AsyncMethodBuilderCore
 
 	}
 
-	[IsReadOnly]
-	public struct ConfiguredTaskAwaiter : T, T
+	public struct ConfiguredTaskAwaiter : T, IElementReaderWriter<T>
 	{
 		private readonly Task<TResult> m_task; //Field offset: 0x0
 		private readonly bool m_continueOnCapturedContext; //Field offset: 0x0
@@ -29,7 +27,6 @@ internal struct AsyncMethodBuilderCore
 
 		public bool get_IsCompleted() { }
 
-		[StackTraceHidden]
 		public TResult GetResult() { }
 
 		public void OnCompleted(Action continuation) { }

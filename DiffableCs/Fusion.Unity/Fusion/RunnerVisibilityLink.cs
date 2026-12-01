@@ -1,10 +1,8 @@
 namespace Fusion;
 
-[AddComponentMenu(null)]
 public sealed class RunnerVisibilityLink : MonoBehaviour
 {
-	[CompilerGenerated]
-	private sealed class <UnloadSceneCoroutine>d__41 : Func<MonsterNet, bool>, T, Func<NetworkBootstrap, NetworkObject>
+	private sealed class <UnloadSceneCoroutine>d__41 : T, List<GroupApplication>, T
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -15,33 +13,26 @@ public sealed class RunnerVisibilityLink : MonoBehaviour
 
 		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
-			[DebuggerHidden]
 			 get { } //Length: 8
 		}
 
 		private object System.Collections.IEnumerator.Current
 		{
-			[DebuggerHidden]
 			 get { } //Length: 8
 		}
 
-		[DebuggerHidden]
 		public <UnloadSceneCoroutine>d__41(int <>1__state) { }
 
 		private void <>m__Finally1() { }
 
 		private bool MoveNext() { }
 
-		[DebuggerHidden]
 		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
-		[DebuggerHidden]
 		private object System.Collections.IEnumerator.get_Current() { }
 
-		[DebuggerHidden]
 		private void System.Collections.IEnumerator.Reset() { }
 
-		[DebuggerHidden]
 		private void System.IDisposable.Dispose() { }
 
 	}
@@ -54,16 +45,10 @@ public sealed class RunnerVisibilityLink : MonoBehaviour
 		InputAuthority = null,
 	}
 
-	[SerializeField]
 	public PreferredRunners PreferredRunner; //Field offset: 0x20
 	public Component Component; //Field offset: 0x28
-	[CompilerGenerated]
 	private bool <IsOnSingleRunner>k__BackingField; //Field offset: 0x30
-	[ReadOnly]
-	[SerializeField]
 	internal string Guid; //Field offset: 0x38
-	[HideInInspector]
-	[SerializeField]
 	internal bool _showAtRuntime; //Field offset: 0x40
 	internal NetworkRunner _runner; //Field offset: 0x48
 	private ComponentType _componentType; //Field offset: 0x50
@@ -84,9 +69,7 @@ public sealed class RunnerVisibilityLink : MonoBehaviour
 
 	public bool IsOnSingleRunner
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		private set { } //Length: 8
 	}
 
@@ -100,7 +83,6 @@ public sealed class RunnerVisibilityLink : MonoBehaviour
 
 	internal bool get_Enabled() { }
 
-	[CompilerGenerated]
 	public bool get_IsOnSingleRunner() { }
 
 	internal void Initialize(Component comp, NetworkRunner runner) { }
@@ -121,7 +103,6 @@ public sealed class RunnerVisibilityLink : MonoBehaviour
 
 	internal void set_Enabled(bool value) { }
 
-	[CompilerGenerated]
 	private void set_IsOnSingleRunner(bool value) { }
 
 	public void SetEnabled(bool enabled) { }

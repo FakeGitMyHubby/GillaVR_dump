@@ -1,58 +1,41 @@
 namespace Unity.Collections;
 
-[DebuggerDisplay("Count = {m_HashMapData.Count()}, Capacity = {m_HashMapData.Capacity}, IsCreated = {m_HashMapData.IsCreated}, IsEmpty = {IsEmpty}")]
-[DebuggerTypeProxy(typeof(NativeParallelHashMapDebuggerTypeProxy`2))]
-[DefaultMember("Item")]
-[GenerateTestsForBurstCompatibility(GenericTypeArguments = new IL2CPP_TYPE_IL2CPP_TYPE_INDEX[] {typeof(int), typeof(int)})]
-[NativeContainer]
-public struct NativeParallelHashMap`2 : Func<T, string>, T, Func<TSource, TKey>, T
+public struct NativeParallelHashMap`2 : T, List<ValueTuple<Vector3, Vector3>>, T, List<ValueTuple<Vector4, bool>>
 {
-	[GenerateTestsForBurstCompatibility(GenericTypeArguments = new IL2CPP_TYPE_IL2CPP_TYPE_INDEX[] {typeof(int)})]
-	[NativeContainer]
-	[NativeContainerIsAtomicWriteOnly]
 	public struct ParallelWriter
 	{
-		[NativeDisableUnsafePtrRestriction]
-		public UnsafeList<T>* ListData; //Field offset: 0x0
+		public UnsafeList<U>* ListData; //Field offset: 0x0
 
 		public void* Ptr
 		{
-			[IsReadOnly]
 			 get { } //Length: 24
 		}
 
-		internal ParallelWriter(UnsafeList<T>* listData) { }
+		internal ParallelWriter(UnsafeList<U>* listData) { }
 
-		public void AddNoResize(T value) { }
+		public void AddNoResize(U value) { }
 
 		public void AddRangeNoResize(void* ptr, int count) { }
 
-		public void AddRangeNoResize(ReadOnlySpan<T> roSpan) { }
+		public void AddRangeNoResize(ReadOnlySpan<U> roSpan) { }
 
-		public void AddRangeNoResize(UnsafeList<T> list) { }
+		public void AddRangeNoResize(UnsafeList<U> list) { }
 
-		public void AddRangeNoResize(NativeList<T> list) { }
+		public void AddRangeNoResize(NativeList<U> list) { }
 
-		[IsReadOnly]
 		public void* get_Ptr() { }
 
 	}
 
-	[DebuggerDisplay("Capacity = {m_Writer.Capacity}")]
-	[GenerateTestsForBurstCompatibility(GenericTypeArguments = new IL2CPP_TYPE_IL2CPP_TYPE_INDEX[] {typeof(int), typeof(int)})]
-	[NativeContainer]
-	[NativeContainerIsAtomicWriteOnly]
 	public struct ParallelWriter
 	{
 		internal ParallelWriter<TKey, TValue> m_Writer; //Field offset: 0x0
 
 		public int Capacity
 		{
-			[IsReadOnly]
 			 get { } //Length: 56
 		}
 
-		[Obsolete("'m_ThreadIndex' has been deprecated; use 'ThreadIndex' instead. (UnityUpgradable) -> ThreadIndex")]
 		public int m_ThreadIndex
 		{
 			 get { } //Length: 8
@@ -67,7 +50,6 @@ public struct NativeParallelHashMap`2 : Func<T, string>, T, Func<TSource, TKey>,
 
 		public void Add(TKey key, TValue item, int threadIndexOverride) { }
 
-		[IsReadOnly]
 		public int get_Capacity() { }
 
 		public int get_m_ThreadIndex() { }
@@ -80,86 +62,60 @@ public struct NativeParallelHashMap`2 : Func<T, string>, T, Func<TSource, TKey>,
 
 	}
 
-	[DebuggerDisplay("Count = {m_HashMapData.Count()}, Capacity = {m_HashMapData.Capacity}, IsCreated = {m_HashMapData.IsCreated}, IsEmpty = {IsEmpty}")]
-	[DebuggerTypeProxy(typeof(NativeParallelHashMapDebuggerTypeProxy`2))]
-	[DefaultMember("Item")]
-	[GenerateTestsForBurstCompatibility(GenericTypeArguments = new IL2CPP_TYPE_IL2CPP_TYPE_INDEX[] {typeof(int), typeof(int)})]
-	[NativeContainer]
-	[NativeContainerIsReadOnly]
-	public struct ReadOnly : T, Func<TAsyncCompletedEventArgs, T>
+	public struct ReadOnly : List<ValueTuple<Vector2, Vector2>>, T
 	{
 		internal UnsafeParallelHashMap<TKey, TValue> m_HashMapData; //Field offset: 0x0
 
 		public int Capacity
 		{
-			[IsReadOnly]
 			 get { } //Length: 56
 		}
 
 		public bool IsCreated
 		{
-			[IsReadOnly]
 			 get { } //Length: 52
 		}
 
 		public bool IsEmpty
 		{
-			[IsReadOnly]
 			 get { } //Length: 168
 		}
 
 		public TValue Item
 		{
-			[IsReadOnly]
 			 get { } //Length: 116
 		}
 
 		internal ReadOnly(UnsafeParallelHashMap<TKey, TValue> hashMapData) { }
 
-		[Conditional("ENABLE_UNITY_COLLECTIONS_CHECKS")]
-		[IsReadOnly]
 		private void CheckRead() { }
 
-		[IsReadOnly]
 		public bool ContainsKey(TKey key) { }
 
-		[IsReadOnly]
 		public int Count() { }
 
-		[IsReadOnly]
 		public int get_Capacity() { }
 
-		[IsReadOnly]
 		public bool get_IsCreated() { }
 
-		[IsReadOnly]
 		public bool get_IsEmpty() { }
 
-		[IsReadOnly]
 		public TValue get_Item(TKey key) { }
 
-		[IsReadOnly]
 		public Enumerator<TKey, TValue> GetEnumerator() { }
 
-		[IsReadOnly]
 		public NativeArray<TKey> GetKeyArray(AllocatorHandle allocator) { }
 
-		[IsReadOnly]
 		public NativeKeyValueArrays<TKey, TValue> GetKeyValueArrays(AllocatorHandle allocator) { }
 
-		[IsReadOnly]
 		public NativeArray<TValue> GetValueArray(AllocatorHandle allocator) { }
 
 		private IEnumerator<KeyValue<TKey, TValue>> System.Collections.Generic.IEnumerable<Unity.Collections.LowLevel.Unsafe.KeyValue<TKey,TValue>>.GetEnumerator() { }
 
 		private IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
 
-		[Conditional("ENABLE_UNITY_COLLECTIONS_CHECKS")]
-		[Conditional("UNITY_DOTS_DEBUG")]
-		[IsReadOnly]
 		private void ThrowKeyNotPresent(TKey key) { }
 
-		[IsReadOnly]
 		public bool TryGetValue(TKey key, out TValue item) { }
 
 	}
@@ -169,20 +125,17 @@ public struct NativeParallelHashMap`2 : Func<T, string>, T, Func<TSource, TKey>,
 
 	public int Capacity
 	{
-		[IsReadOnly]
 		 get { } //Length: 56
 		 set { } //Length: 72
 	}
 
 	public bool IsCreated
 	{
-		[IsReadOnly]
 		 get { } //Length: 52
 	}
 
 	public bool IsEmpty
 	{
-		[IsReadOnly]
 		 get { } //Length: 168
 	}
 
@@ -200,11 +153,8 @@ public struct NativeParallelHashMap`2 : Func<T, string>, T, Func<TSource, TKey>,
 
 	public ReadOnly<TKey, TValue> AsReadOnly() { }
 
-	[Conditional("ENABLE_UNITY_COLLECTIONS_CHECKS")]
-	[IsReadOnly]
 	private void CheckRead() { }
 
-	[Conditional("ENABLE_UNITY_COLLECTIONS_CHECKS")]
 	private void CheckWrite() { }
 
 	public void Clear() { }
@@ -217,13 +167,10 @@ public struct NativeParallelHashMap`2 : Func<T, string>, T, Func<TSource, TKey>,
 
 	public void Dispose() { }
 
-	[IsReadOnly]
 	public int get_Capacity() { }
 
-	[IsReadOnly]
 	public bool get_IsCreated() { }
 
-	[IsReadOnly]
 	public bool get_IsEmpty() { }
 
 	public TValue get_Item(TKey key) { }
@@ -246,16 +193,10 @@ public struct NativeParallelHashMap`2 : Func<T, string>, T, Func<TSource, TKey>,
 
 	private IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
 
-	[Conditional("ENABLE_UNITY_COLLECTIONS_CHECKS")]
-	[Conditional("UNITY_DOTS_DEBUG")]
 	private void ThrowAtMaxCapacity() { }
 
-	[Conditional("ENABLE_UNITY_COLLECTIONS_CHECKS")]
-	[Conditional("UNITY_DOTS_DEBUG")]
 	private static void ThrowKeyAlreadyAdded(TKey key) { }
 
-	[Conditional("ENABLE_UNITY_COLLECTIONS_CHECKS")]
-	[Conditional("UNITY_DOTS_DEBUG")]
 	private void ThrowKeyNotPresent(TKey key) { }
 
 	public bool TryAdd(TKey key, TValue item) { }

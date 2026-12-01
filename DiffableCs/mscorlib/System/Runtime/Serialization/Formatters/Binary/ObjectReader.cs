@@ -2,7 +2,6 @@ namespace System.Runtime.Serialization.Formatters.Binary;
 
 internal sealed class ObjectReader
 {
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass9_0
 	{
 		public Type type; //Field offset: 0x10

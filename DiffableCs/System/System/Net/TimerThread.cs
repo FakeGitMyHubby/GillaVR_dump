@@ -43,7 +43,7 @@ internal static class TimerThread
 
 	}
 
-	internal abstract class Timer : T4
+	internal abstract class Timer : T
 	{
 		private readonly int m_StartTimeMilliseconds; //Field offset: 0x10
 		private readonly int m_DurationMilliseconds; //Field offset: 0x14

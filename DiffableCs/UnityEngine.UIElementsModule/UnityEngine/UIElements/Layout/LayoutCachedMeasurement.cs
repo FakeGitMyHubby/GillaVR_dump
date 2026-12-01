@@ -22,7 +22,6 @@ internal struct LayoutCachedMeasurement
 
 	public LayoutCachedMeasurement* get_NextMeasurementCache() { }
 
-	[IsReadOnly]
 	public override string ToString() { }
 
 }

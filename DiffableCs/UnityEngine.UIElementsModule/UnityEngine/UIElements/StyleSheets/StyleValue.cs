@@ -1,6 +1,5 @@
 namespace UnityEngine.UIElements.StyleSheets;
 
-[DebuggerDisplay("id = {id}, keyword = {keyword}, number = {number}, boolean = {boolean}, color = {color}, object = {resource}")]
 internal struct StyleValue
 {
 	public StylePropertyId id; //Field offset: 0x0

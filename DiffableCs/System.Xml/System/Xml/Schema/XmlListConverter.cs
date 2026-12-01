@@ -24,7 +24,7 @@ internal class XmlListConverter : XmlBaseConverter
 
 	private List<string> StringAsList(string value) { }
 
-	private T[] ToArray(object list, IXmlNamespaceResolver nsResolver) { }
+	private TExisting[] ToArray(object list, IXmlNamespaceResolver nsResolver) { }
 
 	private IList ToList(object list, IXmlNamespaceResolver nsResolver) { }
 

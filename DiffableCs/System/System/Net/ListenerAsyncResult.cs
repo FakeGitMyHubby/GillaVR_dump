@@ -1,6 +1,6 @@
 namespace System.Net;
 
-internal class ListenerAsyncResult : T4
+internal class ListenerAsyncResult : T
 {
 	private static WaitCallback InvokeCB; //Field offset: 0x0
 	private ManualResetEvent handle; //Field offset: 0x10

@@ -1,9 +1,7 @@
 namespace System.Runtime.CompilerServices;
 
-[IsReadOnly]
-public struct TaskAwaiter : T, TKey
+public struct TaskAwaiter : T, IElementReaderWriter<T>
 {
-	[CompilerGenerated]
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
@@ -27,10 +25,8 @@ public struct TaskAwaiter : T, TKey
 
 	public bool get_IsCompleted() { }
 
-	[StackTraceHidden]
 	public void GetResult() { }
 
-	[StackTraceHidden]
 	private static void HandleNonSuccessAndDebuggerNotification(Task task) { }
 
 	public void OnCompleted(Action continuation) { }
@@ -39,12 +35,10 @@ public struct TaskAwaiter : T, TKey
 
 	private static Action OutputWaitEtwEvents(Task task, Action continuation) { }
 
-	[StackTraceHidden]
 	private static void ThrowForNonSuccess(Task task) { }
 
 	public void UnsafeOnCompleted(Action continuation) { }
 
-	[StackTraceHidden]
 	internal static void ValidateEnd(Task task) { }
 
 }

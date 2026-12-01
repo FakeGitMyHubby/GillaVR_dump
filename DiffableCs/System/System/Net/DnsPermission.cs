@@ -1,6 +1,6 @@
 namespace System.Net;
 
-public sealed class DnsPermission : CodeAccessPermission, T
+public sealed class DnsPermission : CodeAccessPermission, IEquatable<T>
 {
 
 	public DnsPermission(PermissionState state) { }

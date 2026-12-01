@@ -1,6 +1,6 @@
 namespace Liv.Lck.Recorder;
 
-internal interface ILckRecorder : T, IDictionary<TKey, TValue>
+internal interface ILckRecorder : List<Row>, T
 {
 
 	public LckResult<TimeSpan> GetRecordingDuration() { }

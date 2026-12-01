@@ -2,12 +2,10 @@ namespace System.Dynamic;
 
 public abstract class ConvertBinder : DynamicMetaObjectBinder
 {
-	[CompilerGenerated]
 	private readonly Type <Type>k__BackingField; //Field offset: 0x18
 
 	public Type Type
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
 	}
 
@@ -17,7 +15,6 @@ public abstract class ConvertBinder : DynamicMetaObjectBinder
 
 	public abstract DynamicMetaObject FallbackConvert(DynamicMetaObject target, DynamicMetaObject errorSuggestion) { }
 
-	[CompilerGenerated]
 	public Type get_Type() { }
 
 }

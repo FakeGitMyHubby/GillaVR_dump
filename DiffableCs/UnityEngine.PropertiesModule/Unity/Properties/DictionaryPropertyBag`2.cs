@@ -12,7 +12,7 @@ public class DictionaryPropertyBag`2
 
 	protected override InstantiationKind get_InstantiationKind() { }
 
-	protected override Dictionary<TKey, TValue> Instantiate() { }
+	protected override Dictionary<TValue, TContainer> Instantiate() { }
 
 }
 

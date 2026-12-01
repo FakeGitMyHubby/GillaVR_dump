@@ -1,6 +1,5 @@
 namespace UnityEngine.UIElements.UIR;
 
-[NativeHeader("Modules/UIElements/Core/Native/Renderer/UIRendererJobProcessor.h")]
 internal static class JobProcessor
 {
 

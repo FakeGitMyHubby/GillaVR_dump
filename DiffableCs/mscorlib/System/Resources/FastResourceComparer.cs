@@ -1,6 +1,6 @@
 namespace System.Resources;
 
-internal sealed class FastResourceComparer : TEnumeratorKey, T, TKey, T
+internal sealed class FastResourceComparer : IElementReaderWriter<K>, T, IElementReaderWriter<K>, T
 {
 	internal static readonly FastResourceComparer Default; //Field offset: 0x0
 

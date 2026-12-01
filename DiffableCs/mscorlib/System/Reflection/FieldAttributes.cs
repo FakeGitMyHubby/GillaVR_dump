@@ -1,6 +1,5 @@
 namespace System.Reflection;
 
-[Flags]
 public enum FieldAttributes : int
 {
 	FieldAccessMask = null,

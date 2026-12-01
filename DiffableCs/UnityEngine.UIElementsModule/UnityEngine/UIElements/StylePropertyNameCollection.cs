@@ -1,8 +1,7 @@
 namespace UnityEngine.UIElements;
 
-public struct StylePropertyNameCollection : T, T2
+public struct StylePropertyNameCollection : T, IEnumerator<T>
 {
-	[CompilerGenerated]
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0

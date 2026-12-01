@@ -1,6 +1,6 @@
 namespace UnityEngine.InputSystem;
 
-public interface IInputActionCollection2 : T9, T, T9
+public interface IInputActionCollection2 : T, IEquatable<AnimatorControllerPlayable>, T
 {
 
 	public IEnumerable<InputBinding> bindings

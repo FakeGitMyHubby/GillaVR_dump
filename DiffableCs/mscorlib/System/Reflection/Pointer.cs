@@ -1,6 +1,5 @@
 namespace System.Reflection;
 
-[CLSCompliant(False)]
 public sealed class Pointer : T
 {
 	private readonly void* _ptr; //Field offset: 0x10

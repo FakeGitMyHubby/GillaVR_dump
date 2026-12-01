@@ -1,31 +1,21 @@
 namespace UnityEngine.Rendering;
 
-public class TextureGradient : T9
+public class TextureGradient : T
 {
-	[CompilerGenerated]
-	[HideInInspector]
-	[SerializeField]
 	private int <textureSize>k__BackingField; //Field offset: 0x10
-	[SerializeField]
 	private Gradient m_Gradient; //Field offset: 0x18
 	private Texture2D m_Texture; //Field offset: 0x20
 	private int m_RequestedTextureSize; //Field offset: 0x28
 	private bool m_IsTextureDirty; //Field offset: 0x2C
 	private bool m_Precise; //Field offset: 0x2D
-	[HideInInspector]
-	[SerializeField]
 	public GradientMode mode; //Field offset: 0x30
-	[HideInInspector]
-	[SerializeField]
 	public ColorSpace colorSpace; //Field offset: 0x34
 
-	[HideInInspector]
 	public GradientAlphaKey[] alphaKeys
 	{
 		 get { } //Length: 20
 	}
 
-	[HideInInspector]
 	public GradientColorKey[] colorKeys
 	{
 		 get { } //Length: 20
@@ -33,9 +23,7 @@ public class TextureGradient : T9
 
 	public int textureSize
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		private set { } //Length: 8
 	}
 
@@ -51,7 +39,6 @@ public class TextureGradient : T9
 
 	public GradientColorKey[] get_colorKeys() { }
 
-	[CompilerGenerated]
 	public int get_textureSize() { }
 
 	public Texture2D GetTexture() { }
@@ -62,7 +49,6 @@ public class TextureGradient : T9
 
 	public void Release() { }
 
-	[CompilerGenerated]
 	private void set_textureSize(int value) { }
 
 	public void SetDirty() { }

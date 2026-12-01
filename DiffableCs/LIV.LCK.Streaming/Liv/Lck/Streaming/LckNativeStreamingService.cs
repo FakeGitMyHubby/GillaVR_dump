@@ -1,6 +1,6 @@
 namespace Liv.Lck.Streaming;
 
-internal class LckNativeStreamingService : IEquatable<nint>
+internal class LckNativeStreamingService : T
 {
 	private const string StreamingLib = null; //Field offset: 0x0
 	private nint _streamerContext; //Field offset: 0x10

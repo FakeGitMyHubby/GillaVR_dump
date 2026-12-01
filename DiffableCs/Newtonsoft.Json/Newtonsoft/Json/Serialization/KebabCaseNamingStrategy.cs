@@ -9,7 +9,6 @@ public class KebabCaseNamingStrategy : NamingStrategy
 
 	public KebabCaseNamingStrategy() { }
 
-	[NullableContext(1)]
 	protected override string ResolvePropertyName(string name) { }
 
 }

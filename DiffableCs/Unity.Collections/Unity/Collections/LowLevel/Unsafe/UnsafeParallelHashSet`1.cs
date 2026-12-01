@@ -1,10 +1,8 @@
 namespace Unity.Collections.LowLevel.Unsafe;
 
-[DebuggerTypeProxy(typeof(UnsafeParallelHashSetDebuggerTypeProxy`1))]
-[GenerateTestsForBurstCompatibility(GenericTypeArguments = new IL2CPP_TYPE_IL2CPP_TYPE_INDEX[] {typeof(int)})]
-public struct UnsafeParallelHashSet`1 : Func<DownloadDataCompletedEventArgs, byte[]>, T, Func<DownloadStringCompletedEventArgs, string>, T
+public struct UnsafeParallelHashSet`1 : T, List<FusionBehaviourStats>, T, List<GCHandle>
 {
-	public struct Enumerator : T, Func<ConnectFaceRebuildData, FaceRebuildData>, T
+	public struct Enumerator : List<Expression>, T, List<Face>
 	{
 		internal UnsafeParallelHashMapDataEnumerator m_Enumerator; //Field offset: 0x0
 
@@ -30,11 +28,11 @@ public struct UnsafeParallelHashSet`1 : Func<DownloadDataCompletedEventArgs, byt
 
 	}
 
-	public struct Enumerator : T, Func<DataTable, IEnumerable<Type>>, T
+	public struct Enumerator : List<FontAsset>, T, List<FontAsset>
 	{
 		internal UnsafeParallelHashMapDataEnumerator m_Enumerator; //Field offset: 0x0
 
-		public T Current
+		public TValue Current
 		{
 			 get { } //Length: 280
 		}
@@ -46,7 +44,7 @@ public struct UnsafeParallelHashSet`1 : Func<DownloadDataCompletedEventArgs, byt
 
 		public void Dispose() { }
 
-		public T get_Current() { }
+		public TValue get_Current() { }
 
 		public bool MoveNext() { }
 
@@ -56,28 +54,24 @@ public struct UnsafeParallelHashSet`1 : Func<DownloadDataCompletedEventArgs, byt
 
 	}
 
-	[GenerateTestsForBurstCompatibility(GenericTypeArguments = new IL2CPP_TYPE_IL2CPP_TYPE_INDEX[] {typeof(int)})]
-	[NativeContainerIsAtomicWriteOnly]
 	public struct ParallelWriter
 	{
-		internal ParallelWriter<T, bool> m_Data; //Field offset: 0x0
+		internal ParallelWriter<TKey, bool> m_Data; //Field offset: 0x0
 
 		public int Capacity
 		{
-			[IsReadOnly]
 			 get { } //Length: 120
 		}
 
-		public bool Add(T item) { }
+		public bool Add(TKey item) { }
 
-		public bool Add(T item, int threadIndexOverride) { }
+		public bool Add(TKey item, int threadIndexOverride) { }
 
-		[IsReadOnly]
 		public int get_Capacity() { }
 
-		public bool TryAdd(T item) { }
+		public bool TryAdd(TKey item) { }
 
-		public bool TryAdd(T item, int threadIndexOverride) { }
+		public bool TryAdd(TKey item, int threadIndexOverride) { }
 
 	}
 
@@ -86,20 +80,17 @@ public struct UnsafeParallelHashSet`1 : Func<DownloadDataCompletedEventArgs, byt
 
 	public int Capacity
 	{
-		[IsReadOnly]
 		 get { } //Length: 120
 		 set { } //Length: 136
 	}
 
 	public bool IsCreated
 	{
-		[IsReadOnly]
 		 get { } //Length: 120
 	}
 
 	public bool IsEmpty
 	{
-		[IsReadOnly]
 		 get { } //Length: 120
 	}
 
@@ -121,13 +112,10 @@ public struct UnsafeParallelHashSet`1 : Func<DownloadDataCompletedEventArgs, byt
 
 	public void Dispose() { }
 
-	[IsReadOnly]
 	public int get_Capacity() { }
 
-	[IsReadOnly]
 	public bool get_IsCreated() { }
 
-	[IsReadOnly]
 	public bool get_IsEmpty() { }
 
 	public Enumerator<T> GetEnumerator() { }

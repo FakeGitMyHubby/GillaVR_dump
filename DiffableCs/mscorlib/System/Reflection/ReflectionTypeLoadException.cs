@@ -1,15 +1,12 @@
 namespace System.Reflection;
 
-public sealed class ReflectionTypeLoadException : SystemException, T
+public sealed class ReflectionTypeLoadException : SystemException, IElementReaderWriter<T>
 {
-	[CompilerGenerated]
 	private readonly Type[] <Types>k__BackingField; //Field offset: 0x90
-	[CompilerGenerated]
 	private readonly Exception[] <LoaderExceptions>k__BackingField; //Field offset: 0x98
 
 	public Exception[] LoaderExceptions
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
 	}
 
@@ -20,7 +17,6 @@ public sealed class ReflectionTypeLoadException : SystemException, T
 
 	public Type[] Types
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
 	}
 
@@ -30,12 +26,10 @@ public sealed class ReflectionTypeLoadException : SystemException, T
 
 	private string CreateString(bool isMessage) { }
 
-	[CompilerGenerated]
 	public Exception[] get_LoaderExceptions() { }
 
 	public override string get_Message() { }
 
-	[CompilerGenerated]
 	public Type[] get_Types() { }
 
 	public override void GetObjectData(SerializationInfo info, StreamingContext context) { }

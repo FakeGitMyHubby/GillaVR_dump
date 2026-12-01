@@ -1,6 +1,5 @@
 namespace UnityEngine.ProBuilder;
 
-[Flags]
 public enum RefreshMask : int
 {
 	UV = null,

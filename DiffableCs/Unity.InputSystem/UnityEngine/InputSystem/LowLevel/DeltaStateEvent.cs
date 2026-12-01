@@ -1,9 +1,7 @@
 namespace UnityEngine.InputSystem.LowLevel;
 
-public struct DeltaStateEvent : <>c__23<T>
+public struct DeltaStateEvent : T
 {
-	[CompilerGenerated]
-	[UnsafeValueType]
 	public struct <m_ValueData>e__FixedBuffer
 	{
 		public byte FixedElementField; //Field offset: 0x0
@@ -14,7 +12,6 @@ public struct DeltaStateEvent : <>c__23<T>
 	public InputEvent baseEvent; //Field offset: 0x0
 	public FourCC stateFormat; //Field offset: 0x14
 	public uint stateOffset; //Field offset: 0x18
-	[FixedBuffer(typeof(byte), 1)]
 	internal <stateData>e__FixedBuffer stateData; //Field offset: 0x1C
 
 	public void* deltaState

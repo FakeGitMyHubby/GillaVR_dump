@@ -1,6 +1,5 @@
 namespace System.Xml.Schema;
 
-[DefaultMember("Item")]
 public class XmlSchemaObjectTable
 {
 	internal enum EnumeratorType : int
@@ -10,7 +9,7 @@ public class XmlSchemaObjectTable
 		DictionaryEntry = null,
 	}
 
-	private class NamespacePrefixForQName : T
+	private class NamespacePrefixForQName : INamedProperties<Vector2>
 	{
 		public string prefix; //Field offset: 0x10
 		public string ns; //Field offset: 0x18
@@ -25,7 +24,7 @@ public class XmlSchemaObjectTable
 
 	}
 
-	internal class ValuesCollection : Action<DeleteStatisticsResponse>, T
+	internal class ValuesCollection : T, INativeList<T>
 	{
 		private List<XmlSchemaObjectEntry> entries; //Field offset: 0x10
 		private int size; //Field offset: 0x18
@@ -68,7 +67,7 @@ public class XmlSchemaObjectTable
 
 	}
 
-	internal class XSOEnumerator : Action<DeleteSteamResponse>
+	internal class XSOEnumerator : T
 	{
 		private List<XmlSchemaObjectEntry> entries; //Field offset: 0x10
 		private EnumeratorType enumType; //Field offset: 0x18

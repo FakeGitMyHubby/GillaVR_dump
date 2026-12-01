@@ -1,6 +1,5 @@
 namespace UnityEngine.Rendering;
 
-[DebuggerDisplay("{m_Value} ({m_OverrideState})")]
 public sealed class EnumParameter`1
 {
 

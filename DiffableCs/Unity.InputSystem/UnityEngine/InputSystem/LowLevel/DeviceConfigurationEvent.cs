@@ -1,6 +1,6 @@
 namespace UnityEngine.InputSystem.LowLevel;
 
-public struct DeviceConfigurationEvent : T
+public struct DeviceConfigurationEvent : IIndexable<byte>
 {
 	public const int Type = null; //Field offset: 0x0
 	public InputEvent baseEvent; //Field offset: 0x0

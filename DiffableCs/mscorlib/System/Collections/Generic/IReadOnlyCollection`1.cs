@@ -1,6 +1,6 @@
 namespace System.Collections.Generic;
 
-public interface IReadOnlyCollection`1 : T, T
+public interface IReadOnlyCollection`1 : T, IEnumerable<DelaunayTriangle>
 {
 
 	public int Count

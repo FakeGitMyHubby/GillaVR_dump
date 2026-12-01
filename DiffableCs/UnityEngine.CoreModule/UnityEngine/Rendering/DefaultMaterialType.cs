@@ -1,6 +1,5 @@
 namespace UnityEngine.Rendering;
 
-[VisibleToOtherModules]
 internal enum DefaultMaterialType : int
 {
 	Default = null,

@@ -2,7 +2,6 @@ namespace Fusion.Statistics;
 
 public class FusionStatisticsNetworkObjectStats : MonoBehaviour
 {
-	[CompilerGenerated]
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
@@ -16,13 +15,9 @@ public class FusionStatisticsNetworkObjectStats : MonoBehaviour
 
 	}
 
-	[SerializeField]
 	private LineChart _inB; //Field offset: 0x20
-	[SerializeField]
 	private LineChart _outB; //Field offset: 0x28
-	[SerializeField]
 	private Text _title; //Field offset: 0x30
-	[SerializeField]
 	private Button _closeButton; //Field offset: 0x38
 	public NetworkId ID; //Field offset: 0x40
 	private float _timer; //Field offset: 0x44

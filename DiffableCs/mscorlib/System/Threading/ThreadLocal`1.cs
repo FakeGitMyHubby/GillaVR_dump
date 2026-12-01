@@ -1,8 +1,6 @@
 namespace System.Threading;
 
-[DebuggerDisplay("IsValueCreated={IsValueCreated}, Value={ValueForDebugDisplay}, Count={ValuesCountForDebugDisplay}")]
-[DebuggerTypeProxy(typeof(SystemThreading_ThreadLocalDebugView`1))]
-public class ThreadLocal`1 : T
+public class ThreadLocal`1 : IConstructor<TContainer>
 {
 	private class IdManager
 	{
@@ -39,9 +37,7 @@ public class ThreadLocal`1 : T
 
 	}
 
-	[ThreadStatic]
 	private static LinkedSlotVolatile<T>[] ts_slotArray; //Field offset: 0xFFFFFFFF
-	[ThreadStatic]
 	private static FinalizationHelper<T> ts_finalizationHelper; //Field offset: 0xFFFFFFFF
 	private static IdManager<T> s_idManager; //Field offset: 0x0
 	private Func<T> m_valueFactory; //Field offset: 0x0
@@ -55,7 +51,6 @@ public class ThreadLocal`1 : T
 		 get { } //Length: 204
 	}
 
-	[DebuggerBrowsable(0)]
 	public T Value
 	{
 		 get { } //Length: 192
@@ -63,6 +58,8 @@ public class ThreadLocal`1 : T
 	}
 
 	private static ThreadLocal`1() { }
+
+	public ThreadLocal`1() { }
 
 	public ThreadLocal`1(Func<T> valueFactory) { }
 

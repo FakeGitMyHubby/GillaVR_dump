@@ -1,11 +1,8 @@
 namespace System.Text.RegularExpressions;
 
-[DebuggerDisplay("Count = {Count}")]
-[DebuggerTypeProxy(typeof(System.Text.RegularExpressions.CollectionDebuggerProxy`1<System.Text.RegularExpressions.Match>))]
-[DefaultMember("Item")]
-public class MatchCollection : U, T, U, T, TValue, T, TValue, T
+public class MatchCollection : IEqualityComparer<T>, T, IEqualityComparer<T>, T, IEqualityComparer<T>, T, IEqualityComparer<TSource>, T
 {
-	private sealed class Enumerator : TValue, T, TValue
+	private sealed class Enumerator : IEqualityComparer<TValue>, T, IEqualityComparer<T>
 	{
 		private readonly GroupCollection _collection; //Field offset: 0x10
 		private int _index; //Field offset: 0x18

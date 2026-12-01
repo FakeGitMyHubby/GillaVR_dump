@@ -1,7 +1,6 @@
 namespace Fusion;
 
-[IsReadOnly]
-public struct MetaConstant86 : T
+public struct MetaConstant86 : NativeList<LODGroupData>
 {
 
 	public int ExpectedSize

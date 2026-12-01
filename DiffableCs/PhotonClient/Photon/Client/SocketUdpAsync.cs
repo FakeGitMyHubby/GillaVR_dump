@@ -1,16 +1,14 @@
 namespace Photon.Client;
 
-public class SocketUdpAsync : PhotonSocket, T
+public class SocketUdpAsync : PhotonSocket, NativeArray<EntityId>
 {
 	private Socket sock; //Field offset: 0x60
 	private SocketAsyncEventArgs receiveArgs; //Field offset: 0x68
 	private readonly object syncer; //Field offset: 0x70
 	private readonly object sendLockObject; //Field offset: 0x78
 
-	[Preserve]
 	public SocketUdpAsync(PeerBase npeer) { }
 
-	[CompilerGenerated]
 	private void <Connect>b__8_0(object _) { }
 
 	private void CloseSocketSafely() { }

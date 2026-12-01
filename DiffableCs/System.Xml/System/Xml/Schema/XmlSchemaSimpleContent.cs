@@ -4,8 +4,6 @@ public class XmlSchemaSimpleContent : XmlSchemaContentModel
 {
 	private XmlSchemaContent content; //Field offset: 0x50
 
-	[XmlElement("extension", typeof(XmlSchemaSimpleContentExtension))]
-	[XmlElement("restriction", typeof(XmlSchemaSimpleContentRestriction))]
 	public override XmlSchemaContent Content
 	{
 		 get { } //Length: 8

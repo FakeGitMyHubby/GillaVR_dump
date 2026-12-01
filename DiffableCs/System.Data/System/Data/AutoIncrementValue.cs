@@ -2,14 +2,11 @@ namespace System.Data;
 
 internal abstract class AutoIncrementValue
 {
-	[CompilerGenerated]
 	private bool <Auto>k__BackingField; //Field offset: 0x10
 
 	internal bool Auto
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		 set { } //Length: 8
 	}
 
@@ -40,7 +37,6 @@ internal abstract class AutoIncrementValue
 
 	internal AutoIncrementValue Clone() { }
 
-	[CompilerGenerated]
 	internal bool get_Auto() { }
 
 	internal abstract object get_Current() { }
@@ -53,7 +49,6 @@ internal abstract class AutoIncrementValue
 
 	internal abstract void MoveAfter() { }
 
-	[CompilerGenerated]
 	internal void set_Auto(bool value) { }
 
 	internal abstract void set_Current(object value) { }

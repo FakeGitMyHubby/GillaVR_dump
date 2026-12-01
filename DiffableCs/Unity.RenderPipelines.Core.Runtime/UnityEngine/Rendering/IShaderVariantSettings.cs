@@ -1,6 +1,5 @@
 namespace UnityEngine.Rendering;
 
-[Obsolete("Use GraphicsSettings.GetRenderPipelineSettings<ShaderStrippingSetting>(). #from(2023.3)")]
 public interface IShaderVariantSettings
 {
 

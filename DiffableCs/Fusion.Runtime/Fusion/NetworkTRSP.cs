@@ -1,15 +1,10 @@
 namespace Fusion;
 
-[DisallowMultipleComponent]
-[HelpURL("https://doc.photonengine.com/fusion/v2/manual/sync-components/network-trsp")]
-[NetworkBehaviourWeaved(14)]
 public abstract class NetworkTRSP : NetworkBehaviour
 {
 	private PlayerRef _previousRenderStateAuth; //Field offset: 0x68
 	private Nullable<Vector3> _stateAuthorityChangePositionError; //Field offset: 0x6C
 	private Nullable<Quaternion> _stateAuthorityChangeRotationError; //Field offset: 0x7C
-	[InlineHelp]
-	[SerializeField]
 	private float _stateAuthorityChangeErrorCorrectionDelta; //Field offset: 0x90
 	protected Tick reenabledTick; //Field offset: 0x94
 

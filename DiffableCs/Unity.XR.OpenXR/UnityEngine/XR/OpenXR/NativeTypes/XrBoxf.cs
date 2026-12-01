@@ -1,22 +1,17 @@
 namespace UnityEngine.XR.OpenXR.NativeTypes;
 
-[IsReadOnly]
-public struct XrBoxf : T
+public struct XrBoxf : List<string>
 {
-	[CompilerGenerated]
 	private readonly XrPosef <center>k__BackingField; //Field offset: 0x0
-	[CompilerGenerated]
 	private readonly XrExtent3Df <extents>k__BackingField; //Field offset: 0x1C
 
 	public XrPosef center
 	{
-		[CompilerGenerated]
 		 get { } //Length: 20
 	}
 
 	public XrExtent3Df extents
 	{
-		[CompilerGenerated]
 		 get { } //Length: 12
 	}
 
@@ -26,10 +21,8 @@ public struct XrBoxf : T
 
 	public override bool Equals(object obj) { }
 
-	[CompilerGenerated]
 	public XrPosef get_center() { }
 
-	[CompilerGenerated]
 	public XrExtent3Df get_extents() { }
 
 	public override int GetHashCode() { }

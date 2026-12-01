@@ -1,7 +1,6 @@
 namespace Fusion;
 
-[IsReadOnly]
-public struct MetaConstant11 : IEnumerable<CatchBlock>
+public struct MetaConstant11 : T
 {
 
 	public int ExpectedSize

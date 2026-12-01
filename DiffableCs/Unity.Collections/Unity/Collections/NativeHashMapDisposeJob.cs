@@ -1,7 +1,6 @@
 namespace Unity.Collections;
 
-[BurstCompile]
-internal struct NativeHashMapDisposeJob : Func<TValue, TReturn>
+internal struct NativeHashMapDisposeJob : T
 {
 	internal NativeHashMapDispose Data; //Field offset: 0x0
 

@@ -1,6 +1,6 @@
 namespace UnityEngine.InputSystem.XR.Haptics;
 
-public struct GetHapticCapabilitiesCommand : T
+public struct GetHapticCapabilitiesCommand : IEquatable<quaternion>
 {
 	private const int kSize = null; //Field offset: 0x0
 	private InputDeviceCommand baseCommand; //Field offset: 0x0

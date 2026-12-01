@@ -1,6 +1,6 @@
 namespace UnityEngine.Rendering.RenderGraphModule;
 
-public interface IRenderAttachmentRenderGraphBuilder : T9, T
+public interface IRenderAttachmentRenderGraphBuilder : T, IEquatable<VolumeParameter<BloomFilterMode>>
 {
 
 	public TextureHandle SetRandomAccessAttachment(TextureHandle tex, int index, AccessFlags flags = null) { }

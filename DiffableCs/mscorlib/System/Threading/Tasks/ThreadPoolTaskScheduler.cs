@@ -2,7 +2,6 @@ namespace System.Threading.Tasks;
 
 internal sealed class ThreadPoolTaskScheduler : TaskScheduler
 {
-	[CompilerGenerated]
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
@@ -15,8 +14,7 @@ internal sealed class ThreadPoolTaskScheduler : TaskScheduler
 
 	}
 
-	[CompilerGenerated]
-	private sealed class <FilterTasksFromWorkItems>d__6 : T0, T, T0, T, T0
+	private sealed class <FilterTasksFromWorkItems>d__6 : IConstructor<EasingFunction>, T, IConstructor<FontDefinition>, T, IConstructor<InlineStyleAccess>
 	{
 		private int <>1__state; //Field offset: 0x10
 		private Task <>2__current; //Field offset: 0x18
@@ -27,39 +25,30 @@ internal sealed class ThreadPoolTaskScheduler : TaskScheduler
 
 		private Task System.Collections.Generic.IEnumerator<System.Threading.Tasks.Task>.Current
 		{
-			[DebuggerHidden]
 			 get { } //Length: 8
 		}
 
 		private object System.Collections.IEnumerator.Current
 		{
-			[DebuggerHidden]
 			 get { } //Length: 8
 		}
 
-		[DebuggerHidden]
 		public <FilterTasksFromWorkItems>d__6(int <>1__state) { }
 
 		private void <>m__Finally1() { }
 
 		private bool MoveNext() { }
 
-		[DebuggerHidden]
 		private IEnumerator<Task> System.Collections.Generic.IEnumerable<System.Threading.Tasks.Task>.GetEnumerator() { }
 
-		[DebuggerHidden]
 		private Task System.Collections.Generic.IEnumerator<System.Threading.Tasks.Task>.get_Current() { }
 
-		[DebuggerHidden]
 		private IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
 
-		[DebuggerHidden]
 		private object System.Collections.IEnumerator.get_Current() { }
 
-		[DebuggerHidden]
 		private void System.Collections.IEnumerator.Reset() { }
 
-		[DebuggerHidden]
 		private void System.IDisposable.Dispose() { }
 
 	}
@@ -75,7 +64,6 @@ internal sealed class ThreadPoolTaskScheduler : TaskScheduler
 
 	internal ThreadPoolTaskScheduler() { }
 
-	[IteratorStateMachine(typeof(<FilterTasksFromWorkItems>d__6))]
 	private IEnumerable<Task> FilterTasksFromWorkItems(IEnumerable<IThreadPoolWorkItem> tpwItems) { }
 
 	internal override bool get_RequiresAtomicStartTransition() { }

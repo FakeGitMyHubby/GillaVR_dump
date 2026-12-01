@@ -1,9 +1,8 @@
 namespace Fusion;
 
-[DefaultMember("Item")]
-internal class RingBuffer`1 : T, Action<PlayerInput>
+internal class RingBuffer`1 : IReadOnlyList<JsonProperty>, T
 {
-	private sealed class IndexEqualityComparer : T
+	private sealed class IndexEqualityComparer : IReadOnlyList<INetworkPrefabSource>
 	{
 
 		public IndexEqualityComparer() { }

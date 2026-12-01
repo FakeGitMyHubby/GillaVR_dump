@@ -1,6 +1,5 @@
 namespace UnityEngine;
 
-[UsedByNativeCode]
 public struct UIVertex
 {
 	private static readonly Color32 s_DefaultColor; //Field offset: 0x0

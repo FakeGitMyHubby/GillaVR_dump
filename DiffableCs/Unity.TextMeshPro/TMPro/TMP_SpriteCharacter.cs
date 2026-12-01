@@ -2,7 +2,6 @@ namespace TMPro;
 
 public class TMP_SpriteCharacter : TMP_TextElement
 {
-	[SerializeField]
 	private string m_Name; //Field offset: 0x30
 
 	public string name

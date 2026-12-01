@@ -1,8 +1,6 @@
 namespace System.Data.SqlTypes;
 
-[DefaultMember("Item")]
-[XmlSchemaProvider("GetXsdType")]
-public sealed class SqlBytes : T, FixedList32Bytes<T>, T
+public sealed class SqlBytes : LinkedListNode<TKey>, T, LinkedListNode<Action<T>>
 {
 	internal byte[] _rgbBuf; //Field offset: 0x10
 	private long _lCurLen; //Field offset: 0x18

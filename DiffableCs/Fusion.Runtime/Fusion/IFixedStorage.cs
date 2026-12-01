@@ -1,6 +1,6 @@
 namespace Fusion;
 
-public interface IFixedStorage : T
+public interface IFixedStorage : IProperty<Vector2Int>
 {
 
 }

@@ -1,6 +1,5 @@
 namespace System.Net;
 
-[IsReadOnly]
 internal struct SecurityStatusPal
 {
 	public readonly SecurityStatusPalErrorCode ErrorCode; //Field offset: 0x0

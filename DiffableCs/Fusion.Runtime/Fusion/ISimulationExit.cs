@@ -1,6 +1,6 @@
 namespace Fusion;
 
-public interface ISimulationExit : Action<InputEventPtr>
+public interface ISimulationExit : T
 {
 
 	public void SimulationExit() { }

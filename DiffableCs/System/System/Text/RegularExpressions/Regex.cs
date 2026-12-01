@@ -2,8 +2,7 @@ namespace System.Text.RegularExpressions;
 
 public class Regex : T
 {
-	[IsReadOnly]
-	internal struct CachedCodeEntryKey : TValue
+	internal struct CachedCodeEntryKey : IEqualityComparer<TSource>
 	{
 		private readonly RegexOptions _options; //Field offset: 0x0
 		private readonly string _cultureKey; //Field offset: 0x8
@@ -21,7 +20,7 @@ public class Regex : T
 
 	}
 
-	private sealed class Enumerator : T, U, T
+	private sealed class Enumerator : T, IEqualityComparer<TValue>, T
 	{
 		private readonly MatchCollection _collection; //Field offset: 0x10
 		private int _index; //Field offset: 0x18

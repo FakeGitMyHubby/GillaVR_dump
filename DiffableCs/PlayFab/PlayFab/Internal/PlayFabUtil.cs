@@ -2,7 +2,6 @@ namespace PlayFab.Internal;
 
 public static class PlayFabUtil
 {
-	[ThreadStatic]
 	private static StringBuilder _sb; //Field offset: 0x80000000
 	private static string _localSettingsFileName; //Field offset: 0x0
 	public const int DEFAULT_UTC_OUTPUT_INDEX = null; //Field offset: 0x0
@@ -32,7 +31,7 @@ public static class PlayFabUtil
 
 	public static string ReadAllFileText(string filename) { }
 
-	public static T TryEnumParse(string value, T defaultValue) { }
+	public static TRequest TryEnumParse(string value, TRequest defaultValue) { }
 
 }
 

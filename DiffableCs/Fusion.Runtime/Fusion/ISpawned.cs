@@ -1,6 +1,6 @@
 namespace Fusion;
 
-public interface ISpawned : T
+public interface ISpawned : IPropertyAccept<TextAutoSize>
 {
 
 	public void Spawned() { }

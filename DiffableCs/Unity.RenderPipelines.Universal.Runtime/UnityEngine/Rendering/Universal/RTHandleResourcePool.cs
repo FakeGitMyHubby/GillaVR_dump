@@ -5,7 +5,6 @@ internal class RTHandleResourcePool
 	protected static int s_CurrentStaleResourceCount; //Field offset: 0x0
 	protected static int s_StaleResourceLifetime; //Field offset: 0x4
 	protected static int s_StaleResourceMaxCapacity; //Field offset: 0x8
-	[TupleElementNames(new IL2CPP_TYPE_STRING[] {"resource", "frameIndex"})]
 	protected Dictionary<int, SortedList<ulong, ValueTuple<RTHandle, int>>> m_ResourcePool; //Field offset: 0x10
 	protected List<ulong> m_RemoveList; //Field offset: 0x18
 

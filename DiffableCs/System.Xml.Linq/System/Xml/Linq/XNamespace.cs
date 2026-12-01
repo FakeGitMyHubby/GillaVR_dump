@@ -60,7 +60,6 @@ public sealed class XNamespace
 
 	public static bool op_Equality(XNamespace left, XNamespace right) { }
 
-	[CLSCompliant(False)]
 	public static XNamespace op_Implicit(string namespaceName) { }
 
 	public static bool op_Inequality(XNamespace left, XNamespace right) { }

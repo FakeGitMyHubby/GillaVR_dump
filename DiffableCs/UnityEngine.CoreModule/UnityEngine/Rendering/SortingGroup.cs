@@ -1,11 +1,8 @@
 namespace UnityEngine.Rendering;
 
-[NativeHeader("Runtime/2D/Sorting/SortingGroup.h")]
-[RequireComponent(typeof(Transform))]
 public sealed class SortingGroup : Behaviour
 {
 
-	[StaticAccessor("SortingGroup", 2)]
 	internal static int invalidSortingGroupID
 	{
 		 get { } //Length: 40
@@ -31,7 +28,6 @@ public sealed class SortingGroup : Behaviour
 
 	private static int get_sortingOrder_Injected(nint _unity_self) { }
 
-	[StaticAccessor("SortingGroup", 2)]
 	internal static SortingGroup GetSortingGroupByIndex(int index) { }
 
 	private static nint GetSortingGroupByIndex_Injected(int index) { }

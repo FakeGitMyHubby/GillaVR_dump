@@ -15,8 +15,7 @@ public sealed class TypeDescriptor
 
 	private sealed class AttributeProvider : TypeDescriptionProvider
 	{
-		[DefaultMember("Item")]
-		public class StandardValuesCollection : T, T3
+		public class StandardValuesCollection : T, IEquatable<T>
 		{
 			private ICollection values; //Field offset: 0x10
 			private Array valueArray; //Field offset: 0x18
@@ -156,7 +155,7 @@ public sealed class TypeDescriptor
 
 	}
 
-	private sealed class MemberDescriptorComparer : T3
+	private sealed class MemberDescriptorComparer : IEquatable<T>
 	{
 		public static readonly MemberDescriptorComparer Instance; //Field offset: 0x0
 
@@ -236,7 +235,7 @@ public sealed class TypeDescriptor
 
 		}
 
-		private struct DefaultExtendedTypeDescriptor : T3
+		private struct DefaultExtendedTypeDescriptor : IEquatable<T>
 		{
 			private TypeDescriptionNode _node; //Field offset: 0x0
 			private object _instance; //Field offset: 0x8
@@ -294,7 +293,6 @@ public sealed class TypeDescriptor
 
 	}
 
-	[TypeDescriptionProvider("System.Windows.Forms.ComponentModel.Com2Interop.ComNativeDescriptor, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089")]
 	private sealed class TypeDescriptorComObject
 	{
 
@@ -317,31 +315,25 @@ public sealed class TypeDescriptor
 	private static readonly Guid[] _pipelineFilterKeys; //Field offset: 0x40
 	private static readonly Guid[] _pipelineAttributeFilterKeys; //Field offset: 0x48
 	private static object _internalSyncObject; //Field offset: 0x50
-	[CompilerGenerated]
 	private static RefreshEventHandler Refreshed; //Field offset: 0x58
 
 	public static event RefreshEventHandler Refreshed
 	{
-		[CompilerGenerated]
 		 add { } //Length: 220
-		[CompilerGenerated]
 		 remove { } //Length: 220
 	}
 
-	[Obsolete("This property has been deprecated.  Use a type description provider to supply type information for COM types instead.  http://go.microsoft.com/fwlink/?linkid=14202")]
 	public static IComNativeDescriptorHandler ComNativeDescriptorHandler
 	{
 		 get { } //Length: 164
 		 set { } //Length: 232
 	}
 
-	[EditorBrowsable(2)]
 	public static Type ComObjectType
 	{
 		 get { } //Length: 96
 	}
 
-	[EditorBrowsable(2)]
 	public static Type InterfaceType
 	{
 		 get { } //Length: 96
@@ -356,35 +348,26 @@ public sealed class TypeDescriptor
 
 	private TypeDescriptor() { }
 
-	[CompilerGenerated]
 	public static void add_Refreshed(RefreshEventHandler value) { }
 
-	[EditorBrowsable(2)]
 	public static TypeDescriptionProvider AddAttributes(Type type, Attribute[] attributes) { }
 
-	[EditorBrowsable(2)]
 	public static TypeDescriptionProvider AddAttributes(object instance, Attribute[] attributes) { }
 
-	[EditorBrowsable(2)]
 	public static void AddEditorTable(Type editorBaseType, Hashtable table) { }
 
-	[EditorBrowsable(2)]
 	public static void AddProvider(TypeDescriptionProvider provider, object instance) { }
 
-	[EditorBrowsable(2)]
 	public static void AddProvider(TypeDescriptionProvider provider, Type type) { }
 
-	[EditorBrowsable(2)]
 	public static void AddProviderTransparent(TypeDescriptionProvider provider, object instance) { }
 
-	[EditorBrowsable(2)]
 	public static void AddProviderTransparent(TypeDescriptionProvider provider, Type type) { }
 
 	private static void CheckDefaultProvider(Type type) { }
 
 	private static object ConvertFromInvariantString(Type type, string stringValue) { }
 
-	[EditorBrowsable(2)]
 	public static void CreateAssociation(object primary, object secondary) { }
 
 	public static IDesigner CreateDesigner(IComponent component, Type designerBaseType) { }
@@ -399,34 +382,24 @@ public sealed class TypeDescriptor
 
 	public static PropertyDescriptor CreateProperty(Type componentType, PropertyDescriptor oldPropertyDescriptor, Attribute[] attributes) { }
 
-	[Conditional("DEBUG")]
 	private static void DebugValidate(AttributeCollection attributes, object instance, bool noCustomTypeDesc) { }
 
-	[Conditional("DEBUG")]
 	private static void DebugValidate(EventDescriptorCollection events, object instance, Attribute[] attributes, bool noCustomTypeDesc) { }
 
-	[Conditional("DEBUG")]
 	private static void DebugValidate(AttributeCollection attributes, AttributeCollection debugAttributes) { }
 
-	[Conditional("DEBUG")]
 	private static void DebugValidate(AttributeCollection attributes, Type type) { }
 
-	[Conditional("DEBUG")]
 	private static void DebugValidate(TypeConverter converter, Type type) { }
 
-	[Conditional("DEBUG")]
 	private static void DebugValidate(TypeConverter converter, object instance, bool noCustomTypeDesc) { }
 
-	[Conditional("DEBUG")]
 	private static void DebugValidate(PropertyDescriptorCollection properties, Type type, Attribute[] attributes) { }
 
-	[Conditional("DEBUG")]
 	private static void DebugValidate(PropertyDescriptorCollection properties, object instance, Attribute[] attributes, bool noCustomTypeDesc) { }
 
-	[Conditional("DEBUG")]
 	private static void DebugValidate(Type type, AttributeCollection attributes, AttributeCollection debugAttributes) { }
 
-	[Conditional("DEBUG")]
 	private static void DebugValidate(EventDescriptorCollection events, Type type, Attribute[] attributes) { }
 
 	private static ArrayList FilterMembers(IList members, Attribute[] attributes) { }
@@ -439,33 +412,28 @@ public sealed class TypeDescriptor
 
 	internal static int get_MetadataVersion() { }
 
-	[EditorBrowsable(2)]
 	public static object GetAssociation(Type type, object primary) { }
 
 	public static AttributeCollection GetAttributes(Type componentType) { }
 
 	public static AttributeCollection GetAttributes(object component) { }
 
-	[EditorBrowsable(2)]
 	public static AttributeCollection GetAttributes(object component, bool noCustomTypeDesc) { }
 
 	internal static IDictionary GetCache(object instance) { }
 
-	[EditorBrowsable(2)]
 	public static string GetClassName(object component, bool noCustomTypeDesc) { }
 
 	public static string GetClassName(object component) { }
 
 	public static string GetClassName(Type componentType) { }
 
-	[EditorBrowsable(2)]
 	public static string GetComponentName(object component, bool noCustomTypeDesc) { }
 
 	public static string GetComponentName(object component) { }
 
 	public static TypeConverter GetConverter(object component) { }
 
-	[EditorBrowsable(2)]
 	public static TypeConverter GetConverter(object component, bool noCustomTypeDesc) { }
 
 	public static TypeConverter GetConverter(Type type) { }
@@ -474,12 +442,10 @@ public sealed class TypeDescriptor
 
 	public static EventDescriptor GetDefaultEvent(Type componentType) { }
 
-	[EditorBrowsable(2)]
 	public static EventDescriptor GetDefaultEvent(object component, bool noCustomTypeDesc) { }
 
 	public static PropertyDescriptor GetDefaultProperty(Type componentType) { }
 
-	[EditorBrowsable(2)]
 	public static PropertyDescriptor GetDefaultProperty(object component, bool noCustomTypeDesc) { }
 
 	public static PropertyDescriptor GetDefaultProperty(object component) { }
@@ -490,7 +456,6 @@ public sealed class TypeDescriptor
 
 	public static object GetEditor(object component, Type editorBaseType) { }
 
-	[EditorBrowsable(2)]
 	public static object GetEditor(object component, Type editorBaseType, bool noCustomTypeDesc) { }
 
 	public static object GetEditor(Type type, Type editorBaseType) { }
@@ -503,10 +468,8 @@ public sealed class TypeDescriptor
 
 	public static EventDescriptorCollection GetEvents(object component) { }
 
-	[EditorBrowsable(2)]
 	public static EventDescriptorCollection GetEvents(object component, bool noCustomTypeDesc) { }
 
-	[EditorBrowsable(2)]
 	public static EventDescriptorCollection GetEvents(object component, Attribute[] attributes, bool noCustomTypeDesc) { }
 
 	internal static ICustomTypeDescriptor GetExtendedDescriptor(object component) { }
@@ -525,25 +488,20 @@ public sealed class TypeDescriptor
 
 	public static PropertyDescriptorCollection GetProperties(object component) { }
 
-	[EditorBrowsable(2)]
 	public static PropertyDescriptorCollection GetProperties(object component, bool noCustomTypeDesc) { }
 
 	public static PropertyDescriptorCollection GetProperties(object component, Attribute[] attributes) { }
 
 	private static PropertyDescriptorCollection GetPropertiesImpl(object component, Attribute[] attributes, bool noCustomTypeDesc, bool noAttributes) { }
 
-	[EditorBrowsable(2)]
 	public static TypeDescriptionProvider GetProvider(Type type) { }
 
-	[EditorBrowsable(2)]
 	public static TypeDescriptionProvider GetProvider(object instance) { }
 
 	internal static TypeDescriptionProvider GetProviderRecursive(Type type) { }
 
-	[EditorBrowsable(2)]
 	public static Type GetReflectionType(Type type) { }
 
-	[EditorBrowsable(2)]
 	public static Type GetReflectionType(object instance) { }
 
 	private static TypeDescriptionNode NodeFor(Type type) { }
@@ -578,25 +536,18 @@ public sealed class TypeDescriptor
 
 	public static void Refresh(Module module) { }
 
-	[CompilerGenerated]
 	public static void remove_Refreshed(RefreshEventHandler value) { }
 
-	[EditorBrowsable(2)]
 	public static void RemoveAssociation(object primary, object secondary) { }
 
-	[EditorBrowsable(2)]
 	public static void RemoveAssociations(object primary) { }
 
-	[EditorBrowsable(2)]
 	public static void RemoveProvider(TypeDescriptionProvider provider, Type type) { }
 
-	[EditorBrowsable(2)]
 	public static void RemoveProvider(TypeDescriptionProvider provider, object instance) { }
 
-	[EditorBrowsable(2)]
 	public static void RemoveProviderTransparent(TypeDescriptionProvider provider, Type type) { }
 
-	[EditorBrowsable(2)]
 	public static void RemoveProviderTransparent(TypeDescriptionProvider provider, object instance) { }
 
 	public static void set_ComNativeDescriptorHandler(IComNativeDescriptorHandler value) { }
@@ -605,7 +556,6 @@ public sealed class TypeDescriptor
 
 	public static void SortDescriptorArray(IList infos) { }
 
-	[Conditional("DEBUG")]
 	internal static void Trace(string message, object[] args) { }
 
 }

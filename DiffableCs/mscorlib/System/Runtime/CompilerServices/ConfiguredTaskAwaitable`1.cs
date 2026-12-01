@@ -1,10 +1,8 @@
 namespace System.Runtime.CompilerServices;
 
-[IsReadOnly]
 public struct ConfiguredTaskAwaitable`1
 {
-	[IsReadOnly]
-	public struct ConfiguredTaskAwaiter : T, T
+	public struct ConfiguredTaskAwaiter : T, IElementReaderWriter<TSize>
 	{
 		internal readonly Task m_task; //Field offset: 0x0
 		internal readonly bool m_continueOnCapturedContext; //Field offset: 0x8
@@ -18,7 +16,6 @@ public struct ConfiguredTaskAwaitable`1
 
 		public bool get_IsCompleted() { }
 
-		[StackTraceHidden]
 		public void GetResult() { }
 
 		public void OnCompleted(Action continuation) { }

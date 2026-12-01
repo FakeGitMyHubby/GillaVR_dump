@@ -1,6 +1,5 @@
 namespace UnityEngine.TextCore.Text;
 
-[ExcludeFromDocs]
 public struct FontAssetCreationEditorSettings
 {
 	public string sourceFontFileGUID; //Field offset: 0x0

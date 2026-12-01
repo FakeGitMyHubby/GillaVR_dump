@@ -1,6 +1,5 @@
 namespace UnityEngine.UIElements;
 
-[UxmlObject]
 public abstract class Binding
 {
 	private bool m_Dirty; //Field offset: 0x10
@@ -11,7 +10,6 @@ public abstract class Binding
 		 get { } //Length: 8
 	}
 
-	[CreateProperty]
 	public BindingUpdateTrigger updateTrigger
 	{
 		 get { } //Length: 8

@@ -1,12 +1,12 @@
 namespace System.IO;
 
-internal abstract class Iterator`1 : T, T, T, T, T
+internal abstract class Iterator`1 : T, IEnumerable<object>, T, IEnumerable<Object>, T
 {
 	private int _threadId; //Field offset: 0x0
 	internal int state; //Field offset: 0x0
-	internal TSource current; //Field offset: 0x0
+	internal T current; //Field offset: 0x0
 
-	public TSource Current
+	public T Current
 	{
 		 get { } //Length: 8
 	}
@@ -18,15 +18,15 @@ internal abstract class Iterator`1 : T, T, T, T, T
 
 	public Iterator`1() { }
 
-	protected abstract Iterator<TSource> Clone() { }
+	protected abstract Iterator<T> Clone() { }
 
 	public void Dispose() { }
 
 	protected virtual void Dispose(bool disposing) { }
 
-	public TSource get_Current() { }
+	public T get_Current() { }
 
-	public IEnumerator<TSource> GetEnumerator() { }
+	public IEnumerator<T> GetEnumerator() { }
 
 	public abstract bool MoveNext() { }
 

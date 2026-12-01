@@ -1,6 +1,5 @@
 namespace System.Security.Cryptography;
 
-[ComVisible(True)]
 public class RSAOAEPKeyExchangeDeformatter : AsymmetricKeyExchangeDeformatter
 {
 	private RSA _rsaKey; //Field offset: 0x10

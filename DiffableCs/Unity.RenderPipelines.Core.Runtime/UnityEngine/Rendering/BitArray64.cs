@@ -1,10 +1,7 @@
 namespace UnityEngine.Rendering;
 
-[DebuggerDisplay("{this.GetType().Name} {humanizedData}")]
-[DefaultMember("Item")]
-public struct BitArray64 : T
+public struct BitArray64 : IEquatable<ValueTask<TResult>>
 {
-	[SerializeField]
 	private ulong data; //Field offset: 0x0
 
 	public bool allFalse

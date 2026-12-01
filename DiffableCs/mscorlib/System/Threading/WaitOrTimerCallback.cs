@@ -1,6 +1,5 @@
 namespace System.Threading;
 
-[ComVisible(True)]
 public delegate WaitOrTimerCallback
 {
 

@@ -1,9 +1,8 @@
 namespace Photon.Realtime;
 
-[Extension]
 public static class MatchmakingExtensions
 {
-	private struct <<ReconnectToRoomAsync>b__0>d : IEnumerator<SkinnedMeshRenderer>
+	private struct <<ReconnectToRoomAsync>b__0>d : T
 	{
 		public int <>1__state; //Field offset: 0x0
 		public AsyncTaskMethodBuilder<RealtimeClient> <>t__builder; //Field offset: 0x8
@@ -16,15 +15,12 @@ public static class MatchmakingExtensions
 
 		private void MoveNext() { }
 
-		[DebuggerHidden]
 		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass1_0
 	{
-		[CompilerGenerated]
 		private sealed class <>c
 		{
 			public static readonly <>c <>9; //Field offset: 0x0
@@ -65,29 +61,23 @@ public static class MatchmakingExtensions
 
 		public <>c__DisplayClass1_0() { }
 
-		[AsyncStateMachine(typeof(<<ConnectToRoomAsync>b__0>d))]
 		internal Task<RealtimeClient> <ConnectToRoomAsync>b__0() { }
 
 	}
 
 
-	[Extension]
 	private static EnterRoomArgs BuildEnterRoomArgs(MatchmakingArguments arguments) { }
 
-	[Extension]
 	private static JoinRandomRoomArgs BuildJoinRandomRoomArgs(MatchmakingArguments arguments) { }
 
-	[Extension]
 	public static Task<RealtimeClient> ConnectToRoomAsync(RealtimeClient client, MatchmakingArguments arguments) { }
 
 	public static Task<RealtimeClient> ConnectToRoomAsync(MatchmakingArguments arguments, RealtimeClient client = null) { }
 
-	[Extension]
 	public static Task<RealtimeClient> ReconnectToRoomAsync(RealtimeClient client, MatchmakingArguments arguments) { }
 
 	public static Task<RealtimeClient> ReconnectToRoomAsync(MatchmakingArguments arguments, RealtimeClient client = null) { }
 
-	[Extension]
 	private static EnterRoomArgs SetRoomName(EnterRoomArgs args, string roomName) { }
 
 }

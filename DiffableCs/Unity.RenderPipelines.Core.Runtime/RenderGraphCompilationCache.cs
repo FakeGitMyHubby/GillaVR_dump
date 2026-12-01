@@ -6,7 +6,7 @@ internal class RenderGraphCompilationCache
 	{
 		public int hash; //Field offset: 0x0
 		public int lastFrameUsed; //Field offset: 0x0
-		public T compiledGraph; //Field offset: 0x0
+		public TWebSocketReceiveResult compiledGraph; //Field offset: 0x0
 
 	}
 
@@ -28,7 +28,7 @@ internal class RenderGraphCompilationCache
 
 	public bool GetCompilationCache(int hash, int frameIndex, out CompilerContextData outGraph) { }
 
-	private static int HashEntryComparer(HashEntry<T> a, HashEntry<T> b) { }
+	private static int HashEntryComparer(HashEntry<TWebSocketReceiveResultGetter> a, HashEntry<TWebSocketReceiveResultGetter> b) { }
 
 }
 

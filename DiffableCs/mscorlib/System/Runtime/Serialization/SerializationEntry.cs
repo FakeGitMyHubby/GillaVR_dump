@@ -1,6 +1,5 @@
 namespace System.Runtime.Serialization;
 
-[IsReadOnly]
 public struct SerializationEntry
 {
 	private readonly string _name; //Field offset: 0x0

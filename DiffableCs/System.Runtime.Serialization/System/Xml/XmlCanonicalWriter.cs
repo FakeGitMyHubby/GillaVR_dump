@@ -15,7 +15,7 @@ internal sealed class XmlCanonicalWriter
 
 	}
 
-	private class AttributeSorter : T
+	private class AttributeSorter : List<LigatureSubstitutionRecord>
 	{
 		private XmlCanonicalWriter writer; //Field offset: 0x10
 
@@ -36,7 +36,6 @@ internal sealed class XmlCanonicalWriter
 
 	}
 
-	[DefaultMember("Item")]
 	private class IntArray
 	{
 		private int[] array; //Field offset: 0x10

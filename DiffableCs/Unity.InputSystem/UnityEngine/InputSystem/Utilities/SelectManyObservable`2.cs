@@ -1,8 +1,7 @@
 namespace UnityEngine.InputSystem.Utilities;
 
-internal class SelectManyObservable`2 : Action<TResult>
+internal class SelectManyObservable`2 : T
 {
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass6_0`1
 	{
 		public IDisposable subscription; //Field offset: 0x0

@@ -1,8 +1,6 @@
 namespace Fusion;
 
-[IsByRefLike]
-[Obsolete("Types with embedded references are not supported in this version of your compiler.", True)]
-internal struct RpcBuilder : Action<Speaker>
+internal struct RpcBuilder : T
 {
 	public readonly Simulation Simulation; //Field offset: 0x0
 	internal readonly RpcMeta RpcMeta; //Field offset: 0x8

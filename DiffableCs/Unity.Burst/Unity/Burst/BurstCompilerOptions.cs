@@ -121,12 +121,9 @@ public sealed class BurstCompilerOptions
 	private bool _enableBurstTimings; //Field offset: 0x13
 	private bool _enableBurstDebug; //Field offset: 0x14
 	private bool _forceEnableBurstSafetyChecks; //Field offset: 0x15
-	[CompilerGenerated]
 	private readonly bool <IsGlobal>k__BackingField; //Field offset: 0x16
-	[CompilerGenerated]
 	private Action <OptionsChanged>k__BackingField; //Field offset: 0x18
 
-	[Obsolete("This property is no longer used and will be removed in a future major release")]
 	public bool DisableOptimizations
 	{
 		 get { } //Length: 8
@@ -163,7 +160,6 @@ public sealed class BurstCompilerOptions
 		 set { } //Length: 48
 	}
 
-	[Obsolete("This property is no longer used and will be removed in a future major release. Use the [BurstCompile(FloatMode = FloatMode.Fast)] on the method directly to enable this feature")]
 	public bool EnableFastMath
 	{
 		 get { } //Length: 8
@@ -183,15 +179,12 @@ public sealed class BurstCompilerOptions
 
 	private bool IsGlobal
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
 	}
 
 	internal Action OptionsChanged
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		 set { } //Length: 8
 	}
 
@@ -232,10 +225,8 @@ public sealed class BurstCompilerOptions
 
 	public bool get_IsEnabled() { }
 
-	[CompilerGenerated]
 	private bool get_IsGlobal() { }
 
-	[CompilerGenerated]
 	internal Action get_OptionsChanged() { }
 
 	internal bool get_RequiresSynchronousCompilation() { }
@@ -272,7 +263,6 @@ public sealed class BurstCompilerOptions
 
 	public void set_ForceEnableBurstSafetyChecks(bool value) { }
 
-	[CompilerGenerated]
 	internal void set_OptionsChanged(Action value) { }
 
 	private static bool TryGetAttribute(Assembly assembly, out BurstCompileAttribute attribute) { }

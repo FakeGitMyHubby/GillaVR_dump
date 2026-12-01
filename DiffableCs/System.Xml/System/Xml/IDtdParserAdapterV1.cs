@@ -1,6 +1,6 @@
 namespace System.Xml;
 
-internal interface IDtdParserAdapterV1 : T, Action<ConsumeItemResult>
+internal interface IDtdParserAdapterV1 : IList<Quaternion>, T
 {
 
 	public bool Namespaces

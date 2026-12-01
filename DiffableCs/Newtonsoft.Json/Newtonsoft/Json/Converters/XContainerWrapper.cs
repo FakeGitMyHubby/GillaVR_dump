@@ -1,10 +1,7 @@
 namespace Newtonsoft.Json.Converters;
 
-[Nullable(0)]
-[NullableContext(1)]
 internal class XContainerWrapper : XObjectWrapper
 {
-	[Nullable(new IL2CPP_TYPE_U1[] {2, 1})]
 	private List<IXmlNode> _childNodes; //Field offset: 0x18
 
 	public override List<IXmlNode> ChildNodes
@@ -22,10 +19,8 @@ internal class XContainerWrapper : XObjectWrapper
 		 get { } //Length: 40
 	}
 
-	[Nullable(2)]
 	public override IXmlNode ParentNode
 	{
-		[NullableContext(2)]
 		 get { } //Length: 68
 	}
 
@@ -39,7 +34,6 @@ internal class XContainerWrapper : XObjectWrapper
 
 	protected virtual bool get_HasChildNodes() { }
 
-	[NullableContext(2)]
 	public override IXmlNode get_ParentNode() { }
 
 	internal static IXmlNode WrapNode(XObject node) { }

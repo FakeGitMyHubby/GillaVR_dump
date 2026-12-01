@@ -1,7 +1,6 @@
 //Type is in global namespace
 
-[CompilerGenerated]
-private sealed class <GetEnabledRegions>d__3 : T
+private sealed class <GetEnabledRegions>d__3 : PlayFabRequestEvent<RegisterPlayFabUserRequest>
 {
 	public int <>1__state; //Field offset: 0x10
 	public AsyncTaskMethodBuilder<List<RegionInfo>> <>t__builder; //Field offset: 0x18
@@ -24,7 +23,6 @@ private sealed class <GetEnabledRegions>d__3 : T
 
 	private void MoveNext() { }
 
-	[DebuggerHidden]
 	private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 }

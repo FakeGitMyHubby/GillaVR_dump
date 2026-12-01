@@ -1,7 +1,5 @@
 namespace TMPro;
 
-[ExcludeFromPreset]
-[TMPHelpURL("FontAssets")]
 public class TMP_FontAsset : TMP_Asset
 {
 	public struct FontReference
@@ -34,58 +32,34 @@ public class TMP_FontAsset : TMP_Asset
 	private static List<Texture2D> k_FontAssets_AtlasTexturesUpdateQueue; //Field offset: 0x78
 	private static HashSet<EntityId> k_FontAssets_AtlasTexturesUpdateQueueLookup; //Field offset: 0x80
 	internal static uint[] k_GlyphIndexArray; //Field offset: 0x88
-	[SerializeField]
 	internal string m_SourceFontFileGUID; //Field offset: 0xA0
-	[SerializeField]
 	internal FontAssetCreationSettings m_CreationSettings; //Field offset: 0xA8
-	[SerializeField]
 	private Font m_SourceFontFile; //Field offset: 0x108
-	[SerializeField]
 	private string m_SourceFontFilePath; //Field offset: 0x110
-	[SerializeField]
 	private AtlasPopulationMode m_AtlasPopulationMode; //Field offset: 0x118
-	[SerializeField]
 	internal bool InternalDynamicOS; //Field offset: 0x11C
 	private int m_FamilyNameHashCode; //Field offset: 0x120
 	private int m_StyleNameHashCode; //Field offset: 0x124
-	[SerializeField]
 	internal List<Glyph> m_GlyphTable; //Field offset: 0x128
 	internal Dictionary<uint, Glyph> m_GlyphLookupDictionary; //Field offset: 0x130
-	[SerializeField]
 	internal List<TMP_Character> m_CharacterTable; //Field offset: 0x138
 	internal Dictionary<uint, TMP_Character> m_CharacterLookupDictionary; //Field offset: 0x140
 	internal Texture2D m_AtlasTexture; //Field offset: 0x148
-	[SerializeField]
 	internal Texture2D[] m_AtlasTextures; //Field offset: 0x150
-	[SerializeField]
 	internal int m_AtlasTextureIndex; //Field offset: 0x158
-	[SerializeField]
 	private bool m_IsMultiAtlasTexturesEnabled; //Field offset: 0x15C
-	[SerializeField]
 	private bool m_GetFontFeatures; //Field offset: 0x15D
-	[SerializeField]
 	private bool m_ClearDynamicDataOnBuild; //Field offset: 0x15E
-	[SerializeField]
 	internal int m_AtlasWidth; //Field offset: 0x160
-	[SerializeField]
 	internal int m_AtlasHeight; //Field offset: 0x164
-	[SerializeField]
 	internal int m_AtlasPadding; //Field offset: 0x168
-	[SerializeField]
 	internal GlyphRenderMode m_AtlasRenderMode; //Field offset: 0x16C
-	[SerializeField]
 	private List<GlyphRect> m_UsedGlyphRects; //Field offset: 0x170
-	[SerializeField]
 	private List<GlyphRect> m_FreeGlyphRects; //Field offset: 0x178
-	[SerializeField]
 	internal TMP_FontFeatureTable m_FontFeatureTable; //Field offset: 0x180
-	[SerializeField]
 	internal bool m_ShouldReimportFontFeatures; //Field offset: 0x188
-	[SerializeField]
 	internal List<TMP_FontAsset> m_FallbackFontAssetTable; //Field offset: 0x190
-	[SerializeField]
 	private TMP_FontWeightPair[] m_FontWeightTable; //Field offset: 0x198
-	[SerializeField]
 	private TMP_FontWeightPair[] fontWeights; //Field offset: 0x1A0
 	public float normalStyle; //Field offset: 0x1A8
 	public float normalSpacingOffset; //Field offset: 0x1AC
@@ -94,16 +68,10 @@ public class TMP_FontAsset : TMP_Asset
 	public byte italicStyle; //Field offset: 0x1B8
 	public byte tabSize; //Field offset: 0x1B9
 	internal bool IsFontAssetLookupTablesDirty; //Field offset: 0x1BA
-	[SerializeField]
 	private FaceInfo_Legacy m_fontInfo; //Field offset: 0x1C0
-	[SerializeField]
 	internal List<TMP_Glyph> m_glyphInfoList; //Field offset: 0x1C8
-	[FormerlySerializedAs("m_kerningInfo")]
-	[SerializeField]
 	internal KerningTable m_KerningTable; //Field offset: 0x1D0
-	[SerializeField]
 	private List<TMP_FontAsset> fallbackFontAssets; //Field offset: 0x1D8
-	[SerializeField]
 	public Texture2D atlas; //Field offset: 0x1E0
 	private List<Glyph> m_GlyphsToRender; //Field offset: 0x1E8
 	private List<Glyph> m_GlyphsRendered; //Field offset: 0x1F0
@@ -203,7 +171,6 @@ public class TMP_FontAsset : TMP_Asset
 		internal set { } //Length: 16
 	}
 
-	[Obsolete("The fontInfo property and underlying type is now obsolete. Please use the faceInfo property and FaceInfo type instead.")]
 	public FaceInfo_Legacy fontInfo
 	{
 		 get { } //Length: 8

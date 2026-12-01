@@ -1,11 +1,6 @@
 namespace UnityEngine.Audio;
 
-[NativeHeader("Runtime/Director/Core/HPlayable.h")]
-[NativeHeader("Modules/Audio/Public/ScriptBindings/AudioMixerPlayable.bindings.h")]
-[NativeHeader("Modules/Audio/Public/Director/AudioMixerPlayable.h")]
-[RequiredByNativeCode]
-[StaticAccessor("AudioMixerPlayableBindings", 2)]
-public struct AudioMixerPlayable : IEquatable<T>
+public struct AudioMixerPlayable : T
 {
 	private PlayableHandle m_Handle; //Field offset: 0x0
 

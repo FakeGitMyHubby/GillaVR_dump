@@ -20,7 +20,6 @@ public static class RenderingUtils
 		 get { } //Length: 408
 	}
 
-	[Obsolete("Use Blitter.BlitCameraTexture instead of CommandBuffer.DrawMesh(fullscreenMesh, ...). #from(2022.2)")]
 	public static Mesh fullscreenMesh
 	{
 		 get { } //Length: 1484
@@ -47,22 +46,16 @@ public static class RenderingUtils
 
 	public static DrawingSettings CreateDrawingSettings(ShaderTagId shaderTagId, ref RenderingData renderingData, SortingCriteria sortingCriteria) { }
 
-	[Conditional("DEVELOPMENT_BUILD")]
-	[Conditional("UNITY_EDITOR")]
 	internal static void CreateRendererListObjectsWithError(RenderGraph renderGraph, ref CullingResults cullResults, Camera camera, FilteringSettings filterSettings, SortingCriteria sortFlags, ref RendererListHandle rl) { }
 
 	internal static void CreateRendererListWithRenderStateBlock(RenderGraph renderGraph, ref CullingResults cullResults, DrawingSettings ds, FilteringSettings fs, RenderStateBlock rsb, ref RendererListHandle rl) { }
 
-	[Conditional("DEVELOPMENT_BUILD")]
-	[Conditional("UNITY_EDITOR")]
 	internal static void CreateRendererParamsObjectsWithError(ref CullingResults cullResults, Camera camera, FilteringSettings filterSettings, SortingCriteria sortFlags, ref RendererListParams param) { }
 
 	internal static RTHandleAllocInfo CreateRTHandleAllocInfo(in RenderTextureDescriptor descriptor, FilterMode filterMode, TextureWrapMode wrapMode, int anisoLevel, float mipMapBias, string name) { }
 
 	internal static RTHandleAllocInfo CreateRTHandleAllocInfo(in TextureDesc descriptor, string name) { }
 
-	[Conditional("DEVELOPMENT_BUILD")]
-	[Conditional("UNITY_EDITOR")]
 	internal static void DrawRendererListObjectsWithError(RasterCommandBuffer cmd, ref RendererList rl) { }
 
 	internal static AttachmentDescriptor get_emptyAttachment() { }
@@ -95,13 +88,10 @@ public static class RenderingUtils
 
 	public static bool ReAllocateHandleIfNeeded(ref RTHandle handle, TextureDesc descriptor, string name) { }
 
-	[Obsolete("This method will be removed in a future release. Please use ReAllocateHandleIfNeeded instead. #from(2023.3)")]
 	public static bool ReAllocateIfNeeded(ref RTHandle handle, ScaleFunc scaleFunc, in RenderTextureDescriptor descriptor, FilterMode filterMode = null, TextureWrapMode wrapMode = null, bool isShadowMap = null, int anisoLevel = null, float mipMapBias = null, string name = null) { }
 
-	[Obsolete("This method will be removed in a future release. Please use ReAllocateHandleIfNeeded instead. #from(2023.3)")]
 	public static bool ReAllocateIfNeeded(ref RTHandle handle, Vector2 scaleFactor, in RenderTextureDescriptor descriptor, FilterMode filterMode = null, TextureWrapMode wrapMode = null, bool isShadowMap = null, int anisoLevel = null, float mipMapBias = null, string name = null) { }
 
-	[Obsolete("This method will be removed in a future release. Please use ReAllocateHandleIfNeeded instead. #from(2023.3)")]
 	public static bool ReAllocateIfNeeded(ref RTHandle handle, in RenderTextureDescriptor descriptor, FilterMode filterMode = null, TextureWrapMode wrapMode = null, bool isShadowMap = null, int anisoLevel = null, float mipMapBias = null, string name = null) { }
 
 	internal static bool RTHandleNeedsReAlloc(RTHandle handle, in TextureDesc descriptor, bool scaled) { }
@@ -118,7 +108,6 @@ public static class RenderingUtils
 
 	internal static bool ShouldDepthAttachmentBindMS() { }
 
-	[Obsolete("Use SystemInfo.IsFormatSupported instead. #from(2023.2)")]
 	public static bool SupportsGraphicsFormat(GraphicsFormat format, FormatUsage usage) { }
 
 	internal static bool SupportsLightLayers(GraphicsDeviceType type) { }

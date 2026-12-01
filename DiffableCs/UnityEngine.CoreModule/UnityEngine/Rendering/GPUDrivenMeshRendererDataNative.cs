@@ -1,6 +1,5 @@
 namespace UnityEngine.Rendering;
 
-[UsedByNativeCode]
 internal struct GPUDrivenMeshRendererDataNative
 {
 	public EntityId* renderer; //Field offset: 0x0

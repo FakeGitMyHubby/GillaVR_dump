@@ -1,7 +1,6 @@
 namespace System;
 
-[IsReadOnly]
-public struct bool : T, TValue, T, T
+public struct bool : T, Func<int, string, TMP_ColorGradient>, T, Func<int, string, TMP_SpriteAsset>
 {
 	public static readonly string TrueString; //Field offset: 0x0
 	public static readonly string FalseString; //Field offset: 0x8
@@ -15,7 +14,6 @@ public struct bool : T, TValue, T, T
 
 	public override bool Equals(object obj) { }
 
-	[NonVersionable]
 	public bool Equals(bool obj) { }
 
 	public override int GetHashCode() { }

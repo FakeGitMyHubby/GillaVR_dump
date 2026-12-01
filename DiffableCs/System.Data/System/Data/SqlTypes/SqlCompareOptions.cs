@@ -1,6 +1,5 @@
 namespace System.Data.SqlTypes;
 
-[Flags]
 public enum SqlCompareOptions : int
 {
 	None = null,

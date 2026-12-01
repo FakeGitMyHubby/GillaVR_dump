@@ -1,6 +1,6 @@
 namespace UnityEngine.Rendering;
 
-internal class LODGroupDataSystem : IEnumerable<T>
+internal class LODGroupDataSystem : T
 {
 	private NativeList<LODGroupData> m_LODGroupData; //Field offset: 0x10
 	private NativeParallelHashMap<EntityId, GPUInstanceIndex> m_LODGroupDataHash; //Field offset: 0x18

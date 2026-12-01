@@ -12,7 +12,6 @@ internal sealed class EventLogger
 
 	private EventLogger() { }
 
-	[Obsolete("For System.Runtime.dll use only. Call FxTrace.EventLog instead")]
 	public EventLogger(string eventLogSourceName, DiagnosticTraceBase diagnosticTrace) { }
 
 	private static EventLogEntryType EventLogEntryTypeFromEventType(TraceEventType type) { }

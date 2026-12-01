@@ -1,6 +1,6 @@
 namespace Mono.Globalization.Unicode;
 
-internal class ContractionComparer : T
+internal class ContractionComparer : Func<byte[], NetAddress, bool>
 {
 	public static readonly ContractionComparer Instance; //Field offset: 0x0
 

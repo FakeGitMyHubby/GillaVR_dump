@@ -1,6 +1,5 @@
 namespace System.Text;
 
-[ComVisible(True)]
 public abstract class Encoding : T
 {
 	private sealed class Decoder : DecoderNLS
@@ -21,7 +20,7 @@ public abstract class Encoding : T
 
 	}
 
-	internal class DefaultDecoder : Decoder, T, T
+	internal class DefaultDecoder : Decoder, T, IConstructor<Rect>
 	{
 		private Encoding m_encoding; //Field offset: 0x20
 		private bool m_hasInitializedEncoding; //Field offset: 0x28
@@ -48,7 +47,7 @@ public abstract class Encoding : T
 
 	}
 
-	internal class DefaultEncoder : Encoder, T, T
+	internal class DefaultEncoder : Encoder, T, IConstructor<Ratio>
 	{
 		private Encoding m_encoding; //Field offset: 0x20
 		private bool m_hasInitializedEncoding; //Field offset: 0x28
@@ -135,11 +134,8 @@ public abstract class Encoding : T
 	internal int m_codePage; //Field offset: 0x10
 	internal CodePageDataItem dataItem; //Field offset: 0x18
 	internal bool m_deserializedFromEverett; //Field offset: 0x20
-	[OptionalField(VersionAdded = 2)]
 	private bool m_isReadOnly; //Field offset: 0x21
-	[OptionalField(VersionAdded = 2)]
 	internal EncoderFallback encoderFallback; //Field offset: 0x28
-	[OptionalField(VersionAdded = 2)]
 	internal DecoderFallback decoderFallback; //Field offset: 0x30
 
 	public static Encoding ASCII
@@ -157,7 +153,6 @@ public abstract class Encoding : T
 		 get { } //Length: 8
 	}
 
-	[ComVisible(False)]
 	public DecoderFallback DecoderFallback
 	{
 		 get { } //Length: 8
@@ -169,7 +164,6 @@ public abstract class Encoding : T
 		 get { } //Length: 140
 	}
 
-	[ComVisible(False)]
 	public EncoderFallback EncoderFallback
 	{
 		 get { } //Length: 8
@@ -186,7 +180,6 @@ public abstract class Encoding : T
 		 get { } //Length: 152
 	}
 
-	[ComVisible(False)]
 	public bool IsReadOnly
 	{
 		 get { } //Length: 8
@@ -231,7 +224,6 @@ public abstract class Encoding : T
 
 	protected Encoding(int codePage) { }
 
-	[ComVisible(False)]
 	public virtual object Clone() { }
 
 	private static Encoding CreateDefaultEncoding() { }
@@ -282,14 +274,10 @@ public abstract class Encoding : T
 
 	public abstract int GetByteCount(char[] chars, int index, int count) { }
 
-	[CLSCompliant(False)]
-	[ComVisible(False)]
 	public virtual int GetByteCount(char* chars, int count) { }
 
 	internal virtual int GetByteCount(char* chars, int count, EncoderNLS encoder) { }
 
-	[CLSCompliant(False)]
-	[ComVisible(False)]
 	public virtual int GetBytes(char* chars, int charCount, byte* bytes, int byteCount) { }
 
 	public virtual int GetBytes(string s, int charIndex, int charCount, byte[] bytes, int byteIndex) { }
@@ -310,8 +298,6 @@ public abstract class Encoding : T
 
 	public abstract int GetCharCount(byte[] bytes, int index, int count) { }
 
-	[CLSCompliant(False)]
-	[ComVisible(False)]
 	public virtual int GetCharCount(byte* bytes, int count) { }
 
 	internal virtual int GetCharCount(byte* bytes, int count, DecoderNLS decoder) { }
@@ -320,8 +306,6 @@ public abstract class Encoding : T
 
 	public abstract int GetChars(byte[] bytes, int byteIndex, int byteCount, char[] chars, int charIndex) { }
 
-	[CLSCompliant(False)]
-	[ComVisible(False)]
 	public virtual int GetChars(byte* bytes, int byteCount, char* chars, int charCount) { }
 
 	internal virtual int GetChars(byte* bytes, int byteCount, char* chars, int charCount, DecoderNLS decoder) { }
@@ -356,21 +340,16 @@ public abstract class Encoding : T
 
 	public string GetString(ReadOnlySpan<byte> bytes) { }
 
-	[CLSCompliant(False)]
-	[ComVisible(False)]
 	public string GetString(byte* bytes, int byteCount) { }
 
 	internal void OnDeserialized() { }
 
-	[OnDeserialized]
 	private void OnDeserialized(StreamingContext ctx) { }
 
 	internal void OnDeserializing() { }
 
-	[OnDeserializing]
 	private void OnDeserializing(StreamingContext ctx) { }
 
-	[OnSerializing]
 	private void OnSerializing(StreamingContext ctx) { }
 
 	internal void SerializeEncoding(SerializationInfo info, StreamingContext context) { }

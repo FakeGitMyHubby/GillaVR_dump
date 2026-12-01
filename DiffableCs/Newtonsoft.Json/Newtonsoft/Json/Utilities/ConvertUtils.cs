@@ -1,10 +1,7 @@
 namespace Newtonsoft.Json.Utilities;
 
-[Nullable(0)]
-[NullableContext(1)]
 internal static class ConvertUtils
 {
-	[NullableContext(0)]
 	internal enum ConvertResult : int
 	{
 		Success = null,
@@ -13,10 +10,8 @@ internal static class ConvertUtils
 		NoValidConversion = null,
 	}
 
-	[NullableContext(0)]
 	private static class EmptyArrayContainer`1
 	{
-		[Nullable(1)]
 		public static readonly T[] Empty; //Field offset: 0x0
 
 		private static EmptyArrayContainer`1() { }
@@ -25,7 +20,6 @@ internal static class ConvertUtils
 
 	private static readonly Dictionary<Type, PrimitiveTypeCode> TypeCodeMap; //Field offset: 0x0
 	private static readonly TypeInformation[] PrimitiveTypeCodes; //Field offset: 0x8
-	[Nullable(new IL2CPP_TYPE_U1[] {1, 0, 1, 1, 2, 2, 2})]
 	private static readonly ThreadSafeStore<StructMultiKey<Type, Type>, Func<object, object>> CastConverters; //Field offset: 0x10
 
 	private static ConvertUtils() { }
@@ -34,7 +28,6 @@ internal static class ConvertUtils
 
 	public static object ConvertOrCast(object initialValue, CultureInfo culture, Type targetType) { }
 
-	[NullableContext(2)]
 	private static Func<object, object> CreateCastConverter(StructMultiKey<Type, Type> t) { }
 
 	public static ParseResult DecimalTryParse(char[] chars, int start, int length, out decimal value) { }

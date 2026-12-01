@@ -1,9 +1,7 @@
 namespace Newtonsoft.Json;
 
-[Obsolete("JSON Schema validation has been moved to its own package. See https://www.newtonsoft.com/jsonschema for more details.")]
-public class JsonValidatingReader : JsonReader, ArrayHelper<XmlDictionaryString, double>
+public class JsonValidatingReader : JsonReader, T
 {
-	[CompilerGenerated]
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
@@ -31,23 +29,18 @@ public class JsonValidatingReader : JsonReader, ArrayHelper<XmlDictionaryString,
 
 	private class SchemaScope
 	{
-		[CompilerGenerated]
-		private struct <WriteValueNotNullAsync>d__110 : T
+		private struct <WriteValueNotNullAsync>d__110 : KeyValuePair<uint, NetworkInputMeta>
 		{
 			public int <>1__state; //Field offset: 0x0
 			public AsyncTaskMethodBuilder <>t__builder; //Field offset: 0x8
-			[Nullable(0)]
 			public Task task; //Field offset: 0x20
-			[Nullable(0)]
 			public JsonTextWriter <>4__this; //Field offset: 0x28
-			[Nullable(0)]
 			public Uri value; //Field offset: 0x30
 			public CancellationToken cancellationToken; //Field offset: 0x38
 			private ConfiguredTaskAwaiter <>u__1; //Field offset: 0x40
 
 			private void MoveNext() { }
 
-			[DebuggerHidden]
 			private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 		}
@@ -55,44 +48,32 @@ public class JsonValidatingReader : JsonReader, ArrayHelper<XmlDictionaryString,
 		private readonly JTokenType _tokenType; //Field offset: 0x10
 		private readonly IList<JsonSchemaModel> _schemas; //Field offset: 0x18
 		private readonly Dictionary<string, bool> _requiredProperties; //Field offset: 0x20
-		[CompilerGenerated]
 		private string <CurrentPropertyName>k__BackingField; //Field offset: 0x28
-		[CompilerGenerated]
 		private int <ArrayItemCount>k__BackingField; //Field offset: 0x30
-		[CompilerGenerated]
 		private readonly bool <IsUniqueArray>k__BackingField; //Field offset: 0x34
-		[CompilerGenerated]
 		private readonly IList<JToken> <UniqueArrayItems>k__BackingField; //Field offset: 0x38
-		[CompilerGenerated]
 		private JTokenWriter <CurrentItemWriter>k__BackingField; //Field offset: 0x40
 
 		public int ArrayItemCount
 		{
-			[CompilerGenerated]
 			 get { } //Length: 8
-			[CompilerGenerated]
 			 set { } //Length: 8
 		}
 
 		public JTokenWriter CurrentItemWriter
 		{
-			[CompilerGenerated]
 			 get { } //Length: 8
-			[CompilerGenerated]
 			 set { } //Length: 8
 		}
 
 		public string CurrentPropertyName
 		{
-			[CompilerGenerated]
 			 get { } //Length: 8
-			[CompilerGenerated]
 			 set { } //Length: 8
 		}
 
 		public bool IsUniqueArray
 		{
-			[CompilerGenerated]
 			 get { } //Length: 8
 		}
 
@@ -113,22 +94,17 @@ public class JsonValidatingReader : JsonReader, ArrayHelper<XmlDictionaryString,
 
 		public IList<JToken> UniqueArrayItems
 		{
-			[CompilerGenerated]
 			 get { } //Length: 8
 		}
 
 		public SchemaScope(JTokenType tokenType, IList<JsonSchemaModel> schemas) { }
 
-		[CompilerGenerated]
 		public int get_ArrayItemCount() { }
 
-		[CompilerGenerated]
 		public JTokenWriter get_CurrentItemWriter() { }
 
-		[CompilerGenerated]
 		public string get_CurrentPropertyName() { }
 
-		[CompilerGenerated]
 		public bool get_IsUniqueArray() { }
 
 		public Dictionary<string, bool> get_RequiredProperties() { }
@@ -137,18 +113,14 @@ public class JsonValidatingReader : JsonReader, ArrayHelper<XmlDictionaryString,
 
 		public JTokenType get_TokenType() { }
 
-		[CompilerGenerated]
 		public IList<JToken> get_UniqueArrayItems() { }
 
 		private IEnumerable<string> GetRequiredProperties(JsonSchemaModel schema) { }
 
-		[CompilerGenerated]
 		public void set_ArrayItemCount(int value) { }
 
-		[CompilerGenerated]
 		public void set_CurrentItemWriter(JTokenWriter value) { }
 
-		[CompilerGenerated]
 		public void set_CurrentPropertyName(string value) { }
 
 	}
@@ -159,14 +131,11 @@ public class JsonValidatingReader : JsonReader, ArrayHelper<XmlDictionaryString,
 	private JsonSchema _schema; //Field offset: 0x88
 	private JsonSchemaModel _model; //Field offset: 0x90
 	private SchemaScope _currentScope; //Field offset: 0x98
-	[CompilerGenerated]
 	private ValidationEventHandler ValidationEventHandler; //Field offset: 0xA0
 
 	public event ValidationEventHandler ValidationEventHandler
 	{
-		[CompilerGenerated]
 		 add { } //Length: 156
-		[CompilerGenerated]
 		 remove { } //Length: 156
 	}
 
@@ -236,7 +205,6 @@ public class JsonValidatingReader : JsonReader, ArrayHelper<XmlDictionaryString,
 
 	public JsonValidatingReader(JsonReader reader) { }
 
-	[CompilerGenerated]
 	public void add_ValidationEventHandler(ValidationEventHandler value) { }
 
 	public override void Close() { }
@@ -303,7 +271,6 @@ public class JsonValidatingReader : JsonReader, ArrayHelper<XmlDictionaryString,
 
 	public override string ReadAsString() { }
 
-	[CompilerGenerated]
 	public void remove_ValidationEventHandler(ValidationEventHandler value) { }
 
 	protected internal override void set_QuoteChar(char value) { }

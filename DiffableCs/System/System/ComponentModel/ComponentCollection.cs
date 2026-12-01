@@ -1,6 +1,5 @@
 namespace System.ComponentModel;
 
-[DefaultMember("Item")]
 public class ComponentCollection : ReadOnlyCollectionBase
 {
 

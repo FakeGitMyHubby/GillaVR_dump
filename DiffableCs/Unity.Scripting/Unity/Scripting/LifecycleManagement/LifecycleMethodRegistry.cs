@@ -1,7 +1,5 @@
 namespace Unity.Scripting.LifecycleManagement;
 
-[Nullable(0)]
-[NullableContext(1)]
 internal sealed class LifecycleMethodRegistry
 {
 	private readonly Dictionary<Type, Dictionary<Assembly, List<LifecycleMethodData>>> _lifecycleCallbacks; //Field offset: 0x10

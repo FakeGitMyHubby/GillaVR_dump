@@ -1,6 +1,5 @@
 namespace UnityEngine.Rendering;
 
-[Obsolete("IVolume is no longer used. #from(6000.4)", False)]
 public interface IVolume
 {
 

@@ -1,11 +1,7 @@
 namespace UnityEngine.Rendering;
 
-[CategoryInfo(Name = "H: RP Assets Inclusion", Order = 990)]
-[HideInInspector]
-[SupportedOnRenderPipeline(new IL2CPP_TYPE_IL2CPP_TYPE_INDEX[] {})]
-public class IncludeAdditionalRPAssets : T8
+public class IncludeAdditionalRPAssets : T
 {
-	[CompilerGenerated]
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
@@ -25,14 +21,9 @@ public class IncludeAdditionalRPAssets : T8
 
 	}
 
-	[HideInInspector]
-	[SerializeField]
 	private Version m_version; //Field offset: 0x10
-	[SerializeField]
 	private bool m_IncludeReferencedInScenes; //Field offset: 0x14
-	[SerializeField]
 	private bool m_IncludeAssetsByLabel; //Field offset: 0x15
-	[SerializeField]
 	private string m_LabelToInclude; //Field offset: 0x18
 
 	public bool includeAssetsByLabel

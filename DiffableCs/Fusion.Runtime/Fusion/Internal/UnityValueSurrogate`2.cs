@@ -1,6 +1,6 @@
 namespace Fusion.Internal;
 
-public abstract class UnityValueSurrogate`2 : UnitySurrogateBase, T, Action<RebindingOperation>
+public abstract class UnityValueSurrogate`2 : UnitySurrogateBase, InputFeatureUsage<Quaternion>, T
 {
 
 	public abstract T DataProperty

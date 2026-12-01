@@ -1,8 +1,5 @@
 namespace UnityEngine.UI;
 
-[AddComponentMenu("UI (Canvas)/Toggle Group", 31)]
-[DisallowMultipleComponent]
-[UGUIHelpURL("ToggleGroup")]
 public class ToggleGroup : UIBehaviour
 {
 	public class ToggleEvent
@@ -12,7 +9,6 @@ public class ToggleGroup : UIBehaviour
 
 	}
 
-	[SerializeField]
 	private bool m_AllowSwitchOff; //Field offset: 0x20
 	protected List<Toggle> m_Toggles; //Field offset: 0x28
 

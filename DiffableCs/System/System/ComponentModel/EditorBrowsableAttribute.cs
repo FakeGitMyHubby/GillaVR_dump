@@ -1,6 +1,5 @@
 namespace System.ComponentModel;
 
-[AttributeUsage(6140)]
 public sealed class EditorBrowsableAttribute : Attribute
 {
 	private EditorBrowsableState browsableState; //Field offset: 0x10

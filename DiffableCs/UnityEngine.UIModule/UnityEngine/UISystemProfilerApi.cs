@@ -1,8 +1,5 @@
 namespace UnityEngine;
 
-[IgnoredByDeepProfiler]
-[NativeHeader("Modules/UI/Canvas.h")]
-[StaticAccessor("UI::SystemProfilerApi", 2)]
 public static class UISystemProfilerApi
 {
 	public delegate WillRenderCanvases

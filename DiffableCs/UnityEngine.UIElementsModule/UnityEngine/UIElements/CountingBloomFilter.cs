@@ -2,22 +2,20 @@ namespace UnityEngine.UIElements;
 
 internal struct CountingBloomFilter
 {
-	[CompilerGenerated]
 	private sealed class <>c
 	{
-		public static readonly <>c<TSrcValue> <>9; //Field offset: 0x0
+		public static readonly <>c<TContainer> <>9; //Field offset: 0x0
 
 		private static <>c() { }
 
 		public <>c() { }
 
-		internal SetValueVisitor<TSrcValue> <.cctor>b__9_0() { }
+		internal SetValueVisitor<TContainer> <.cctor>b__9_0() { }
 
-		internal void <.cctor>b__9_1(SetValueVisitor<TSrcValue> v) { }
+		internal void <.cctor>b__9_1(SetValueVisitor<TContainer> v) { }
 
 	}
 
-	[FixedBuffer(typeof(byte), 16384)]
 	private <m_Counters>e__FixedBuffer m_Counters; //Field offset: 0x0
 
 	private void AdjustSlot(uint index, bool increment) { }

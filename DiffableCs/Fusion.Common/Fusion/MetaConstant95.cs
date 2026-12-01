@@ -1,7 +1,6 @@
 namespace Fusion;
 
-[IsReadOnly]
-public struct MetaConstant95 : IEnumerable<JsonSchema>
+public struct MetaConstant95 : T
 {
 
 	public int ExpectedSize

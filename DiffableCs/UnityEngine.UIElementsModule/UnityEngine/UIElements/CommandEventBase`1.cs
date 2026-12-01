@@ -1,6 +1,5 @@
 namespace UnityEngine.UIElements;
 
-[EventCategory(15)]
 public abstract class CommandEventBase`1
 {
 	private string m_CommandName; //Field offset: 0x0

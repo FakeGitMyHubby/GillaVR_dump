@@ -1,15 +1,13 @@
 namespace Photon.Client;
 
-[DebuggerDisplay("{_nodes.Length} nodes, used {Count}")]
-[DefaultMember("Item")]
-public class NonAllocDictionary`2 : IEnumerable<KeyValuePair<int, int>>, T, IEnumerable<KeyValuePair<object, object>>, T
+public class NonAllocDictionary`2 : T, NativeArray<TKey>, T, NativeArray<T>
 {
-	public struct KeyIterator : T, IEnumerable<KeyValuePair<TEnumeratorKey, TEnumeratorValue>>, T
+	public struct KeyIterator : NativeArray<T>, T, NativeArray<T>
 	{
 		private int _index; //Field offset: 0x0
-		private NonAllocDictionary<K, V> _dict; //Field offset: 0x0
+		private NonAllocDictionary<T, T> _dict; //Field offset: 0x0
 
-		public K Current
+		public T Current
 		{
 			 get { } //Length: 76
 		}
@@ -19,13 +17,13 @@ public class NonAllocDictionary`2 : IEnumerable<KeyValuePair<int, int>>, T, IEnu
 			 get { } //Length: 164
 		}
 
-		public KeyIterator(NonAllocDictionary<K, V> dictionary) { }
+		public KeyIterator(NonAllocDictionary<T, T> dictionary) { }
 
 		public void Dispose() { }
 
-		public K get_Current() { }
+		public T get_Current() { }
 
-		public KeyIterator<K, V> GetEnumerator() { }
+		public KeyIterator<T, T> GetEnumerator() { }
 
 		public bool MoveNext() { }
 
@@ -35,7 +33,7 @@ public class NonAllocDictionary`2 : IEnumerable<KeyValuePair<int, int>>, T, IEnu
 
 	}
 
-	public struct PairIterator : T, IEnumerable<KeyValuePair<byte, object>>, T
+	public struct PairIterator : NativeArray<T>, T, NativeArray<T>
 	{
 		private int _index; //Field offset: 0x0
 		private NonAllocDictionary<K, V> _dict; //Field offset: 0x0
@@ -64,7 +62,7 @@ public class NonAllocDictionary`2 : IEnumerable<KeyValuePair<int, int>>, T, IEnu
 
 	}
 
-	public struct ValueIterator : IEnumerable<KeyValuePair<TEnumeratorKey, TEnumeratorValue>>, T, IEnumerable<KeyValuePair<K, V>>
+	public struct ValueIterator : T, NativeArray<T>, T
 	{
 		private int _index; //Field offset: 0x0
 		private NonAllocDictionary<K, V> _dict; //Field offset: 0x0
@@ -96,22 +94,14 @@ public class NonAllocDictionary`2 : IEnumerable<KeyValuePair<int, int>>, T, IEnu
 	}
 
 	private static uint[] _primeTableUInt; //Field offset: 0x0
-	[DebuggerBrowsable(0)]
 	private int _freeHead; //Field offset: 0x0
-	[DebuggerBrowsable(0)]
 	private int _freeCount; //Field offset: 0x0
-	[DebuggerBrowsable(0)]
 	private int _usedCount; //Field offset: 0x0
-	[DebuggerBrowsable(0)]
 	private uint _capacity; //Field offset: 0x0
-	[DebuggerBrowsable(0)]
 	private int[] _buckets; //Field offset: 0x0
 	private Node<K, V>[] _nodes; //Field offset: 0x0
-	[DebuggerBrowsable(0)]
 	private bool isReadOnly; //Field offset: 0x0
-	[DebuggerBrowsable(0)]
 	private ICollection<K> keys; //Field offset: 0x0
-	[DebuggerBrowsable(0)]
 	private ICollection<V> values; //Field offset: 0x0
 
 	public uint Capacity
@@ -135,25 +125,21 @@ public class NonAllocDictionary`2 : IEnumerable<KeyValuePair<int, int>>, T, IEnu
 		 set { } //Length: 252
 	}
 
-	[DebuggerBrowsable(0)]
 	public KeyIterator<K, V> Keys
 	{
 		 get { } //Length: 52
 	}
 
-	[DebuggerBrowsable(0)]
 	private ICollection<K> System.Collections.Generic.IDictionary<K,V>.Keys
 	{
 		 get { } //Length: 8
 	}
 
-	[DebuggerBrowsable(0)]
 	private ICollection<V> System.Collections.Generic.IDictionary<K,V>.Values
 	{
 		 get { } //Length: 8
 	}
 
-	[DebuggerBrowsable(0)]
 	public ValueIterator<K, V> Values
 	{
 		 get { } //Length: 52

@@ -1,14 +1,8 @@
 namespace UnityEngine.TextCore.LowLevel;
 
-[UsedByNativeCode]
-[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEngine.TextCoreTextEngineModule"})]
 internal struct GlyphAnchorPoint
 {
-	[NativeName("xPositionAdjustment")]
-	[SerializeField]
 	private float m_XCoordinate; //Field offset: 0x0
-	[NativeName("yPositionAdjustment")]
-	[SerializeField]
 	private float m_YCoordinate; //Field offset: 0x4
 
 	public float xCoordinate

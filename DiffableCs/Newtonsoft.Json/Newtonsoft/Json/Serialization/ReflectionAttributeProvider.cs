@@ -1,8 +1,6 @@
 namespace Newtonsoft.Json.Serialization;
 
-[Nullable(0)]
-[NullableContext(1)]
-public class ReflectionAttributeProvider : T
+public class ReflectionAttributeProvider : KeyValuePair<__Canon, Color>
 {
 	private readonly object _attributeProvider; //Field offset: 0x10
 

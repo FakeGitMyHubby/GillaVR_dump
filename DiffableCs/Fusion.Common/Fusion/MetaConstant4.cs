@@ -1,7 +1,6 @@
 namespace Fusion;
 
-[IsReadOnly]
-public struct MetaConstant4 : T
+public struct MetaConstant4 : NativeArray<Brick>
 {
 
 	public int ExpectedSize

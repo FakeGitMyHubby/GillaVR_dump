@@ -1,7 +1,6 @@
 namespace Fusion;
 
-[IsReadOnly]
-public struct MetaConstant75 : IEnumerable<InputBinding>
+public struct MetaConstant75 : T
 {
 
 	public int ExpectedSize

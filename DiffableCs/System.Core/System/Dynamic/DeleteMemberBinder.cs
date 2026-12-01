@@ -2,20 +2,16 @@ namespace System.Dynamic;
 
 public abstract class DeleteMemberBinder : DynamicMetaObjectBinder
 {
-	[CompilerGenerated]
 	private readonly string <Name>k__BackingField; //Field offset: 0x18
-	[CompilerGenerated]
 	private readonly bool <IgnoreCase>k__BackingField; //Field offset: 0x20
 
 	public bool IgnoreCase
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
 	}
 
 	public string Name
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
 	}
 
@@ -25,10 +21,8 @@ public abstract class DeleteMemberBinder : DynamicMetaObjectBinder
 
 	public abstract DynamicMetaObject FallbackDeleteMember(DynamicMetaObject target, DynamicMetaObject errorSuggestion) { }
 
-	[CompilerGenerated]
 	public bool get_IgnoreCase() { }
 
-	[CompilerGenerated]
 	public string get_Name() { }
 
 }

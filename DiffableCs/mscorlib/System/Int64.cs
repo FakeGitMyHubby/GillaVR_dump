@@ -1,7 +1,6 @@
 namespace System;
 
-[IsReadOnly]
-public struct long : T, T, T, T, T, TKey
+public struct long : T, HashMapHelper<TValue>, T, HashMapHelper<int>, T, HashSet<TElement>
 {
 	private readonly long m_value; //Field offset: 0x0
 
@@ -11,7 +10,6 @@ public struct long : T, T, T, T, T, TKey
 
 	public override bool Equals(object obj) { }
 
-	[NonVersionable]
 	public bool Equals(long obj) { }
 
 	public override int GetHashCode() { }
@@ -54,9 +52,11 @@ public struct long : T, T, T, T, T, TKey
 
 	private ulong System.IConvertible.ToUInt64(IFormatProvider provider) { }
 
-	public override string ToString() { }
-
 	public string ToString(string format, IFormatProvider provider) { }
+
+	public string ToString(string format) { }
+
+	public override string ToString() { }
 
 	public string ToString(IFormatProvider provider) { }
 

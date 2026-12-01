@@ -1,6 +1,6 @@
 namespace UnityEngine.InputSystem.LowLevel;
 
-public struct QueryKeyNameCommand : T
+public struct QueryKeyNameCommand : IEventWithResult<LckResult<RenderTexture>>
 {
 	public enum Result : int
 	{
@@ -13,7 +13,6 @@ public struct QueryKeyNameCommand : T
 	internal const int kSize = null; //Field offset: 0x0
 	public InputDeviceCommand baseCommand; //Field offset: 0x0
 	public int scanOrKeyCode; //Field offset: 0x8
-	[FixedBuffer(typeof(byte), 256)]
 	public <nameBuffer>e__FixedBuffer nameBuffer; //Field offset: 0xC
 
 	public static FourCC Type

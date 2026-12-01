@@ -1,9 +1,5 @@
 namespace System.Data;
 
-[DefaultMember("Item")]
-[DefaultProperty("ColumnName")]
-[DesignTimeVisible(False)]
-[ToolboxItem(False)]
 public class DataColumn : MarshalByValueComponent
 {
 	private static int s_objectTypeCount; //Field offset: 0x0
@@ -39,12 +35,9 @@ public class DataColumn : MarshalByValueComponent
 	internal string _encodedColumnName; //Field offset: 0xC8
 	internal SimpleType _simpleType; //Field offset: 0xD0
 	private readonly int _objectID; //Field offset: 0xD8
-	[CompilerGenerated]
 	private string <XmlDataType>k__BackingField; //Field offset: 0xE0
-	[CompilerGenerated]
 	private PropertyChangedEventHandler PropertyChanging; //Field offset: 0xE8
 
-	[DefaultValue(True)]
 	public bool AllowDBNull
 	{
 		 get { } //Length: 8
@@ -56,8 +49,6 @@ public class DataColumn : MarshalByValueComponent
 		 get { } //Length: 248
 	}
 
-	[DefaultValue(False)]
-	[RefreshProperties(1)]
 	public bool AutoIncrement
 	{
 		 get { } //Length: 32
@@ -70,14 +61,12 @@ public class DataColumn : MarshalByValueComponent
 		 set { } //Length: 260
 	}
 
-	[DefaultValue(0)]
 	public long AutoIncrementSeed
 	{
 		 get { } //Length: 24
 		 set { } //Length: 240
 	}
 
-	[DefaultValue(1)]
 	public long AutoIncrementStep
 	{
 		 get { } //Length: 28
@@ -90,15 +79,12 @@ public class DataColumn : MarshalByValueComponent
 		 set { } //Length: 116
 	}
 
-	[DefaultValue(1)]
 	public virtual MappingType ColumnMapping
 	{
 		 get { } //Length: 8
 		 set { } //Length: 588
 	}
 
-	[DefaultValue(null)]
-	[RefreshProperties(1)]
 	public string ColumnName
 	{
 		 get { } //Length: 8
@@ -115,24 +101,18 @@ public class DataColumn : MarshalByValueComponent
 		 get { } //Length: 8
 	}
 
-	[DefaultValue(typeof(string))]
-	[RefreshProperties(1)]
-	[TypeConverter(typeof(ColumnTypeConverter))]
 	public Type DataType
 	{
 		 get { } //Length: 8
 		 set { } //Length: 2024
 	}
 
-	[DefaultValue(3)]
-	[RefreshProperties(1)]
 	public DataSetDateTime DateTimeMode
 	{
 		 get { } //Length: 8
 		 set { } //Length: 288
 	}
 
-	[TypeConverter(typeof(DefaultValueTypeConverter))]
 	public object DefaultValue
 	{
 		 get { } //Length: 308
@@ -149,15 +129,12 @@ public class DataColumn : MarshalByValueComponent
 		 get { } //Length: 128
 	}
 
-	[DefaultValue(null)]
-	[RefreshProperties(1)]
 	public string Expression
 	{
 		 get { } //Length: 92
 		 set { } //Length: 2216
 	}
 
-	[Browsable(False)]
 	public PropertyCollection ExtendedProperties
 	{
 		 get { } //Length: 112
@@ -219,7 +196,6 @@ public class DataColumn : MarshalByValueComponent
 		 get { } //Length: 108
 	}
 
-	[DefaultValue(-1)]
 	public int MaxLength
 	{
 		 get { } //Length: 8
@@ -237,21 +213,17 @@ public class DataColumn : MarshalByValueComponent
 		 get { } //Length: 8
 	}
 
-	[Browsable(False)]
-	[DesignerSerializationVisibility(0)]
 	public int Ordinal
 	{
 		 get { } //Length: 8
 	}
 
-	[DefaultValue(null)]
 	public string Prefix
 	{
 		 get { } //Length: 8
 		 set { } //Length: 344
 	}
 
-	[DefaultValue(False)]
 	public bool ReadOnly
 	{
 		 get { } //Length: 8
@@ -264,21 +236,16 @@ public class DataColumn : MarshalByValueComponent
 		 set { } //Length: 84
 	}
 
-	[DebuggerBrowsable(0)]
 	private Index SortIndex
 	{
 		 get { } //Length: 228
 	}
 
-	[Browsable(False)]
-	[DesignerSerializationVisibility(0)]
 	public DataTable Table
 	{
 		 get { } //Length: 8
 	}
 
-	[DefaultValue(False)]
-	[DesignerSerializationVisibility(0)]
 	public bool Unique
 	{
 		 get { } //Length: 8
@@ -287,9 +254,7 @@ public class DataColumn : MarshalByValueComponent
 
 	internal string XmlDataType
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		 set { } //Length: 8
 	}
 
@@ -419,7 +384,6 @@ public class DataColumn : MarshalByValueComponent
 
 	public bool get_Unique() { }
 
-	[CompilerGenerated]
 	internal string get_XmlDataType() { }
 
 	internal object GetAggregateValue(int[] records, AggregateType kind) { }
@@ -498,7 +462,6 @@ public class DataColumn : MarshalByValueComponent
 
 	public void set_Unique(bool value) { }
 
-	[CompilerGenerated]
 	internal void set_XmlDataType(string value) { }
 
 	internal void SetCapacity(int capacity) { }

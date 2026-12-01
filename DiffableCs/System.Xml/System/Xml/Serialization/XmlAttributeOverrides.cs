@@ -1,6 +1,5 @@
 namespace System.Xml.Serialization;
 
-[DefaultMember("Item")]
 public class XmlAttributeOverrides
 {
 	private Hashtable overrides; //Field offset: 0x10

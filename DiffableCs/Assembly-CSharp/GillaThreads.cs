@@ -2,8 +2,7 @@
 
 public static class GillaThreads
 {
-	[CompilerGenerated]
-	private sealed class <Wrap>d__151 : T, T, T, TKey, T
+	private sealed class <Wrap>d__177 : Func<OpenXRInteractionFeature, bool>, T, Func<ParameterInfo, Type>, T, Func<PlayerRef, bool>
 	{
 		private int <>1__state; //Field offset: 0x10
 		private string <>2__current; //Field offset: 0x18
@@ -20,37 +19,28 @@ public static class GillaThreads
 
 		private string System.Collections.Generic.IEnumerator<System.String>.Current
 		{
-			[DebuggerHidden]
 			 get { } //Length: 8
 		}
 
 		private object System.Collections.IEnumerator.Current
 		{
-			[DebuggerHidden]
 			 get { } //Length: 8
 		}
 
-		[DebuggerHidden]
-		public <Wrap>d__151(int <>1__state) { }
+		public <Wrap>d__177(int <>1__state) { }
 
 		private bool MoveNext() { }
 
-		[DebuggerHidden]
 		private IEnumerator<string> System.Collections.Generic.IEnumerable<System.String>.GetEnumerator() { }
 
-		[DebuggerHidden]
 		private string System.Collections.Generic.IEnumerator<System.String>.get_Current() { }
 
-		[DebuggerHidden]
 		private IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
 
-		[DebuggerHidden]
 		private object System.Collections.IEnumerator.get_Current() { }
 
-		[DebuggerHidden]
 		private void System.Collections.IEnumerator.Reset() { }
 
-		[DebuggerHidden]
 		private void System.IDisposable.Dispose() { }
 
 	}
@@ -59,7 +49,6 @@ public static class GillaThreads
 	private static readonly Limited scheduler; //Field offset: 0x8
 	private static readonly TaskFactory factory; //Field offset: 0x10
 
-	[TupleElementNames(new IL2CPP_TYPE_STRING[] {"done", "ms", "longest"})]
 	public static ValueTuple<int, double, double> Done
 	{
 		 get { } //Length: 440

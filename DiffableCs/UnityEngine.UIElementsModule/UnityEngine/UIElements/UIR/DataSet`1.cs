@@ -1,6 +1,6 @@
 namespace UnityEngine.UIElements.UIR;
 
-internal class DataSet`1 : TValue
+internal class DataSet`1 : IEnumerator<char>
 {
 	private class PageInfo
 	{
@@ -20,7 +20,6 @@ internal class DataSet`1 : TValue
 	private uint m_DirtyRangeMin; //Field offset: 0x0
 	private uint m_DirtyRangeMax; //Field offset: 0x0
 	private uint m_TotalDirtyCount; //Field offset: 0x0
-	[CompilerGenerated]
 	private bool <disposed>k__BackingField; //Field offset: 0x0
 
 	public uint dirtyRangeMax
@@ -35,9 +34,7 @@ internal class DataSet`1 : TValue
 
 	protected bool disposed
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		private set { } //Length: 8
 	}
 
@@ -62,14 +59,12 @@ internal class DataSet`1 : TValue
 
 	public uint get_dirtyRangeMin() { }
 
-	[CompilerGenerated]
 	protected bool get_disposed() { }
 
 	public uint get_totalDirtyCount() { }
 
 	public void ResetDirtyRanges() { }
 
-	[CompilerGenerated]
 	private void set_disposed(bool value) { }
 
 }

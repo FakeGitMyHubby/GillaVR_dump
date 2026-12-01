@@ -1,6 +1,5 @@
 namespace UnityEngine.Rendering;
 
-[Flags]
 public enum UISubset : int
 {
 	UIToolkit_UGUI = null,

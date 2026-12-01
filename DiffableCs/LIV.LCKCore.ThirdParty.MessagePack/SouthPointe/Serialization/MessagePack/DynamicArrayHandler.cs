@@ -1,6 +1,6 @@
 namespace SouthPointe.Serialization.MessagePack;
 
-public class DynamicArrayHandler : T
+public class DynamicArrayHandler : PlayFabRequestEvent<LinkNintendoSwitchDeviceIdRequest>
 {
 	private readonly SerializationContext context; //Field offset: 0x10
 	private readonly Type elementType; //Field offset: 0x18

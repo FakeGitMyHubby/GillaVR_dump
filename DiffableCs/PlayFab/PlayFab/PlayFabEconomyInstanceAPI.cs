@@ -1,6 +1,6 @@
 namespace PlayFab;
 
-public class PlayFabEconomyInstanceAPI : T
+public class PlayFabEconomyInstanceAPI : INotifyValueChanged<TEvent>
 {
 	public readonly PlayFabApiSettings apiSettings; //Field offset: 0x10
 	public readonly PlayFabAuthenticationContext authenticationContext; //Field offset: 0x18

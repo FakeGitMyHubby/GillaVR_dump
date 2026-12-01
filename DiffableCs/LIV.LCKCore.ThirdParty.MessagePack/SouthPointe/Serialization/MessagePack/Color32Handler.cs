@@ -1,6 +1,6 @@
 namespace SouthPointe.Serialization.MessagePack;
 
-public class Color32Handler : T
+public class Color32Handler : PlayFabRequestEvent<LinkKongregateAccountRequest>
 {
 	private readonly SerializationContext context; //Field offset: 0x10
 	private ITypeHandler byteHandler; //Field offset: 0x18

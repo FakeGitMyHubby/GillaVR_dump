@@ -1,6 +1,6 @@
 namespace Mono.Xml;
 
-internal class SecurityParser : SmallXmlParser, T
+internal class SecurityParser : SmallXmlParser, Func<byte[], NetAddress, bool>
 {
 	private SecurityElement root; //Field offset: 0x68
 	private SecurityElement current; //Field offset: 0x70

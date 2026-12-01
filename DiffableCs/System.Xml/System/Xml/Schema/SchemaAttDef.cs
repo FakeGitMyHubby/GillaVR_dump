@@ -1,6 +1,6 @@
 namespace System.Xml.Schema;
 
-internal sealed class SchemaAttDef : SchemaDeclBase, Action<CreateSharedGroupResult>, T
+internal sealed class SchemaAttDef : SchemaDeclBase, T, INamedProperties<Ratio>
 {
 	public enum ListType : int
 	{

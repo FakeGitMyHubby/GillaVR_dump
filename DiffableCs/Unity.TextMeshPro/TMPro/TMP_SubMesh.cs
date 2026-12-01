@@ -1,29 +1,18 @@
 namespace TMPro;
 
-[ExecuteAlways]
-[RequireComponent(typeof(MeshRenderer))]
-[TMPHelpURL("index")]
 public class TMP_SubMesh : MonoBehaviour
 {
-	[SerializeField]
 	private TMP_FontAsset m_fontAsset; //Field offset: 0x20
-	[SerializeField]
 	private TMP_SpriteAsset m_spriteAsset; //Field offset: 0x28
-	[SerializeField]
 	private Material m_material; //Field offset: 0x30
-	[SerializeField]
 	private Material m_sharedMaterial; //Field offset: 0x38
 	private Material m_fallbackMaterial; //Field offset: 0x40
 	private Material m_fallbackSourceMaterial; //Field offset: 0x48
-	[SerializeField]
 	private bool m_isDefaultMaterial; //Field offset: 0x50
-	[SerializeField]
 	private float m_padding; //Field offset: 0x54
-	[SerializeField]
 	private Renderer m_renderer; //Field offset: 0x58
 	private MeshFilter m_meshFilter; //Field offset: 0x60
 	private Mesh m_mesh; //Field offset: 0x68
-	[SerializeField]
 	private TextMeshPro m_TextComponent; //Field offset: 0x70
 	private bool m_isRegisteredForEvents; //Field offset: 0x78
 

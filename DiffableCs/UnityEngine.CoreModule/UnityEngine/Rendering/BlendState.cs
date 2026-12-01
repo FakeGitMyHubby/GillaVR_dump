@@ -1,6 +1,6 @@
 namespace UnityEngine.Rendering;
 
-public struct BlendState : T
+public struct BlendState : KeyValuePair<StructMultiKey<__Canon, __Canon>, __Canon>
 {
 	private RenderTargetBlendState m_BlendState0; //Field offset: 0x0
 	private RenderTargetBlendState m_BlendState1; //Field offset: 0x8

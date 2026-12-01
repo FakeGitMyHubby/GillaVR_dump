@@ -1,35 +1,18 @@
 namespace UnityEngine.UI;
 
-public class FontData : IEnumerable<TResult2>
+public class FontData : T
 {
-	[FormerlySerializedAs("font")]
-	[SerializeField]
 	private Font m_Font; //Field offset: 0x10
-	[FormerlySerializedAs("fontSize")]
-	[SerializeField]
 	private int m_FontSize; //Field offset: 0x18
-	[FormerlySerializedAs("fontStyle")]
-	[SerializeField]
 	private FontStyle m_FontStyle; //Field offset: 0x1C
-	[SerializeField]
 	private bool m_BestFit; //Field offset: 0x20
-	[SerializeField]
 	private int m_MinSize; //Field offset: 0x24
-	[SerializeField]
 	private int m_MaxSize; //Field offset: 0x28
-	[FormerlySerializedAs("alignment")]
-	[SerializeField]
 	private TextAnchor m_Alignment; //Field offset: 0x2C
-	[SerializeField]
 	private bool m_AlignByGeometry; //Field offset: 0x30
-	[FormerlySerializedAs("richText")]
-	[SerializeField]
 	private bool m_RichText; //Field offset: 0x31
-	[SerializeField]
 	private HorizontalWrapMode m_HorizontalOverflow; //Field offset: 0x34
-	[SerializeField]
 	private VerticalWrapMode m_VerticalOverflow; //Field offset: 0x38
-	[SerializeField]
 	private float m_LineSpacing; //Field offset: 0x3C
 
 	public bool alignByGeometry

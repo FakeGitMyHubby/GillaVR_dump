@@ -1,6 +1,5 @@
 namespace UnityEngine.VFX;
 
-[RequiredByNativeCode]
 public struct VFXCameraXRSettings
 {
 	public uint viewTotal; //Field offset: 0x0

@@ -1,6 +1,6 @@
 namespace SouthPointe.Serialization.MessagePack;
 
-public class DateTimeHandler : T, IEquatable<T>
+public class DateTimeHandler : PlayFabRequestEvent<LinkNintendoServiceAccountRequest>, T
 {
 	private static readonly DateTime epoch; //Field offset: 0x0
 	private readonly SerializationContext context; //Field offset: 0x10

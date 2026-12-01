@@ -2,7 +2,6 @@ namespace UnityEngine.UIElements;
 
 internal class PropagationPaths : T
 {
-	[CompilerGenerated]
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
@@ -23,7 +22,6 @@ internal class PropagationPaths : T
 
 	public PropagationPaths() { }
 
-	[NotNull]
 	public static PropagationPaths Build(VisualElement elem, EventBase evt, int eventCategories) { }
 
 	public void Dispose() { }

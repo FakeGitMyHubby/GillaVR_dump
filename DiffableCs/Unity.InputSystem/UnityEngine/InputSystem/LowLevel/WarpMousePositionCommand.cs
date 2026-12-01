@@ -1,6 +1,6 @@
 namespace UnityEngine.InputSystem.LowLevel;
 
-internal struct WarpMousePositionCommand : <>c<TSrcValue>
+internal struct WarpMousePositionCommand : T
 {
 	internal const int kSize = null; //Field offset: 0x0
 	public InputDeviceCommand baseCommand; //Field offset: 0x0

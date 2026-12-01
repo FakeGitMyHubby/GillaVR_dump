@@ -1,6 +1,5 @@
 namespace System.Data;
 
-[DefaultProperty("ConstraintName")]
 public class UniqueConstraint : Constraint
 {
 	private DataKey _key; //Field offset: 0x38
@@ -14,7 +13,6 @@ public class UniqueConstraint : Constraint
 		 get { } //Length: 12
 	}
 
-	[ReadOnly(True)]
 	public virtual DataColumn[] Columns
 	{
 		 get { } //Length: 12
@@ -45,7 +43,6 @@ public class UniqueConstraint : Constraint
 		 get { } //Length: 8
 	}
 
-	[ReadOnly(True)]
 	public override DataTable Table
 	{
 		 get { } //Length: 52
@@ -57,7 +54,6 @@ public class UniqueConstraint : Constraint
 
 	public UniqueConstraint(DataColumn[] columns) { }
 
-	[Browsable(False)]
 	public UniqueConstraint(string name, string[] columnNames, bool isPrimaryKey) { }
 
 	public UniqueConstraint(string name, DataColumn[] columns, bool isPrimaryKey) { }

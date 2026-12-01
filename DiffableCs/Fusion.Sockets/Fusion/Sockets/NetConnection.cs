@@ -51,56 +51,44 @@ public struct NetConnection
 
 	public bool Active
 	{
-		[IsReadOnly]
 		 get { } //Length: 16
 	}
 
 	public NetConnectionStatus ConnectionStatus
 	{
-		[IsReadOnly]
 		 get { } //Length: 8
 	}
 
 	public NetConnectionId LocalConnectionId
 	{
-		[IsReadOnly]
 		 get { } //Length: 8
 	}
 
 	public NetAddress RemoteAddress
 	{
-		[IsReadOnly]
 		 get { } //Length: 20
 	}
 
 	public NetConnectionId RemoteConnectionId
 	{
-		[IsReadOnly]
 		 get { } //Length: 8
 	}
 
 	public double RoundTripTime
 	{
-		[IsReadOnly]
 		 get { } //Length: 8
 	}
 
-	[IsReadOnly]
 	public bool get_Active() { }
 
-	[IsReadOnly]
 	public NetConnectionStatus get_ConnectionStatus() { }
 
-	[IsReadOnly]
 	public NetConnectionId get_LocalConnectionId() { }
 
-	[IsReadOnly]
 	public NetAddress get_RemoteAddress() { }
 
-	[IsReadOnly]
 	public NetConnectionId get_RemoteConnectionId() { }
 
-	[IsReadOnly]
 	public double get_RoundTripTime() { }
 
 	internal static void Initialize(NetConnection* c, short group, short index, NetConfig* config) { }
@@ -109,7 +97,6 @@ public struct NetConnection
 
 	internal static void SetRtt(NetConnection* c, double rtt = null) { }
 
-	[IsReadOnly]
 	public override string ToString() { }
 
 }

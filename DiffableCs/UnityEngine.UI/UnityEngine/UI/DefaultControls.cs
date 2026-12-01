@@ -2,8 +2,7 @@ namespace UnityEngine.UI;
 
 public static class DefaultControls
 {
-	[CompilerGenerated]
-	private sealed class <OnFinishSubmit>d__9 : IEnumerable<TValue>, T, IEnumerable<TExisting>
+	private sealed class <OnFinishSubmit>d__9 : T, List<LayoutMatcher>, T
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -13,36 +12,29 @@ public static class DefaultControls
 
 		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
-			[DebuggerHidden]
 			 get { } //Length: 8
 		}
 
 		private object System.Collections.IEnumerator.Current
 		{
-			[DebuggerHidden]
 			 get { } //Length: 8
 		}
 
-		[DebuggerHidden]
 		public <OnFinishSubmit>d__9(int <>1__state) { }
 
 		private bool MoveNext() { }
 
-		[DebuggerHidden]
 		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
-		[DebuggerHidden]
 		private object System.Collections.IEnumerator.get_Current() { }
 
-		[DebuggerHidden]
 		private void System.Collections.IEnumerator.Reset() { }
 
-		[DebuggerHidden]
 		private void System.IDisposable.Dispose() { }
 
 	}
 
-	private class DefaultRuntimeFactory : T
+	private class DefaultRuntimeFactory : LocalVoiceAudio<short>
 	{
 		public static IFactoryControls Default; //Field offset: 0x0
 

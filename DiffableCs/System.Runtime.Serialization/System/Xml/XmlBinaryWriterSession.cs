@@ -4,8 +4,8 @@ public class XmlBinaryWriterSession
 {
 	private struct Entry
 	{
-		public K Key; //Field offset: 0x0
-		public V Value; //Field offset: 0x0
+		public TArgument Key; //Field offset: 0x0
+		public TArray Value; //Field offset: 0x0
 		public int Time; //Field offset: 0x0
 
 	}

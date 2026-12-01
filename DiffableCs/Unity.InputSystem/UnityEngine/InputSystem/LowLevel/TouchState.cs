@@ -1,32 +1,19 @@
 namespace UnityEngine.InputSystem.LowLevel;
 
-public struct TouchState : T
+public struct TouchState : IIndexable<Key>
 {
 	internal const int kSizeInBytes = null; //Field offset: 0x0
-	[InputControl(displayName = "Touch ID", layout = "Integer", synthetic = True, dontReset = True)]
 	public int touchId; //Field offset: 0x0
-	[InputControl(displayName = "Position", dontReset = True)]
 	public Vector2 position; //Field offset: 0x4
-	[InputControl(displayName = "Delta", layout = "Delta")]
 	public Vector2 delta; //Field offset: 0xC
-	[InputControl(displayName = "Pressure", layout = "Axis")]
 	public float pressure; //Field offset: 0x14
-	[InputControl(displayName = "Radius")]
 	public Vector2 radius; //Field offset: 0x18
-	[InputControl(name = "phase", displayName = "Touch Phase", layout = "TouchPhase", synthetic = True)]
-	[InputControl(name = "press", displayName = "Touch Contact?", layout = "TouchPress", useStateFrom = "phase")]
 	public byte phaseId; //Field offset: 0x20
-	[InputControl(name = "tapCount", displayName = "Tap Count", layout = "Integer")]
 	public byte tapCount; //Field offset: 0x21
-	[InputControl(name = "displayIndex", displayName = "Display Index", layout = "Integer")]
 	public byte displayIndex; //Field offset: 0x22
-	[InputControl(name = "indirectTouch", displayName = "Indirect Touch?", layout = "Button", bit = 0, synthetic = True)]
-	[InputControl(name = "tap", displayName = "Tap", layout = "Button", bit = 4)]
 	public byte flags; //Field offset: 0x23
 	internal uint updateStepCount; //Field offset: 0x24
-	[InputControl(displayName = "Start Time", layout = "Double", synthetic = True)]
 	public double startTime; //Field offset: 0x28
-	[InputControl(displayName = "Start Position", synthetic = True)]
 	public Vector2 startPosition; //Field offset: 0x30
 
 	internal bool beganInSameFrame

@@ -1,7 +1,5 @@
 namespace Newtonsoft.Json.Utilities;
 
-[Nullable(0)]
-[NullableContext(1)]
 internal struct DateTimeParser
 {
 	private const short MaxFractionDigits = null; //Field offset: 0x0

@@ -2,8 +2,7 @@ namespace Liv.Lck.Core;
 
 internal static class LckCoreCosmeticsNative
 {
-	[CompilerGenerated]
-	private struct <StartLoginAttemptAsync>d__11 : IEquatable<BatchID>
+	private struct <StartLoginAttemptAsync>d__11 : T
 	{
 		public int <>1__state; //Field offset: 0x0
 		public AsyncTaskMethodBuilder<Result<string>> <>t__builder; //Field offset: 0x8
@@ -11,12 +10,10 @@ internal static class LckCoreCosmeticsNative
 
 		private void MoveNext() { }
 
-		[DebuggerHidden]
 		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
-	[UnmanagedFunctionPointer(2)]
 	internal delegate announce_player_presence_for_session_on_presence_expiry_received_delegate
 	{
 
@@ -30,7 +27,6 @@ internal static class LckCoreCosmeticsNative
 
 	}
 
-	[UnmanagedFunctionPointer(2)]
 	internal delegate get_local_user_cosmetics_on_cosmetic_available_delegate
 	{
 

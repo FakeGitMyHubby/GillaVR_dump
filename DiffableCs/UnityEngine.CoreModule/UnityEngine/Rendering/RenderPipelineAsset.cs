@@ -2,7 +2,6 @@ namespace UnityEngine.Rendering;
 
 public abstract class RenderPipelineAsset : ScriptableObject
 {
-	[CompilerGenerated]
 	private readonly bool <requiresCompatibleRenderPipelineGlobalSettings>k__BackingField; //Field offset: 0x18
 
 	public virtual Shader autodeskInteractiveMaskedShader
@@ -95,13 +94,11 @@ public abstract class RenderPipelineAsset : ScriptableObject
 		 get { } //Length: 72
 	}
 
-	[Obsolete("This property is obsolete. Use RenderingLayerMask API and Tags & Layers project settings instead. #from(23.3)", False)]
 	public virtual string[] prefixedRenderingLayerMaskNames
 	{
 		 get { } //Length: 8
 	}
 
-	[Obsolete("This property is obsolete. Use RenderingLayerMask API and Tags & Layers project settings instead. #from(23.3)", False)]
 	public virtual string[] renderingLayerMaskNames
 	{
 		 get { } //Length: 8
@@ -112,7 +109,6 @@ public abstract class RenderPipelineAsset : ScriptableObject
 		 get { } //Length: 128
 	}
 
-	[Obsolete("This property is obsolete. Use pipelineType instead. #from(23.2)", False)]
 	protected internal virtual Type renderPipelineType
 	{
 		 get { } //Length: 112
@@ -120,7 +116,6 @@ public abstract class RenderPipelineAsset : ScriptableObject
 
 	protected internal virtual bool requiresCompatibleRenderPipelineGlobalSettings
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
 	}
 
@@ -189,7 +184,6 @@ public abstract class RenderPipelineAsset : ScriptableObject
 
 	protected internal virtual Type get_renderPipelineType() { }
 
-	[CompilerGenerated]
 	protected internal virtual bool get_requiresCompatibleRenderPipelineGlobalSettings() { }
 
 	public virtual Shader get_terrainDetailGrassBillboardShader() { }

@@ -2,7 +2,6 @@ namespace UnityEngine.UIElements;
 
 internal class StyleVariableResolver
 {
-	[CompilerGenerated]
 	private struct <>c__DisplayClass7_0
 	{
 		public int hash; //Field offset: 0x0
@@ -23,7 +22,6 @@ internal class StyleVariableResolver
 	private StyleProperty m_Property; //Field offset: 0x28
 	private Stack<ResolveContext> m_ContextStack; //Field offset: 0x30
 	private ResolveContext m_CurrentContext; //Field offset: 0x38
-	[CompilerGenerated]
 	private StyleVariableContext <variableContext>k__BackingField; //Field offset: 0x48
 
 	private StyleValueHandle[] currentHandles
@@ -43,9 +41,7 @@ internal class StyleVariableResolver
 
 	public StyleVariableContext variableContext
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		 set { } //Length: 8
 	}
 
@@ -61,7 +57,6 @@ internal class StyleVariableResolver
 
 	public List<StylePropertyValue> get_resolvedValues() { }
 
-	[CompilerGenerated]
 	public StyleVariableContext get_variableContext() { }
 
 	public void Init(StyleProperty property, StyleSheet sheet, StyleValueHandle[] handles) { }
@@ -80,7 +75,6 @@ internal class StyleVariableResolver
 
 	private Result ResolveVariable(string variableName) { }
 
-	[CompilerGenerated]
 	public void set_variableContext(StyleVariableContext value) { }
 
 	public bool ValidateResolvedValues() { }

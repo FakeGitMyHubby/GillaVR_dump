@@ -2,14 +2,10 @@ namespace Fusion.Sockets.Stun;
 
 internal static class StunClient
 {
-	[DebuggerTypeProxy(typeof(DebuggerProxy))]
-	internal struct List : IEnumerable<AchievementDefinition>, T
+	internal struct List : T, NativeArray<XrSpatialPolygon2DDataEXT>
 	{
-		[DebuggerTypeProxy(typeof(DebuggerProxy))]
-		internal struct List : IEnumerable<T[]>, T
+		internal struct List : T, NativeArray<XrSpatialPlaneAlignmentEXT>
 		{
-			[IsByRefLike]
-			[Obsolete("Types with embedded references are not supported in this version of your compiler.", True)]
 			public struct ResetPoint
 			{
 				private int _offset; //Field offset: 0x0
@@ -17,13 +13,11 @@ internal static class StunClient
 
 				public int Offset
 				{
-					[IsReadOnly]
 					 get { } //Length: 8
 				}
 
 				public ResetPoint(WriteBuffer buffer) { }
 
-				[IsReadOnly]
 				public int get_Offset() { }
 
 				public void Use() { }
@@ -157,8 +151,6 @@ internal static class StunClient
 
 	private static bool QueryPublicAddress(Func<byte[], NetAddress, bool> sendAnyData, AddressFamily originalFamily, ref Guid requestID, out bool skipNATDiscovery) { }
 
-	[AsyncStateMachine(typeof(<QueryReflexiveInfo>d__3))]
-	[DebuggerStepThrough]
 	public static Task<StunResult> QueryReflexiveInfo(NetAddress boundLocalAddress, Func<byte[], NetAddress, bool> sendDataViaSocket, Nullable<NetAddress> customPublicAddress, string customStunServer = null, bool extendedAttempts = null, Func<bool> keepRunning = null) { }
 
 	public static void Reset() { }

@@ -1,28 +1,27 @@
 namespace System.Collections.Generic;
 
-[IsReadOnly]
 public struct KeyValuePair`2
 {
-	private readonly TKey key; //Field offset: 0x0
-	private readonly TValue value; //Field offset: 0x0
+	private readonly TValue key; //Field offset: 0x0
+	private readonly T value; //Field offset: 0x0
 
-	public TKey Key
+	public TValue Key
 	{
 		 get { } //Length: 12
 	}
 
-	public TValue Value
+	public T Value
 	{
 		 get { } //Length: 8
 	}
 
-	public KeyValuePair`2(TKey key, TValue value) { }
+	public KeyValuePair`2(TValue key, T value) { }
 
-	public void Deconstruct(out TKey key, out TValue value) { }
+	public void Deconstruct(out TValue key, out T value) { }
 
-	public TKey get_Key() { }
+	public TValue get_Key() { }
 
-	public TValue get_Value() { }
+	public T get_Value() { }
 
 	public override string ToString() { }
 

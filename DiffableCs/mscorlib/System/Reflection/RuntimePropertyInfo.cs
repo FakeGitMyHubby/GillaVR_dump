@@ -1,13 +1,13 @@
 namespace System.Reflection;
 
-internal class RuntimePropertyInfo : PropertyInfo, TSource
+internal class RuntimePropertyInfo : PropertyInfo, IElementReaderWriter<TKeyType>
 {
 	private delegate Getter`2
 	{
 
 		public Getter`2(object object, nint method) { }
 
-		public virtual R Invoke(T _this) { }
+		public virtual R Invoke(R _this) { }
 
 	}
 
@@ -134,7 +134,7 @@ internal class RuntimePropertyInfo : PropertyInfo, TSource
 
 	public override MethodInfo GetSetMethod(bool nonPublic) { }
 
-	private static object GetterAdapterFrame(Getter<T, R> getter, object obj) { }
+	private static object GetterAdapterFrame(Getter<T, T> getter, object obj) { }
 
 	public override object GetValue(object obj, object[] index) { }
 
@@ -148,7 +148,7 @@ internal class RuntimePropertyInfo : PropertyInfo, TSource
 
 	public override void SetValue(object obj, object value, BindingFlags invokeAttr, Binder binder, object[] index, CultureInfo culture) { }
 
-	private static object StaticGetterAdapterFrame(StaticGetter<R> getter, object obj) { }
+	private static object StaticGetterAdapterFrame(StaticGetter<T> getter, object obj) { }
 
 	public override string ToString() { }
 

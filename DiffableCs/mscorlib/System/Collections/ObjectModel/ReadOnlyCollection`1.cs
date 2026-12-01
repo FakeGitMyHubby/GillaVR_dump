@@ -1,9 +1,6 @@
 namespace System.Collections.ObjectModel;
 
-[DebuggerDisplay("Count = {Count}")]
-[DebuggerTypeProxy(typeof(ICollectionDebugView`1))]
-[DefaultMember("Item")]
-public class ReadOnlyCollection`1 : TService, T, TEvent, T, TEvent, T, TScope, T
+public class ReadOnlyCollection`1 : IEnumerable<SimpleTuple<Face, Face>>, T, IEnumerable<ValueTuple<NetworkObject, NetworkObjectHeaderPtr>>, T, IEnumerable<ValueTuple<NetworkPrefabId, INetworkPrefabSource>>, T, IEnumerable<ValueTuple<Ray, Camera, bool>>, T
 {
 	private IList<T> list; //Field offset: 0x0
 	private object _syncRoot; //Field offset: 0x0

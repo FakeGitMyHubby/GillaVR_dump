@@ -1,6 +1,6 @@
 namespace UnityEngine.UI.CoroutineTween;
 
-internal struct FloatTween : IEnumerable<TSource>
+internal struct FloatTween : T
 {
 	public class ColorTweenCallback
 	{

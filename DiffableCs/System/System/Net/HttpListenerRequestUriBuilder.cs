@@ -2,7 +2,7 @@ namespace System.Net;
 
 internal sealed class HttpListenerRequestUriBuilder
 {
-	private class CredentialEnumerator : T
+	private class CredentialEnumerator : IEquatable<T>
 	{
 		private CredentialCache m_cache; //Field offset: 0x10
 		private ICredentials[] m_array; //Field offset: 0x18

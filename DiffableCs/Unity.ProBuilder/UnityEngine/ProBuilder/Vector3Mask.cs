@@ -1,7 +1,6 @@
 namespace UnityEngine.ProBuilder;
 
-[DefaultMember("Item")]
-internal struct Vector3Mask : IComparable<TKey>
+internal struct Vector3Mask : T
 {
 	private const byte X = null; //Field offset: 0x0
 	private const byte Y = null; //Field offset: 0x0

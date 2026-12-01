@@ -1,7 +1,6 @@
 namespace System.Linq.Expressions;
 
-[DebuggerTypeProxy(typeof(LambdaExpressionProxy))]
-public abstract class LambdaExpression : Expression, T
+public abstract class LambdaExpression : Expression, List<Port>
 {
 	private readonly Expression _body; //Field offset: 0x10
 
@@ -25,7 +24,6 @@ public abstract class LambdaExpression : Expression, T
 		 get { } //Length: 8
 	}
 
-	[ExcludeFromCodeCoverage]
 	internal virtual int ParameterCount
 	{
 		 get { } //Length: 40
@@ -41,7 +39,6 @@ public abstract class LambdaExpression : Expression, T
 		 get { } //Length: 136
 	}
 
-	[ExcludeFromCodeCoverage]
 	private int System.Linq.Expressions.IParameterProvider.ParameterCount
 	{
 		 get { } //Length: 16
@@ -91,12 +88,10 @@ public abstract class LambdaExpression : Expression, T
 
 	internal abstract Type get_TypeCore() { }
 
-	[ExcludeFromCodeCoverage]
 	internal virtual ParameterExpression GetParameter(int index) { }
 
 	private int System.Linq.Expressions.IParameterProvider.get_ParameterCount() { }
 
-	[ExcludeFromCodeCoverage]
 	private ParameterExpression System.Linq.Expressions.IParameterProvider.GetParameter(int index) { }
 
 }

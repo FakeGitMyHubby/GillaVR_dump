@@ -2,7 +2,6 @@ namespace System.Xml;
 
 internal class XmlNodeReaderNavigator
 {
-	[DefaultMember("Item")]
 	internal struct SmallXmlNodeList
 	{
 		private enum ValidatingReaderState : int

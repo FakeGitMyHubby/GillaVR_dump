@@ -1,6 +1,5 @@
 namespace UnityEngine;
 
-[NativeHeader("Runtime/Camera/ReflectionProbes.h")]
 public sealed class ReflectionProbe : Behaviour
 {
 	internal static class BindingsMarshaller
@@ -10,17 +9,14 @@ public sealed class ReflectionProbe : Behaviour
 
 	}
 
-	[CompilerGenerated]
 	private static Action<ReflectionProbe, ReflectionProbeEvent> reflectionProbeChanged; //Field offset: 0x0
 	internal static Action<Texture> s_DefaultReflectionTexture; //Field offset: 0x8
 
-	[StaticAccessor("GetReflectionProbes()")]
 	public static Texture defaultTexture
 	{
 		 get { } //Length: 96
 	}
 
-	[StaticAccessor("GetReflectionProbes()")]
 	public static Vector4 defaultTextureHDRDecodeValues
 	{
 		 get { } //Length: 72
@@ -41,10 +37,8 @@ public sealed class ReflectionProbe : Behaviour
 		 get { } //Length: 148
 	}
 
-	[RequiredByNativeCode]
 	private static void CallReflectionProbeEvent(ReflectionProbe probe, ReflectionProbeEvent probeEvent) { }
 
-	[RequiredByNativeCode]
 	private static void CallSetDefaultReflection(Texture defaultReflectionCubemap) { }
 
 	public static Texture get_defaultTexture() { }

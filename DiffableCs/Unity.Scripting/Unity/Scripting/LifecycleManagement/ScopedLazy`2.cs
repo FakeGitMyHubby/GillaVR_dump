@@ -1,13 +1,9 @@
 namespace Unity.Scripting.LifecycleManagement;
 
-[Nullable(0)]
-[NullableContext(1)]
 internal sealed class ScopedLazy`2 : ClassAutoCleanup
 {
-	[CompilerGenerated]
 	private sealed class <>c
 	{
-		[Nullable(0)]
 		public static readonly <>c <>9; //Field offset: 0x0
 
 		private static <>c() { }
@@ -18,7 +14,6 @@ internal sealed class ScopedLazy`2 : ClassAutoCleanup
 
 	}
 
-	[Nullable(2)]
 	private TValue _data; //Field offset: 0x0
 	private readonly Func<TValue> _factory; //Field offset: 0x0
 	private readonly bool _checkScopeActive; //Field offset: 0x0

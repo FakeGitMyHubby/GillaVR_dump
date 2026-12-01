@@ -1,8 +1,6 @@
 namespace System.Security;
 
-[ComVisible(True)]
-[MonoTODO("CAS support is experimental (and unsupported).")]
-public abstract class CodeAccessPermission : T, T
+public abstract class CodeAccessPermission : T, IConstructor<ResolvedStyleAccess>
 {
 
 	protected CodeAccessPermission() { }
@@ -11,15 +9,12 @@ public abstract class CodeAccessPermission : T, T
 
 	public abstract IPermission Copy() { }
 
-	[Conditional("MONO_FEATURE_CAS")]
 	public void Demand() { }
 
-	[ComVisible(False)]
 	public override bool Equals(object obj) { }
 
 	public abstract void FromXml(SecurityElement elem) { }
 
-	[ComVisible(False)]
 	public override int GetHashCode() { }
 
 	public abstract IPermission Intersect(IPermission target) { }

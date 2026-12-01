@@ -1,6 +1,5 @@
 namespace System.Security;
 
-[MonoTODO("work in progress - encryption is missing")]
 public sealed class SecureString : T
 {
 	private int length; //Field offset: 0x10
@@ -14,7 +13,6 @@ public sealed class SecureString : T
 
 	public SecureString() { }
 
-	[CLSCompliant(False)]
 	public SecureString(char* value, int length) { }
 
 	private void Alloc(int length, bool realloc) { }

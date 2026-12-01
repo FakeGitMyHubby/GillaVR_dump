@@ -1,55 +1,37 @@
 namespace Newtonsoft.Json.Serialization;
 
-[Nullable(0)]
-[NullableContext(1)]
-public class DefaultContractResolver : BaseRenderFunc<PassData, RasterGraphContext>
+public class DefaultContractResolver : T
 {
-	[CompilerGenerated]
 	private sealed class <>c
 	{
-		[Nullable(0)]
 		public static readonly <>c <>9; //Field offset: 0x0
-		[Nullable(0)]
 		public static Func<MemberInfo, bool> <>9__40_0; //Field offset: 0x8
-		[Nullable(0)]
 		public static Func<MemberInfo, bool> <>9__40_1; //Field offset: 0x10
-		[Nullable(0)]
 		public static Func<Type, IEnumerable<MemberInfo>> <>9__44_0; //Field offset: 0x18
-		[Nullable(0)]
 		public static Func<MemberInfo, bool> <>9__44_1; //Field offset: 0x20
-		[Nullable(0)]
 		public static Func<ConstructorInfo, bool> <>9__47_0; //Field offset: 0x28
-		[Nullable(0)]
 		public static Func<JsonProperty, int> <>9__75_0; //Field offset: 0x30
 
 		private static <>c() { }
 
 		public <>c() { }
 
-		[NullableContext(0)]
 		internal int <CreateProperties>b__75_0(JsonProperty p) { }
 
-		[NullableContext(0)]
 		internal bool <GetAttributeConstructor>b__47_0(ConstructorInfo c) { }
 
-		[NullableContext(0)]
 		internal IEnumerable<MemberInfo> <GetExtensionDataMemberForType>b__44_0(Type baseType) { }
 
-		[NullableContext(0)]
 		internal bool <GetExtensionDataMemberForType>b__44_1(MemberInfo m) { }
 
-		[NullableContext(0)]
 		internal bool <GetSerializableMembers>b__40_0(MemberInfo m) { }
 
-		[NullableContext(0)]
 		internal bool <GetSerializableMembers>b__40_1(MemberInfo m) { }
 
 	}
 
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass42_0
 	{
-		[Nullable(0)]
 		public NamingStrategy namingStrategy; //Field offset: 0x10
 
 		public <>c__DisplayClass42_0() { }
@@ -58,28 +40,20 @@ public class DefaultContractResolver : BaseRenderFunc<PassData, RasterGraphConte
 
 	}
 
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass45_0
 	{
-		[Nullable(new IL2CPP_TYPE_U1[] {0, 1, 2})]
 		public Func<object, object> getExtensionDataDictionary; //Field offset: 0x10
-		[Nullable(0)]
 		public MemberInfo member; //Field offset: 0x18
 
 		public <>c__DisplayClass45_0() { }
 
 	}
 
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass45_1
 	{
-		[Nullable(new IL2CPP_TYPE_U1[] {0, 1, 2})]
 		public Action<object, object> setExtensionDataDictionary; //Field offset: 0x10
-		[Nullable(new IL2CPP_TYPE_U1[] {0, 1})]
 		public Func<object> createExtensionDataDictionary; //Field offset: 0x18
-		[Nullable(new IL2CPP_TYPE_U1[] {0, 1, 2})]
 		public MethodCall<object, object> setExtensionDataDictionaryValue; //Field offset: 0x20
-		[Nullable(0)]
 		public <>c__DisplayClass45_0 CS$<>8__locals1; //Field offset: 0x28
 
 		public <>c__DisplayClass45_1() { }
@@ -88,12 +62,9 @@ public class DefaultContractResolver : BaseRenderFunc<PassData, RasterGraphConte
 
 	}
 
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass45_2
 	{
-		[Nullable(new IL2CPP_TYPE_U1[] {0, 1})]
 		public ObjectConstructor<object> createEnumerableWrapper; //Field offset: 0x10
-		[Nullable(0)]
 		public <>c__DisplayClass45_0 CS$<>8__locals2; //Field offset: 0x18
 
 		public <>c__DisplayClass45_2() { }
@@ -102,10 +73,8 @@ public class DefaultContractResolver : BaseRenderFunc<PassData, RasterGraphConte
 
 	}
 
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass62_0
 	{
-		[Nullable(0)]
 		public NamingStrategy namingStrategy; //Field offset: 0x10
 
 		public <>c__DisplayClass62_0() { }
@@ -114,10 +83,8 @@ public class DefaultContractResolver : BaseRenderFunc<PassData, RasterGraphConte
 
 	}
 
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass67_0
 	{
-		[Nullable(0)]
 		public NamingStrategy namingStrategy; //Field offset: 0x10
 
 		public <>c__DisplayClass67_0() { }
@@ -126,10 +93,8 @@ public class DefaultContractResolver : BaseRenderFunc<PassData, RasterGraphConte
 
 	}
 
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass80_0
 	{
-		[Nullable(new IL2CPP_TYPE_U1[] {0, 1, 2})]
 		public MethodCall<object, object> shouldSerializeCall; //Field offset: 0x10
 
 		public <>c__DisplayClass80_0() { }
@@ -138,79 +103,60 @@ public class DefaultContractResolver : BaseRenderFunc<PassData, RasterGraphConte
 
 	}
 
-	[CompilerGenerated]
-	private sealed class <GetEnumerator>d__2 : T, BaseRenderFunc<DoFGaussianPassData, UnsafeGraphContext>, T
+	private sealed class <GetEnumerator>d__2 : KeyValuePair<__Canon, ValueTuple<float, bool, float>>, T, KeyValuePair<__Canon, ValueTuple<Vector3, float, Vector3>>
 	{
 		private int <>1__state; //Field offset: 0x0
-		[Nullable(new IL2CPP_TYPE_U1[] {0, 1, 1})]
 		private KeyValuePair<object, object> <>2__current; //Field offset: 0x0
-		public EnumerableDictionaryWrapper<TEnumeratorKey, TEnumeratorValue> <>4__this; //Field offset: 0x0
-		[Nullable(new IL2CPP_TYPE_U1[] {0, 0, 1, 1})]
-		private IEnumerator<KeyValuePair<TEnumeratorKey, TEnumeratorValue>> <>7__wrap1; //Field offset: 0x0
+		public EnumerableDictionaryWrapper<TValue, T> <>4__this; //Field offset: 0x0
+		private IEnumerator<KeyValuePair<TValue, T>> <>7__wrap1; //Field offset: 0x0
 
 		private KeyValuePair<object, object> System.Collections.Generic.IEnumerator<System.Collections.Generic.KeyValuePair<System.Object,System.Object>>.Current
 		{
-			[DebuggerHidden]
 			 get { } //Length: 12
 		}
 
 		private object System.Collections.IEnumerator.Current
 		{
-			[DebuggerHidden]
 			 get { } //Length: 92
 		}
 
-		[DebuggerHidden]
 		public <GetEnumerator>d__2(int <>1__state) { }
 
 		private void <>m__Finally1() { }
 
 		private bool MoveNext() { }
 
-		[DebuggerHidden]
 		private KeyValuePair<object, object> System.Collections.Generic.IEnumerator<System.Collections.Generic.KeyValuePair<System.Object,System.Object>>.get_Current() { }
 
-		[DebuggerHidden]
 		private object System.Collections.IEnumerator.get_Current() { }
 
-		[DebuggerHidden]
 		private void System.Collections.IEnumerator.Reset() { }
 
-		[DebuggerHidden]
 		private void System.IDisposable.Dispose() { }
 
 	}
 
-	[NullableContext(0)]
-	internal class EnumerableDictionaryWrapper`2 : BaseRenderFunc<PassData, RasterGraphContext>, T
+	internal class EnumerableDictionaryWrapper`2 : T, KeyValuePair<__Canon, ValueTuple<__Canon, Color32, Color32, Color32>>
 	{
-		[CompilerGenerated]
 		private sealed class <>c__DisplayClass14_0`1
 		{
-			[Nullable(new IL2CPP_TYPE_U1[] {0, 0, 1})]
-			public Func<TSource, string> valueSelector; //Field offset: 0x0
-			[Nullable(0)]
+			public Func<T, string> valueSelector; //Field offset: 0x0
 			public string testValue; //Field offset: 0x0
 
 			public <>c__DisplayClass14_0`1() { }
 
-			[NullableContext(0)]
-			internal bool <ForgivingCaseSensitiveFind>b__0(TSource s) { }
+			internal bool <ForgivingCaseSensitiveFind>b__0(T s) { }
 
-			[NullableContext(0)]
-			internal bool <ForgivingCaseSensitiveFind>b__1(TSource s) { }
+			internal bool <ForgivingCaseSensitiveFind>b__1(T s) { }
 
 		}
 
-		[Nullable(new IL2CPP_TYPE_U1[] {1, 0, 1, 1})]
 		private readonly IEnumerable<KeyValuePair<TEnumeratorKey, TEnumeratorValue>> _e; //Field offset: 0x0
 
 		public EnumerableDictionaryWrapper`2(IEnumerable<KeyValuePair<TEnumeratorKey, TEnumeratorValue>> e) { }
 
-		[IteratorStateMachine(typeof(<GetEnumerator>d__2))]
 		public IEnumerator<KeyValuePair<object, object>> GetEnumerator() { }
 
-		[NullableContext(1)]
 		private IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
 
 	}
@@ -220,28 +166,17 @@ public class DefaultContractResolver : BaseRenderFunc<PassData, RasterGraphConte
 	private static readonly JsonConverter[] BuiltInConverters; //Field offset: 0x10
 	private readonly DefaultJsonNameTable _nameTable; //Field offset: 0x10
 	private readonly ThreadSafeStore<Type, JsonContract> _contractCache; //Field offset: 0x18
-	[CompilerGenerated]
 	private BindingFlags <DefaultMembersSearchFlags>k__BackingField; //Field offset: 0x20
-	[CompilerGenerated]
 	private bool <SerializeCompilerGeneratedMembers>k__BackingField; //Field offset: 0x24
-	[CompilerGenerated]
 	private bool <IgnoreSerializableInterface>k__BackingField; //Field offset: 0x25
-	[CompilerGenerated]
 	private bool <IgnoreSerializableAttribute>k__BackingField; //Field offset: 0x26
-	[CompilerGenerated]
 	private bool <IgnoreIsSpecifiedMembers>k__BackingField; //Field offset: 0x27
-	[CompilerGenerated]
 	private bool <IgnoreShouldSerializeMembers>k__BackingField; //Field offset: 0x28
-	[CompilerGenerated]
-	[Nullable(2)]
 	private NamingStrategy <NamingStrategy>k__BackingField; //Field offset: 0x30
 
-	[Obsolete("DefaultMembersSearchFlags is obsolete. To modify the members serialized inherit from DefaultContractResolver and override the GetSerializableMembers method instead.")]
 	public BindingFlags DefaultMembersSearchFlags
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		 set { } //Length: 8
 	}
 
@@ -252,33 +187,25 @@ public class DefaultContractResolver : BaseRenderFunc<PassData, RasterGraphConte
 
 	public bool IgnoreIsSpecifiedMembers
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		 set { } //Length: 8
 	}
 
 	public bool IgnoreSerializableAttribute
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		 set { } //Length: 8
 	}
 
 	public bool IgnoreSerializableInterface
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		 set { } //Length: 8
 	}
 
 	public bool IgnoreShouldSerializeMembers
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		 set { } //Length: 8
 	}
 
@@ -287,22 +214,15 @@ public class DefaultContractResolver : BaseRenderFunc<PassData, RasterGraphConte
 		 get { } //Length: 88
 	}
 
-	[Nullable(2)]
 	public NamingStrategy NamingStrategy
 	{
-		[CompilerGenerated]
-		[NullableContext(2)]
 		 get { } //Length: 8
-		[CompilerGenerated]
-		[NullableContext(2)]
 		 set { } //Length: 8
 	}
 
 	public bool SerializeCompilerGeneratedMembers
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		 set { } //Length: 8
 	}
 
@@ -344,30 +264,22 @@ public class DefaultContractResolver : BaseRenderFunc<PassData, RasterGraphConte
 
 	private static bool FilterMembers(MemberInfo member) { }
 
-	[CompilerGenerated]
 	public BindingFlags get_DefaultMembersSearchFlags() { }
 
 	public bool get_DynamicCodeGeneration() { }
 
-	[CompilerGenerated]
 	public bool get_IgnoreIsSpecifiedMembers() { }
 
-	[CompilerGenerated]
 	public bool get_IgnoreSerializableAttribute() { }
 
-	[CompilerGenerated]
 	public bool get_IgnoreSerializableInterface() { }
 
-	[CompilerGenerated]
 	public bool get_IgnoreShouldSerializeMembers() { }
 
 	internal static IContractResolver get_Instance() { }
 
-	[CompilerGenerated]
-	[NullableContext(2)]
 	public NamingStrategy get_NamingStrategy() { }
 
-	[CompilerGenerated]
 	public bool get_SerializeCompilerGeneratedMembers() { }
 
 	private ConstructorInfo GetAttributeConstructor(Type objectType) { }
@@ -416,26 +328,18 @@ public class DefaultContractResolver : BaseRenderFunc<PassData, RasterGraphConte
 
 	protected virtual string ResolvePropertyName(string propertyName) { }
 
-	[CompilerGenerated]
 	public void set_DefaultMembersSearchFlags(BindingFlags value) { }
 
-	[CompilerGenerated]
 	public void set_IgnoreIsSpecifiedMembers(bool value) { }
 
-	[CompilerGenerated]
 	public void set_IgnoreSerializableAttribute(bool value) { }
 
-	[CompilerGenerated]
 	public void set_IgnoreSerializableInterface(bool value) { }
 
-	[CompilerGenerated]
 	public void set_IgnoreShouldSerializeMembers(bool value) { }
 
-	[CompilerGenerated]
-	[NullableContext(2)]
 	public void set_NamingStrategy(NamingStrategy value) { }
 
-	[CompilerGenerated]
 	public void set_SerializeCompilerGeneratedMembers(bool value) { }
 
 	private static void SetExtensionDataDelegates(JsonObjectContract contract, MemberInfo member) { }

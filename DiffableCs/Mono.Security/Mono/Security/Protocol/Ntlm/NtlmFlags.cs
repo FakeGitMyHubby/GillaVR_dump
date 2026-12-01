@@ -1,6 +1,5 @@
 namespace Mono.Security.Protocol.Ntlm;
 
-[Flags]
 public enum NtlmFlags : int
 {
 	NegotiateUnicode = null,

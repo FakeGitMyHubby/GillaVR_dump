@@ -1,6 +1,6 @@
 namespace System.Runtime.Remoting.Activation;
 
-internal class ContextLevelActivator : T1
+internal class ContextLevelActivator : IDictionary<TKey, TValue>
 {
 	private IActivator m_NextActivator; //Field offset: 0x10
 

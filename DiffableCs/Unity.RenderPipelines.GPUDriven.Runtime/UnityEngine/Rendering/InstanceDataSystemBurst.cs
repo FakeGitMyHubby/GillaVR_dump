@@ -1,6 +1,5 @@
 namespace UnityEngine.Rendering;
 
-[BurstCompile]
 internal static class InstanceDataSystemBurst
 {
 	internal static class AllocateInstances_00000142$BurstDirectCall
@@ -9,14 +8,12 @@ internal static class InstanceDataSystemBurst
 
 		private static nint GetFunctionPointer() { }
 
-		[BurstDiscard]
 		private static void GetFunctionPointerDiscard(ref nint unnamed_param_0) { }
 
 		public static void Invoke(InstanceAllocatorVariant allocVariant, in JaggedSpan<EntityId> jaggedInstanceIDs, in NativeArray<GPUArchetypeHandle> archetypes, InstanceAllocators* instanceAllocators, ref RenderWorld renderWorld, ref NativeArray<InstanceHandle> instances, ref NativeParallelHashMap<EntityId, InstanceHandle> rendererToInstanceMap) { }
 
 	}
 
-	[UnmanagedFunctionPointer(2)]
 	internal delegate AllocateInstances_00000142$PostfixBurstDelegate
 	{
 
@@ -30,7 +27,6 @@ internal static class InstanceDataSystemBurst
 
 	}
 
-	[UnmanagedFunctionPointer(2)]
 	internal delegate ComputeTotalTreeCount_00000144$PostfixBurstDelegate
 	{
 
@@ -50,14 +46,12 @@ internal static class InstanceDataSystemBurst
 
 		private static nint GetFunctionPointer() { }
 
-		[BurstDiscard]
 		private static void GetFunctionPointerDiscard(ref nint unnamed_param_0) { }
 
 		public static void Invoke(in NativeArray<InstanceHandle> instances, InstanceAllocators* instanceAllocators, ref RenderWorld renderWorld, ref NativeParallelHashMap<EntityId, InstanceHandle> rendererToInstanceMap) { }
 
 	}
 
-	[UnmanagedFunctionPointer(2)]
 	internal delegate FreeInstances_00000143$PostfixBurstDelegate
 	{
 
@@ -78,11 +72,8 @@ internal static class InstanceDataSystemBurst
 	}
 
 
-	[BurstCompile(DisableSafetyChecks = True, OptimizeFor = 1)]
-	[MonoPInvokeCallback(typeof(AllocateInstances_00000142$PostfixBurstDelegate))]
 	public static void AllocateInstances(InstanceAllocatorVariant allocVariant, in JaggedSpan<EntityId> jaggedInstanceIDs, in NativeArray<GPUArchetypeHandle> archetypes, InstanceAllocators* instanceAllocators, ref RenderWorld renderWorld, ref NativeArray<InstanceHandle> instances, ref NativeParallelHashMap<EntityId, InstanceHandle> rendererToInstanceMap) { }
 
-	[BurstCompile(DisableSafetyChecks = True, OptimizeFor = 1)]
 	internal static void AllocateInstances$BurstManaged(InstanceAllocatorVariant allocVariant, in JaggedSpan<EntityId> jaggedInstanceIDs, in NativeArray<GPUArchetypeHandle> archetypes, InstanceAllocators* instanceAllocators, ref RenderWorld renderWorld, ref NativeArray<InstanceHandle> instances, ref NativeParallelHashMap<EntityId, InstanceHandle> rendererToInstanceMap) { }
 
 	private static void AllocOnly(in JaggedSpan<EntityId> jaggedInstanceIDs, in NativeArray<GPUArchetypeHandle> archetypes, InstanceAllocators* instanceAllocators, ref RenderWorld renderWorld, ref NativeArray<InstanceHandle> instances, ref NativeParallelHashMap<EntityId, InstanceHandle> rendererToInstanceMap) { }
@@ -91,20 +82,14 @@ internal static class InstanceDataSystemBurst
 
 	private static void AllocOrGPURealloc(in JaggedSpan<EntityId> jaggedInstanceIDs, in NativeArray<GPUArchetypeHandle> archetypes, InstanceAllocators* instanceAllocators, ref RenderWorld renderWorld, ref NativeArray<InstanceHandle> instances, ref NativeParallelHashMap<EntityId, InstanceHandle> rendererToInstanceMap) { }
 
-	[BurstCompile(DisableSafetyChecks = True, OptimizeFor = 1)]
-	[MonoPInvokeCallback(typeof(ComputeTotalTreeCount_00000144$PostfixBurstDelegate))]
 	public static int ComputeTotalTreeCount(in NativeArray<InternalMeshRendererSettings> rendererSettings) { }
 
-	[BurstCompile(DisableSafetyChecks = True, OptimizeFor = 1)]
 	internal static int ComputeTotalTreeCount$BurstManaged(in NativeArray<InternalMeshRendererSettings> rendererSettings) { }
 
 	private static GPUArchetypeHandle FetchArchetype(in NativeArray<GPUArchetypeHandle> archetypes, int index) { }
 
-	[BurstCompile(DisableSafetyChecks = True, OptimizeFor = 1)]
-	[MonoPInvokeCallback(typeof(FreeInstances_00000143$PostfixBurstDelegate))]
 	public static void FreeInstances(in NativeArray<InstanceHandle> instances, InstanceAllocators* instanceAllocators, ref RenderWorld renderWorld, ref NativeParallelHashMap<EntityId, InstanceHandle> rendererToInstanceMap) { }
 
-	[BurstCompile(DisableSafetyChecks = True, OptimizeFor = 1)]
 	internal static void FreeInstances$BurstManaged(in NativeArray<InstanceHandle> instances, InstanceAllocators* instanceAllocators, ref RenderWorld renderWorld, ref NativeParallelHashMap<EntityId, InstanceHandle> rendererToInstanceMap) { }
 
 	private static void GPUReallocOnly(in NativeArray<GPUArchetypeHandle> archetypes, InstanceAllocators* instanceAllocators, ref RenderWorld renderWorld, ref NativeArray<InstanceHandle> instances) { }

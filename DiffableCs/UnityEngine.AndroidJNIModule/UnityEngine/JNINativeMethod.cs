@@ -1,6 +1,5 @@
 namespace UnityEngine;
 
-[NativeType(1, "ScriptingJNINativeMethod")]
 public struct JNINativeMethod
 {
 	public string name; //Field offset: 0x0

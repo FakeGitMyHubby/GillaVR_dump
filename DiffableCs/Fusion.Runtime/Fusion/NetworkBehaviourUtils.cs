@@ -5,15 +5,14 @@ public static class NetworkBehaviourUtils
 	public struct ArrayInitializer`1
 	{
 
-		public static NetworkArray<T> op_Implicit(ArrayInitializer<T> arr) { }
+		public static NetworkArray<K> op_Implicit(ArrayInitializer<K> arr) { }
 
-		public static NetworkLinkedList<T> op_Implicit(ArrayInitializer<T> arr) { }
+		public static NetworkLinkedList<K> op_Implicit(ArrayInitializer<K> arr) { }
 
 	}
 
 	public class ChangeDetector
 	{
-		[CompilerGenerated]
 		private sealed class <>c__DisplayClass10_0`1
 		{
 			public OnChangedCallback<T> callback; //Field offset: 0x0
@@ -24,8 +23,7 @@ public static class NetworkBehaviourUtils
 
 		}
 
-		[CompilerGenerated]
-		private sealed class <get_CommittedPlayerInternal>d__120 : Action<IAsyncOperation>, T, Action<IAsyncResult>, T, Action<IAsyncResult>
+		private sealed class <get_CommittedPlayerInternal>d__120 : T, IProcessor<short>, T, IProcessor<T>, T
 		{
 			private int <>1__state; //Field offset: 0x10
 			private PlayerRef <>2__current; //Field offset: 0x14
@@ -37,39 +35,30 @@ public static class NetworkBehaviourUtils
 
 			private PlayerRef System.Collections.Generic.IEnumerator<Fusion.PlayerRef>.Current
 			{
-				[DebuggerHidden]
 				 get { } //Length: 8
 			}
 
 			private object System.Collections.IEnumerator.Current
 			{
-				[DebuggerHidden]
 				 get { } //Length: 92
 			}
 
-			[DebuggerHidden]
 			public <get_CommittedPlayerInternal>d__120(int <>1__state) { }
 
 			private void <>m__Finally1() { }
 
 			private bool MoveNext() { }
 
-			[DebuggerHidden]
 			private IEnumerator<PlayerRef> System.Collections.Generic.IEnumerable<Fusion.PlayerRef>.GetEnumerator() { }
 
-			[DebuggerHidden]
 			private PlayerRef System.Collections.Generic.IEnumerator<Fusion.PlayerRef>.get_Current() { }
 
-			[DebuggerHidden]
 			private IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
 
-			[DebuggerHidden]
 			private object System.Collections.IEnumerator.get_Current() { }
 
-			[DebuggerHidden]
 			private void System.Collections.IEnumerator.Reset() { }
 
-			[DebuggerHidden]
 			private void System.IDisposable.Dispose() { }
 
 		}
@@ -95,13 +84,11 @@ public static class NetworkBehaviourUtils
 
 			public string Current
 			{
-				[IsReadOnly]
 				 get { } //Length: 52
 			}
 
 			internal Enumerator(string[] changed, int count) { }
 
-			[IsReadOnly]
 			public string get_Current() { }
 
 			public bool MoveNext() { }
@@ -226,7 +213,7 @@ public static class NetworkBehaviourUtils
 
 	public static void CopyFromNetworkArray(NetworkArray<T> networkArray, ref T[] dstArray) { }
 
-	public static void CopyFromNetworkDictionary(NetworkDictionary<K, V> networkDictionary, ref D dictionary) { }
+	public static void CopyFromNetworkDictionary(NetworkDictionary<V, D> networkDictionary, ref K dictionary) { }
 
 	public static void CopyFromNetworkList(NetworkLinkedList<T> networkList, ref T[] dstArray) { }
 
@@ -240,7 +227,7 @@ public static class NetworkBehaviourUtils
 
 	public static void InitializeNetworkArray(NetworkArray<T> networkArray, T[] sourceArray, string name) { }
 
-	public static void InitializeNetworkDictionary(NetworkDictionary<K, V> networkDictionary, D dictionary, string name) { }
+	public static void InitializeNetworkDictionary(NetworkDictionary<T, D> networkDictionary, T dictionary, string name) { }
 
 	public static void InitializeNetworkList(NetworkLinkedList<T> networkList, T[] sourceArray, string name) { }
 

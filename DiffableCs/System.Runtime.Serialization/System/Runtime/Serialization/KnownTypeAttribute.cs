@@ -1,6 +1,5 @@
 namespace System.Runtime.Serialization;
 
-[AttributeUsage(12, Inherited = True, AllowMultiple = True)]
 public sealed class KnownTypeAttribute : Attribute
 {
 	private string methodName; //Field offset: 0x10

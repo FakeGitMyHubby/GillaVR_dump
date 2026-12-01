@@ -2,9 +2,7 @@ namespace UnityEngine.InputSystem;
 
 public class InputActionReference : ScriptableObject
 {
-	[SerializeField]
 	internal InputActionAsset m_Asset; //Field offset: 0x18
-	[SerializeField]
 	internal string m_ActionId; //Field offset: 0x20
 	private InputAction m_Action; //Field offset: 0x28
 

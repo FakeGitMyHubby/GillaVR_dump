@@ -1,6 +1,6 @@
 namespace UnityEngine;
 
-internal struct TypeDispatchData : T
+internal struct TypeDispatchData : JobStruct<DisposeJob>
 {
 	public Object[] changed; //Field offset: 0x0
 	public NativeArray<EntityId> changedID; //Field offset: 0x8

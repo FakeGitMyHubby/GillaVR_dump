@@ -1,6 +1,5 @@
 namespace System.Runtime.Remoting;
 
-[ComVisible(True)]
 public class ActivatedClientTypeEntry : TypeEntry
 {
 	private string applicationUrl; //Field offset: 0x20

@@ -1,6 +1,6 @@
 namespace System.Collections;
 
-public interface ICollection : T
+public interface ICollection : IEnumerable<TSource>
 {
 
 	public int Count

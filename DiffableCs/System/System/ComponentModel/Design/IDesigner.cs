@@ -1,6 +1,6 @@
 namespace System.ComponentModel.Design;
 
-public interface IDesigner : T3
+public interface IDesigner : IEquatable<T>
 {
 
 }

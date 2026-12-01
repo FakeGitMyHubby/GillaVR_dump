@@ -1,8 +1,7 @@
 namespace UnityEngine.Rendering.Universal;
 
-public class DebugDisplaySettingsRendering : T, AlignOfHelper<DrawInstance>, T
+public class DebugDisplaySettingsRendering : KeyValuePair<int, Entry>, T, KeyValuePair<int, CellStreamingScratchBufferLayout>
 {
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass0_0
 	{
 		public DebugDisplaySettingsRendering data; //Field offset: 0x10
@@ -56,7 +55,6 @@ public class DebugDisplaySettingsRendering : T, AlignOfHelper<DrawInstance>, T
 
 	internal static class WidgetFactory
 	{
-		[CompilerGenerated]
 		private sealed class <>c
 		{
 			public static readonly <>c <>9; //Field offset: 0x0
@@ -100,7 +98,6 @@ public class DebugDisplaySettingsRendering : T, AlignOfHelper<DrawInstance>, T
 
 		}
 
-		[CompilerGenerated]
 		private sealed class <>c__DisplayClass0_0
 		{
 			public DebugDisplaySettingsRendering data; //Field offset: 0x10
@@ -117,7 +114,6 @@ public class DebugDisplaySettingsRendering : T, AlignOfHelper<DrawInstance>, T
 
 		}
 
-		[CompilerGenerated]
 		private sealed class <>c__DisplayClass1_0
 		{
 			public DebugDisplaySettingsRendering data; //Field offset: 0x10
@@ -138,7 +134,6 @@ public class DebugDisplaySettingsRendering : T, AlignOfHelper<DrawInstance>, T
 
 		}
 
-		[CompilerGenerated]
 		private sealed class <>c__DisplayClass10_0
 		{
 			public DebugDisplaySettingsRendering data; //Field offset: 0x10
@@ -155,7 +150,6 @@ public class DebugDisplaySettingsRendering : T, AlignOfHelper<DrawInstance>, T
 
 		}
 
-		[CompilerGenerated]
 		private sealed class <>c__DisplayClass11_0
 		{
 			public DebugDisplaySettingsRendering data; //Field offset: 0x10
@@ -170,7 +164,6 @@ public class DebugDisplaySettingsRendering : T, AlignOfHelper<DrawInstance>, T
 
 		}
 
-		[CompilerGenerated]
 		private sealed class <>c__DisplayClass12_0
 		{
 			public DebugDisplaySettingsRendering data; //Field offset: 0x10
@@ -185,7 +178,6 @@ public class DebugDisplaySettingsRendering : T, AlignOfHelper<DrawInstance>, T
 
 		}
 
-		[CompilerGenerated]
 		private sealed class <>c__DisplayClass13_0
 		{
 			public DebugDisplaySettingsRendering data; //Field offset: 0x10
@@ -202,7 +194,6 @@ public class DebugDisplaySettingsRendering : T, AlignOfHelper<DrawInstance>, T
 
 		}
 
-		[CompilerGenerated]
 		private sealed class <>c__DisplayClass14_0
 		{
 			public DebugDisplaySettingsRendering data; //Field offset: 0x10
@@ -215,7 +206,6 @@ public class DebugDisplaySettingsRendering : T, AlignOfHelper<DrawInstance>, T
 
 		}
 
-		[CompilerGenerated]
 		private sealed class <>c__DisplayClass15_0
 		{
 			public DebugDisplaySettingsRendering data; //Field offset: 0x10
@@ -228,7 +218,6 @@ public class DebugDisplaySettingsRendering : T, AlignOfHelper<DrawInstance>, T
 
 		}
 
-		[CompilerGenerated]
 		private sealed class <>c__DisplayClass16_0
 		{
 			public DebugDisplaySettingsRendering data; //Field offset: 0x10
@@ -245,7 +234,6 @@ public class DebugDisplaySettingsRendering : T, AlignOfHelper<DrawInstance>, T
 
 		}
 
-		[CompilerGenerated]
 		private sealed class <>c__DisplayClass17_0
 		{
 			public DebugDisplaySettingsRendering data; //Field offset: 0x10
@@ -262,7 +250,6 @@ public class DebugDisplaySettingsRendering : T, AlignOfHelper<DrawInstance>, T
 
 		}
 
-		[CompilerGenerated]
 		private sealed class <>c__DisplayClass18_0
 		{
 			public DebugDisplaySettingsRendering data; //Field offset: 0x10
@@ -279,7 +266,6 @@ public class DebugDisplaySettingsRendering : T, AlignOfHelper<DrawInstance>, T
 
 		}
 
-		[CompilerGenerated]
 		private sealed class <>c__DisplayClass19_0
 		{
 			public DebugDisplaySettingsRendering data; //Field offset: 0x10
@@ -292,7 +278,6 @@ public class DebugDisplaySettingsRendering : T, AlignOfHelper<DrawInstance>, T
 
 		}
 
-		[CompilerGenerated]
 		private sealed class <>c__DisplayClass2_0
 		{
 			public DebugDisplaySettingsRendering data; //Field offset: 0x10
@@ -309,7 +294,6 @@ public class DebugDisplaySettingsRendering : T, AlignOfHelper<DrawInstance>, T
 
 		}
 
-		[CompilerGenerated]
 		private sealed class <>c__DisplayClass20_0
 		{
 			public DebugDisplaySettingsRendering data; //Field offset: 0x10
@@ -322,7 +306,6 @@ public class DebugDisplaySettingsRendering : T, AlignOfHelper<DrawInstance>, T
 
 		}
 
-		[CompilerGenerated]
 		private sealed class <>c__DisplayClass3_0
 		{
 			public DebugDisplaySettingsRendering data; //Field offset: 0x10
@@ -339,7 +322,6 @@ public class DebugDisplaySettingsRendering : T, AlignOfHelper<DrawInstance>, T
 
 		}
 
-		[CompilerGenerated]
 		private sealed class <>c__DisplayClass4_0
 		{
 			public DebugDisplaySettingsRendering data; //Field offset: 0x10
@@ -350,7 +332,6 @@ public class DebugDisplaySettingsRendering : T, AlignOfHelper<DrawInstance>, T
 
 		}
 
-		[CompilerGenerated]
 		private sealed class <>c__DisplayClass5_0
 		{
 			public DebugDisplaySettingsRendering data; //Field offset: 0x10
@@ -367,7 +348,6 @@ public class DebugDisplaySettingsRendering : T, AlignOfHelper<DrawInstance>, T
 
 		}
 
-		[CompilerGenerated]
 		private sealed class <>c__DisplayClass6_0
 		{
 			public DebugDisplaySettingsRendering data; //Field offset: 0x10
@@ -382,7 +362,6 @@ public class DebugDisplaySettingsRendering : T, AlignOfHelper<DrawInstance>, T
 
 		}
 
-		[CompilerGenerated]
 		private sealed class <>c__DisplayClass8_0
 		{
 			public DebugDisplaySettingsRendering data; //Field offset: 0x10
@@ -399,10 +378,8 @@ public class DebugDisplaySettingsRendering : T, AlignOfHelper<DrawInstance>, T
 
 		}
 
-		[DisplayInfo(name = "Material", order = 2)]
 		internal class SettingsPanel
 		{
-			[CompilerGenerated]
 			private sealed class <>c__DisplayClass9_0
 			{
 				public DebugDisplaySettingsMaterial data; //Field offset: 0x10
@@ -468,47 +445,26 @@ public class DebugDisplaySettingsRendering : T, AlignOfHelper<DrawInstance>, T
 	private DebugWireframeMode m_WireframeMode; //Field offset: 0x10
 	private bool m_Overdraw; //Field offset: 0x14
 	private DebugOverdrawMode m_OverdrawMode; //Field offset: 0x18
-	[CompilerGenerated]
 	private int <maxOverdrawCount>k__BackingField; //Field offset: 0x1C
-	[CompilerGenerated]
 	private DebugFullScreenMode <fullScreenDebugMode>k__BackingField; //Field offset: 0x20
-	[CompilerGenerated]
 	private int <stpDebugViewIndex>k__BackingField; //Field offset: 0x24
-	[CompilerGenerated]
 	private int <fullScreenDebugModeOutputSizeScreenPercent>k__BackingField; //Field offset: 0x28
-	[CompilerGenerated]
 	private DebugSceneOverrideMode <sceneOverrideMode>k__BackingField; //Field offset: 0x2C
-	[CompilerGenerated]
 	private DebugMipInfoMode <mipInfoMode>k__BackingField; //Field offset: 0x30
-	[CompilerGenerated]
 	private bool <mipDebugStatusShowCode>k__BackingField; //Field offset: 0x34
-	[CompilerGenerated]
 	private DebugMipMapStatusMode <mipDebugStatusMode>k__BackingField; //Field offset: 0x38
-	[CompilerGenerated]
 	private float <mipDebugOpacity>k__BackingField; //Field offset: 0x3C
-	[CompilerGenerated]
 	private float <mipDebugRecentUpdateCooldown>k__BackingField; //Field offset: 0x40
-	[CompilerGenerated]
 	private int <mipDebugMaterialTextureSlot>k__BackingField; //Field offset: 0x44
-	[CompilerGenerated]
 	private bool <showInfoForAllSlots>k__BackingField; //Field offset: 0x48
-	[CompilerGenerated]
 	private DebugMipMapModeTerrainTexture <mipDebugTerrainTexture>k__BackingField; //Field offset: 0x4C
-	[CompilerGenerated]
 	private DebugPostProcessingMode <postProcessingDebugMode>k__BackingField; //Field offset: 0x50
-	[CompilerGenerated]
 	private bool <enableMsaa>k__BackingField; //Field offset: 0x54
-	[CompilerGenerated]
 	private bool <enableHDR>k__BackingField; //Field offset: 0x55
-	[CompilerGenerated]
 	private TaaDebugMode <taaDebugMode>k__BackingField; //Field offset: 0x58
-	[CompilerGenerated]
 	private DebugValidationMode <validationMode>k__BackingField; //Field offset: 0x5C
-	[CompilerGenerated]
 	private PixelValidationChannels <validationChannels>k__BackingField; //Field offset: 0x60
-	[CompilerGenerated]
 	private float <validationRangeMin>k__BackingField; //Field offset: 0x64
-	[CompilerGenerated]
 	private float <validationRangeMax>k__BackingField; //Field offset: 0x68
 
 	public bool AreAnySettingsActive
@@ -533,33 +489,25 @@ public class DebugDisplaySettingsRendering : T, AlignOfHelper<DrawInstance>, T
 
 	public bool enableHDR
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		 set { } //Length: 8
 	}
 
 	public bool enableMsaa
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		 set { } //Length: 8
 	}
 
 	public DebugFullScreenMode fullScreenDebugMode
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		 set { } //Length: 8
 	}
 
 	public int fullScreenDebugModeOutputSizeScreenPercent
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		 set { } //Length: 8
 	}
 
@@ -575,69 +523,52 @@ public class DebugDisplaySettingsRendering : T, AlignOfHelper<DrawInstance>, T
 
 	public int maxOverdrawCount
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		 set { } //Length: 8
 	}
 
 	public int mipDebugMaterialTextureSlot
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		 set { } //Length: 8
 	}
 
 	public float mipDebugOpacity
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		 set { } //Length: 8
 	}
 
 	public float mipDebugRecentUpdateCooldown
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		 set { } //Length: 8
 	}
 
 	public DebugMipMapStatusMode mipDebugStatusMode
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		 set { } //Length: 8
 	}
 
 	public bool mipDebugStatusShowCode
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		 set { } //Length: 8
 	}
 
 	public DebugMipMapModeTerrainTexture mipDebugTerrainTexture
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		 set { } //Length: 8
 	}
 
 	public DebugMipInfoMode mipInfoMode
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		 set { } //Length: 8
 	}
 
-	[Obsolete("overdraw has been deprecated. Use overdrawMode instead. #from(2022.2) #breakingFrom(2023.1)", True)]
 	public bool overdraw
 	{
 		 get { } //Length: 8
@@ -652,73 +583,55 @@ public class DebugDisplaySettingsRendering : T, AlignOfHelper<DrawInstance>, T
 
 	public DebugPostProcessingMode postProcessingDebugMode
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		 set { } //Length: 8
 	}
 
 	internal DebugSceneOverrideMode sceneOverrideMode
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		 set { } //Length: 8
 	}
 
 	public bool showInfoForAllSlots
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		 set { } //Length: 8
 	}
 
 	internal int stpDebugViewIndex
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		 set { } //Length: 8
 	}
 
 	public TaaDebugMode taaDebugMode
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		 set { } //Length: 8
 	}
 
 	public PixelValidationChannels validationChannels
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		 set { } //Length: 8
 	}
 
 	public DebugValidationMode validationMode
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		 set { } //Length: 8
 	}
 
 	public float validationRangeMax
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		 set { } //Length: 8
 	}
 
 	public float validationRangeMin
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		 set { } //Length: 8
 	}
 
@@ -738,144 +651,102 @@ public class DebugDisplaySettingsRendering : T, AlignOfHelper<DrawInstance>, T
 
 	internal bool get_canAggregateData() { }
 
-	[CompilerGenerated]
 	public bool get_enableHDR() { }
 
-	[CompilerGenerated]
 	public bool get_enableMsaa() { }
 
-	[CompilerGenerated]
 	public DebugFullScreenMode get_fullScreenDebugMode() { }
 
-	[CompilerGenerated]
 	public int get_fullScreenDebugModeOutputSizeScreenPercent() { }
 
 	public bool get_IsLightingActive() { }
 
 	public bool get_IsPostProcessingAllowed() { }
 
-	[CompilerGenerated]
 	public int get_maxOverdrawCount() { }
 
-	[CompilerGenerated]
 	public int get_mipDebugMaterialTextureSlot() { }
 
-	[CompilerGenerated]
 	public float get_mipDebugOpacity() { }
 
-	[CompilerGenerated]
 	public float get_mipDebugRecentUpdateCooldown() { }
 
-	[CompilerGenerated]
 	public DebugMipMapStatusMode get_mipDebugStatusMode() { }
 
-	[CompilerGenerated]
 	public bool get_mipDebugStatusShowCode() { }
 
-	[CompilerGenerated]
 	public DebugMipMapModeTerrainTexture get_mipDebugTerrainTexture() { }
 
-	[CompilerGenerated]
 	public DebugMipInfoMode get_mipInfoMode() { }
 
 	public bool get_overdraw() { }
 
 	public DebugOverdrawMode get_overdrawMode() { }
 
-	[CompilerGenerated]
 	public DebugPostProcessingMode get_postProcessingDebugMode() { }
 
-	[CompilerGenerated]
 	internal DebugSceneOverrideMode get_sceneOverrideMode() { }
 
-	[CompilerGenerated]
 	public bool get_showInfoForAllSlots() { }
 
-	[CompilerGenerated]
 	internal int get_stpDebugViewIndex() { }
 
-	[CompilerGenerated]
 	public TaaDebugMode get_taaDebugMode() { }
 
-	[CompilerGenerated]
 	public PixelValidationChannels get_validationChannels() { }
 
-	[CompilerGenerated]
 	public DebugValidationMode get_validationMode() { }
 
-	[CompilerGenerated]
 	public float get_validationRangeMax() { }
 
-	[CompilerGenerated]
 	public float get_validationRangeMin() { }
 
 	public DebugWireframeMode get_wireframeMode() { }
 
-	[CompilerGenerated]
 	public void set_enableHDR(bool value) { }
 
-	[CompilerGenerated]
 	public void set_enableMsaa(bool value) { }
 
-	[CompilerGenerated]
 	public void set_fullScreenDebugMode(DebugFullScreenMode value) { }
 
-	[CompilerGenerated]
 	public void set_fullScreenDebugModeOutputSizeScreenPercent(int value) { }
 
-	[CompilerGenerated]
 	public void set_maxOverdrawCount(int value) { }
 
-	[CompilerGenerated]
 	public void set_mipDebugMaterialTextureSlot(int value) { }
 
-	[CompilerGenerated]
 	public void set_mipDebugOpacity(float value) { }
 
-	[CompilerGenerated]
 	public void set_mipDebugRecentUpdateCooldown(float value) { }
 
-	[CompilerGenerated]
 	public void set_mipDebugStatusMode(DebugMipMapStatusMode value) { }
 
-	[CompilerGenerated]
 	public void set_mipDebugStatusShowCode(bool value) { }
 
-	[CompilerGenerated]
 	public void set_mipDebugTerrainTexture(DebugMipMapModeTerrainTexture value) { }
 
-	[CompilerGenerated]
 	public void set_mipInfoMode(DebugMipInfoMode value) { }
 
 	public void set_overdraw(bool value) { }
 
 	public void set_overdrawMode(DebugOverdrawMode value) { }
 
-	[CompilerGenerated]
 	public void set_postProcessingDebugMode(DebugPostProcessingMode value) { }
 
-	[CompilerGenerated]
 	internal void set_sceneOverrideMode(DebugSceneOverrideMode value) { }
 
-	[CompilerGenerated]
 	public void set_showInfoForAllSlots(bool value) { }
 
-	[CompilerGenerated]
 	internal void set_stpDebugViewIndex(int value) { }
 
-	[CompilerGenerated]
 	public void set_taaDebugMode(TaaDebugMode value) { }
 
-	[CompilerGenerated]
 	public void set_validationChannels(PixelValidationChannels value) { }
 
-	[CompilerGenerated]
 	public void set_validationMode(DebugValidationMode value) { }
 
-	[CompilerGenerated]
 	public void set_validationRangeMax(float value) { }
 
-	[CompilerGenerated]
 	public void set_validationRangeMin(float value) { }
 
 	public void set_wireframeMode(DebugWireframeMode value) { }

@@ -1,7 +1,5 @@
 namespace UnityEngine.Analytics;
 
-[ExcludeFromDocs]
-[RequiredByNativeCode(GenerateProxy = True)]
 public class SubsystemsAnalyticInfo : SubsystemsAnalyticBase
 {
 	private string id; //Field offset: 0x38
@@ -11,7 +9,6 @@ public class SubsystemsAnalyticInfo : SubsystemsAnalyticBase
 
 	public SubsystemsAnalyticInfo() { }
 
-	[RequiredByNativeCode]
 	internal static SubsystemsAnalyticInfo CreateSubsystemsAnalyticInfo() { }
 
 }

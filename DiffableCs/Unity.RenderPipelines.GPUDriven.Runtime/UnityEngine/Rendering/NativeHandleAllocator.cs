@@ -8,7 +8,6 @@ internal struct NativeHandleAllocator
 
 		private static nint GetFunctionPointer() { }
 
-		[BurstDiscard]
 		private static void GetFunctionPointerDiscard(ref nint unnamed_param_0) { }
 
 		public static void Invoke(int workerThreadCount, int batchSizeHint, int totalLength, bool canExceedBatchSizeHint, in NativeArray<UntypedUnsafeList> sections, ref NativeList<JaggedJobRange> jobRanges) { }

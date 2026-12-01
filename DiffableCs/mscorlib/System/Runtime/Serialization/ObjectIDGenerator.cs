@@ -1,6 +1,5 @@
 namespace System.Runtime.Serialization;
 
-[ComVisible(True)]
 public class ObjectIDGenerator
 {
 	private static readonly int[] sizes; //Field offset: 0x0

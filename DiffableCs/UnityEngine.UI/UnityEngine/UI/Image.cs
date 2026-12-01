@@ -1,11 +1,7 @@
 namespace UnityEngine.UI;
 
-[AddComponentMenu("UI (Canvas)/Image", 11)]
-[RequireComponent(typeof(CanvasRenderer))]
-[UGUIHelpURL("Image")]
-public class Image : MaskableGraphic, IEnumerable<TResult2>, T, IEnumerable<T>
+public class Image : MaskableGraphic, T, LowLevelDictionary<int, Task>, T
 {
-	[CompilerGenerated]
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
@@ -72,30 +68,18 @@ public class Image : MaskableGraphic, IEnumerable<TResult2>, T, IEnumerable<T>
 	private static readonly Vector3[] s_Uv; //Field offset: 0x28
 	private static List<Image> m_TrackedTexturelessImages; //Field offset: 0x30
 	private static bool s_Initialized; //Field offset: 0x38
-	[FormerlySerializedAs("m_Frame")]
-	[SerializeField]
 	private Sprite m_Sprite; //Field offset: 0xD8
 	private Sprite m_OverrideSprite; //Field offset: 0xE0
-	[SerializeField]
 	private Type m_Type; //Field offset: 0xE8
-	[SerializeField]
 	private bool m_PreserveAspect; //Field offset: 0xEC
-	[SerializeField]
 	private bool m_FillCenter; //Field offset: 0xED
-	[SerializeField]
 	private FillMethod m_FillMethod; //Field offset: 0xF0
-	[Range(0, 1)]
-	[SerializeField]
 	private float m_FillAmount; //Field offset: 0xF4
-	[SerializeField]
 	private bool m_FillClockwise; //Field offset: 0xF8
-	[SerializeField]
 	private int m_FillOrigin; //Field offset: 0xFC
 	private float m_AlphaHitTestMinimumThreshold; //Field offset: 0x100
 	private bool m_Tracked; //Field offset: 0x104
-	[SerializeField]
 	private bool m_UseSpriteMesh; //Field offset: 0x105
-	[SerializeField]
 	private float m_PixelsPerUnitMultiplier; //Field offset: 0x108
 	private float m_CachedReferencePixelsPerUnit; //Field offset: 0x10C
 	private SecondarySpriteTexture[] m_SecondaryTextures; //Field offset: 0x110
@@ -116,7 +100,6 @@ public class Image : MaskableGraphic, IEnumerable<TResult2>, T, IEnumerable<T>
 		 get { } //Length: 236
 	}
 
-	[Obsolete("eventAlphaThreshold has been deprecated. Use eventMinimumAlphaThreshold instead (UnityUpgradable) -> alphaHitTestMinimumThreshold")]
 	public float eventAlphaThreshold
 	{
 		 get { } //Length: 16
@@ -259,13 +242,10 @@ public class Image : MaskableGraphic, IEnumerable<TResult2>, T, IEnumerable<T>
 
 	protected Image() { }
 
-	[CompilerGenerated]
 	internal static bool <CheckSecondaryTexturesChanged>g__Compare|93_0(SecondarySpriteTexture[] array1, SecondarySpriteTexture[] array2) { }
 
-	[CompilerGenerated]
 	private void <set_sprite>g__ResetAlphaHitThresholdIfNeeded|11_0() { }
 
-	[CompilerGenerated]
 	private bool <set_sprite>g__SpriteSupportsAlphaHitTest|11_1() { }
 
 	private static void AddQuad(VertexHelper vertexHelper, Vector3[] quadPositions, Color32 color, Vector3[] quadUVs) { }

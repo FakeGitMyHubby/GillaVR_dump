@@ -2,7 +2,6 @@ namespace System.Net.Sockets;
 
 internal sealed class SocketAsyncResult : IOAsyncResult
 {
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass355_0
 	{
 		public Socket <>4__this; //Field offset: 0x10

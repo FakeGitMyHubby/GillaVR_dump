@@ -13,7 +13,6 @@ public abstract class RenderPipelineAsset`1 : RenderPipelineAsset
 		 get { } //Length: 76
 	}
 
-	[Obsolete("This property is obsolete. Use pipelineType instead. #from(23.2)", False)]
 	protected internal sealed override Type renderPipelineType
 	{
 		 get { } //Length: 56

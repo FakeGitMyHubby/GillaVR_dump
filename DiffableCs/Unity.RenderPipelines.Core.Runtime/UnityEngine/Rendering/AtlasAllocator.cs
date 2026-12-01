@@ -2,7 +2,6 @@ namespace UnityEngine.Rendering;
 
 internal class AtlasAllocator
 {
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass41_0
 	{
 		public ScaleFunc scaleFunc; //Field offset: 0x10

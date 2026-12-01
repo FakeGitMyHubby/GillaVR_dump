@@ -1,6 +1,6 @@
 namespace Liv.Lck;
 
-internal class LckAudioCaptureFMOD : MonoBehaviour, T
+internal class LckAudioCaptureFMOD : MonoBehaviour, List<TMP_Asset>
 {
 	private const int channels = null; //Field offset: 0x0
 	private GCHandle mObjHandle; //Field offset: 0x20

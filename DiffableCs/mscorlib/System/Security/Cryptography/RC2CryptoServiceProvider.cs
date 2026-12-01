@@ -1,6 +1,5 @@
 namespace System.Security.Cryptography;
 
-[ComVisible(True)]
 public sealed class RC2CryptoServiceProvider : RC2
 {
 	private static KeySizes[] s_legalKeySizes; //Field offset: 0x0
@@ -12,7 +11,6 @@ public sealed class RC2CryptoServiceProvider : RC2
 		 set { } //Length: 100
 	}
 
-	[ComVisible(False)]
 	public bool UseSalt
 	{
 		 get { } //Length: 8

@@ -1,7 +1,6 @@
 namespace Unity.Collections;
 
-[DefaultMember("Item")]
-internal struct UnmanagedArray`1 : Func<KeyValuePair<Edge, List<Edge>>, bool>
+internal struct UnmanagedArray`1 : T
 {
 	private nint m_pointer; //Field offset: 0x0
 	private int m_length; //Field offset: 0x0

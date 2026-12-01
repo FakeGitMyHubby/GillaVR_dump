@@ -1,7 +1,6 @@
 namespace Fusion;
 
-[IsReadOnly]
-public struct MetaConstant9 : IEnumerable<Camera>
+public struct MetaConstant9 : T
 {
 
 	public int ExpectedSize

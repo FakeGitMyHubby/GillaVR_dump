@@ -1,10 +1,7 @@
 namespace Fusion;
 
-[AttributeUsage(64)]
 public class NetworkRpcPartialInvoker : RpcAttributeBase
 {
-	[CompilerGenerated]
-	[DebuggerBrowsable(0)]
 	private uint <key>P; //Field offset: 0x10
 
 	public uint Key

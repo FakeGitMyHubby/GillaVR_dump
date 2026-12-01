@@ -2,12 +2,6 @@
 
 public static class GillaTurn
 {
-	public const int Snap = null; //Field offset: 0x0
-	public const int Smooth = null; //Field offset: 0x0
-	public const int Off = null; //Field offset: 0x0
-	private const string ModeKey = null; //Field offset: 0x0
-	private const string AngleKey = null; //Field offset: 0x0
-	private const string SpeedKey = null; //Field offset: 0x0
 	private static bool loaded; //Field offset: 0x0
 	private static int mode; //Field offset: 0x4
 	private static int snapAngle; //Field offset: 0x8
@@ -40,7 +34,6 @@ public static class GillaTurn
 
 	public static string Describe() { }
 
-	[RuntimeInitializeOnLoadMethod(4)]
 	private static void Forget() { }
 
 	public static float get_DegreesPerSecond() { }

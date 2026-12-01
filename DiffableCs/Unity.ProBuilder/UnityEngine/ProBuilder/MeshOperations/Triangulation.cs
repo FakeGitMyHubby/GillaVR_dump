@@ -2,7 +2,6 @@ namespace UnityEngine.ProBuilder.MeshOperations;
 
 internal static class Triangulation
 {
-	[CompilerGenerated]
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
@@ -19,7 +18,6 @@ internal static class Triangulation
 
 	}
 
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass7_0
 	{
 		public int index; //Field offset: 0x10

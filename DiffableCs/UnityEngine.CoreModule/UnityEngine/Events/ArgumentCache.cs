@@ -1,23 +1,12 @@
 namespace UnityEngine.Events;
 
-internal class ArgumentCache : AlignOfHelper<UnsafeList<GPUArchetypeDesc>>
+internal class ArgumentCache : T
 {
-	[FormerlySerializedAs("objectArgument")]
-	[SerializeField]
 	private Object m_ObjectArgument; //Field offset: 0x10
-	[FormerlySerializedAs("objectArgumentAssemblyTypeName")]
-	[SerializeField]
 	private string m_ObjectArgumentAssemblyTypeName; //Field offset: 0x18
-	[FormerlySerializedAs("intArgument")]
-	[SerializeField]
 	private int m_IntArgument; //Field offset: 0x20
-	[FormerlySerializedAs("floatArgument")]
-	[SerializeField]
 	private float m_FloatArgument; //Field offset: 0x24
-	[FormerlySerializedAs("stringArgument")]
-	[SerializeField]
 	private string m_StringArgument; //Field offset: 0x28
-	[SerializeField]
 	private bool m_BoolArgument; //Field offset: 0x30
 
 	public bool boolArgument

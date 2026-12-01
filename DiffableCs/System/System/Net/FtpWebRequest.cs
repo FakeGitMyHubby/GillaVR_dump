@@ -2,7 +2,6 @@ namespace System.Net;
 
 public sealed class FtpWebRequest : WebRequest
 {
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass31_0
 	{
 		public FtpControlStream <>4__this; //Field offset: 0x10
@@ -14,8 +13,7 @@ public sealed class FtpWebRequest : WebRequest
 
 	}
 
-	[CompilerGenerated]
-	private struct <CreateConnectionAsync>d__86 : T
+	private struct <CreateConnectionAsync>d__86 : IEquatable<T>
 	{
 		public int <>1__state; //Field offset: 0x0
 		public AsyncVoidMethodBuilder <>t__builder; //Field offset: 0x8
@@ -25,7 +23,6 @@ public sealed class FtpWebRequest : WebRequest
 
 		private void MoveNext() { }
 
-		[DebuggerHidden]
 		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
@@ -252,7 +249,6 @@ public sealed class FtpWebRequest : WebRequest
 
 	private FtpControlStream CreateConnection() { }
 
-	[AsyncStateMachine(typeof(<CreateConnectionAsync>d__86))]
 	private void CreateConnectionAsync() { }
 
 	internal void DataStreamClosed(CloseExState closeState) { }

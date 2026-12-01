@@ -1,6 +1,5 @@
 namespace UnityEngine.ProBuilder.Shapes;
 
-[Shape("Cube")]
 public class Cube : Shape
 {
 	private static readonly Vector3[] k_CubeVertices; //Field offset: 0x0

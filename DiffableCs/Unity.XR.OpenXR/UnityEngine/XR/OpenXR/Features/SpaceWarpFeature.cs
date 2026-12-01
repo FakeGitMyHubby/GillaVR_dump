@@ -6,8 +6,6 @@ public class SpaceWarpFeature : OpenXRFeature
 	public const string k_OpenXRRequestedExtensions = null; //Field offset: 0x0
 	public const string k_SpaceWarpFeatureId = null; //Field offset: 0x0
 	private const string k_Library = null; //Field offset: 0x0
-	[SerializeField]
-	[Tooltip("Check this box if motion vector uses right-handed normalized device coordinates")]
 	internal bool m_UseRightHandedNDC; //Field offset: 0x69
 
 	public bool useRightHandedNDC

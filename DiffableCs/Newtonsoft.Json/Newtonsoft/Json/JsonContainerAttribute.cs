@@ -1,44 +1,29 @@
 namespace Newtonsoft.Json;
 
-[AttributeUsage(1028, AllowMultiple = False)]
-[Nullable(0)]
-[NullableContext(2)]
 public abstract class JsonContainerAttribute : Attribute
 {
-	[CompilerGenerated]
 	private string <Id>k__BackingField; //Field offset: 0x10
-	[CompilerGenerated]
 	private string <Title>k__BackingField; //Field offset: 0x18
-	[CompilerGenerated]
 	private string <Description>k__BackingField; //Field offset: 0x20
-	[CompilerGenerated]
 	private Type <ItemConverterType>k__BackingField; //Field offset: 0x28
-	[CompilerGenerated]
-	[Nullable(new IL2CPP_TYPE_U1[] {2, 1})]
 	private object[] <ItemConverterParameters>k__BackingField; //Field offset: 0x30
-	[CompilerGenerated]
 	private NamingStrategy <NamingStrategyInstance>k__BackingField; //Field offset: 0x38
 	internal Nullable<bool> _isReference; //Field offset: 0x40
 	internal Nullable<bool> _itemIsReference; //Field offset: 0x42
 	internal Nullable<ReferenceLoopHandling> _itemReferenceLoopHandling; //Field offset: 0x44
 	internal Nullable<TypeNameHandling> _itemTypeNameHandling; //Field offset: 0x4C
 	private Type _namingStrategyType; //Field offset: 0x58
-	[Nullable(new IL2CPP_TYPE_U1[] {2, 1})]
 	private object[] _namingStrategyParameters; //Field offset: 0x60
 
 	public string Description
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		 set { } //Length: 8
 	}
 
 	public string Id
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		 set { } //Length: 8
 	}
 
@@ -48,20 +33,15 @@ public abstract class JsonContainerAttribute : Attribute
 		 set { } //Length: 104
 	}
 
-	[Nullable(new IL2CPP_TYPE_U1[] {2, 1})]
 	public object[] ItemConverterParameters
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		 set { } //Length: 8
 	}
 
 	public Type ItemConverterType
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		 set { } //Length: 8
 	}
 
@@ -85,13 +65,10 @@ public abstract class JsonContainerAttribute : Attribute
 
 	internal NamingStrategy NamingStrategyInstance
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		 set { } //Length: 8
 	}
 
-	[Nullable(new IL2CPP_TYPE_U1[] {2, 1})]
 	public object[] NamingStrategyParameters
 	{
 		 get { } //Length: 8
@@ -106,29 +83,22 @@ public abstract class JsonContainerAttribute : Attribute
 
 	public string Title
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		 set { } //Length: 8
 	}
 
-	[NullableContext(1)]
 	protected JsonContainerAttribute(string id) { }
 
 	protected JsonContainerAttribute() { }
 
-	[CompilerGenerated]
 	public string get_Description() { }
 
-	[CompilerGenerated]
 	public string get_Id() { }
 
 	public bool get_IsReference() { }
 
-	[CompilerGenerated]
 	public object[] get_ItemConverterParameters() { }
 
-	[CompilerGenerated]
 	public Type get_ItemConverterType() { }
 
 	public bool get_ItemIsReference() { }
@@ -137,28 +107,22 @@ public abstract class JsonContainerAttribute : Attribute
 
 	public TypeNameHandling get_ItemTypeNameHandling() { }
 
-	[CompilerGenerated]
 	internal NamingStrategy get_NamingStrategyInstance() { }
 
 	public object[] get_NamingStrategyParameters() { }
 
 	public Type get_NamingStrategyType() { }
 
-	[CompilerGenerated]
 	public string get_Title() { }
 
-	[CompilerGenerated]
 	public void set_Description(string value) { }
 
-	[CompilerGenerated]
 	public void set_Id(string value) { }
 
 	public void set_IsReference(bool value) { }
 
-	[CompilerGenerated]
 	public void set_ItemConverterParameters(object[] value) { }
 
-	[CompilerGenerated]
 	public void set_ItemConverterType(Type value) { }
 
 	public void set_ItemIsReference(bool value) { }
@@ -167,14 +131,12 @@ public abstract class JsonContainerAttribute : Attribute
 
 	public void set_ItemTypeNameHandling(TypeNameHandling value) { }
 
-	[CompilerGenerated]
 	internal void set_NamingStrategyInstance(NamingStrategy value) { }
 
 	public void set_NamingStrategyParameters(object[] value) { }
 
 	public void set_NamingStrategyType(Type value) { }
 
-	[CompilerGenerated]
 	public void set_Title(string value) { }
 
 }

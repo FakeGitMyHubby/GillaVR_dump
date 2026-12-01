@@ -1,8 +1,5 @@
 namespace UnityEngine.TextCore.Text;
 
-[ExcludeFromObjectFactory]
-[ExcludeFromPreset]
-[NativeHeader("Modules/TextCoreTextEngine/TextColorGradient.h")]
 public class TextColorGradient : ScriptableObject
 {
 	private const ColorGradientMode k_DefaultColorMode = null; //Field offset: 0x0
@@ -14,7 +11,6 @@ public class TextColorGradient : ScriptableObject
 	public Color bottomRight; //Field offset: 0x4C
 	private nint m_NativeInstance; //Field offset: 0x60
 
-	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEngine.UIElementsModule"})]
 	internal nint nativeInstance
 	{
 		 get { } //Length: 228

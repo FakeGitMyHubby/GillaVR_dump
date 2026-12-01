@@ -1,7 +1,5 @@
 namespace UnityEngine;
 
-[RequireComponent(typeof(Transform))]
-[StaticAccessor("AudioSourceBindings", 2)]
 public sealed class AudioSource : AudioBehaviour
 {
 
@@ -24,7 +22,6 @@ public sealed class AudioSource : AudioBehaviour
 
 	public bool isPlaying
 	{
-		[NativeName("IsPlayingScripting")]
 		 get { } //Length: 120
 	}
 
@@ -49,6 +46,12 @@ public sealed class AudioSource : AudioBehaviour
 		 set { } //Length: 128
 	}
 
+	public AudioMixerGroup outputAudioMixerGroup
+	{
+		 get { } //Length: 148
+		 set { } //Length: 180
+	}
+
 	public float pitch
 	{
 		 get { } //Length: 4
@@ -70,23 +73,19 @@ public sealed class AudioSource : AudioBehaviour
 		 set { } //Length: 128
 	}
 
-	[NativeProperty("SpatialBlendMix")]
 	public float spatialBlend
 	{
 		 set { } //Length: 136
 	}
 
-	[NativeProperty("SecPosition")]
 	public float time
 	{
 		 get { } //Length: 120
 		 set { } //Length: 136
 	}
 
-	[NativeProperty("SamplePosition")]
 	public int timeSamples
 	{
-		[NativeMethod(IsThreadSafe = True)]
 		 get { } //Length: 120
 	}
 
@@ -104,7 +103,6 @@ public sealed class AudioSource : AudioBehaviour
 
 	private static nint get_generatorObject_Injected(nint _unity_self) { }
 
-	[NativeName("IsPlayingScripting")]
 	public bool get_isPlaying() { }
 
 	private static bool get_isPlaying_Injected(nint _unity_self) { }
@@ -113,13 +111,16 @@ public sealed class AudioSource : AudioBehaviour
 
 	private static bool get_mute_Injected(nint _unity_self) { }
 
+	public AudioMixerGroup get_outputAudioMixerGroup() { }
+
+	private static nint get_outputAudioMixerGroup_Injected(nint _unity_self) { }
+
 	public float get_pitch() { }
 
 	public float get_time() { }
 
 	private static float get_time_Injected(nint _unity_self) { }
 
-	[NativeMethod(IsThreadSafe = True)]
 	public int get_timeSamples() { }
 
 	private static int get_timeSamples_Injected(nint _unity_self) { }
@@ -136,7 +137,6 @@ public sealed class AudioSource : AudioBehaviour
 
 	private static void Pause_Injected(nint _unity_self) { }
 
-	[ExcludeFromDocs]
 	public void Play() { }
 
 	private void Play(double delay) { }
@@ -181,6 +181,10 @@ public sealed class AudioSource : AudioBehaviour
 
 	private static void set_mute_Injected(nint _unity_self, bool value) { }
 
+	public void set_outputAudioMixerGroup(AudioMixerGroup value) { }
+
+	private static void set_outputAudioMixerGroup_Injected(nint _unity_self, nint value) { }
+
 	public void set_pitch(float value) { }
 
 	public void set_playOnAwake(bool value) { }
@@ -209,7 +213,6 @@ public sealed class AudioSource : AudioBehaviour
 
 	public void SetCustomCurve(AudioSourceCurveType type, AnimationCurve curve) { }
 
-	[NativeMethod(ThrowsException = True)]
 	private static void SetCustomCurveHelper(AudioSource source, AudioSourceCurveType type, AnimationCurve curve) { }
 
 	private static void SetCustomCurveHelper_Injected(nint source, AudioSourceCurveType type, nint curve) { }
@@ -218,9 +221,9 @@ public sealed class AudioSource : AudioBehaviour
 
 	private static void SetPitch_Injected(nint source, float pitch) { }
 
-	private void Stop(bool stopOneShots) { }
-
 	public void Stop() { }
+
+	private void Stop(bool stopOneShots) { }
 
 	private static void Stop_Injected(nint _unity_self, bool stopOneShots) { }
 

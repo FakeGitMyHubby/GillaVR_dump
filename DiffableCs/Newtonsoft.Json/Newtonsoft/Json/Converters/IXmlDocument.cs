@@ -1,13 +1,10 @@
 namespace Newtonsoft.Json.Converters;
 
-[NullableContext(1)]
-internal interface IXmlDocument : DefaultKeyGetter<Hash128>
+internal interface IXmlDocument : T
 {
 
-	[Nullable(2)]
 	public IXmlElement DocumentElement
 	{
-		[NullableContext(2)]
 		 get { } //Length: 0
 	}
 
@@ -33,10 +30,8 @@ internal interface IXmlDocument : DefaultKeyGetter<Hash128>
 
 	public IXmlNode CreateXmlDeclaration(string version, string encoding, string standalone) { }
 
-	[NullableContext(2)]
 	public IXmlNode CreateXmlDocumentType(string name, string publicId, string systemId, string internalSubset) { }
 
-	[NullableContext(2)]
 	public IXmlElement get_DocumentElement() { }
 
 }

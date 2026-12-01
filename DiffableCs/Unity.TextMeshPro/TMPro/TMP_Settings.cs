@@ -1,7 +1,5 @@
 namespace TMPro;
 
-[ExcludeFromPreset]
-[HelpURL("https://docs.unity3d.com/Packages/com.unity.ugui@2.0/manual/TextMeshPro/Settings.html")]
 public class TMP_Settings : ScriptableObject
 {
 	private struct FontAssetRef
@@ -18,77 +16,41 @@ public class TMP_Settings : ScriptableObject
 
 	private static TMP_Settings s_Instance; //Field offset: 0x0
 	internal static string s_CurrentAssetVersion; //Field offset: 0x8
-	[SerializeField]
 	internal string assetVersion; //Field offset: 0x18
-	[FormerlySerializedAs("m_enableWordWrapping")]
-	[SerializeField]
 	private TextWrappingModes m_TextWrappingMode; //Field offset: 0x20
-	[SerializeField]
 	private bool m_enableKerning; //Field offset: 0x24
-	[SerializeField]
 	private List<OTL_FeatureTag> m_ActiveFontFeatures; //Field offset: 0x28
-	[SerializeField]
 	private bool m_enableExtraPadding; //Field offset: 0x30
-	[SerializeField]
 	private bool m_enableTintAllSprites; //Field offset: 0x31
-	[SerializeField]
 	private bool m_enableParseEscapeCharacters; //Field offset: 0x32
-	[SerializeField]
 	private bool m_EnableRaycastTarget; //Field offset: 0x33
-	[SerializeField]
 	private bool m_GetFontFeaturesAtRuntime; //Field offset: 0x34
-	[SerializeField]
 	private int m_missingGlyphCharacter; //Field offset: 0x38
-	[SerializeField]
 	private bool m_ClearDynamicDataOnBuild; //Field offset: 0x3C
-	[SerializeField]
 	private bool m_warningsDisabled; //Field offset: 0x3D
-	[SerializeField]
 	private TMP_FontAsset m_defaultFontAsset; //Field offset: 0x40
-	[SerializeField]
 	private string m_defaultFontAssetPath; //Field offset: 0x48
-	[SerializeField]
 	private float m_defaultFontSize; //Field offset: 0x50
-	[SerializeField]
 	private float m_defaultAutoSizeMinRatio; //Field offset: 0x54
-	[SerializeField]
 	private float m_defaultAutoSizeMaxRatio; //Field offset: 0x58
-	[SerializeField]
 	private Vector2 m_defaultTextMeshProTextContainerSize; //Field offset: 0x5C
-	[SerializeField]
 	private Vector2 m_defaultTextMeshProUITextContainerSize; //Field offset: 0x64
-	[SerializeField]
 	private bool m_autoSizeTextContainer; //Field offset: 0x6C
-	[SerializeField]
 	private bool m_IsTextObjectScaleStatic; //Field offset: 0x6D
-	[SerializeField]
 	private List<TMP_FontAsset> m_fallbackFontAssets; //Field offset: 0x70
-	[SerializeField]
 	private bool m_matchMaterialPreset; //Field offset: 0x78
-	[SerializeField]
 	private bool m_HideSubTextObjects; //Field offset: 0x79
-	[SerializeField]
 	private TMP_SpriteAsset m_defaultSpriteAsset; //Field offset: 0x80
-	[SerializeField]
 	private string m_defaultSpriteAssetPath; //Field offset: 0x88
-	[SerializeField]
 	private bool m_enableEmojiSupport; //Field offset: 0x90
-	[SerializeField]
 	private uint m_MissingCharacterSpriteUnicode; //Field offset: 0x94
-	[SerializeField]
 	private List<TMP_Asset> m_EmojiFallbackTextAssets; //Field offset: 0x98
-	[SerializeField]
 	private string m_defaultColorGradientPresetsPath; //Field offset: 0xA0
-	[SerializeField]
 	private TMP_StyleSheet m_defaultStyleSheet; //Field offset: 0xA8
-	[SerializeField]
 	private string m_StyleSheetsResourcePath; //Field offset: 0xB0
-	[SerializeField]
 	private TextAsset m_leadingCharacters; //Field offset: 0xB8
-	[SerializeField]
 	private TextAsset m_followingCharacters; //Field offset: 0xC0
 	private LineBreakingTable m_linebreakingRules; //Field offset: 0xC8
-	[SerializeField]
 	private bool m_UseModernHangulLineBreakingRules; //Field offset: 0xD0
 
 	public static bool autoSizeTextContainer
@@ -176,7 +138,6 @@ public class TMP_Settings : ScriptableObject
 		 get { } //Length: 92
 	}
 
-	[Obsolete("The \"enableKerning\" property has been deprecated. Use the \"fontFeatures\" property to control what features are enabled by default on newly created text components.")]
 	public static bool enableKerning
 	{
 		 get { } //Length: 196

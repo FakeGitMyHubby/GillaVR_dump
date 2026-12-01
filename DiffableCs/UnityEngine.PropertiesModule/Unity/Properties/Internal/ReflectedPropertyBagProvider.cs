@@ -2,7 +2,6 @@ namespace Unity.Properties.Internal;
 
 internal class ReflectedPropertyBagProvider
 {
-	[CompilerGenerated]
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
@@ -19,7 +18,6 @@ internal class ReflectedPropertyBagProvider
 
 	}
 
-	[CompilerGenerated]
 	private static class <>O
 	{
 		public static Func<Type, bool> <0>__IsValidPropertyType; //Field offset: 0x0
@@ -45,29 +43,28 @@ internal class ReflectedPropertyBagProvider
 
 	public ReflectedPropertyBagProvider() { }
 
-	private IPropertyBag<TElement[]> CreateArrayPropertyBag() { }
+	private IPropertyBag<TKey[]> CreateArrayPropertyBag() { }
 
-	private IPropertyBag<Dictionary<TKey, TValue>> CreateDictionaryPropertyBag() { }
+	private IPropertyBag<Dictionary<TElement, TElement>> CreateDictionaryPropertyBag() { }
 
 	private IPropertyBag<HashSet<TElement>> CreateHashSetPropertyBag() { }
 
-	private IPropertyBag<TList> CreateIndexedCollectionPropertyBag() { }
+	private IPropertyBag<TContainer> CreateIndexedCollectionPropertyBag() { }
 
-	private IPropertyBag<TDictionary> CreateKeyValueCollectionPropertyBag() { }
+	private IPropertyBag<TSet> CreateKeyValueCollectionPropertyBag() { }
 
 	private IPropertyBag<KeyValuePair<TKey, TValue>> CreateKeyValuePairPropertyBag() { }
 
-	private IPropertyBag<List<TElement>> CreateListPropertyBag() { }
+	private IPropertyBag<List<TValue>> CreateListPropertyBag() { }
 
 	private void CreateProperty(IMemberInfo member, ReflectedPropertyBag<TContainer> propertyBag) { }
 
 	public IPropertyBag CreatePropertyBag(Type type) { }
 
-	public IPropertyBag<TContainer> CreatePropertyBag() { }
+	public IPropertyBag<TValue> CreatePropertyBag() { }
 
-	private IPropertyBag<TSet> CreateSetPropertyBag() { }
+	private IPropertyBag<TList> CreateSetPropertyBag() { }
 
-	[IteratorStateMachine(typeof(<GetPropertyMembers>d__22))]
 	private static IEnumerable<MemberInfo> GetPropertyMembers(Type type) { }
 
 	private static bool IsValidMember(MemberInfo memberInfo) { }

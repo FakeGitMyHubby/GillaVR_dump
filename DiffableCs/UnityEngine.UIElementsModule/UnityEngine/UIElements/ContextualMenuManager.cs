@@ -2,12 +2,10 @@ namespace UnityEngine.UIElements;
 
 public abstract class ContextualMenuManager
 {
-	[CompilerGenerated]
 	private bool <displayMenuHandledOSX>k__BackingField; //Field offset: 0x10
 
 	internal bool displayMenuHandledOSX
 	{
-		[CompilerGenerated]
 		 set { } //Length: 8
 	}
 
@@ -25,7 +23,6 @@ public abstract class ContextualMenuManager
 
 	internal static void ResetPointerDown(int pointerId) { }
 
-	[CompilerGenerated]
 	internal void set_displayMenuHandledOSX(bool value) { }
 
 }

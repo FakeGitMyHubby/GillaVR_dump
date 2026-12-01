@@ -1,13 +1,11 @@
 namespace System.ComponentModel;
 
-public interface ISupportInitializeNotification : T2
+public interface ISupportInitializeNotification : IEqualityComparer<StunServer>
 {
 
 	public event EventHandler Initialized
 	{
-		[CompilerGenerated]
 		 add { } //Length: 0
-		[CompilerGenerated]
 		 remove { } //Length: 0
 	}
 
@@ -16,12 +14,10 @@ public interface ISupportInitializeNotification : T2
 		 get { } //Length: 0
 	}
 
-	[CompilerGenerated]
 	public void add_Initialized(EventHandler value) { }
 
 	public bool get_IsInitialized() { }
 
-	[CompilerGenerated]
 	public void remove_Initialized(EventHandler value) { }
 
 }

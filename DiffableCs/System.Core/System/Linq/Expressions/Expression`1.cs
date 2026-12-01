@@ -17,16 +17,15 @@ public class Expression`1 : LambdaExpression
 
 	protected internal override Expression Accept(ExpressionVisitor visitor) { }
 
-	public TDelegate Compile() { }
+	public T Compile() { }
 
-	public TDelegate Compile(bool preferInterpretation) { }
+	public T Compile(bool preferInterpretation) { }
 
 	internal override Type get_PublicType() { }
 
 	internal sealed override Type get_TypeCore() { }
 
-	[ExcludeFromCodeCoverage]
-	internal virtual Expression<TDelegate> Rewrite(Expression body, ParameterExpression[] parameters) { }
+	internal virtual Expression<T> Rewrite(Expression body, ParameterExpression[] parameters) { }
 
 }
 

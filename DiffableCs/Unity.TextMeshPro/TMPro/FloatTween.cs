@@ -1,6 +1,6 @@
 namespace TMPro;
 
-internal struct FloatTween : T
+internal struct FloatTween : List<IPanel>
 {
 	public class ColorTweenCallback
 	{

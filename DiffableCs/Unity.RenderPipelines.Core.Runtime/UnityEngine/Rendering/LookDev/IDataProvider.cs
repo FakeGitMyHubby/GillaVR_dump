@@ -1,6 +1,5 @@
 namespace UnityEngine.Rendering.LookDev;
 
-[Obsolete("IDataProvider is deprecated", False)]
 public interface IDataProvider
 {
 

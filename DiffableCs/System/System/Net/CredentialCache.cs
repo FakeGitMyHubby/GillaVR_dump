@@ -1,8 +1,7 @@
 namespace System.Net;
 
-public class CredentialCache : T4, T, T4
+public class CredentialCache : T, IEquatable<T>, T
 {
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass218_0
 	{
 		public WebClient <>4__this; //Field offset: 0x10

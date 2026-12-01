@@ -1,7 +1,6 @@
 namespace System;
 
-[IsReadOnly]
-public struct double : T, Type, T, T, T, TItem
+public struct double : T, Func<Vector3, Vector3, ValueTuple<int, int, EventModifiers, Nullable<int>>, EventBase>, T, Func<Vector3, Vector3, Event, EventBase>, T, Func<EventEntry, int, Object, bool>
 {
 	private readonly double m_value; //Field offset: 0x0
 
@@ -17,25 +16,18 @@ public struct double : T, Type, T, T, T, TItem
 
 	public TypeCode GetTypeCode() { }
 
-	[NonVersionable]
 	public static bool IsFinite(double d) { }
 
-	[NonVersionable]
 	public static bool IsInfinity(double d) { }
 
-	[NonVersionable]
 	public static bool IsNaN(double d) { }
 
-	[NonVersionable]
 	public static bool IsNegative(double d) { }
 
-	[NonVersionable]
 	public static bool IsNegativeInfinity(double d) { }
 
-	[NonVersionable]
 	public static bool IsPositiveInfinity(double d) { }
 
-	[NonVersionable]
 	public static bool IsSubnormal(double d) { }
 
 	public static double Parse(string s, IFormatProvider provider) { }

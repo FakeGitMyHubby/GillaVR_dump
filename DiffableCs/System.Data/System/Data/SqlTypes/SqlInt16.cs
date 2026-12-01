@@ -1,7 +1,6 @@
 namespace System.Data.SqlTypes;
 
-[XmlSchemaProvider("GetXsdType")]
-public struct SqlInt16 : T, FixedList32Bytes<T>, T
+public struct SqlInt16 : LinkedListNode<TextHandleTuple>, T, LinkedList<T>
 {
 	private static readonly int s_MASKI2; //Field offset: 0x0
 	public static readonly SqlInt16 Null; //Field offset: 0x4

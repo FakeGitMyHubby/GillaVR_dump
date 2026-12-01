@@ -1,8 +1,5 @@
 namespace System.Collections.Generic;
 
-[DefaultMember("Item")]
-[IsByRefLike]
-[Obsolete("Types with embedded references are not supported in this version of your compiler.", True)]
 internal struct ValueListBuilder`1
 {
 	private Span<T> _span; //Field offset: 0x0

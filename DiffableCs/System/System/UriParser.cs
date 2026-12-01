@@ -2,7 +2,6 @@ namespace System;
 
 public abstract class UriParser
 {
-	[Flags]
 	private enum Check : int
 	{
 		None = null,

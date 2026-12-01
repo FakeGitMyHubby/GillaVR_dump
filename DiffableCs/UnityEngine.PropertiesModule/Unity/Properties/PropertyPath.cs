@@ -1,12 +1,9 @@
 namespace Unity.Properties;
 
-[DefaultMember("Item")]
-[IsReadOnly]
-public struct PropertyPath : IEqualityComparer<TValue>
+public struct PropertyPath : T
 {
 	private class GetValueVisitor`1 : PathVisitor
 	{
-		[CompilerGenerated]
 		private sealed class <>c
 		{
 			public static readonly <>c <>9; //Field offset: 0x0
@@ -21,8 +18,8 @@ public struct PropertyPath : IEqualityComparer<TValue>
 
 		}
 
-		public static readonly ObjectPool<GetValueVisitor<TSrcValue>> Pool; //Field offset: 0x0
-		public TSrcValue Value; //Field offset: 0x0
+		public static readonly ObjectPool<GetValueVisitor<TValue>> Pool; //Field offset: 0x0
+		public TValue Value; //Field offset: 0x0
 
 		private static GetValueVisitor`1() { }
 
@@ -39,7 +36,6 @@ public struct PropertyPath : IEqualityComparer<TValue>
 	private readonly PropertyPathPart m_Part2; //Field offset: 0x40
 	private readonly PropertyPathPart m_Part3; //Field offset: 0x60
 	private readonly PropertyPathPart[] m_AdditionalParts; //Field offset: 0x80
-	[CompilerGenerated]
 	private readonly int <Length>k__BackingField; //Field offset: 0x88
 
 	public bool IsEmpty
@@ -54,7 +50,6 @@ public struct PropertyPath : IEqualityComparer<TValue>
 
 	public int Length
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
 	}
 
@@ -70,10 +65,8 @@ public struct PropertyPath : IEqualityComparer<TValue>
 
 	internal PropertyPath(List<PropertyPathPart> parts) { }
 
-	[CompilerGenerated]
 	internal static void <ConstructFromPath>g__ReadNext|36_1(ref <>c__DisplayClass36_0 unnamed_param_0) { }
 
-	[CompilerGenerated]
 	internal static void <ConstructFromPath>g__TrimStart|36_0(ref <>c__DisplayClass36_0 unnamed_param_0) { }
 
 	public static PropertyPath AppendIndex(in PropertyPath path, int index) { }
@@ -96,7 +89,6 @@ public struct PropertyPath : IEqualityComparer<TValue>
 
 	public PropertyPathPart get_Item(int index) { }
 
-	[CompilerGenerated]
 	public int get_Length() { }
 
 	public override int GetHashCode() { }

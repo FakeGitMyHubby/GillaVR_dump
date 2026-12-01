@@ -1,31 +1,25 @@
 namespace Unity.Collections;
 
-[GenerateTestsForBurstCompatibility]
-[MovedFrom(True, "Unity.Networking.Transport", null, null)]
 public struct DataStreamReader
 {
-	[BurstCompile]
-	public struct DummyJob : T
+	public struct DummyJob : LinkedSlot<T>
 	{
 
 		public void Execute() { }
 
 	}
 
-	[NativeDisableUnsafePtrRestriction]
 	internal byte* m_BufferPtr; //Field offset: 0x0
 	private Context m_Context; //Field offset: 0x8
 	private int m_Length; //Field offset: 0x20
 
 	public bool HasFailedReads
 	{
-		[IsReadOnly]
 		 get { } //Length: 16
 	}
 
 	public bool IsCreated
 	{
-		[IsReadOnly]
 		 get { } //Length: 16
 	}
 
@@ -36,7 +30,6 @@ public struct DataStreamReader
 
 	public int Length
 	{
-		[IsReadOnly]
 		 get { } //Length: 8
 	}
 
@@ -46,27 +39,20 @@ public struct DataStreamReader
 
 	private static short ByteSwap(short val) { }
 
-	[Conditional("ENABLE_UNITY_COLLECTIONS_CHECKS")]
-	[Conditional("UNITY_DOTS_DEBUG")]
 	private static void CheckBits(int numBits) { }
 
-	[Conditional("ENABLE_UNITY_COLLECTIONS_CHECKS")]
-	[IsReadOnly]
 	internal void CheckRead() { }
 
 	private void FillBitBuffer() { }
 
 	public void Flush() { }
 
-	[IsReadOnly]
 	public bool get_HasFailedReads() { }
 
-	[IsReadOnly]
 	public bool get_IsCreated() { }
 
 	public static bool get_IsLittleEndian() { }
 
-	[IsReadOnly]
 	public int get_Length() { }
 
 	public int GetBitsRead() { }

@@ -4,7 +4,6 @@ internal class ATGTextEventHandler
 {
 	private static readonly Regex s_ATagRegex; //Field offset: 0x0
 	private static readonly Regex s_LinkTagRegex; //Field offset: 0x8
-	[CompilerGenerated]
 	private static Action<Dictionary<string, string>> onComplexHyperlinkClicked; //Field offset: 0x10
 	private TextElement m_TextElement; //Field offset: 0x10
 	private EventCallback<PointerDownEvent> m_LinkTagOnPointerDown; //Field offset: 0x18

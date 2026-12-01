@@ -3,7 +3,7 @@ namespace System.Threading.Tasks.Sources;
 public interface IValueTaskSource`1
 {
 
-	public TResult GetResult(short token) { }
+	public TArg2 GetResult(short token) { }
 
 	public ValueTaskSourceStatus GetStatus(short token) { }
 

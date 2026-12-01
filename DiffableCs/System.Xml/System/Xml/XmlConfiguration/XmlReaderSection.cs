@@ -1,6 +1,5 @@
 namespace System.Xml.XmlConfiguration;
 
-[EditorBrowsable(1)]
 public sealed class XmlReaderSection
 {
 

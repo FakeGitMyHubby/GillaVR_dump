@@ -1,7 +1,5 @@
 namespace UnityEngine.Bindings;
 
-[IsReadOnly]
-[VisibleToOtherModules]
 internal struct ManagedSpanWrapper
 {
 	public readonly void* begin; //Field offset: 0x0

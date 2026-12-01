@@ -1,6 +1,6 @@
 namespace UnityEngine.Rendering;
 
-public interface IDefaultVolumeProfileAsset : T8
+public interface IDefaultVolumeProfileAsset : T
 {
 
 	public VolumeProfile defaultVolumeProfile

@@ -1,8 +1,5 @@
 namespace UnityEngine.Analytics;
 
-[NativeHeader("UnityAnalyticsScriptingClasses.h")]
-[NativeHeader("Modules/UnityAnalytics/Public/UnityAnalytics.h")]
-[RequiredByNativeCode]
 public static class AnalyticsSessionInfo
 {
 	public delegate SessionStateChanged
@@ -14,7 +11,6 @@ public static class AnalyticsSessionInfo
 
 	}
 
-	[RequiredByNativeCode]
 	internal enum Tag : int
 	{
 		kUnknown = null,
@@ -30,15 +26,11 @@ public static class AnalyticsSessionInfo
 		kMaxTags = null,
 	}
 
-	[CompilerGenerated]
 	private static SessionStateChanged sessionStateChanged; //Field offset: 0x0
-	[CompilerGenerated]
 	private static IdentityTokenChanged identityTokenChanged; //Field offset: 0x8
 
-	[RequiredByNativeCode]
 	internal static void CallIdentityTokenChanged(string token) { }
 
-	[RequiredByNativeCode]
 	internal static void CallSessionStateChanged(AnalyticsSessionState sessionState, long sessionId, long sessionElapsedTime, bool sessionChanged) { }
 
 }

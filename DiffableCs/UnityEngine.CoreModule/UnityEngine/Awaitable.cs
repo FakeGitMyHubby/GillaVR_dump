@@ -1,12 +1,7 @@
 namespace UnityEngine;
 
-[AsyncMethodBuilder(typeof(AwaitableAsyncMethodBuilder))]
-[NativeHeader("Runtime/Mono/DelayedCallAwaitable.h")]
-[NativeHeader("Runtime/Mono/AsyncOperationAwaitable.h")]
-[NativeHeader("Runtime/Mono/Awaitable.h")]
-public class Awaitable : T
+public class Awaitable : JobWrapper<T>
 {
-	[CompilerGenerated]
 	private static class <>O
 	{
 		public static SendOrPostCallback <1>__DoRunContinuationOnSynchonizationContext; //Field offset: 0x0
@@ -15,36 +10,25 @@ public class Awaitable : T
 
 	private struct AwaitableAndFrameIndex
 	{
-		[CompilerGenerated]
 		private readonly Awaitable <Awaitable>k__BackingField; //Field offset: 0x0
-		[CompilerGenerated]
 		private readonly int <FrameIndex>k__BackingField; //Field offset: 0x8
 
 		public Awaitable Awaitable
 		{
-			[CompilerGenerated]
-			[IsReadOnly]
 			 get { } //Length: 8
 		}
 
 		public int FrameIndex
 		{
-			[CompilerGenerated]
-			[IsReadOnly]
 			 get { } //Length: 8
 		}
 
-		[CompilerGenerated]
-		[IsReadOnly]
 		public Awaitable get_Awaitable() { }
 
-		[CompilerGenerated]
-		[IsReadOnly]
 		public int get_FrameIndex() { }
 
 	}
 
-	[ExcludeFromDocs]
 	public struct AwaitableAsyncMethodBuilder
 	{
 		internal static class BindingsMarshaller
@@ -61,7 +45,6 @@ public class Awaitable : T
 
 	}
 
-	[IsReadOnly]
 	private struct AwaitableHandle
 	{
 		public static AwaitableHandle ManagedHandle; //Field offset: 0x0
@@ -110,7 +93,7 @@ public class Awaitable : T
 
 	}
 
-	private interface IStateMachineBox : AlignOfHelper<T>
+	private interface IStateMachineBox : T
 	{
 
 	}
@@ -165,33 +148,26 @@ public class Awaitable : T
 
 	internal bool get_IsDettachedOrCompleted() { }
 
-	[FreeFunction("Scripting::Awaitables::IsCompleted", IsThreadSafe = True)]
 	private static int IsNativeAwaitableCompleted(nint nativeAwaitable) { }
 
 	private static bool MatchCompletionThreadAffinity(AwaiterCompletionThreadAffinity awaiterCompletionThreadAffinity) { }
 
-	[RequiredByNativeCode]
 	private static void OnDelayedCallManagerCleared() { }
 
-	[RequiredByNativeCode]
 	private static void OnEndOfFrame() { }
 
-	[RequiredByNativeCode]
 	private static void OnUpdate() { }
 
 	internal void PropagateExceptionAndRelease() { }
 
 	internal void RaiseManagedCompletion() { }
 
-	[FreeFunction("Scripting::Awaitables::Release", IsThreadSafe = True)]
 	private static void ReleaseNativeAwaitable(nint nativeAwaitable) { }
 
-	[RequiredByNativeCode(GenerateProxy = True)]
 	private void RunContinuation() { }
 
 	private void RunOrScheduleContinuation(AwaiterCompletionThreadAffinity awaiterCompletionThreadAffinity, Action continuation) { }
 
-	[RequiredByNativeCode(GenerateProxy = True)]
 	private void SetExceptionFromNative(Exception ex) { }
 
 	internal static void SetSynchronizationContext(UnitySynchronizationContext synchronizationContext) { }

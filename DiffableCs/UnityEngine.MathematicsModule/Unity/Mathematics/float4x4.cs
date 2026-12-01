@@ -1,8 +1,6 @@
 namespace Unity.Mathematics;
 
-[DefaultMember("Item")]
-[Il2CppEagerStaticClassConstruction]
-public struct float4x4 : IEquatable<FixedList4096Bytes<T>>, T
+public struct float4x4 : T, PlayFabRequestEvent<LoginWithNintendoSwitchDeviceIdRequest>
 {
 	public static readonly float4x4 identity; //Field offset: 0x0
 	public float4 c0; //Field offset: 0x0

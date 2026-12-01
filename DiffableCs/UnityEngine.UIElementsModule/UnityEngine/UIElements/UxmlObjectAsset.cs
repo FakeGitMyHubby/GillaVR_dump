@@ -1,9 +1,7 @@
 namespace UnityEngine.UIElements;
 
-[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIBuilderModule", "UnityEditor.UIToolkitAuthoringModule"})]
 internal class UxmlObjectAsset : UxmlAsset
 {
-	[SerializeField]
 	private bool m_IsField; //Field offset: 0x58
 
 	public bool isField

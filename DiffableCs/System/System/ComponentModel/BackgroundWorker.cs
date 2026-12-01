@@ -1,6 +1,5 @@
 namespace System.ComponentModel;
 
-[DefaultEvent("DoWork")]
 public class BackgroundWorker : Component
 {
 	private bool _canCancelWorker; //Field offset: 0x28
@@ -10,34 +9,25 @@ public class BackgroundWorker : Component
 	private AsyncOperation _asyncOperation; //Field offset: 0x30
 	private readonly SendOrPostCallback _operationCompleted; //Field offset: 0x38
 	private readonly SendOrPostCallback _progressReporter; //Field offset: 0x40
-	[CompilerGenerated]
 	private DoWorkEventHandler DoWork; //Field offset: 0x48
-	[CompilerGenerated]
 	private ProgressChangedEventHandler ProgressChanged; //Field offset: 0x50
-	[CompilerGenerated]
 	private RunWorkerCompletedEventHandler RunWorkerCompleted; //Field offset: 0x58
 
 	public event DoWorkEventHandler DoWork
 	{
-		[CompilerGenerated]
 		 add { } //Length: 156
-		[CompilerGenerated]
 		 remove { } //Length: 156
 	}
 
 	public event ProgressChangedEventHandler ProgressChanged
 	{
-		[CompilerGenerated]
 		 add { } //Length: 156
-		[CompilerGenerated]
 		 remove { } //Length: 156
 	}
 
 	public event RunWorkerCompletedEventHandler RunWorkerCompleted
 	{
-		[CompilerGenerated]
 		 add { } //Length: 156
-		[CompilerGenerated]
 		 remove { } //Length: 156
 	}
 
@@ -65,16 +55,12 @@ public class BackgroundWorker : Component
 
 	public BackgroundWorker() { }
 
-	[CompilerGenerated]
 	private void <RunWorkerAsync>b__27_0(object arg) { }
 
-	[CompilerGenerated]
 	public void add_DoWork(DoWorkEventHandler value) { }
 
-	[CompilerGenerated]
 	public void add_ProgressChanged(ProgressChangedEventHandler value) { }
 
-	[CompilerGenerated]
 	public void add_RunWorkerCompleted(RunWorkerCompletedEventHandler value) { }
 
 	private void AsyncOperationCompleted(object arg) { }
@@ -99,13 +85,10 @@ public class BackgroundWorker : Component
 
 	private void ProgressReporter(object arg) { }
 
-	[CompilerGenerated]
 	public void remove_DoWork(DoWorkEventHandler value) { }
 
-	[CompilerGenerated]
 	public void remove_ProgressChanged(ProgressChangedEventHandler value) { }
 
-	[CompilerGenerated]
 	public void remove_RunWorkerCompleted(RunWorkerCompletedEventHandler value) { }
 
 	public void ReportProgress(int percentProgress, object userState) { }

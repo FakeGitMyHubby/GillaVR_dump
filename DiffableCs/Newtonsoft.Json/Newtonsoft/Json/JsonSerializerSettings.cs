@@ -1,31 +1,24 @@
 namespace Newtonsoft.Json;
 
-[Nullable(0)]
-[NullableContext(2)]
 public class JsonSerializerSettings
 {
-	[CompilerGenerated]
-	private struct <SkipAsync>d__1 : T
+	private struct <SkipAsync>d__1 : KeyValuePair<string, JToken>
 	{
 		public int <>1__state; //Field offset: 0x0
 		public AsyncTaskMethodBuilder <>t__builder; //Field offset: 0x8
-		[Nullable(0)]
 		public JsonReader <>4__this; //Field offset: 0x20
 		public CancellationToken cancellationToken; //Field offset: 0x28
-		[Nullable(0)]
 		private ConfiguredTaskAwaiter<bool> <>u__1; //Field offset: 0x30
 		private int <depth>5__2; //Field offset: 0x40
 
 		private void MoveNext() { }
 
-		[DebuggerHidden]
 		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
 	internal const ReferenceLoopHandling DefaultReferenceLoopHandling = null; //Field offset: 0x0
 	internal const int DefaultMaxDepth = null; //Field offset: 0x0
-	[Nullable(1)]
 	internal const string DefaultDateFormatString = null; //Field offset: 0x0
 	internal const bool DefaultCheckAdditionalContent = null; //Field offset: 0x0
 	internal const TypeNameAssemblyFormatHandling DefaultTypeNameAssemblyFormatHandling = null; //Field offset: 0x0
@@ -45,7 +38,6 @@ public class JsonSerializerSettings
 	internal const NullValueHandling DefaultNullValueHandling = null; //Field offset: 0x0
 	internal const MissingMemberHandling DefaultMissingMemberHandling = null; //Field offset: 0x0
 	internal const Formatting DefaultFormatting = null; //Field offset: 0x0
-	[Nullable(1)]
 	internal static readonly CultureInfo DefaultCulture; //Field offset: 0x10
 	internal Nullable<Formatting> _formatting; //Field offset: 0x10
 	internal Nullable<DateFormatHandling> _dateFormatHandling; //Field offset: 0x18
@@ -71,24 +63,14 @@ public class JsonSerializerSettings
 	internal Nullable<ConstructorHandling> _constructorHandling; //Field offset: 0xC0
 	internal Nullable<TypeNameHandling> _typeNameHandling; //Field offset: 0xC8
 	internal Nullable<MetadataPropertyHandling> _metadataPropertyHandling; //Field offset: 0xD0
-	[CompilerGenerated]
-	[Nullable(1)]
 	private IList<JsonConverter> <Converters>k__BackingField; //Field offset: 0xD8
-	[CompilerGenerated]
 	private IContractResolver <ContractResolver>k__BackingField; //Field offset: 0xE0
-	[CompilerGenerated]
 	private IEqualityComparer <EqualityComparer>k__BackingField; //Field offset: 0xE8
-	[CompilerGenerated]
 	private Func<IReferenceResolver> <ReferenceResolverProvider>k__BackingField; //Field offset: 0xF0
-	[CompilerGenerated]
 	private ITraceWriter <TraceWriter>k__BackingField; //Field offset: 0xF8
-	[CompilerGenerated]
 	private ISerializationBinder <SerializationBinder>k__BackingField; //Field offset: 0x100
-	[CompilerGenerated]
-	[Nullable(new IL2CPP_TYPE_U1[] {2, 1})]
 	private EventHandler<ErrorEventArgs> <Error>k__BackingField; //Field offset: 0x108
 
-	[Obsolete("Binder is obsolete. Use SerializationBinder instead.")]
 	public SerializationBinder Binder
 	{
 		 get { } //Length: 200
@@ -115,29 +97,19 @@ public class JsonSerializerSettings
 
 	public IContractResolver ContractResolver
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		 set { } //Length: 8
 	}
 
-	[Nullable(1)]
 	public IList<JsonConverter> Converters
 	{
-		[CompilerGenerated]
-		[NullableContext(1)]
 		 get { } //Length: 8
-		[CompilerGenerated]
-		[NullableContext(1)]
 		 set { } //Length: 8
 	}
 
-	[Nullable(1)]
 	public CultureInfo Culture
 	{
-		[NullableContext(1)]
 		 get { } //Length: 100
-		[NullableContext(1)]
 		 set { } //Length: 8
 	}
 
@@ -147,12 +119,9 @@ public class JsonSerializerSettings
 		 set { } //Length: 104
 	}
 
-	[Nullable(1)]
 	public string DateFormatString
 	{
-		[NullableContext(1)]
 		 get { } //Length: 80
-		[NullableContext(1)]
 		 set { } //Length: 36
 	}
 
@@ -176,18 +145,13 @@ public class JsonSerializerSettings
 
 	public IEqualityComparer EqualityComparer
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		 set { } //Length: 8
 	}
 
-	[Nullable(new IL2CPP_TYPE_U1[] {2, 1})]
 	public EventHandler<ErrorEventArgs> Error
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		 set { } //Length: 16
 	}
 
@@ -251,7 +215,6 @@ public class JsonSerializerSettings
 		 set { } //Length: 104
 	}
 
-	[Obsolete("ReferenceResolver property is obsolete. Use the ReferenceResolverProvider property to set the IReferenceResolver: settings.ReferenceResolverProvider = () => resolver")]
 	public IReferenceResolver ReferenceResolver
 	{
 		 get { } //Length: 32
@@ -260,17 +223,13 @@ public class JsonSerializerSettings
 
 	public Func<IReferenceResolver> ReferenceResolverProvider
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		 set { } //Length: 8
 	}
 
 	public ISerializationBinder SerializationBinder
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		 set { } //Length: 16
 	}
 
@@ -282,13 +241,10 @@ public class JsonSerializerSettings
 
 	public ITraceWriter TraceWriter
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		 set { } //Length: 8
 	}
 
-	[Obsolete("TypeNameAssemblyFormat is obsolete. Use TypeNameAssemblyFormatHandling instead.")]
 	public FormatterAssemblyStyle TypeNameAssemblyFormat
 	{
 		 get { } //Length: 60
@@ -309,10 +265,8 @@ public class JsonSerializerSettings
 
 	private static JsonSerializerSettings() { }
 
-	[NullableContext(1)]
 	public JsonSerializerSettings(JsonSerializerSettings original) { }
 
-	[DebuggerStepThrough]
 	public JsonSerializerSettings() { }
 
 	public SerializationBinder get_Binder() { }
@@ -323,19 +277,14 @@ public class JsonSerializerSettings
 
 	public StreamingContext get_Context() { }
 
-	[CompilerGenerated]
 	public IContractResolver get_ContractResolver() { }
 
-	[CompilerGenerated]
-	[NullableContext(1)]
 	public IList<JsonConverter> get_Converters() { }
 
-	[NullableContext(1)]
 	public CultureInfo get_Culture() { }
 
 	public DateFormatHandling get_DateFormatHandling() { }
 
-	[NullableContext(1)]
 	public string get_DateFormatString() { }
 
 	public DateParseHandling get_DateParseHandling() { }
@@ -344,10 +293,8 @@ public class JsonSerializerSettings
 
 	public DefaultValueHandling get_DefaultValueHandling() { }
 
-	[CompilerGenerated]
 	public IEqualityComparer get_EqualityComparer() { }
 
-	[CompilerGenerated]
 	public EventHandler<ErrorEventArgs> get_Error() { }
 
 	public FloatFormatHandling get_FloatFormatHandling() { }
@@ -372,15 +319,12 @@ public class JsonSerializerSettings
 
 	public IReferenceResolver get_ReferenceResolver() { }
 
-	[CompilerGenerated]
 	public Func<IReferenceResolver> get_ReferenceResolverProvider() { }
 
-	[CompilerGenerated]
 	public ISerializationBinder get_SerializationBinder() { }
 
 	public StringEscapeHandling get_StringEscapeHandling() { }
 
-	[CompilerGenerated]
 	public ITraceWriter get_TraceWriter() { }
 
 	public FormatterAssemblyStyle get_TypeNameAssemblyFormat() { }
@@ -397,19 +341,14 @@ public class JsonSerializerSettings
 
 	public void set_Context(StreamingContext value) { }
 
-	[CompilerGenerated]
 	public void set_ContractResolver(IContractResolver value) { }
 
-	[CompilerGenerated]
-	[NullableContext(1)]
 	public void set_Converters(IList<JsonConverter> value) { }
 
-	[NullableContext(1)]
 	public void set_Culture(CultureInfo value) { }
 
 	public void set_DateFormatHandling(DateFormatHandling value) { }
 
-	[NullableContext(1)]
 	public void set_DateFormatString(string value) { }
 
 	public void set_DateParseHandling(DateParseHandling value) { }
@@ -418,10 +357,8 @@ public class JsonSerializerSettings
 
 	public void set_DefaultValueHandling(DefaultValueHandling value) { }
 
-	[CompilerGenerated]
 	public void set_EqualityComparer(IEqualityComparer value) { }
 
-	[CompilerGenerated]
 	public void set_Error(EventHandler<ErrorEventArgs> value) { }
 
 	public void set_FloatFormatHandling(FloatFormatHandling value) { }
@@ -446,15 +383,12 @@ public class JsonSerializerSettings
 
 	public void set_ReferenceResolver(IReferenceResolver value) { }
 
-	[CompilerGenerated]
 	public void set_ReferenceResolverProvider(Func<IReferenceResolver> value) { }
 
-	[CompilerGenerated]
 	public void set_SerializationBinder(ISerializationBinder value) { }
 
 	public void set_StringEscapeHandling(StringEscapeHandling value) { }
 
-	[CompilerGenerated]
 	public void set_TraceWriter(ITraceWriter value) { }
 
 	public void set_TypeNameAssemblyFormat(FormatterAssemblyStyle value) { }

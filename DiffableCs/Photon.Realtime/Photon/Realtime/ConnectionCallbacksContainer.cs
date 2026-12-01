@@ -1,6 +1,6 @@
 namespace Photon.Realtime;
 
-public class ConnectionCallbacksContainer : T
+public class ConnectionCallbacksContainer : PlayFabRequestEvent<ConsumeXboxEntitlementsRequest>
 {
 	private readonly RealtimeClient client; //Field offset: 0x28
 

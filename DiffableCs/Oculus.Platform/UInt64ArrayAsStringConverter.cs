@@ -3,7 +3,6 @@
 public class UInt64ArrayAsStringConverter : JsonConverter
 {
 
-	[Preserve]
 	public UInt64ArrayAsStringConverter() { }
 
 	public override bool CanConvert(Type objectType) { }

@@ -2,8 +2,7 @@ namespace Liv.Lck.Rendering;
 
 public class LckHeadsetCaptureRenderPass : ScriptableRenderPass
 {
-	[CompilerGenerated]
-	private struct <StartStreamIfNoLivHubChanges>d__76 : T
+	private struct <StartStreamIfNoLivHubChanges>d__76 : List<Volume>
 	{
 		public int <>1__state; //Field offset: 0x0
 		public AsyncTaskMethodBuilder <>t__builder; //Field offset: 0x8
@@ -12,7 +11,6 @@ public class LckHeadsetCaptureRenderPass : ScriptableRenderPass
 
 		private void MoveNext() { }
 
-		[DebuggerHidden]
 		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}

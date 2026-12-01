@@ -11,7 +11,7 @@ internal class Allocator2D
 
 	}
 
-	public class GPUBuffer`1 : T2
+	public class GPUBuffer`1 : IEnumerator<KeyValue<TKey, TValue>>
 	{
 		private nint buffer; //Field offset: 0x0
 		private int elemCount; //Field offset: 0x0

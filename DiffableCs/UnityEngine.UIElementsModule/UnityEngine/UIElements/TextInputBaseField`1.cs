@@ -59,10 +59,9 @@ public abstract class TextInputBaseField`1 : T
 	internal static readonly BindingId hidePlaceholderOnFocusProperty; //Field offset: 0x0
 	internal static readonly BindingId hideSoftKeyboardProperty; //Field offset: 0x0
 	internal static readonly BindingId hideMobileInputProperty; //Field offset: 0x0
-	private TextInputBase<TValueType> m_TextInputBase; //Field offset: 0x0
+	private TextInputBase<TEvent> m_TextInputBase; //Field offset: 0x0
 	internal bool m_UpdateTextFromValue; //Field offset: 0x0
 
-	[CreateProperty]
 	public bool autoCorrection
 	{
 		 get { } //Length: 172
@@ -74,119 +73,101 @@ public abstract class TextInputBaseField`1 : T
 		 get { } //Length: 48
 	}
 
-	[CreateProperty]
 	public int cursorIndex
 	{
 		 get { } //Length: 172
 		 set { } //Length: 384
 	}
 
-	[CreateProperty(ReadOnly = True)]
 	public Vector2 cursorPosition
 	{
 		 get { } //Length: 172
 	}
 
-	[CreateProperty]
 	public bool doubleClickSelectsWord
 	{
 		 get { } //Length: 172
 		 set { } //Length: 392
 	}
 
-	[CreateProperty]
 	public bool emojiFallbackSupport
 	{
 		 get { } //Length: 36
 		 set { } //Length: 188
 	}
 
-	[CreateProperty]
 	public bool hideMobileInput
 	{
 		 get { } //Length: 172
 		 set { } //Length: 392
 	}
 
-	[CreateProperty]
 	internal bool hidePlaceholderOnFocus
 	{
 		 get { } //Length: 172
 		 set { } //Length: 392
 	}
 
-	[CreateProperty]
 	public bool hideSoftKeyboard
 	{
 		 get { } //Length: 172
 		 set { } //Length: 392
 	}
 
-	[CreateProperty]
 	public bool isDelayed
 	{
 		 get { } //Length: 172
 		 set { } //Length: 392
 	}
 
-	[CreateProperty]
 	public bool isPasswordField
 	{
 		 get { } //Length: 172
 		 set { } //Length: 408
 	}
 
-	[CreateProperty]
 	public bool isReadOnly
 	{
 		 get { } //Length: 172
 		 set { } //Length: 392
 	}
 
-	[CreateProperty]
 	public TouchScreenKeyboardType keyboardType
 	{
 		 get { } //Length: 172
 		 set { } //Length: 384
 	}
 
-	[CreateProperty]
 	public char maskChar
 	{
 		 get { } //Length: 172
 		 set { } //Length: 388
 	}
 
-	[CreateProperty]
 	public int maxLength
 	{
 		 get { } //Length: 172
 		 set { } //Length: 544
 	}
 
-	[CreateProperty]
 	internal string placeholderText
 	{
 		 get { } //Length: 172
-		[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIBuilderModule"})]
 		 set { } //Length: 392
 	}
 
-	[CreateProperty]
 	public bool selectAllOnFocus
 	{
 		 get { } //Length: 172
 		 set { } //Length: 392
 	}
 
-	[CreateProperty]
 	public bool selectAllOnMouseUp
 	{
 		 get { } //Length: 172
 		 set { } //Length: 392
 	}
 
-	[CreateProperty]
 	public int selectIndex
 	{
 		 get { } //Length: 172
@@ -195,36 +176,31 @@ public abstract class TextInputBaseField`1 : T
 
 	public string text
 	{
-		 get { } //Length: 44
-		[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIBuilderModule"})]
-		protected internal set { } //Length: 20
+		 get { } //Length: 32
+		protected internal set { } //Length: 32
 	}
 
-	[CreateProperty(ReadOnly = True)]
 	public ITextEdition textEdition
 	{
 		 get { } //Length: 36
 	}
 
-	protected internal TextInputBase<TValueType> textInputBase
+	protected internal TextInputBase<TEvent> textInputBase
 	{
 		 get { } //Length: 8
 	}
 
-	[CreateProperty(ReadOnly = True)]
 	public ITextSelection textSelection
 	{
 		 get { } //Length: 36
 	}
 
-	[CreateProperty]
 	public bool tripleClickSelectsLine
 	{
 		 get { } //Length: 172
 		 set { } //Length: 392
 	}
 
-	[CreateProperty]
 	public ScrollerVisibility verticalScrollerVisibility
 	{
 		 get { } //Length: 24
@@ -233,7 +209,7 @@ public abstract class TextInputBaseField`1 : T
 
 	private static TextInputBaseField`1() { }
 
-	protected TextInputBaseField`1(string label, int maxLength, char maskChar, TextInputBase<TValueType> textInputBase) { }
+	protected TextInputBaseField`1(string label, int maxLength, char maskChar, TextInputBase<TEvent> textInputBase) { }
 
 	public bool get_autoCorrection() { }
 
@@ -277,7 +253,7 @@ public abstract class TextInputBaseField`1 : T
 
 	public ITextEdition get_textEdition() { }
 
-	protected internal TextInputBase<TValueType> get_textInputBase() { }
+	protected internal TextInputBase<TEvent> get_textInputBase() { }
 
 	public ITextSelection get_textSelection() { }
 
@@ -285,7 +261,6 @@ public abstract class TextInputBaseField`1 : T
 
 	public ScrollerVisibility get_verticalScrollerVisibility() { }
 
-	[EventInterest(new IL2CPP_TYPE_IL2CPP_TYPE_INDEX[] {typeof(NavigationSubmitEvent), typeof(FocusInEvent), typeof(FocusEvent), typeof(FocusOutEvent), typeof(BlurEvent)})]
 	protected override void HandleEventBubbleUp(EventBase evt) { }
 
 	private void OnFieldCustomStyleResolved(CustomStyleResolvedEvent e) { }
@@ -318,7 +293,6 @@ public abstract class TextInputBaseField`1 : T
 
 	public void set_maxLength(int value) { }
 
-	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIBuilderModule"})]
 	internal void set_placeholderText(string value) { }
 
 	public void set_selectAllOnFocus(bool value) { }
@@ -327,26 +301,25 @@ public abstract class TextInputBaseField`1 : T
 
 	public void set_selectIndex(int value) { }
 
-	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIBuilderModule"})]
 	protected internal void set_text(string value) { }
 
 	public void set_tripleClickSelectsLine(bool value) { }
 
 	public void set_verticalScrollerVisibility(ScrollerVisibility value) { }
 
-	public override void SetValueWithoutNotify(TValueType newValue) { }
+	public override void SetValueWithoutNotify(TEvent newValue) { }
 
-	protected abstract TValueType StringToValue(string str) { }
+	protected abstract TEvent StringToValue(string str) { }
 
 	protected override void UpdateMixedValueContent() { }
 
-	internal void UpdatePlaceholderClassList(ChangeEvent<TValueType> evt = null) { }
+	internal void UpdatePlaceholderClassList(ChangeEvent<TEvent> evt = null) { }
 
 	internal virtual void UpdateTextFromValue() { }
 
 	internal virtual void UpdateValueFromText() { }
 
-	protected abstract string ValueToString(TValueType value) { }
+	protected abstract string ValueToString(TEvent value) { }
 
 }
 

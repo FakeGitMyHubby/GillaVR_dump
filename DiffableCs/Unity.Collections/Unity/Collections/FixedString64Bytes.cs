@@ -1,10 +1,8 @@
 namespace Unity.Collections;
 
-[DefaultMember("Item")]
-[GenerateTestsForBurstCompatibility]
-public struct FixedString64Bytes : Func<Awaitable>, T, Func<bool>, T, Func<bool>, T, Func<Camera>, T, Func<ClaimsPrincipal>, T, Func<ExtraRenderData>, T, Func<GradientRemap>, T, Func<HashAlgorithm>
+public struct FixedString64Bytes : T, List<TValue>, T, List<T>, T, List<TValue>, T, List<K>, T, List<HashSet<Face>>, T, List<IProcessor<B>>, T, List<List<int>>, T
 {
-	public struct Enumerator : T
+	public struct Enumerator : List<T>
 	{
 		private FixedString32Bytes target; //Field offset: 0x0
 		private int offset; //Field offset: 0x20
@@ -35,34 +33,28 @@ public struct FixedString64Bytes : Func<Awaitable>, T, Func<bool>, T, Func<bool>
 	}
 
 	internal const ushort utf8MaxLengthInBytes = null; //Field offset: 0x0
-	[SerializeField]
 	internal ushort utf8LengthInBytes; //Field offset: 0x0
-	[SerializeField]
 	internal FixedBytes62 bytes; //Field offset: 0x2
 
 	public int Capacity
 	{
-		[IsReadOnly]
 		 get { } //Length: 8
 		 set { } //Length: 4
 	}
 
 	public bool IsEmpty
 	{
-		[IsReadOnly]
 		 get { } //Length: 16
 	}
 
 	public byte Item
 	{
-		[IsReadOnly]
 		 get { } //Length: 12
 		 set { } //Length: 12
 	}
 
 	public int Length
 	{
-		[IsReadOnly]
 		 get { } //Length: 8
 		 set { } //Length: 16
 	}
@@ -72,9 +64,6 @@ public struct FixedString64Bytes : Func<Awaitable>, T, Func<bool>, T, Func<bool>
 		 get { } //Length: 8
 	}
 
-	[CreateProperty]
-	[EditorBrowsable(1)]
-	[ExcludeFromBurstCompatTesting("Returns managed string")]
 	public string Value
 	{
 		 get { } //Length: 4
@@ -94,7 +83,6 @@ public struct FixedString64Bytes : Func<Awaitable>, T, Func<bool>, T, Func<bool>
 
 	public FixedString64Bytes(Rune rune, int count = null) { }
 
-	[ExcludeFromBurstCompatTesting("Takes managed string")]
 	public FixedString64Bytes(string source) { }
 
 	public FixedString64Bytes(in FixedString4096Bytes other) { }
@@ -103,32 +91,20 @@ public struct FixedString64Bytes : Func<Awaitable>, T, Func<bool>, T, Func<bool>
 
 	public FixedList64Bytes<byte> AsFixedList() { }
 
-	[Conditional("ENABLE_UNITY_COLLECTIONS_CHECKS")]
-	[Conditional("UNITY_DOTS_DEBUG")]
 	private void CheckCapacityInRange(int capacity) { }
 
-	[Conditional("ENABLE_UNITY_COLLECTIONS_CHECKS")]
-	[Conditional("UNITY_DOTS_DEBUG")]
 	private static void CheckCopyError(CopyError error, string source) { }
 
-	[Conditional("ENABLE_UNITY_COLLECTIONS_CHECKS")]
-	[Conditional("UNITY_DOTS_DEBUG")]
 	private static void CheckFormatError(FormatError error) { }
 
-	[Conditional("ENABLE_UNITY_COLLECTIONS_CHECKS")]
-	[Conditional("UNITY_DOTS_DEBUG")]
-	[IsReadOnly]
 	private void CheckIndexInRange(int index) { }
 
-	[Conditional("ENABLE_UNITY_COLLECTIONS_CHECKS")]
-	[Conditional("UNITY_DOTS_DEBUG")]
 	private void CheckLengthInRange(int length) { }
 
 	public void Clear() { }
 
 	public int CompareTo(FixedString4096Bytes other) { }
 
-	[ExcludeFromBurstCompatTesting("Takes managed string")]
 	public int CompareTo(string other) { }
 
 	public int CompareTo(FixedString64Bytes other) { }
@@ -149,24 +125,18 @@ public struct FixedString64Bytes : Func<Awaitable>, T, Func<bool>, T, Func<bool>
 
 	public bool Equals(FixedString64Bytes other) { }
 
-	[ExcludeFromBurstCompatTesting("Takes managed string")]
 	public bool Equals(string other) { }
 
 	public bool Equals(FixedString4096Bytes other) { }
 
-	[ExcludeFromBurstCompatTesting("Takes managed object")]
 	public override bool Equals(object obj) { }
 
-	[IsReadOnly]
 	public int get_Capacity() { }
 
-	[IsReadOnly]
 	public bool get_IsEmpty() { }
 
-	[IsReadOnly]
 	public byte get_Item(int index) { }
 
-	[IsReadOnly]
 	public int get_Length() { }
 
 	public static int get_UTF8MaxLengthInBytes() { }
@@ -177,7 +147,6 @@ public struct FixedString64Bytes : Func<Awaitable>, T, Func<bool>, T, Func<bool>
 
 	public override int GetHashCode() { }
 
-	[IsReadOnly]
 	public byte* GetUnsafePtr() { }
 
 	internal FormatError Initialize(in FixedString64Bytes other) { }
@@ -194,10 +163,8 @@ public struct FixedString64Bytes : Func<Awaitable>, T, Func<bool>, T, Func<bool>
 
 	internal FormatError Initialize(in FixedString4096Bytes other) { }
 
-	[ExcludeFromBurstCompatTesting("Takes managed string")]
 	internal CopyError Initialize(string source) { }
 
-	[ExcludeFromBurstCompatTesting("Takes managed string")]
 	public static bool op_Equality(in FixedString64Bytes a, string b) { }
 
 	public static bool op_Equality(in FixedString64Bytes a, in FixedString4096Bytes b) { }
@@ -214,7 +181,6 @@ public struct FixedString64Bytes : Func<Awaitable>, T, Func<bool>, T, Func<bool>
 
 	public static FixedString4096Bytes op_Implicit(in FixedString64Bytes fs) { }
 
-	[ExcludeFromBurstCompatTesting("Takes managed string")]
 	public static FixedString64Bytes op_Implicit(string b) { }
 
 	public static FixedString512Bytes op_Implicit(in FixedString64Bytes fs) { }
@@ -223,7 +189,6 @@ public struct FixedString64Bytes : Func<Awaitable>, T, Func<bool>, T, Func<bool>
 
 	public static bool op_Inequality(in FixedString64Bytes a, in FixedString32Bytes b) { }
 
-	[ExcludeFromBurstCompatTesting("Takes managed string")]
 	public static bool op_Inequality(in FixedString64Bytes a, string b) { }
 
 	public static bool op_Inequality(in FixedString64Bytes a, in FixedString4096Bytes b) { }
@@ -238,7 +203,6 @@ public struct FixedString64Bytes : Func<Awaitable>, T, Func<bool>, T, Func<bool>
 
 	public void set_Length(int value) { }
 
-	[ExcludeFromBurstCompatTesting("Returns managed string")]
 	public override string ToString() { }
 
 	public bool TryResize(int newLength, NativeArrayOptions clearOptions = null) { }

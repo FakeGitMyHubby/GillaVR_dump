@@ -1,6 +1,6 @@
 namespace System.Configuration;
 
-public class IgnoreSectionHandler : T7
+public class IgnoreSectionHandler : T
 {
 
 	public IgnoreSectionHandler() { }

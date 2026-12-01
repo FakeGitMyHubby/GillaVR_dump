@@ -22,7 +22,6 @@ public sealed class XmlReaderSettings
 	private ValidationEventHandler valEventHandler; //Field offset: 0x60
 	private bool closeInput; //Field offset: 0x68
 	private bool isReadOnly; //Field offset: 0x69
-	[CompilerGenerated]
 	private bool <IsXmlResolverSet>k__BackingField; //Field offset: 0x6A
 
 	public bool Async
@@ -75,9 +74,7 @@ public sealed class XmlReaderSettings
 
 	internal bool IsXmlResolverSet
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		 set { } //Length: 8
 	}
 
@@ -173,7 +170,6 @@ public sealed class XmlReaderSettings
 
 	public bool get_IgnoreWhitespace() { }
 
-	[CompilerGenerated]
 	internal bool get_IsXmlResolverSet() { }
 
 	public int get_LineNumberOffset() { }
@@ -218,7 +214,6 @@ public sealed class XmlReaderSettings
 
 	public void set_IgnoreWhitespace(bool value) { }
 
-	[CompilerGenerated]
 	internal void set_IsXmlResolverSet(bool value) { }
 
 	public void set_LineNumberOffset(int value) { }

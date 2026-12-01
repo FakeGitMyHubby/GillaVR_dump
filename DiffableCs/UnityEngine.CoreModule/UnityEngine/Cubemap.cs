@@ -1,7 +1,5 @@
 namespace UnityEngine;
 
-[ExcludeFromPreset]
-[NativeHeader("Runtime/Graphics/CubemapTexture.h")]
 public sealed class Cubemap : Texture
 {
 
@@ -12,17 +10,12 @@ public sealed class Cubemap : Texture
 
 	internal Cubemap(int width, TextureFormat textureFormat, int mipCount, nint nativeTex, bool createUninitialized) { }
 
-	[ExcludeFromDocs]
 	public Cubemap(int width, DefaultFormat format, TextureCreationFlags flags) { }
 
-	[ExcludeFromDocs]
 	public Cubemap(int width, DefaultFormat format, TextureCreationFlags flags, int mipCount) { }
 
-	[ExcludeFromDocs]
-	[RequiredByNativeCode]
 	public Cubemap(int width, GraphicsFormat format, TextureCreationFlags flags) { }
 
-	[ExcludeFromDocs]
 	public Cubemap(int width, GraphicsFormat format, TextureCreationFlags flags, int mipCount) { }
 
 	public Cubemap(int width, TextureFormat textureFormat, bool mipChain) { }
@@ -33,12 +26,10 @@ public sealed class Cubemap : Texture
 
 	public Cubemap(int width, TextureFormat format, int mipCount, bool createUninitialized) { }
 
-	[ExcludeFromDocs]
 	public void Apply() { }
 
 	public void Apply(bool updateMipmaps, bool makeNoLongerReadable) { }
 
-	[FreeFunction(Name = "CubemapScripting::Apply", HasExplicitThis = True)]
 	private void ApplyImpl(bool updateMipmaps, bool makeNoLongerReadable) { }
 
 	private static void ApplyImpl_Injected(nint _unity_self, bool updateMipmaps, bool makeNoLongerReadable) { }
@@ -49,15 +40,12 @@ public sealed class Cubemap : Texture
 
 	private static void Internal_Create(Cubemap mono, int ext, int mipCount, GraphicsFormat format, TextureColorSpace colorSpace, TextureCreationFlags flags, nint nativeTex) { }
 
-	[FreeFunction("CubemapScripting::Create")]
 	private static bool Internal_CreateImpl(Cubemap mono, int ext, int mipCount, GraphicsFormat format, TextureColorSpace colorSpace, TextureCreationFlags flags, nint nativeTex) { }
 
 	public void SetPixel(CubemapFace face, int x, int y, Color color, int mip) { }
 
-	[ExcludeFromDocs]
 	public void SetPixel(CubemapFace face, int x, int y, Color color) { }
 
-	[NativeName("SetPixel")]
 	private void SetPixelImpl(int image, int mip, int x, int y, Color color) { }
 
 	private static void SetPixelImpl_Injected(nint _unity_self, int image, int mip, int x, int y, in Color color) { }

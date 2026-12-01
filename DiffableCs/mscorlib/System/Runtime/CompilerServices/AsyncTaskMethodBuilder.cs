@@ -12,7 +12,7 @@ public struct AsyncTaskMethodBuilder
 
 	private static AsyncTaskMethodBuilder() { }
 
-	public void AwaitOnCompleted(ref TAwaiter awaiter, ref TStateMachine stateMachine) { }
+	public void AwaitOnCompleted(ref TStateMachine awaiter, ref TStateMachine stateMachine) { }
 
 	public void AwaitUnsafeOnCompleted(ref TAwaiter awaiter, ref TStateMachine stateMachine) { }
 
@@ -26,8 +26,7 @@ public struct AsyncTaskMethodBuilder
 
 	public void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
-	[DebuggerStepThrough]
-	public void Start(ref TStateMachine stateMachine) { }
+	public void Start(ref TAwaiter stateMachine) { }
 
 }
 

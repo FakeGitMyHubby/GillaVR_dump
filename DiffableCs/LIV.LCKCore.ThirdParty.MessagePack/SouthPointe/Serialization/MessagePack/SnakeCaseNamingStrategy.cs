@@ -1,6 +1,6 @@
 namespace SouthPointe.Serialization.MessagePack;
 
-public class SnakeCaseNamingStrategy : IEquatable<T>
+public class SnakeCaseNamingStrategy : T
 {
 
 	public SnakeCaseNamingStrategy() { }

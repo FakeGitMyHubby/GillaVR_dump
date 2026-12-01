@@ -1,9 +1,8 @@
 namespace UnityEngine.InputSystem.Utilities;
 
-[DefaultMember("Item")]
-internal struct OneOrMore`2 : Action<Action<string>>, T, Action<Action<string>>, T
+internal struct OneOrMore`2 : T, IList<JsonSchemaModel>, T, IList<JsonSchemaModel>
 {
-	private class Where : T
+	private class Where : IList<JsonSchema>
 	{
 		private WhereObservable<TValue> m_Observable; //Field offset: 0x0
 		private readonly IObserver<TValue> m_Observer; //Field offset: 0x0

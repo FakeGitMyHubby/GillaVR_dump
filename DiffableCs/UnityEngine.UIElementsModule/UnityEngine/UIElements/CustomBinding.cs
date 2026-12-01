@@ -1,6 +1,5 @@
 namespace UnityEngine.UIElements;
 
-[UxmlObject]
 public abstract class CustomBinding : Binding
 {
 

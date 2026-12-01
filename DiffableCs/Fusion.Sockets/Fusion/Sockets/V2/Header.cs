@@ -41,16 +41,13 @@ internal struct Header
 
 	public bool IsLastFrag
 	{
-		[IsReadOnly]
 		 get { } //Length: 12
 	}
 
-	[IsReadOnly]
 	public bool get_IsLastFrag() { }
 
 	public bool Is(PacketTypeV2 type) { }
 
-	[IsReadOnly]
 	public override string ToString() { }
 
 }

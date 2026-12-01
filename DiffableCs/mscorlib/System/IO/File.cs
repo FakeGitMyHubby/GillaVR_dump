@@ -23,6 +23,8 @@ public static class File
 
 	private static void InternalWriteAllBytes(string path, byte[] bytes) { }
 
+	public static void Move(string sourceFileName, string destFileName) { }
+
 	public static FileStream Open(string path, FileMode mode) { }
 
 	public static FileStream Open(string path, FileMode mode, FileAccess access, FileShare share) { }

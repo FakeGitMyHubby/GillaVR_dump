@@ -2,7 +2,6 @@ namespace System.Net;
 
 internal sealed class NetEventSource : EventSource
 {
-	[IsReadOnly]
 	private struct ContextFlagMapping
 	{
 		public readonly GssFlags GssFlags; //Field offset: 0x0
@@ -45,117 +44,80 @@ internal sealed class NetEventSource : EventSource
 
 	public NetEventSource() { }
 
-	[Event(3, Level = 4, Keywords = 1, Message = "[{2}]<-->[{3}]")]
 	private void Associate(string thisOrContextObject, string memberName, string first, string second) { }
 
-	[NonEvent]
 	public static void Associate(object thisOrContextObject, object first, object second, string memberName = null) { }
 
-	[NonEvent]
 	public static void Associate(object first, object second, string memberName = null) { }
 
-	[Event(6, Level = 1, Keywords = 2)]
 	private void CriticalFailure(string thisOrContextObject, string memberName, string message) { }
 
-	[Conditional("DEBUG_NETEVENTSOURCE_MISUSE")]
 	private static void DebugValidateArg(FormattableString arg) { }
 
-	[Conditional("DEBUG_NETEVENTSOURCE_MISUSE")]
 	private static void DebugValidateArg(object arg) { }
 
-	[Event(7, Level = 5, Keywords = 2)]
 	private void DumpBuffer(string thisOrContextObject, string memberName, byte[] buffer) { }
 
-	[NonEvent]
 	public static void DumpBuffer(object thisOrContextObject, nint bufferPtr, int count, string memberName = null) { }
 
-	[NonEvent]
 	public static void DumpBuffer(object thisOrContextObject, byte[] buffer, string memberName = null) { }
 
-	[NonEvent]
 	public static void DumpBuffer(object thisOrContextObject, byte[] buffer, int offset, int count, string memberName = null) { }
 
-	[NonEvent]
 	public static void Enter(object thisOrContextObject, object arg0, object arg1, string memberName = null) { }
 
-	[NonEvent]
 	public static void Enter(object thisOrContextObject, object arg0, string memberName = null) { }
 
-	[NonEvent]
 	public static void Enter(object thisOrContextObject, object arg0, object arg1, object arg2, string memberName = null) { }
 
-	[Event(1, Level = 4, Keywords = 4)]
 	private void Enter(string thisOrContextObject, string memberName, string parameters) { }
 
-	[NonEvent]
 	public static void Enter(object thisOrContextObject, FormattableString formattableString = null, string memberName = null) { }
 
-	[NonEvent]
 	public static void Error(object thisOrContextObject, FormattableString formattableString, string memberName = null) { }
 
-	[NonEvent]
 	public static void Error(object thisOrContextObject, object message, string memberName = null) { }
 
-	[Event(5, Level = 3, Keywords = 1)]
 	private void ErrorMessage(string thisOrContextObject, string memberName, string message) { }
 
-	[Event(2, Level = 4, Keywords = 4)]
 	private void Exit(string thisOrContextObject, string memberName, string result) { }
 
-	[NonEvent]
 	public static void Exit(object thisOrContextObject, object arg0, object arg1, string memberName = null) { }
 
-	[NonEvent]
 	public static void Exit(object thisOrContextObject, object arg0, string memberName = null) { }
 
-	[NonEvent]
 	public static void Exit(object thisOrContextObject, FormattableString formattableString = null, string memberName = null) { }
 
-	[NonEvent]
 	public static void Fail(object thisOrContextObject, FormattableString formattableString, string memberName = null) { }
 
-	[NonEvent]
 	public static void Fail(object thisOrContextObject, object message, string memberName = null) { }
 
-	[NonEvent]
 	private static string Format(FormattableString s) { }
 
-	[NonEvent]
 	public static object Format(object value) { }
 
 	public static bool get_IsEnabled() { }
 
-	[NonEvent]
 	public static int GetHashCode(object value) { }
 
-	[NonEvent]
 	public static string IdOf(object value) { }
 
-	[NonEvent]
 	public static void Info(object thisOrContextObject, FormattableString formattableString = null, string memberName = null) { }
 
-	[Event(4, Level = 4, Keywords = 1)]
 	private void Info(string thisOrContextObject, string memberName, string message) { }
 
-	[NonEvent]
 	public static void Info(object thisOrContextObject, object message, string memberName = null) { }
 
-	[NonEvent]
 	private void WriteEvent(int eventId, string arg1, string arg2, string arg3, string arg4) { }
 
-	[NonEvent]
 	private void WriteEvent(int eventId, string arg1, string arg2, byte[] arg3) { }
 
-	[NonEvent]
 	private void WriteEvent(int eventId, string arg1, int arg2, int arg3, int arg4) { }
 
-	[NonEvent]
 	private void WriteEvent(int eventId, string arg1, int arg2, string arg3) { }
 
-	[NonEvent]
 	private void WriteEvent(int eventId, string arg1, string arg2, int arg3) { }
 
-	[NonEvent]
 	private void WriteEvent(int eventId, string arg1, string arg2, string arg3, int arg4) { }
 
 }

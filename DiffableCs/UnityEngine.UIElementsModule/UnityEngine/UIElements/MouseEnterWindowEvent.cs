@@ -1,9 +1,7 @@
 namespace UnityEngine.UIElements;
 
-[EventCategory(5)]
 public class MouseEnterWindowEvent
 {
-	[CompilerGenerated]
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0

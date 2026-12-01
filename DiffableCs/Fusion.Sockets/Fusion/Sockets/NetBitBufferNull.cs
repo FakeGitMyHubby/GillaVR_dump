@@ -1,17 +1,15 @@
 namespace Fusion.Sockets;
 
-public struct NetBitBufferNull : IEnumerable<SimpleTuple<Face, Face>>
+public struct NetBitBufferNull : T
 {
 	private int _offsetBits; //Field offset: 0x0
 
 	public int OffsetBits
 	{
-		[IsReadOnly]
 		 get { } //Length: 8
 		 set { } //Length: 8
 	}
 
-	[IsReadOnly]
 	public int get_OffsetBits() { }
 
 	public void PadToByteBoundary() { }

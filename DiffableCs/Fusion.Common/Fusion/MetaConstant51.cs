@@ -1,7 +1,6 @@
 namespace Fusion;
 
-[IsReadOnly]
-public struct MetaConstant51 : IEnumerable<HitboxColliderContainerDraw>
+public struct MetaConstant51 : T
 {
 
 	public int ExpectedSize

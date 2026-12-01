@@ -1,7 +1,6 @@
 namespace UnityEngine.InputSystem.Interactions;
 
-[DisplayName("Long Tap")]
-public class SlowTapInteraction : Action<T>
+public class SlowTapInteraction : T
 {
 	public float duration; //Field offset: 0x10
 	public float pressPoint; //Field offset: 0x14

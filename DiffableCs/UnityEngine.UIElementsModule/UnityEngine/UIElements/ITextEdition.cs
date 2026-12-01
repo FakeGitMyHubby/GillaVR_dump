@@ -3,7 +3,6 @@ namespace UnityEngine.UIElements;
 public interface ITextEdition
 {
 
-	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIBuilderModule"})]
 	internal Func<char, bool> AcceptCharacter
 	{
 		 get { } //Length: 0
@@ -76,7 +75,6 @@ public interface ITextEdition
 		 set { } //Length: 0
 	}
 
-	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIBuilderModule"})]
 	internal Action MoveFocusToCompositeRoot
 	{
 		 get { } //Length: 0
@@ -160,7 +158,6 @@ public interface ITextEdition
 
 	internal void RestoreValueAndText() { }
 
-	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIBuilderModule"})]
 	internal void SaveValueAndText() { }
 
 	internal void set_AcceptCharacter(Func<char, bool> value) { }

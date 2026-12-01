@@ -1,7 +1,6 @@
 namespace Unity.Collections;
 
-[BurstCompile]
-internal struct NativeStreamDisposeJob : T
+internal struct NativeStreamDisposeJob : List<ValueTuple<int, int, int, int>>
 {
 	public NativeStreamDispose Data; //Field offset: 0x0
 

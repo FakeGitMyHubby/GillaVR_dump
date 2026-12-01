@@ -1,9 +1,7 @@
 namespace System.Data;
 
-[DefaultMember("Item")]
 public sealed class DataRowCollection : InternalDataCollectionBase
 {
-	[DefaultMember("Item")]
 	internal sealed class DataSetRelationCollection : DataRelationCollection
 	{
 		private readonly DataSet _dataSet; //Field offset: 0x38

@@ -4,7 +4,7 @@ internal sealed class XHashtable`1
 {
 	private struct Entry
 	{
-		public TValue Value; //Field offset: 0x0
+		public T Value; //Field offset: 0x0
 		public int HashCode; //Field offset: 0x0
 		public int Next; //Field offset: 0x0
 
@@ -15,7 +15,7 @@ internal sealed class XHashtable`1
 
 		public ExtractKeyDelegate(object object, nint method) { }
 
-		public virtual string Invoke(TValue value) { }
+		public virtual string Invoke(TEventType value) { }
 
 	}
 

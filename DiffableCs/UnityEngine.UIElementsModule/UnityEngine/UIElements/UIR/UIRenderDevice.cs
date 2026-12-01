@@ -12,7 +12,6 @@ internal class UIRenderDevice : T
 
 	}
 
-	[Flags]
 	private enum EvaluationFlags : int
 	{
 		None = null,
@@ -82,40 +81,30 @@ internal class UIRenderDevice : T
 	private readonly DrawParams m_DrawParams; //Field offset: 0x88
 	private readonly TextureSlotManager m_TextureSlotManager; //Field offset: 0x90
 	private HashSet<Material> m_ScreenSpaceAlteredMaterials; //Field offset: 0x98
-	[CompilerGenerated]
 	private bool <breakBatches>k__BackingField; //Field offset: 0xA0
-	[CompilerGenerated]
 	private readonly bool <isFlat>k__BackingField; //Field offset: 0xA1
-	[CompilerGenerated]
 	private readonly bool <forceGammaRendering>k__BackingField; //Field offset: 0xA2
-	[CompilerGenerated]
 	private bool <disposed>k__BackingField; //Field offset: 0xA3
 
 	public bool breakBatches
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		 set { } //Length: 8
 	}
 
 	protected bool disposed
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		private set { } //Length: 8
 	}
 
 	public bool forceGammaRendering
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
 	}
 
 	public bool isFlat
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
 	}
 
@@ -150,16 +139,12 @@ internal class UIRenderDevice : T
 
 	public void Free(MeshHandle mesh) { }
 
-	[CompilerGenerated]
 	public bool get_breakBatches() { }
 
-	[CompilerGenerated]
 	protected bool get_disposed() { }
 
-	[CompilerGenerated]
 	public bool get_forceGammaRendering() { }
 
-	[CompilerGenerated]
 	public bool get_isFlat() { }
 
 	internal static uint get_maxVerticesPerPage() { }
@@ -186,10 +171,8 @@ internal class UIRenderDevice : T
 
 	private void ResetScreenSpaceMaterials() { }
 
-	[CompilerGenerated]
 	public void set_breakBatches(bool value) { }
 
-	[CompilerGenerated]
 	private void set_disposed(bool value) { }
 
 	private void SetupCommandList(ref EvaluationState st, Texture gradientSettings, Texture shaderInfo, CommandFlags commandFlags) { }

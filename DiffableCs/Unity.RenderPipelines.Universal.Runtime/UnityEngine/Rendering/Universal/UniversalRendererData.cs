@@ -1,40 +1,23 @@
 namespace UnityEngine.Rendering.Universal;
 
-[ExcludeFromPreset]
-[ReloadGroup]
-public class UniversalRendererData : ScriptableRendererData, AlignOfHelper<GPUInstanceIndex>
+public class UniversalRendererData : ScriptableRendererData, T
 {
 	private const int k_LatestAssetVersion = null; //Field offset: 0x0
-	[Obsolete("Moved to UniversalRenderPipelineRuntimeXRResources on GraphicsSettings. #from(2023.3)")]
 	public XRSystemData xrSystemData; //Field offset: 0x48
 	public PostProcessData postProcessData; //Field offset: 0x50
-	[SerializeField]
 	private int m_AssetVersion; //Field offset: 0x58
-	[SerializeField]
 	private LayerMask m_PrepassLayerMask; //Field offset: 0x5C
-	[SerializeField]
 	private LayerMask m_OpaqueLayerMask; //Field offset: 0x60
-	[SerializeField]
 	private LayerMask m_TransparentLayerMask; //Field offset: 0x64
-	[SerializeField]
 	private StencilStateData m_DefaultStencilState; //Field offset: 0x68
-	[SerializeField]
 	private bool m_ShadowTransparentReceive; //Field offset: 0x70
-	[SerializeField]
 	private RenderingMode m_RenderingMode; //Field offset: 0x74
-	[SerializeField]
 	private DepthPrimingMode m_DepthPrimingMode; //Field offset: 0x78
-	[SerializeField]
 	private CopyDepthMode m_CopyDepthMode; //Field offset: 0x7C
-	[SerializeField]
 	private DepthFormat m_DepthAttachmentFormat; //Field offset: 0x80
-	[SerializeField]
 	private DepthFormat m_DepthTextureFormat; //Field offset: 0x84
-	[SerializeField]
 	private bool m_AccurateGbufferNormals; //Field offset: 0x88
-	[SerializeField]
 	private IntermediateTextureMode m_IntermediateTextureMode; //Field offset: 0x8C
-	[SerializeField]
 	private bool m_TileOnlyMode; //Field offset: 0x90
 	private bool m_StripShadowsOffVariants; //Field offset: 0x91
 	private bool m_StripAdditionalLightOffVariants; //Field offset: 0x92

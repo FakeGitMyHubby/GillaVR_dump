@@ -2,8 +2,7 @@ namespace Mono.Net.Security;
 
 internal class ChainValidationHelper : T
 {
-	[CompilerGenerated]
-	private struct <InnerRead>d__25 : TValue
+	private struct <InnerRead>d__25 : IEnumerator<UxmlAsset>
 	{
 		public int <>1__state; //Field offset: 0x0
 		public AsyncTaskMethodBuilder<Nullable<int>> <>t__builder; //Field offset: 0x8
@@ -15,7 +14,6 @@ internal class ChainValidationHelper : T
 
 		private void MoveNext() { }
 
-		[DebuggerHidden]
 		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}

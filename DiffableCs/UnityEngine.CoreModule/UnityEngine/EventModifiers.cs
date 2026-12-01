@@ -1,6 +1,5 @@
 namespace UnityEngine;
 
-[Flags]
 public enum EventModifiers : int
 {
 	None = null,

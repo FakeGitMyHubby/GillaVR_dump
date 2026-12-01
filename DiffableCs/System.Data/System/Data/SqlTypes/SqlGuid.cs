@@ -1,7 +1,6 @@
 namespace System.Data.SqlTypes;
 
-[XmlSchemaProvider("GetXsdType")]
-public struct SqlGuid : FixedList32Bytes<T>, T, FixedList32Bytes<T>
+public struct SqlGuid : T, LinkedListNode<TextCacheEntry>, T
 {
 	private static readonly int s_sizeOfGuid; //Field offset: 0x0
 	private static readonly int[] s_rgiGuidOrder; //Field offset: 0x8

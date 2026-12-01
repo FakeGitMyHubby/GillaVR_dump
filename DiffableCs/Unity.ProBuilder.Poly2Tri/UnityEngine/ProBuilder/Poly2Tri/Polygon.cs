@@ -1,6 +1,6 @@
 namespace UnityEngine.ProBuilder.Poly2Tri;
 
-internal class Polygon : IEquatable<T>
+internal class Polygon : T
 {
 	protected List<TriangulationPoint> _points; //Field offset: 0x10
 	protected List<TriangulationPoint> _steinerPoints; //Field offset: 0x18

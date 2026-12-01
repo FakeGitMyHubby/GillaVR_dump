@@ -1,19 +1,14 @@
 namespace Newtonsoft.Json.Bson;
 
-[Obsolete("BSON reading and writing has been moved to its own package. See https://www.nuget.org/packages/Newtonsoft.Json.Bson for more details.")]
 public class BsonReader : JsonReader
 {
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass9_0
 	{
-		[Nullable(0)]
 		public string caseName; //Field offset: 0x10
-		[Nullable(0)]
 		public Func<UnionCase, bool> <>9__0; //Field offset: 0x18
 
 		public <>c__DisplayClass9_0() { }
 
-		[NullableContext(0)]
 		internal bool <ReadJson>b__0(UnionCase c) { }
 
 	}
@@ -53,7 +48,6 @@ public class BsonReader : JsonReader
 		 set { } //Length: 8
 	}
 
-	[Obsolete("JsonNet35BinaryCompatibility will be removed in a future version of Json.NET.")]
 	public bool JsonNet35BinaryCompatibility
 	{
 		 get { } //Length: 8

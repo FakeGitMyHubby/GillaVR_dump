@@ -1,7 +1,6 @@
 namespace Fusion;
 
-[IsReadOnly]
-public struct FusionPlayerLoopSystemHandle : IEnumerator<TResult>
+public struct FusionPlayerLoopSystemHandle : T
 {
 	public readonly Type Type; //Field offset: 0x0
 

@@ -37,7 +37,6 @@ internal class UnityTlsContext : MobileTlsContext
 
 	public UnityTlsContext(MobileAuthenticatedStream parent, MonoSslAuthenticationOptions options) { }
 
-	[MonoPInvokeCallback(typeof(unitytls_tlsctx_certificate_callback))]
 	private static void CertificateCallback(void* userData, unitytls_tlsctx* ctx, byte* cn, nint cnLen, unitytls_x509name* caList, nint caListLen, unitytls_x509list_ref* chain, unitytls_key_ref* key, unitytls_errorstate* errorState) { }
 
 	private void CertificateCallback(unitytls_tlsctx* ctx, byte* cn, nint cnLen, unitytls_x509name* caList, nint caListLen, unitytls_x509list_ref* chain, unitytls_key_ref* key, unitytls_errorstate* errorState) { }
@@ -60,7 +59,6 @@ internal class UnityTlsContext : MobileTlsContext
 
 	public override ValueTuple<int, bool> Read(byte[] buffer, int offset, int count) { }
 
-	[MonoPInvokeCallback(typeof(unitytls_tlsctx_read_callback))]
 	private static nint ReadCallback(void* userData, byte* buffer, nint bufferLen, unitytls_errorstate* errorState) { }
 
 	private nint ReadCallback(byte* buffer, nint bufferLen, unitytls_errorstate* errorState) { }
@@ -71,14 +69,12 @@ internal class UnityTlsContext : MobileTlsContext
 
 	public override void StartHandshake() { }
 
-	[MonoPInvokeCallback(typeof(unitytls_tlsctx_x509verify_callback))]
 	private static unitytls_x509verify_result VerifyCallback(void* userData, unitytls_x509list_ref chain, unitytls_errorstate* errorState) { }
 
 	private unitytls_x509verify_result VerifyCallback(unitytls_x509list_ref chain, unitytls_errorstate* errorState) { }
 
 	public override ValueTuple<int, bool> Write(byte[] buffer, int offset, int count) { }
 
-	[MonoPInvokeCallback(typeof(unitytls_tlsctx_write_callback))]
 	private static nint WriteCallback(void* userData, byte* data, nint bufferLen, unitytls_errorstate* errorState) { }
 
 	private nint WriteCallback(byte* data, nint bufferLen, unitytls_errorstate* errorState) { }

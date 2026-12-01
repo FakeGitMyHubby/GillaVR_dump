@@ -1,8 +1,6 @@
 namespace UnityEngine.TextCore.Text;
 
-[IsReadOnly]
-[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEngine.UIElementsModule", "UnityEngine.IMGUIModule", "UnityEditor.GraphToolsFoundationModule"})]
-internal struct RenderedText : T, IEncoderDirect<ImageBufferNative>
+internal struct RenderedText : List<Piece>, T
 {
 	protected struct SpecialCharacter
 	{

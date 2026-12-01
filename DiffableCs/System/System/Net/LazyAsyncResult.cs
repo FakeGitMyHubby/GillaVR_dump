@@ -1,6 +1,6 @@
 namespace System.Net;
 
-internal class LazyAsyncResult : T4
+internal class LazyAsyncResult : T
 {
 	private static class HtmlEntities
 	{
@@ -15,7 +15,6 @@ internal class LazyAsyncResult : T4
 
 	}
 
-	[ThreadStatic]
 	private static ThreadContext t_ThreadContext; //Field offset: 0x80000000
 	private const int c_HighBit = null; //Field offset: 0x0
 	private const int c_ForceAsyncCount = null; //Field offset: 0x0
@@ -96,7 +95,6 @@ internal class LazyAsyncResult : T4
 
 	protected virtual void Complete(nint userToken) { }
 
-	[Conditional("DEBUG")]
 	protected void DebugProtectState(bool protect) { }
 
 	protected AsyncCallback get_AsyncCallback() { }

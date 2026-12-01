@@ -1,6 +1,6 @@
 namespace System.Runtime.Remoting.Messaging;
 
-internal class MonoMethodMessage : T, T, T, T, T
+internal class MonoMethodMessage : IDictionary<string, JsonSchema>, T, IDictionary<string, JsonSchema>, T, IDictionary<string, JsonSchemaModel>
 {
 	private RuntimeMethodInfo method; //Field offset: 0x10
 	private object[] args; //Field offset: 0x18

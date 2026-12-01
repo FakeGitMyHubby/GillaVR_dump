@@ -1,6 +1,6 @@
 namespace System.Data;
 
-public class PropertyCollection : Hashtable, T
+public class PropertyCollection : Hashtable, LifecycleScopeWithContext<TScope>
 {
 
 	public PropertyCollection() { }

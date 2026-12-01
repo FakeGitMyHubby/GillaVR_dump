@@ -1,6 +1,5 @@
 namespace UnityEngine;
 
-[NativeHeader("Runtime/Export/Logging/UnityLogWriter.bindings.h")]
 internal class UnityLogWriter : TextWriter
 {
 
@@ -23,7 +22,6 @@ internal class UnityLogWriter : TextWriter
 
 	public static void WriteStringToUnityLog(string s) { }
 
-	[FreeFunction(IsThreadSafe = True)]
 	private static void WriteStringToUnityLogImpl(string s) { }
 
 	private static void WriteStringToUnityLogImpl_Injected(ref ManagedSpanWrapper s) { }

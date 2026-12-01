@@ -12,15 +12,12 @@ public abstract class XmlSchemaFacet : XmlSchemaAnnotated
 		 set { } //Length: 8
 	}
 
-	[DefaultValue(False)]
-	[XmlAttribute("fixed")]
 	public virtual bool IsFixed
 	{
 		 get { } //Length: 8
 		 set { } //Length: 180
 	}
 
-	[XmlAttribute("value")]
 	public string Value
 	{
 		 get { } //Length: 8

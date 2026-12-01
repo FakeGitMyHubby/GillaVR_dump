@@ -23,7 +23,6 @@ public struct RenderingData
 		 get { } //Length: 92
 	}
 
-	[Obsolete("supportsDynamicBatching is deprecated and will be removed in a future release. #from(6000.5)", False)]
 	public bool supportsDynamicBatching
 	{
 		 get { } //Length: 92

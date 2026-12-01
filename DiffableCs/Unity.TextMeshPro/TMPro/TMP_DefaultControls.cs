@@ -2,41 +2,33 @@ namespace TMPro;
 
 public static class TMP_DefaultControls
 {
-	[CompilerGenerated]
-	private sealed class <Start>d__2 : Func<SwitchCase, bool>, T, Func<TMP_Character, uint>
+	private sealed class <Start>d__2 : T, List<IPanelComponent>, T
 	{
 		private int <>1__state; //Field offset: 0x0
 		private object <>2__current; //Field offset: 0x0
-		public T tweenInfo; //Field offset: 0x0
+		public B tweenInfo; //Field offset: 0x0
 		private float <elapsedTime>5__2; //Field offset: 0x0
 
 		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
-			[DebuggerHidden]
 			 get { } //Length: 8
 		}
 
 		private object System.Collections.IEnumerator.Current
 		{
-			[DebuggerHidden]
 			 get { } //Length: 8
 		}
 
-		[DebuggerHidden]
 		public <Start>d__2(int <>1__state) { }
 
 		private bool MoveNext() { }
 
-		[DebuggerHidden]
 		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
-		[DebuggerHidden]
 		private object System.Collections.IEnumerator.get_Current() { }
 
-		[DebuggerHidden]
 		private void System.Collections.IEnumerator.Reset() { }
 
-		[DebuggerHidden]
 		private void System.IDisposable.Dispose() { }
 
 	}

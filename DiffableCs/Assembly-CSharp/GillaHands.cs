@@ -2,52 +2,60 @@
 
 public class GillaHands : MonoBehaviour
 {
-	[CompilerGenerated]
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<HandPoser, bool> <>9__29_0; //Field offset: 0x8
+		public static Func<HandPoser, bool> <>9__30_0; //Field offset: 0x8
 
 		private static <>c() { }
 
 		public <>c() { }
 
-		internal bool <Start>b__29_0(HandPoser p) { }
+		internal bool <Start>b__30_0(HandPoser p) { }
 
 	}
 
-	public class Piece
+	private sealed class <Send>d__33 : T, Func<IAsyncResult, TInstance>, T
 	{
-		[Tooltip("The bone it goes on.")]
-		public string bone; //Field offset: 0x10
-		public GoreSection section; //Field offset: 0x18
-		public Mesh mesh; //Field offset: 0x20
-		public Material material; //Field offset: 0x28
-		[Tooltip("How much of a wound's radius it's gone from, in the middle of it. Past that, it's left standing in the hole.")]
-		public float gone; //Field offset: 0x30
+		private int <>1__state; //Field offset: 0x10
+		private object <>2__current; //Field offset: 0x18
+		public GillaGroupJoin <>4__this; //Field offset: 0x20
+		public Lobby kind; //Field offset: 0x28
+		public int n; //Field offset: 0x2C
+		private <>c__DisplayClass33_0 <>8__1; //Field offset: 0x30
+		public List<NetworkApe> group; //Field offset: 0x38
 
-		public Piece() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
+		{
+			 get { } //Length: 8
+		}
+
+		private object System.Collections.IEnumerator.Current
+		{
+			 get { } //Length: 8
+		}
+
+		public <Send>d__33(int <>1__state) { }
+
+		private bool MoveNext() { }
+
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+
+		private object System.Collections.IEnumerator.get_Current() { }
+
+		private void System.Collections.IEnumerator.Reset() { }
+
+		private void System.IDisposable.Dispose() { }
 
 	}
 
-	private const float MostBall = null; //Field offset: 0x0
-	private const int MostBalls = null; //Field offset: 0x0
-	private const float LeastBall = null; //Field offset: 0x0
-	private const float GripLetGo = null; //Field offset: 0x0
 	public static Func<GillaItem, Vector3, Vector3, bool> LettingGo; //Field offset: 0x0
-	private const int Mouse = null; //Field offset: 0x0
-	private const int Trail = null; //Field offset: 0x0
-	private const float SettleRate = null; //Field offset: 0x0
-	private const float GripTake = null; //Field offset: 0x0
 	public static Func<int, Vector3, GillaItem> Reaching; //Field offset: 0x8
-	private static GillaHands you; //Field offset: 0x10
-	[Tooltip("How close (m) a hand must come to a thing's surface to take it.")]
+	public static Func<int, Vector3, GillaItem> Dispensing; //Field offset: 0x10
+	private static GillaHands you; //Field offset: 0x18
 	public float reach; //Field offset: 0x20
-	[Tooltip("A throw leaves at your hand's speed times this.")]
 	public float throwBoost; //Field offset: 0x24
-	[Tooltip("Played as you take something, and as you let it go (one at random).")]
 	public AudioClip[] pickUps; //Field offset: 0x28
-	[Tooltip("Played as you take something, and as you let it go (one at random).")]
 	public AudioClip[] putDowns; //Field offset: 0x30
 	private readonly GillaItem[] holding; //Field offset: 0x38
 	private readonly Vector3[] heldAt; //Field offset: 0x40
@@ -74,6 +82,8 @@ public class GillaHands : MonoBehaviour
 
 	private void Awake() { }
 
+	public static bool Bind(int hand, GillaItem item) { }
+
 	private static void Box(Transform t, Vector3 middle, Vector3 e, Vector3 s, Action<Vector3, float> ball) { }
 
 	private static int Count(float half, float r) { }
@@ -94,7 +104,7 @@ public class GillaHands : MonoBehaviour
 
 	public static void IgnoreYou(Collider[] colliders) { }
 
-	private static void InHand(int h, GillaItem item) { }
+	internal static void InHand(int h, GillaItem item) { }
 
 	private void LateUpdate() { }
 
@@ -131,6 +141,8 @@ public class GillaHands : MonoBehaviour
 	private void Touches() { }
 
 	private Quaternion Turn(int h) { }
+
+	public static void Unbind(GillaItem item) { }
 
 }
 

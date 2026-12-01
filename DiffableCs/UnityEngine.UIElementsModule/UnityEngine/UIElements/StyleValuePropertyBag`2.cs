@@ -33,34 +33,28 @@ internal class StyleValuePropertyBag`2
 
 	private class ValueProperty
 	{
-		[CompilerGenerated]
 		private readonly string <Name>k__BackingField; //Field offset: 0x0
-		[CompilerGenerated]
 		private readonly bool <IsReadOnly>k__BackingField; //Field offset: 0x0
 
 		public override bool IsReadOnly
 		{
-			[CompilerGenerated]
 			 get { } //Length: 8
 		}
 
 		public override string Name
 		{
-			[CompilerGenerated]
 			 get { } //Length: 8
 		}
 
 		public ValueProperty() { }
 
-		[CompilerGenerated]
 		public override bool get_IsReadOnly() { }
 
-		[CompilerGenerated]
 		public override string get_Name() { }
 
-		public override TValue GetValue(ref TContainer container) { }
+		public override T GetValue(ref T container) { }
 
-		public override void SetValue(ref TContainer container, TValue value) { }
+		public override void SetValue(ref T container, T value) { }
 
 	}
 

@@ -1,6 +1,6 @@
 namespace UnityEngine.InputSystem;
 
-public interface IInputInteraction`1 : T
+public interface IInputInteraction`1 : IEquatable<AudioClipPlayable>
 {
 
 }

@@ -2,7 +2,6 @@ namespace System.Net;
 
 internal class WebResponseStream : WebConnectionStream
 {
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass41_0
 	{
 		public WebResponseStream <>4__this; //Field offset: 0x10
@@ -20,8 +19,7 @@ internal class WebResponseStream : WebConnectionStream
 
 	}
 
-	[CompilerGenerated]
-	private struct <ReadAllAsync>d__48 : T5
+	private struct <ReadAllAsync>d__48 : T
 	{
 		public int <>1__state; //Field offset: 0x0
 		public AsyncTaskMethodBuilder <>t__builder; //Field offset: 0x8
@@ -36,13 +34,11 @@ internal class WebResponseStream : WebConnectionStream
 
 		private void MoveNext() { }
 
-		[DebuggerHidden]
 		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
-	[CompilerGenerated]
-	private struct <ReadAllAsyncInner>d__47 : T
+	private struct <ReadAllAsyncInner>d__47 : IEquatable<T>
 	{
 		public int <>1__state; //Field offset: 0x0
 		public AsyncTaskMethodBuilder<byte[]> <>t__builder; //Field offset: 0x8
@@ -55,13 +51,11 @@ internal class WebResponseStream : WebConnectionStream
 
 		private void MoveNext() { }
 
-		[DebuggerHidden]
 		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
-	[CompilerGenerated]
-	private struct <ReadAsync>d__40 : T5
+	private struct <ReadAsync>d__40 : T
 	{
 		public int <>1__state; //Field offset: 0x0
 		public AsyncTaskMethodBuilder<int> <>t__builder; //Field offset: 0x8
@@ -78,13 +72,11 @@ internal class WebResponseStream : WebConnectionStream
 
 		private void MoveNext() { }
 
-		[DebuggerHidden]
 		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
-	[CompilerGenerated]
-	private struct <WriteChunkTrailer>d__40 : T
+	private struct <WriteChunkTrailer>d__40 : IEquatable<T>
 	{
 		public int <>1__state; //Field offset: 0x0
 		public AsyncTaskMethodBuilder <>t__builder; //Field offset: 0x8
@@ -96,7 +88,6 @@ internal class WebResponseStream : WebConnectionStream
 
 		private void MoveNext() { }
 
-		[DebuggerHidden]
 		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
@@ -108,20 +99,13 @@ internal class WebResponseStream : WebConnectionStream
 	private object locker; //Field offset: 0x78
 	private int nestedRead; //Field offset: 0x80
 	private bool read_eof; //Field offset: 0x84
-	[CompilerGenerated]
 	private readonly WebRequestStream <RequestStream>k__BackingField; //Field offset: 0x88
-	[CompilerGenerated]
 	private WebHeaderCollection <Headers>k__BackingField; //Field offset: 0x90
-	[CompilerGenerated]
 	private HttpStatusCode <StatusCode>k__BackingField; //Field offset: 0x98
-	[CompilerGenerated]
 	private string <StatusDescription>k__BackingField; //Field offset: 0xA0
-	[CompilerGenerated]
 	private Version <Version>k__BackingField; //Field offset: 0xA8
-	[CompilerGenerated]
 	private bool <KeepAlive>k__BackingField; //Field offset: 0xB0
 	internal readonly string ME; //Field offset: 0xB8
-	[CompilerGenerated]
 	private bool <ChunkedRead>k__BackingField; //Field offset: 0xC0
 
 	public override bool CanRead
@@ -136,9 +120,7 @@ internal class WebResponseStream : WebConnectionStream
 
 	private bool ChunkedRead
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		 set { } //Length: 8
 	}
 
@@ -149,47 +131,36 @@ internal class WebResponseStream : WebConnectionStream
 
 	public WebHeaderCollection Headers
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		private set { } //Length: 8
 	}
 
 	public bool KeepAlive
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		private set { } //Length: 8
 	}
 
 	public WebRequestStream RequestStream
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
 	}
 
 	public HttpStatusCode StatusCode
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		private set { } //Length: 8
 	}
 
 	public string StatusDescription
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		private set { } //Length: 8
 	}
 
 	public Version Version
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		private set { } //Length: 8
 	}
 
@@ -203,27 +174,20 @@ internal class WebResponseStream : WebConnectionStream
 
 	public override bool get_CanWrite() { }
 
-	[CompilerGenerated]
 	private bool get_ChunkedRead() { }
 
 	private bool get_ExpectContent() { }
 
-	[CompilerGenerated]
 	public WebHeaderCollection get_Headers() { }
 
-	[CompilerGenerated]
 	public bool get_KeepAlive() { }
 
-	[CompilerGenerated]
 	public WebRequestStream get_RequestStream() { }
 
-	[CompilerGenerated]
 	public HttpStatusCode get_StatusCode() { }
 
-	[CompilerGenerated]
 	public string get_StatusDescription() { }
 
-	[CompilerGenerated]
 	public Version get_Version() { }
 
 	private WebException GetReadException(WebExceptionStatus status, Exception error, string where) { }
@@ -232,36 +196,26 @@ internal class WebResponseStream : WebConnectionStream
 
 	private void Initialize(BufferOffsetSize buffer) { }
 
-	[AsyncStateMachine(typeof(<InitReadAsync>d__52))]
 	internal Task InitReadAsync(CancellationToken cancellationToken) { }
 
 	private Task<int> ProcessRead(byte[] buffer, int offset, int size, CancellationToken cancellationToken) { }
 
-	[AsyncStateMachine(typeof(<ReadAllAsync>d__48))]
 	internal Task ReadAllAsync(bool resending, CancellationToken cancellationToken) { }
 
-	[AsyncStateMachine(typeof(<ReadAllAsyncInner>d__47))]
 	private Task<byte[]> ReadAllAsyncInner(CancellationToken cancellationToken) { }
 
-	[AsyncStateMachine(typeof(<ReadAsync>d__40))]
 	public override Task<int> ReadAsync(byte[] buffer, int offset, int count, CancellationToken cancellationToken) { }
 
-	[CompilerGenerated]
 	private void set_ChunkedRead(bool value) { }
 
-	[CompilerGenerated]
 	private void set_Headers(WebHeaderCollection value) { }
 
-	[CompilerGenerated]
 	private void set_KeepAlive(bool value) { }
 
-	[CompilerGenerated]
 	private void set_StatusCode(HttpStatusCode value) { }
 
-	[CompilerGenerated]
 	private void set_StatusDescription(string value) { }
 
-	[CompilerGenerated]
 	private void set_Version(Version value) { }
 
 	protected override bool TryReadFromBufferedContent(byte[] buffer, int offset, int count, out int result) { }

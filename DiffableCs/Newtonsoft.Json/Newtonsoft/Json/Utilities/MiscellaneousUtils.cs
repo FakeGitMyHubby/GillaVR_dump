@@ -1,12 +1,8 @@
 namespace Newtonsoft.Json.Utilities;
 
-[Nullable(0)]
-[NullableContext(1)]
 internal static class MiscellaneousUtils
 {
 
-	[Conditional("DEBUG")]
-	[NullableContext(2)]
 	public static void Assert(bool condition, string message = null) { }
 
 	public static int ByteArrayCompare(byte[] a1, byte[] a2) { }
@@ -23,7 +19,6 @@ internal static class MiscellaneousUtils
 
 	public static string ToString(object value) { }
 
-	[NullableContext(2)]
 	public static bool ValueEquals(object objA, object objB) { }
 
 }

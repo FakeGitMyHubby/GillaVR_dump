@@ -2,7 +2,6 @@ namespace UnityEngine.UIElements;
 
 public class TextField
 {
-	[CompilerGenerated]
 	private struct <>c__DisplayClass56_0
 	{
 		public GenericDropdownMenu <>4__this; //Field offset: 0x0
@@ -15,7 +14,6 @@ public class TextField
 	public static readonly string labelUssClassName; //Field offset: 0xA0
 	public static readonly string inputUssClassName; //Field offset: 0xA8
 
-	[CreateProperty]
 	public bool multiline
 	{
 		 get { } //Length: 24
@@ -47,7 +45,6 @@ public class TextField
 
 	public override string get_value() { }
 
-	[EventInterest(new IL2CPP_TYPE_IL2CPP_TYPE_INDEX[] {typeof(FocusOutEvent)})]
 	protected override void HandleEventBubbleUp(EventBase evt) { }
 
 	internal override void OnViewDataReady() { }

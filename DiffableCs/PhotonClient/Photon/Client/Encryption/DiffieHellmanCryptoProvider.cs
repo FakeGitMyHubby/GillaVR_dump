@@ -1,6 +1,6 @@
 namespace Photon.Client.Encryption;
 
-internal class DiffieHellmanCryptoProvider : T, IEnumerable<KeyValue<TKey, TValue>>
+internal class DiffieHellmanCryptoProvider : NativeArray<GPUComponent>, T
 {
 	private static readonly BigInteger primeRoot; //Field offset: 0x0
 	private readonly BigInteger prime; //Field offset: 0x10

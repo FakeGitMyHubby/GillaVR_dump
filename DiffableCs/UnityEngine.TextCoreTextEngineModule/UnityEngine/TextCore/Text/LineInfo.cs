@@ -1,6 +1,5 @@
 namespace UnityEngine.TextCore.Text;
 
-[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEngine.IMGUIModule", "UnityEngine.UIElementsModule"})]
 internal struct LineInfo
 {
 	internal int controlCharacterCount; //Field offset: 0x0

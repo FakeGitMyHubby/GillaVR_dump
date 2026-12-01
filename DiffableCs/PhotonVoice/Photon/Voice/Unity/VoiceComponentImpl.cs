@@ -2,7 +2,6 @@ namespace Photon.Voice.Unity;
 
 public class VoiceComponentImpl
 {
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass74_0
 	{
 		public VoiceConnection <>4__this; //Field offset: 0x10

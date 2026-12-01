@@ -1,6 +1,6 @@
 namespace Photon.Voice;
 
-public class LocalVoiceAudioDummy : LocalVoice, IEnumerator<ColliderDrawInfo>
+public class LocalVoiceAudioDummy : LocalVoice, T
 {
 	public static LocalVoiceAudioDummy Dummy; //Field offset: 0x0
 	private VoiceDetectorDummy voiceDetector; //Field offset: 0x100

@@ -2,12 +2,10 @@ namespace System;
 
 internal static class Marvin
 {
-	[CompilerGenerated]
 	private static readonly ulong <DefaultSeed>k__BackingField; //Field offset: 0x0
 
 	public static ulong DefaultSeed
 	{
-		[CompilerGenerated]
 		 get { } //Length: 88
 	}
 
@@ -23,7 +21,6 @@ internal static class Marvin
 
 	private static ulong GenerateSeed() { }
 
-	[CompilerGenerated]
 	public static ulong get_DefaultSeed() { }
 
 }

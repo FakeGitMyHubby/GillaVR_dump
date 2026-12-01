@@ -1,7 +1,6 @@
 namespace System.Runtime.Remoting.Messaging;
 
-[ComVisible(True)]
-public class ReturnMessage : T, T, T, T
+public class ReturnMessage : IDictionary<string, JsonSchemaNode>, T, IDictionary<string, JsonSchemaType>, T
 {
 	private object[] _outArgs; //Field offset: 0x10
 	private object[] _args; //Field offset: 0x18

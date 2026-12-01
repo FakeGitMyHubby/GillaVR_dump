@@ -2,10 +2,10 @@ namespace Unity.Collections;
 
 internal struct Pair`2
 {
-	public Key key; //Field offset: 0x0
-	public Value value; //Field offset: 0x0
+	public T key; //Field offset: 0x0
+	public T value; //Field offset: 0x0
 
-	public Pair`2(Key k, Value v) { }
+	public Pair`2(T k, T v) { }
 
 	public override string ToString() { }
 

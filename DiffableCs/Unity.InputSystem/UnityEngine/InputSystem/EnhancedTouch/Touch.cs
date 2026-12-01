@@ -1,6 +1,6 @@
 namespace UnityEngine.InputSystem.EnhancedTouch;
 
-public struct Touch : T12
+public struct Touch : T
 {
 	internal struct ExtraDataPerTouchState
 	{

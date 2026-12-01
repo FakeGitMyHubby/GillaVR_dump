@@ -2,7 +2,6 @@ namespace UnityEngine.InputSystem.Utilities;
 
 internal struct JsonParser
 {
-	[CompilerGenerated]
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
@@ -19,7 +18,7 @@ internal struct JsonParser
 
 	}
 
-	public struct JsonString : Action<T>
+	public struct JsonString : T
 	{
 		public Substring text; //Field offset: 0x0
 		public bool hasEscapes; //Field offset: 0x10

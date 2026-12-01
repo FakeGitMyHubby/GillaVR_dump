@@ -1,7 +1,6 @@
 namespace System.Data.SqlTypes;
 
-[XmlSchemaProvider("GetXsdType")]
-public struct SqlBoolean : T, FixedList32Bytes<T>, T
+public struct SqlBoolean : LinkedListNode<T>, T, LinkedListNode<TValue>
 {
 	public static readonly SqlBoolean True; //Field offset: 0x0
 	public static readonly SqlBoolean False; //Field offset: 0x1

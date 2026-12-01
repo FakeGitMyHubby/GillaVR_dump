@@ -1,6 +1,6 @@
 namespace UnityEngine.InputSystem;
 
-internal struct InputBindingResolver : T
+internal struct InputBindingResolver : IEquatable<JValue>
 {
 	public int totalProcessorCount; //Field offset: 0x0
 	public int totalCompositeCount; //Field offset: 0x4
@@ -53,7 +53,7 @@ internal struct InputBindingResolver : T
 
 	private static InputBindingComposite InstantiateBindingComposite(ref InputBinding binding, InputActionMap actionMap) { }
 
-	private int InstantiateWithParameters(TypeTable registrations, string namesAndParameters, ref TType[] array, ref int count, InputActionMap actionMap, ref InputBinding binding) { }
+	private int InstantiateWithParameters(TypeTable registrations, string namesAndParameters, ref TComparer[] array, ref int count, InputActionMap actionMap, ref InputBinding binding) { }
 
 	public void StartWithPreviousResolve(InputActionState state, bool isFullResolve) { }
 

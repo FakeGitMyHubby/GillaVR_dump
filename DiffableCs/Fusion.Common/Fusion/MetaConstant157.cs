@@ -1,7 +1,6 @@
 namespace Fusion;
 
-[IsReadOnly]
-public struct MetaConstant157 : IEnumerable<ParsedPathComponent>
+public struct MetaConstant157 : T
 {
 
 	public int ExpectedSize

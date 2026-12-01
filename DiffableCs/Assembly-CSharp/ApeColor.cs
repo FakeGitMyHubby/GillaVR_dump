@@ -7,7 +7,6 @@ public class ApeColor : MonoBehaviour
 	private static readonly List<Material> now; //Field offset: 0x10
 	private static readonly HashSet<ValueTuple<int, int>> told; //Field offset: 0x18
 	public Renderer body; //Field offset: 0x20
-	[Tooltip("The other body pieces (dismemberment parts): they share the same coloured material.")]
 	public Renderer[] parts; //Field offset: 0x28
 	public int materialIndex; //Field offset: 0x30
 	public Texture2D tintTexture; //Field offset: 0x38
@@ -21,7 +20,6 @@ public class ApeColor : MonoBehaviour
 
 	public ApeColor() { }
 
-	[RuntimeInitializeOnLoadMethod(4)]
 	private static void Forget() { }
 
 	private void LateUpdate() { }

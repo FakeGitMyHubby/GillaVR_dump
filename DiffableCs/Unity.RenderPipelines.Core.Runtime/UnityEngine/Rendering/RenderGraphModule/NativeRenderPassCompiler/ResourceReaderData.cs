@@ -1,6 +1,5 @@
 namespace UnityEngine.Rendering.RenderGraphModule.NativeRenderPassCompiler;
 
-[IsReadOnly]
 internal struct ResourceReaderData
 {
 	public readonly int passId; //Field offset: 0x0

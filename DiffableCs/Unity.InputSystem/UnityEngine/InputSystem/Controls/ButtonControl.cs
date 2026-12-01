@@ -9,7 +9,6 @@ public class ButtonControl : AxisControl
 	private uint m_UpdateCountLastPressed; //Field offset: 0x130
 	private uint m_UpdateCountLastReleased; //Field offset: 0x134
 	private bool m_LastUpdateWasPress; //Field offset: 0x138
-	[CompilerGenerated]
 	private bool <needsToCheckFramePress>k__BackingField; //Field offset: 0x139
 	public float pressPoint; //Field offset: 0x13C
 
@@ -20,9 +19,7 @@ public class ButtonControl : AxisControl
 
 	internal bool needsToCheckFramePress
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		private set { } //Length: 8
 	}
 
@@ -47,7 +44,6 @@ public class ButtonControl : AxisControl
 
 	public bool get_isPressed() { }
 
-	[CompilerGenerated]
 	internal bool get_needsToCheckFramePress() { }
 
 	public float get_pressPointOrDefault() { }
@@ -58,7 +54,6 @@ public class ButtonControl : AxisControl
 
 	public bool IsValueConsideredPressed(float value) { }
 
-	[CompilerGenerated]
 	private void set_needsToCheckFramePress(bool value) { }
 
 	internal void UpdateWasPressed() { }

@@ -3,14 +3,6 @@
 public static class Blood
 {
 	private static Mesh s_drop; //Field offset: 0x0
-	private const int ChainMostBits = null; //Field offset: 0x0
-	private const int ChainMostDrops = null; //Field offset: 0x0
-	private const float Most = null; //Field offset: 0x0
-	private const float Thin = null; //Field offset: 0x0
-	private const float Lately = null; //Field offset: 0x0
-	private const float Least = null; //Field offset: 0x0
-	private const int IgnoreLayers = null; //Field offset: 0x0
-	private const float Budget = null; //Field offset: 0x0
 	private static GillaGoreAssets s_gore; //Field offset: 0x8
 	private static readonly ProfilerMarker BloodMark; //Field offset: 0x10
 	private static readonly Color Dark; //Field offset: 0x18
@@ -19,10 +11,11 @@ public static class Blood
 	private static float letAt; //Field offset: 0x3C
 	private static ParticleSystem chainDrops; //Field offset: 0x40
 	private static ParticleSystem chainBits; //Field offset: 0x48
+	private static ParticleSystem s_drips; //Field offset: 0x50
 
 	private static GillaGoreAssets Gore
 	{
-		 get { } //Length: 280
+		 get { } //Length: 316
 	}
 
 	private static Blood() { }
@@ -33,9 +26,12 @@ public static class Blood
 
 	private static ParticleSystem ChainSystem(ref ParticleSystem kept, bool bits) { }
 
+	public static void Cloud(Vector3 at) { }
+
+	public static void Drip(Vector3 at, float size) { }
+
 	private static Mesh Drop() { }
 
-	[RuntimeInitializeOnLoadMethod(4)]
 	private static void Fresh() { }
 
 	private static GillaGoreAssets get_Gore() { }
@@ -55,6 +51,8 @@ public static class Blood
 	public static void Spray(Transform at, Vector3 dir, Material mat, float seconds, int burst, int pulses, float fine = null) { }
 
 	public static void WarmChain(Vector3 at) { }
+
+	public static void Water(Vector3 at, Vector3 dir) { }
 
 	public static void Yolk(Vector3 at, Vector3 dir) { }
 

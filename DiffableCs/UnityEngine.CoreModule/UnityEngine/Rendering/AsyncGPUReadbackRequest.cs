@@ -1,9 +1,5 @@
 namespace UnityEngine.Rendering;
 
-[NativeHeader("Runtime/Shaders/ComputeShader.h")]
-[NativeHeader("Runtime/Graphics/Texture.h")]
-[NativeHeader("Runtime/Graphics/AsyncGPUReadbackManaged.h")]
-[UsedByNativeCode]
 public struct AsyncGPUReadbackRequest
 {
 	internal nint m_Ptr; //Field offset: 0x0
@@ -47,7 +43,6 @@ public struct AsyncGPUReadbackRequest
 
 	private bool HasError() { }
 
-	[RequiredByNativeCode]
 	private static void InvokeCallback(Action<AsyncGPUReadbackRequest> callback, AsyncGPUReadbackRequest obj) { }
 
 	private bool IsDone() { }

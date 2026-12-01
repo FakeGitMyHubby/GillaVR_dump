@@ -19,7 +19,6 @@ internal sealed class RegexCharClass
 
 	}
 
-	[IsReadOnly]
 	private struct LowerCaseMapping
 	{
 		public readonly char ChMin; //Field offset: 0x0
@@ -31,7 +30,7 @@ internal sealed class RegexCharClass
 
 	}
 
-	private sealed class SingleRangeComparer : TValue
+	private sealed class SingleRangeComparer : IEqualityComparer<TSource>
 	{
 		public static readonly SingleRangeComparer Instance; //Field offset: 0x0
 

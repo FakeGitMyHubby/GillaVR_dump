@@ -2,7 +2,6 @@ namespace Unity.Collections.LowLevel.Unsafe;
 
 internal struct UnsafeParallelHashMapDataEnumerator
 {
-	[NativeDisableUnsafePtrRestriction]
 	internal UnsafeParallelHashMapData* m_Buffer; //Field offset: 0x0
 	internal int m_Index; //Field offset: 0x8
 	internal int m_BucketIndex; //Field offset: 0xC

@@ -1,7 +1,6 @@
 namespace Fusion;
 
-[IsReadOnly]
-public struct MetaConstant47 : IEnumerable<GameObject>
+public struct MetaConstant47 : T
 {
 
 	public int ExpectedSize

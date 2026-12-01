@@ -1,6 +1,6 @@
 namespace UnityEngine.InputSystem.Plugins.InputForUI;
 
-internal class InputSystemProvider : T
+internal class InputSystemProvider : PlayFabRequestEvent<ReportItemRequest>
 {
 	public static class Actions
 	{
@@ -73,7 +73,6 @@ internal class InputSystemProvider : T
 
 	public bool ActionAssetIsNotNull() { }
 
-	[RuntimeInitializeOnLoadMethod(4)]
 	private static void Bootstrap() { }
 
 	private void DirectionNavigation(DiscreteTime currentTime) { }

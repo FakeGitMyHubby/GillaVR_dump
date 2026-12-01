@@ -1,6 +1,5 @@
 namespace System.Runtime.Serialization.Formatters.Binary;
 
-[Flags]
 internal enum MessageEnum : int
 {
 	NoArgs = null,

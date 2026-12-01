@@ -1,8 +1,6 @@
 namespace Unity.Hierarchy;
 
-[IsReadOnly]
-[NativeHeader("Modules/HierarchyCore/Public/HierarchyFlattenedNode.h")]
-public struct HierarchyFlattenedNode : IEquatable<Hash128>
+public struct HierarchyFlattenedNode : T
 {
 	private static readonly HierarchyFlattenedNode s_Null; //Field offset: 0x0
 	private readonly HierarchyNode m_Node; //Field offset: 0x0
@@ -19,7 +17,6 @@ public struct HierarchyFlattenedNode : IEquatable<Hash128>
 		 get { } //Length: 8
 	}
 
-	[IsReadOnly]
 	public static HierarchyFlattenedNode Null
 	{
 		 get { } //Length: 68
@@ -27,23 +24,18 @@ public struct HierarchyFlattenedNode : IEquatable<Hash128>
 
 	public HierarchyFlattenedNode() { }
 
-	[ExcludeFromDocs]
 	public bool Equals(HierarchyFlattenedNode other) { }
 
-	[ExcludeFromDocs]
 	public override bool Equals(object obj) { }
 
 	public HierarchyNode get_Node() { }
 
 	public static HierarchyFlattenedNode get_Null() { }
 
-	[ExcludeFromDocs]
 	public override int GetHashCode() { }
 
-	[ExcludeFromDocs]
 	public static bool op_Equality(in HierarchyFlattenedNode lhs, in HierarchyFlattenedNode rhs) { }
 
-	[ExcludeFromDocs]
 	public override string ToString() { }
 
 }

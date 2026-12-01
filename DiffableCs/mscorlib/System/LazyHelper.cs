@@ -7,13 +7,11 @@ internal class LazyHelper
 	internal static readonly LazyHelper PublicationOnlyViaConstructor; //Field offset: 0x10
 	internal static readonly LazyHelper PublicationOnlyViaFactory; //Field offset: 0x18
 	internal static readonly LazyHelper PublicationOnlyWaitForOtherThreadToPublish; //Field offset: 0x20
-	[CompilerGenerated]
 	private readonly LazyState <State>k__BackingField; //Field offset: 0x10
 	private readonly ExceptionDispatchInfo _exceptionDispatch; //Field offset: 0x18
 
 	internal LazyState State
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
 	}
 
@@ -27,7 +25,6 @@ internal class LazyHelper
 
 	internal static object CreateViaDefaultConstructor(Type type) { }
 
-	[CompilerGenerated]
 	internal LazyState get_State() { }
 
 	internal static LazyThreadSafetyMode GetModeFromIsThreadSafe(bool isThreadSafe) { }

@@ -1,6 +1,5 @@
 namespace Fusion;
 
-[DefaultMember("Item")]
 internal class DualChannelPriorityQueue`1
 {
 	private const ulong UnorderedFlag = null; //Field offset: 0x0
@@ -13,7 +12,6 @@ internal class DualChannelPriorityQueue`1
 		 get { } //Length: 72
 	}
 
-	[TupleElementNames(new IL2CPP_TYPE_STRING[] {"sequence", "value"})]
 	public ValueTuple<ulong, T> Item
 	{
 		 get { } //Length: 208

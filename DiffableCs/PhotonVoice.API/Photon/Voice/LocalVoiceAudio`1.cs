@@ -1,6 +1,6 @@
 namespace Photon.Voice;
 
-public abstract class LocalVoiceAudio`1 : T
+public abstract class LocalVoiceAudio`1 : PlayFabRequestEvent<AndroidDevicePushNotificationRegistrationRequest>
 {
 	protected VoiceDetector<T> voiceDetector; //Field offset: 0x0
 	protected VoiceDetectorCalibration<T> voiceDetectorCalibration; //Field offset: 0x0

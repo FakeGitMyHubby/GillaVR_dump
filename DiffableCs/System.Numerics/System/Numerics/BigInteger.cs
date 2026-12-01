@@ -1,7 +1,6 @@
 namespace System.Numerics;
 
-[IsReadOnly]
-public struct BigInteger : T, IEquatable<T>, T, IEquatable<T>
+public struct BigInteger : PlayFabRequestEvent<ListGroupApplicationsRequest>, T, PlayFabRequestEvent<ListGroupBlocksRequest>, T
 {
 	private static readonly BigInteger s_bnMinInt; //Field offset: 0x0
 	private static readonly BigInteger s_bnOneInt; //Field offset: 0x10
@@ -44,7 +43,6 @@ public struct BigInteger : T, IEquatable<T>, T, IEquatable<T>
 
 	public BigInteger(ReadOnlySpan<byte> value, bool isUnsigned = null, bool isBigEndian = null) { }
 
-	[CLSCompliant(False)]
 	public BigInteger(byte[] value) { }
 
 	public BigInteger(decimal value) { }
@@ -53,12 +51,10 @@ public struct BigInteger : T, IEquatable<T>, T, IEquatable<T>
 
 	public BigInteger(float value) { }
 
-	[CLSCompliant(False)]
 	public BigInteger(ulong value) { }
 
 	public BigInteger(long value) { }
 
-	[CLSCompliant(False)]
 	public BigInteger(uint value) { }
 
 	public BigInteger(double value) { }
@@ -103,19 +99,16 @@ public struct BigInteger : T, IEquatable<T>, T, IEquatable<T>
 
 	public static short op_Explicit(BigInteger value) { }
 
-	[CLSCompliant(False)]
 	public static ushort op_Explicit(BigInteger value) { }
 
 	public static int op_Explicit(BigInteger value) { }
 
-	[CLSCompliant(False)]
 	public static sbyte op_Explicit(BigInteger value) { }
 
 	public static decimal op_Explicit(BigInteger value) { }
 
 	public static long op_Explicit(BigInteger value) { }
 
-	[CLSCompliant(False)]
 	public static ulong op_Explicit(BigInteger value) { }
 
 	public static float op_Explicit(BigInteger value) { }
@@ -124,23 +117,18 @@ public struct BigInteger : T, IEquatable<T>, T, IEquatable<T>
 
 	public static byte op_Explicit(BigInteger value) { }
 
-	[CLSCompliant(False)]
 	public static uint op_Explicit(BigInteger value) { }
 
 	public static bool op_GreaterThanOrEqual(BigInteger left, BigInteger right) { }
 
-	[CLSCompliant(False)]
 	public static BigInteger op_Implicit(ulong value) { }
 
-	[CLSCompliant(False)]
 	public static BigInteger op_Implicit(ushort value) { }
 
-	[CLSCompliant(False)]
 	public static BigInteger op_Implicit(uint value) { }
 
 	public static BigInteger op_Implicit(long value) { }
 
-	[CLSCompliant(False)]
 	public static BigInteger op_Implicit(sbyte value) { }
 
 	public static BigInteger op_Implicit(byte value) { }

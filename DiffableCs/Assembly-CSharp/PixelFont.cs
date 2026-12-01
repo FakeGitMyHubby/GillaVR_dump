@@ -2,11 +2,6 @@
 
 public static class PixelFont
 {
-	public const int W = null; //Field offset: 0x0
-	public const int H = null; //Field offset: 0x0
-	public const string AtlasChars = null; //Field offset: 0x0
-	public const int AtlasCell = null; //Field offset: 0x0
-	public const int AtlasCols = null; //Field offset: 0x0
 	private static readonly Dictionary<char, byte[]> glyphs; //Field offset: 0x0
 
 	private static PixelFont() { }

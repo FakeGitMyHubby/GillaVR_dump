@@ -125,7 +125,6 @@ public static class FusionUnsafe
 
 	public static void Move(void* destination, void* source, int size) { }
 
-	[Obsolete("This is likely to give code which will break with a moving GC. Prefer keeping ref or pinning.")]
 	public static byte* ReferenceToPointer(ref T obj) { }
 
 	public static T ReinterpretBytes(Span<byte> bytes) { }

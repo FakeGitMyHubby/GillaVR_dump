@@ -1,11 +1,7 @@
 namespace UnityEngine.TextCore.Text;
 
-[ExcludeFromObjectFactory]
-[ExcludeFromPreset]
-[NativeHeader("Modules/TextCoreTextEngine/Native/TextSettings.h")]
 public class TextSettings : ScriptableObject
 {
-	[CompilerGenerated]
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
@@ -32,59 +28,28 @@ public class TextSettings : ScriptableObject
 	}
 
 	private static FontAsset s_RuntimeDefault; //Field offset: 0x0
-	[CompilerGenerated]
 	private static SpriteAsset <s_GlobalSpriteAsset>k__BackingField; //Field offset: 0x8
 	private string m_StyleSheetsResourcePath; //Field offset: 0x18
-	[SerializeField]
 	protected string m_Version; //Field offset: 0x20
-	[SerializeField]
 	internal bool m_ShowObsoleteProperties; //Field offset: 0x28
-	[FormerlySerializedAs("m_defaultFontAsset")]
-	[SerializeField]
 	protected FontAsset m_DefaultFontAsset; //Field offset: 0x30
-	[FormerlySerializedAs("m_defaultFontAssetPath")]
-	[SerializeField]
 	protected string m_DefaultFontAssetPath; //Field offset: 0x38
-	[FormerlySerializedAs("m_fallbackFontAssets")]
-	[SerializeField]
 	protected List<FontAsset> m_FallbackFontAssets; //Field offset: 0x40
-	[FormerlySerializedAs("m_matchMaterialPreset")]
-	[SerializeField]
 	protected bool m_MatchMaterialPreset; //Field offset: 0x48
-	[FormerlySerializedAs("m_missingGlyphCharacter")]
-	[SerializeField]
 	protected int m_MissingCharacterUnicode; //Field offset: 0x4C
-	[SerializeField]
 	private List<FontAsset> m_FallbackOSFontAssets; //Field offset: 0x50
-	[SerializeField]
 	protected bool m_ClearDynamicDataOnBuild; //Field offset: 0x58
-	[SerializeField]
 	private bool m_EnableEmojiSupport; //Field offset: 0x59
-	[SerializeField]
 	private List<TextAsset> m_EmojiFallbackTextAssets; //Field offset: 0x60
-	[FormerlySerializedAs("m_defaultSpriteAsset")]
-	[SerializeField]
 	protected SpriteAsset m_DefaultSpriteAsset; //Field offset: 0x68
-	[FormerlySerializedAs("m_defaultSpriteAssetPath")]
-	[SerializeField]
 	protected string m_DefaultSpriteAssetPath; //Field offset: 0x70
-	[SerializeField]
 	protected List<SpriteAsset> m_FallbackSpriteAssets; //Field offset: 0x78
-	[SerializeField]
 	protected uint m_MissingSpriteCharacterUnicode; //Field offset: 0x80
-	[FormerlySerializedAs("m_defaultStyleSheet")]
-	[SerializeField]
 	protected TextStyleSheet m_DefaultStyleSheet; //Field offset: 0x88
-	[FormerlySerializedAs("m_defaultColorGradientPresetsPath")]
-	[SerializeField]
 	protected string m_DefaultColorGradientPresetsPath; //Field offset: 0x90
-	[SerializeField]
 	protected UnicodeLineBreakingRules m_UnicodeLineBreakingRules; //Field offset: 0x98
-	[FormerlySerializedAs("m_warningsDisabled")]
-	[SerializeField]
 	protected bool m_DisplayWarnings; //Field offset: 0xA0
 	internal Dictionary<int, FontAsset> m_FontLookup; //Field offset: 0xA8
-	[SerializeField]
 	internal List<FontReferenceMap> m_FontReferences; //Field offset: 0xB0
 	private nint m_NativeTextSettings; //Field offset: 0xB8
 	private bool m_IsNativeTextSettingsDirty; //Field offset: 0xC0
@@ -101,7 +66,6 @@ public class TextSettings : ScriptableObject
 		 set { } //Length: 8
 	}
 
-	[Obsolete("defaultFontAsset is obsolete and will be removed in a future version.", False)]
 	public FontAsset defaultFontAsset
 	{
 		 get { } //Length: 8
@@ -144,7 +108,6 @@ public class TextSettings : ScriptableObject
 		 set { } //Length: 36
 	}
 
-	[Obsolete("enableEmojiSupport is obsolete and will be removed in a future version. It is now support by default with the Advanced Text Generator (ATG).", False)]
 	public bool enableEmojiSupport
 	{
 		 get { } //Length: 8
@@ -159,11 +122,9 @@ public class TextSettings : ScriptableObject
 
 	internal List<FontAsset> fallbackOSFontAssets
 	{
-		[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEngine.UIElementsModule"})]
 		 get { } //Length: 48
 	}
 
-	[Obsolete("The Fallback Sprite Assets list is now obsolete. Use the emojiFallbackTextAssets instead.", True)]
 	public List<SpriteAsset> fallbackSpriteAssets
 	{
 		 get { } //Length: 8
@@ -175,28 +136,24 @@ public class TextSettings : ScriptableObject
 		 get { } //Length: 16
 	}
 
-	[Obsolete("lineBreakingRules is obsolete and will be removed in a future version. It is now support by default with the Advanced Text Generator (ATG).", False)]
 	public UnicodeLineBreakingRules lineBreakingRules
 	{
 		 get { } //Length: 132
 		 set { } //Length: 8
 	}
 
-	[Obsolete("matchMaterialPreset is obsolete and will be removed in a future version.", False)]
 	public bool matchMaterialPreset
 	{
 		 get { } //Length: 8
 		 set { } //Length: 8
 	}
 
-	[Obsolete("missingCharacterUnicode is obsolete and will be removed in a future version.", False)]
 	public int missingCharacterUnicode
 	{
 		 get { } //Length: 8
 		 set { } //Length: 8
 	}
 
-	[Obsolete("missingSpriteCharacterUnicode is obsolete and will be removed in a future version.", False)]
 	public uint missingSpriteCharacterUnicode
 	{
 		 get { } //Length: 8
@@ -205,19 +162,15 @@ public class TextSettings : ScriptableObject
 
 	internal nint nativeTextSettings
 	{
-		[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEngine.UIElementsModule", "UnityEngine.IMGUIModule"})]
 		 get { } //Length: 24
 	}
 
 	internal static SpriteAsset s_GlobalSpriteAsset
 	{
-		[CompilerGenerated]
 		 get { } //Length: 72
-		[CompilerGenerated]
 		private set { } //Length: 80
 	}
 
-	[Obsolete("styleSheetsResourcePath is no longer used and will be removed in a future version.", False)]
 	public string styleSheetsResourcePath
 	{
 		 get { } //Length: 8
@@ -232,12 +185,10 @@ public class TextSettings : ScriptableObject
 
 	public TextSettings() { }
 
-	[NativeMethod(Name = "TextSettings::Create")]
 	private static nint CreateNativeObject(nint[] fallbacks, nint managedObject) { }
 
 	private static nint CreateNativeObject_Injected(ref ManagedSpanWrapper fallbacks, nint managedObject) { }
 
-	[NativeMethod(Name = "TextSettings::Destroy")]
 	private static void DestroyNativeObject(nint m_NativeTextSettings, nint managedObject) { }
 
 	public bool get_clearDynamicDataOnBuild() { }
@@ -262,7 +213,6 @@ public class TextSettings : ScriptableObject
 
 	public List<FontAsset> get_fallbackFontAssets() { }
 
-	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEngine.UIElementsModule"})]
 	internal List<FontAsset> get_fallbackOSFontAssets() { }
 
 	public List<SpriteAsset> get_fallbackSpriteAssets() { }
@@ -277,24 +227,20 @@ public class TextSettings : ScriptableObject
 
 	public uint get_missingSpriteCharacterUnicode() { }
 
-	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEngine.UIElementsModule", "UnityEngine.IMGUIModule"})]
 	internal nint get_nativeTextSettings() { }
 
-	[CompilerGenerated]
 	internal static SpriteAsset get_s_GlobalSpriteAsset() { }
 
 	public string get_styleSheetsResourcePath() { }
 
 	public string get_version() { }
 
-	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEngine.IMGUIModule", "UnityEngine.UIElementsModule"})]
 	internal FontAsset GetCachedFontAsset(Font font) { }
 
 	private FontAsset GetDefaultFont() { }
 
 	internal virtual List<FontAsset> GetFallbackFontAssets(bool isRaster, int textPixelSize = null) { }
 
-	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEngine.UIElementsModule"})]
 	internal FontAsset GetFontAsset() { }
 
 	private nint[] GetGlobalFallbacks() { }
@@ -339,7 +285,6 @@ public class TextSettings : ScriptableObject
 
 	public void set_missingSpriteCharacterUnicode(uint value) { }
 
-	[CompilerGenerated]
 	private static void set_s_GlobalSpriteAsset(SpriteAsset value) { }
 
 	public void set_styleSheetsResourcePath(string value) { }
@@ -352,7 +297,6 @@ public class TextSettings : ScriptableObject
 
 	private static void UpdateFallbacks_Injected(nint ptr, ref ManagedSpanWrapper fallbacks) { }
 
-	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEngine.UIElementsModule"})]
 	internal void UpdateNativeTextSettings() { }
 
 }

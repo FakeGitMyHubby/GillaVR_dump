@@ -27,31 +27,25 @@ internal struct ClientTimeProviderSettings
 
 	public double IncomingAdded
 	{
-		[IsReadOnly]
 		 get { } //Length: 128
 	}
 
 	public double MinimumInputDelay
 	{
-		[IsReadOnly]
 		 get { } //Length: 128
 	}
 
 	public double OutgoingAdded
 	{
-		[IsReadOnly]
 		 get { } //Length: 128
 	}
 
 	public static ClientTimeProviderSettings Default() { }
 
-	[IsReadOnly]
 	public double get_IncomingAdded() { }
 
-	[IsReadOnly]
 	public double get_MinimumInputDelay() { }
 
-	[IsReadOnly]
 	public double get_OutgoingAdded() { }
 
 }

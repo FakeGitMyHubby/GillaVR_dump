@@ -1,7 +1,6 @@
 namespace UnityEngine.Rendering;
 
-[UsedByNativeCode]
-internal struct GPUDrivenSubMesh : AlignOfHelper<ValueTuple<byte, byte, byte, byte>>
+internal struct GPUDrivenSubMesh : T
 {
 	public MeshTopology topology; //Field offset: 0x0
 	public uint baseVertex; //Field offset: 0x4

@@ -1,6 +1,5 @@
 namespace System;
 
-[Flags]
 internal enum UnescapeMode : int
 {
 	CopyOnly = null,

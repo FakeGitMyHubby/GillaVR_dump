@@ -2,7 +2,6 @@ namespace UnityEngine.Rendering.Universal;
 
 public class XROcclusionMeshPass : ScriptableRenderPass
 {
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass24_0
 	{
 		public XRDepthMotionPass <>4__this; //Field offset: 0x10

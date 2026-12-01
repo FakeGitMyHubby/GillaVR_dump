@@ -1,7 +1,6 @@
 namespace Fusion;
 
-[IsReadOnly]
-public struct MetaConstant71 : IEnumerable<IThreadPoolWorkItem>
+public struct MetaConstant71 : T
 {
 
 	public int ExpectedSize

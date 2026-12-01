@@ -1,7 +1,5 @@
 namespace UnityEngine.Rendering.RenderGraphModule.NativeRenderPassCompiler;
 
-[DebuggerDisplay("PassRandomWriteData: Res({resource.index}):{index}:{preserveCounterValue}")]
-[IsReadOnly]
 internal struct PassRandomWriteData
 {
 	public readonly ResourceHandle resource; //Field offset: 0x0

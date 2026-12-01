@@ -1,7 +1,6 @@
 namespace System.Net;
 
-[DefaultMember("Item")]
-public class CookieCollection : T, T4
+public class CookieCollection : IEquatable<T>, T
 {
 	private struct RecognizedAttribute
 	{
@@ -33,7 +32,6 @@ public class CookieCollection : T, T4
 	private ArrayList m_list; //Field offset: 0x18
 	private DateTime m_TimeStamp; //Field offset: 0x20
 	private bool m_has_other_versions; //Field offset: 0x28
-	[OptionalField]
 	private bool m_IsReadOnly; //Field offset: 0x29
 
 	public int Count

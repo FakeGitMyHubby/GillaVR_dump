@@ -1,6 +1,5 @@
 namespace System.Threading.Tasks;
 
-[Extension]
 internal static class DebuggerSupport
 {
 	private static readonly LowLevelDictionary<int, Task> s_activeTasks; //Field offset: 0x0

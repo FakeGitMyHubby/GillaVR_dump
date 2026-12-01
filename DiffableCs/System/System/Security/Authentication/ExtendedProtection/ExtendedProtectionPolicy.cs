@@ -1,8 +1,6 @@
 namespace System.Security.Authentication.ExtendedProtection;
 
-[MonoTODO]
-[TypeConverter(typeof(ExtendedProtectionPolicyTypeConverter))]
-public class ExtendedProtectionPolicy : TValue
+public class ExtendedProtectionPolicy : IEqualityComparer<KeyValuePair<Type, XmlRootAttribute>>
 {
 
 	public ChannelBinding CustomChannelBinding
@@ -15,7 +13,6 @@ public class ExtendedProtectionPolicy : TValue
 		 get { } //Length: 56
 	}
 
-	[MonoTODO("Not implemented.")]
 	public ExtendedProtectionPolicy(PolicyEnforcement policyEnforcement) { }
 
 	protected ExtendedProtectionPolicy(SerializationInfo info, StreamingContext context) { }
@@ -26,7 +23,6 @@ public class ExtendedProtectionPolicy : TValue
 
 	private void System.Runtime.Serialization.ISerializable.GetObjectData(SerializationInfo info, StreamingContext context) { }
 
-	[MonoTODO]
 	public override string ToString() { }
 
 }

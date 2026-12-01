@@ -1,8 +1,5 @@
 namespace UnityEngine.VFX;
 
-[NativeHeader("Modules/VFX/Public/ScriptBindings/VisualEffectBindings.h")]
-[NativeHeader("Modules/VFX/Public/VisualEffect.h")]
-[RequireComponent(typeof(Transform))]
 public class VisualEffect : Behaviour
 {
 	private VFXEventAttribute m_cachedEventAttribute; //Field offset: 0x18
@@ -19,10 +16,8 @@ public class VisualEffect : Behaviour
 
 	private static nint get_visualEffectAsset_Injected(nint _unity_self) { }
 
-	[RequiredByNativeCode]
 	private static VFXEventAttribute InvokeGetCachedEventAttributeForOutputEvent_Internal(VisualEffect source) { }
 
-	[RequiredByNativeCode]
 	private static void InvokeOutputEventReceived_Internal(VisualEffect source, int eventNameId) { }
 
 }

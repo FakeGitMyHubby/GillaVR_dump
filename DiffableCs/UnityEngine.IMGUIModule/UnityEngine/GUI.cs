@@ -1,7 +1,5 @@
 namespace UnityEngine;
 
-[NativeHeader("Modules/IMGUI/GUISkin.bindings.h")]
-[NativeHeader("Modules/IMGUI/GUI.bindings.h")]
 public class GUI
 {
 	internal static class BindingsMarshaller
@@ -20,13 +18,10 @@ public class GUI
 	private static readonly int s_SliderHash; //Field offset: 0x18
 	private static readonly int s_BeginGroupHash; //Field offset: 0x1C
 	private static readonly int s_ScrollviewHash; //Field offset: 0x20
-	[CompilerGenerated]
 	private static int <scrollTroughSide>k__BackingField; //Field offset: 0x24
-	[CompilerGenerated]
 	private static DateTime <nextScrollStepTime>k__BackingField; //Field offset: 0x28
 	private static GUISkin s_Skin; //Field offset: 0x30
 	internal static Rect s_ToolTipRect; //Field offset: 0x38
-	[CompilerGenerated]
 	private static GenericStack <scrollViewStates>k__BackingField; //Field offset: 0x48
 
 	public static Color backgroundColor
@@ -67,23 +62,18 @@ public class GUI
 
 	internal static DateTime nextScrollStepTime
 	{
-		[CompilerGenerated]
 		 get { } //Length: 88
-		[CompilerGenerated]
 		 set { } //Length: 92
 	}
 
 	internal static int scrollTroughSide
 	{
-		[CompilerGenerated]
 		 get { } //Length: 88
-		[CompilerGenerated]
 		 set { } //Length: 92
 	}
 
 	internal static GenericStack scrollViewStates
 	{
-		[CompilerGenerated]
 		 get { } //Length: 88
 	}
 
@@ -112,7 +102,6 @@ public class GUI
 
 	public static bool Button(Rect position, GUIContent content, GUIStyle style) { }
 
-	[RequiredByNativeCode]
 	internal static void CallWindowDelegate(WindowFunction func, int id, EntityId entityId, GUISkin _skin, int forceRect, float width, float height, GUIStyle style) { }
 
 	internal static bool DoButton(Rect position, int id, GUIContent content, GUIStyle style) { }
@@ -159,13 +148,10 @@ public class GUI
 
 	public static Matrix4x4 get_matrix() { }
 
-	[CompilerGenerated]
 	internal static DateTime get_nextScrollStepTime() { }
 
-	[CompilerGenerated]
 	internal static int get_scrollTroughSide() { }
 
-	[CompilerGenerated]
 	internal static GenericStack get_scrollViewStates() { }
 
 	public static GUISkin get_skin() { }
@@ -198,7 +184,6 @@ public class GUI
 
 	public static bool ScrollTowards(Rect position, float maxDelta) { }
 
-	[RequiredByNativeCode]
 	internal static bool ScrollTowardsFromNative(float positionX, float positionY, float positionWidth, float positionHeight, float maxDelta) { }
 
 	public static void set_backgroundColor(Color value) { }
@@ -219,10 +204,8 @@ public class GUI
 
 	public static void set_matrix(Matrix4x4 value) { }
 
-	[CompilerGenerated]
 	internal static void set_nextScrollStepTime(DateTime value) { }
 
-	[CompilerGenerated]
 	internal static void set_scrollTroughSide(int value) { }
 
 	public static void set_skin(GUISkin value) { }

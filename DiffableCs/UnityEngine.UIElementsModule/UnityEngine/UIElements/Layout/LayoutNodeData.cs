@@ -2,8 +2,6 @@ namespace UnityEngine.UIElements.Layout;
 
 internal struct LayoutNodeData
 {
-	[CompilerGenerated]
-	[UnsafeValueType]
 	public struct <Position>e__FixedBuffer
 	{
 		public float FixedElementField; //Field offset: 0x0

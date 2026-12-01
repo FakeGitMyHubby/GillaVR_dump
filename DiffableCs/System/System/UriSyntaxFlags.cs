@@ -1,6 +1,5 @@
 namespace System;
 
-[Flags]
 internal enum UriSyntaxFlags : int
 {
 	None = null,

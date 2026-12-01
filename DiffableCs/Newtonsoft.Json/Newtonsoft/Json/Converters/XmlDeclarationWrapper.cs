@@ -1,10 +1,7 @@
 namespace Newtonsoft.Json.Converters;
 
-[Nullable(0)]
-[NullableContext(2)]
-internal class XmlDeclarationWrapper : XmlNodeWrapper, T, DefaultComparer<ulong>
+internal class XmlDeclarationWrapper : XmlNodeWrapper, LckResult<CameraResolutionDescriptor>, T
 {
-	[Nullable(1)]
 	private readonly XmlDeclaration _declaration; //Field offset: 0x28
 
 	public string Encoding
@@ -24,7 +21,6 @@ internal class XmlDeclarationWrapper : XmlNodeWrapper, T, DefaultComparer<ulong>
 		 get { } //Length: 24
 	}
 
-	[NullableContext(1)]
 	public XmlDeclarationWrapper(XmlDeclaration declaration) { }
 
 	public string get_Encoding() { }

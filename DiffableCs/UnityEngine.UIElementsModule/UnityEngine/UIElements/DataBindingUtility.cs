@@ -1,9 +1,8 @@
 namespace UnityEngine.UIElements;
 
-[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIBuilderModule", "UnityEditor.UIToolkitAuthoringModule"})]
 internal static class DataBindingUtility
 {
-	public struct IgnoreUIChangesScope : T2
+	public struct IgnoreUIChangesScope : IEnumerable<string>
 	{
 		private IgnoreUIChangesData m_ScopeData; //Field offset: 0x0
 		private DataBindingManager manager; //Field offset: 0xA8

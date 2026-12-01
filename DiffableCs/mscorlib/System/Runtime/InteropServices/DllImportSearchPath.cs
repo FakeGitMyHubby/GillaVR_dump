@@ -1,6 +1,5 @@
 namespace System.Runtime.InteropServices;
 
-[Flags]
 public enum DllImportSearchPath : int
 {
 	UseDllDirectoryForDependencies = null,

@@ -1,9 +1,7 @@
 namespace UnityEngine.Rendering;
 
-[BurstCompile]
 internal static class JaggedJobRangeBurst
 {
-	[UnmanagedFunctionPointer(2)]
 	internal delegate ComputeRanges_000003AF$PostfixBurstDelegate
 	{
 
@@ -27,11 +25,8 @@ internal static class JaggedJobRangeBurst
 
 	private static int ComputeIdealJobCount(int totalLength, int batchSizeHint, int workerThreadCount) { }
 
-	[BurstCompile(DisableSafetyChecks = True, OptimizeFor = 1)]
-	[MonoPInvokeCallback(typeof(ComputeRanges_000003AF$PostfixBurstDelegate))]
 	public static void ComputeRanges(int workerThreadCount, int batchSizeHint, int totalLength, bool canExceedBatchSizeHint, in NativeArray<UntypedUnsafeList> sections, ref NativeList<JaggedJobRange> jobRanges) { }
 
-	[BurstCompile(DisableSafetyChecks = True, OptimizeFor = 1)]
 	internal static void ComputeRanges$BurstManaged(int workerThreadCount, int batchSizeHint, int totalLength, bool canExceedBatchSizeHint, in NativeArray<UntypedUnsafeList> sections, ref NativeList<JaggedJobRange> jobRanges) { }
 
 }

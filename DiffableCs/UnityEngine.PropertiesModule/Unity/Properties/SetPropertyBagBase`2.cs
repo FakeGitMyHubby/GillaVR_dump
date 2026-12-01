@@ -1,22 +1,18 @@
 namespace Unity.Properties;
 
-public class SetPropertyBagBase`2 : T, IEqualityComparer<StunServer>, T, IEqualityComparer<StunServer>, T, IEquatable<TValue>, T
+public class SetPropertyBagBase`2 : PlayFabRequestEvent<GetKongregateRequest>, T, PlayFabRequestEvent<GetKongregateRequest>, T, PlayFabRequestEvent<GetLeaderboardAroundEntityRequest>, T, PlayFabRequestEvent<GetLeaderboardAroundEntityRequest>
 {
-	public struct Enumerator : IEqualityComparer<Scene>, T, IEqualityComparer<Tick>
+	public struct Enumerator : T, PlayFabRequestEvent<GetItemContainersRequest>, T
 	{
 		private readonly EnumeratorType<TContainer> m_Type; //Field offset: 0x0
 		private IEnumerator<IProperty<TContainer>> m_Enumerator; //Field offset: 0x0
 		private Enumerator<IProperty<TContainer>> m_Properties; //Field offset: 0x0
 		private IndexedCollectionPropertyBagEnumerator<TContainer> m_IndexedCollectionPropertyBag; //Field offset: 0x0
-		[CompilerGenerated]
 		private IProperty<TContainer> <Current>k__BackingField; //Field offset: 0x0
 
 		public IProperty<TContainer> Current
 		{
-			[CompilerGenerated]
-			[IsReadOnly]
 			 get { } //Length: 8
-			[CompilerGenerated]
 			private set { } //Length: 8
 		}
 
@@ -33,24 +29,21 @@ public class SetPropertyBagBase`2 : T, IEqualityComparer<StunServer>, T, IEquali
 
 		public void Dispose() { }
 
-		[CompilerGenerated]
-		[IsReadOnly]
 		public IProperty<TContainer> get_Current() { }
 
 		public bool MoveNext() { }
 
 		public void Reset() { }
 
-		[CompilerGenerated]
 		private void set_Current(IProperty<TContainer> value) { }
 
 		private object System.Collections.IEnumerator.get_Current() { }
 
 	}
 
-	private class SetElementProperty : T
+	private class SetElementProperty : PlayFabRequestEvent<GetItemModerationStateRequest>
 	{
-		internal TElement m_Value; //Field offset: 0x0
+		internal TContainer m_Value; //Field offset: 0x0
 
 		public override bool IsReadOnly
 		{
@@ -75,9 +68,9 @@ public class SetPropertyBagBase`2 : T, IEqualityComparer<StunServer>, T, IEquali
 
 		public object get_ObjectKey() { }
 
-		public override TElement GetValue(ref TSet container) { }
+		public override TContainer GetValue(ref TContainer container) { }
 
-		public override void SetValue(ref TSet container, TElement value) { }
+		public override void SetValue(ref TContainer container, TContainer value) { }
 
 	}
 
@@ -89,7 +82,6 @@ public class SetPropertyBagBase`2 : T, IEqualityComparer<StunServer>, T, IEquali
 
 	public override PropertyCollection<TSet> GetProperties(ref TSet container) { }
 
-	[IteratorStateMachine(typeof(<GetPropertiesEnumerable>d__4))]
 	private IEnumerable<IProperty<TSet>> GetPropertiesEnumerable(TSet container) { }
 
 	public bool TryGetProperty(ref TSet container, object key, out IProperty<TSet> property) { }

@@ -1,6 +1,6 @@
 namespace Unity.Collections;
 
-public struct DoubleRewindableAllocators : T
+public struct DoubleRewindableAllocators : LinkedSlot<T>
 {
 	private RewindableAllocator* Pointer; //Field offset: 0x0
 	private AllocatorHelper<RewindableAllocator> UpdateAllocatorHelper0; //Field offset: 0x8
@@ -24,8 +24,6 @@ public struct DoubleRewindableAllocators : T
 
 	public DoubleRewindableAllocators(AllocatorHandle backingAllocator, int initialSizeInBytes) { }
 
-	[Conditional("ENABLE_UNITY_COLLECTIONS_CHECKS")]
-	[Conditional("UNITY_DOTS_DEBUG")]
 	private void CheckIsCreated() { }
 
 	public void Dispose() { }

@@ -1,6 +1,6 @@
 namespace Fusion.Encryption;
 
-public interface IDataEncryption : T
+public interface IDataEncryption : NativeArray<TessellationJobParameters>
 {
 
 	public bool ComputeHash(byte* buffer, ref int bufferLength, int capacity) { }

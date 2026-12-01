@@ -1,6 +1,5 @@
 namespace System.Net;
 
-[AttributeUsage(109, AllowMultiple = True, Inherited = False)]
 public sealed class WebPermissionAttribute : CodeAccessSecurityAttribute
 {
 	private object m_accept; //Field offset: 0x18

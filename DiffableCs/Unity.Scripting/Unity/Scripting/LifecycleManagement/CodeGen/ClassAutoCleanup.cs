@@ -1,7 +1,5 @@
 namespace Unity.Scripting.LifecycleManagement.CodeGen;
 
-[Nullable(0)]
-[NullableContext(1)]
 public abstract class ClassAutoCleanup
 {
 

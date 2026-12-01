@@ -1,23 +1,17 @@
 namespace Newtonsoft.Json.Serialization;
 
-[Nullable(0)]
-[NullableContext(1)]
 internal class JsonSerializerProxy : JsonSerializer
 {
-	[Nullable(2)]
 	private readonly JsonSerializerInternalReader _serializerReader; //Field offset: 0xE0
-	[Nullable(2)]
 	private readonly JsonSerializerInternalWriter _serializerWriter; //Field offset: 0xE8
 	internal readonly JsonSerializer _serializer; //Field offset: 0xF0
 
-	[Nullable(new IL2CPP_TYPE_U1[] {2, 1})]
 	public override event EventHandler<ErrorEventArgs> Error
 	{
 		 add { } //Length: 28
 		 remove { } //Length: 28
 	}
 
-	[Obsolete("Binder is obsolete. Use SerializationBinder instead.")]
 	public override SerializationBinder Binder
 	{
 		 get { } //Length: 28
@@ -89,12 +83,9 @@ internal class JsonSerializerProxy : JsonSerializer
 		 set { } //Length: 32
 	}
 
-	[Nullable(2)]
 	public override IEqualityComparer EqualityComparer
 	{
-		[NullableContext(2)]
 		 get { } //Length: 32
-		[NullableContext(2)]
 		 set { } //Length: 32
 	}
 
@@ -158,12 +149,9 @@ internal class JsonSerializerProxy : JsonSerializer
 		 set { } //Length: 32
 	}
 
-	[Nullable(2)]
 	public override IReferenceResolver ReferenceResolver
 	{
-		[NullableContext(2)]
 		 get { } //Length: 28
-		[NullableContext(2)]
 		 set { } //Length: 28
 	}
 
@@ -179,16 +167,12 @@ internal class JsonSerializerProxy : JsonSerializer
 		 set { } //Length: 32
 	}
 
-	[Nullable(2)]
 	public override ITraceWriter TraceWriter
 	{
-		[NullableContext(2)]
 		 get { } //Length: 28
-		[NullableContext(2)]
 		 set { } //Length: 32
 	}
 
-	[Obsolete("TypeNameAssemblyFormat is obsolete. Use TypeNameAssemblyFormatHandling instead.")]
 	public override FormatterAssemblyStyle TypeNameAssemblyFormat
 	{
 		 get { } //Length: 32
@@ -213,7 +197,6 @@ internal class JsonSerializerProxy : JsonSerializer
 
 	public override void add_Error(EventHandler<ErrorEventArgs> value) { }
 
-	[NullableContext(2)]
 	internal override object DeserializeInternal(JsonReader reader, Type objectType) { }
 
 	public override SerializationBinder get_Binder() { }
@@ -240,7 +223,6 @@ internal class JsonSerializerProxy : JsonSerializer
 
 	public override DefaultValueHandling get_DefaultValueHandling() { }
 
-	[NullableContext(2)]
 	public override IEqualityComparer get_EqualityComparer() { }
 
 	public override FloatFormatHandling get_FloatFormatHandling() { }
@@ -263,14 +245,12 @@ internal class JsonSerializerProxy : JsonSerializer
 
 	public override ReferenceLoopHandling get_ReferenceLoopHandling() { }
 
-	[NullableContext(2)]
 	public override IReferenceResolver get_ReferenceResolver() { }
 
 	public override ISerializationBinder get_SerializationBinder() { }
 
 	public override StringEscapeHandling get_StringEscapeHandling() { }
 
-	[NullableContext(2)]
 	public override ITraceWriter get_TraceWriter() { }
 
 	public override FormatterAssemblyStyle get_TypeNameAssemblyFormat() { }
@@ -285,7 +265,6 @@ internal class JsonSerializerProxy : JsonSerializer
 
 	public override void remove_Error(EventHandler<ErrorEventArgs> value) { }
 
-	[NullableContext(2)]
 	internal override void SerializeInternal(JsonWriter jsonWriter, object value, Type rootType) { }
 
 	public override void set_Binder(SerializationBinder value) { }
@@ -310,7 +289,6 @@ internal class JsonSerializerProxy : JsonSerializer
 
 	public override void set_DefaultValueHandling(DefaultValueHandling value) { }
 
-	[NullableContext(2)]
 	public override void set_EqualityComparer(IEqualityComparer value) { }
 
 	public override void set_FloatFormatHandling(FloatFormatHandling value) { }
@@ -333,14 +311,12 @@ internal class JsonSerializerProxy : JsonSerializer
 
 	public override void set_ReferenceLoopHandling(ReferenceLoopHandling value) { }
 
-	[NullableContext(2)]
 	public override void set_ReferenceResolver(IReferenceResolver value) { }
 
 	public override void set_SerializationBinder(ISerializationBinder value) { }
 
 	public override void set_StringEscapeHandling(StringEscapeHandling value) { }
 
-	[NullableContext(2)]
 	public override void set_TraceWriter(ITraceWriter value) { }
 
 	public override void set_TypeNameAssemblyFormat(FormatterAssemblyStyle value) { }

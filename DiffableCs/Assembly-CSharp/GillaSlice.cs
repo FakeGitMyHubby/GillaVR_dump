@@ -56,22 +56,8 @@ public static class GillaSlice
 
 	}
 
-	public const int MostDepth = null; //Field offset: 0x0
-	private const float LipSoak = null; //Field offset: 0x0
-	private const float MostAcross = null; //Field offset: 0x0
-	private const float MostJoin = null; //Field offset: 0x0
-	private const int MostSweeps = null; //Field offset: 0x0
-	private const int Samples = null; //Field offset: 0x0
-	private const float EachSide = null; //Field offset: 0x0
-	private const float SweepStep = null; //Field offset: 0x0
 	public static string LastRefused; //Field offset: 0x0
-	private const int LeastTriangles = null; //Field offset: 0x0
-	public const float Settle = null; //Field offset: 0x0
-	public const float Reach = null; //Field offset: 0x0
-	public const float LeastSize = null; //Field offset: 0x0
-	public const int MostPieces = null; //Field offset: 0x0
 	private static readonly string[] Frames; //Field offset: 0x8
-	[CompilerGenerated]
 	private static int <Made>k__BackingField; //Field offset: 0x10
 	public static float LastOpen; //Field offset: 0x14
 	public static float WorstOpen; //Field offset: 0x18
@@ -80,9 +66,7 @@ public static class GillaSlice
 
 	public static int Made
 	{
-		[CompilerGenerated]
 		 get { } //Length: 88
-		[CompilerGenerated]
 		private set { } //Length: 92
 	}
 
@@ -93,28 +77,20 @@ public static class GillaSlice
 
 	private static GillaSlice() { }
 
-	[CompilerGenerated]
 	internal static long <Cap>g__Edge|52_3(int a, int b) { }
 
-	[CompilerGenerated]
 	internal static Vector3 <Cap>g__First|52_5(List<int> c, ref <>c__DisplayClass52_0 unnamed_param_1) { }
 
-	[CompilerGenerated]
 	internal static Vector2 <Cap>g__Flat|52_2(int i, ref <>c__DisplayClass52_0 unnamed_param_1) { }
 
-	[CompilerGenerated]
 	internal static Vector3 <Cap>g__Last|52_6(List<int> c, ref <>c__DisplayClass52_0 unnamed_param_1) { }
 
-	[CompilerGenerated]
 	internal static void <Cap>g__Link|52_1(int a, int b, ref <>c__DisplayClass52_0 unnamed_param_2) { }
 
-	[CompilerGenerated]
 	internal static int <Cap>g__Mid|52_7(int a, int b, ref <>c__DisplayClass52_0 unnamed_param_2) { }
 
-	[CompilerGenerated]
 	internal static int <Cap>g__PointOf|52_0(Vector3 v, ref <>c__DisplayClass52_0 unnamed_param_1) { }
 
-	[CompilerGenerated]
 	internal static void <Cap>g__Walk|52_4(int start, ref <>c__DisplayClass52_0 unnamed_param_1) { }
 
 	private static bool Across(GillaPieceId piece, Vector3 point, Vector3 normal, out float through) { }
@@ -135,14 +111,12 @@ public static class GillaSlice
 
 	public static GillaPieceId Find(PieceKey key) { }
 
-	[RuntimeInitializeOnLoadMethod(4)]
 	private static void Forget() { }
 
 	private static Transform FrameOf(GillaPieceId piece, Vector3 point, out byte frame) { }
 
 	private static void Free(GillaPieceId p, Vector3 at, Quaternion rot, Vector3 velocity, Vector3 spin) { }
 
-	[CompilerGenerated]
 	public static int get_Made() { }
 
 	public static int get_SlicesOut() { }
@@ -171,7 +145,6 @@ public static class GillaSlice
 
 	public static bool Ready(GillaPieceId p) { }
 
-	[CompilerGenerated]
 	private static void set_Made(int value) { }
 
 	public static bool Slice(GillaPieceId piece, Vector3 point, Vector3 normal, out byte frame, out Vector3 localPoint, out Vector3 localNormal) { }

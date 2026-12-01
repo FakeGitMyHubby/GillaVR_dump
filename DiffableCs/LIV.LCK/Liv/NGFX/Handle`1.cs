@@ -1,6 +1,6 @@
 namespace Liv.NGFX;
 
-public class Handle`1 : T
+public class Handle`1 : List<string>
 {
 	private T m_data; //Field offset: 0x0
 	private GCHandle m_handle; //Field offset: 0x0

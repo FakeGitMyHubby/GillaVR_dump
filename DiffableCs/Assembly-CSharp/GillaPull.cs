@@ -1,9 +1,7 @@
 //Type is in global namespace
 
-[DefaultExecutionOrder(110)]
 public class GillaPull : MonoBehaviour
 {
-	[CompilerGenerated]
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
@@ -55,25 +53,15 @@ public class GillaPull : MonoBehaviour
 		public Vector3 spineAt; //Field offset: 0x148
 		public int across; //Field offset: 0x154
 		public float width; //Field offset: 0x158
-		[TupleElementNames(new IL2CPP_TYPE_STRING[] {"bone", "scale"})]
 		public readonly List<ValueTuple<Transform, Vector3>> onSpine; //Field offset: 0x160
 
 		public Limb() { }
 
 	}
 
-	private const float LeastStretch = null; //Field offset: 0x0
-	private const float ShoulderShare = null; //Field offset: 0x0
-	private const float DrawShare = null; //Field offset: 0x0
-	private const float MiddleWide = null; //Field offset: 0x0
-	private const float Takes = null; //Field offset: 0x0
-	private const float EasesBack = null; //Field offset: 0x0
-	private const float Follows = null; //Field offset: 0x0
-	private const float ArmFromHead = null; //Field offset: 0x0
-	private const float Spring = null; //Field offset: 0x0
-	private const float Damping = null; //Field offset: 0x0
 	private static readonly List<Pull> pulls; //Field offset: 0x0
 	private static Pull mine; //Field offset: 0x8
+	private static readonly Dictionary<Transform, Vector3> headsMoved; //Field offset: 0x10
 	private readonly Dictionary<int, int> grips; //Field offset: 0x20
 
 	public static float MineStrain
@@ -99,24 +87,31 @@ public class GillaPull : MonoBehaviour
 
 	public static void Done(Dismemberment ape) { }
 
+	public static void Done(GillaCorpse body) { }
+
 	private static void Finish(Pull p) { }
 
 	public static float get_MineStrain() { }
 
+	public static bool HeadMoved(Transform head, out Vector3 moved) { }
+
 	private void LateUpdate() { }
 
-	[RuntimeInitializeOnLoadMethod(0)]
 	private static void Make() { }
 
 	private static void Mine(Dismemberment ape, GillaCorpse body, ApePart part, bool middle, Transform grip, Transform a, Transform b, float tears) { }
 
 	public static void Mine(Dismemberment ape, GillaCorpse body, ApePart part, Transform grip, Transform a, Transform b, float tears) { }
 
+	public static void MineMiddle(GillaCorpse body, Transform grip, Transform a, Transform b, float tears) { }
+
 	public static void MineMiddle(Dismemberment ape, Transform grip, Transform a, Transform b, float tears) { }
 
 	private static Limb OfApe(Dismemberment ape, ApePart part, Transform grip, bool drawnAlong) { }
 
 	private static Limb OfBody(GillaCorpse body, ApePart part, Transform grip) { }
+
+	private static Limb OfBodyMiddle(GillaCorpse body) { }
 
 	private static Limb OfMiddle(Dismemberment ape, bool drawnAlong) { }
 

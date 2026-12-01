@@ -1,8 +1,7 @@
 namespace System.Threading.Tasks;
 
-internal sealed class UnwrapPromise`1 : TKeyType
+internal sealed class UnwrapPromise`1 : IConstructor<Color>
 {
-	[CompilerGenerated]
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0

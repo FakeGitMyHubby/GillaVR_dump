@@ -1,7 +1,5 @@
 namespace UnityEngine;
 
-[NativeHeader("Modules/Physics/PhysicsCollisionGeometry.h")]
-[NativeHeader("Modules/Physics/PhysXContactModification.h")]
 public struct ModifiableContactPair
 {
 	private nint actor; //Field offset: 0x0

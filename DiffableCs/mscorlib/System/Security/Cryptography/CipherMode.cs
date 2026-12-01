@@ -1,6 +1,5 @@
 namespace System.Security.Cryptography;
 
-[ComVisible(True)]
 public enum CipherMode : int
 {
 	CBC = null,

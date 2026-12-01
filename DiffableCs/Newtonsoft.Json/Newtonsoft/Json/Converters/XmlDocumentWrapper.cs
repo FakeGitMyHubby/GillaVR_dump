@@ -1,15 +1,11 @@
 namespace Newtonsoft.Json.Converters;
 
-[Nullable(0)]
-[NullableContext(1)]
-internal class XmlDocumentWrapper : XmlNodeWrapper, T, DefaultComparer<EntityId>
+internal class XmlDocumentWrapper : XmlNodeWrapper, LckResult<bool>, T
 {
 	private readonly XmlDocument _document; //Field offset: 0x28
 
-	[Nullable(2)]
 	public IXmlElement DocumentElement
 	{
-		[NullableContext(2)]
 		 get { } //Length: 144
 	}
 
@@ -37,10 +33,8 @@ internal class XmlDocumentWrapper : XmlNodeWrapper, T, DefaultComparer<EntityId>
 
 	public IXmlNode CreateXmlDeclaration(string version, string encoding, string standalone) { }
 
-	[NullableContext(2)]
 	public IXmlNode CreateXmlDocumentType(string name, string publicId, string systemId, string internalSubset) { }
 
-	[NullableContext(2)]
 	public IXmlElement get_DocumentElement() { }
 
 }

@@ -1,6 +1,5 @@
 namespace UnityEngine;
 
-[NativeHeader("Runtime/Math/ColorUtility.h")]
 public class ColorUtility
 {
 
@@ -14,7 +13,6 @@ public class ColorUtility
 		 get { } //Length: 504
 	}
 
-	[FreeFunction("TryParseHtmlColor", True)]
 	internal static bool DoTryParseHtmlColor(string htmlString, out Color32 color) { }
 
 	private static bool DoTryParseHtmlColor_Injected(ref ManagedSpanWrapper htmlString, out Color32 color) { }
@@ -33,7 +31,6 @@ public class ColorUtility
 
 	public static bool TryParseHtmlString(string htmlString, out Color color) { }
 
-	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEngine.TextCoreTextEngineModule"})]
 	internal static bool TryParseHtmlString(ReadOnlySpan<char> input, out Color color) { }
 
 }

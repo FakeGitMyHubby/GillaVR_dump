@@ -1,9 +1,8 @@
 namespace Fusion.LagCompensation;
 
-public class BVHDraw : Action<T, object>, T
+public class BVHDraw : T, IntrusiveLinkedListNode<__Canon>
 {
-	[CompilerGenerated]
-	private sealed class <GetEnumerator>d__2 : Action<Outcome>, T, Action<GlyphsEnumerable>
+	private sealed class <GetEnumerator>d__2 : T, InputStateHistory<TouchState>, T
 	{
 		private int <>1__state; //Field offset: 0x10
 		private ColliderDrawInfo <>2__current; //Field offset: 0x18
@@ -12,31 +11,24 @@ public class BVHDraw : Action<T, object>, T
 
 		private ColliderDrawInfo System.Collections.Generic.IEnumerator<Fusion.LagCompensation.ColliderDrawInfo>.Current
 		{
-			[DebuggerHidden]
 			 get { } //Length: 8
 		}
 
 		private object System.Collections.IEnumerator.Current
 		{
-			[DebuggerHidden]
 			 get { } //Length: 8
 		}
 
-		[DebuggerHidden]
 		public <GetEnumerator>d__2(int <>1__state) { }
 
 		private bool MoveNext() { }
 
-		[DebuggerHidden]
 		private ColliderDrawInfo System.Collections.Generic.IEnumerator<Fusion.LagCompensation.ColliderDrawInfo>.get_Current() { }
 
-		[DebuggerHidden]
 		private object System.Collections.IEnumerator.get_Current() { }
 
-		[DebuggerHidden]
 		private void System.Collections.IEnumerator.Reset() { }
 
-		[DebuggerHidden]
 		private void System.IDisposable.Dispose() { }
 
 	}
@@ -47,7 +39,6 @@ public class BVHDraw : Action<T, object>, T
 
 	internal BVHDraw(HitboxBuffer buffer) { }
 
-	[IteratorStateMachine(typeof(<GetEnumerator>d__4))]
 	public IEnumerator<BVHNodeDrawInfo> GetEnumerator() { }
 
 	private IEnumerator System.Collections.IEnumerable.GetEnumerator() { }

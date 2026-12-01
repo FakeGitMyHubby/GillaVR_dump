@@ -1,10 +1,10 @@
 namespace System;
 
-public class Tuple`3 : T, T, T, T, T
+public class Tuple`3 : T, IArrayPool<char>, T, IArrayPool<char>, T
 {
 	private readonly T1 m_Item1; //Field offset: 0x0
 	private readonly T2 m_Item2; //Field offset: 0x0
-	private readonly T3 m_Item3; //Field offset: 0x0
+	private readonly T1 m_Item3; //Field offset: 0x0
 
 	public T1 Item1
 	{
@@ -16,7 +16,7 @@ public class Tuple`3 : T, T, T, T, T
 		 get { } //Length: 12
 	}
 
-	public T3 Item3
+	public T1 Item3
 	{
 		 get { } //Length: 8
 	}
@@ -26,7 +26,7 @@ public class Tuple`3 : T, T, T, T, T
 		 get { } //Length: 8
 	}
 
-	public Tuple`3(T1 item1, T2 item2, T3 item3) { }
+	public Tuple`3(T1 item1, T2 item2, T1 item3) { }
 
 	public override bool Equals(object obj) { }
 
@@ -34,7 +34,7 @@ public class Tuple`3 : T, T, T, T, T
 
 	public T2 get_Item2() { }
 
-	public T3 get_Item3() { }
+	public T1 get_Item3() { }
 
 	public override int GetHashCode() { }
 

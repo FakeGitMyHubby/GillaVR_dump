@@ -1,12 +1,8 @@
 namespace Unity.Collections.LowLevel.Unsafe;
 
-[NativeHeader("Runtime/Export/BurstLike/BurstLike.bindings.h")]
-[StaticAccessor("BurstLike", 2)]
-[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEngine.ParticleSystemModule", "UnityEngine.AudioModule"})]
 internal static class BurstLike
 {
-	[ExcludeFromDocs]
-	public struct Enumerator : T, Action<ScriptableRenderContext, List<Camera>>, T
+	public struct Enumerator : JaggedSpan<int>, T, JaggedSpan<InternalLODGroupSettings>
 	{
 		private NativeSlice<T> m_Array; //Field offset: 0x0
 		private int m_Index; //Field offset: 0x0
@@ -35,8 +31,6 @@ internal static class BurstLike
 
 	}
 
-	[IsReadOnly]
-	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEngine.ParticleSystemModule", "UnityEngine.AudioModule"})]
 	internal struct SharedStatic`1
 	{
 		private readonly void* _buffer; //Field offset: 0x0

@@ -1,6 +1,6 @@
 namespace System.Reflection;
 
-public class ParameterInfo : T, T, T
+public class ParameterInfo : IElementReaderWriter<TValueType>, T, IElementReaderWriter<TValueType>
 {
 	private const int MetadataToken_ParamDef = null; //Field offset: 0x0
 	protected ParameterAttributes AttrsImpl; //Field offset: 0x10

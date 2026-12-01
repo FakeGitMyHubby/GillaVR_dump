@@ -1,7 +1,5 @@
 namespace System.Diagnostics;
 
-[ComVisible(True)]
-[MonoTODO("Serialized objects are not compatible with MS.NET")]
 public class StackFrame
 {
 	public const int OFFSET_UNKNOWN = null; //Field offset: 0x0

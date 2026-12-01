@@ -1,11 +1,7 @@
 namespace System.Diagnostics;
 
-[ComVisible(True)]
-[MonoTODO("Serialized objects are not compatible with .NET")]
 public class StackTrace
 {
-	[ComVisible(True)]
-	[Flags]
 	public enum DebuggingModes : int
 	{
 		None = null,
@@ -48,7 +44,6 @@ public class StackTrace
 
 	public virtual StackFrame GetFrame(int index) { }
 
-	[ComVisible(False)]
 	public virtual StackFrame[] GetFrames() { }
 
 	private void GetFullNameForStackTrace(StringBuilder sb, MethodBase mi, bool needsNewLine, out bool skipped, out bool isAsync) { }

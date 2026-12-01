@@ -1,7 +1,6 @@
 namespace Unity.Scripting.LifecycleManagement;
 
-[NullableContext(1)]
-internal interface IReadonlyOrderedAssemblyList : IEquatable<T>, T, IEquatable<T>, T
+internal interface IReadonlyOrderedAssemblyList : T, PlayFabRequestEvent<LinkAndroidDeviceIDRequest>, T, PlayFabRequestEvent<LinkAndroidDeviceIDRequest>
 {
 
 	public bool Contains(string assemblyName) { }

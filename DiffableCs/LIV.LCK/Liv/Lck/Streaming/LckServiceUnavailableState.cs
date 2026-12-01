@@ -2,8 +2,7 @@ namespace Liv.Lck.Streaming;
 
 public class LckServiceUnavailableState : LckStreamingBaseState
 {
-	[CompilerGenerated]
-	private struct <WaitForRateLimiter>d__1 : T
+	private struct <WaitForRateLimiter>d__1 : List<VisualElement>
 	{
 		public int <>1__state; //Field offset: 0x0
 		public AsyncTaskMethodBuilder <>t__builder; //Field offset: 0x8
@@ -14,7 +13,6 @@ public class LckServiceUnavailableState : LckStreamingBaseState
 
 		private void MoveNext() { }
 
-		[DebuggerHidden]
 		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
@@ -23,7 +21,6 @@ public class LckServiceUnavailableState : LckStreamingBaseState
 
 	public LckServiceUnavailableState() { }
 
-	[AsyncStateMachine(typeof(<CheckServiceStatus>d__2))]
 	private Task CheckServiceStatus(LckStreamingController controller, CancellationToken cancellationToken) { }
 
 	public override void EnterState(LckStreamingController controller) { }

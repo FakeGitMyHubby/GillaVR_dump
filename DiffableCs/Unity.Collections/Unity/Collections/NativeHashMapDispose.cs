@@ -1,10 +1,7 @@
 namespace Unity.Collections;
 
-[GenerateTestsForBurstCompatibility]
-[NativeContainer]
 internal struct NativeHashMapDispose
 {
-	[NativeDisableUnsafePtrRestriction]
 	internal UnsafeHashMap<int, int>* m_HashMapData; //Field offset: 0x0
 	internal AllocatorHandle m_Allocator; //Field offset: 0x8
 

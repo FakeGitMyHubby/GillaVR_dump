@@ -1,8 +1,7 @@
 namespace Liv.Lck;
 
-internal class LckEncodeLooper : IComparable<NCommand>, T, IComparable<NativeText>
+internal class LckEncodeLooper : T, List<Vector3>, T
 {
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass8_0
 	{
 		public string fullTypeName; //Field offset: 0x10
@@ -28,7 +27,6 @@ internal class LckEncodeLooper : IComparable<NCommand>, T, IComparable<NativeTex
 	private float _prevVideoTime; //Field offset: 0x48
 	private bool _disposed; //Field offset: 0x4C
 
-	[Preserve]
 	public LckEncodeLooper(ILckEncoder encoder, ILckOutputConfigurer outputConfigurer, ILckAudioMixer audioMixer, ILckVideoCapturer videoCapturer, ILckEventBus eventBus, ILckTelemetryClient telemetryClient) { }
 
 	private float CalculateAudioTime() { }
@@ -45,7 +43,6 @@ internal class LckEncodeLooper : IComparable<NCommand>, T, IComparable<NativeTex
 
 	private void OnEncoderStarted(EncoderStartedEvent encoderStartedEvent) { }
 
-	[IteratorStateMachine(typeof(<StartEncodingAfterWarmupFrames>d__21))]
 	private IEnumerator StartEncodingAfterWarmupFrames(int warmupFrameCount) { }
 
 	private void StartEncodingFrames() { }

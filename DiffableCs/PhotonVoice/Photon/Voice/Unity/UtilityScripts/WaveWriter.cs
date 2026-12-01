@@ -1,6 +1,6 @@
 namespace Photon.Voice.Unity.UtilityScripts;
 
-public class WaveWriter : IEquatable<T>
+public class WaveWriter : T
 {
 	private readonly long _waveStartPosition; //Field offset: 0x10
 	private int _dataLength; //Field offset: 0x18

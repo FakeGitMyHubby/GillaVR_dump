@@ -1,6 +1,5 @@
 namespace Fusion;
 
-[AttributeUsage(64)]
 public class EditorButtonAttribute : Attribute
 {
 	public string Label; //Field offset: 0x10

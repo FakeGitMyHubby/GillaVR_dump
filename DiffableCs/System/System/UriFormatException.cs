@@ -1,6 +1,6 @@
 namespace System;
 
-public class UriFormatException : FormatException, V
+public class UriFormatException : FormatException, IEnumerator<Rune>
 {
 
 	public UriFormatException() { }

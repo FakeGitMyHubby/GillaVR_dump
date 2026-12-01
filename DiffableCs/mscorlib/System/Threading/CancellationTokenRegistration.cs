@@ -1,7 +1,6 @@
 namespace System.Threading;
 
-[IsReadOnly]
-public struct CancellationTokenRegistration : T, T1
+public struct CancellationTokenRegistration : T, IConstructor<TContainer>
 {
 	private readonly CancellationCallbackInfo m_callbackInfo; //Field offset: 0x0
 	private readonly SparselyPopulatedArrayAddInfo<CancellationCallbackInfo> m_registrationInfo; //Field offset: 0x8

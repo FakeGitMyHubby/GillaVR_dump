@@ -1,11 +1,9 @@
 namespace Fusion.Sockets.V2;
 
-[GenerateIntrusiveLinkedList("_node", FreeMethod = "Free")]
 internal struct Packet
 {
 	private class DebuggerProxy
 	{
-		[DebuggerBrowsable(3)]
 		public readonly Packet*[] Items; //Field offset: 0x10
 
 		public DebuggerProxy(List list) { }
@@ -32,7 +30,6 @@ internal struct Packet
 		public Pool* Pool; //Field offset: 0x30
 		public PacketGroup* Group; //Field offset: 0x38
 
-		[IsReadOnly]
 		public override string ToString() { }
 
 	}
@@ -43,7 +40,6 @@ internal struct Packet
 
 	public Header* Header
 	{
-		[IsReadOnly]
 		 get { } //Length: 8
 	}
 
@@ -51,12 +47,10 @@ internal struct Packet
 
 	public static void Free(ref Packet* packet) { }
 
-	[IsReadOnly]
 	public Header* get_Header() { }
 
 	public static void Release(ref Packet* packet, string callerMember = null, int lineNumber = null) { }
 
-	[IsReadOnly]
 	public override string ToString() { }
 
 }

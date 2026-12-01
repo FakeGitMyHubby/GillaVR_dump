@@ -2,7 +2,6 @@ namespace UnityEngine.ProBuilder;
 
 public static class Projection
 {
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass178_0
 	{
 		public int i; //Field offset: 0x10

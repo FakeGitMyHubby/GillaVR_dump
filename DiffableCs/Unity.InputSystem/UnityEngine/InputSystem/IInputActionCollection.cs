@@ -1,6 +1,6 @@
 namespace UnityEngine.InputSystem;
 
-public interface IInputActionCollection : T9, T
+public interface IInputActionCollection : T, IEquatable<AnimationRemoveScalePlayable>
 {
 
 	public Nullable<InputBinding> bindingMask

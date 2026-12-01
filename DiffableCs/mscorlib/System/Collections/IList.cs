@@ -1,7 +1,6 @@
 namespace System.Collections;
 
-[DefaultMember("Item")]
-public interface IList : TResult, T
+public interface IList : IEnumerable<T>, T
 {
 
 	public bool IsFixedSize

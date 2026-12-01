@@ -1,13 +1,6 @@
 namespace UnityEngine;
 
-[DefaultMember("Item")]
-[Il2CppEagerStaticClassConstruction]
-[NativeClass("Vector3f")]
-[NativeHeader("Runtime/Math/Vector3.h")]
-[NativeHeader("Runtime/Math/Vector3.h")]
-[NativeHeader("Runtime/Math/MathScripting.h")]
-[RequiredByNativeCode(Optional = True, GenerateProxy = True)]
-public struct Vector3 : T, Action<TElem, TElem, T1, T2, T3>
+public struct Vector3 : JobStruct<NativeBitArrayDisposeJob>, T
 {
 	private static readonly Vector3 zeroVector; //Field offset: 0x0
 	private static readonly Vector3 oneVector; //Field offset: 0xC
@@ -40,7 +33,6 @@ public struct Vector3 : T, Action<TElem, TElem, T1, T2, T3>
 
 	public float Item
 	{
-		[IsReadOnly]
 		 get { } //Length: 116
 		 set { } //Length: 116
 	}
@@ -52,7 +44,6 @@ public struct Vector3 : T, Action<TElem, TElem, T1, T2, T3>
 
 	public float magnitude
 	{
-		[IsReadOnly]
 		 get { } //Length: 120
 	}
 
@@ -63,7 +54,6 @@ public struct Vector3 : T, Action<TElem, TElem, T1, T2, T3>
 
 	public Vector3 normalized
 	{
-		[IsReadOnly]
 		 get { } //Length: 220
 	}
 
@@ -84,7 +74,6 @@ public struct Vector3 : T, Action<TElem, TElem, T1, T2, T3>
 
 	public float sqrMagnitude
 	{
-		[IsReadOnly]
 		 get { } //Length: 32
 	}
 
@@ -120,13 +109,10 @@ public struct Vector3 : T, Action<TElem, TElem, T1, T2, T3>
 
 	public static float Dot(in Vector3 lhs, in Vector3 rhs) { }
 
-	[IsReadOnly]
 	public bool Equals(in Vector3 other) { }
 
-	[IsReadOnly]
 	public bool Equals(Vector3 other) { }
 
-	[IsReadOnly]
 	public override bool Equals(object other) { }
 
 	public static Vector3 get_back() { }
@@ -135,17 +121,14 @@ public struct Vector3 : T, Action<TElem, TElem, T1, T2, T3>
 
 	public static Vector3 get_forward() { }
 
-	[IsReadOnly]
 	public float get_Item(int index) { }
 
 	public static Vector3 get_left() { }
 
-	[IsReadOnly]
 	public float get_magnitude() { }
 
 	public static Vector3 get_negativeInfinity() { }
 
-	[IsReadOnly]
 	public Vector3 get_normalized() { }
 
 	public static Vector3 get_one() { }
@@ -154,22 +137,18 @@ public struct Vector3 : T, Action<TElem, TElem, T1, T2, T3>
 
 	public static Vector3 get_right() { }
 
-	[IsReadOnly]
 	public float get_sqrMagnitude() { }
 
 	public static Vector3 get_up() { }
 
 	public static Vector3 get_zero() { }
 
-	[IsReadOnly]
 	public override int GetHashCode() { }
 
-	[FreeFunction("VectorScripting::RotateTowards", IsThreadSafe = True)]
 	private static Vector3 Internal_RotateTowards(in Vector3 current, in Vector3 target, float maxRadiansDelta, float maxMagnitudeDelta) { }
 
 	private static void Internal_RotateTowards_Injected(in Vector3 current, in Vector3 target, float maxRadiansDelta, float maxMagnitudeDelta, out Vector3 ret) { }
 
-	[FreeFunction("VectorScripting::Slerp", IsThreadSafe = True)]
 	private static Vector3 Internal_Slerp(in Vector3 a, in Vector3 b, float t) { }
 
 	private static void Internal_Slerp_Injected(in Vector3 a, in Vector3 b, float t, out Vector3 ret) { }
@@ -218,7 +197,6 @@ public struct Vector3 : T, Action<TElem, TElem, T1, T2, T3>
 
 	public static void OrthoNormalize(ref Vector3 normal, ref Vector3 tangent) { }
 
-	[FreeFunction("VectorScripting::OrthoNormalize", IsThreadSafe = True)]
 	private static void OrthoNormalize2(ref Vector3 a, ref Vector3 b) { }
 
 	public static Vector3 Project(Vector3 vector, Vector3 onNormal) { }
@@ -239,7 +217,6 @@ public struct Vector3 : T, Action<TElem, TElem, T1, T2, T3>
 
 	public static Vector3 Slerp(Vector3 a, Vector3 b, float t) { }
 
-	[ExcludeFromDocs]
 	public static Vector3 SmoothDamp(Vector3 current, Vector3 target, ref Vector3 currentVelocity, float smoothTime) { }
 
 	public static Vector3 SmoothDamp(Vector3 current, Vector3 target, ref Vector3 currentVelocity, float smoothTime, float maxSpeed, float deltaTime) { }
@@ -248,13 +225,10 @@ public struct Vector3 : T, Action<TElem, TElem, T1, T2, T3>
 
 	public static float SqrMagnitude(Vector3 vector) { }
 
-	[IsReadOnly]
 	public override string ToString() { }
 
-	[IsReadOnly]
 	public string ToString(string format) { }
 
-	[IsReadOnly]
 	public string ToString(string format, IFormatProvider formatProvider) { }
 
 }

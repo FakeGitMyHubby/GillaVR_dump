@@ -51,7 +51,6 @@ public class AppSettings
 
 	public AppSettings(AppSettings original = null) { }
 
-	[CompilerGenerated]
 	private void <ToStringFull>g__AppendAppIdIfNotEmpty|33_0(List<string> list, string label, string value) { }
 
 	public ClientAppType ClientTypeDetect() { }

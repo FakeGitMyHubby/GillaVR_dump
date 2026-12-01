@@ -39,12 +39,10 @@ internal class DerSequenceReader
 	private readonly byte[] _data; //Field offset: 0x10
 	private readonly int _end; //Field offset: 0x18
 	private int _position; //Field offset: 0x1C
-	[CompilerGenerated]
 	private int <ContentLength>k__BackingField; //Field offset: 0x20
 
 	private int ContentLength
 	{
-		[CompilerGenerated]
 		 set { } //Length: 8
 	}
 
@@ -111,7 +109,6 @@ internal class DerSequenceReader
 
 	private static int ScanContentLength(byte[] data, int offset, int end, out int bytesConsumed) { }
 
-	[CompilerGenerated]
 	private void set_ContentLength(int value) { }
 
 	internal void SkipValue() { }

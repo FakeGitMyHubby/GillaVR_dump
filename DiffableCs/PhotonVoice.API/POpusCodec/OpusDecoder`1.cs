@@ -1,6 +1,6 @@
 namespace POpusCodec;
 
-public class OpusDecoder`1 : T
+public class OpusDecoder`1 : ObservableList<Widget>
 {
 	private const bool UseInbandFEC = null; //Field offset: 0x0
 	protected static readonly T[] EmptyBuffer; //Field offset: 0x0

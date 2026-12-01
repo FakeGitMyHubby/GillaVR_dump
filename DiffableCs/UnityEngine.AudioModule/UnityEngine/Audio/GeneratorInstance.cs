@@ -1,6 +1,6 @@
 namespace UnityEngine.Audio;
 
-public struct GeneratorInstance : T
+public struct GeneratorInstance : PlayFabRequestEvent<ListFunctionsRequest>
 {
 	public struct Configuration
 	{
@@ -70,7 +70,6 @@ public struct GeneratorInstance : T
 
 	}
 
-	[IsReadOnly]
 	public struct Setup
 	{
 		public readonly AudioSpeakerMode speakerMode; //Field offset: 0x0

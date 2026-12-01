@@ -1,7 +1,5 @@
 namespace System.Threading.Tasks;
 
-[DebuggerDisplay("Id={Id}")]
-[DebuggerTypeProxy(typeof(SystemThreadingTasks_TaskSchedulerDebugView))]
 public abstract class TaskScheduler
 {
 	internal sealed class CompleteOnInvokePromise : T

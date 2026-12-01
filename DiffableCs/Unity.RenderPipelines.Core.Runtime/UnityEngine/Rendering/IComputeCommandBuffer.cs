@@ -1,6 +1,6 @@
 namespace UnityEngine.Rendering;
 
-public interface IComputeCommandBuffer : T7
+public interface IComputeCommandBuffer : T
 {
 
 	public void BuildRayTracingAccelerationStructure(RayTracingAccelerationStructure accelerationStructure, BuildSettings buildSettings) { }

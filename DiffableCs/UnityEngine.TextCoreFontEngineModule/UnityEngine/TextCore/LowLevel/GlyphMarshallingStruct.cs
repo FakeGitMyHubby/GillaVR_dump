@@ -1,6 +1,5 @@
 namespace UnityEngine.TextCore.LowLevel;
 
-[UsedByNativeCode]
 internal struct GlyphMarshallingStruct
 {
 	public uint index; //Field offset: 0x0

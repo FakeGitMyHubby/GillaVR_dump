@@ -1,30 +1,25 @@
 namespace Fusion;
 
-[DebuggerDisplay("Count = {Count}")]
-[DebuggerTypeProxy(typeof(DebuggerProxy))]
-[DefaultMember("Item")]
-public struct NetworkLinkedList`1 : T, Action<Object>, T
+public struct NetworkLinkedList`1 : IReadOnlyDictionary<K, V>, T, IReadOnlyDictionary<K, V>
 {
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass0_0
 	{
-		public NetworkLinkedList<T> list; //Field offset: 0x0
+		public NetworkLinkedList<V> list; //Field offset: 0x0
 
 		public <>c__DisplayClass0_0() { }
 
-		internal T[] <.ctor>b__0() { }
+		internal V[] <.ctor>b__0() { }
 
 	}
 
-	public struct Enumerator : Action<object>, T, Action<object>
+	public struct Enumerator : T, IReadOnlyDictionary<TKey, TValue>, T
 	{
 		private bool _first; //Field offset: 0x0
 		private int _head; //Field offset: 0x0
-		private NetworkLinkedList<T> _list; //Field offset: 0x0
+		private NetworkLinkedList<K> _list; //Field offset: 0x0
 
-		public T Current
+		public K Current
 		{
-			[IsReadOnly]
 			 get { } //Length: 372
 		}
 
@@ -33,12 +28,11 @@ public struct NetworkLinkedList`1 : T, Action<Object>, T
 			 get { } //Length: 296
 		}
 
-		internal Enumerator(NetworkLinkedList<T> list) { }
+		internal Enumerator(NetworkLinkedList<K> list) { }
 
 		public void Dispose() { }
 
-		[IsReadOnly]
-		public T get_Current() { }
+		public K get_Current() { }
 
 		public bool MoveNext() { }
 
@@ -64,20 +58,17 @@ public struct NetworkLinkedList`1 : T, Action<Object>, T
 
 	public int Capacity
 	{
-		[IsReadOnly]
 		 get { } //Length: 8
 	}
 
 	public int Count
 	{
-		[IsReadOnly]
 		 get { } //Length: 12
 		private set { } //Length: 12
 	}
 
 	private int Head
 	{
-		[IsReadOnly]
 		 get { } //Length: 12
 		 set { } //Length: 12
 	}
@@ -90,7 +81,6 @@ public struct NetworkLinkedList`1 : T, Action<Object>, T
 
 	private int Tail
 	{
-		[IsReadOnly]
 		 get { } //Length: 12
 		 set { } //Length: 12
 	}
@@ -105,10 +95,8 @@ public struct NetworkLinkedList`1 : T, Action<Object>, T
 
 	public bool Contains(T value, IEqualityComparer<T> comparer) { }
 
-	[IsReadOnly]
 	private int EntryInt(int entryIndex, int field) { }
 
-	[IsReadOnly]
 	private int EntryOffset(int index) { }
 
 	private int FindFreeEntry() { }
@@ -117,18 +105,14 @@ public struct NetworkLinkedList`1 : T, Action<Object>, T
 
 	public T Get(int index) { }
 
-	[IsReadOnly]
 	public int get_Capacity() { }
 
-	[IsReadOnly]
 	public int get_Count() { }
 
-	[IsReadOnly]
 	private int get_Head() { }
 
 	public T get_Item(int index) { }
 
-	[IsReadOnly]
 	private int get_Tail() { }
 
 	private int GetEntryIndexByListIndex(int listIndex) { }
@@ -139,7 +123,6 @@ public struct NetworkLinkedList`1 : T, Action<Object>, T
 
 	public int IndexOf(T value, IEqualityComparer<T> equalityComparer) { }
 
-	[IsReadOnly]
 	private T ReadElement(int entryIndex) { }
 
 	public NetworkLinkedList<T> Remap(void* list) { }

@@ -18,7 +18,6 @@ internal static class MonoCustomAttrs
 
 	}
 
-	[ThreadStatic]
 	private static Dictionary<Type, AttributeUsageAttribute> usage_cache; //Field offset: 0x80000000
 	private static Assembly corlib; //Field offset: 0x0
 	private static readonly AttributeUsageAttribute DefaultAttributeUsage; //Field offset: 0x8

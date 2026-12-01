@@ -1,7 +1,6 @@
 namespace Fusion;
 
-[IsReadOnly]
-public struct MetaConstant145 : IEnumerable<VisualElement>
+public struct MetaConstant145 : T
 {
 
 	public int ExpectedSize

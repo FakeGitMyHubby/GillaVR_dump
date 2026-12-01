@@ -1,6 +1,5 @@
 namespace System.ComponentModel;
 
-[Obsolete("This interface has been deprecated. Add a TypeDescriptionProvider to handle type TypeDescriptor.ComObjectType instead.  https://go.microsoft.com/fwlink/?linkid=14202")]
 public interface IComNativeDescriptorHandler
 {
 

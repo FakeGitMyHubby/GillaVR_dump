@@ -2,7 +2,6 @@ namespace UnityEngine.ProBuilder.MeshOperations;
 
 public static class CombineMeshes
 {
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass0_2
 	{
 		public int c; //Field offset: 0x10
@@ -17,7 +16,6 @@ public static class CombineMeshes
 
 	private static void AccumulateMeshesInfo(IEnumerable<ProBuilderMesh> meshes, int offset, ref List<Vertex> vertices, ref List<Face> faces, ref List<Face> autoUvFaces, ref List<SharedVertex> sharedVertices, ref List<SharedVertex> sharedTextures, ref List<Material> materialMap, Transform targetTransform = null) { }
 
-	[Obsolete("Combine(IEnumerable<ProBuilderMesh> meshes) is deprecated. Plase use Combine(IEnumerable<ProBuilderMesh> meshes, ProBuilderMesh meshTarget).")]
 	public static List<ProBuilderMesh> Combine(IEnumerable<ProBuilderMesh> meshes) { }
 
 	public static List<ProBuilderMesh> Combine(IEnumerable<ProBuilderMesh> meshes, ProBuilderMesh meshTarget) { }

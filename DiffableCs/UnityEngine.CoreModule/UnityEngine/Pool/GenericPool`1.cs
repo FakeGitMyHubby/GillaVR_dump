@@ -2,30 +2,29 @@ namespace UnityEngine.Pool;
 
 public class GenericPool`1
 {
-	[CompilerGenerated]
 	private sealed class <>c
 	{
-		public static readonly <>c<TCollection, TItem> <>9; //Field offset: 0x0
+		public static readonly <>c<TManagedElementType, TMarsahlledElementType> <>9; //Field offset: 0x0
 
 		private static <>c() { }
 
 		public <>c() { }
 
-		internal TCollection <.cctor>b__5_0() { }
+		internal TManagedElementType <.cctor>b__5_0() { }
 
-		internal void <.cctor>b__5_1(TCollection l) { }
+		internal void <.cctor>b__5_1(TManagedElementType l) { }
 
 	}
 
-	internal static readonly ObjectPool<T> s_Pool; //Field offset: 0x0
+	internal static readonly ObjectPool<TItem> s_Pool; //Field offset: 0x0
 
 	private static GenericPool`1() { }
 
-	public static T Get() { }
+	public static TItem Get() { }
 
-	public static PooledObject<T> Get(out T value) { }
+	public static PooledObject<TItem> Get(out TItem value) { }
 
-	public static void Release(T toRelease) { }
+	public static void Release(TItem toRelease) { }
 
 }
 

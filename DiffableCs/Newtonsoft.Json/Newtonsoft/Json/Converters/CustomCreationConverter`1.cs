@@ -1,7 +1,5 @@
 namespace Newtonsoft.Json.Converters;
 
-[Nullable(0)]
-[NullableContext(1)]
 public abstract class CustomCreationConverter`1 : JsonConverter
 {
 

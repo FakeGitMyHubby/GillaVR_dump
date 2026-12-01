@@ -1,6 +1,6 @@
 namespace Unity.Properties;
 
-public class IndexedCollectionPropertyBag`2 : T, IEqualityComparer<T>, T, IEqualityComparer<KeyValuePair<Type, XmlRootAttribute>>, T, IEqualityComparer<KeyValuePair<Type, XmlRootAttribute>>, T, IEqualityComparer<Nullable<T>>, T, IEqualityComparer<ValueTuple<Type, string>>, T
+public class IndexedCollectionPropertyBag`2 : PlayFabRequestEvent<GetAssetDownloadUrlRequest>, T, PlayFabRequestEvent<GetBuildAliasRequest>, T, PlayFabRequestEvent<GetBuildRequest>, T, PlayFabRequestEvent<GetCatalogConfigRequest>, T, PlayFabRequestEvent<GetContainerRegistryCredentialsRequest>, T, PlayFabRequestEvent<GetDraftItemRequest>
 {
 	private delegate SetClassValueAction
 	{

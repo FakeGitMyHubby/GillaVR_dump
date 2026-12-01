@@ -1,7 +1,6 @@
 namespace System;
 
-[IsReadOnly]
-public struct byte : T, TElement, T, Key, T, Key
+public struct byte : T, Func<Length, Length, bool>, T, Func<Length, Length, bool>, T, Func<NetworkRunner, SceneRef, NetworkSceneAsyncOp>
 {
 	private readonly byte m_value; //Field offset: 0x0
 
@@ -11,7 +10,6 @@ public struct byte : T, TElement, T, Key, T, Key
 
 	public override bool Equals(object obj) { }
 
-	[NonVersionable]
 	public bool Equals(byte obj) { }
 
 	public override int GetHashCode() { }

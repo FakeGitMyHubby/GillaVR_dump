@@ -1,6 +1,5 @@
 namespace System;
 
-[NonVersionable]
 public struct Nullable`1
 {
 	private readonly bool hasValue; //Field offset: 0x0
@@ -8,7 +7,6 @@ public struct Nullable`1
 
 	public bool HasValue
 	{
-		[NonVersionable]
 		 get { } //Length: 8
 	}
 
@@ -17,24 +15,20 @@ public struct Nullable`1
 		 get { } //Length: 36
 	}
 
-	[NonVersionable]
 	public Nullable`1(T value) { }
 
 	private static object Box(Nullable<T> o) { }
 
 	public override bool Equals(object other) { }
 
-	[NonVersionable]
 	public bool get_HasValue() { }
 
 	public T get_Value() { }
 
 	public override int GetHashCode() { }
 
-	[NonVersionable]
 	public T GetValueOrDefault() { }
 
-	[NonVersionable]
 	public T GetValueOrDefault(T defaultValue) { }
 
 	public override string ToString() { }

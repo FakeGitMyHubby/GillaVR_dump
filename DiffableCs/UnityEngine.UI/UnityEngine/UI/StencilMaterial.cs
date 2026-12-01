@@ -12,8 +12,6 @@ public static class StencilMaterial
 
 	private static StencilMaterial() { }
 
-	[EditorBrowsable(1)]
-	[Obsolete("Use Material.Add instead.", True)]
 	public static Material Add(Material baseMat, int stencilID) { }
 
 	public static Material Add(Material baseMat, int stencilID, StencilOp operation, CompareFunction compareFunction, ColorWriteMask colorWriteMask) { }

@@ -2,7 +2,6 @@ namespace UnityEngine.UIElements.UIR;
 
 internal class CircularRangeBuffer`1 : T
 {
-	[CompilerGenerated]
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
@@ -26,14 +25,11 @@ internal class CircularRangeBuffer`1 : T
 	private int m_Count; //Field offset: 0x0
 	private int m_Wasted; //Field offset: 0x0
 	private int m_Capacity; //Field offset: 0x0
-	[CompilerGenerated]
 	private bool <disposed>k__BackingField; //Field offset: 0x0
 
 	protected bool disposed
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		private set { } //Length: 8
 	}
 
@@ -51,10 +47,8 @@ internal class CircularRangeBuffer`1 : T
 
 	public void Free(int count) { }
 
-	[CompilerGenerated]
 	protected bool get_disposed() { }
 
-	[CompilerGenerated]
 	private void set_disposed(bool value) { }
 
 }

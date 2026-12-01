@@ -13,19 +13,16 @@ public class XmlSchemaType : XmlSchemaAnnotated
 	private XmlSchemaType redefined; //Field offset: 0x88
 	private XmlSchemaContentType contentType; //Field offset: 0x90
 
-	[XmlIgnore]
 	public XmlSchemaType BaseXmlSchemaType
 	{
 		 get { } //Length: 8
 	}
 
-	[XmlIgnore]
 	public XmlSchemaDatatype Datatype
 	{
 		 get { } //Length: 8
 	}
 
-	[XmlIgnore]
 	public XmlSchemaDerivationMethod DerivedBy
 	{
 		 get { } //Length: 8
@@ -37,48 +34,40 @@ public class XmlSchemaType : XmlSchemaAnnotated
 		 set { } //Length: 44
 	}
 
-	[DefaultValue(256)]
-	[XmlAttribute("final")]
 	public XmlSchemaDerivationMethod Final
 	{
 		 get { } //Length: 8
 		 set { } //Length: 8
 	}
 
-	[XmlIgnore]
 	public XmlSchemaDerivationMethod FinalResolved
 	{
 		 get { } //Length: 8
 	}
 
-	[XmlIgnore]
 	public virtual bool IsMixed
 	{
 		 get { } //Length: 8
 		 set { } //Length: 4
 	}
 
-	[XmlAttribute("name")]
 	public string Name
 	{
 		 get { } //Length: 8
 		 set { } //Length: 8
 	}
 
-	[XmlIgnore]
 	internal override string NameAttribute
 	{
 		 get { } //Length: 8
 		 set { } //Length: 8
 	}
 
-	[XmlIgnore]
 	public XmlQualifiedName QualifiedName
 	{
 		 get { } //Length: 24
 	}
 
-	[XmlIgnore]
 	internal XmlSchemaType Redefined
 	{
 		 get { } //Length: 8
@@ -90,13 +79,11 @@ public class XmlSchemaType : XmlSchemaAnnotated
 		 get { } //Length: 8
 	}
 
-	[XmlIgnore]
 	public XmlTypeCode TypeCode
 	{
 		 get { } //Length: 180
 	}
 
-	[XmlIgnore]
 	internal XmlValueConverter ValueConverter
 	{
 		 get { } //Length: 120

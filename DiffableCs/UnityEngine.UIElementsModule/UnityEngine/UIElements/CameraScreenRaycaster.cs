@@ -2,7 +2,6 @@ namespace UnityEngine.UIElements;
 
 internal class CameraScreenRaycaster : T
 {
-	[CompilerGenerated]
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
@@ -19,7 +18,7 @@ internal class CameraScreenRaycaster : T
 
 	}
 
-	public class CameraRayEnumerator : U, T, U, T, T2
+	public class CameraRayEnumerator : IEnumerator<TSource>, T, IEnumerator<TSource>, T, IEnumerator<TSource>
 	{
 		private Camera[] m_Cameras; //Field offset: 0x10
 		private int m_LayerMask; //Field offset: 0x18

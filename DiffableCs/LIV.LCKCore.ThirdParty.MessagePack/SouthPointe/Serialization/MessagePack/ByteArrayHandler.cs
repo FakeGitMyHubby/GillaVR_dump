@@ -1,6 +1,6 @@
 namespace SouthPointe.Serialization.MessagePack;
 
-public class ByteArrayHandler : IEquatable<T>
+public class ByteArrayHandler : T
 {
 
 	public ByteArrayHandler() { }

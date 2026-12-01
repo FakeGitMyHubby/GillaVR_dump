@@ -1,6 +1,6 @@
 namespace System.Linq.Expressions;
 
-internal sealed class InstanceMethodCallExpression3 : InstanceMethodCallExpression, T
+internal sealed class InstanceMethodCallExpression3 : InstanceMethodCallExpression, List<PushNotificationRegistrationModel>
 {
 	private object _arg0; //Field offset: 0x20
 	private readonly Expression _arg1; //Field offset: 0x28

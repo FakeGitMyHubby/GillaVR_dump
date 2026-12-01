@@ -2,7 +2,7 @@ namespace System;
 
 internal class TypeSpec
 {
-	private class Display : ATypeName, T, T, TKey
+	private class Display : ATypeName, IComparer<U>, T, IComparer<U>
 	{
 		private string displayName; //Field offset: 0x10
 		private string internal_name; //Field offset: 0x18

@@ -1,11 +1,7 @@
 namespace Unity.Collections.LowLevel.Unsafe;
 
-[DebuggerDisplay("Length = {Length}, IsCreated = {IsCreated}")]
-[DebuggerTypeProxy(typeof(UnsafeBitArrayDebugView))]
-[GenerateTestsForBurstCompatibility]
-public struct UnsafeBitArray : Func<SubsystemEntry<TInitDelegate, TCleanupDelegate>, TInitDelegate>, T
+public struct UnsafeBitArray : T, List<double>
 {
-	[GenerateTestsForBurstCompatibility]
 	public struct Reader
 	{
 		public readonly byte* Ptr; //Field offset: 0x0
@@ -21,30 +17,23 @@ public struct UnsafeBitArray : Func<SubsystemEntry<TInitDelegate, TCleanupDelega
 
 		public Reader(void* ptr, int length) { }
 
-		[Conditional("ENABLE_UNITY_COLLECTIONS_CHECKS")]
-		[Conditional("UNITY_DOTS_DEBUG")]
 		private void CheckBounds(int structSize) { }
 
 		public bool get_EndOfBuffer() { }
 
-		[GenerateTestsForBurstCompatibility(GenericTypeArguments = new IL2CPP_TYPE_IL2CPP_TYPE_INDEX[] {typeof(int)})]
 		public void ReadNext(out T value) { }
 
-		[GenerateTestsForBurstCompatibility(GenericTypeArguments = new IL2CPP_TYPE_IL2CPP_TYPE_INDEX[] {typeof(int)})]
 		public T ReadNext() { }
 
 		public void* ReadNext(int structSize) { }
 
-		[GenerateTestsForBurstCompatibility(GenericTypeArguments = new IL2CPP_TYPE_IL2CPP_TYPE_INDEX[] {typeof(int)})]
 		public void ReadNext(out NativeArray<T> value, AllocatorHandle allocator) { }
 
-		[GenerateTestsForBurstCompatibility(GenericTypeArguments = new IL2CPP_TYPE_IL2CPP_TYPE_INDEX[] {typeof(int)})]
 		public void* ReadNextArray(out int length) { }
 
 	}
 
 	public const int MaxCapacity = null; //Field offset: 0x0
-	[NativeDisableUnsafePtrRestriction]
 	public ulong* Ptr; //Field offset: 0x0
 	public int Length; //Field offset: 0x8
 	public int Capacity; //Field offset: 0xC
@@ -52,13 +41,11 @@ public struct UnsafeBitArray : Func<SubsystemEntry<TInitDelegate, TCleanupDelega
 
 	public bool IsCreated
 	{
-		[IsReadOnly]
 		 get { } //Length: 16
 	}
 
 	public bool IsEmpty
 	{
-		[IsReadOnly]
 		 get { } //Length: 32
 	}
 
@@ -70,24 +57,14 @@ public struct UnsafeBitArray : Func<SubsystemEntry<TInitDelegate, TCleanupDelega
 
 	public ReadOnly AsReadOnly() { }
 
-	[Conditional("ENABLE_UNITY_COLLECTIONS_CHECKS")]
-	[Conditional("UNITY_DOTS_DEBUG")]
 	private void CheckArgs(int pos, int numBits) { }
 
-	[Conditional("ENABLE_UNITY_COLLECTIONS_CHECKS")]
-	[Conditional("UNITY_DOTS_DEBUG")]
 	private static void CheckArgsCopy(ref UnsafeBitArray dstBitArray, int dstPos, ref UnsafeBitArray srcBitArray, int srcPos, int numBits) { }
 
-	[Conditional("ENABLE_UNITY_COLLECTIONS_CHECKS")]
-	[Conditional("UNITY_DOTS_DEBUG")]
 	private void CheckArgsPosCount(int begin, int count, int numBits) { }
 
-	[Conditional("ENABLE_UNITY_COLLECTIONS_CHECKS")]
-	[Conditional("UNITY_DOTS_DEBUG")]
 	private void CheckArgsUlong(int pos, int numBits) { }
 
-	[Conditional("ENABLE_UNITY_COLLECTIONS_CHECKS")]
-	[Conditional("UNITY_DOTS_DEBUG")]
 	private static void CheckSizeMultipleOf8(int sizeInBytes) { }
 
 	public void Clear() { }
@@ -110,10 +87,8 @@ public struct UnsafeBitArray : Func<SubsystemEntry<TInitDelegate, TCleanupDelega
 
 	internal static void Free(UnsafeBitArray* data, AllocatorHandle allocator) { }
 
-	[IsReadOnly]
 	public bool get_IsCreated() { }
 
-	[IsReadOnly]
 	public bool get_IsEmpty() { }
 
 	public ulong GetBits(int pos, int numBits = null) { }

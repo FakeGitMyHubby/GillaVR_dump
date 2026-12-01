@@ -1,6 +1,6 @@
 namespace UnityEngine.Rendering;
 
-internal struct InstanceCullerSplitDebugArray : T
+internal struct InstanceCullerSplitDebugArray : List<DropdownItem>
 {
 	private enum CrossFadeType : int
 	{

@@ -112,8 +112,6 @@ internal class RuntimeFieldInfo : RtFieldInfo, T
 
 	public override void SetValue(object obj, object val, BindingFlags invokeAttr, Binder binder, CultureInfo culture) { }
 
-	[DebuggerHidden]
-	[DebuggerStepThrough]
 	public override void SetValueDirect(TypedReference obj, object value) { }
 
 	private static void SetValueInternal(FieldInfo fi, object obj, object value) { }
@@ -122,8 +120,6 @@ internal class RuntimeFieldInfo : RtFieldInfo, T
 
 	internal override object UnsafeGetValue(object obj) { }
 
-	[DebuggerHidden]
-	[DebuggerStepThrough]
 	internal override void UnsafeSetValue(object obj, object value, BindingFlags invokeAttr, Binder binder, CultureInfo culture) { }
 
 }

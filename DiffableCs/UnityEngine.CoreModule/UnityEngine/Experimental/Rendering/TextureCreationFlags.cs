@@ -1,6 +1,5 @@
 namespace UnityEngine.Experimental.Rendering;
 
-[Flags]
 public enum TextureCreationFlags : int
 {
 	None = null,

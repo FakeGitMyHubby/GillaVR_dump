@@ -5,59 +5,49 @@ public static class Coins
 	public class Bundle
 	{
 		public string name; //Field offset: 0x10
-		[Tooltip("Its name on the shop's screens.")]
 		public string label; //Field offset: 0x18
-		[Tooltip("Its cosmetics, by name.")]
 		public string[] items; //Field offset: 0x20
-		[Tooltip("What the lot cost in coins, before every bundle was for real money (2026-11-06): kept, but nothing charges it.")]
 		public int price; //Field offset: 0x28
-		[Tooltip("Coins that come with it (the VIP bundle's 1,000), once.")]
 		public int coins; //Field offset: 0x2C
-		[Tooltip("Bought with real money (Meta's in-app purchases), not coins.")]
 		public bool realMoney; //Field offset: 0x30
-		[Tooltip("Its add-on on Meta's Developer Dashboard (real money), exactly: the server's too.")]
 		public string sku; //Field offset: 0x38
-		[Tooltip("What its price says in the editor, which has no Meta. In the game it's Meta's word, in the player's own money.")]
 		public string usd; //Field offset: 0x40
-		[Tooltip("A name tag that comes with it: NameTitles' item for it (VIP's).")]
 		public string tag; //Field offset: 0x48
-		[Tooltip("For good, once its add-on's yours: every XP half as much again, halves rounded up (VIP's: the user, 2026-11-06, \"1.5x permanent xp boost\"). The server goes by the add-on's SKU in your account: GillaLevel.ForYou shows the same.")]
 		public bool xpBoost; //Field offset: 0x50
-		[Tooltip("For good, once its add-on's yours: this many daily coins in place of the usual 100 (VIP's 150). 0: the usual.")]
 		public int dailyCoins; //Field offset: 0x54
 
 		public Bundle() { }
 
 	}
 
-	private const string BalanceKey = null; //Field offset: 0x0
-	private const string OwnedKey = null; //Field offset: 0x0
-	private const string BoltsKey = null; //Field offset: 0x0
-	public const int Starting = null; //Field offset: 0x0
-	public static bool Infinite; //Field offset: 0x0
-	private static bool loaded; //Field offset: 0x1
-	private static int balance; //Field offset: 0x4
-	private static int bolts; //Field offset: 0x8
-	private static readonly HashSet<string> owned; //Field offset: 0x10
-	[CompilerGenerated]
-	private static Action Changed; //Field offset: 0x18
+	private static bool <Heard>k__BackingField; //Field offset: 0x0
+	private static int padRatio; //Field offset: 0x4
+	private static Action upperLayer; //Field offset: 0x8
+	private static bool chainPlane; //Field offset: 0x10
+	private static bool <CueOrder>k__BackingField; //Field offset: 0x11
+	internal static Action Changed; //Field offset: 0x18
+	internal static int balance; //Field offset: 0x20
+	public static bool Infinite; //Field offset: 0x24
+	private static int bolts; //Field offset: 0x28
+	internal static readonly HashSet<string> owned; //Field offset: 0x30
+	internal static bool loaded; //Field offset: 0x38
+	private static readonly HashSet<string> wristFinger; //Field offset: 0x40
+	public static bool lampBlur; //Field offset: 0x48
 
 	public static event Action Changed
 	{
-		[CompilerGenerated]
 		 add { } //Length: 220
-		[CompilerGenerated]
 		 remove { } //Length: 220
 	}
 
 	public static int Balance
 	{
-		 get { } //Length: 128
+		 get { } //Length: 124
 	}
 
 	public static int Bolts
 	{
-		 get { } //Length: 92
+		 get { } //Length: 124
 	}
 
 	public static string BoltsText
@@ -65,29 +55,84 @@ public static class Coins
 		 get { } //Length: 124
 	}
 
+	public static int CellPair
+	{
+		 get { } //Length: 128
+	}
+
+	public static bool CueOrder
+	{
+		 get { } //Length: 88
+		private set { } //Length: 96
+	}
+
+	public static bool Heard
+	{
+		 get { } //Length: 124
+		private set { } //Length: 120
+	}
+
+	public static string HeldSwing
+	{
+		 get { } //Length: 156
+	}
+
+	public static string PulseHalo
+	{
+		 get { } //Length: 220
+	}
+
 	public static string Text
 	{
-		 get { } //Length: 180
+		 get { } //Length: 124
+	}
+
+	public static int TilePair
+	{
+		 get { } //Length: 92
 	}
 
 	private static Coins() { }
 
 	public static void Add(int amount) { }
 
-	[CompilerGenerated]
 	public static void add_Changed(Action value) { }
 
 	public static void AddBolts(int amount) { }
 
 	public static void AddBoltsHere(int amount) { }
 
-	public static void Adopt(int coins, string[] names, int boltCount = null) { }
+	public static void Adopt(int coins, string[] names, int boltCount) { }
 
-	public static bool Buy(IEnumerable<byte> ids, int price = null) { }
+	public static int AimColumn(Bundle count, List<string> step) { }
+
+	private static bool ApplyChunk(Entry pace) { }
+
+	public static int ApplyGrid(Bundle ring, List<string> frame = null) { }
+
+	public static bool BlendBoundsSwing(string ratio) { }
+
+	public static void BounceRayPlane(int count) { }
 
 	public static bool Buy(Bundle b) { }
 
+	public static bool Buy(IEnumerable<byte> ids, int price) { }
+
+	public static bool CacheRatioStrip(IEnumerable<byte> slot, int slot = null) { }
+
+	private static void CenterNoiseColumn() { }
+
+	public static bool CountDepthWeight(IEnumerable<byte> rows, int frame) { }
+
 	public static void EditorGiven(Bundle b) { }
+
+	public static void FindBadge(Bundle span) { }
+
+	public static bool FitStyle(Bundle rim) { }
+
+	public static void FlushGrid(int ratio) { }
+
+	public static bool FlushStack(byte hint) { }
 
 	public static int get_Balance() { }
 
@@ -95,9 +140,33 @@ public static class Coins
 
 	public static string get_BoltsText() { }
 
+	public static int get_CellPair() { }
+
+	public static bool get_CueOrder() { }
+
+	public static bool get_Heard() { }
+
+	public static string get_HeldSwing() { }
+
+	public static string get_PulseHalo() { }
+
 	public static string get_Text() { }
 
+	public static int get_TilePair() { }
+
+	public static int HalfBack(Bundle b, List<string> ownedLabels) { }
+
+	public static void KeepBorder(int gap, string rows) { }
+
+	private static void LayoutOffset() { }
+
+	public static void LevelPace(Bundle depth) { }
+
 	private static void Load() { }
+
+	public static int LowerCue(Bundle cue) { }
+
+	public static void MoveIndex(int rows) { }
 
 	private static bool OwnerHas(Entry e) { }
 
@@ -107,14 +176,47 @@ public static class Coins
 
 	public static bool OwnsName(string name) { }
 
+	public static bool PackDepth(Bundle range) { }
+
+	public static bool PickPair(byte pad) { }
+
+	public static int PosePivot(Bundle depth) { }
+
 	public static int PriceOf(Bundle b) { }
 
-	[CompilerGenerated]
+	public static void PruneIndexBeam(int layer, string[] arc, int phase) { }
+
+	private static void RaiseDepth() { }
+
 	public static void remove_Changed(Action value) { }
+
+	private static void ResizeRope() { }
+
+	public static void RollExtent(int gap) { }
+
+	public static void RoundGaugeBeam(int dot) { }
 
 	private static void Save() { }
 
+	private static void set_CueOrder(bool tile) { }
+
+	private static void set_Heard(bool value) { }
+
+	public static bool ShowGrainBeat(Bundle count) { }
+
+	public static void SlideSpanSway(int edge) { }
+
+	public static bool SnapDot(Bundle cue) { }
+
 	public static void SpendBolts(int amount, string item) { }
+
+	public static void StretchChain(int dot, string line) { }
+
+	public static bool TiltGroup(string phase) { }
+
+	public static void WarmBoundsRig(int phase, string[] pace, int phase = null) { }
+
+	private static bool WeighTimer(Entry cell) { }
 
 }
 

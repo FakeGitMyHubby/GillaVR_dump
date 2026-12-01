@@ -1,8 +1,6 @@
 namespace UnityEngine.InputSystem.XR;
 
-[AddComponentMenu("XR/Tracked Pose Driver (Input System)")]
-[HelpURL("https://docs.unity3d.com/Packages/com.unity.inputsystem@1.19/manual/TrackedInputDevices.html#tracked-pose-driver")]
-public class TrackedPoseDriver : MonoBehaviour, T
+public class TrackedPoseDriver : MonoBehaviour, IEquatable<int4>
 {
 	public class PlayerLeftEvent
 	{
@@ -11,7 +9,6 @@ public class TrackedPoseDriver : MonoBehaviour, T
 
 	}
 
-	[Flags]
 	private enum TrackingStates : int
 	{
 		None = null,
@@ -26,23 +23,11 @@ public class TrackedPoseDriver : MonoBehaviour, T
 		PositionOnly = null,
 	}
 
-	[SerializeField]
-	[Tooltip("Which Transform properties to update.")]
 	private TrackingType m_TrackingType; //Field offset: 0x20
-	[SerializeField]
-	[Tooltip("Updates the Transform properties after these phases of Input System event processing.")]
 	private UpdateType m_UpdateType; //Field offset: 0x24
-	[SerializeField]
-	[Tooltip("Ignore Tracking State and always treat the input pose as valid.")]
 	private bool m_IgnoreTrackingState; //Field offset: 0x28
-	[SerializeField]
-	[Tooltip("The input action to read the position value of a tracked device. Must be a Vector 3 control type.")]
 	private InputActionProperty m_PositionInput; //Field offset: 0x30
-	[SerializeField]
-	[Tooltip("The input action to read the rotation value of a tracked device. Must be a Quaternion control type.")]
 	private InputActionProperty m_RotationInput; //Field offset: 0x48
-	[SerializeField]
-	[Tooltip("The input action to read the tracking state value of a tracked device. Identifies if position and rotation have valid data. Must be an Integer control type.")]
 	private InputActionProperty m_TrackingStateInput; //Field offset: 0x60
 	private Vector3 m_CurrentPosition; //Field offset: 0x78
 	private Quaternion m_CurrentRotation; //Field offset: 0x84
@@ -51,13 +36,7 @@ public class TrackedPoseDriver : MonoBehaviour, T
 	private bool m_PositionBound; //Field offset: 0x99
 	private bool m_TrackingStateBound; //Field offset: 0x9A
 	private bool m_IsFirstUpdate; //Field offset: 0x9B
-	[HideInInspector]
-	[Obsolete]
-	[SerializeField]
 	private InputAction m_PositionAction; //Field offset: 0xA0
-	[HideInInspector]
-	[Obsolete]
-	[SerializeField]
 	private InputAction m_RotationAction; //Field offset: 0xA8
 
 	public bool ignoreTrackingState

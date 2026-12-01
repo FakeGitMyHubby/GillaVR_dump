@@ -1,6 +1,6 @@
 namespace Fusion;
 
-public interface IAfterAllTicks : Action<ILckCamera>
+public interface IAfterAllTicks : T
 {
 
 	public void AfterAllTicks(bool resimulation, int tickCount) { }

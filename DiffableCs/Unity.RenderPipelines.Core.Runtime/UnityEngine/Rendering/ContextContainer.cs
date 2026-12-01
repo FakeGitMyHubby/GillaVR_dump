@@ -1,8 +1,7 @@
 namespace UnityEngine.Rendering;
 
-public class ContextContainer : T
+public class ContextContainer : IEquatable<T>
 {
-	[CompilerGenerated]
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
@@ -33,13 +32,13 @@ public class ContextContainer : T
 
 	private bool Contains(uint typeId) { }
 
-	public T Create() { }
+	public CBType Create() { }
 
 	private T CreateAndGetData(uint typeId) { }
 
 	public void Dispose() { }
 
-	public T Get() { }
+	public CBType Get() { }
 
 	public T GetOrCreate() { }
 

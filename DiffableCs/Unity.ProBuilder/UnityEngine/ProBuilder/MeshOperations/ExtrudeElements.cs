@@ -1,9 +1,7 @@
 namespace UnityEngine.ProBuilder.MeshOperations;
 
-[Extension]
 public static class ExtrudeElements
 {
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass27_0
 	{
 		public HashSet<int> common; //Field offset: 0x10
@@ -19,16 +17,12 @@ public static class ExtrudeElements
 	}
 
 
-	[Extension]
 	public static List<Face> DetachFaces(ProBuilderMesh mesh, IEnumerable<Face> faces) { }
 
-	[Extension]
 	public static List<Face> DetachFaces(ProBuilderMesh mesh, IEnumerable<Face> faces, bool deleteSourceFaces) { }
 
-	[Extension]
 	public static Face[] Extrude(ProBuilderMesh mesh, IEnumerable<Face> faces, ExtrudeMethod method, float distance) { }
 
-	[Extension]
 	public static Edge[] Extrude(ProBuilderMesh mesh, IEnumerable<Edge> edges, float distance, bool extrudeAsGroup, bool enableManifoldExtrude) { }
 
 	private static Face[] ExtrudeAsGroups(ProBuilderMesh mesh, IEnumerable<Face> faces, bool compensateAngleVertexDistance, float distance) { }

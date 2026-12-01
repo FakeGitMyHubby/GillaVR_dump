@@ -2,7 +2,17 @@
 
 public static class GillaSplashLayout
 {
-	[CompilerGenerated]
+	private sealed class <>c__DisplayClass104_0
+	{
+		public int[] counts; //Field offset: 0x10
+		public int most; //Field offset: 0x18
+
+		public <>c__DisplayClass104_0() { }
+
+		internal bool <BeginGame>b__0(int i) { }
+
+	}
+
 	private struct <>c__DisplayClass17_0
 	{
 		public Random rng; //Field offset: 0x0
@@ -12,18 +22,6 @@ public static class GillaSplashLayout
 		public float hi; //Field offset: 0x18
 		public Rect w; //Field offset: 0x1C
 		public Hall hall; //Field offset: 0x30
-
-	}
-
-	[CompilerGenerated]
-	private sealed class <>c__DisplayClass99_0
-	{
-		public int map; //Field offset: 0x10
-		public GillaSplashGame <>4__this; //Field offset: 0x18
-
-		public <>c__DisplayClass99_0() { }
-
-		internal bool <VotesFor>b__0(KeyValuePair<PlayerRef, byte> kv) { }
 
 	}
 
@@ -56,21 +54,14 @@ public static class GillaSplashLayout
 	}
 
 	public static readonly Kind[] Kinds; //Field offset: 0x0
-	public const int Styles = null; //Field offset: 0x0
-	public const int MostInAHall = null; //Field offset: 0x0
-	private const float Grid = null; //Field offset: 0x0
-	private const float YawStep = null; //Field offset: 0x0
 	private static readonly string[][][] Picks; //Field offset: 0x8
 
 	private static GillaSplashLayout() { }
 
-	[CompilerGenerated]
 	internal static Vector2 <LayHall>g__Middle|17_2(int i, ref <>c__DisplayClass17_1 unnamed_param_1) { }
 
-	[CompilerGenerated]
 	internal static bool <LayHall>g__Place|17_1(Vector2[] from, Vector2 at, float heading, ref <>c__DisplayClass17_0 unnamed_param_3, ref <>c__DisplayClass17_1 unnamed_param_4) { }
 
-	[CompilerGenerated]
 	internal static float <LayHall>g__R|17_0(float a, float b, ref <>c__DisplayClass17_0 unnamed_param_2) { }
 
 	public static float Apart(Vector2[] p, Vector2[] q) { }

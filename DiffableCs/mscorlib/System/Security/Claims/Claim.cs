@@ -49,7 +49,6 @@ public class Claim
 
 	public string get_Value() { }
 
-	[OnDeserialized]
 	private void OnDeserializedMethod(StreamingContext context) { }
 
 	internal void set_Subject(ClaimsIdentity value) { }

@@ -4,16 +4,11 @@ internal class GregorianCalendarHelper
 {
 	internal static readonly int[] DaysToMonth365; //Field offset: 0x0
 	internal static readonly int[] DaysToMonth366; //Field offset: 0x8
-	[OptionalField(VersionAdded = 1)]
 	internal int m_maxYear; //Field offset: 0x10
-	[OptionalField(VersionAdded = 1)]
 	internal int m_minYear; //Field offset: 0x14
 	internal Calendar m_Cal; //Field offset: 0x18
-	[OptionalField(VersionAdded = 1)]
 	internal EraInfo[] m_EraInfo; //Field offset: 0x20
-	[OptionalField(VersionAdded = 1)]
 	internal int[] m_eras; //Field offset: 0x28
-	[OptionalField(VersionAdded = 1)]
 	internal DateTime m_minDate; //Field offset: 0x30
 
 	public int[] Eras

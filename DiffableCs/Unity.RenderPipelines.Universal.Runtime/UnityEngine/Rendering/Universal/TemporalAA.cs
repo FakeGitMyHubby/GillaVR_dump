@@ -2,7 +2,6 @@ namespace UnityEngine.Rendering.Universal;
 
 public static class TemporalAA
 {
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass2_0
 	{
 		public string path; //Field offset: 0x10
@@ -28,23 +27,11 @@ public static class TemporalAA
 
 	public struct Settings
 	{
-		[FormerlySerializedAs("quality")]
-		[SerializeField]
 		internal TemporalAAQuality m_Quality; //Field offset: 0x0
-		[FormerlySerializedAs("frameInfluence")]
-		[SerializeField]
 		internal float m_FrameInfluence; //Field offset: 0x4
-		[FormerlySerializedAs("jitterScale")]
-		[SerializeField]
 		internal float m_JitterScale; //Field offset: 0x8
-		[FormerlySerializedAs("mipBias")]
-		[SerializeField]
 		internal float m_MipBias; //Field offset: 0xC
-		[FormerlySerializedAs("varianceClampScale")]
-		[SerializeField]
 		internal float m_VarianceClampScale; //Field offset: 0x10
-		[FormerlySerializedAs("contrastAdaptiveSharpening")]
-		[SerializeField]
 		internal float m_ContrastAdaptiveSharpening; //Field offset: 0x14
 		internal int resetHistoryFrames; //Field offset: 0x18
 		internal int jitterFrameCountOffset; //Field offset: 0x1C

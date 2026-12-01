@@ -7,7 +7,6 @@ internal struct TimeAdjustment
 
 	public TimeAdjustment(Tick tick, double total) { }
 
-	[IsReadOnly]
 	public override string ToString() { }
 
 }

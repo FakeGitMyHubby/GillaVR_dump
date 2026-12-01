@@ -1,8 +1,6 @@
 namespace System.Runtime.Remoting.Messaging;
 
-[CLSCompliant(False)]
-[ComVisible(True)]
-public class MethodCall : T, T, T, TValue, T
+public class MethodCall : T, IDictionary<TValue, TDictionary>, T, IDictionary<MemberInfo, GetDelegate>, T
 {
 	private string _uri; //Field offset: 0x10
 	private string _typeName; //Field offset: 0x18

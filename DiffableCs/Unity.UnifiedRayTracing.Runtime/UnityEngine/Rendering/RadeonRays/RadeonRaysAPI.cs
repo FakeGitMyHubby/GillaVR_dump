@@ -1,6 +1,6 @@
 namespace UnityEngine.Rendering.RadeonRays;
 
-internal class RadeonRaysAPI : IEnumerator<Task>
+internal class RadeonRaysAPI : T
 {
 	public const Target BufferTarget = null; //Field offset: 0x0
 	private readonly HlbvhBuilder buildBvh; //Field offset: 0x10

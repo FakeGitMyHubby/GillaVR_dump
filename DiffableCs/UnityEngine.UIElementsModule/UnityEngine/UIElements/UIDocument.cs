@@ -1,10 +1,5 @@
 namespace UnityEngine.UIElements;
 
-[AddComponentMenu("UI Toolkit/Legacy/UI Document (UI Toolkit)")]
-[DefaultExecutionOrder(-100)]
-[DisallowMultipleComponent]
-[ExecuteAlways]
-[HelpURL("UIE-get-started-with-runtime-ui")]
 public sealed class UIDocument : MonoBehaviour, T
 {
 	internal const string k_RootStyleClassName = null; //Field offset: 0x0
@@ -14,36 +9,23 @@ public sealed class UIDocument : MonoBehaviour, T
 	private static int s_CurrentUIDocumentCounter; //Field offset: 0x0
 	internal static int EnabledDocumentCount; //Field offset: 0x4
 	internal readonly int m_UIDocumentCreationIndex; //Field offset: 0x20
-	[SerializeField]
 	private PanelSettings m_PanelSettings; //Field offset: 0x28
 	private PanelSettings m_PreviousPanelSettings; //Field offset: 0x30
-	[SerializeField]
 	private UIDocument m_ParentUI; //Field offset: 0x38
 	private PanelComponentList m_ChildrenContent; //Field offset: 0x40
 	private List<IPanelComponent> m_ChildrenContentCopy; //Field offset: 0x48
-	[SerializeField]
 	private VisualTreeAsset sourceAsset; //Field offset: 0x50
 	private UIDocumentRootElement m_RootVisualElement; //Field offset: 0x58
-	[CompilerGenerated]
 	private VisualElementFocusRing <UnityEngine.UIElements.IPanelComponent.focusRing>k__BackingField; //Field offset: 0x60
 	private int m_SoftPointerCaptures; //Field offset: 0x68
 	private int m_FirstChildInsertIndex; //Field offset: 0x6C
-	[SerializeField]
 	private float m_SortingOrder; //Field offset: 0x70
-	[SerializeField]
 	private Position m_Position; //Field offset: 0x74
-	[SerializeField]
 	private WorldSpaceSizeMode m_WorldSpaceSizeMode; //Field offset: 0x78
-	[SerializeField]
 	private float m_WorldSpaceWidth; //Field offset: 0x7C
-	[SerializeField]
 	private float m_WorldSpaceHeight; //Field offset: 0x80
-	[SerializeField]
 	private PivotReferenceSize m_PivotReferenceSize; //Field offset: 0x84
-	[SerializeField]
 	private Pivot m_Pivot; //Field offset: 0x88
-	[HideInInspector]
-	[SerializeField]
 	private BoxCollider m_WorldSpaceCollider; //Field offset: 0x90
 	private bool m_RootHasWorldTransform; //Field offset: 0x98
 
@@ -121,9 +103,7 @@ public sealed class UIDocument : MonoBehaviour, T
 
 	private VisualElementFocusRing UnityEngine.UIElements.IPanelComponent.focusRing
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		 set { } //Length: 8
 	}
 
@@ -272,7 +252,6 @@ public sealed class UIDocument : MonoBehaviour, T
 
 	private int UnityEngine.UIElements.IPanelComponent.get_creationIndex() { }
 
-	[CompilerGenerated]
 	private VisualElementFocusRing UnityEngine.UIElements.IPanelComponent.get_focusRing() { }
 
 	private GameObject UnityEngine.UIElements.IPanelComponent.get_gameObject() { }
@@ -295,7 +274,6 @@ public sealed class UIDocument : MonoBehaviour, T
 
 	private void UnityEngine.UIElements.IPanelComponent.PerformValidation(bool forced) { }
 
-	[CompilerGenerated]
 	private void UnityEngine.UIElements.IPanelComponent.set_focusRing(VisualElementFocusRing value) { }
 
 	private void UnityEngine.UIElements.IPanelComponent.set_softPointerCaptures(int value) { }

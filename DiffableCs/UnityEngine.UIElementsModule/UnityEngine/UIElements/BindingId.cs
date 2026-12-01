@@ -1,6 +1,5 @@
 namespace UnityEngine.UIElements;
 
-[IsReadOnly]
 public struct BindingId : T
 {
 	public static readonly BindingId Invalid; //Field offset: 0x0

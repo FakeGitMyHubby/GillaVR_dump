@@ -1,9 +1,6 @@
 namespace Unity.Mathematics;
 
-[DebuggerTypeProxy(typeof(DebuggerProxy))]
-[DefaultMember("Item")]
-[Il2CppEagerStaticClassConstruction]
-public struct int3 : IEquatable<StyleEnum<T>>, T
+public struct int3 : T, PlayFabRequestEvent<LoginWithOpenIdConnectRequest>
 {
 	internal sealed class DebuggerProxy
 	{

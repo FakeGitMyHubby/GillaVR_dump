@@ -1,10 +1,8 @@
 namespace Unity.U2D.Physics;
 
-[IsReadOnly]
-[MovedFrom(True, "UnityEngine.LowLevelPhysics2D", "UnityEngine.Physics2DModule", null)]
-public struct PhysicsJoint : T
+public struct PhysicsJoint : PlayFabRequestEvent<GetTelemetryKeyRequest>
 {
-	internal struct PhysicsBuffer : IEquatable<T>
+	internal struct PhysicsBuffer : T
 	{
 		private nint m_Buffer; //Field offset: 0x0
 		private int m_Size; //Field offset: 0x8
@@ -12,13 +10,11 @@ public struct PhysicsJoint : T
 
 		public bool isEmpty
 		{
-			[IsReadOnly]
 			 get { } //Length: 16
 		}
 
 		public bool isValid
 		{
-			[IsReadOnly]
 			 get { } //Length: 16
 		}
 
@@ -26,22 +22,16 @@ public struct PhysicsJoint : T
 
 		public void Dispose() { }
 
-		[IsReadOnly]
 		public bool get_isEmpty() { }
 
-		[IsReadOnly]
 		public bool get_isValid() { }
 
-		[IsReadOnly]
-		public NativeArray<T> ToNativeArray() { }
+		public NativeArray<TKey> ToNativeArray() { }
 
-		[IsReadOnly]
 		public ReadOnlySpan<T> ToReadOnlySpan() { }
 
-		[IsReadOnly]
-		public Span<T> ToSpan() { }
+		public Span<TValue> ToSpan() { }
 
-		[IsReadOnly]
 		public override string ToString() { }
 
 	}

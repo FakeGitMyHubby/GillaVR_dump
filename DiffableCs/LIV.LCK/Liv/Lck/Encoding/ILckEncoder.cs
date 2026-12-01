@@ -1,6 +1,6 @@
 namespace Liv.Lck.Encoding;
 
-internal interface ILckEncoder : IComparable<Panel>
+internal interface ILckEncoder : T
 {
 
 	public LckResult AcquireEncoder(EncoderConsumer consumer, CameraTrackDescriptor descriptor, IEnumerable<LckEncodedPacketHandler> handlers) { }

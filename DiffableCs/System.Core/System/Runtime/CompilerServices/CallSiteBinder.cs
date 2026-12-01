@@ -2,10 +2,9 @@ namespace System.Runtime.CompilerServices;
 
 public abstract class CallSiteBinder
 {
-	[CompilerGenerated]
 	private sealed class <>c
 	{
-		public static readonly <>c<T> <>9; //Field offset: 0x0
+		public static readonly <>c<TKey> <>9; //Field offset: 0x0
 		public static Converter<ParameterInfo, ParameterExpression> <>9__20_0; //Field offset: 0x0
 		public static Converter<ParameterExpression, Expression> <>9__20_1; //Field offset: 0x0
 		public static Converter<ParameterInfo, ParameterExpression> <>9__21_0; //Field offset: 0x0
@@ -22,13 +21,11 @@ public abstract class CallSiteBinder
 
 	}
 
-	[CompilerGenerated]
 	private static readonly LabelTarget <UpdateLabel>k__BackingField; //Field offset: 0x0
 	internal Dictionary<Type, object> Cache; //Field offset: 0x10
 
 	public static LabelTarget UpdateLabel
 	{
-		[CompilerGenerated]
 		 get { } //Length: 88
 	}
 
@@ -44,7 +41,6 @@ public abstract class CallSiteBinder
 
 	protected void CacheTarget(T target) { }
 
-	[CompilerGenerated]
 	public static LabelTarget get_UpdateLabel() { }
 
 	internal RuleCache<T> GetRuleCache() { }

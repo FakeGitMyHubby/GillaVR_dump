@@ -2,8 +2,7 @@ namespace UnityEngine.InputSystem.Controls;
 
 public class AxisControl
 {
-	[CompilerGenerated]
-	private sealed class <get_patterns>d__4 : Action<T>, T, Action<T>, T, Action<T>
+	private sealed class <get_patterns>d__4 : T, IList<AchievementDefinition>, T, IList<BezierPoint>, T
 	{
 		private int <>1__state; //Field offset: 0x10
 		private KeyValuePair<string, object> <>2__current; //Field offset: 0x18
@@ -15,37 +14,28 @@ public class AxisControl
 
 		private KeyValuePair<string, object> System.Collections.Generic.IEnumerator<System.Collections.Generic.KeyValuePair<System.String,System.Object>>.Current
 		{
-			[DebuggerHidden]
 			 get { } //Length: 12
 		}
 
 		private object System.Collections.IEnumerator.Current
 		{
-			[DebuggerHidden]
 			 get { } //Length: 92
 		}
 
-		[DebuggerHidden]
 		public <get_patterns>d__4(int <>1__state) { }
 
 		private bool MoveNext() { }
 
-		[DebuggerHidden]
 		private IEnumerator<KeyValuePair<string, object>> System.Collections.Generic.IEnumerable<System.Collections.Generic.KeyValuePair<System.String,System.Object>>.GetEnumerator() { }
 
-		[DebuggerHidden]
 		private KeyValuePair<string, object> System.Collections.Generic.IEnumerator<System.Collections.Generic.KeyValuePair<System.String,System.Object>>.get_Current() { }
 
-		[DebuggerHidden]
 		private IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
 
-		[DebuggerHidden]
 		private object System.Collections.IEnumerator.get_Current() { }
 
-		[DebuggerHidden]
 		private void System.Collections.IEnumerator.Reset() { }
 
-		[DebuggerHidden]
 		private void System.IDisposable.Dispose() { }
 
 	}

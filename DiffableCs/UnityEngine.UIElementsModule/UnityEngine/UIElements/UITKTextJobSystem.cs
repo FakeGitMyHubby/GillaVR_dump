@@ -2,7 +2,6 @@ namespace UnityEngine.UIElements;
 
 internal class UITKTextJobSystem
 {
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass139_0
 	{
 		public EventBase evt; //Field offset: 0x10
@@ -18,7 +17,6 @@ internal class UITKTextJobSystem
 	private struct GenerateTextJobData : T
 	{
 		public GCHandle managedJobDataHandle; //Field offset: 0x0
-		[ReadOnly]
 		public TempMeshAllocator alloc; //Field offset: 0x8
 
 		public void Execute(int index) { }
@@ -41,7 +39,7 @@ internal class UITKTextJobSystem
 
 	}
 
-	private struct PrepareTextJobData : TPriority
+	private struct PrepareTextJobData : IEnumerator<TValue>
 	{
 		public GCHandle managedJobDataHandle; //Field offset: 0x0
 

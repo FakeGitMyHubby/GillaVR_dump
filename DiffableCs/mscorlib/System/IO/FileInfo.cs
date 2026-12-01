@@ -5,7 +5,7 @@ public sealed class FileInfo : FileSystemInfo
 
 	public long Length
 	{
-		 get { } //Length: 132
+		 get { } //Length: 128
 	}
 
 	public override string Name

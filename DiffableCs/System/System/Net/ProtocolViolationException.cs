@@ -1,6 +1,6 @@
 namespace System.Net;
 
-public class ProtocolViolationException : InvalidOperationException, T4
+public class ProtocolViolationException : InvalidOperationException, T
 {
 
 	public ProtocolViolationException() { }

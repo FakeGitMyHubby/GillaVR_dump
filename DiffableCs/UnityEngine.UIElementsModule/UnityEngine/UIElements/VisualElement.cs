@@ -1,41 +1,31 @@
 namespace UnityEngine.UIElements;
 
-[DefaultMember("Item")]
-public class VisualElement : Focusable, T2, T, T2, T
+public class VisualElement : Focusable, IEnumerator<T>, T, IEnumerator<TReturn>, T
 {
-	private abstract class BaseVisualElementScheduledItem : ScheduledItem, T2
+	private abstract class BaseVisualElementScheduledItem : ScheduledItem, IEnumerator<U>
 	{
-		[CompilerGenerated]
 		private VisualElement <element>k__BackingField; //Field offset: 0x38
 		public TimerEventScheduler scheduler; //Field offset: 0x40
-		[CompilerGenerated]
 		private bool <isActive>k__BackingField; //Field offset: 0x48
-		[CompilerGenerated]
 		private bool <isDetaching>k__BackingField; //Field offset: 0x49
 		private readonly EventCallback<AttachToPanelEvent> m_OnAttachToPanelCallback; //Field offset: 0x50
 		private readonly EventCallback<DetachFromPanelEvent> m_OnDetachFromPanelCallback; //Field offset: 0x58
 
 		public VisualElement element
 		{
-			[CompilerGenerated]
 			 get { } //Length: 8
-			[CompilerGenerated]
 			private set { } //Length: 8
 		}
 
 		public bool isActive
 		{
-			[CompilerGenerated]
 			 get { } //Length: 8
-			[CompilerGenerated]
 			private set { } //Length: 8
 		}
 
 		public bool isDetaching
 		{
-			[CompilerGenerated]
 			 get { } //Length: 8
-			[CompilerGenerated]
 			private set { } //Length: 8
 		}
 
@@ -52,13 +42,10 @@ public class VisualElement : Focusable, T2, T, T2, T
 
 		public void ExecuteLater(long delayMs) { }
 
-		[CompilerGenerated]
 		public VisualElement get_element() { }
 
-		[CompilerGenerated]
 		public bool get_isActive() { }
 
-		[CompilerGenerated]
 		public bool get_isDetaching() { }
 
 		public bool get_isScheduled() { }
@@ -81,13 +68,10 @@ public class VisualElement : Focusable, T2, T, T2, T
 
 		private void SendDeactivation() { }
 
-		[CompilerGenerated]
 		private void set_element(VisualElement value) { }
 
-		[CompilerGenerated]
 		private void set_isActive(bool value) { }
 
-		[CompilerGenerated]
 		private void set_isDetaching(bool value) { }
 
 		private void SetActive(bool action) { }
@@ -96,8 +80,6 @@ public class VisualElement : Focusable, T2, T, T2, T
 
 	}
 
-	[IsByRefLike]
-	[Obsolete("Types with embedded references are not supported in this version of your compiler.", True)]
 	internal struct CustomStyleAccess
 	{
 		private CustomPropertyListRef m_CustomProperties; //Field offset: 0x0
@@ -124,7 +106,6 @@ public class VisualElement : Focusable, T2, T, T2, T
 
 	}
 
-	[DefaultMember("Item")]
 	public struct Hierarchy
 	{
 		private readonly VisualElement m_Owner; //Field offset: 0x0
@@ -151,7 +132,6 @@ public class VisualElement : Focusable, T2, T, T2, T
 
 		internal Hierarchy(VisualElement element) { }
 
-		[CompilerGenerated]
 		internal static void <Clear>g__ClearInternal|13_0(Hierarchy hierarchy, bool clearNativeData = null) { }
 
 		public void Add(VisualElement child) { }
@@ -234,13 +214,10 @@ public class VisualElement : Focusable, T2, T, T2, T
 
 	}
 
-	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIToolkitAuthoringModule"})]
 	internal class TypeData
 	{
-		[CompilerGenerated]
 		private readonly Type <type>k__BackingField; //Field offset: 0x10
 		private readonly DefaultEventInterests m_DefaultEventInterests; //Field offset: 0x18
-		[CompilerGenerated]
 		private readonly bool <hasContainsPoint>k__BackingField; //Field offset: 0x28
 		private string m_FullTypeName; //Field offset: 0x30
 		private string m_TypeName; //Field offset: 0x38
@@ -257,13 +234,11 @@ public class VisualElement : Focusable, T2, T, T2, T
 
 		internal bool hasContainsPoint
 		{
-			[CompilerGenerated]
 			 get { } //Length: 8
 		}
 
 		public Type type
 		{
-			[CompilerGenerated]
 			 get { } //Length: 8
 		}
 
@@ -278,10 +253,8 @@ public class VisualElement : Focusable, T2, T, T2, T
 
 		public string get_fullTypeName() { }
 
-		[CompilerGenerated]
 		internal bool get_hasContainsPoint() { }
 
-		[CompilerGenerated]
 		public Type get_type() { }
 
 		public string get_typeName() { }
@@ -290,9 +263,9 @@ public class VisualElement : Focusable, T2, T, T2, T
 
 	private abstract class VisualElementScheduledItem`1 : BaseVisualElementScheduledItem
 	{
-		public ActionType updateEvent; //Field offset: 0x0
+		public T updateEvent; //Field offset: 0x0
 
-		public VisualElementScheduledItem`1(VisualElement handler, ActionType upEvent) { }
+		public VisualElementScheduledItem`1(VisualElement handler, T upEvent) { }
 
 	}
 
@@ -308,12 +281,10 @@ public class VisualElement : Focusable, T2, T, T2, T
 	internal static readonly BindingId dataSourceProperty; //Field offset: 0x1F8
 	internal static readonly BindingId disablePlayModeTintProperty; //Field offset: 0x290
 	internal static readonly BindingId enabledInHierarchyProperty; //Field offset: 0x328
-	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIToolkitAuthoringModule"})]
 	internal static readonly BindingId enabledSelfProperty; //Field offset: 0x3C0
 	internal static readonly BindingId layoutProperty; //Field offset: 0x458
 	internal static readonly BindingId languageDirectionProperty; //Field offset: 0x4F0
 	internal static readonly BindingId localBoundProperty; //Field offset: 0x588
-	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIToolkitAuthoringModule"})]
 	internal static readonly BindingId nameProperty; //Field offset: 0x620
 	internal static readonly BindingId panelProperty; //Field offset: 0x6B8
 	internal static readonly BindingId pickingModeProperty; //Field offset: 0x750
@@ -331,9 +302,7 @@ public class VisualElement : Focusable, T2, T, T2, T
 	private static readonly Regex s_InternalStyleSheetPath; //Field offset: 0xD50
 	internal static readonly PropertyName tooltipPropertyKey; //Field offset: 0xD58
 	private static readonly Dictionary<Type, TypeData> s_TypeData; //Field offset: 0xD60
-	[CompilerGenerated]
 	private int <UnityEngine.UIElements.IStylePropertyAnimations.runningAnimationCount>k__BackingField; //Field offset: 0x2C
-	[CompilerGenerated]
 	private int <UnityEngine.UIElements.IStylePropertyAnimations.completedAnimationCount>k__BackingField; //Field offset: 0x30
 	private string m_Name; //Field offset: 0x38
 	private List<string> m_ClassList; //Field offset: 0x40
@@ -349,20 +318,16 @@ public class VisualElement : Focusable, T2, T, T2, T
 	internal PseudoStates triggerPseudoMask; //Field offset: 0x9C
 	internal PseudoStates dependencyPseudoMask; //Field offset: 0xA0
 	private PseudoStates m_PseudoStates; //Field offset: 0xA4
-	[CompilerGenerated]
 	private int <containedPointerIds>k__BackingField; //Field offset: 0xA8
 	private LayoutNode m_LayoutNode; //Field offset: 0xB0
 	private readonly VisualElementTransformData* m_TransformDataPTr; //Field offset: 0xF0
-	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIBuilderModule", "UnityEditor.UIToolkitAuthoringModule"})]
 	internal StyleVariableContext variableContext; //Field offset: 0xF8
 	internal int inheritedStylesHash; //Field offset: 0x100
-	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIToolkitAuthoringModule"})]
 	internal readonly uint controlid; //Field offset: 0x104
 	internal int imguiContainerDescendantCount; //Field offset: 0x108
 	private bool m_EnabledSelf; //Field offset: 0x10C
 	private LanguageDirection m_LanguageDirection; //Field offset: 0x110
 	private LanguageDirection m_LocalLanguageDirection; //Field offset: 0x114
-	[CompilerGenerated]
 	private Action<MeshGenerationContext> <generateVisualContent>k__BackingField; //Field offset: 0x118
 	private List<IValueAnimationUpdate> m_RunningAnimations; //Field offset: 0x120
 	private object m_DataSource; //Field offset: 0x128
@@ -376,17 +341,14 @@ public class VisualElement : Focusable, T2, T, T2, T
 	private uint m_NextParentCachedVersion; //Field offset: 0x150
 	private uint m_NextParentRequiredVersion; //Field offset: 0x154
 	private VisualElement m_CachedNextParentWithEventInterests; //Field offset: 0x158
-	[CompilerGenerated]
 	private readonly Hierarchy <hierarchy>k__BackingField; //Field offset: 0x160
 	private VisualElement m_PhysicalParent; //Field offset: 0x168
 	private VisualElement m_LogicalParent; //Field offset: 0x170
 	private List<VisualElement> m_Children; //Field offset: 0x178
-	[CompilerGenerated]
 	private BaseVisualElementPanel <elementPanel>k__BackingField; //Field offset: 0x180
 	private VisualTreeAsset m_VisualTreeAssetSource; //Field offset: 0x188
 	internal InlineStyleAccess inlineStyleAccess; //Field offset: 0x190
 	internal ResolvedStyleAccess resolvedStyleAccess; //Field offset: 0x198
-	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIBuilderModule", "UnityEditor.UIToolkitAuthoringModule"})]
 	internal List<StyleSheet> styleSheetList; //Field offset: 0x1A0
 	private readonly TypeData m_TypeData; //Field offset: 0x1A8
 
@@ -422,7 +384,6 @@ public class VisualElement : Focusable, T2, T, T2, T
 		 get { } //Length: 284
 	}
 
-	[CreateProperty(ReadOnly = True)]
 	public int childCount
 	{
 		 get { } //Length: 104
@@ -430,21 +391,17 @@ public class VisualElement : Focusable, T2, T, T2, T
 
 	internal List<string> classList
 	{
-		[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIBuilderModule", "UnityEditor.UIToolkitAuthoringModule"})]
 		 get { } //Length: 188
 	}
 
 	internal ComputedStyle computedStyle
 	{
-		[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIBuilderModule"})]
 		 get { } //Length: 12
 	}
 
 	internal int containedPointerIds
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		 set { } //Length: 8
 	}
 
@@ -453,7 +410,6 @@ public class VisualElement : Focusable, T2, T, T2, T
 		 get { } //Length: 4
 	}
 
-	[CreateProperty(ReadOnly = True)]
 	public Rect contentRect
 	{
 		 get { } //Length: 592
@@ -469,14 +425,12 @@ public class VisualElement : Focusable, T2, T, T2, T
 		 get { } //Length: 44
 	}
 
-	[CreateProperty]
 	public object dataSource
 	{
 		 get { } //Length: 8
 		 set { } //Length: 204
 	}
 
-	[CreateProperty]
 	public PropertyPath dataSourcePath
 	{
 		 get { } //Length: 64
@@ -489,7 +443,6 @@ public class VisualElement : Focusable, T2, T, T2, T
 		 set { } //Length: 36
 	}
 
-	[CreateProperty]
 	public bool disablePlayModeTint
 	{
 		 get { } //Length: 8
@@ -504,20 +457,15 @@ public class VisualElement : Focusable, T2, T, T2, T
 
 	internal BaseVisualElementPanel elementPanel
 	{
-		[CompilerGenerated]
-		[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIBuilderModule", "UnityEditor.GraphToolkitModule"})]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		private set { } //Length: 16
 	}
 
-	[CreateProperty(ReadOnly = True)]
 	public bool enabledInHierarchy
 	{
 		 get { } //Length: 16
 	}
 
-	[CreateProperty]
 	public bool enabledSelf
 	{
 		 get { } //Length: 8
@@ -547,15 +495,12 @@ public class VisualElement : Focusable, T2, T, T2, T
 
 	internal string fullTypeName
 	{
-		[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIBuilderModule", "UnityEditor.UIToolkitAuthoringModule"})]
 		 get { } //Length: 24
 	}
 
 	public Action<MeshGenerationContext> generateVisualContent
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		 set { } //Length: 16
 	}
 
@@ -607,7 +552,6 @@ public class VisualElement : Focusable, T2, T, T2, T
 
 	public Hierarchy hierarchy
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
 	}
 
@@ -688,14 +632,12 @@ public class VisualElement : Focusable, T2, T, T2, T
 		 get { } //Length: 116
 	}
 
-	[CreateProperty]
 	public LanguageDirection languageDirection
 	{
 		 get { } //Length: 8
 		 set { } //Length: 144
 	}
 
-	[CreateProperty(ReadOnly = True)]
 	public Rect layout
 	{
 		 get { } //Length: 172
@@ -716,7 +658,6 @@ public class VisualElement : Focusable, T2, T, T2, T
 		 get { } //Length: 144
 	}
 
-	[CreateProperty(ReadOnly = True)]
 	public Rect localBound
 	{
 		 get { } //Length: 180
@@ -743,7 +684,6 @@ public class VisualElement : Focusable, T2, T, T2, T
 		 set { } //Length: 240
 	}
 
-	[CreateProperty]
 	public string name
 	{
 		 get { } //Length: 8
@@ -766,7 +706,6 @@ public class VisualElement : Focusable, T2, T, T2, T
 		 get { } //Length: 728
 	}
 
-	[CreateProperty(ReadOnly = True)]
 	public IPanel panel
 	{
 		 get { } //Length: 8
@@ -777,7 +716,6 @@ public class VisualElement : Focusable, T2, T, T2, T
 		 get { } //Length: 8
 	}
 
-	[CreateProperty]
 	public PickingMode pickingMode
 	{
 		 get { } //Length: 16
@@ -786,7 +724,6 @@ public class VisualElement : Focusable, T2, T, T2, T
 
 	internal Color playModeTintColor
 	{
-		[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.GraphToolkitModule"})]
 		 get { } //Length: 60
 	}
 
@@ -795,7 +732,6 @@ public class VisualElement : Focusable, T2, T, T2, T
 		 get { } //Length: 192
 	}
 
-	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIBuilderModule", "UnityEditor.UIToolkitAuthoringModule"})]
 	internal PseudoStates pseudoStates
 	{
 		 get { } //Length: 8
@@ -810,7 +746,6 @@ public class VisualElement : Focusable, T2, T, T2, T
 
 	internal Rect rect
 	{
-		[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIBuilderModule"})]
 		 get { } //Length: 152
 	}
 
@@ -826,7 +761,6 @@ public class VisualElement : Focusable, T2, T, T2, T
 		 set { } //Length: 160
 	}
 
-	[CreateProperty]
 	public IResolvedStyle resolvedStyle
 	{
 		 get { } //Length: 128
@@ -842,7 +776,6 @@ public class VisualElement : Focusable, T2, T, T2, T
 		 get { } //Length: 140
 	}
 
-	[Obsolete("scaledPixelsPerPoint_noChecks is deprecated. Use scaledPixelsPerPoint instead.")]
 	internal float scaledPixelsPerPoint_noChecks
 	{
 		 get { } //Length: 20
@@ -853,7 +786,6 @@ public class VisualElement : Focusable, T2, T, T2, T
 		 get { } //Length: 4
 	}
 
-	[CreateProperty]
 	public IStyle style
 	{
 		 get { } //Length: 116
@@ -870,13 +802,11 @@ public class VisualElement : Focusable, T2, T, T2, T
 		 set { } //Length: 32
 	}
 
-	[CreateProperty(ReadOnly = True)]
 	public VisualElementStyleSheetSet styleSheets
 	{
 		 get { } //Length: 28
 	}
 
-	[CreateProperty]
 	public string tooltip
 	{
 		 get { } //Length: 136
@@ -900,7 +830,6 @@ public class VisualElement : Focusable, T2, T, T2, T
 
 	internal string typeName
 	{
-		[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIBuilderModule", "UnityEditor.UIToolkitAuthoringModule"})]
 		 get { } //Length: 24
 	}
 
@@ -1321,28 +1250,22 @@ public class VisualElement : Focusable, T2, T, T2, T
 
 	private int UnityEngine.UIElements.IStylePropertyAnimations.completedAnimationCount
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		 set { } //Length: 8
 	}
 
 	private int UnityEngine.UIElements.IStylePropertyAnimations.runningAnimationCount
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		 set { } //Length: 8
 	}
 
-	[CreateProperty]
 	public UsageHints usageHints
 	{
 		 get { } //Length: 24
 		 set { } //Length: 232
 	}
 
-	[CreateProperty]
 	public object userData
 	{
 		 get { } //Length: 160
@@ -1359,29 +1282,24 @@ public class VisualElement : Focusable, T2, T, T2, T
 		 set { } //Length: 36
 	}
 
-	[CreateProperty]
 	public string viewDataKey
 	{
 		 get { } //Length: 8
 		 set { } //Length: 216
 	}
 
-	[CreateProperty]
 	public bool visible
 	{
 		 get { } //Length: 184
 		 set { } //Length: 340
 	}
 
-	[CreateProperty(ReadOnly = True)]
 	public VisualTreeAsset visualTreeAssetSource
 	{
 		 get { } //Length: 8
-		[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIBuilderModule"})]
 		internal set { } //Length: 16
 	}
 
-	[CreateProperty(ReadOnly = True)]
 	public Rect worldBound
 	{
 		 get { } //Length: 304
@@ -1389,11 +1307,9 @@ public class VisualElement : Focusable, T2, T, T2, T
 
 	internal Rect worldClip
 	{
-		[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIBuilderModule"})]
 		 get { } //Length: 164
 	}
 
-	[CreateProperty(ReadOnly = True)]
 	public Matrix4x4 worldTransform
 	{
 		 get { } //Length: 132
@@ -1401,7 +1317,6 @@ public class VisualElement : Focusable, T2, T, T2, T
 
 	internal Matrix4x4 worldTransformInverse
 	{
-		[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.GraphToolkitModule"})]
 		 get { } //Length: 76
 	}
 
@@ -1414,7 +1329,6 @@ public class VisualElement : Focusable, T2, T, T2, T
 
 	public VisualElement() { }
 
-	[CompilerGenerated]
 	internal static bool <CalculateConservativeBounds>g__IsNaN|792_0(Vector3 v) { }
 
 	internal void Add(VisualElement child, bool ignoreContentContainer) { }
@@ -1423,7 +1337,6 @@ public class VisualElement : Focusable, T2, T, T2, T
 
 	internal void AddEventCallbackCategories(int eventCategories, CallbackOptions callbackOptions) { }
 
-	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.GraphToolkitModule"})]
 	internal void AddStyleSheetPath(string sheetPath) { }
 
 	public void AddToClassList(string className) { }
@@ -1490,13 +1403,10 @@ public class VisualElement : Focusable, T2, T, T2, T
 
 	public int get_childCount() { }
 
-	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIBuilderModule", "UnityEditor.UIToolkitAuthoringModule"})]
 	internal List<string> get_classList() { }
 
-	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIBuilderModule"})]
 	internal ComputedStyle get_computedStyle() { }
 
-	[CompilerGenerated]
 	internal int get_containedPointerIds() { }
 
 	public virtual VisualElement get_contentContainer() { }
@@ -1517,8 +1427,6 @@ public class VisualElement : Focusable, T2, T, T2, T
 
 	internal bool get_disableRendering() { }
 
-	[CompilerGenerated]
-	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIBuilderModule", "UnityEditor.GraphToolkitModule"})]
 	internal BaseVisualElementPanel get_elementPanel() { }
 
 	public bool get_enabledInHierarchy() { }
@@ -1533,10 +1441,8 @@ public class VisualElement : Focusable, T2, T, T2, T
 
 	public override FocusController get_focusController() { }
 
-	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIBuilderModule", "UnityEditor.UIToolkitAuthoringModule"})]
 	internal string get_fullTypeName() { }
 
-	[CompilerGenerated]
 	public Action<MeshGenerationContext> get_generateVisualContent() { }
 
 	private bool get_has3DRotation() { }
@@ -1557,7 +1463,6 @@ public class VisualElement : Focusable, T2, T, T2, T
 
 	internal bool get_hasSize() { }
 
-	[CompilerGenerated]
 	public Hierarchy get_hierarchy() { }
 
 	internal bool get_isBoundingBoxDirty() { }
@@ -1620,7 +1525,6 @@ public class VisualElement : Focusable, T2, T, T2, T
 
 	public PickingMode get_pickingMode() { }
 
-	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.GraphToolkitModule"})]
 	internal Color get_playModeTintColor() { }
 
 	private Vector3 get_positionWithLayout() { }
@@ -1629,7 +1533,6 @@ public class VisualElement : Focusable, T2, T, T2, T
 
 	internal bool get_receivesHierarchyGeometryChangedEvents() { }
 
-	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIBuilderModule"})]
 	internal Rect get_rect() { }
 
 	internal RenderHints get_renderHints() { }
@@ -1662,7 +1565,6 @@ public class VisualElement : Focusable, T2, T, T2, T
 
 	private TypeData get_typeData() { }
 
-	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIBuilderModule", "UnityEditor.UIToolkitAuthoringModule"})]
 	internal string get_typeName() { }
 
 	public UsageHints get_usageHints() { }
@@ -1679,12 +1581,10 @@ public class VisualElement : Focusable, T2, T, T2, T
 
 	public Rect get_worldBound() { }
 
-	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIBuilderModule"})]
 	internal Rect get_worldClip() { }
 
 	public Matrix4x4 get_worldTransform() { }
 
-	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.GraphToolkitModule"})]
 	internal Matrix4x4 get_worldTransformInverse() { }
 
 	internal Matrix4x4 get_worldTransformRef() { }
@@ -1697,19 +1597,16 @@ public class VisualElement : Focusable, T2, T, T2, T
 
 	public T GetFirstAncestorOfType() { }
 
-	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIBuilderModule", "UnityEditor.UIToolkitAuthoringModule", "UnityEditor.GraphToolkitModule"})]
 	internal VisualElement GetFirstAncestorWhere(Predicate<VisualElement> predicate) { }
 
-	public T GetFirstOfType() { }
+	public TValue GetFirstOfType() { }
 
-	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIBuilderModule", "UnityEditor.UIToolkitAuthoringModule"})]
 	internal string GetFullHierarchicalViewDataKey() { }
 
 	internal void GetFullHierarchicalViewDataKey(StringBuilder key) { }
 
 	internal VisualElement GetNextElementDepthFirst() { }
 
-	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIToolkitAuthoringModule"})]
 	internal static TypeData GetOrCreateTypeData(Type t) { }
 
 	private Nullable<float> GetParentSizeForLengthConversion(StylePropertyId id, int subPropertyIndex = null) { }
@@ -1718,10 +1615,8 @@ public class VisualElement : Focusable, T2, T, T2, T
 
 	internal VisualElement GetPreviousElementDepthFirst() { }
 
-	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIBuilderModule", "UnityEditor.UIToolkitAuthoringModule"})]
 	internal object GetProperty(PropertyName key) { }
 
-	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIBuilderModule"})]
 	internal VisualElement GetRootVisualContainer(bool stopAtNearestRoot = null) { }
 
 	private IStylePropertyAnimationSystem GetStylePropertyAnimationSystem() { }
@@ -1738,7 +1633,6 @@ public class VisualElement : Focusable, T2, T, T2, T
 
 	internal bool HasParentEventInterests(int eventCategories) { }
 
-	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIBuilderModule", "UnityEditor.UIToolkitAuthoringModule"})]
 	internal bool HasProperty(PropertyName key) { }
 
 	internal bool HasSelfEventInterests(EventCategory eventCategory) { }
@@ -1751,7 +1645,6 @@ public class VisualElement : Focusable, T2, T, T2, T
 
 	internal bool HasTrickleDownHandleEvent(int eventCategories) { }
 
-	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIBuilderModule", "UnityEditor.UIToolkitAuthoringModule"})]
 	internal void IncrementVersion(VersionChangeType changeType) { }
 
 	internal void Insert(int index, VisualElement element, bool ignoreContentContainer) { }
@@ -1788,14 +1681,12 @@ public class VisualElement : Focusable, T2, T, T2, T
 
 	internal virtual void OnChildRemoved(VisualElement child) { }
 
-	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIBuilderModule", "UnityEditor.UIToolkitAuthoringModule"})]
 	internal virtual void OnViewDataReady() { }
 
 	internal static void OrderMinMaxBounds(ref Bounds bounds) { }
 
 	internal static void OrderMinMaxRect(ref Rect rect) { }
 
-	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIBuilderModule", "UnityEditor.UIToolkitAuthoringModule"})]
 	internal void OverwriteFromViewData(object obj, string key) { }
 
 	private void ProcessBindingRequests() { }
@@ -1830,7 +1721,6 @@ public class VisualElement : Focusable, T2, T, T2, T
 
 	internal VisualElement RetargetElement(VisualElement retargetAgainst) { }
 
-	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIBuilderModule", "UnityEditor.UIToolkitAuthoringModule"})]
 	internal void SaveViewData() { }
 
 	internal sealed override void SendEvent(EventBase e, DispatchMode dispatchMode) { }
@@ -1841,7 +1731,6 @@ public class VisualElement : Focusable, T2, T, T2, T
 
 	internal void set_boundingBoxDirtiedSinceLastLayoutPass(bool value) { }
 
-	[CompilerGenerated]
 	internal void set_containedPointerIds(int value) { }
 
 	public void set_dataSource(object value) { }
@@ -1854,14 +1743,12 @@ public class VisualElement : Focusable, T2, T, T2, T
 
 	internal void set_disableRendering(bool value) { }
 
-	[CompilerGenerated]
 	private void set_elementPanel(BaseVisualElementPanel value) { }
 
 	public void set_enabledSelf(bool value) { }
 
 	internal void set_flags(VisualElementFlags value) { }
 
-	[CompilerGenerated]
 	public void set_generateVisualContent(Action<MeshGenerationContext> value) { }
 
 	internal void set_hasOneOrMorePointerCaptures(bool value) { }
@@ -1914,7 +1801,6 @@ public class VisualElement : Focusable, T2, T, T2, T
 
 	public void set_visible(bool value) { }
 
-	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIBuilderModule"})]
 	internal void set_visualTreeAssetSource(VisualTreeAsset value) { }
 
 	public void SetActivePseudoState(bool value) { }
@@ -1927,14 +1813,12 @@ public class VisualElement : Focusable, T2, T, T2, T
 
 	private bool SetEnabledFromHierarchyPrivate(bool state) { }
 
-	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIBuilderModule", "UnityEditor.UIToolkitAuthoringModule"})]
 	internal void SetInlineRule(StyleSheet sheet, StyleRule rule, StyleVariableContext variableContext = null) { }
 
 	internal void SetPanel(BaseVisualElementPanel p) { }
 
 	internal void SetPanelBatched(BaseVisualElementPanel p, List<VisualElement> elements) { }
 
-	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIBuilderModule", "UnityEditor.UIToolkitAuthoringModule"})]
 	internal void SetProperty(PropertyName key, object value) { }
 
 	private void SetPropertyInternal(PropertyName key, object value) { }
@@ -2143,18 +2027,14 @@ public class VisualElement : Focusable, T2, T, T2, T
 
 	private void UnityEngine.UIElements.IStylePropertyAnimations.CancelAnimation(StylePropertyId id) { }
 
-	[CompilerGenerated]
 	private int UnityEngine.UIElements.IStylePropertyAnimations.get_completedAnimationCount() { }
 
-	[CompilerGenerated]
 	private int UnityEngine.UIElements.IStylePropertyAnimations.get_runningAnimationCount() { }
 
 	private void UnityEngine.UIElements.IStylePropertyAnimations.GetAllAnimations(List<StylePropertyId> outPropertyIds) { }
 
-	[CompilerGenerated]
 	private void UnityEngine.UIElements.IStylePropertyAnimations.set_completedAnimationCount(int value) { }
 
-	[CompilerGenerated]
 	private void UnityEngine.UIElements.IStylePropertyAnimations.set_runningAnimationCount(int value) { }
 
 	private bool UnityEngine.UIElements.IStylePropertyAnimations.Start(StylePropertyId id, MaterialDefinition from, MaterialDefinition to, int durationMs, int delayMs, Func<float, float> easingCurve) { }

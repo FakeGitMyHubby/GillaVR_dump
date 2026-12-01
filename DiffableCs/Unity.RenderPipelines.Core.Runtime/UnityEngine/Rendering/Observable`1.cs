@@ -2,35 +2,30 @@ namespace UnityEngine.Rendering;
 
 public struct Observable`1
 {
-	[CompilerGenerated]
-	private Action<T> onValueChanged; //Field offset: 0x0
-	private T m_Value; //Field offset: 0x0
+	private Action<TKey> onValueChanged; //Field offset: 0x0
+	private TKey m_Value; //Field offset: 0x0
 
-	public event Action<T> onValueChanged
+	public event Action<TKey> onValueChanged
 	{
-		[CompilerGenerated]
 		 add { } //Length: 288
-		[CompilerGenerated]
 		 remove { } //Length: 288
 	}
 
-	public T value
+	public TKey value
 	{
 		 get { } //Length: 140
 		 set { } //Length: 968
 	}
 
-	public Observable`1(T newValue) { }
+	public Observable`1(TKey newValue) { }
 
-	[CompilerGenerated]
-	public void add_onValueChanged(Action<T> value) { }
+	public void add_onValueChanged(Action<TKey> value) { }
 
-	public T get_value() { }
+	public TKey get_value() { }
 
-	[CompilerGenerated]
-	public void remove_onValueChanged(Action<T> value) { }
+	public void remove_onValueChanged(Action<TKey> value) { }
 
-	public void set_value(T value) { }
+	public void set_value(TKey value) { }
 
 }
 

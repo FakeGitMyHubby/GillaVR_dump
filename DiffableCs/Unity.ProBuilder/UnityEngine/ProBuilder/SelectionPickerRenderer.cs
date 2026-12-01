@@ -2,7 +2,6 @@ namespace UnityEngine.ProBuilder;
 
 internal static class SelectionPickerRenderer
 {
-	[CompilerGenerated]
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
@@ -19,7 +18,6 @@ internal static class SelectionPickerRenderer
 
 	}
 
-	[CompilerGenerated]
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
@@ -40,7 +38,7 @@ internal static class SelectionPickerRenderer
 
 	}
 
-	internal class SelectionPickerRendererHDRP : T
+	internal class SelectionPickerRendererHDRP : List<ScriptableRendererFeature>
 	{
 
 		public SelectionPickerRendererHDRP() { }
@@ -49,7 +47,7 @@ internal static class SelectionPickerRenderer
 
 	}
 
-	internal class SelectionPickerRendererStandard : IComparable<TValueType>
+	internal class SelectionPickerRendererStandard : T
 	{
 
 		public SelectionPickerRendererStandard() { }
@@ -58,7 +56,7 @@ internal static class SelectionPickerRenderer
 
 	}
 
-	internal class SelectionPickerRendererURP : T
+	internal class SelectionPickerRendererURP : List<ScriptableRendererFeature>
 	{
 		private static Camera m_LastCamera; //Field offset: 0x0
 

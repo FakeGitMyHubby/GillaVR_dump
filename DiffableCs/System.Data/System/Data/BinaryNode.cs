@@ -2,7 +2,7 @@ namespace System.Data;
 
 internal class BinaryNode : ExpressionNode
 {
-	private sealed class DataViewSettingsEnumerator : T
+	private sealed class DataViewSettingsEnumerator : LifecycleScopeWithContext<TInitDelegate>
 	{
 		private DataViewSettingCollection _dataViewSettings; //Field offset: 0x10
 		private IEnumerator _tableEnumerator; //Field offset: 0x18

@@ -1,18 +1,11 @@
 namespace Unity.Hierarchy;
 
-[IsReadOnly]
 public struct HierarchyNodeTypeHandlerBaseEnumerable
 {
-	private struct ConstructorScope : IEquatable<DepthState>
+	private struct ConstructorScope : T
 	{
-		[NoAutoStaticsCleanup]
-		[ThreadStatic]
 		private static nint m_Ptr; //Field offset: 0x80000000
-		[NoAutoStaticsCleanup]
-		[ThreadStatic]
 		private static Hierarchy m_Hierarchy; //Field offset: 0x80000008
-		[NoAutoStaticsCleanup]
-		[ThreadStatic]
 		private static HierarchyCommandList m_CommandList; //Field offset: 0x80000010
 
 		private static HierarchyCommandList CommandList

@@ -2,7 +2,6 @@ namespace System.Text.RegularExpressions;
 
 public class Match : Group
 {
-	[CompilerGenerated]
 	private static readonly Match <Empty>k__BackingField; //Field offset: 0x0
 	internal GroupCollection _groupcoll; //Field offset: 0x38
 	internal Regex _regex; //Field offset: 0x40
@@ -16,7 +15,6 @@ public class Match : Group
 
 	public static Match Empty
 	{
-		[CompilerGenerated]
 		 get { } //Length: 88
 	}
 
@@ -35,7 +33,6 @@ public class Match : Group
 
 	internal virtual void BalanceMatch(int cap) { }
 
-	[CompilerGenerated]
 	public static Match get_Empty() { }
 
 	public virtual GroupCollection get_Groups() { }

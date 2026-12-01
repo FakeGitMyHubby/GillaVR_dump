@@ -1,7 +1,6 @@
 namespace Fusion;
 
-[IsReadOnly]
-public struct MetaConstant59 : IEnumerable<IErrorInfoCallback>
+public struct MetaConstant59 : T
 {
 
 	public int ExpectedSize

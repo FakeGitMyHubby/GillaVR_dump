@@ -1,8 +1,8 @@
 namespace UnityEngine.InputSystem.LowLevel;
 
-internal class SelectObservable`2 : <WaitForCompletion>d__15<T>
+internal class SelectObservable`2 : T
 {
-	public struct Record : <GetOrLoadGlobalInstanceAsync>d__21<T>
+	public struct Record : T
 	{
 		private readonly InputStateHistory<TValue> m_Owner; //Field offset: 0x0
 		private readonly int m_IndexPlusOne; //Field offset: 0x0

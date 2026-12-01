@@ -1,10 +1,6 @@
 namespace UnityEngine.UI;
 
-[AddComponentMenu("UI (Canvas)/Slider", 34)]
-[ExecuteAlways]
-[RequireComponent(typeof(RectTransform))]
-[UGUIHelpURL("Slider")]
-public class Slider : Selectable, T, IEnumerable<TResult>, T, IEnumerable<TSource>
+public class Slider : Selectable, Message<OrgScopedID>, T, Message<PartyUpdateNotification>, T
 {
 	public enum Direction : int
 	{
@@ -30,23 +26,13 @@ public class Slider : Selectable, T, IEnumerable<TResult>, T, IEnumerable<TSourc
 
 	}
 
-	[SerializeField]
 	private RectTransform m_FillRect; //Field offset: 0x100
-	[SerializeField]
 	private RectTransform m_HandleRect; //Field offset: 0x108
-	[SerializeField]
-	[Space]
 	private Direction m_Direction; //Field offset: 0x110
-	[SerializeField]
 	private float m_MinValue; //Field offset: 0x114
-	[SerializeField]
 	private float m_MaxValue; //Field offset: 0x118
-	[SerializeField]
 	private bool m_WholeNumbers; //Field offset: 0x11C
-	[SerializeField]
 	protected float m_Value; //Field offset: 0x120
-	[SerializeField]
-	[Space]
 	private SliderEvent m_OnValueChanged; //Field offset: 0x128
 	private Image m_FillImage; //Field offset: 0x130
 	private Transform m_FillTransform; //Field offset: 0x138

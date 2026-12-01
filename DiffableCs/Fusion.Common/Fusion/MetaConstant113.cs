@@ -1,7 +1,6 @@
 namespace Fusion;
 
-[IsReadOnly]
-public struct MetaConstant113 : IEnumerable<SkinnedMeshRenderer>
+public struct MetaConstant113 : T
 {
 
 	public int ExpectedSize

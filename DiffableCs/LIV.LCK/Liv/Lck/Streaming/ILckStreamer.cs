@@ -1,6 +1,6 @@
 namespace Liv.Lck.Streaming;
 
-internal interface ILckStreamer : T, IComparable<Tick>
+internal interface ILckStreamer : List<VmStartupScriptPortRequest>, T
 {
 
 	public bool IsStreaming

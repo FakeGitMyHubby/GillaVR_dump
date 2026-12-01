@@ -1,7 +1,6 @@
 namespace Unity.Collections;
 
-[BurstCompile]
-internal struct NativeBitArrayDisposeJob : T
+internal struct NativeBitArrayDisposeJob : List<ValueTuple<GoreSection, string>>
 {
 	public NativeBitArrayDispose Data; //Field offset: 0x0
 

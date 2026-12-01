@@ -22,7 +22,6 @@ internal struct Connection
 
 	public int SendWindowRemaining
 	{
-		[IsReadOnly]
 		 get { } //Length: 100
 	}
 
@@ -38,14 +37,12 @@ internal struct Connection
 
 	private static void Free(ref Channel channel) { }
 
-	[IsReadOnly]
 	public int get_SendWindowRemaining() { }
 
 	private static Channel* GetChannel(Connection* connection, byte id) { }
 
 	private static Channel* GetChannel(Connection* connection, Packet* packet) { }
 
-	[MustUseReturnValue]
 	public static PacketQueue Queue(Connection* connection, Channel* channel, nuint userToken, bool progress) { }
 
 	private static void QueueResult(Channel* channel, PacketGroup* group, bool delivered, bool lost) { }

@@ -1,6 +1,5 @@
 namespace UnityEngine.ProBuilder;
 
-[Flags]
 public enum SelectMode : int
 {
 	None = null,

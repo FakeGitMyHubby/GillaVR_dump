@@ -2,7 +2,6 @@ namespace UnityEngine.UIElements;
 
 internal class VisualTreeDataBindingsUpdater : BaseVisualTreeUpdater
 {
-	[CompilerGenerated]
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
@@ -21,7 +20,6 @@ internal class VisualTreeDataBindingsUpdater : BaseVisualTreeUpdater
 
 	}
 
-	[IsReadOnly]
 	private struct VersionInfo
 	{
 		public readonly object source; //Field offset: 0x0

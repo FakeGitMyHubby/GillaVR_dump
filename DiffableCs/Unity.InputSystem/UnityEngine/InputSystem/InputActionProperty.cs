@@ -1,12 +1,9 @@
 namespace UnityEngine.InputSystem;
 
-public struct InputActionProperty : T10, T, T10
+public struct InputActionProperty : T, IEquatable<Gradient>, T
 {
-	[SerializeField]
 	private bool m_UseReference; //Field offset: 0x0
-	[SerializeField]
 	private InputAction m_Action; //Field offset: 0x8
-	[SerializeField]
 	private InputActionReference m_Reference; //Field offset: 0x10
 
 	public InputAction action

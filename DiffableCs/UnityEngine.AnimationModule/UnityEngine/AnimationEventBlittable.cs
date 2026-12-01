@@ -1,9 +1,7 @@
 namespace UnityEngine;
 
-[RequiredByNativeCode]
-internal struct AnimationEventBlittable : IEquatable<TKey>
+internal struct AnimationEventBlittable : T
 {
-	[ThreadStatic]
 	private static GCHandlePool s_handlePool; //Field offset: 0x80000000
 	internal float m_Time; //Field offset: 0x0
 	internal nint m_FunctionName; //Field offset: 0x8
@@ -19,8 +17,13 @@ internal struct AnimationEventBlittable : IEquatable<TKey>
 
 	public void Dispose() { }
 
-	[RequiredByNativeCode]
+	internal static void DisposeEvents(nint animationEventBlittableArray, int size) { }
+
+	private static void FreeEventsInternal(nint value) { }
+
 	internal static AnimationEvent PointerToAnimationEvent(nint animationEventBlittable) { }
+
+	internal static AnimationEvent[] PointerToAnimationEvents(nint animationEventBlittableArray, int size) { }
 
 	internal static AnimationEvent ToAnimationEvent(AnimationEventBlittable animationEventBlittable) { }
 

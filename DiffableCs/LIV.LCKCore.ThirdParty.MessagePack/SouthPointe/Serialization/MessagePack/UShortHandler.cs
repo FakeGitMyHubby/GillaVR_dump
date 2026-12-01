@@ -1,6 +1,6 @@
 namespace SouthPointe.Serialization.MessagePack;
 
-public class UShortHandler : IEquatable<T>
+public class UShortHandler : T
 {
 
 	public UShortHandler() { }

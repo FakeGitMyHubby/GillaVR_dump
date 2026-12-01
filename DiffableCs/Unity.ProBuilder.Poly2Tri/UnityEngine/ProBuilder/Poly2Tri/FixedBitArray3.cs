@@ -1,10 +1,8 @@
 namespace UnityEngine.ProBuilder.Poly2Tri;
 
-[DefaultMember("Item")]
-internal struct FixedBitArray3 : T, IEquatable<T>
+internal struct FixedBitArray3 : PlayFabRequestEvent<ListPartyQosServersRequest>, T
 {
-	[CompilerGenerated]
-	private sealed class <Enumerate>d__10 : T, IEquatable<T>, T, IEquatable<T>, T
+	private sealed class <Enumerate>d__10 : PlayFabRequestEvent<ListTelemetryKeysRequest>, T, PlayFabRequestEvent<ListTitleMultiplayerServersQuotaChangesRequest>, T, PlayFabRequestEvent<ListTitleMultiplayerServersQuotaChangesRequest>
 	{
 		private int <>1__state; //Field offset: 0x0
 		private T <>2__current; //Field offset: 0x0
@@ -15,37 +13,28 @@ internal struct FixedBitArray3 : T, IEquatable<T>
 
 		private T System.Collections.Generic.IEnumerator<T>.Current
 		{
-			[DebuggerHidden]
 			 get { } //Length: 8
 		}
 
 		private object System.Collections.IEnumerator.Current
 		{
-			[DebuggerHidden]
 			 get { } //Length: 8
 		}
 
-		[DebuggerHidden]
 		public <Enumerate>d__10(int <>1__state) { }
 
 		private bool MoveNext() { }
 
-		[DebuggerHidden]
 		private IEnumerator<T> System.Collections.Generic.IEnumerable<T>.GetEnumerator() { }
 
-		[DebuggerHidden]
 		private T System.Collections.Generic.IEnumerator<T>.get_Current() { }
 
-		[DebuggerHidden]
 		private IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
 
-		[DebuggerHidden]
 		private object System.Collections.IEnumerator.get_Current() { }
 
-		[DebuggerHidden]
 		private void System.Collections.IEnumerator.Reset() { }
 
-		[DebuggerHidden]
 		private void System.IDisposable.Dispose() { }
 
 	}
@@ -66,7 +55,6 @@ internal struct FixedBitArray3 : T, IEquatable<T>
 
 	public bool Contains(bool value) { }
 
-	[IteratorStateMachine(typeof(<Enumerate>d__10))]
 	private IEnumerable<bool> Enumerate() { }
 
 	public bool get_Item(int index) { }

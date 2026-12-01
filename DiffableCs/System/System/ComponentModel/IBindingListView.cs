@@ -1,6 +1,6 @@
 namespace System.ComponentModel;
 
-public interface IBindingListView : T2, T, T2, T
+public interface IBindingListView : IEqualityComparer<Tick>, T, IEqualityComparer<Type>, T
 {
 
 	public string Filter

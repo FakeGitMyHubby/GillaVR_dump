@@ -1,6 +1,6 @@
 namespace System.Net;
 
-internal class DefaultCertificatePolicy : T
+internal class DefaultCertificatePolicy : IEquatable<T>
 {
 
 	public DefaultCertificatePolicy() { }

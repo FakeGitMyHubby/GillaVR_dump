@@ -1,10 +1,8 @@
 namespace System.Runtime.CompilerServices;
 
-[IsReadOnly]
 public struct ConfiguredValueTaskAwaitable`1
 {
-	[IsReadOnly]
-	public struct ConfiguredValueTaskAwaiter : T, T
+	public struct ConfiguredValueTaskAwaiter : IDictionary<Type, ConstructorDelegate>, T
 	{
 		private readonly ValueTask _value; //Field offset: 0x0
 
@@ -17,7 +15,6 @@ public struct ConfiguredValueTaskAwaitable`1
 
 		public bool get_IsCompleted() { }
 
-		[StackTraceHidden]
 		public void GetResult() { }
 
 		public void OnCompleted(Action continuation) { }

@@ -1,7 +1,5 @@
 namespace System.Data;
 
-[DefaultEvent("CollectionChanged")]
-[DefaultMember("Item")]
 public sealed class ConstraintCollection : InternalDataCollectionBase
 {
 	private readonly DataTable _table; //Field offset: 0x10

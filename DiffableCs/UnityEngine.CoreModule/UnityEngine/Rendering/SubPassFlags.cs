@@ -1,6 +1,5 @@
 namespace UnityEngine.Rendering;
 
-[Flags]
 public enum SubPassFlags : int
 {
 	None = null,

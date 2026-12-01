@@ -1,7 +1,5 @@
 namespace Fusion;
 
-[IsReadOnly]
-[Obsolete]
 public struct LogContext
 {
 	public readonly string Prefix; //Field offset: 0x0

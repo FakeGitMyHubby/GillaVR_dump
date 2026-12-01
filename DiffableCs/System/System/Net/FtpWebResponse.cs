@@ -1,8 +1,7 @@
 namespace System.Net;
 
-public class FtpWebResponse : WebResponse, T
+public class FtpWebResponse : WebResponse, IEquatable<T>
 {
-	[CompilerGenerated]
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0

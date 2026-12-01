@@ -2,7 +2,6 @@ namespace Fusion;
 
 public class NetworkAssetSourceResource`1
 {
-	[CompilerGenerated]
 	private sealed class <>c
 	{
 		public static readonly <>c<T> <>9; //Field offset: 0x0
@@ -16,7 +15,6 @@ public class NetworkAssetSourceResource`1
 
 	}
 
-	[UnityResourcePath(typeof(Object))]
 	public string ResourcePath; //Field offset: 0x0
 	public string SubObjectName; //Field offset: 0x0
 	private object _state; //Field offset: 0x0

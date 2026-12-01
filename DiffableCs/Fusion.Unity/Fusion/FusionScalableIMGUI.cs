@@ -8,7 +8,6 @@ public static class FusionScalableIMGUI
 
 	private static void InitializedGUIStyles(GUISkin baseSkin) { }
 
-	[RuntimeInitializeOnLoadMethod(4)]
 	private static void ResetStaticFields() { }
 
 	public static ValueTuple<float, float, int, int, float> ScaleGuiSkinToScreenHeight() { }

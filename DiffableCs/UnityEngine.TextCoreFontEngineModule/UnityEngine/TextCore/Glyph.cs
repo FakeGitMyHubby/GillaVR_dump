@@ -1,25 +1,12 @@
 namespace UnityEngine.TextCore;
 
-[UsedByNativeCode]
 public class Glyph
 {
-	[NativeName("index")]
-	[SerializeField]
 	private uint m_Index; //Field offset: 0x10
-	[NativeName("metrics")]
-	[SerializeField]
 	private GlyphMetrics m_Metrics; //Field offset: 0x14
-	[NativeName("glyphRect")]
-	[SerializeField]
 	private GlyphRect m_GlyphRect; //Field offset: 0x28
-	[NativeName("scale")]
-	[SerializeField]
 	private float m_Scale; //Field offset: 0x38
-	[NativeName("atlasIndex")]
-	[SerializeField]
 	private int m_AtlasIndex; //Field offset: 0x3C
-	[NativeName("type")]
-	[SerializeField]
 	private GlyphClassDefinitionType m_ClassDefinitionType; //Field offset: 0x40
 
 	public int atlasIndex

@@ -1,6 +1,6 @@
 namespace UnityEngine.Rendering;
 
-public interface IUnsafeCommandBuffer : T7, T, T7
+public interface IUnsafeCommandBuffer : T, IEquatable<TKey>, T
 {
 
 	public void Clear() { }

@@ -1,6 +1,6 @@
 namespace Fusion;
 
-public interface IBeforeHitboxRegistration : T
+public interface IBeforeHitboxRegistration : IPropertyAccept<Color>
 {
 
 	public void BeforeHitboxRegistration() { }

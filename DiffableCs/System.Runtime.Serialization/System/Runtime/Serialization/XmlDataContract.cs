@@ -61,7 +61,6 @@ internal sealed class XmlDataContract : DataContract
 
 	internal XmlDataContract(Type type) { }
 
-	[CompilerGenerated]
 	private IXmlSerializable <GenerateCreateXmlSerializableDelegate>b__39_0() { }
 
 	internal override bool Equals(object other, Dictionary<DataContractPairKey, object> checkedContracts) { }

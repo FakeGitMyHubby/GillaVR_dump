@@ -1,6 +1,6 @@
 namespace System.Net;
 
-internal class NtlmClient : T4
+internal class NtlmClient : T
 {
 	private IAuthenticationModule authObject; //Field offset: 0x10
 

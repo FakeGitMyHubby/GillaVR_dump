@@ -1,6 +1,6 @@
 namespace Mono;
 
-internal class SystemCertificateProvider : TValue
+internal class SystemCertificateProvider : IEnumerator<Task>
 {
 	private static int initialized; //Field offset: 0x0
 	private static X509PalImpl x509pal; //Field offset: 0x8

@@ -1,7 +1,6 @@
 namespace System.Security.Cryptography;
 
-[ComVisible(True)]
-public class ToBase64Transform : T, T
+public class ToBase64Transform : T, IConstructor<Vector3>
 {
 
 	public virtual bool CanReuseTransform

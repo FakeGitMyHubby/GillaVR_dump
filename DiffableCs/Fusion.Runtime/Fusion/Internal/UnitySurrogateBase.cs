@@ -1,6 +1,6 @@
 namespace Fusion.Internal;
 
-public abstract class UnitySurrogateBase : Action<RebindingOperation>
+public abstract class UnitySurrogateBase : T
 {
 
 	protected UnitySurrogateBase() { }

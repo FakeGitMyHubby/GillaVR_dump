@@ -1,7 +1,6 @@
 namespace Fusion;
 
-[IsReadOnly]
-public struct MetaConstant96 : T
+public struct MetaConstant96 : NativeList<ResourceReaderData>
 {
 
 	public int ExpectedSize

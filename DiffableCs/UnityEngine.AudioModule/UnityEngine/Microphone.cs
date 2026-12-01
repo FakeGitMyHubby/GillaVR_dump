@@ -1,12 +1,10 @@
 namespace UnityEngine;
 
-[StaticAccessor("GetAudioManager()", 0)]
 public sealed class Microphone
 {
 
 	public static string[] devices
 	{
-		[NativeName("GetRecordDevices")]
 		 get { } //Length: 40
 	}
 
@@ -14,21 +12,18 @@ public sealed class Microphone
 
 	private static void EndRecord(int deviceID) { }
 
-	[NativeName("GetRecordDevices")]
 	public static string[] get_devices() { }
 
 	private static void GetDeviceCaps(int deviceID, out int minFreq, out int maxFreq) { }
 
 	public static void GetDeviceCaps(string deviceName, out int minFreq, out int maxFreq) { }
 
-	[NativeMethod(IsThreadSafe = True)]
 	private static int GetMicrophoneDeviceIDFromName(string name) { }
 
 	private static int GetMicrophoneDeviceIDFromName_Injected(ref ManagedSpanWrapper name) { }
 
 	public static int GetPosition(string deviceName) { }
 
-	[NativeMethod(IsThreadSafe = True)]
 	private static int GetRecordPosition(int deviceID) { }
 
 	private static bool IsRecording(int deviceID) { }

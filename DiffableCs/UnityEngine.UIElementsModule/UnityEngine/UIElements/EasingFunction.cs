@@ -4,29 +4,23 @@ public struct EasingFunction : T
 {
 	private class ModeProperty
 	{
-		[CompilerGenerated]
 		private readonly string <Name>k__BackingField; //Field offset: 0x18
-		[CompilerGenerated]
 		private readonly bool <IsReadOnly>k__BackingField; //Field offset: 0x20
 
 		public override bool IsReadOnly
 		{
-			[CompilerGenerated]
 			 get { } //Length: 8
 		}
 
 		public override string Name
 		{
-			[CompilerGenerated]
 			 get { } //Length: 8
 		}
 
 		public ModeProperty() { }
 
-		[CompilerGenerated]
 		public override bool get_IsReadOnly() { }
 
-		[CompilerGenerated]
 		public override string get_Name() { }
 
 		public override EasingMode GetValue(ref EasingFunction container) { }

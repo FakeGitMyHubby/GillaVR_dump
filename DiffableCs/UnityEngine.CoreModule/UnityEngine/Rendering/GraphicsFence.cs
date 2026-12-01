@@ -1,7 +1,5 @@
 namespace UnityEngine.Rendering;
 
-[NativeHeader("Runtime/Graphics/GPUFence.h")]
-[UsedByNativeCode]
 public struct GraphicsFence
 {
 	internal nint m_Ptr; //Field offset: 0x0
@@ -10,7 +8,6 @@ public struct GraphicsFence
 
 	private int GetPlatformNotSupportedVersion() { }
 
-	[FreeFunction("GPUFenceInternals::GetVersionNumber", ThrowsException = True)]
 	private static int GetVersionNumber(nint fencePtr) { }
 
 	internal void InitPostAllocation() { }

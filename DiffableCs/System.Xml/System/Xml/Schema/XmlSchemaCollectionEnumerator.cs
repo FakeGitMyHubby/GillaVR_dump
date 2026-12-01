@@ -1,6 +1,6 @@
 namespace System.Xml.Schema;
 
-public sealed class XmlSchemaCollectionEnumerator : T
+public sealed class XmlSchemaCollectionEnumerator : INativeList<T>
 {
 	private IDictionaryEnumerator enumerator; //Field offset: 0x10
 

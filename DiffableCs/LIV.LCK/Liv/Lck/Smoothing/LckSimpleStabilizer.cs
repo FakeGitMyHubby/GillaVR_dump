@@ -1,6 +1,5 @@
 namespace Liv.Lck.Smoothing;
 
-[DefaultExecutionOrder(1000)]
 public class LckSimpleStabilizer : MonoBehaviour
 {
 	public Transform _stabilizationTarget; //Field offset: 0x20

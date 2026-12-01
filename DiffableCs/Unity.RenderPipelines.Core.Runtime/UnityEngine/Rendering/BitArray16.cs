@@ -1,10 +1,7 @@
 namespace UnityEngine.Rendering;
 
-[DebuggerDisplay("{this.GetType().Name} {humanizedData}")]
-[DefaultMember("Item")]
-public struct BitArray16 : T
+public struct BitArray16 : IEquatable<UQueryState<T>>
 {
-	[SerializeField]
 	private ushort data; //Field offset: 0x0
 
 	public bool allFalse

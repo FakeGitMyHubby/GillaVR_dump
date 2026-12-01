@@ -1,10 +1,7 @@
 namespace System.Linq.Expressions.Interpreter;
 
-[DebuggerTypeProxy(typeof(DebugView))]
 internal sealed class InstructionList
 {
-	[DebuggerDisplay("{GetValue(),nq}", Name = "{GetName(),nq}", Type = "{GetDisplayType(), nq}")]
-	[IsReadOnly]
 	internal struct InstructionView
 	{
 		private readonly int _index; //Field offset: 0x0
@@ -154,7 +151,7 @@ internal sealed class InstructionList
 
 	internal void EmitInitializeParameter(int index) { }
 
-	public void EmitIntSwitch(Dictionary<T, int> cases) { }
+	public void EmitIntSwitch(Dictionary<T2, int> cases) { }
 
 	public void EmitLeaveExceptionFilter() { }
 

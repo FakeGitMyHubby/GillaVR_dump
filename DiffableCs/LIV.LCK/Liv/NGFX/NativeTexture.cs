@@ -1,6 +1,6 @@
 namespace Liv.NGFX;
 
-public class NativeTexture : IComparable<FixedList64Bytes<T>>
+public class NativeTexture : T
 {
 	public enum Format : int
 	{

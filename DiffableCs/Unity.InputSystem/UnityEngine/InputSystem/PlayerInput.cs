@@ -1,15 +1,10 @@
 namespace UnityEngine.InputSystem;
 
-[AddComponentMenu("Input/Player Input")]
-[DisallowMultipleComponent]
-[HelpURL("https://docs.unity3d.com/Packages/com.unity.inputsystem@1.19/manual/PlayerInput.html")]
 public class PlayerInput : MonoBehaviour
 {
 	public class ActionEvent
 	{
-		[SerializeField]
 		private string m_ActionId; //Field offset: 0x30
-		[SerializeField]
 		private string m_ActionName; //Field offset: 0x38
 
 		public string actionId
@@ -86,34 +81,17 @@ public class PlayerInput : MonoBehaviour
 	private static string s_InitControlScheme; //Field offset: 0x30
 	internal static bool s_DestroyIfDeviceSetupUnsuccessful; //Field offset: 0x38
 	private int m_AllMapsHashCode; //Field offset: 0x20
-	[SerializeField]
-	[Tooltip("Input actions associated with the player.")]
 	internal InputActionAsset m_Actions; //Field offset: 0x28
-	[SerializeField]
-	[Tooltip("Determine how notifications should be sent when an input-related event associated with the player happens.")]
 	internal PlayerNotifications m_NotificationBehavior; //Field offset: 0x30
-	[SerializeField]
-	[Tooltip("UI InputModule that should have it's input actions synchronized to this PlayerInput's actions.")]
 	internal InputSystemUIInputModule m_UIInputModule; //Field offset: 0x38
-	[SerializeField]
-	[Tooltip("Event that is triggered when the PlayerInput loses a paired device (e.g. its battery runs out).")]
 	internal DeviceLostEvent m_DeviceLostEvent; //Field offset: 0x40
-	[SerializeField]
 	internal DeviceRegainedEvent m_DeviceRegainedEvent; //Field offset: 0x48
-	[SerializeField]
 	internal ControlsChangedEvent m_ControlsChangedEvent; //Field offset: 0x50
-	[SerializeField]
 	internal ActionEvent[] m_ActionEvents; //Field offset: 0x58
-	[SerializeField]
 	internal bool m_NeverAutoSwitchControlSchemes; //Field offset: 0x60
-	[SerializeField]
 	internal string m_DefaultControlScheme; //Field offset: 0x68
-	[SerializeField]
 	internal string m_DefaultActionMap; //Field offset: 0x70
-	[SerializeField]
 	internal int m_SplitScreenIndex; //Field offset: 0x78
-	[SerializeField]
-	[Tooltip("Reference to the player's view camera. Note that this is only required when using split-screen and/or per-player UIs. Otherwise it is safe to leave this property uninitialized.")]
 	internal Camera m_Camera; //Field offset: 0x80
 	private InputValue m_InputValueObject; //Field offset: 0x88
 	internal InputActionMap m_CurrentActionMap; //Field offset: 0x90
@@ -170,7 +148,6 @@ public class PlayerInput : MonoBehaviour
 		 set { } //Length: 272
 	}
 
-	[Obsolete("Use inputIsActive instead.")]
 	public bool active
 	{
 		 get { } //Length: 8
@@ -354,7 +331,7 @@ public class PlayerInput : MonoBehaviour
 
 	public InputUser get_user() { }
 
-	public TDevice GetDevice() { }
+	public T GetDevice() { }
 
 	public static PlayerInput GetPlayerByIndex(int playerIndex) { }
 
@@ -388,7 +365,6 @@ public class PlayerInput : MonoBehaviour
 
 	private static void OnUserChange(InputUser user, InputUserChange change, InputDevice device) { }
 
-	[Obsolete("Use DeactivateInput instead.")]
 	public void PassivateInput() { }
 
 	public void remove_onActionTriggered(Action<CallbackContext> value) { }

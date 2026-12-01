@@ -5,7 +5,7 @@ internal sealed class TlsOverPerCoreLockedStacksArrayPool`1
 	private sealed class Bucket
 	{
 		internal readonly int _bufferLength; //Field offset: 0x0
-		private readonly T[][] _buffers; //Field offset: 0x0
+		private readonly TArg[][] _buffers; //Field offset: 0x0
 		private readonly int _poolId; //Field offset: 0x0
 		private SpinLock _lock; //Field offset: 0x0
 		private int _index; //Field offset: 0x0
@@ -19,9 +19,9 @@ internal sealed class TlsOverPerCoreLockedStacksArrayPool`1
 
 		internal int get_Id() { }
 
-		internal T[] Rent() { }
+		internal TArg[] Rent() { }
 
-		internal void Return(T[] array) { }
+		internal void Return(TArg[] array) { }
 
 	}
 
@@ -46,7 +46,6 @@ internal sealed class TlsOverPerCoreLockedStacksArrayPool`1
 
 	}
 
-	[ThreadStatic]
 	private static T[][] t_tlsBuckets; //Field offset: 0xFFFFFFFF
 	private static readonly bool s_trimBuffers; //Field offset: 0x0
 	private static readonly ConditionalWeakTable<T[][], object> s_allTlsBuckets; //Field offset: 0x0

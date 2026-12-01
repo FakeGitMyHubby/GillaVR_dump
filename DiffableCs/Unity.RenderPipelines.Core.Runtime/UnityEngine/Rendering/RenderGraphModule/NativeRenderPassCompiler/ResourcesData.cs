@@ -1,6 +1,5 @@
 namespace UnityEngine.Rendering.RenderGraphModule.NativeRenderPassCompiler;
 
-[DefaultMember("Item")]
 internal class ResourcesData
 {
 	public NativeList<ResourceUnversionedData>[] unversionedData; //Field offset: 0x10

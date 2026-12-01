@@ -2,18 +2,16 @@
 
 public class GillaBloodied : MonoBehaviour
 {
-	[CompilerGenerated]
-	private sealed class <>c__DisplayClass25_0
+	private sealed class <>c__DisplayClass27_0
 	{
 		public ApePart part; //Field offset: 0x10
 
-		public <>c__DisplayClass25_0() { }
+		public <>c__DisplayClass27_0() { }
 
 		internal bool <OnTorn>b__0(Part p) { }
 
 	}
 
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass39_1
 	{
 		public Sheet fading; //Field offset: 0x10
@@ -25,9 +23,7 @@ public class GillaBloodied : MonoBehaviour
 	}
 
 	private static readonly int MapId; //Field offset: 0x0
-	private const int Fur = null; //Field offset: 0x0
 	private static MaterialPropertyBlock block; //Field offset: 0x8
-	[TupleElementNames(new IL2CPP_TYPE_STRING[] {"key", "renderer", "mesh"})]
 	private static readonly List<ValueTuple<string, Renderer, Mesh>> wornNow; //Field offset: 0x10
 	private static Material overlay; //Field offset: 0x18
 	private static bool overlayLooked; //Field offset: 0x20
@@ -39,6 +35,11 @@ public class GillaBloodied : MonoBehaviour
 	private float nextShow; //Field offset: 0x48
 	private CosmeticWearer wearer; //Field offset: 0x50
 	private readonly Dictionary<string, Sheet> wornSheets; //Field offset: 0x58
+
+	public bool Bloody
+	{
+		 get { } //Length: 108
+	}
 
 	private bool HasWorn
 	{
@@ -64,6 +65,8 @@ public class GillaBloodied : MonoBehaviour
 	public void Clear() { }
 
 	private void Find() { }
+
+	public bool get_Bloody() { }
 
 	private bool get_HasWorn() { }
 

@@ -1,7 +1,6 @@
 namespace System.Xml;
 
-[EditorBrowsable(1)]
-public class XmlTextReader : XmlReader, T, Action<CreateExclusionGroupResult>
+public class XmlTextReader : XmlReader, IList<Task>, T
 {
 	private XmlTextReaderImpl impl; //Field offset: 0x10
 

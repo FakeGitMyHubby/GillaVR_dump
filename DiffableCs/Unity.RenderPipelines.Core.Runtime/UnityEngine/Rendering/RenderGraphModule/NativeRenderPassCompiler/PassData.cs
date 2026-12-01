@@ -60,39 +60,30 @@ internal struct PassData
 
 	internal void DisconnectFromResources(CompilerContextData ctx, Stack<ResourceHandle> unusedVersionedResourceIdCullingStack = null, int type = null) { }
 
-	[IsReadOnly]
 	public ReadOnlySpan<ResourceHandle> FirstUsedResources(CompilerContextData ctx) { }
 
-	[IsReadOnly]
 	public ReadOnlySpan<PassFragmentData> FragmentInputs(CompilerContextData ctx) { }
 
-	[IsReadOnly]
 	public ReadOnlySpan<PassFragmentData> Fragments(CompilerContextData ctx) { }
 
 	public bool get_fragmentInfoHasShadingRateImage() { }
 
 	public Name GetName(CompilerContextData ctx) { }
 
-	[IsReadOnly]
 	public ReadOnlySpan<PassInputData> Inputs(CompilerContextData ctx) { }
 
-	[IsReadOnly]
 	internal bool IsUsedAsFragment(in ResourceHandle h, CompilerContextData ctx) { }
 
-	[IsReadOnly]
 	public ReadOnlySpan<ResourceHandle> LastUsedResources(CompilerContextData ctx) { }
 
-	[IsReadOnly]
 	public ReadOnlySpan<PassOutputData> Outputs(CompilerContextData ctx) { }
 
 	public ReadOnlySpan<PassRandomWriteData> RandomWriteTextures(CompilerContextData ctx) { }
 
 	public void ResetAndInitialize(in RenderGraphPass pass, int passIndex) { }
 
-	[IsReadOnly]
 	public ReadOnlySpan<ResourceHandle> SampledTexturesIfRaster(CompilerContextData ctx) { }
 
-	[IsReadOnly]
 	public PassFragmentData ShadingRateImage(CompilerContextData ctx) { }
 
 	internal void TryAddFragment(in ResourceHandle h, CompilerContextData ctx, out string errorMessage) { }

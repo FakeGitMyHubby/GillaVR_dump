@@ -1,6 +1,6 @@
 namespace Fusion.Encryption;
 
-public class DataEncryptor : T, IEnumerable<Attribute>
+public class DataEncryptor : NativeArray<BackgroundRepeatInstance>, T
 {
 	private const int TempBufferLength = null; //Field offset: 0x0
 	private const int AesKeySize = null; //Field offset: 0x0

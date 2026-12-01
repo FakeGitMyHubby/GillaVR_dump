@@ -1,8 +1,7 @@
 namespace Fusion;
 
-public sealed class NetworkRunnerUpdaterDefault : Action<UnlinkNintendoSwitchDeviceIdResult>
+public sealed class NetworkRunnerUpdaterDefault : T
 {
-	[CompilerGenerated]
 	private static class <>O
 	{
 		public static UpdateFunction <0>__InvokeUpdate; //Field offset: 0x0
@@ -20,20 +19,16 @@ public sealed class NetworkRunnerUpdaterDefault : Action<UnlinkNintendoSwitchDev
 
 	}
 
-	private class PlayerLoopSystemRegistration : T
+	private class PlayerLoopSystemRegistration : IValueTaskSource<TResult>
 	{
 		public class ConnectRequest
 		{
-			[CompilerGenerated]
-			[DebuggerBrowsable(0)]
 			private NetAddress <RemoteAddress>k__BackingField; //Field offset: 0x10
 			internal Nullable<OnConnectionRequestReply> Result; //Field offset: 0x28
 
 			public NetAddress RemoteAddress
 			{
-				[CompilerGenerated]
 				 get { } //Length: 20
-				[CompilerGenerated]
 				 set { } //Length: 20
 			}
 
@@ -41,12 +36,10 @@ public sealed class NetworkRunnerUpdaterDefault : Action<UnlinkNintendoSwitchDev
 
 			public void Accept() { }
 
-			[CompilerGenerated]
 			public NetAddress get_RemoteAddress() { }
 
 			public void Refuse() { }
 
-			[CompilerGenerated]
 			public void set_RemoteAddress(NetAddress value) { }
 
 			public void Waiting() { }
@@ -72,7 +65,6 @@ public sealed class NetworkRunnerUpdaterDefault : Action<UnlinkNintendoSwitchDev
 
 	public NetworkRunnerUpdaterDefault() { }
 
-	[RuntimeInitializeOnLoadMethod]
 	private static void ClearStatics() { }
 
 	private void Fusion.INetworkRunnerUpdater.Initialize(NetworkRunner runner) { }

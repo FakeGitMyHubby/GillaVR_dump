@@ -4,7 +4,6 @@ public struct InputInteractionContext
 {
 	internal struct SchemeJson
 	{
-		[Flags]
 		internal enum Flags : int
 		{
 			None = null,
@@ -127,7 +126,7 @@ public struct InputInteractionContext
 
 	public void PerformedAndStayStarted() { }
 
-	public TValue ReadValue() { }
+	public TSchemes ReadValue() { }
 
 	internal void set_timerHasExpired(bool value) { }
 

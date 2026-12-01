@@ -2,7 +2,7 @@ namespace System.Net;
 
 internal class ScatterGatherBuffers
 {
-	private class ProxyEnumerator : T4, T, TEnumeratorValue
+	private class ProxyEnumerator : T, IEquatable<T>, T
 	{
 		private ProxyChain m_Chain; //Field offset: 0x10
 		private bool m_Finished; //Field offset: 0x18

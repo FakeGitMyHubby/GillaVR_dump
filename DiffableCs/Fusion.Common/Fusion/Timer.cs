@@ -8,41 +8,32 @@ public struct Timer
 
 	public double ElapsedInMilliseconds
 	{
-		[IsReadOnly]
 		 get { } //Length: 208
 	}
 
 	public double ElapsedInSeconds
 	{
-		[IsReadOnly]
 		 get { } //Length: 196
 	}
 
 	public long ElapsedInTicks
 	{
-		[IsReadOnly]
 		 get { } //Length: 120
 	}
 
 	public bool IsRunning
 	{
-		[IsReadOnly]
 		 get { } //Length: 16
 	}
 
-	[IsReadOnly]
 	public double get_ElapsedInMilliseconds() { }
 
-	[IsReadOnly]
 	public double get_ElapsedInSeconds() { }
 
-	[IsReadOnly]
 	public long get_ElapsedInTicks() { }
 
-	[IsReadOnly]
 	public bool get_IsRunning() { }
 
-	[IsReadOnly]
 	private long GetDelta() { }
 
 	public void Reset() { }

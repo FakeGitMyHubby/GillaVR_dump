@@ -1,6 +1,5 @@
 namespace System.Runtime.Serialization;
 
-[DefaultMember("Item")]
 internal class ExtensionDataReader : XmlReader
 {
 	private class EnumDataContractCriticalHelper : DataContractCriticalHelper

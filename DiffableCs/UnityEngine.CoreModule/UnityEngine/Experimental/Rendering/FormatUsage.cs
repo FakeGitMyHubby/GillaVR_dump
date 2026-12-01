@@ -1,6 +1,5 @@
 namespace UnityEngine.Experimental.Rendering;
 
-[Obsolete("Use GraphicsFormatUsage instead", False)]
 public enum FormatUsage : int
 {
 	Sample = null,

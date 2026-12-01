@@ -3,42 +3,36 @@ namespace System.Net;
 public class HttpListenerTimeoutManager
 {
 
-	[MonoTODO]
 	public TimeSpan DrainEntityBody
 	{
 		 get { } //Length: 56
 		 set { } //Length: 56
 	}
 
-	[MonoTODO]
 	public TimeSpan EntityBody
 	{
 		 get { } //Length: 56
 		 set { } //Length: 56
 	}
 
-	[MonoTODO]
 	public TimeSpan HeaderWait
 	{
 		 get { } //Length: 56
 		 set { } //Length: 56
 	}
 
-	[MonoTODO]
 	public TimeSpan IdleConnection
 	{
 		 get { } //Length: 56
 		 set { } //Length: 56
 	}
 
-	[MonoTODO]
 	public long MinSendBytesPerSecond
 	{
 		 get { } //Length: 56
 		 set { } //Length: 56
 	}
 
-	[MonoTODO]
 	public TimeSpan RequestQueue
 	{
 		 get { } //Length: 56

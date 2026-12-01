@@ -1,6 +1,6 @@
 namespace PlayFab;
 
-public class PlayFabCloudScriptInstanceAPI : T
+public class PlayFabCloudScriptInstanceAPI : INearestNeighbourList<TItem, TDistance>
 {
 	public readonly PlayFabApiSettings apiSettings; //Field offset: 0x10
 	public readonly PlayFabAuthenticationContext authenticationContext; //Field offset: 0x18

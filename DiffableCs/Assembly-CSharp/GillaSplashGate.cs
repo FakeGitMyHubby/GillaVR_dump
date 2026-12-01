@@ -2,12 +2,9 @@
 
 public class GillaSplashGate : MonoBehaviour
 {
-	[Tooltip("The doors (they go up by `rise`).")]
 	public Transform[] doors; //Field offset: 0x20
-	[Tooltip("What stops you while they're down.")]
 	public Collider block; //Field offset: 0x28
 	public float rise; //Field offset: 0x30
-	[Tooltip("Seconds to go all the way up or down.")]
 	public float seconds; //Field offset: 0x34
 	public AudioClip[] moveSounds; //Field offset: 0x38
 	private Vector3[] rest; //Field offset: 0x40

@@ -1,6 +1,6 @@
 namespace System.ComponentModel;
 
-public interface ISite : TValue
+public interface ISite : IEqualityComparer<NetworkId>
 {
 
 	public IComponent Component

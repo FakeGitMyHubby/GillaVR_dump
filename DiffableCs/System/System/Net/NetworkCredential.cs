@@ -1,6 +1,6 @@
 namespace System.Net;
 
-public class NetworkCredential : T4, T
+public class NetworkCredential : T, IEquatable<T>
 {
 	private string m_domain; //Field offset: 0x10
 	private string m_userName; //Field offset: 0x18

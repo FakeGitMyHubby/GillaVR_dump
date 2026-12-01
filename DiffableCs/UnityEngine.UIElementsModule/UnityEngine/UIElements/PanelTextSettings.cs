@@ -1,6 +1,5 @@
 namespace UnityEngine.UIElements;
 
-[HelpURL("UIE-text-setting-asset")]
 public class PanelTextSettings : TextSettings
 {
 	private static PanelTextSettings s_DefaultPanelTextSettings; //Field offset: 0x0

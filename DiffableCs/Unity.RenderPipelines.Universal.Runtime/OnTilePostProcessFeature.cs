@@ -1,10 +1,7 @@
 //Type is in global namespace
 
-[DisallowMultipleRendererFeature("On Tile Post Processing")]
 public class OnTilePostProcessFeature : ScriptableRendererFeature
 {
-	[HideInInspector]
-	[SerializeField]
 	private PostProcessData m_PostProcessData; //Field offset: 0x28
 	private RenderPassEvent postProcessingEvent; //Field offset: 0x30
 	private Material m_OnTilePostProcessMaterial; //Field offset: 0x38

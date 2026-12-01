@@ -1,6 +1,6 @@
 namespace System.Xml.Schema;
 
-internal sealed class SchemaElementDecl : SchemaDeclBase, Action<DeleteItemResponse>
+internal sealed class SchemaElementDecl : SchemaDeclBase, T
 {
 	internal static readonly SchemaElementDecl Empty; //Field offset: 0x0
 	private Dictionary<XmlQualifiedName, SchemaAttDef> attdefs; //Field offset: 0x60

@@ -1,6 +1,6 @@
 namespace NanoSockets;
 
-public struct Address : T
+public struct Address : PlayFabRequestEvent<ReportItemRequest>
 {
 	public ulong _address0; //Field offset: 0x0
 	public ulong _address1; //Field offset: 0x8

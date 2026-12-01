@@ -1,7 +1,6 @@
 namespace Fusion;
 
-[IsReadOnly]
-public struct MetaConstant190 : T
+public struct MetaConstant190 : Nullable<ReferenceLoopHandling>
 {
 
 	public int ExpectedSize

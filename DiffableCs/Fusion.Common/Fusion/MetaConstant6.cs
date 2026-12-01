@@ -1,7 +1,6 @@
 namespace Fusion;
 
-[IsReadOnly]
-public struct MetaConstant6 : T
+public struct MetaConstant6 : NativeArray<PolygonGeometryElement>
 {
 
 	public int ExpectedSize

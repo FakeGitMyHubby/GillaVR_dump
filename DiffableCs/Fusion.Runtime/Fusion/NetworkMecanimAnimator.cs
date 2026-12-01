@@ -1,37 +1,20 @@
 namespace Fusion;
 
-[AddComponentMenu("Fusion/Network Mecanim Animator")]
-[DisallowMultipleComponent]
-[HelpURL("https://doc.photonengine.com/fusion/v2/manual/sync-components/network-network-mecanim-animator")]
-[NetworkBehaviourWeaved(-1)]
-public sealed class NetworkMecanimAnimator : NetworkBehaviour, Action<InputUpdateType>, T
+public sealed class NetworkMecanimAnimator : NetworkBehaviour, T, IPropertyBag<TElement>
 {
 	public struct DictionaryInitializer`2
 	{
 
-		public static NetworkDictionary<K, V> op_Implicit(DictionaryInitializer<K, V> arr) { }
+		public static NetworkDictionary<V, T> op_Implicit(DictionaryInitializer<V, T> arr) { }
 
 	}
 
 	private const int BITS_PER_BOOL = null; //Field offset: 0x0
-	[InlineHelp]
 	public Animator Animator; //Field offset: 0x68
-	[InlineHelp]
-	[SerializeField]
 	public RenderSource ApplyTiming; //Field offset: 0x70
-	[ExpandableEnum]
-	[InlineHelp]
-	[SerializeField]
 	internal AnimatorSyncSettings SyncSettings; //Field offset: 0x74
-	[InlineHelp]
-	[SerializeField]
 	internal int[] StateHashes; //Field offset: 0x78
-	[InlineHelp]
-	[SerializeField]
 	internal int[] TriggerHashes; //Field offset: 0x80
-	[InlineHelp]
-	[ReadOnly]
-	[SerializeField]
 	internal int TotalWords; //Field offset: 0x88
 	private readonly HashSet<int> _pendingTriggers; //Field offset: 0x90
 	private AnimatorData _animatorData; //Field offset: 0x98

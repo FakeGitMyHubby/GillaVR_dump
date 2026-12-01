@@ -1,7 +1,6 @@
 namespace Fusion;
 
-[IsReadOnly]
-public struct MetaConstant220 : T
+public struct MetaConstant220 : Nullable<Tick>
 {
 
 	public int ExpectedSize

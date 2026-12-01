@@ -2,7 +2,6 @@ namespace UnityEngine.InputSystem;
 
 internal class InputManager
 {
-	[CompilerGenerated]
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
@@ -16,10 +15,9 @@ internal class InputManager
 
 	}
 
-	[CompilerGenerated]
 	private sealed class <>c__85`1
 	{
-		public static readonly <>c__85<TDevice> <>9; //Field offset: 0x0
+		public static readonly <>c__85<TEvent> <>9; //Field offset: 0x0
 		public static Func<InputDevice> <>9__85_0; //Field offset: 0x0
 
 		private static <>c__85`1() { }
@@ -94,7 +92,7 @@ internal class InputManager
 
 	}
 
-	private class Subscriber : T12
+	private class Subscriber : T
 	{
 		public RemoteInputPlayerConnection owner; //Field offset: 0x10
 		public IObserver<Message> observer; //Field offset: 0x18
@@ -333,7 +331,6 @@ internal class InputManager
 
 	public InputManager() { }
 
-	[CompilerGenerated]
 	private long <TryFindMatchingControlLayout>b__97_0(ref InputDeviceCommand commandRef) { }
 
 	public void add_onActionsChange(Action value) { }
@@ -388,7 +385,6 @@ internal class InputManager
 
 	private void AssignUniqueDeviceId(InputDevice device) { }
 
-	[Conditional("UNITY_EDITOR")]
 	private void CheckAllDevicesOptimizedControlsHaveValidState() { }
 
 	internal void Destroy() { }
@@ -397,7 +393,7 @@ internal class InputManager
 
 	public void EnableOrDisableDevice(InputDevice device, bool enable, DeviceDisableScope scope = null) { }
 
-	internal long ExecuteGlobalCommand(ref TCommand command) { }
+	internal long ExecuteGlobalCommand(ref TControl command) { }
 
 	private InternedString FindOrRegisterDeviceLayoutForType(Type type) { }
 
@@ -447,7 +443,7 @@ internal class InputManager
 
 	public InputUpdateType get_updateMask() { }
 
-	public int GetControls(string path, ref InputControlList<TControl> controls) { }
+	public int GetControls(string path, ref InputControlList<TData> controls) { }
 
 	public InputDevice GetDevice(string nameOrLayout) { }
 
@@ -479,7 +475,6 @@ internal class InputManager
 
 	private bool IsDeviceLayoutMarkedAsSupportedInSettings(InternedString layoutName) { }
 
-	[IteratorStateMachine(typeof(<ListControlLayouts>d__100))]
 	public IEnumerable<string> ListControlLayouts(string basedOn = null) { }
 
 	private void MakeDeviceNameUnique(InputDevice device) { }
@@ -506,7 +501,7 @@ internal class InputManager
 
 	public void QueueEvent(InputEventPtr ptr) { }
 
-	public void QueueEvent(ref TEvent inputEvent) { }
+	public void QueueEvent(ref TDevice inputEvent) { }
 
 	private void QueueEvent(InputEvent* eventPtr) { }
 

@@ -1,9 +1,7 @@
 namespace System.Runtime.Remoting.Contexts;
 
-[ComVisible(True)]
 public class Context
 {
-	[ContextStatic]
 	private static object[] local_slots; //Field offset: 0x0
 	private static IMessageSink default_server_context_sink; //Field offset: 0x8
 	private static int global_count; //Field offset: 0x10

@@ -2,7 +2,6 @@ namespace System.IO;
 
 internal sealed class ChunkedMemoryStream : Stream
 {
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass53_0
 	{
 		public int index; //Field offset: 0x0

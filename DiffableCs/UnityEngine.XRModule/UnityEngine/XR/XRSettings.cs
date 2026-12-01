@@ -1,9 +1,5 @@
 namespace UnityEngine.XR;
 
-[NativeConditional("ENABLE_VR")]
-[NativeHeader("Modules/XR/ScriptBindings/XR.bindings.h")]
-[NativeHeader("Runtime/Interfaces/IVRDevice.h")]
-[NativeHeader("Runtime/GfxDevice/GfxDeviceTypes.h")]
 public static class XRSettings
 {
 	private enum TrackingStateEventType : int
@@ -17,45 +13,34 @@ public static class XRSettings
 
 	public static bool enabled
 	{
-		[StaticAccessor("GetIVRDeviceScripting()", 3)]
 		 get { } //Length: 40
 	}
 
-	[NativeConditional("ENABLE_VR", "RenderTextureDesc()")]
-	[NativeName("IntermediateEyeTextureDesc")]
-	[StaticAccessor("GetIVRDeviceScripting()", 3)]
 	public static RenderTextureDescriptor eyeTextureDesc
 	{
 		 get { } //Length: 112
 	}
 
-	[StaticAccessor("GetIVRDeviceScripting()", 3)]
 	public static int eyeTextureHeight
 	{
 		 get { } //Length: 40
 	}
 
-	[StaticAccessor("GetIVRDeviceScripting()", 3)]
 	public static int eyeTextureWidth
 	{
 		 get { } //Length: 40
 	}
 
-	[NativeName("Active")]
-	[StaticAccessor("GetIVRDeviceScripting()", 3)]
 	public static bool isDeviceActive
 	{
 		 get { } //Length: 40
 	}
 
-	[NativeName("DeviceName")]
-	[StaticAccessor("GetIVRDeviceScripting()", 3)]
 	public static string loadedDeviceName
 	{
 		 get { } //Length: 244
 	}
 
-	[StaticAccessor("GetIVRDeviceScripting()", 3)]
 	public static StereoRenderingMode stereoRenderingMode
 	{
 		 get { } //Length: 40
@@ -66,7 +51,6 @@ public static class XRSettings
 		 get { } //Length: 40
 	}
 
-	[StaticAccessor("GetIVRDeviceScripting()", 3)]
 	public static bool get_enabled() { }
 
 	public static RenderTextureDescriptor get_eyeTextureDesc() { }

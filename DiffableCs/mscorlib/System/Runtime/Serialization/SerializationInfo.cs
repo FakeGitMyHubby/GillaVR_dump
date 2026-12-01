@@ -1,6 +1,5 @@
 namespace System.Runtime.Serialization;
 
-[ComVisible(True)]
 public sealed class SerializationInfo
 {
 	internal string[] m_members; //Field offset: 0x10
@@ -46,17 +45,14 @@ public sealed class SerializationInfo
 		 get { } //Length: 8
 	}
 
-	[CLSCompliant(False)]
 	public SerializationInfo(Type type, IFormatterConverter converter) { }
 
-	[CLSCompliant(False)]
 	public SerializationInfo(Type type, IFormatterConverter converter, bool requireSameTokenInPartialTrust) { }
 
 	public void AddValue(string name, DateTime value) { }
 
 	public void AddValue(string name, float value) { }
 
-	[CLSCompliant(False)]
 	public void AddValue(string name, ulong value) { }
 
 	public void AddValue(string name, long value) { }
@@ -99,7 +95,6 @@ public sealed class SerializationInfo
 
 	private object GetElement(string name, out Type foundType) { }
 
-	[ComVisible(True)]
 	private object GetElementNoThrow(string name, out Type foundType) { }
 
 	public SerializationInfoEnumerator GetEnumerator() { }
@@ -114,7 +109,6 @@ public sealed class SerializationInfo
 
 	public object GetValue(string name, Type type) { }
 
-	[ComVisible(True)]
 	internal object GetValueNoThrow(string name, Type type) { }
 
 	internal static bool IsAssemblyNameAssignmentSafe(string originalAssemblyName, string newAssemblyName) { }

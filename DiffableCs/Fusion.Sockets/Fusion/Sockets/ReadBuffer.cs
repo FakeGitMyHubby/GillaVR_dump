@@ -1,6 +1,6 @@
 namespace Fusion.Sockets;
 
-public class ReadBuffer : T
+public class ReadBuffer : NativeArray<XrSpatialCapabilityEXT>
 {
 	private byte[] _buffer; //Field offset: 0x10
 	private int _offset; //Field offset: 0x18

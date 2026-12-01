@@ -1,6 +1,6 @@
 namespace UnityEngine.UI;
 
-public interface ILayoutSelfController : T
+public interface ILayoutSelfController : Memory<T>
 {
 
 }

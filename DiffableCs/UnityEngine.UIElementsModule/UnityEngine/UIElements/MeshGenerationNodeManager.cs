@@ -1,18 +1,15 @@
 namespace UnityEngine.UIElements;
 
-internal class MeshGenerationNodeManager : T2
+internal class MeshGenerationNodeManager : IEnumerator<TSource>
 {
 	private List<MeshGenerationNodeImpl> m_Nodes; //Field offset: 0x10
 	private int m_UsedCounter; //Field offset: 0x18
 	private EntryRecorder m_EntryRecorder; //Field offset: 0x20
-	[CompilerGenerated]
 	private bool <disposed>k__BackingField; //Field offset: 0x28
 
 	protected bool disposed
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		private set { } //Length: 8
 	}
 
@@ -28,12 +25,10 @@ internal class MeshGenerationNodeManager : T2
 
 	protected void Dispose(bool disposing) { }
 
-	[CompilerGenerated]
 	protected bool get_disposed() { }
 
 	public void ResetAll() { }
 
-	[CompilerGenerated]
 	private void set_disposed(bool value) { }
 
 }

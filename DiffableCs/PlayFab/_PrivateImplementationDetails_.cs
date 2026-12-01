@@ -1,6 +1,5 @@
 //Type is in global namespace
 
-[CompilerGenerated]
 internal sealed class <PrivateImplementationDetails>
 {
 	internal struct __StaticArrayInitTypeSize=14
@@ -18,11 +17,11 @@ internal sealed class <PrivateImplementationDetails>
 
 		public PlayFabRequestEvent`1(object object, nint method) { }
 
-		public virtual IAsyncResult BeginInvoke(TRequest request, AsyncCallback callback, object object) { }
+		public virtual IAsyncResult BeginInvoke(T request, AsyncCallback callback, object object) { }
 
 		public virtual void EndInvoke(IAsyncResult result) { }
 
-		public virtual void Invoke(TRequest request) { }
+		public virtual void Invoke(T request) { }
 
 	}
 

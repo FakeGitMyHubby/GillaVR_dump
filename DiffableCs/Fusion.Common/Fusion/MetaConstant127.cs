@@ -1,7 +1,6 @@
 namespace Fusion;
 
-[IsReadOnly]
-public struct MetaConstant127 : IEnumerable<Toggle>
+public struct MetaConstant127 : T
 {
 
 	public int ExpectedSize

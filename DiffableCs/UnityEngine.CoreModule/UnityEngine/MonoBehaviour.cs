@@ -1,9 +1,5 @@
 namespace UnityEngine;
 
-[ExtensionOfNativeClass]
-[NativeHeader("Runtime/Scripting/DelayedCallUtility.h")]
-[NativeHeader("Runtime/Mono/MonoBehaviour.h")]
-[RequiredByNativeCode]
 public class MonoBehaviour : Behaviour
 {
 	private CancellationTokenSource m_CancellationTokenSource; //Field offset: 0x18
@@ -33,7 +29,6 @@ public class MonoBehaviour : Behaviour
 
 	public void CancelInvoke() { }
 
-	[FreeFunction]
 	private static void CancelInvoke(MonoBehaviour self, string methodName) { }
 
 	public void CancelInvoke(string methodName) { }
@@ -58,26 +53,22 @@ public class MonoBehaviour : Behaviour
 
 	private static void GetScriptClassName_Injected(nint _unity_self, out ManagedSpanWrapper ret) { }
 
-	[FreeFunction("CancelInvoke")]
 	private static void Internal_CancelInvokeAll(MonoBehaviour self) { }
 
 	private static void Internal_CancelInvokeAll_Injected(nint self) { }
 
-	[FreeFunction("IsInvoking")]
 	private static bool Internal_IsInvokingAll(MonoBehaviour self) { }
 
 	private static bool Internal_IsInvokingAll_Injected(nint self) { }
 
 	public void Invoke(string methodName, float time) { }
 
-	[FreeFunction]
 	private static void InvokeDelayed(MonoBehaviour self, string methodName, float time, float repeatRate) { }
 
 	private static void InvokeDelayed_Injected(nint self, ref ManagedSpanWrapper methodName, float time, float repeatRate) { }
 
 	public void InvokeRepeating(string methodName, float time, float repeatRate) { }
 
-	[FreeFunction]
 	private static bool IsInvoking(MonoBehaviour self, string methodName) { }
 
 	public bool IsInvoking() { }
@@ -86,7 +77,6 @@ public class MonoBehaviour : Behaviour
 
 	private static bool IsInvoking_Injected(nint self, ref ManagedSpanWrapper methodName) { }
 
-	[FreeFunction]
 	private static bool IsObjectMonoBehaviour(Object obj) { }
 
 	private static bool IsObjectMonoBehaviour_Injected(nint obj) { }
@@ -97,21 +87,18 @@ public class MonoBehaviour : Behaviour
 
 	public static void print(object message) { }
 
-	[RequiredByNativeCode]
 	private void RaiseCancellation() { }
 
 	public void set_useGUILayout(bool value) { }
 
 	private static void set_useGUILayout_Injected(nint _unity_self, bool value) { }
 
-	[ExcludeFromDocs]
 	public Coroutine StartCoroutine(string methodName) { }
 
 	public Coroutine StartCoroutine(IEnumerator routine) { }
 
 	public Coroutine StartCoroutine(string methodName, object value) { }
 
-	[Obsolete("StartCoroutine_Auto has been deprecated. Use StartCoroutine instead (UnityUpgradable) -> StartCoroutine([mscorlib] System.Collections.IEnumerator)", False)]
 	public Coroutine StartCoroutine_Auto(IEnumerator routine) { }
 
 	private Coroutine StartCoroutineManaged(string methodName, object value) { }

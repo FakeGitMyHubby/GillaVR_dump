@@ -4,7 +4,6 @@ public struct AtomicInt
 {
 	private int _value; //Field offset: 0x0
 
-	[CanMutate]
 	public int Value
 	{
 		 get { } //Length: 28

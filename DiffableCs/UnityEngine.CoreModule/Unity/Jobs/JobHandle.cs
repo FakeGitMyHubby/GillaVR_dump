@@ -1,7 +1,6 @@
 namespace Unity.Jobs;
 
-[NativeHeader("Runtime/Jobs/ScriptBindings/JobsBindings.h")]
-public struct JobHandle : Action<ClientState, ClientState>
+public struct JobHandle : T
 {
 	internal ulong jobGroup; //Field offset: 0x0
 	internal int version; //Field offset: 0x8
@@ -17,12 +16,10 @@ public struct JobHandle : Action<ClientState, ClientState>
 
 	public static JobHandle CombineDependencies(NativeSlice<JobHandle> jobs) { }
 
-	[NativeMethod(IsFreeFunction = True, IsThreadSafe = True, ThrowsException = True)]
 	private static JobHandle CombineDependenciesInternal2(ref JobHandle job0, ref JobHandle job1) { }
 
 	private static void CombineDependenciesInternal2_Injected(ref JobHandle job0, ref JobHandle job1, out JobHandle ret) { }
 
-	[NativeMethod(IsFreeFunction = True, IsThreadSafe = True, ThrowsException = True)]
 	internal static JobHandle CombineDependenciesInternalPtr(void* jobs, int count) { }
 
 	private static void CombineDependenciesInternalPtr_Injected(void* jobs, int count, out JobHandle ret) { }
@@ -39,13 +36,10 @@ public struct JobHandle : Action<ClientState, ClientState>
 
 	public static bool op_Equality(JobHandle a, JobHandle b) { }
 
-	[NativeMethod("ScheduleBatchedScriptingJobs", IsFreeFunction = True, IsThreadSafe = True)]
 	public static void ScheduleBatchedJobs() { }
 
-	[NativeMethod("ScheduleBatchedScriptingJobsAndComplete", IsFreeFunction = True, IsThreadSafe = True, ThrowsException = True)]
 	private static void ScheduleBatchedJobsAndComplete(ref JobHandle job) { }
 
-	[NativeMethod("ScheduleBatchedScriptingJobsAndIsCompleted", IsFreeFunction = True, IsThreadSafe = True, ThrowsException = True)]
 	private static bool ScheduleBatchedJobsAndIsCompleted(ref JobHandle job) { }
 
 }

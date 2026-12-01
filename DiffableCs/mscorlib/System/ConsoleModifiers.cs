@@ -1,6 +1,5 @@
 namespace System;
 
-[Flags]
 public enum ConsoleModifiers : int
 {
 	Alt = null,

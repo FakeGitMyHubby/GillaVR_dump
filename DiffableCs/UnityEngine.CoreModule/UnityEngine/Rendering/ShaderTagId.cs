@@ -1,6 +1,6 @@
 namespace UnityEngine.Rendering;
 
-public struct ShaderTagId : T
+public struct ShaderTagId : KeyValuePair<ValueTuple<__Canon, __Il2CppInt32Enum>, __Canon>
 {
 	public static readonly ShaderTagId none; //Field offset: 0x0
 	private int m_Id; //Field offset: 0x0

@@ -1,22 +1,10 @@
 namespace UnityEngine.Rendering;
 
-[CategoryInfo(Name = "VRS - Runtime Resources", Order = 1000)]
-[SupportedOnRenderPipeline(new IL2CPP_TYPE_IL2CPP_TYPE_INDEX[] {})]
-public sealed class VrsRenderPipelineRuntimeResources : T, TRet
+public sealed class VrsRenderPipelineRuntimeResources : IEquatable<VolumeParameter<T>>, T
 {
-	[ResourcePath("Runtime/Vrs/Shaders/VrsTexture.compute", 0)]
-	[SerializeField]
-	[Tooltip("Compute shader used for converting textures to shading rate values")]
 	private ComputeShader m_TextureComputeShader; //Field offset: 0x10
-	[ResourcePath("Runtime/Vrs/Shaders/VrsVisualization.shader", 0)]
-	[SerializeField]
-	[Tooltip("Shader used when visualizing shading rate values as a color image")]
 	private Shader m_VisualizationShader; //Field offset: 0x18
-	[SerializeField]
-	[Tooltip("Colors to visualize the shading rates")]
 	private VrsLut m_VisualizationLookupTable; //Field offset: 0x20
-	[SerializeField]
-	[Tooltip("Colors to convert between shading rates and textures")]
 	private VrsLut m_ConversionLookupTable; //Field offset: 0x28
 
 	public VrsLut conversionLookupTable

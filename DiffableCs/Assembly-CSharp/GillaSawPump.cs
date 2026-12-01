@@ -8,7 +8,6 @@ public class GillaSawPump : MonoBehaviour
 
 	internal static void Ensure() { }
 
-	[RuntimeInitializeOnLoadMethod(4)]
 	private static void Forget() { }
 
 	private void Update() { }

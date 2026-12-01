@@ -1,6 +1,6 @@
 namespace UnityEngine.ProBuilder;
 
-internal struct IntVec3 : IComparable<T>
+internal struct IntVec3 : T
 {
 	public Vector3 value; //Field offset: 0x0
 

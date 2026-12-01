@@ -1,6 +1,5 @@
 namespace System.Security.Cryptography;
 
-[ComVisible(True)]
 public struct RSAParameters
 {
 	public byte[] Exponent; //Field offset: 0x0

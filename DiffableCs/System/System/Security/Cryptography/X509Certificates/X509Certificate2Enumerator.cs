@@ -1,6 +1,6 @@
 namespace System.Security.Cryptography.X509Certificates;
 
-public sealed class X509Certificate2Enumerator : TValue
+public sealed class X509Certificate2Enumerator : IEqualityComparer<ValueTuple<Type, string>>
 {
 	private IEnumerator enumerator; //Field offset: 0x10
 

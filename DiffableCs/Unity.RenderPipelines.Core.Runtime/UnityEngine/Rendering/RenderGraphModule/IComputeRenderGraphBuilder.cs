@@ -1,10 +1,9 @@
 namespace UnityEngine.Rendering.RenderGraphModule;
 
-[MovedFrom(True, "UnityEngine.Experimental.Rendering.RenderGraphModule", "UnityEngine.Rendering.RenderGraphModule", null)]
-public interface IComputeRenderGraphBuilder : T10, T
+public interface IComputeRenderGraphBuilder : T, IEquatable<VolumeParameter<Color>>
 {
 
-	public void SetRenderFunc(BaseRenderFunc<PassData, ComputeGraphContext> renderFunc) { }
+	public void SetRenderFunc(BaseRenderFunc<TSession, ComputeGraphContext> renderFunc) { }
 
 }
 

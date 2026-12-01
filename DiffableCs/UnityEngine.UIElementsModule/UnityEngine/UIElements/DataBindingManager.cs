@@ -8,7 +8,6 @@ internal sealed class DataBindingManager : T
 		public BindingTarget target; //Field offset: 0x18
 		public Binding binding; //Field offset: 0xB8
 		private DataSourceContext m_LastContext; //Field offset: 0xC0
-		[CompilerGenerated]
 		private object <localDataSource>k__BackingField; //Field offset: 0x158
 		public Nullable<BindingResult> m_SourceToUILastUpdate; //Field offset: 0x160
 		public Nullable<BindingResult> m_UIToSourceLastUpdate; //Field offset: 0x178
@@ -20,27 +19,23 @@ internal sealed class DataBindingManager : T
 
 		public object localDataSource
 		{
-			[CompilerGenerated]
 			 get { } //Length: 8
-			[CompilerGenerated]
 			 set { } //Length: 16
 		}
 
 		public BindingData() { }
 
-		[CompilerGenerated]
 		public object get_localDataSource() { }
 
 		public void Reset() { }
 
 		public void set_context(DataSourceContext value) { }
 
-		[CompilerGenerated]
 		public void set_localDataSource(object value) { }
 
 	}
 
-	private struct BindingDataCollection : T2
+	private struct BindingDataCollection : IEnumerable<float>
 	{
 		private Dictionary<BindingId, BindingData> m_BindingPerId; //Field offset: 0x0
 		private List<BindingData> m_Bindings; //Field offset: 0x8
@@ -61,7 +56,6 @@ internal sealed class DataBindingManager : T
 
 	}
 
-	[IsReadOnly]
 	private struct BindingRequest
 	{
 		public readonly BindingId bindingId; //Field offset: 0x0
@@ -74,7 +68,6 @@ internal sealed class DataBindingManager : T
 
 	}
 
-	[IsReadOnly]
 	internal struct ChangesFromUI
 	{
 		public readonly long version; //Field offset: 0x0
@@ -139,39 +132,29 @@ internal sealed class DataBindingManager : T
 	{
 		private class HierarchicalBindingsSorter : HierarchyTraversal
 		{
-			[CompilerGenerated]
 			private HashSet<VisualElement> <boundElements>k__BackingField; //Field offset: 0x10
-			[CompilerGenerated]
 			private List<VisualElement> <results>k__BackingField; //Field offset: 0x18
 
 			public HashSet<VisualElement> boundElements
 			{
-				[CompilerGenerated]
 				 get { } //Length: 8
-				[CompilerGenerated]
 				 set { } //Length: 8
 			}
 
 			public List<VisualElement> results
 			{
-				[CompilerGenerated]
 				 get { } //Length: 8
-				[CompilerGenerated]
 				 set { } //Length: 8
 			}
 
 			public HierarchicalBindingsSorter() { }
 
-			[CompilerGenerated]
 			public HashSet<VisualElement> get_boundElements() { }
 
-			[CompilerGenerated]
 			public List<VisualElement> get_results() { }
 
-			[CompilerGenerated]
 			public void set_boundElements(HashSet<VisualElement> value) { }
 
-			[CompilerGenerated]
 			public void set_results(List<VisualElement> value) { }
 
 			public override void TraverseRecursive(VisualElement element, int depth) { }
@@ -194,9 +177,7 @@ internal sealed class DataBindingManager : T
 		private class SourceInfo
 		{
 			private HashSet<PropertyPath> m_DetectedChanges; //Field offset: 0x10
-			[CompilerGenerated]
 			private long <lastVersion>k__BackingField; //Field offset: 0x18
-			[CompilerGenerated]
 			private int <refCount>k__BackingField; //Field offset: 0x20
 
 			public HashSet<PropertyPath> detectedChanges
@@ -211,17 +192,13 @@ internal sealed class DataBindingManager : T
 
 			public long lastVersion
 			{
-				[CompilerGenerated]
 				 get { } //Length: 8
-				[CompilerGenerated]
 				 set { } //Length: 8
 			}
 
 			public int refCount
 			{
-				[CompilerGenerated]
 				 get { } //Length: 8
-				[CompilerGenerated]
 				 set { } //Length: 8
 			}
 
@@ -231,16 +208,12 @@ internal sealed class DataBindingManager : T
 
 			public HashSet<PropertyPath> get_detectedChangesNoAlloc() { }
 
-			[CompilerGenerated]
 			public long get_lastVersion() { }
 
-			[CompilerGenerated]
 			public int get_refCount() { }
 
-			[CompilerGenerated]
 			public void set_lastVersion(long value) { }
 
-			[CompilerGenerated]
 			public void set_refCount(int value) { }
 
 		}
@@ -309,7 +282,7 @@ internal sealed class DataBindingManager : T
 
 	}
 
-	private class ObjectComparer : T2
+	private class ObjectComparer : IEnumerable<string>
 	{
 
 		public ObjectComparer() { }

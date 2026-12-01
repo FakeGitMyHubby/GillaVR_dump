@@ -1,6 +1,6 @@
 namespace System;
 
-internal sealed class OrdinalCaseSensitiveComparer : OrdinalComparer, TResult
+internal sealed class OrdinalCaseSensitiveComparer : OrdinalComparer, HashSet<string>
 {
 
 	public OrdinalCaseSensitiveComparer() { }

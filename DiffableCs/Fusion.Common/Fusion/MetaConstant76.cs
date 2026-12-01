@@ -1,7 +1,6 @@
 namespace Fusion;
 
-[IsReadOnly]
-public struct MetaConstant76 : T
+public struct MetaConstant76 : NativeList<IndirectBufferContext>
 {
 
 	public int ExpectedSize

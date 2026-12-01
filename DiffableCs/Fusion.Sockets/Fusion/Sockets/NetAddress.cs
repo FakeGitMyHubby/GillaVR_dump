@@ -1,11 +1,10 @@
 namespace Fusion.Sockets;
 
-public struct NetAddress : T
+public struct NetAddress : NativeArray<GPUDrivenMaterialData>
 {
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass15_0`1
 	{
-		public Action<int, K> callback; //Field offset: 0x0
+		public Action<int, T> callback; //Field offset: 0x0
 
 		public <>c__DisplayClass15_0`1() { }
 
@@ -13,7 +12,7 @@ public struct NetAddress : T
 
 	}
 
-	public sealed class EqualityComparer : IEnumerable<KeyValue<TKey, TValue>>
+	public sealed class EqualityComparer : T
 	{
 
 		public EqualityComparer() { }
@@ -34,37 +33,31 @@ public struct NetAddress : T
 
 	public int ActorId
 	{
-		[IsReadOnly]
 		 get { } //Length: 12
 	}
 
 	public bool HasAddress
 	{
-		[IsReadOnly]
 		 get { } //Length: 204
 	}
 
 	public bool IsIPv4
 	{
-		[IsReadOnly]
 		 get { } //Length: 116
 	}
 
 	public bool IsIPv6
 	{
-		[IsReadOnly]
 		 get { } //Length: 132
 	}
 
 	public bool IsRelayAddr
 	{
-		[IsReadOnly]
 		 get { } //Length: 92
 	}
 
 	public bool IsValid
 	{
-		[IsReadOnly]
 		 get { } //Length: 220
 	}
 
@@ -76,33 +69,24 @@ public struct NetAddress : T
 
 	public static NetAddress CreateFromIpPort(string ip, ushort port) { }
 
-	[IsReadOnly]
 	public override bool Equals(object obj) { }
 
-	[IsReadOnly]
 	public bool Equals(NetAddress other) { }
 
 	public static NetAddress FromActorId(int actorId) { }
 
-	[IsReadOnly]
 	public int get_ActorId() { }
 
-	[IsReadOnly]
 	public bool get_HasAddress() { }
 
-	[IsReadOnly]
 	public bool get_IsIPv4() { }
 
-	[IsReadOnly]
 	public bool get_IsIPv6() { }
 
-	[IsReadOnly]
 	public bool get_IsRelayAddr() { }
 
-	[IsReadOnly]
 	public bool get_IsValid() { }
 
-	[IsReadOnly]
 	public override int GetHashCode() { }
 
 	internal static ulong Hash64(NetAddress address) { }
@@ -115,7 +99,6 @@ public struct NetAddress : T
 
 	internal void Serialize(BitStream stream) { }
 
-	[IsReadOnly]
 	public override string ToString() { }
 
 }

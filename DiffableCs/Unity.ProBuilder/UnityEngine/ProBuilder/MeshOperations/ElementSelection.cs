@@ -1,9 +1,7 @@
 namespace UnityEngine.ProBuilder.MeshOperations;
 
-[Extension]
 public static class ElementSelection
 {
-	[CompilerGenerated]
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
@@ -56,7 +54,6 @@ public static class ElementSelection
 
 	}
 
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass2_0
 	{
 		public ProBuilderMesh mesh; //Field offset: 0x10
@@ -67,7 +64,6 @@ public static class ElementSelection
 
 	}
 
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass25_0
 	{
 		public Face face; //Field offset: 0x10
@@ -123,7 +119,6 @@ public static class ElementSelection
 
 	public static void GetNeighborFaces(ProBuilderMesh mesh, Edge edge, List<Face> neighborFaces) { }
 
-	[Extension]
 	public static IEnumerable<Edge> GetPerimeterEdges(ProBuilderMesh mesh, IEnumerable<Face> faces) { }
 
 	internal static int[] GetPerimeterEdges(ProBuilderMesh mesh, IList<Edge> edges) { }

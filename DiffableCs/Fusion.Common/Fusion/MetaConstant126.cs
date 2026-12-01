@@ -1,7 +1,6 @@
 namespace Fusion;
 
-[IsReadOnly]
-public struct MetaConstant126 : T
+public struct MetaConstant126 : Nullable<EmailVerificationStatus>
 {
 
 	public int ExpectedSize

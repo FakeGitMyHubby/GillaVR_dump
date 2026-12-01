@@ -1,12 +1,9 @@
 namespace System.Linq.Expressions;
 
-[DebuggerTypeProxy(typeof(IndexExpressionProxy))]
-public sealed class IndexExpression : Expression, T
+public sealed class IndexExpression : Expression, List<Polygon>
 {
 	private IReadOnlyList<Expression> _arguments; //Field offset: 0x10
-	[CompilerGenerated]
 	private readonly Expression <Object>k__BackingField; //Field offset: 0x18
-	[CompilerGenerated]
 	private readonly PropertyInfo <Indexer>k__BackingField; //Field offset: 0x20
 
 	public int ArgumentCount
@@ -16,7 +13,6 @@ public sealed class IndexExpression : Expression, T
 
 	public PropertyInfo Indexer
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
 	}
 
@@ -27,7 +23,6 @@ public sealed class IndexExpression : Expression, T
 
 	public Expression Object
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
 	}
 
@@ -42,12 +37,10 @@ public sealed class IndexExpression : Expression, T
 
 	public int get_ArgumentCount() { }
 
-	[CompilerGenerated]
 	public PropertyInfo get_Indexer() { }
 
 	public sealed override ExpressionType get_NodeType() { }
 
-	[CompilerGenerated]
 	public Expression get_Object() { }
 
 	public sealed override Type get_Type() { }

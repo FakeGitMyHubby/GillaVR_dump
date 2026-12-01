@@ -1,6 +1,5 @@
 namespace UnityEngine.Networking;
 
-[NativeHeader("Modules/UnityWebRequest/Public/DownloadHandler/DownloadHandlerBuffer.h")]
 public sealed class DownloadHandlerBuffer : DownloadHandler
 {
 	private NativeArray<byte> m_NativeData; //Field offset: 0x18

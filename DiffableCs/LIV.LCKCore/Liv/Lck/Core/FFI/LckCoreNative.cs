@@ -2,7 +2,6 @@ namespace Liv.Lck.Core.FFI;
 
 internal static class LckCoreNative
 {
-	[UnmanagedFunctionPointer(2)]
 	internal delegate get_user_cosmetics_for_session_on_cosmetic_available_delegate
 	{
 

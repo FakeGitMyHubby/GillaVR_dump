@@ -1,9 +1,7 @@
 namespace System.IO;
 
-[ComVisible(True)]
 public class FileStream : Stream
 {
-	[CompilerGenerated]
 	private struct <<ReadAsync>g__FinishReadAsync|44_0>d : T
 	{
 		public int <>1__state; //Field offset: 0x0
@@ -15,7 +13,6 @@ public class FileStream : Stream
 
 		private void MoveNext() { }
 
-		[DebuggerHidden]
 		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}

@@ -1,6 +1,5 @@
 namespace System.Runtime.Serialization;
 
-[AttributeUsage(12, Inherited = False, AllowMultiple = False)]
 public sealed class CollectionDataContractAttribute : Attribute
 {
 	private string name; //Field offset: 0x10

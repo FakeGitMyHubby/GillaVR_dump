@@ -1,7 +1,6 @@
 namespace UnityEngine.Rendering;
 
-[UsedByNativeCode]
-public struct VisibleLight : T
+public struct VisibleLight : KeyValuePair<byte[], Encoding>
 {
 	private LightType m_LightType; //Field offset: 0x0
 	private Color m_FinalColor; //Field offset: 0x4

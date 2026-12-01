@@ -1,7 +1,6 @@
 namespace Unity.Mathematics;
 
-[Il2CppEagerStaticClassConstruction]
-public struct half : IEquatable<IntrusiveLinkedListNode<T>>, T
+public struct half : T, PlayFabRequestEvent<LoginWithNintendoSwitchDeviceIdRequest>
 {
 	public ushort value; //Field offset: 0x0
 

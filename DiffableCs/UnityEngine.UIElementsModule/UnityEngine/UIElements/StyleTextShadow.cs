@@ -1,10 +1,8 @@
 namespace UnityEngine.UIElements;
 
-public struct StyleTextShadow : TBaseTypeInList, T
+public struct StyleTextShadow : IEnumerator<TKey>, T
 {
-	[SerializeField]
 	private StyleKeyword m_Keyword; //Field offset: 0x0
-	[SerializeField]
 	private TextShadow m_Value; //Field offset: 0x4
 
 	public StyleKeyword keyword

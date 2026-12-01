@@ -62,7 +62,7 @@ internal static class UnsafeNclNativeMethods
 
 		}
 
-		private class PathListComparer : T
+		private class PathListComparer : IEquatable<T>
 		{
 			internal static readonly PathListComparer StaticInstance; //Field offset: 0x0
 

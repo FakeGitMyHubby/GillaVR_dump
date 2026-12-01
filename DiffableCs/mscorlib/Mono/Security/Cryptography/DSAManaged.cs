@@ -23,14 +23,11 @@ internal class DSAManaged : DSA
 	private int counter; //Field offset: 0x60
 	private bool j_missing; //Field offset: 0x64
 	private RandomNumberGenerator rng; //Field offset: 0x68
-	[CompilerGenerated]
 	private KeyGeneratedEventHandler KeyGenerated; //Field offset: 0x70
 
 	public event KeyGeneratedEventHandler KeyGenerated
 	{
-		[CompilerGenerated]
 		 add { } //Length: 156
-		[CompilerGenerated]
 		 remove { } //Length: 156
 	}
 
@@ -63,7 +60,6 @@ internal class DSAManaged : DSA
 
 	private void add(byte[] a, byte[] b, int value) { }
 
-	[CompilerGenerated]
 	public void add_KeyGenerated(KeyGeneratedEventHandler value) { }
 
 	public override byte[] CreateSignature(byte[] rgbHash) { }
@@ -94,7 +90,6 @@ internal class DSAManaged : DSA
 
 	private byte[] NormalizeArray(byte[] array) { }
 
-	[CompilerGenerated]
 	public void remove_KeyGenerated(KeyGeneratedEventHandler value) { }
 
 	public override bool VerifySignature(byte[] rgbHash, byte[] rgbSignature) { }

@@ -1,9 +1,7 @@
 namespace UnityEngine.ProBuilder.MeshOperations;
 
-[Extension]
 internal static class UVEditing
 {
-	[CompilerGenerated]
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
@@ -32,7 +30,6 @@ internal static class UVEditing
 
 	}
 
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass0_0
 	{
 		public Face f1; //Field offset: 0x10
@@ -44,7 +41,6 @@ internal static class UVEditing
 
 	}
 
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass8_0
 	{
 		public int index; //Field offset: 0x10
@@ -65,7 +61,6 @@ internal static class UVEditing
 
 	public static bool AutoStitch(ProBuilderMesh mesh, Face f1, Face f2, int channel) { }
 
-	[Extension]
 	public static void CollapseUVs(ProBuilderMesh mesh, int[] indexes) { }
 
 	internal static Vector2 FindMinimalUV(Vector2[] uvs, int[] indices = null, float xMin = null, float yMin = null) { }
@@ -82,10 +77,8 @@ internal static class UVEditing
 
 	public static void ProjectFacesSphere(ProBuilderMesh pb, int[] indexes, int channel = null) { }
 
-	[Extension]
 	public static void SewUVs(ProBuilderMesh mesh, int[] indexes, float delta) { }
 
-	[Extension]
 	public static void SplitUVs(ProBuilderMesh mesh, IEnumerable<int> indexes) { }
 
 	internal static void SplitUVs(ProBuilderMesh mesh, IEnumerable<Face> faces) { }

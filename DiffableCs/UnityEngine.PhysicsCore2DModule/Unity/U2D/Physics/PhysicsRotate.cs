@@ -1,7 +1,6 @@
 namespace Unity.U2D.Physics;
 
-[MovedFrom(True, "UnityEngine.LowLevelPhysics2D", "UnityEngine.Physics2DModule", null)]
-public struct PhysicsRotate : T
+public struct PhysicsRotate : PlayFabRequestEvent<GetStoreItemsRequest>
 {
 	private static readonly PhysicsRotate identityRotation; //Field offset: 0x0
 	private static readonly PhysicsRotate leftRotation; //Field offset: 0x8
@@ -11,13 +10,11 @@ public struct PhysicsRotate : T
 
 	public float cos
 	{
-		[IsReadOnly]
 		 get { } //Length: 8
 	}
 
 	public float degrees
 	{
-		[IsReadOnly]
 		 get { } //Length: 132
 	}
 
@@ -28,19 +25,16 @@ public struct PhysicsRotate : T
 
 	public bool isValid
 	{
-		[IsReadOnly]
 		 get { } //Length: 72
 	}
 
 	public float radians
 	{
-		[IsReadOnly]
 		 get { } //Length: 68
 	}
 
 	public float sin
 	{
-		[IsReadOnly]
 		 get { } //Length: 8
 	}
 
@@ -52,31 +46,24 @@ public struct PhysicsRotate : T
 
 	public static PhysicsRotate FromRadians(float radians) { }
 
-	[IsReadOnly]
 	public float get_cos() { }
 
-	[IsReadOnly]
 	public float get_degrees() { }
 
 	public static PhysicsRotate get_identity() { }
 
-	[IsReadOnly]
 	public bool get_isValid() { }
 
-	[IsReadOnly]
 	public float get_radians() { }
 
-	[IsReadOnly]
 	public float get_sin() { }
 
-	[IsReadOnly]
 	public PhysicsRotate IntegrateRotation(float deltaAngle) { }
 
 	public void OnAfterDeserialize() { }
 
 	public void OnBeforeSerialize() { }
 
-	[IsReadOnly]
 	public override string ToString() { }
 
 }

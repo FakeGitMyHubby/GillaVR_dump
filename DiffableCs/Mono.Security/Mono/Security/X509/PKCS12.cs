@@ -1,6 +1,6 @@
 namespace Mono.Security.X509;
 
-public class PKCS12 : IEnumerator<KeyCode>
+public class PKCS12 : T
 {
 	public enum Purpose : int
 	{

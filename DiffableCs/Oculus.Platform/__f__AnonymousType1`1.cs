@@ -1,28 +1,22 @@
 //Type is in global namespace
 
-[CompilerGenerated]
 internal sealed class <>f__AnonymousType1`1
 {
-	[DebuggerBrowsable(0)]
-	private readonly <url>j__TPar <url>i__Field; //Field offset: 0x0
+	private readonly T <url>i__Field; //Field offset: 0x0
 
-	public <url>j__TPar url
+	public T url
 	{
 		 get { } //Length: 8
 	}
 
-	[DebuggerHidden]
-	public <>f__AnonymousType1`1(<url>j__TPar url) { }
+	public <>f__AnonymousType1`1(T url) { }
 
-	[DebuggerHidden]
 	public override bool Equals(object value) { }
 
-	public <url>j__TPar get_url() { }
+	public T get_url() { }
 
-	[DebuggerHidden]
 	public override int GetHashCode() { }
 
-	[DebuggerHidden]
 	public override string ToString() { }
 
 }

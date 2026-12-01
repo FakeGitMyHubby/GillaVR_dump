@@ -1,7 +1,6 @@
 namespace UnityEngine.Rendering.RenderGraphModule;
 
-[MovedFrom(True, "UnityEngine.Experimental.Rendering.RenderGraphModule", "UnityEngine.Rendering.RenderGraphModule", null)]
-public class UnsafeGraphContext : T7
+public class UnsafeGraphContext : T
 {
 	internal static UnsafeCommandBuffer unsCmd; //Field offset: 0x0
 	private InternalRenderGraphContext wrappedContext; //Field offset: 0x10

@@ -1,6 +1,6 @@
 namespace UnityEngine.Rendering.RadeonRays;
 
-internal sealed class RestructureBvh : T
+internal sealed class RestructureBvh : PlayFabRequestEvent<DeleteFacebookRequest>
 {
 	private struct ScratchBufferLayout
 	{

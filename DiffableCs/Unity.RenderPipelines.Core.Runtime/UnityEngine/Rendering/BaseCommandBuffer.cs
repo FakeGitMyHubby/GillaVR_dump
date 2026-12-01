@@ -21,24 +21,14 @@ public class BaseCommandBuffer
 
 	public int get_sizeInBytes() { }
 
-	[Conditional("DEVELOPMENT_BUILD")]
-	[Conditional("UNITY_EDITOR")]
 	protected internal void ThrowIfGlobalStateNotAllowed() { }
 
-	[Conditional("DEVELOPMENT_BUILD")]
-	[Conditional("UNITY_EDITOR")]
 	protected internal void ThrowIfRasterNotAllowed() { }
 
-	[Conditional("DEVELOPMENT_BUILD")]
-	[Conditional("UNITY_EDITOR")]
 	protected internal void ValidateTextureHandle(in TextureHandle h) { }
 
-	[Conditional("DEVELOPMENT_BUILD")]
-	[Conditional("UNITY_EDITOR")]
 	protected internal void ValidateTextureHandleRead(in TextureHandle h) { }
 
-	[Conditional("DEVELOPMENT_BUILD")]
-	[Conditional("UNITY_EDITOR")]
 	protected internal void ValidateTextureHandleWrite(in TextureHandle h) { }
 
 }

@@ -1,6 +1,6 @@
 namespace UnityEngine;
 
-public abstract class CustomYieldInstruction : AlignOfHelper<CpuCopyRange<ushort>>
+public abstract class CustomYieldInstruction : T
 {
 
 	public object Current

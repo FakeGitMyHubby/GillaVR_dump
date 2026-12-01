@@ -4,8 +4,7 @@ internal struct NamespaceResolver
 {
 	private sealed class XHashtableState
 	{
-		[CompilerGenerated]
-		private sealed class <GetAttributes>d__116 : T, IEquatable<T>, T, IEquatable<TKey>, T
+		private sealed class <GetAttributes>d__116 : PlayFabRequestEvent<LoginWithFacebookRequest>, T, PlayFabRequestEvent<LoginWithFacebookRequest>, T, PlayFabRequestEvent<LoginWithGameCenterRequest>
 		{
 			private int <>1__state; //Field offset: 0x10
 			private XAttribute <>2__current; //Field offset: 0x18
@@ -17,37 +16,28 @@ internal struct NamespaceResolver
 
 			private XAttribute System.Collections.Generic.IEnumerator<System.Xml.Linq.XAttribute>.Current
 			{
-				[DebuggerHidden]
 				 get { } //Length: 8
 			}
 
 			private object System.Collections.IEnumerator.Current
 			{
-				[DebuggerHidden]
 				 get { } //Length: 8
 			}
 
-			[DebuggerHidden]
 			public <GetAttributes>d__116(int <>1__state) { }
 
 			private bool MoveNext() { }
 
-			[DebuggerHidden]
 			private IEnumerator<XAttribute> System.Collections.Generic.IEnumerable<System.Xml.Linq.XAttribute>.GetEnumerator() { }
 
-			[DebuggerHidden]
 			private XAttribute System.Collections.Generic.IEnumerator<System.Xml.Linq.XAttribute>.get_Current() { }
 
-			[DebuggerHidden]
 			private IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
 
-			[DebuggerHidden]
 			private object System.Collections.IEnumerator.get_Current() { }
 
-			[DebuggerHidden]
 			private void System.Collections.IEnumerator.Reset() { }
 
-			[DebuggerHidden]
 			private void System.IDisposable.Dispose() { }
 
 		}

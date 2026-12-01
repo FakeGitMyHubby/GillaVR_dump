@@ -1,6 +1,5 @@
 namespace System;
 
-[StackTraceHidden]
 internal static class ThrowHelper
 {
 

@@ -1,6 +1,6 @@
 namespace Photon.Client.Encryption;
 
-internal interface ICryptoProvider : T
+internal interface ICryptoProvider : NativeArray<GPUComponentHandle>
 {
 
 	public bool IsInitialized

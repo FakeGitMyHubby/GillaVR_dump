@@ -1,6 +1,6 @@
 namespace SouthPointe.Serialization.MessagePack;
 
-public class DecimalHandler : T
+public class DecimalHandler : PlayFabRequestEvent<LinkNintendoSwitchDeviceIdRequest>
 {
 	private readonly SerializationContext context; //Field offset: 0x10
 	private ITypeHandler intArrayHandler; //Field offset: 0x18

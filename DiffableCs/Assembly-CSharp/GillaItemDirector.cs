@@ -2,18 +2,14 @@
 
 public class GillaItemDirector : MonoBehaviour
 {
-	[CompilerGenerated]
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
 		public static Func<Kind, bool> <>9__34_0; //Field offset: 0x8
 		public static Func<Kind, GillaItem> <>9__34_1; //Field offset: 0x10
 		public static Func<GillaItem, string> <>9__34_2; //Field offset: 0x18
-		[TupleElementNames(new IL2CPP_TYPE_STRING[] {"Key", "coins"})]
 		public static Func<IGrouping<string, GillaItem>, ValueTuple<string, int>> <>9__34_3; //Field offset: 0x20
-		[TupleElementNames(new IL2CPP_TYPE_STRING[] {"Key", "coins"})]
 		public static Func<ValueTuple<string, int>, int> <>9__34_4; //Field offset: 0x28
-		[TupleElementNames(new IL2CPP_TYPE_STRING[] {"Key", "coins"})]
 		public static Func<ValueTuple<string, int>, string> <>9__34_5; //Field offset: 0x30
 		public static Predicate<GameObject> <>9__37_0; //Field offset: 0x38
 		public static Func<Kind, bool> <>9__46_0; //Field offset: 0x40
@@ -43,39 +39,31 @@ public class GillaItemDirector : MonoBehaviour
 
 	}
 
-	[CompilerGenerated]
-	private sealed class <WaitForVerdict>d__41 : T, TKey, T
+	private sealed class <FitOrder>d__114 : Func<short, short>, T, Func<int, List<Vertex>>
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
 
 		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
-			[DebuggerHidden]
 			 get { } //Length: 8
 		}
 
 		private object System.Collections.IEnumerator.Current
 		{
-			[DebuggerHidden]
 			 get { } //Length: 8
 		}
 
-		[DebuggerHidden]
-		public <WaitForVerdict>d__41(int <>1__state) { }
+		public <FitOrder>d__114(int <>1__state) { }
 
 		private bool MoveNext() { }
 
-		[DebuggerHidden]
 		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
-		[DebuggerHidden]
 		private object System.Collections.IEnumerator.get_Current() { }
 
-		[DebuggerHidden]
 		private void System.Collections.IEnumerator.Reset() { }
 
-		[DebuggerHidden]
 		private void System.IDisposable.Dispose() { }
 
 	}
@@ -83,11 +71,8 @@ public class GillaItemDirector : MonoBehaviour
 	public class Kind
 	{
 		public GameObject prefab; //Field offset: 0x10
-		[Tooltip("How often it's this kind, against the others' chances.")]
 		public float chance; //Field offset: 0x18
-		[Tooltip("How it lies (degrees about X, Y, Z), before it's turned about at random.")]
 		public Vector3 lie; //Field offset: 0x1C
-		[Tooltip("How high its origin is over the floor, lying so.")]
 		public float lift; //Field offset: 0x28
 
 		public Kind() { }
@@ -103,30 +88,16 @@ public class GillaItemDirector : MonoBehaviour
 
 	}
 
-	private const float Unseen = null; //Field offset: 0x0
-	public const float Settle = null; //Field offset: 0x0
-	private const float SpotHolds = null; //Field offset: 0x0
-	private const float KeycardEvery = null; //Field offset: 0x0
-	private const float Apart = null; //Field offset: 0x0
-	[CompilerGenerated]
 	private static GillaItemDirector <Instance>k__BackingField; //Field offset: 0x0
 	public Kind[] kinds; //Field offset: 0x20
-	[Tooltip("Where they may turn up: points on the floors, out in the open, all over the map the monsters roam.")]
 	public Vector3[] places; //Field offset: 0x28
-	[Tooltip("How many lie about at once at most.")]
 	public int most; //Field offset: 0x30
-	[Tooltip("How many come quickly at first, 3 to 12 seconds apart.")]
 	public int first; //Field offset: 0x34
-	[Tooltip("Seconds between the next ones, at random between these.")]
 	public Vector2 every; //Field offset: 0x38
-	[Tooltip("Seconds one can lie untouched before it goes (once no one's near).")]
 	public float lasts; //Field offset: 0x40
-	[Tooltip("The keycard, and where it lies (on the desk in the vents' drop room).")]
 	public Kind keycard; //Field offset: 0x48
 	public Vector3 keycardAt; //Field offset: 0x50
-	[Tooltip("What's laid out in the locked room.")]
 	public Spot[] spots; //Field offset: 0x60
-	[Tooltip("Seconds till one's back once it's gone from its spot.")]
 	public float spotRefill; //Field offset: 0x68
 	private readonly List<GameObject> local; //Field offset: 0x70
 	private float offlineFor; //Field offset: 0x78
@@ -140,9 +111,7 @@ public class GillaItemDirector : MonoBehaviour
 
 	public static GillaItemDirector Instance
 	{
-		[CompilerGenerated]
 		 get { } //Length: 72
-		[CompilerGenerated]
 		private set { } //Length: 88
 	}
 
@@ -153,7 +122,6 @@ public class GillaItemDirector : MonoBehaviour
 
 	public GillaItemDirector() { }
 
-	[CompilerGenerated]
 	private bool <Spots>b__40_0(GillaItem i) { }
 
 	public static bool AnyoneNear(Vector3 p, float within = null) { }
@@ -164,7 +132,6 @@ public class GillaItemDirector : MonoBehaviour
 
 	private bool Due(bool online) { }
 
-	[CompilerGenerated]
 	public static GillaItemDirector get_Instance() { }
 
 	public GillaItem get_YourCard() { }
@@ -189,7 +156,6 @@ public class GillaItemDirector : MonoBehaviour
 
 	public ValueTuple<string, int>[] Prices() { }
 
-	[CompilerGenerated]
 	private static void set_Instance(GillaItemDirector value) { }
 
 	private void Spots(NetworkRunner runner) { }

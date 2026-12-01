@@ -2,8 +2,7 @@ namespace System.Net.Security;
 
 public class SslStream : AuthenticatedStream
 {
-	[CompilerGenerated]
-	private struct <ReadResponseHeaderLineAsync>d__32 : T
+	private struct <ReadResponseHeaderLineAsync>d__32 : IEquatable<T>
 	{
 		public int <>1__state; //Field offset: 0x0
 		public AsyncTaskMethodBuilder<string> <>t__builder; //Field offset: 0x8
@@ -16,7 +15,6 @@ public class SslStream : AuthenticatedStream
 
 		private void MoveNext() { }
 
-		[DebuggerHidden]
 		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}

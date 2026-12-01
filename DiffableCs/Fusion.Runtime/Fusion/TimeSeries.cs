@@ -89,7 +89,6 @@ internal class TimeSeries
 
 	public TimeSeries(int capacity) { }
 
-	[CompilerGenerated]
 	internal static double <InverseCdfNormal>g__Polynomial|35_0(double x) { }
 
 	public void Add(double value) { }

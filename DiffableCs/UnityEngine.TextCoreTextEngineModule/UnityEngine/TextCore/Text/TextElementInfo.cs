@@ -1,6 +1,5 @@
 namespace UnityEngine.TextCore.Text;
 
-[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEngine.IMGUIModule", "UnityEngine.UIElementsModule"})]
 internal struct TextElementInfo
 {
 	public uint character; //Field offset: 0x0

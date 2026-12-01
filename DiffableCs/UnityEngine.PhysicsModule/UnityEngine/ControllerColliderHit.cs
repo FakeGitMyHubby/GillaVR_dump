@@ -1,6 +1,5 @@
 namespace UnityEngine;
 
-[RequiredByNativeCode]
 public class ControllerColliderHit
 {
 	private static readonly ControllerColliderHit s_ReusableCollision; //Field offset: 0x0
@@ -16,12 +15,10 @@ public class ControllerColliderHit
 
 	public ControllerColliderHit() { }
 
-	[RequiredByNativeCode]
 	private static ControllerColliderHit Create(CharacterController controller, Collider collider, Vector3 point, Vector3 normal, Vector3 moveDirection, float moveLength) { }
 
 	private void SetAllFields(CharacterController controller, Collider collider, Vector3 point, Vector3 normal, Vector3 moveDirection, float moveLength) { }
 
-	[RequiredByNativeCode]
 	private static void Update(ControllerColliderHit hit, CharacterController controller, Collider collider, Vector3 point, Vector3 normal, Vector3 moveDirection, float moveLength) { }
 
 }

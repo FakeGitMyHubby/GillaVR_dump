@@ -2,17 +2,7 @@
 
 public class GillaDoorCut : MonoBehaviour
 {
-	private const float MostLean = null; //Field offset: 0x0
-	private const float Catch = null; //Field offset: 0x0
-	[CompilerGenerated]
 	private static int <Cutting>k__BackingField; //Field offset: 0x0
-	private const float NoDoorSpeed = null; //Field offset: 0x0
-	private const float MostPush = null; //Field offset: 0x0
-	private const int SawnDrops = null; //Field offset: 0x0
-	private const float BleedEvery = null; //Field offset: 0x0
-	private const float Clear = null; //Field offset: 0x0
-	private const float GiveUp = null; //Field offset: 0x0
-	private const float GiveUpForGood = null; //Field offset: 0x0
 	public static float LastReadyAfter; //Field offset: 0x4
 	public static float LastFirstHalfMs; //Field offset: 0x8
 	public static float LastSecondHalfMs; //Field offset: 0xC
@@ -28,7 +18,6 @@ public class GillaDoorCut : MonoBehaviour
 	private int seed; //Field offset: 0x6C
 	private int stage; //Field offset: 0x70
 	private List<Mesh> meshes; //Field offset: 0x78
-	[TupleElementNames(new IL2CPP_TYPE_STRING[] {"rb", "going", "spin"})]
 	private List<ValueTuple<Rigidbody, Vector3, Vector3>> kept; //Field offset: 0x80
 	private float since; //Field offset: 0x88
 	private float nextBleed; //Field offset: 0x8C
@@ -48,9 +37,7 @@ public class GillaDoorCut : MonoBehaviour
 
 	public static int Cutting
 	{
-		[CompilerGenerated]
 		 get { } //Length: 88
-		[CompilerGenerated]
 		private set { } //Length: 92
 	}
 
@@ -78,13 +65,10 @@ public class GillaDoorCut : MonoBehaviour
 
 	private void Frame(GillaCorpse c) { }
 
-	[RuntimeInitializeOnLoadMethod(4)]
 	private static void FreshCounts() { }
 
-	[RuntimeInitializeOnLoadMethod(4)]
 	private static void FreshTurns() { }
 
-	[CompilerGenerated]
 	public static int get_Cutting() { }
 
 	public static bool get_MayGoMiddle() { }
@@ -107,7 +91,6 @@ public class GillaDoorCut : MonoBehaviour
 
 	private void SawnBleed() { }
 
-	[CompilerGenerated]
 	private static void set_Cutting(int value) { }
 
 	private void Update() { }

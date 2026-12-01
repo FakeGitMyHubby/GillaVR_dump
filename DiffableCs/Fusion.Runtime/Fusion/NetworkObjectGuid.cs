@@ -1,9 +1,8 @@
 namespace Fusion;
 
-[NetworkStructWeaved(4)]
-public struct NetworkObjectGuid : Action<ReportItemResponse>, T, Action<ReportItemReviewResponse>
+public struct NetworkObjectGuid : T, IStyleValue<T>, T
 {
-	public sealed class EqualityComparer : T
+	public sealed class EqualityComparer : IStyleValue<T>
 	{
 
 		public EqualityComparer() { }
@@ -14,8 +13,7 @@ public struct NetworkObjectGuid : Action<ReportItemResponse>, T, Action<ReportIt
 
 	}
 
-	[DebuggerTypeProxy(typeof(DebuggerProxy))]
-	internal struct List : T, Action<ReportAdActivityResult>
+	internal struct List : IStyleDataGroup<VisualData>, T
 	{
 		public delegate PriorityLevelDelegate
 		{
@@ -92,7 +90,6 @@ public struct NetworkObjectGuid : Action<ReportItemResponse>, T, Action<ReportIt
 	internal const int BYTE_OF__DATA1 = null; //Field offset: 0x0
 	internal const int BYTE_COUNT_OF__DATA1 = null; //Field offset: 0x0
 	private const uint __STATIC_ASSERT_ENSURE_PERFECT_FIT = null; //Field offset: 0x0
-	[FixedBuffer(typeof(long), 2)]
 	public <RawGuidValue>e__FixedBuffer RawGuidValue; //Field offset: 0x0
 	private long _data0; //Field offset: 0x0
 	private long _data1; //Field offset: 0x8
@@ -104,7 +101,6 @@ public struct NetworkObjectGuid : Action<ReportItemResponse>, T, Action<ReportIt
 
 	public bool IsValid
 	{
-		[IsReadOnly]
 		 get { } //Length: 32
 	}
 
@@ -116,21 +112,16 @@ public struct NetworkObjectGuid : Action<ReportItemResponse>, T, Action<ReportIt
 
 	public NetworkObjectGuid(byte* guid) { }
 
-	[IsReadOnly]
 	public int CompareTo(NetworkObjectGuid other) { }
 
-	[IsReadOnly]
 	public override bool Equals(object obj) { }
 
-	[IsReadOnly]
 	public bool Equals(NetworkObjectGuid other) { }
 
 	public static NetworkObjectGuid get_Empty() { }
 
-	[IsReadOnly]
 	public bool get_IsValid() { }
 
-	[IsReadOnly]
 	public override int GetHashCode() { }
 
 	public static bool op_Equality(NetworkObjectGuid a, NetworkObjectGuid b) { }
@@ -145,13 +136,10 @@ public struct NetworkObjectGuid : Action<ReportItemResponse>, T, Action<ReportIt
 
 	public static NetworkObjectGuid Parse(string str) { }
 
-	[IsReadOnly]
 	public override string ToString() { }
 
-	[IsReadOnly]
 	public string ToString(string format) { }
 
-	[IsReadOnly]
 	public string ToUnityGuidString() { }
 
 	public static bool TryParse(string str, out NetworkObjectGuid guid) { }

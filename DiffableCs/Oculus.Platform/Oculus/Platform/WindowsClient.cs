@@ -2,7 +2,6 @@ namespace Oculus.Platform;
 
 public class WindowsClient
 {
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass11_0
 	{
 		public string accessToken; //Field offset: 0x10
@@ -15,8 +14,7 @@ public class WindowsClient
 
 	}
 
-	[CompilerGenerated]
-	private struct <Gen>d__8 : IEnumerable<KeyValuePair<K, V>>
+	private struct <Gen>d__8 : T
 	{
 		public int <>1__state; //Field offset: 0x0
 		public AsyncTaskMethodBuilder<Message> <>t__builder; //Field offset: 0x8
@@ -25,7 +23,6 @@ public class WindowsClient
 
 		private void MoveNext() { }
 
-		[DebuggerHidden]
 		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
@@ -38,7 +35,6 @@ public class WindowsClient
 
 	public WindowsClient() { }
 
-	[AsyncStateMachine(typeof(<AsyncInitialize>d__11))]
 	public static Task<HorizonStatus> AsyncInitialize(string appId, string runtimeMode, string accessToken) { }
 
 	public static int GetMessageCount(ulong sessionID) { }

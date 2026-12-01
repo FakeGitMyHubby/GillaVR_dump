@@ -1,6 +1,6 @@
 namespace Fusion;
 
-public sealed class Allocator : Action<GetPlayerTagsResult>
+public sealed class Allocator : T
 {
 	private static class AllocatorBucketSize
 	{
@@ -27,7 +27,6 @@ public sealed class Allocator : Action<GetPlayerTagsResult>
 
 		public int SegmentsFreeCount(in Allocator a) { }
 
-		[IsReadOnly]
 		public override string ToString() { }
 
 	}
@@ -46,7 +45,6 @@ public sealed class Allocator : Action<GetPlayerTagsResult>
 
 		public bool IsEmpty
 		{
-			[IsReadOnly]
 			 get { } //Length: 16
 		}
 
@@ -56,14 +54,10 @@ public sealed class Allocator : Action<GetPlayerTagsResult>
 
 		public void AddLast(in Allocator a, ref Block item) { }
 
-		[IsReadOnly]
 		public bool Contains(in Allocator a, ref Block item) { }
 
-		[Conditional("DEBUG")]
-		[IsReadOnly]
 		private void DebugVerifyListIntegrity(in Allocator a) { }
 
-		[IsReadOnly]
 		public bool get_IsEmpty() { }
 
 		public void MoveFirst(in Allocator a, ref Block item) { }
@@ -74,12 +68,10 @@ public sealed class Allocator : Action<GetPlayerTagsResult>
 
 		public Block RemoveHead(in Allocator a) { }
 
-		[IsReadOnly]
 		public override string ToString() { }
 
 	}
 
-	[IsReadOnly]
 	private struct Bucket
 	{
 		public const int SIZE = null; //Field offset: 0x0
@@ -125,57 +117,45 @@ public sealed class Allocator : Action<GetPlayerTagsResult>
 
 		public int BlockByteSize
 		{
-			[IsReadOnly]
 			 get { } //Length: 16
 		}
 
 		public int BlockWordCount
 		{
-			[IsReadOnly]
 			 get { } //Length: 104
 		}
 
 		public int HeapSizeAllocated
 		{
-			[IsReadOnly]
 			 get { } //Length: 16
 		}
 
 		public int HeapSizeUsable
 		{
-			[IsReadOnly]
 			 get { } //Length: 12
 		}
 
 		public Config(PageSizes shift, int count, int globalsSize) { }
 
-		[IsReadOnly]
 		public bool Equals(Config other) { }
 
-		[IsReadOnly]
 		public override bool Equals(object obj) { }
 
-		[IsReadOnly]
 		public int get_BlockByteSize() { }
 
-		[IsReadOnly]
 		public int get_BlockWordCount() { }
 
-		[IsReadOnly]
 		public int get_HeapSizeAllocated() { }
 
-		[IsReadOnly]
 		public int get_HeapSizeUsable() { }
 
-		[IsReadOnly]
 		public override int GetHashCode() { }
 
-		[IsReadOnly]
 		public override string ToString() { }
 
 	}
 
-	public sealed class EqualityComparer : T
+	public sealed class EqualityComparer : IObserver<InputEventPtr>
 	{
 
 		public EqualityComparer() { }
@@ -186,8 +166,7 @@ public sealed class Allocator : Action<GetPlayerTagsResult>
 
 	}
 
-	[NetworkStructWeaved(1)]
-	private struct Ptr : Action<GetPlayerStatisticsResult>, T
+	private struct Ptr : T, IObserver<Message>
 	{
 		public const int SIZE = null; //Field offset: 0x0
 		public const int WORD_COUNT = null; //Field offset: 0x0
@@ -201,15 +180,12 @@ public sealed class Allocator : Action<GetPlayerTagsResult>
 			 get { } //Length: 8
 		}
 
-		[IsReadOnly]
 		public bool Equals(Ptr other) { }
 
-		[IsReadOnly]
 		public override bool Equals(object obj) { }
 
 		public static Ptr get_Null() { }
 
-		[IsReadOnly]
 		public override int GetHashCode() { }
 
 		public static Ptr op_Addition(Ptr p, int v) { }
@@ -222,7 +198,6 @@ public sealed class Allocator : Action<GetPlayerTagsResult>
 
 		public static Ptr op_Subtraction(Ptr p, int v) { }
 
-		[IsReadOnly]
 		public override string ToString() { }
 
 	}
@@ -285,16 +260,15 @@ public sealed class Allocator : Action<GetPlayerTagsResult>
 
 	public static Allocator Create(Config config) { }
 
-	[Conditional("DEBUG")]
 	private void DebugVerifyBucketIntegrity(int index) { }
 
 	public void Dispose() { }
 
 	internal static void Dispose(Allocator allocator) { }
 
-	internal static bool Free(Allocator allocator, ref T* ptr) { }
+	internal static bool Free(Allocator allocator, ref TRequest* ptr) { }
 
-	internal static bool Free(Allocator allocator, ref T[] ptr) { }
+	internal static bool Free(Allocator allocator, ref TResult[] ptr) { }
 
 	private void FreeInternal(void* ptr) { }
 
@@ -324,7 +298,6 @@ public sealed class Allocator : Action<GetPlayerTagsResult>
 
 	internal void* GetSegmentRoot(void* ptr) { }
 
-	[Conditional("ENABLE_ALLOCATOR_SENTINELS")]
 	private static void InitSegmentSentinels(void* memory, int size) { }
 
 	internal bool IsPointerInHeap(void* p) { }
@@ -337,10 +310,8 @@ public sealed class Allocator : Action<GetPlayerTagsResult>
 
 	internal bool ValidatePointer(void* ptr, out string error) { }
 
-	[Conditional("ENABLE_ALLOCATOR_SENTINELS")]
 	private void ValidateSegmentSentinels(void* memory, int size) { }
 
-	[Conditional("ENABLE_ALLOCATOR_SENTINELS")]
 	private void ValidateSegmentSentinels(void* memory, int size, ref string error) { }
 
 	internal int ValidateSentinels() { }

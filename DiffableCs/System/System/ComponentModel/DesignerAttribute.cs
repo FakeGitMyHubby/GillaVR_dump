@@ -1,7 +1,5 @@
 namespace System.ComponentModel;
 
-[AttributeUsage(1028, AllowMultiple = True, Inherited = True)]
-[Conditional("FALSE")]
 public sealed class DesignerAttribute : Attribute
 {
 	private readonly string designerTypeName; //Field offset: 0x10

@@ -21,7 +21,7 @@ public interface INetworkAssetSource`1
 
 	public void Release() { }
 
-	public T WaitForResult() { }
+	public TValue WaitForResult() { }
 
 }
 

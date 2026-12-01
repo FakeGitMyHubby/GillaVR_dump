@@ -1,20 +1,17 @@
 namespace System.Collections.Generic;
 
-[DebuggerDisplay("Count = {Count}")]
-[DebuggerTypeProxy(typeof(IDictionaryDebugView`2))]
-[DefaultMember("Item")]
-public class Dictionary`2 : T, T, T, T, TKey, T, T, T, T, T
+public class Dictionary`2 : IEnumerable<Challenge>, T, IEnumerable<ChallengeEntry>, T, IEnumerable<char>, T, IEnumerable<Claim>, T, IEnumerable<ClaimsIdentity>, T
 {
 	private struct Entry
 	{
 		public int hashCode; //Field offset: 0x0
 		public int next; //Field offset: 0x0
-		public TKey key; //Field offset: 0x0
-		public TValue value; //Field offset: 0x0
+		public TValue key; //Field offset: 0x0
+		public T value; //Field offset: 0x0
 
 	}
 
-	public struct Enumerator : T, T, T
+	public struct Enumerator : IEnumerable<BsonToken>, T, IEnumerable<byte>
 	{
 		private Dictionary<TKey, TValue> _dictionary; //Field offset: 0x0
 		private int _index; //Field offset: 0x0
@@ -45,7 +42,7 @@ public class Dictionary`2 : T, T, T, T, TKey, T, T, T, T, T
 
 	}
 
-	public struct Enumerator : TWebSocketReceiveResultGetter, T, T, T
+	public struct Enumerator : IEnumerable<KeyValue<TKey, TValue>>, T, IEnumerable<KeyValue<TValue, TKey>>, T
 	{
 		private Dictionary<TKey, TValue> _dictionary; //Field offset: 0x0
 		private int _version; //Field offset: 0x0
@@ -98,13 +95,9 @@ public class Dictionary`2 : T, T, T, T, TKey, T, T, T, T, T
 
 	}
 
-	[DebuggerDisplay("Count = {Count}")]
-	[DebuggerTypeProxy(typeof(DictionaryKeyCollectionDebugView`2))]
-	public sealed class KeyCollection : T, T, T, T, T
+	public sealed class KeyCollection : T, IEnumerable<bool>, T, IEnumerable<BsonProperty>, T
 	{
-		[DebuggerDisplay("Count = {Count}")]
-		[DebuggerTypeProxy(typeof(CollectionDebugView`1))]
-		public sealed class ValueCollection : T, T, T, T, T
+		public sealed class ValueCollection : T, IEnumerable<T[]>, T, IEnumerable<AchievementDefinition>, T
 		{
 			private readonly ICollection<TValue> _collection; //Field offset: 0x0
 			private object _syncRoot; //Field offset: 0x0

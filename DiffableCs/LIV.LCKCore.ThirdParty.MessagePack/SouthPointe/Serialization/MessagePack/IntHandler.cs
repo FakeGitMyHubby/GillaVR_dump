@@ -1,6 +1,6 @@
 namespace SouthPointe.Serialization.MessagePack;
 
-public class IntHandler : IEquatable<T>
+public class IntHandler : T
 {
 
 	public IntHandler() { }

@@ -1,6 +1,6 @@
 namespace SouthPointe.Serialization.MessagePack;
 
-public class CharHandler : IEquatable<T>
+public class CharHandler : T
 {
 
 	public CharHandler() { }

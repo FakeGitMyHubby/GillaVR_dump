@@ -1,6 +1,5 @@
 namespace UnityEngine.Rendering;
 
-[NativeHeader("Runtime/GfxDevice/GfxDeviceTypes.h")]
 public enum StencilOp : int
 {
 	Keep = null,

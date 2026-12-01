@@ -1,7 +1,5 @@
 namespace Newtonsoft.Json;
 
-[Nullable(0)]
-[NullableContext(1)]
 public class JsonSerializer
 {
 	internal TypeNameHandling _typeNameHandling; //Field offset: 0x10
@@ -14,16 +12,12 @@ public class JsonSerializer
 	internal DefaultValueHandling _defaultValueHandling; //Field offset: 0x2C
 	internal ConstructorHandling _constructorHandling; //Field offset: 0x30
 	internal MetadataPropertyHandling _metadataPropertyHandling; //Field offset: 0x34
-	[Nullable(2)]
 	internal JsonConverterCollection _converters; //Field offset: 0x38
 	internal IContractResolver _contractResolver; //Field offset: 0x40
-	[Nullable(2)]
 	internal ITraceWriter _traceWriter; //Field offset: 0x48
-	[Nullable(2)]
 	internal IEqualityComparer _equalityComparer; //Field offset: 0x50
 	internal ISerializationBinder _serializationBinder; //Field offset: 0x58
 	internal StreamingContext _context; //Field offset: 0x60
-	[Nullable(2)]
 	private IReferenceResolver _referenceResolver; //Field offset: 0x70
 	private Nullable<Formatting> _formatting; //Field offset: 0x78
 	private Nullable<DateFormatHandling> _dateFormatHandling; //Field offset: 0x80
@@ -36,23 +30,16 @@ public class JsonSerializer
 	private Nullable<int> _maxDepth; //Field offset: 0xB8
 	private bool _maxDepthSet; //Field offset: 0xC0
 	private Nullable<bool> _checkAdditionalContent; //Field offset: 0xC1
-	[Nullable(2)]
 	private string _dateFormatString; //Field offset: 0xC8
 	private bool _dateFormatStringSet; //Field offset: 0xD0
-	[CompilerGenerated]
-	[Nullable(new IL2CPP_TYPE_U1[] {2, 1})]
 	private EventHandler<ErrorEventArgs> Error; //Field offset: 0xD8
 
-	[Nullable(new IL2CPP_TYPE_U1[] {2, 1})]
 	public virtual event EventHandler<ErrorEventArgs> Error
 	{
-		[CompilerGenerated]
 		 add { } //Length: 176
-		[CompilerGenerated]
 		 remove { } //Length: 176
 	}
 
-	[Obsolete("Binder is obsolete. Use SerializationBinder instead.")]
 	public virtual SerializationBinder Binder
 	{
 		 get { } //Length: 248
@@ -124,12 +111,9 @@ public class JsonSerializer
 		 set { } //Length: 92
 	}
 
-	[Nullable(2)]
 	public virtual IEqualityComparer EqualityComparer
 	{
-		[NullableContext(2)]
 		 get { } //Length: 8
-		[NullableContext(2)]
 		 set { } //Length: 8
 	}
 
@@ -193,12 +177,9 @@ public class JsonSerializer
 		 set { } //Length: 92
 	}
 
-	[Nullable(2)]
 	public virtual IReferenceResolver ReferenceResolver
 	{
-		[NullableContext(2)]
 		 get { } //Length: 4
-		[NullableContext(2)]
 		 set { } //Length: 112
 	}
 
@@ -214,16 +195,12 @@ public class JsonSerializer
 		 set { } //Length: 104
 	}
 
-	[Nullable(2)]
 	public virtual ITraceWriter TraceWriter
 	{
-		[NullableContext(2)]
 		 get { } //Length: 8
-		[NullableContext(2)]
 		 set { } //Length: 8
 	}
 
-	[Obsolete("TypeNameAssemblyFormat is obsolete. Use TypeNameAssemblyFormatHandling instead.")]
 	public virtual FormatterAssemblyStyle TypeNameAssemblyFormat
 	{
 		 get { } //Length: 8
@@ -244,7 +221,6 @@ public class JsonSerializer
 
 	public JsonSerializer() { }
 
-	[CompilerGenerated]
 	public virtual void add_Error(EventHandler<ErrorEventArgs> value) { }
 
 	private static void ApplySerializerSettings(JsonSerializer serializer, JsonSerializerSettings settings) { }
@@ -259,21 +235,14 @@ public class JsonSerializer
 
 	private TraceJsonReader CreateTraceJsonReader(JsonReader reader) { }
 
-	[DebuggerStepThrough]
-	[NullableContext(2)]
 	public T Deserialize(JsonReader reader) { }
 
-	[DebuggerStepThrough]
 	public object Deserialize(JsonReader reader) { }
 
-	[DebuggerStepThrough]
 	public object Deserialize(TextReader reader, Type objectType) { }
 
-	[DebuggerStepThrough]
-	[NullableContext(2)]
 	public object Deserialize(JsonReader reader, Type objectType) { }
 
-	[NullableContext(2)]
 	internal virtual object DeserializeInternal(JsonReader reader, Type objectType) { }
 
 	public virtual SerializationBinder get_Binder() { }
@@ -300,7 +269,6 @@ public class JsonSerializer
 
 	public virtual DefaultValueHandling get_DefaultValueHandling() { }
 
-	[NullableContext(2)]
 	public virtual IEqualityComparer get_EqualityComparer() { }
 
 	public virtual FloatFormatHandling get_FloatFormatHandling() { }
@@ -323,14 +291,12 @@ public class JsonSerializer
 
 	public virtual ReferenceLoopHandling get_ReferenceLoopHandling() { }
 
-	[NullableContext(2)]
 	public virtual IReferenceResolver get_ReferenceResolver() { }
 
 	public virtual ISerializationBinder get_SerializationBinder() { }
 
 	public virtual StringEscapeHandling get_StringEscapeHandling() { }
 
-	[NullableContext(2)]
 	public virtual ITraceWriter get_TraceWriter() { }
 
 	public virtual FormatterAssemblyStyle get_TypeNameAssemblyFormat() { }
@@ -349,30 +315,24 @@ public class JsonSerializer
 
 	internal void OnError(ErrorEventArgs e) { }
 
-	[DebuggerStepThrough]
 	public void Populate(JsonReader reader, object target) { }
 
-	[DebuggerStepThrough]
 	public void Populate(TextReader reader, object target) { }
 
 	internal virtual void PopulateInternal(JsonReader reader, object target) { }
 
-	[CompilerGenerated]
 	public virtual void remove_Error(EventHandler<ErrorEventArgs> value) { }
 
-	[NullableContext(2)]
 	private void ResetReader(JsonReader reader, CultureInfo previousCulture, Nullable<DateTimeZoneHandling> previousDateTimeZoneHandling, Nullable<DateParseHandling> previousDateParseHandling, Nullable<FloatParseHandling> previousFloatParseHandling, Nullable<int> previousMaxDepth, string previousDateFormatString) { }
 
 	public void Serialize(TextWriter textWriter, object value) { }
 
-	[NullableContext(2)]
 	public void Serialize(JsonWriter jsonWriter, object value, Type objectType) { }
 
 	public void Serialize(TextWriter textWriter, object value, Type objectType) { }
 
 	public void Serialize(JsonWriter jsonWriter, object value) { }
 
-	[NullableContext(2)]
 	internal virtual void SerializeInternal(JsonWriter jsonWriter, object value, Type objectType) { }
 
 	public virtual void set_Binder(SerializationBinder value) { }
@@ -397,7 +357,6 @@ public class JsonSerializer
 
 	public virtual void set_DefaultValueHandling(DefaultValueHandling value) { }
 
-	[NullableContext(2)]
 	public virtual void set_EqualityComparer(IEqualityComparer value) { }
 
 	public virtual void set_FloatFormatHandling(FloatFormatHandling value) { }
@@ -420,14 +379,12 @@ public class JsonSerializer
 
 	public virtual void set_ReferenceLoopHandling(ReferenceLoopHandling value) { }
 
-	[NullableContext(2)]
 	public virtual void set_ReferenceResolver(IReferenceResolver value) { }
 
 	public virtual void set_SerializationBinder(ISerializationBinder value) { }
 
 	public virtual void set_StringEscapeHandling(StringEscapeHandling value) { }
 
-	[NullableContext(2)]
 	public virtual void set_TraceWriter(ITraceWriter value) { }
 
 	public virtual void set_TypeNameAssemblyFormat(FormatterAssemblyStyle value) { }
@@ -436,7 +393,6 @@ public class JsonSerializer
 
 	public virtual void set_TypeNameHandling(TypeNameHandling value) { }
 
-	[NullableContext(2)]
 	internal void SetupReader(JsonReader reader, out CultureInfo previousCulture, out Nullable<DateTimeZoneHandling> previousDateTimeZoneHandling, out Nullable<DateParseHandling> previousDateParseHandling, out Nullable<FloatParseHandling> previousFloatParseHandling, out Nullable<int> previousMaxDepth, out string previousDateFormatString) { }
 
 }

@@ -5,7 +5,6 @@ public class DefaultNamingStrategy : NamingStrategy
 
 	public DefaultNamingStrategy() { }
 
-	[NullableContext(1)]
 	protected override string ResolvePropertyName(string name) { }
 
 }

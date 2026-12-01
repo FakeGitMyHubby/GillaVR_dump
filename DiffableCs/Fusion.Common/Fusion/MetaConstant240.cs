@@ -1,7 +1,6 @@
 namespace Fusion;
 
-[IsReadOnly]
-public struct MetaConstant240 : T
+public struct MetaConstant240 : Nullable<UserDataPermission>
 {
 
 	public int ExpectedSize

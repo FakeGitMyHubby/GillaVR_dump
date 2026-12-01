@@ -1,6 +1,5 @@
 namespace System.Reflection;
 
-[ComVisible(True)]
 public class ExceptionHandlingClause
 {
 	internal Type catch_type; //Field offset: 0x10

@@ -1,13 +1,11 @@
 namespace System;
 
-[ComVisible(True)]
 public static class Environment
 {
-	[DefaultMember("Item")]
 	private struct ListBuilder`1
 	{
-		private T[] _items; //Field offset: 0x0
-		private T _item; //Field offset: 0x0
+		private TEnum[] _items; //Field offset: 0x0
+		private TEnum _item; //Field offset: 0x0
 		private int _count; //Field offset: 0x0
 		private int _capacity; //Field offset: 0x0
 
@@ -16,26 +14,25 @@ public static class Environment
 			 get { } //Length: 8
 		}
 
-		public T Item
+		public TEnum Item
 		{
 			 get { } //Length: 52
 		}
 
 		public ListBuilder`1(int capacity) { }
 
-		public void Add(T item) { }
+		public void Add(TEnum item) { }
 
 		public void CopyTo(object[] array, int index) { }
 
 		public int get_Count() { }
 
-		public T get_Item(int index) { }
+		public TEnum get_Item(int index) { }
 
-		public T[] ToArray() { }
+		public TEnum[] ToArray() { }
 
 	}
 
-	[ComVisible(True)]
 	public enum SpecialFolder : int
 	{
 		MyDocuments = null,
@@ -143,7 +140,6 @@ public static class Environment
 
 	internal static PlatformID Platform
 	{
-		[CompilerGenerated]
 		 get { } //Length: 4
 	}
 
@@ -155,6 +151,11 @@ public static class Environment
 	public static string StackTrace
 	{
 		 get { } //Length: 108
+	}
+
+	public static int SystemPageSize
+	{
+		 get { } //Length: 4
 	}
 
 	public static int TickCount
@@ -176,11 +177,11 @@ public static class Environment
 
 	public static void Exit(int exitCode) { }
 
-	public static void FailFast(string message, Exception exception) { }
-
 	public static void FailFast(string message) { }
 
 	internal static void FailFast(string message, Exception exception, string errorSource) { }
+
+	public static void FailFast(string message, Exception exception) { }
 
 	public static string get_CurrentDirectory() { }
 
@@ -202,12 +203,13 @@ public static class Environment
 
 	public static OperatingSystem get_OSVersion() { }
 
-	[CompilerGenerated]
 	internal static PlatformID get_Platform() { }
 
 	public static int get_ProcessorCount() { }
 
 	public static string get_StackTrace() { }
+
+	public static int get_SystemPageSize() { }
 
 	public static int get_TickCount() { }
 

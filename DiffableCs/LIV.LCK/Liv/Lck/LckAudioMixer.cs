@@ -1,11 +1,13 @@
 namespace Liv.Lck;
 
-internal class LckAudioMixer : IComparable<ChangeTick>, T, IComparable<char>
+internal class LckAudioMixer : T, List<TagModel>, T
 {
-	private static readonly ProfilerMarker _lateUpdateProfileMarker; //Field offset: 0x0
-	private const int NumberOfChannels = null; //Field offset: 0x0
 	private const int TrackTimeDifferenceToleranceMilli = null; //Field offset: 0x0
+	private static readonly ProfilerMarker _lateUpdateProfileMarker; //Field offset: 0x0
 	private const int _targetAudioBufferLength = null; //Field offset: 0x0
+	private const float GillaPeakCeiling = null; //Field offset: 0x0
+	private const float GillaPeakReleaseSeconds = null; //Field offset: 0x0
+	private const int NumberOfChannels = null; //Field offset: 0x0
 	private ILckAudioSource _gameAudioSource; //Field offset: 0x10
 	private bool _isGameAudioMuted; //Field offset: 0x18
 	private float _gameAudioGain; //Field offset: 0x1C
@@ -29,10 +31,11 @@ internal class LckAudioMixer : IComparable<ChangeTick>, T, IComparable<char>
 	private Nullable<float> _micCaptureStartRecordingTime; //Field offset: 0x98
 	private int _totalGameSamples; //Field offset: 0xA0
 	private int _totalMicSamples; //Field offset: 0xA4
+	private float _gillaPeakEnvelope; //Field offset: 0xA8
+	private float _gillaPeakRelease; //Field offset: 0xAC
 
 	private static LckAudioMixer() { }
 
-	[Preserve]
 	public LckAudioMixer(ILckEventBus eventBus, ILckOutputConfigurer outputConfigurer) { }
 
 	private float ApplyLimiter(float mixedAudioRaw) { }
@@ -68,6 +71,8 @@ internal class LckAudioMixer : IComparable<ChangeTick>, T, IComparable<char>
 	public float GetMicrophoneOutputLevel() { }
 
 	public AudioBuffer GetMixedAudio(float recordingTime) { }
+
+	private float GillaPeakLimit(float x) { }
 
 	public LckResult<bool> IsGameAudioMute() { }
 

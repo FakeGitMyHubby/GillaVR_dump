@@ -1,6 +1,5 @@
 namespace Fusion;
 
-[AttributeUsage(4)]
 internal class UnityPropertyAttributeProxyAttribute : Attribute
 {
 

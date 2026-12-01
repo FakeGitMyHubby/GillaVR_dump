@@ -1,16 +1,14 @@
 namespace System.Data;
 
-public class InternalDataCollectionBase : Entry<ValueTuple<__Canon, __Il2CppInt32Enum>, __Canon>, T
+public class InternalDataCollectionBase : T, LifecycleScopeWithContext<T>
 {
 	internal static readonly CollectionChangeEventArgs s_refreshEventArgs; //Field offset: 0x0
 
-	[Browsable(False)]
 	public virtual int Count
 	{
 		 get { } //Length: 44
 	}
 
-	[Browsable(False)]
 	public bool IsSynchronized
 	{
 		 get { } //Length: 8
@@ -21,7 +19,6 @@ public class InternalDataCollectionBase : Entry<ValueTuple<__Canon, __Il2CppInt3
 		 get { } //Length: 8
 	}
 
-	[Browsable(False)]
 	public object SyncRoot
 	{
 		 get { } //Length: 4

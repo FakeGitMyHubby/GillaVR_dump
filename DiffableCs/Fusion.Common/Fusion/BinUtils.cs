@@ -1,6 +1,5 @@
 namespace Fusion;
 
-[Extension]
 public static class BinUtils
 {
 	private static readonly string[] _byteHexValue; //Field offset: 0x0
@@ -19,13 +18,10 @@ public static class BinUtils
 
 	public static ValueTuple<int, int> HexToInts(string str, int* buffer, int length) { }
 
-	[Extension]
 	public static T Read(Span<byte> source) { }
 
-	[Extension]
 	public static T Read(Span<int> source) { }
 
-	[Extension]
 	internal static void RepeatingCopyTo(ReadOnlySpan<byte> src, Span<byte> dst) { }
 
 	private static bool TryHexToByte(char c, out byte result) { }

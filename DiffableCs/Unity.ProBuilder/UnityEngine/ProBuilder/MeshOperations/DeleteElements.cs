@@ -1,9 +1,7 @@
 namespace UnityEngine.ProBuilder.MeshOperations;
 
-[Extension]
 public static class DeleteElements
 {
-	[CompilerGenerated]
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
@@ -17,7 +15,6 @@ public static class DeleteElements
 
 	}
 
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass0_0
 	{
 		public List<int> sorted; //Field offset: 0x10
@@ -35,7 +32,6 @@ public static class DeleteElements
 
 	}
 
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass3_0
 	{
 		public HashSet<int> appended; //Field offset: 0x10
@@ -47,26 +43,16 @@ public static class DeleteElements
 	}
 
 
-	[Extension]
 	public static int[] DeleteFace(ProBuilderMesh mesh, Face face) { }
 
-	[Extension]
 	public static int[] DeleteFaces(ProBuilderMesh mesh, IEnumerable<Face> faces) { }
 
-	[Extension]
 	public static int[] DeleteFaces(ProBuilderMesh mesh, IList<int> faceIndexes) { }
 
-	[Extension]
 	public static void DeleteVertices(ProBuilderMesh mesh, IEnumerable<int> distinctIndexes) { }
 
-	[EditorBrowsable(1)]
-	[Extension]
-	[Obsolete("Use MeshValidation.RemoveDegenerateTriangles")]
 	public static int[] RemoveDegenerateTriangles(ProBuilderMesh mesh) { }
 
-	[EditorBrowsable(1)]
-	[Extension]
-	[Obsolete("Use MeshValidation.RemoveUnusedVertices")]
 	public static int[] RemoveUnusedVertices(ProBuilderMesh mesh) { }
 
 }

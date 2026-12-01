@@ -1,7 +1,5 @@
 namespace UnityEngine;
 
-[AttributeUsage(4)]
-[UsedByNativeCode]
 public class DefaultExecutionOrder : Attribute
 {
 	private int m_Order; //Field offset: 0x10

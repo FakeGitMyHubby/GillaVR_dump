@@ -1,6 +1,5 @@
 namespace UnityEngine.UIElements;
 
-[Flags]
 public enum UsageHints : int
 {
 	None = null,

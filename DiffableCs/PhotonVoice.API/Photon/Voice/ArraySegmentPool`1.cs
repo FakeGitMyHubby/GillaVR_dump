@@ -1,9 +1,8 @@
 namespace Photon.Voice;
 
-public class ArraySegmentPool`1 : IEnumerator<ValueTuple<Ray, Camera, bool>>, T
+public class ArraySegmentPool`1 : T, PlayFabRequestEvent<AbortFileUploadsRequest>
 {
-	[CompilerGenerated]
-	private sealed class <Frame>d__14 : IEnumerator<KeyValue<TKey, TValue>>, T, IEnumerator<KeyValue<TKey, TValue>>, T, IEnumerator<KeyValue<TKey, TValue>>
+	private sealed class <Frame>d__14 : T, ParallelForJobStruct<TransformUpdateJob>, T, ParallelForJobStruct<UpdateRendererInstancesJob>, T
 	{
 		private int <>1__state; //Field offset: 0x0
 		private T[] <>2__current; //Field offset: 0x0
@@ -21,37 +20,28 @@ public class ArraySegmentPool`1 : IEnumerator<ValueTuple<Ray, Camera, bool>>, T
 
 		private T[] System.Collections.Generic.IEnumerator<T[]>.Current
 		{
-			[DebuggerHidden]
 			 get { } //Length: 8
 		}
 
 		private object System.Collections.IEnumerator.Current
 		{
-			[DebuggerHidden]
 			 get { } //Length: 8
 		}
 
-		[DebuggerHidden]
 		public <Frame>d__14(int <>1__state) { }
 
 		private bool MoveNext() { }
 
-		[DebuggerHidden]
 		private IEnumerator<T[]> System.Collections.Generic.IEnumerable<T[]>.GetEnumerator() { }
 
-		[DebuggerHidden]
 		private T[] System.Collections.Generic.IEnumerator<T[]>.get_Current() { }
 
-		[DebuggerHidden]
 		private IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
 
-		[DebuggerHidden]
 		private object System.Collections.IEnumerator.get_Current() { }
 
-		[DebuggerHidden]
 		private void System.Collections.IEnumerator.Reset() { }
 
-		[DebuggerHidden]
 		private void System.IDisposable.Dispose() { }
 
 	}

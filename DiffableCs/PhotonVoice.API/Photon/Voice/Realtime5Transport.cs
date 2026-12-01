@@ -1,6 +1,6 @@
 namespace Photon.Voice;
 
-public class Realtime5Transport : RealtimeClient, IEnumerator<InputBinding>, T
+public class Realtime5Transport : RealtimeClient, T, PlayFabRequestEvent<ChangeMemberRoleRequest>
 {
 	private enum EventParam : byte
 	{
@@ -41,7 +41,6 @@ public class Realtime5Transport : RealtimeClient, IEnumerator<InputBinding>, T
 
 	protected virtual object buildFrameMessage(byte voiceId, ushort evNumber, byte frNumber, ArraySegment<byte> data, FrameFlags flags) { }
 
-	[Obsolete("Use RealtimePeer::OpChangeGroups().")]
 	public virtual bool ChangeAudioGroups(byte[] groupsToRemove, byte[] groupsToAdd) { }
 
 	public string ChannelIdStr(int channelId) { }

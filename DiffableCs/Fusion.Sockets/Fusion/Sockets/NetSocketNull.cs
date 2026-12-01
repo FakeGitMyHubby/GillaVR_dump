@@ -1,14 +1,11 @@
 namespace Fusion.Sockets;
 
-internal class NetSocketNull : T
+internal class NetSocketNull : NativeArray<XrSpatialComponentTypeEXT>
 {
-	[CompilerGenerated]
-	[DebuggerBrowsable(0)]
 	private readonly bool <SupportsMultiThreading>k__BackingField; //Field offset: 0x10
 
 	public bool SupportsMultiThreading
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
 	}
 
@@ -24,7 +21,6 @@ internal class NetSocketNull : T
 
 	public void Destroy(NetSocket netSocket) { }
 
-	[CompilerGenerated]
 	public bool get_SupportsMultiThreading() { }
 
 	public void Initialize(NetConfig config) { }

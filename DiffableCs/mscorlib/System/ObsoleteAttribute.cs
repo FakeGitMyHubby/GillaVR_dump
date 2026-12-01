@@ -1,6 +1,5 @@
 namespace System;
 
-[AttributeUsage(6140, Inherited = False)]
 public sealed class ObsoleteAttribute : Attribute
 {
 	private string _message; //Field offset: 0x10

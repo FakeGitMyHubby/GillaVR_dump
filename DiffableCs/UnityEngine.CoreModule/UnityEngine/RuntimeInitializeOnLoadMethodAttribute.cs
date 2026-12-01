@@ -1,6 +1,5 @@
 namespace UnityEngine;
 
-[AttributeUsage(64, AllowMultiple = False)]
 public class RuntimeInitializeOnLoadMethodAttribute : PreserveAttribute
 {
 	private RuntimeInitializeLoadType m_LoadType; //Field offset: 0x10

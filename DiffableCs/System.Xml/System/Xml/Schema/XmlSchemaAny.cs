@@ -6,14 +6,12 @@ public class XmlSchemaAny : XmlSchemaParticle
 	private XmlSchemaContentProcessing processContents; //Field offset: 0x80
 	private NamespaceList namespaceList; //Field offset: 0x88
 
-	[XmlAttribute("namespace")]
 	public string Namespace
 	{
 		 get { } //Length: 8
 		 set { } //Length: 8
 	}
 
-	[XmlIgnore]
 	internal NamespaceList NamespaceList
 	{
 		 get { } //Length: 8
@@ -24,20 +22,16 @@ public class XmlSchemaAny : XmlSchemaParticle
 		 get { } //Length: 1252
 	}
 
-	[DefaultValue(0)]
-	[XmlAttribute("processContents")]
 	public XmlSchemaContentProcessing ProcessContents
 	{
 		 set { } //Length: 8
 	}
 
-	[XmlIgnore]
 	internal XmlSchemaContentProcessing ProcessContentsCorrect
 	{
 		 get { } //Length: 20
 	}
 
-	[XmlIgnore]
 	internal string ResolvedNamespace
 	{
 		 get { } //Length: 88

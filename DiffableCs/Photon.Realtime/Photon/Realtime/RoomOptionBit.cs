@@ -1,6 +1,5 @@
 namespace Photon.Realtime;
 
-[Flags]
 internal enum RoomOptionBit : int
 {
 	CheckUserOnJoin = null,

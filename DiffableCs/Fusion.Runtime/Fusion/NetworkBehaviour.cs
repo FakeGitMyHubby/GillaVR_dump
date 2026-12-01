@@ -1,10 +1,7 @@
 namespace Fusion;
 
-[HelpURL("https://doc.photonengine.com/fusion/v2/manual/network-object#networkbehaviour")]
-[ScriptHelp(BackColor = 2)]
-public abstract class NetworkBehaviour : SimulationBehaviour, T, Action<InputActionAsset>, T, Action<InputDevice>, T
+public abstract class NetworkBehaviour : SimulationBehaviour, IPropertyAccept<Vector3Int>, T, IPropertyBag<TValue>, T, IPropertyBag<TContainer>
 {
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass9_0`1
 	{
 		public OnChangedPrevCallback<T> callback; //Field offset: 0x0
@@ -19,9 +16,9 @@ public abstract class NetworkBehaviour : SimulationBehaviour, T, Action<InputAct
 	{
 		internal int Offset; //Field offset: 0x0
 		internal int Capacity; //Field offset: 0x0
-		internal IElementReaderWriter<T> ReaderWriter; //Field offset: 0x0
+		internal IElementReaderWriter<K> ReaderWriter; //Field offset: 0x0
 
-		public NetworkArrayReadOnly<T> Read(NetworkBehaviourBuffer first) { }
+		public NetworkArrayReadOnly<K> Read(NetworkBehaviourBuffer first) { }
 
 	}
 
@@ -30,9 +27,9 @@ public abstract class NetworkBehaviour : SimulationBehaviour, T, Action<InputAct
 		internal NetworkRunner Runner; //Field offset: 0x0
 		internal PropertyReader<NetworkBehaviourId> Reader; //Field offset: 0x0
 
-		public T Read(NetworkBehaviourBuffer first) { }
+		public K Read(NetworkBehaviourBuffer first) { }
 
-		public ValueTuple<T, T> Read(NetworkBehaviourBuffer first, NetworkBehaviourBuffer second) { }
+		public ValueTuple<K, K> Read(NetworkBehaviourBuffer first, NetworkBehaviourBuffer second) { }
 
 	}
 
@@ -40,10 +37,10 @@ public abstract class NetworkBehaviour : SimulationBehaviour, T, Action<InputAct
 	{
 		internal int Offset; //Field offset: 0x0
 		internal int Capacity; //Field offset: 0x0
-		internal IElementReaderWriter<K> KeyReaderWriter; //Field offset: 0x0
-		internal IElementReaderWriter<V> ValueReaderWriter; //Field offset: 0x0
+		internal IElementReaderWriter<T> KeyReaderWriter; //Field offset: 0x0
+		internal IElementReaderWriter<T> ValueReaderWriter; //Field offset: 0x0
 
-		public NetworkDictionaryReadOnly<K, V> Read(NetworkBehaviourBuffer first) { }
+		public NetworkDictionaryReadOnly<T, T> Read(NetworkBehaviourBuffer first) { }
 
 	}
 
@@ -51,9 +48,9 @@ public abstract class NetworkBehaviour : SimulationBehaviour, T, Action<InputAct
 	{
 		internal int Offset; //Field offset: 0x0
 		internal int Capacity; //Field offset: 0x0
-		internal IElementReaderWriter<T> ReaderWriter; //Field offset: 0x0
+		internal IElementReaderWriter<V> ReaderWriter; //Field offset: 0x0
 
-		public NetworkLinkedListReadOnly<T> Read(NetworkBehaviourBuffer first) { }
+		public NetworkLinkedListReadOnly<V> Read(NetworkBehaviourBuffer first) { }
 
 	}
 
@@ -63,14 +60,12 @@ public abstract class NetworkBehaviour : SimulationBehaviour, T, Action<InputAct
 
 		public PropertyReader`1(int offset) { }
 
-		public T Read(NetworkBehaviourBuffer first) { }
+		public V Read(NetworkBehaviourBuffer first) { }
 
-		public ValueTuple<T, T> Read(NetworkBehaviourBuffer first, NetworkBehaviourBuffer second) { }
+		public ValueTuple<V, V> Read(NetworkBehaviourBuffer first, NetworkBehaviourBuffer second) { }
 
 	}
 
-	[Obsolete("Internal Fusion plumbing. Do not use directly.", True)]
-	[Preserve]
 	public int* Ptr; //Field offset: 0x48
 	internal int WordOffset; //Field offset: 0x50
 	internal int WordCount; //Field offset: 0x54
@@ -133,7 +128,6 @@ public abstract class NetworkBehaviour : SimulationBehaviour, T, Action<InputAct
 		 get { } //Length: 16
 	}
 
-	[TupleElementNames(new IL2CPP_TYPE_STRING[] {"offset", "count"})]
 	public ValueTuple<int, int> WordInfo
 	{
 		 get { } //Length: 96
@@ -195,11 +189,11 @@ public abstract class NetworkBehaviour : SimulationBehaviour, T, Action<InputAct
 
 	public ValueTuple<int, int> get_WordInfo() { }
 
-	public ArrayReader<T> GetArrayReader(string property) { }
+	public ArrayReader<TProperty> GetArrayReader(string property) { }
 
 	public static ArrayReader<T> GetArrayReader(Type behaviourType, string property, IElementReaderWriter<T> readerWriter = null) { }
 
-	public static BehaviourReader<TProperty> GetBehaviourReader(NetworkRunner runner, string property) { }
+	public static BehaviourReader<T> GetBehaviourReader(NetworkRunner runner, string property) { }
 
 	public BehaviourReader<T> GetBehaviourReader(string property) { }
 
@@ -207,13 +201,13 @@ public abstract class NetworkBehaviour : SimulationBehaviour, T, Action<InputAct
 
 	public ChangeDetector GetChangeDetector(Source source, bool copyInitial = null) { }
 
-	public DictionaryReader<K, V> GetDictionaryReader(string property) { }
+	public DictionaryReader<T, T> GetDictionaryReader(string property) { }
 
 	public static DictionaryReader<K, V> GetDictionaryReader(Type behaviourType, string property, IElementReaderWriter<K> keyReaderWriter = null, IElementReaderWriter<V> valueReaderWriter = null) { }
 
-	public bool GetInput(out T input) { }
+	public bool GetInput(out V input) { }
 
-	public Nullable<T> GetInput() { }
+	public Nullable<K> GetInput() { }
 
 	public LinkListReader<T> GetLinkListReader(string property) { }
 
@@ -221,11 +215,11 @@ public abstract class NetworkBehaviour : SimulationBehaviour, T, Action<InputAct
 
 	public int GetLocalAuthorityMask() { }
 
-	public PropertyReader<T> GetPropertyReader(string property) { }
+	public PropertyReader<TBehaviour> GetPropertyReader(string property) { }
 
-	public static PropertyReader<TProperty> GetPropertyReader(string property) { }
+	public static PropertyReader<T> GetPropertyReader(string property) { }
 
-	public static PropertyReader<T> GetPropertyReader(Type behaviourType, string property) { }
+	public static PropertyReader<TBehaviour> GetPropertyReader(Type behaviourType, string property) { }
 
 	internal void Init(int* ptr, int wordOffset, int wordCount) { }
 
@@ -235,7 +229,7 @@ public abstract class NetworkBehaviour : SimulationBehaviour, T, Action<InputAct
 
 	protected internal static void InvokeWeavedCode() { }
 
-	public static DictionaryInitializer<K, V> MakeInitializer(Dictionary<K, V> dictionary) { }
+	public static DictionaryInitializer<T, T> MakeInitializer(Dictionary<T, T> dictionary) { }
 
 	public static ArrayInitializer<T> MakeInitializer(T[] array) { }
 
@@ -251,19 +245,14 @@ public abstract class NetworkBehaviour : SimulationBehaviour, T, Action<InputAct
 
 	internal void MakeUnowned() { }
 
-	[Obsolete("Use NetworkUnwrap(NetworkRunner, NetworkBehaviourId) instead", True)]
 	public static int NetworkDeserialize(NetworkRunner runner, byte* data, ref NetworkBehaviour result) { }
 
-	[Obsolete("Use NetworkWrap(NetworkBehaviour) instead", True)]
 	public static int NetworkSerialize(NetworkRunner runner, NetworkBehaviour obj, byte* data) { }
 
-	[NetworkDeserializeMethod]
 	public static NetworkBehaviour NetworkUnwrap(NetworkRunner runner, NetworkBehaviourId wrapper) { }
 
-	[NetworkSerializeMethod]
 	public static NetworkBehaviourId NetworkWrap(NetworkBehaviour obj) { }
 
-	[Obsolete("Use NetworkWrap(NetworkBehaviour) instead")]
 	public static NetworkBehaviourId NetworkWrap(NetworkRunner runner, NetworkBehaviour obj) { }
 
 	public static NetworkBehaviourId op_Implicit(NetworkBehaviour behaviour) { }
@@ -276,7 +265,6 @@ public abstract class NetworkBehaviour : SimulationBehaviour, T, Action<InputAct
 
 	public void ReplicateTo(PlayerRef player, bool replicate) { }
 
-	[Obsolete("Not called anymore, used ReplicateTo(PlayerRef, bool) instead")]
 	protected virtual bool ReplicateTo(PlayerRef player) { }
 
 	public void ReplicateToAll(bool replicate) { }

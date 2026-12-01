@@ -2,7 +2,6 @@ namespace Photon.Voice;
 
 public class ImageBufferNativePool`1
 {
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass14_0
 	{
 		public Queue<ArraySegment<T>> test; //Field offset: 0x0

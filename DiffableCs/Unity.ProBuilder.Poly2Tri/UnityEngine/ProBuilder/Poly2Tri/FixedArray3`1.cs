@@ -1,9 +1,7 @@
 namespace UnityEngine.ProBuilder.Poly2Tri;
 
-[DefaultMember("Item")]
-internal struct FixedArray3`1 : IEquatable<T>, T
+internal struct FixedArray3`1 : T, PlayFabRequestEvent<ListUsersCharactersRequest>
 {
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass21_0
 	{
 		public TriangulationPoint ep; //Field offset: 0x10
@@ -30,7 +28,6 @@ internal struct FixedArray3`1 : IEquatable<T>, T
 
 	public bool Contains(T value) { }
 
-	[IteratorStateMachine(typeof(<Enumerate>d__10))]
 	private IEnumerable<T> Enumerate() { }
 
 	public T get_Item(int index) { }

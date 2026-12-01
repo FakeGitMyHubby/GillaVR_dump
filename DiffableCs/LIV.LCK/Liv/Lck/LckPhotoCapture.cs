@@ -1,8 +1,7 @@
 namespace Liv.Lck;
 
-internal class LckPhotoCapture : T, IComparable<Guid>
+internal class LckPhotoCapture : List<UploadUrlMetadata>, T
 {
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass17_0
 	{
 		public Task task; //Field offset: 0x10
@@ -14,7 +13,6 @@ internal class LckPhotoCapture : T, IComparable<Guid>
 
 	}
 
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass17_1
 	{
 		public bool success; //Field offset: 0x10
@@ -27,7 +25,6 @@ internal class LckPhotoCapture : T, IComparable<Guid>
 
 	}
 
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass19_0
 	{
 		public NativeArray<byte> narray; //Field offset: 0x10
@@ -84,18 +81,14 @@ internal class LckPhotoCapture : T, IComparable<Guid>
 
 	private static LckPhotoCapture() { }
 
-	[Preserve]
 	public LckPhotoCapture(ILckVideoTextureProvider videoTextureProvider, ILckEventBus eventBus, ILckTelemetryClient telemetryClient) { }
 
-	[CompilerGenerated]
 	private void <Capture>b__13_0() { }
 
-	[CompilerGenerated]
 	private void <CopyImageToGalleryWhenReady>b__17_0(bool success, string path) { }
 
 	public LckResult Capture() { }
 
-	[IteratorStateMachine(typeof(<CopyImageToGalleryWhenReady>d__17))]
 	private IEnumerator CopyImageToGalleryWhenReady() { }
 
 	public void Dispose() { }

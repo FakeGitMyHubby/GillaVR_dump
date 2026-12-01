@@ -1,9 +1,7 @@
 namespace Fusion;
 
-public struct SerializableType : T
+public struct SerializableType : ObjectPool<GetPropertyVisitor>
 {
-	[CompilerGenerated]
-	[UnsafeValueType]
 	public struct <values>e__FixedBuffer
 	{
 		public long FixedElementField; //Field offset: 0x0
@@ -15,13 +13,11 @@ public struct SerializableType : T
 
 	public bool IsValid
 	{
-		[IsReadOnly]
 		 get { } //Length: 32
 	}
 
 	public Type Value
 	{
-		[IsReadOnly]
 		 get { } //Length: 1064
 	}
 
@@ -31,22 +27,16 @@ public struct SerializableType : T
 
 	public SerializableType(string type) { }
 
-	[IsReadOnly]
 	public SerializableType AsShort() { }
 
-	[IsReadOnly]
 	public bool Equals(SerializableType other) { }
 
-	[IsReadOnly]
 	public override bool Equals(object obj) { }
 
-	[IsReadOnly]
 	public bool get_IsValid() { }
 
-	[IsReadOnly]
 	public Type get_Value() { }
 
-	[IsReadOnly]
 	public override int GetHashCode() { }
 
 	public static string GetShortAssemblyQualifiedName(Type type) { }

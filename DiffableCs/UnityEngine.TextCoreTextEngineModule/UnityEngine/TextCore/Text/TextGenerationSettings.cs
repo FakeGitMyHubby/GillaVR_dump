@@ -1,7 +1,6 @@
 namespace UnityEngine.TextCore.Text;
 
-[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEngine.IMGUIModule", "UnityEngine.UIElementsModule"})]
-internal class TextGenerationSettings : IElementReaderWriter<string>
+internal class TextGenerationSettings : T
 {
 	internal static readonly List<OTL_FeatureTag> fontFeatures; //Field offset: 0x0
 	private RenderedText m_RenderedText; //Field offset: 0x10

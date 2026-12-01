@@ -1,15 +1,8 @@
 namespace TMPro;
 
-[AddComponentMenu("UI (Canvas)/TextMeshPro - Text (UI)", 11)]
-[DisallowMultipleComponent]
-[ExecuteAlways]
-[RequireComponent(typeof(RectTransform))]
-[RequireComponent(typeof(CanvasRenderer))]
-[TMPHelpURL("index")]
-public class TextMeshProUGUI : TMP_Text, Func<Rotate, Rotate, bool>
+public class TextMeshProUGUI : TMP_Text, T
 {
-	[CompilerGenerated]
-	private sealed class <DelayedGraphicRebuild>d__18 : Func<InputEventPtr, InputDevice, bool>, T, Func<Ratio, Ratio, bool>
+	private sealed class <DelayedGraphicRebuild>d__18 : T, List<LagCompensatedHit>, T
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -17,31 +10,24 @@ public class TextMeshProUGUI : TMP_Text, Func<Rotate, Rotate, bool>
 
 		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
-			[DebuggerHidden]
 			 get { } //Length: 8
 		}
 
 		private object System.Collections.IEnumerator.Current
 		{
-			[DebuggerHidden]
 			 get { } //Length: 8
 		}
 
-		[DebuggerHidden]
 		public <DelayedGraphicRebuild>d__18(int <>1__state) { }
 
 		private bool MoveNext() { }
 
-		[DebuggerHidden]
 		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
-		[DebuggerHidden]
 		private object System.Collections.IEnumerator.get_Current() { }
 
-		[DebuggerHidden]
 		private void System.Collections.IEnumerator.Reset() { }
 
-		[DebuggerHidden]
 		private void System.IDisposable.Dispose() { }
 
 	}
@@ -82,9 +68,7 @@ public class TextMeshProUGUI : TMP_Text, Func<Rotate, Rotate, bool>
 	private bool m_ShouldUpdateCulling; //Field offset: 0x700
 	private Rect m_ClipRect; //Field offset: 0x704
 	private bool m_ValidRect; //Field offset: 0x714
-	[CompilerGenerated]
 	private Action<TMP_TextInfo> OnPreRenderText; //Field offset: 0x718
-	[SerializeField]
 	private bool m_hasFontAssetChanged; //Field offset: 0x720
 	protected TMP_SubMeshUI[] m_subTextObjects; //Field offset: 0x728
 	private float m_previousLossyScaleY; //Field offset: 0x730
@@ -94,10 +78,8 @@ public class TextMeshProUGUI : TMP_Text, Func<Rotate, Rotate, bool>
 	private float m_CanvasScaleFactor; //Field offset: 0x750
 	private bool m_isFirstAllocation; //Field offset: 0x754
 	private int m_max_characters; //Field offset: 0x758
-	[SerializeField]
 	private Material m_baseMaterial; //Field offset: 0x760
 	private bool m_isScrollRegionSet; //Field offset: 0x768
-	[SerializeField]
 	private Vector4 m_maskOffset; //Field offset: 0x76C
 	private Matrix4x4 m_EnvMapMatrix; //Field offset: 0x77C
 	private bool m_isRegisteredForEvents; //Field offset: 0x7BC
@@ -105,9 +87,7 @@ public class TextMeshProUGUI : TMP_Text, Func<Rotate, Rotate, bool>
 
 	public override event Action<TMP_TextInfo> OnPreRenderText
 	{
-		[CompilerGenerated]
 		 add { } //Length: 176
-		[CompilerGenerated]
 		 remove { } //Length: 176
 	}
 
@@ -142,7 +122,6 @@ public class TextMeshProUGUI : TMP_Text, Func<Rotate, Rotate, bool>
 
 	public TextMeshProUGUI() { }
 
-	[CompilerGenerated]
 	public override void add_OnPreRenderText(Action<TMP_TextInfo> value) { }
 
 	protected override void Awake() { }
@@ -157,10 +136,8 @@ public class TextMeshProUGUI : TMP_Text, Func<Rotate, Rotate, bool>
 
 	public override void Cull(Rect clipRect, bool validRect) { }
 
-	[IteratorStateMachine(typeof(<DelayedGraphicRebuild>d__18))]
 	private IEnumerator DelayedGraphicRebuild() { }
 
-	[IteratorStateMachine(typeof(<DelayedMaterialRebuild>d__19))]
 	private IEnumerator DelayedMaterialRebuild() { }
 
 	protected override void DestroySubMeshObjects() { }
@@ -229,7 +206,6 @@ public class TextMeshProUGUI : TMP_Text, Func<Rotate, Rotate, bool>
 
 	public override void RecalculateClipping() { }
 
-	[CompilerGenerated]
 	public override void remove_OnPreRenderText(Action<TMP_TextInfo> value) { }
 
 	public override void set_autoSizeTextContainer(bool value) { }

@@ -1,6 +1,6 @@
 namespace UnityEngine.Rendering;
 
-public interface IRasterCommandBuffer : T
+public interface IRasterCommandBuffer : IEquatable<TKey>
 {
 
 	public void ClearRenderTarget(bool clearDepth, bool clearColor, Color backgroundColor) { }

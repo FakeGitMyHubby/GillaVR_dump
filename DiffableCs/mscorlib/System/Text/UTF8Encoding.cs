@@ -88,7 +88,6 @@ public class UTF8Encoding : Encoding
 
 	public override int GetByteCount(string chars) { }
 
-	[CLSCompliant(False)]
 	public override int GetByteCount(char* chars, int count) { }
 
 	internal override int GetByteCount(char* chars, int count, EncoderNLS baseEncoder) { }
@@ -97,14 +96,12 @@ public class UTF8Encoding : Encoding
 
 	public override int GetBytes(char[] chars, int charIndex, int charCount, byte[] bytes, int byteIndex) { }
 
-	[CLSCompliant(False)]
 	public override int GetBytes(char* chars, int charCount, byte* bytes, int byteCount) { }
 
 	internal override int GetBytes(char* chars, int charCount, byte* bytes, int byteCount, EncoderNLS baseEncoder) { }
 
 	private byte[] GetBytesUnknown(ref byte* pSrc, int ch) { }
 
-	[CLSCompliant(False)]
 	public override int GetCharCount(byte* bytes, int count) { }
 
 	internal override int GetCharCount(byte* bytes, int count, DecoderNLS baseDecoder) { }
@@ -115,7 +112,6 @@ public class UTF8Encoding : Encoding
 
 	internal override int GetChars(byte* bytes, int byteCount, char* chars, int charCount, DecoderNLS baseDecoder) { }
 
-	[CLSCompliant(False)]
 	public override int GetChars(byte* bytes, int byteCount, char* chars, int charCount) { }
 
 	public override Decoder GetDecoder() { }

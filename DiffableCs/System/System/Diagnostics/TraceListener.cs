@@ -1,6 +1,6 @@
 namespace System.Diagnostics;
 
-public abstract class TraceListener : MarshalByRefObject, TValue
+public abstract class TraceListener : MarshalByRefObject, IEqualityComparer<TSource>
 {
 	private int indentLevel; //Field offset: 0x18
 	private int indentSize; //Field offset: 0x1C
@@ -9,7 +9,6 @@ public abstract class TraceListener : MarshalByRefObject, TValue
 	private string listenerName; //Field offset: 0x28
 	private TraceFilter filter; //Field offset: 0x30
 
-	[ComVisible(False)]
 	public TraceFilter Filter
 	{
 		 get { } //Length: 8
@@ -41,7 +40,6 @@ public abstract class TraceListener : MarshalByRefObject, TValue
 		 set { } //Length: 8
 	}
 
-	[ComVisible(False)]
 	public TraceOptions TraceOutputOptions
 	{
 		 get { } //Length: 8
@@ -73,7 +71,6 @@ public abstract class TraceListener : MarshalByRefObject, TValue
 
 	protected void set_NeedIndent(bool value) { }
 
-	[ComVisible(False)]
 	public virtual void TraceEvent(TraceEventCache eventCache, string source, TraceEventType eventType, int id, string message) { }
 
 	public abstract void Write(string message) { }

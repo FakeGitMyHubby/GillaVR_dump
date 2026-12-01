@@ -4,7 +4,6 @@ public class UnityEvent : UnityEventBase
 {
 	private object[] m_InvokeArray; //Field offset: 0x28
 
-	[RequiredByNativeCode]
 	public UnityEvent() { }
 
 	public void AddListener(UnityAction call) { }

@@ -1,9 +1,8 @@
 namespace System.Collections.Specialized;
 
-[DefaultMember("Item")]
-public class ListDictionary : TValue, T, SK
+public class ListDictionary : IEquatable<T>, T, IEquatable<T>
 {
-	private class NodeEnumerator : T, T3
+	private class NodeEnumerator : T, IEquatable<T>
 	{
 		private ListDictionary _list; //Field offset: 0x10
 		private DictionaryNode _current; //Field offset: 0x18
@@ -46,7 +45,7 @@ public class ListDictionary : TValue, T, SK
 
 	}
 
-	private class NodeKeyValueCollection : T3, T
+	private class NodeKeyValueCollection : IEquatable<T>, T
 	{
 		internal sealed class DesignerOptionConverter : TypeConverter
 		{

@@ -2,9 +2,7 @@ namespace UnityEngine.Rendering.Universal;
 
 public class UniversalResourceData : UniversalResourceDataBase
 {
-	[CompilerGenerated]
 	private ActiveID <activeColorID>k__BackingField; //Field offset: 0x14
-	[CompilerGenerated]
 	private ActiveID <activeDepthID>k__BackingField; //Field offset: 0x18
 	private TextureHandle _backBufferColor; //Field offset: 0x1C
 	private TextureHandle _backBufferDepth; //Field offset: 0x2C
@@ -32,9 +30,7 @@ public class UniversalResourceData : UniversalResourceDataBase
 
 	internal ActiveID activeColorID
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		 set { } //Length: 8
 	}
 
@@ -45,9 +41,7 @@ public class UniversalResourceData : UniversalResourceDataBase
 
 	internal ActiveID activeDepthID
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		 set { } //Length: 8
 	}
 
@@ -62,7 +56,6 @@ public class UniversalResourceData : UniversalResourceDataBase
 		 set { } //Length: 48
 	}
 
-	[Obsolete("AfterPostProcessColor has never been implemented. Use cameraColor instead.", False)]
 	public TextureHandle afterPostProcessColor
 	{
 		 get { } //Length: 8
@@ -202,12 +195,10 @@ public class UniversalResourceData : UniversalResourceDataBase
 
 	public UniversalResourceData() { }
 
-	[CompilerGenerated]
 	internal ActiveID get_activeColorID() { }
 
 	public TextureHandle get_activeColorTexture() { }
 
-	[CompilerGenerated]
 	internal ActiveID get_activeDepthID() { }
 
 	public TextureHandle get_activeDepthTexture() { }
@@ -262,10 +253,8 @@ public class UniversalResourceData : UniversalResourceDataBase
 
 	public override void Reset() { }
 
-	[CompilerGenerated]
 	internal void set_activeColorID(ActiveID value) { }
 
-	[CompilerGenerated]
 	internal void set_activeDepthID(ActiveID value) { }
 
 	public void set_additionalShadowsTexture(TextureHandle value) { }

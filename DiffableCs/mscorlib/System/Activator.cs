@@ -1,8 +1,5 @@
 namespace System;
 
-[ClassInterface(0)]
-[ComDefaultInterface(typeof(_Activator))]
-[ComVisible(True)]
 public sealed class Activator
 {
 

@@ -2,24 +2,19 @@ namespace UnityEngine.UIElements;
 
 internal class TouchScreenTextEditorEventHandler : TextEditorEventHandler
 {
-	[CompilerGenerated]
 	private static long <Frame>k__BackingField; //Field offset: 0x0
-	[CompilerGenerated]
 	private static TouchScreenKeyboard <activeTouchScreenKeyboard>k__BackingField; //Field offset: 0x8
 	private IVisualElementScheduledItem m_TouchKeyboardPoller; //Field offset: 0x20
 	private bool m_IsClicking; //Field offset: 0x28
 
 	private static TouchScreenKeyboard activeTouchScreenKeyboard
 	{
-		[CompilerGenerated]
 		 set { } //Length: 80
 	}
 
 	internal static long Frame
 	{
-		[CompilerGenerated]
 		 get { } //Length: 72
-		[CompilerGenerated]
 		private set { } //Length: 76
 	}
 
@@ -29,7 +24,6 @@ internal class TouchScreenTextEditorEventHandler : TextEditorEventHandler
 
 	private void DoPollTouchScreenKeyboard() { }
 
-	[CompilerGenerated]
 	internal static long get_Frame() { }
 
 	public override void HandleEventBubbleUp(EventBase evt) { }
@@ -46,10 +40,8 @@ internal class TouchScreenTextEditorEventHandler : TextEditorEventHandler
 
 	private void PollTouchScreenKeyboard() { }
 
-	[CompilerGenerated]
 	private static void set_activeTouchScreenKeyboard(TouchScreenKeyboard value) { }
 
-	[CompilerGenerated]
 	private static void set_Frame(long value) { }
 
 	private void UpdateStringPositionFromKeyboard() { }

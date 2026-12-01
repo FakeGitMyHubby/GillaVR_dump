@@ -1,32 +1,25 @@
 namespace UnityEngine;
 
-[NativeClass("UI::CanvasGroup")]
-[NativeHeader("Modules/UI/CanvasGroup.h")]
-[UIModuleHelpURL("class-CanvasGroup")]
-public sealed class CanvasGroup : Behaviour, IEquatable<VolumeParameter<TextureCurve>>
+public sealed class CanvasGroup : Behaviour, T
 {
 
-	[NativeProperty("Alpha", False, 0)]
 	public float alpha
 	{
 		 get { } //Length: 120
 		 set { } //Length: 136
 	}
 
-	[NativeProperty("BlocksRaycasts", False, 0)]
 	public bool blocksRaycasts
 	{
 		 get { } //Length: 120
 	}
 
-	[NativeProperty("IgnoreParentGroups", False, 0)]
 	public bool ignoreParentGroups
 	{
 		 get { } //Length: 120
 		 set { } //Length: 128
 	}
 
-	[NativeProperty("Interactable", False, 0)]
 	public bool interactable
 	{
 		 get { } //Length: 120

@@ -2,7 +2,6 @@ namespace UnityEngine.Rendering.Universal;
 
 internal sealed class FinalPostProcessPass : PostProcessPass
 {
-	[CompilerGenerated]
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0

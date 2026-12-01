@@ -1,6 +1,6 @@
 namespace UnityEngine.Rendering.RenderGraphModule;
 
-internal abstract class RenderGraphDebugSession : T9
+internal abstract class RenderGraphDebugSession : T
 {
 	private static class Strings
 	{
@@ -13,39 +13,29 @@ internal abstract class RenderGraphDebugSession : T9
 
 	}
 
-	[CompilerGenerated]
 	private static Action onRegisteredGraphsChanged; //Field offset: 0x0
-	[CompilerGenerated]
 	private static Action<string, EntityId> onDebugDataUpdated; //Field offset: 0x8
 	private static RenderGraphDebugSession s_CurrentDebugSession; //Field offset: 0x10
 	public static List<string> s_EmptyRegisteredGraphs; //Field offset: 0x18
 	public static List<DebugExecutionItem> s_EmptyExecutions; //Field offset: 0x20
-	[CompilerGenerated]
 	private string <connectionName>k__BackingField; //Field offset: 0x10
-	[CompilerGenerated]
 	private readonly DebugDataContainer <debugDataContainer>k__BackingField; //Field offset: 0x18
 
 	public static event Action<string, EntityId> onDebugDataUpdated
 	{
-		[CompilerGenerated]
 		 add { } //Length: 244
-		[CompilerGenerated]
 		 remove { } //Length: 244
 	}
 
 	public static event Action onRegisteredGraphsChanged
 	{
-		[CompilerGenerated]
 		 add { } //Length: 216
-		[CompilerGenerated]
 		 remove { } //Length: 216
 	}
 
 	public string connectionName
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		 set { } //Length: 8
 	}
 
@@ -56,7 +46,6 @@ internal abstract class RenderGraphDebugSession : T9
 
 	private DebugDataContainer debugDataContainer
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
 	}
 
@@ -74,10 +63,8 @@ internal abstract class RenderGraphDebugSession : T9
 
 	protected RenderGraphDebugSession() { }
 
-	[CompilerGenerated]
 	public static void add_onDebugDataUpdated(Action<string, EntityId> value) { }
 
-	[CompilerGenerated]
 	public static void add_onRegisteredGraphsChanged(Action value) { }
 
 	internal static void Create(Type sessionType) { }
@@ -90,12 +77,10 @@ internal abstract class RenderGraphDebugSession : T9
 
 	public static void EndSession() { }
 
-	[CompilerGenerated]
 	public string get_connectionName() { }
 
 	public static RenderGraphDebugSession get_currentDebugSession() { }
 
-	[CompilerGenerated]
 	private DebugDataContainer get_debugDataContainer() { }
 
 	public static bool get_hasActiveDebugSession() { }
@@ -116,13 +101,10 @@ internal abstract class RenderGraphDebugSession : T9
 
 	protected void RegisterGraph(string graphName) { }
 
-	[CompilerGenerated]
 	public static void remove_onDebugDataUpdated(Action<string, EntityId> value) { }
 
-	[CompilerGenerated]
 	public static void remove_onRegisteredGraphsChanged(Action value) { }
 
-	[CompilerGenerated]
 	public void set_connectionName(string value) { }
 
 	public static void SetDebugData(string renderGraph, EntityId executionId, DebugData data) { }

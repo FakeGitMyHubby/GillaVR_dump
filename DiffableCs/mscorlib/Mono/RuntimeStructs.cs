@@ -60,7 +60,6 @@ internal static class RuntimeStructs
 
 		}
 
-		[Flags]
 		internal enum FileStatusFlags : int
 		{
 			None = null,
@@ -78,25 +77,6 @@ internal static class RuntimeStructs
 			DT_LNK = null,
 			DT_SOCK = null,
 			DT_WHT = null,
-		}
-
-		internal struct RuntimeEventHandle
-		{
-			private nint value; //Field offset: 0x0
-
-			public nint Value
-			{
-				 get { } //Length: 8
-			}
-
-			internal RuntimeEventHandle(nint v) { }
-
-			public override bool Equals(object obj) { }
-
-			public nint get_Value() { }
-
-			public override int GetHashCode() { }
-
 		}
 
 		internal static readonly bool CanSetHiddenFlag; //Field offset: 0x0
@@ -125,11 +105,13 @@ internal static class RuntimeStructs
 
 		private static int LChflagsCanSetHiddenFlag() { }
 
+		internal static int Link(string source, string link) { }
+
+		internal static int LStat(string path, out FileStatus output) { }
+
 		internal static int LStat(ReadOnlySpan<char> path, out FileStatus output) { }
 
 		internal static int LStat(ref byte path, out FileStatus output) { }
-
-		internal static int LStat(string path, out FileStatus output) { }
 
 		internal static int MkDir(string path, int mode) { }
 
@@ -141,11 +123,15 @@ internal static class RuntimeStructs
 
 		private static int ReadLink(string path, byte[] buffer, int bufferSize) { }
 
-		internal static int Stat(string path, out FileStatus output) { }
+		internal static int Rename(string oldPath, string newPath) { }
+
+		internal static int RmDir(string path) { }
 
 		internal static int Stat(ref byte path, out FileStatus output) { }
 
 		internal static int Stat(ReadOnlySpan<char> path, out FileStatus output) { }
+
+		internal static int Stat(string path, out FileStatus output) { }
 
 		internal static string StrError(int platformErrno) { }
 

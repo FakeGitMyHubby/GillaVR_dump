@@ -16,7 +16,6 @@ internal struct Sorting
 
 	private static Sorting() { }
 
-	[CompilerGenerated]
 	internal static void <Median3Pivot>g__Swap|4_0(int a, int b, ref <>c__DisplayClass4_0<T> unnamed_param_2) { }
 
 	public static void InsertionSort(T[] data, Func<T, T, int> compare) { }

@@ -1,6 +1,5 @@
 namespace PlayFab;
 
-[Flags]
 public enum PlayFabLogLevel : int
 {
 	None = null,

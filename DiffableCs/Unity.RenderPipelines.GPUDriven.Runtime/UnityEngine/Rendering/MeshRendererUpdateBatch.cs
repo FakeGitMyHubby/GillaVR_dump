@@ -1,6 +1,6 @@
 namespace UnityEngine.Rendering;
 
-internal struct MeshRendererUpdateBatch : T
+internal struct MeshRendererUpdateBatch : List<UsingEntry>
 {
 	internal static class DidGPUArchetypeChange_0000032C$BurstDirectCall
 	{
@@ -8,7 +8,6 @@ internal struct MeshRendererUpdateBatch : T
 
 		private static nint GetFunctionPointer() { }
 
-		[BurstDiscard]
 		private static void GetFunctionPointerDiscard(ref nint unnamed_param_0) { }
 
 		public static bool Invoke(in NativeReference<GPUArchetypeManager> archetypeManager, in DefaultGPUComponents defaultGPUComponents, in NativeArray<InstanceHandle> instances, MeshRendererUpdateBatch* updateBatch, ref RenderWorld renderWorld, in GPUComponentSet overrideComponentSet) { }

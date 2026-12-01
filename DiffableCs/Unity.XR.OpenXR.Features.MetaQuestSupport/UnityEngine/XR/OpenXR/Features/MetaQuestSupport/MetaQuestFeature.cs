@@ -1,6 +1,6 @@
 namespace UnityEngine.XR.OpenXR.Features.MetaQuestSupport;
 
-public class MetaQuestFeature : OpenXRFeature, T
+public class MetaQuestFeature : OpenXRFeature, PlayFabRequestEvent<RolloverContainerRegistryCredentialsRequest>
 {
 	private struct MonoScriptData
 	{

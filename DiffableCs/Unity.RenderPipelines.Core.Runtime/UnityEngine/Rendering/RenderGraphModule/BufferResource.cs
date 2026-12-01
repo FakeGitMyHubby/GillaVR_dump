@@ -1,6 +1,5 @@
 namespace UnityEngine.Rendering.RenderGraphModule;
 
-[DebuggerDisplay("BufferResource ({desc.name})")]
 internal class BufferResource
 {
 

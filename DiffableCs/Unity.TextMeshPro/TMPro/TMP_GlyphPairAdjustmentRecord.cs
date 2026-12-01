@@ -2,11 +2,8 @@ namespace TMPro;
 
 public class TMP_GlyphPairAdjustmentRecord
 {
-	[SerializeField]
 	internal TMP_GlyphAdjustmentRecord m_FirstAdjustmentRecord; //Field offset: 0x10
-	[SerializeField]
 	internal TMP_GlyphAdjustmentRecord m_SecondAdjustmentRecord; //Field offset: 0x24
-	[SerializeField]
 	internal FontFeatureLookupFlags m_FeatureLookupFlags; //Field offset: 0x38
 
 	public FontFeatureLookupFlags featureLookupFlags

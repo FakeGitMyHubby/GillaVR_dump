@@ -1,6 +1,6 @@
 namespace UnityEngine.Rendering.Universal;
 
-internal abstract class PostProcessPass : ScriptableRenderPass, AlignOfHelper<InternalLODGroupSettings>
+internal abstract class PostProcessPass : ScriptableRenderPass, T
 {
 	private VolumeStack m_VolumeStackOverride; //Field offset: 0x60
 

@@ -1,6 +1,6 @@
 namespace System.Data;
 
-internal sealed class SimpleType : T
+internal sealed class SimpleType : LifecycleScopeWithContext<TContext>
 {
 	private string _baseType; //Field offset: 0x10
 	private SimpleType _baseSimpleType; //Field offset: 0x18

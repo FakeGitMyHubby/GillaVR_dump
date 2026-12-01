@@ -2,8 +2,7 @@ namespace System.Net;
 
 internal class MonoChunkParser
 {
-	[CompilerGenerated]
-	private struct <<GetRewriteHandler>b__271_0>d : T4
+	private struct <<GetRewriteHandler>b__271_0>d : T
 	{
 		public int <>1__state; //Field offset: 0x0
 		public AsyncTaskMethodBuilder<BufferOffsetSize> <>t__builder; //Field offset: 0x8
@@ -13,7 +12,6 @@ internal class MonoChunkParser
 
 		private void MoveNext() { }
 
-		[DebuggerHidden]
 		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}

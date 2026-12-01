@@ -1,6 +1,5 @@
 namespace System.Xml.Schema;
 
-[Flags]
 public enum XmlSchemaValidationFlags : int
 {
 	None = null,

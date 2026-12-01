@@ -1,17 +1,10 @@
 namespace UnityEngine.XR;
 
-[NativeConditional("ENABLE_VR")]
-[NativeHeader("Modules/XR/Subsystems/Input/Public/XRInputDevices.h")]
-[StaticAccessor("XRInputDevices::Get()", 0)]
-[UsedByNativeCode]
 public class InputDevices
 {
 	private static List<InputDevice> s_InputDeviceList; //Field offset: 0x0
-	[CompilerGenerated]
 	private static Action<InputDevice> deviceConnected; //Field offset: 0x8
-	[CompilerGenerated]
 	private static Action<InputDevice> deviceDisconnected; //Field offset: 0x10
-	[CompilerGenerated]
 	private static Action<InputDevice> deviceConfigChanged; //Field offset: 0x18
 
 	public static InputDevice GetDeviceAtXRNode(XRNode node) { }
@@ -30,7 +23,6 @@ public class InputDevices
 
 	public static void GetDevicesWithCharacteristics(InputDeviceCharacteristics desiredCharacteristics, List<InputDevice> inputDevices) { }
 
-	[RequiredByNativeCode]
 	private static void InvokeConnectionEvent(ulong deviceId, ConnectionChangeType change) { }
 
 	internal static bool IsDeviceValid(ulong deviceId) { }

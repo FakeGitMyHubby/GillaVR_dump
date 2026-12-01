@@ -1,6 +1,6 @@
 namespace UnityEngine.EventSystems;
 
-public interface IPointerUpHandler : IEnumerable<T>
+public interface IPointerUpHandler : T
 {
 
 	public void OnPointerUp(PointerEventData eventData) { }

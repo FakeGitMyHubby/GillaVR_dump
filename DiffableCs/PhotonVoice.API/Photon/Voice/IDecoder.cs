@@ -1,6 +1,6 @@
 namespace Photon.Voice;
 
-public interface IDecoder : T
+public interface IDecoder : PlayFabRequestEvent<CancelMatchmakingTicketRequest>
 {
 
 	public string Error

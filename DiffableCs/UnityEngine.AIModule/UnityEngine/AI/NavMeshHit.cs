@@ -1,6 +1,5 @@
 namespace UnityEngine.AI;
 
-[MovedFrom("UnityEngine")]
 public struct NavMeshHit
 {
 	private Vector3 m_Position; //Field offset: 0x0

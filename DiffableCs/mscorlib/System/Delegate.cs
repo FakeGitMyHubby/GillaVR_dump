@@ -1,6 +1,6 @@
 namespace System;
 
-public abstract class Delegate : TValue, T
+public abstract class Delegate : IComparer<T>, T
 {
 	private nint method_ptr; //Field offset: 0x10
 	private nint invoke_impl; //Field offset: 0x18
@@ -34,7 +34,6 @@ public abstract class Delegate : TValue, T
 
 	public virtual object Clone() { }
 
-	[ComVisible(True)]
 	public static Delegate Combine(Delegate[] delegates) { }
 
 	public static Delegate Combine(Delegate a, Delegate b) { }

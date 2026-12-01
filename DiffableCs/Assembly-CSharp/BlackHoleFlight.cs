@@ -2,9 +2,6 @@
 
 public class BlackHoleFlight : MonoBehaviour
 {
-	private const float Flies = null; //Field offset: 0x0
-	private const float Waits = null; //Field offset: 0x0
-	[CompilerGenerated]
 	private int <Owner>k__BackingField; //Field offset: 0x20
 	private Vector3 velocity; //Field offset: 0x24
 	private float t; //Field offset: 0x30
@@ -16,9 +13,7 @@ public class BlackHoleFlight : MonoBehaviour
 
 	public int Owner
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		private set { } //Length: 8
 	}
 
@@ -26,12 +21,10 @@ public class BlackHoleFlight : MonoBehaviour
 
 	public void Begin(PocketBlackHole look, GameObject display, Vector3 v, NetworkApe by) { }
 
-	[CompilerGenerated]
 	public int get_Owner() { }
 
 	private static string Path(Transform root, Transform t) { }
 
-	[CompilerGenerated]
 	private void set_Owner(int value) { }
 
 	private void Stop() { }

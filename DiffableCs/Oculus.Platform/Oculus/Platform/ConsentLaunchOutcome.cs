@@ -1,6 +1,5 @@
 namespace Oculus.Platform;
 
-[Preserve]
 public enum ConsentLaunchOutcome : int
 {
 	NotRequired = null,

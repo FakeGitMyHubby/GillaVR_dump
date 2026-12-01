@@ -1,7 +1,5 @@
 namespace UnityEditor.Analytics;
 
-[ExcludeFromDocs]
-[RequiredByNativeCode(GenerateProxy = True)]
 public class CollabOperationAnalytic : AnalyticsEventBase
 {
 	public string category; //Field offset: 0x30
@@ -12,7 +10,6 @@ public class CollabOperationAnalytic : AnalyticsEventBase
 
 	public CollabOperationAnalytic() { }
 
-	[RequiredByNativeCode]
 	internal static CollabOperationAnalytic CreateCollabOperationAnalytic() { }
 
 }

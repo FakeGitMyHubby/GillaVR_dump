@@ -1,6 +1,5 @@
 namespace System.Collections.Specialized;
 
-[DefaultMember("Item")]
 public class StringDictionary : T
 {
 	internal Hashtable contents; //Field offset: 0x10

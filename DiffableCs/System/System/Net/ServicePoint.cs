@@ -18,9 +18,7 @@ public class ServicePoint
 	private bool disposed; //Field offset: 0x5C
 	private int connectionLeaseTimeout; //Field offset: 0x60
 	private int receiveBufferSize; //Field offset: 0x64
-	[CompilerGenerated]
 	private readonly SPKey <Key>k__BackingField; //Field offset: 0x68
-	[CompilerGenerated]
 	private ServicePointScheduler <Scheduler>k__BackingField; //Field offset: 0x70
 	private int connectionLimit; //Field offset: 0x78
 	private int maxIdleTime; //Field offset: 0x7C
@@ -93,7 +91,6 @@ public class ServicePoint
 
 	internal SPKey Key
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
 	}
 
@@ -116,9 +113,7 @@ public class ServicePoint
 
 	private ServicePointScheduler Scheduler
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		 set { } //Length: 8
 	}
 
@@ -185,7 +180,6 @@ public class ServicePoint
 
 	public DateTime get_IdleSince() { }
 
-	[CompilerGenerated]
 	internal SPKey get_Key() { }
 
 	public int get_MaxIdleTime() { }
@@ -194,7 +188,6 @@ public class ServicePoint
 
 	public int get_ReceiveBufferSize() { }
 
-	[CompilerGenerated]
 	private ServicePointScheduler get_Scheduler() { }
 
 	internal bool get_SendContinue() { }
@@ -225,7 +218,6 @@ public class ServicePoint
 
 	public void set_ReceiveBufferSize(int value) { }
 
-	[CompilerGenerated]
 	private void set_Scheduler(ServicePointScheduler value) { }
 
 	internal void set_SendContinue(bool value) { }

@@ -1,6 +1,6 @@
 namespace Photon.Client;
 
-public class ByteArraySlice : IEnumerable<KeyValuePair<TKey, TValue>>
+public class ByteArraySlice : T
 {
 	public byte[] Buffer; //Field offset: 0x10
 	public int Offset; //Field offset: 0x18

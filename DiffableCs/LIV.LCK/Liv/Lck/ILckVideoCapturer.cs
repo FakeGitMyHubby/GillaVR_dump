@@ -1,6 +1,6 @@
 namespace Liv.Lck;
 
-internal interface ILckVideoCapturer : T
+internal interface ILckVideoCapturer : List<Vector3>
 {
 
 	public bool ForceCaptureAllFrames

@@ -1,8 +1,7 @@
 namespace System.Security.Cryptography;
 
-public class CryptoStream : Stream, TKey
+public class CryptoStream : Stream, IConstructor<TransformOrigin>
 {
-	[CompilerGenerated]
 	private struct <ReadAsyncCore>d__42 : T
 	{
 		public int <>1__state; //Field offset: 0x0
@@ -22,13 +21,11 @@ public class CryptoStream : Stream, TKey
 
 		private void MoveNext() { }
 
-		[DebuggerHidden]
 		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
-	[CompilerGenerated]
-	private struct <ReadAsyncInternal>d__37 : T
+	private struct <ReadAsyncInternal>d__37 : IConstructor<TextShadow>
 	{
 		public int <>1__state; //Field offset: 0x0
 		public AsyncTaskMethodBuilder<int> <>t__builder; //Field offset: 0x8
@@ -43,12 +40,10 @@ public class CryptoStream : Stream, TKey
 
 		private void MoveNext() { }
 
-		[DebuggerHidden]
 		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
-	[CompilerGenerated]
 	private struct <WriteAsyncCore>d__49 : T
 	{
 		public int <>1__state; //Field offset: 0x0
@@ -68,13 +63,11 @@ public class CryptoStream : Stream, TKey
 
 		private void MoveNext() { }
 
-		[DebuggerHidden]
 		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
-	[CompilerGenerated]
-	private struct <WriteAsyncInternal>d__46 : T
+	private struct <WriteAsyncInternal>d__46 : IConstructor<TimeValue>
 	{
 		public int <>1__state; //Field offset: 0x0
 		public AsyncTaskMethodBuilder <>t__builder; //Field offset: 0x8
@@ -89,7 +82,6 @@ public class CryptoStream : Stream, TKey
 
 		private void MoveNext() { }
 
-		[DebuggerHidden]
 		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
@@ -212,10 +204,8 @@ public class CryptoStream : Stream, TKey
 
 	public override Task<int> ReadAsync(byte[] buffer, int offset, int count, CancellationToken cancellationToken) { }
 
-	[AsyncStateMachine(typeof(<ReadAsyncCore>d__42))]
 	private Task<int> ReadAsyncCore(byte[] buffer, int offset, int count, CancellationToken cancellationToken, bool useAsync) { }
 
-	[AsyncStateMachine(typeof(<ReadAsyncInternal>d__37))]
 	private Task<int> ReadAsyncInternal(byte[] buffer, int offset, int count, CancellationToken cancellationToken) { }
 
 	public override int ReadByte() { }
@@ -230,10 +220,8 @@ public class CryptoStream : Stream, TKey
 
 	public override Task WriteAsync(byte[] buffer, int offset, int count, CancellationToken cancellationToken) { }
 
-	[AsyncStateMachine(typeof(<WriteAsyncCore>d__49))]
 	private Task WriteAsyncCore(byte[] buffer, int offset, int count, CancellationToken cancellationToken, bool useAsync) { }
 
-	[AsyncStateMachine(typeof(<WriteAsyncInternal>d__46))]
 	private Task WriteAsyncInternal(byte[] buffer, int offset, int count, CancellationToken cancellationToken) { }
 
 	public override void WriteByte(byte value) { }

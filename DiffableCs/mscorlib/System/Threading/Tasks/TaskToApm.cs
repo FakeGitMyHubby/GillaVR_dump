@@ -51,7 +51,7 @@ internal static class TaskToApm
 
 	public static void End(IAsyncResult asyncResult) { }
 
-	public static TResult End(IAsyncResult asyncResult) { }
+	public static T End(IAsyncResult asyncResult) { }
 
 	private static void InvokeCallbackWhenTaskCompletes(Task antecedent, AsyncCallback callback, IAsyncResult asyncResult) { }
 

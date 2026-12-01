@@ -1,14 +1,10 @@
 namespace Newtonsoft.Json.Converters;
 
-[Nullable(0)]
-[NullableContext(2)]
 internal class XAttributeWrapper : XObjectWrapper
 {
 
-	[Nullable(1)]
 	private XAttribute Attribute
 	{
-		[NullableContext(1)]
 		 get { } //Length: 120
 	}
 
@@ -33,10 +29,8 @@ internal class XAttributeWrapper : XObjectWrapper
 		 set { } //Length: 60
 	}
 
-	[NullableContext(1)]
 	public XAttributeWrapper(XAttribute attribute) { }
 
-	[NullableContext(1)]
 	private XAttribute get_Attribute() { }
 
 	public override string get_LocalName() { }

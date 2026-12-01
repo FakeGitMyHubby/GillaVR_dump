@@ -8,11 +8,8 @@ internal abstract class WebConnectionStream : Stream
 	private int read_timeout; //Field offset: 0x38
 	private int write_timeout; //Field offset: 0x3C
 	internal bool IgnoreIOErrors; //Field offset: 0x40
-	[CompilerGenerated]
 	private readonly HttpWebRequest <Request>k__BackingField; //Field offset: 0x48
-	[CompilerGenerated]
 	private readonly WebConnection <Connection>k__BackingField; //Field offset: 0x50
-	[CompilerGenerated]
 	private readonly WebOperation <Operation>k__BackingField; //Field offset: 0x58
 
 	public override bool CanSeek
@@ -27,7 +24,6 @@ internal abstract class WebConnectionStream : Stream
 
 	internal WebConnection Connection
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
 	}
 
@@ -38,7 +34,6 @@ internal abstract class WebConnectionStream : Stream
 
 	internal WebOperation Operation
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
 	}
 
@@ -56,7 +51,6 @@ internal abstract class WebConnectionStream : Stream
 
 	internal HttpWebRequest Request
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
 	}
 
@@ -93,19 +87,16 @@ internal abstract class WebConnectionStream : Stream
 
 	public override bool get_CanTimeout() { }
 
-	[CompilerGenerated]
 	internal WebConnection get_Connection() { }
 
 	public override long get_Length() { }
 
-	[CompilerGenerated]
 	internal WebOperation get_Operation() { }
 
 	public override long get_Position() { }
 
 	public override int get_ReadTimeout() { }
 
-	[CompilerGenerated]
 	internal HttpWebRequest get_Request() { }
 
 	internal ServicePoint get_ServicePoint() { }

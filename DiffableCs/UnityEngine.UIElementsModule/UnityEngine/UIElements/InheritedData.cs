@@ -1,6 +1,6 @@
 namespace UnityEngine.UIElements;
 
-internal struct InheritedData : U, T
+internal struct InheritedData : IEnumerator<TValue>, T
 {
 	public Color color; //Field offset: 0x0
 	public UnmanagedMaterialDefinition unityMaterial; //Field offset: 0x10

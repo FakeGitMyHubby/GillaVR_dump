@@ -2,7 +2,6 @@ namespace Liv.Lck.DependencyInjection;
 
 public class LckDiCollection
 {
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass0_0
 	{
 		public TaskCompletionSource<object> tcs; //Field offset: 0x10
@@ -13,7 +12,6 @@ public class LckDiCollection
 
 	}
 
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass2_0`1
 	{
 		public Func<LckServiceProvider, TService> factory; //Field offset: 0x0
@@ -30,7 +28,7 @@ public class LckDiCollection
 
 	public void AddSingleton() { }
 
-	public void AddSingleton(TService instance) { }
+	public void AddSingleton(TImplementation instance) { }
 
 	public void AddSingletonFactory(Func<LckServiceProvider, TService> factory) { }
 

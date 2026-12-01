@@ -1,6 +1,5 @@
 namespace System.Security.Cryptography;
 
-[ComVisible(True)]
 public sealed class SHA1CryptoServiceProvider : SHA1
 {
 	private SHA1Internal sha; //Field offset: 0x28

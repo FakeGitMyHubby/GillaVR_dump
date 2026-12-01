@@ -1,12 +1,8 @@
 namespace UnityEngine.UIElements.Unmanaged;
 
-[DefaultMember("Item")]
-[NativeClass("UnmanagedHandleBuffer")]
-[NativeHeader("Modules/UIElements/Core/Native/Unmanaged/UnmanagedList.h")]
 internal struct UnmanagedHandleBuffer : T
 {
 	private static readonly UnmanagedHandleBuffer k_Uncreated; //Field offset: 0x0
-	[NativeName("data")]
 	private nint m_Data; //Field offset: 0x0
 
 	public int Count
@@ -19,7 +15,6 @@ internal struct UnmanagedHandleBuffer : T
 		 get { } //Length: 228
 	}
 
-	[NativeName("CreateTemporary")]
 	private void _CreateTemporary() { }
 
 	public static UnmanagedHandleBuffer CreateTemporary() { }
@@ -32,7 +27,6 @@ internal struct UnmanagedHandleBuffer : T
 
 	private nint GetPtr(int index) { }
 
-	[NativeName("Count")]
 	private int NativeCount() { }
 
 	public static UnmanagedHandleBuffer None() { }

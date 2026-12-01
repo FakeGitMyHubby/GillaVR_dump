@@ -1,6 +1,5 @@
 namespace UnityEngine.UIElements;
 
-[DefaultMember("Item")]
 internal class EventCallbackList
 {
 	public static readonly EventCallbackList EmptyList; //Field offset: 0x0

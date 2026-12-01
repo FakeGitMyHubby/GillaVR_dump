@@ -1,7 +1,6 @@
 namespace Fusion;
 
-[IsReadOnly]
-public struct MetaConstant74 : T
+public struct MetaConstant74 : NativeList<GPUDrivenMaterialData>
 {
 
 	public int ExpectedSize

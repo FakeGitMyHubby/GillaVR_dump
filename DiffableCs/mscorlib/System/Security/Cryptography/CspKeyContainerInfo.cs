@@ -1,6 +1,5 @@
 namespace System.Security.Cryptography;
 
-[ComVisible(True)]
 public sealed class CspKeyContainerInfo
 {
 	private CspParameters _params; //Field offset: 0x10

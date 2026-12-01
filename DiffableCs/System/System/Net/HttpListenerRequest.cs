@@ -96,7 +96,6 @@ public sealed class HttpListenerRequest
 		 get { } //Length: 184
 	}
 
-	[MonoTODO("Always returns false")]
 	public bool IsAuthenticated
 	{
 		 get { } //Length: 8
@@ -112,7 +111,6 @@ public sealed class HttpListenerRequest
 		 get { } //Length: 36
 	}
 
-	[MonoTODO]
 	public bool IsWebSocketRequest
 	{
 		 get { } //Length: 8
@@ -148,13 +146,11 @@ public sealed class HttpListenerRequest
 		 get { } //Length: 32
 	}
 
-	[MonoTODO("Always returns Guid.Empty")]
 	public Guid RequestTraceIdentifier
 	{
 		 get { } //Length: 72
 	}
 
-	[MonoTODO]
 	public string ServiceName
 	{
 		 get { } //Length: 8

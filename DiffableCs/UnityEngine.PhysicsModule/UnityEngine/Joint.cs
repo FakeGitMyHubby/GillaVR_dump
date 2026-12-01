@@ -1,7 +1,5 @@
 namespace UnityEngine;
 
-[NativeClass("Unity::Joint")]
-[NativeHeader("Modules/Physics/Joint.h")]
 public class Joint : Component
 {
 
@@ -18,7 +16,6 @@ public class Joint : Component
 
 	public Rigidbody connectedBody
 	{
-		[NativeName("SetConnectedRigidbody")]
 		 set { } //Length: 180
 	}
 
@@ -34,7 +31,6 @@ public class Joint : Component
 
 	private static void set_axis_Injected(nint _unity_self, in Vector3 value) { }
 
-	[NativeName("SetConnectedRigidbody")]
 	public void set_connectedBody(Rigidbody value) { }
 
 	private static void set_connectedBody_Injected(nint _unity_self, nint value) { }

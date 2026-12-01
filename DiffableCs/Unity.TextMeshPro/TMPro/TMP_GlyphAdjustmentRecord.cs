@@ -2,9 +2,7 @@ namespace TMPro;
 
 public struct TMP_GlyphAdjustmentRecord
 {
-	[SerializeField]
 	internal uint m_GlyphIndex; //Field offset: 0x0
-	[SerializeField]
 	internal TMP_GlyphValueRecord m_GlyphValueRecord; //Field offset: 0x4
 
 	public uint glyphIndex

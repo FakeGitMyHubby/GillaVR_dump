@@ -1,6 +1,5 @@
 namespace System.Xml.Serialization;
 
-[AttributeUsage(10624)]
 public class XmlTextAttribute : Attribute
 {
 	private string dataType; //Field offset: 0x10

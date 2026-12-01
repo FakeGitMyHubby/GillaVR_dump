@@ -1,6 +1,5 @@
 namespace System.Xml.Xsl.Runtime;
 
-[EditorBrowsable(1)]
 public struct StringConcat
 {
 	private string s1; //Field offset: 0x0

@@ -1,13 +1,11 @@
 namespace System.ComponentModel;
 
-public interface IBindingList : T, TElement, T
+public interface IBindingList : T, IEqualityComparer<string>, T
 {
 
 	public event ListChangedEventHandler ListChanged
 	{
-		[CompilerGenerated]
 		 add { } //Length: 0
-		[CompilerGenerated]
 		 remove { } //Length: 0
 	}
 
@@ -56,7 +54,6 @@ public interface IBindingList : T, TElement, T
 		 get { } //Length: 0
 	}
 
-	[CompilerGenerated]
 	public void add_ListChanged(ListChangedEventHandler value) { }
 
 	public void AddIndex(PropertyDescriptor property) { }
@@ -85,7 +82,6 @@ public interface IBindingList : T, TElement, T
 
 	public bool get_SupportsSorting() { }
 
-	[CompilerGenerated]
 	public void remove_ListChanged(ListChangedEventHandler value) { }
 
 	public void RemoveIndex(PropertyDescriptor property) { }

@@ -1,11 +1,6 @@
 namespace UnityEngine.UI;
 
-[AddComponentMenu("UI (Canvas)/Rect Mask 2D", 14)]
-[DisallowMultipleComponent]
-[ExecuteAlways]
-[RequireComponent(typeof(RectTransform))]
-[UGUIHelpURL("RectMask2D")]
-public class RectMask2D : UIBehaviour, T, IEnumerable<TValue>
+public class RectMask2D : UIBehaviour, Message<AssetFileDeleteResult>, T
 {
 	private readonly RectangularVertexClipper m_VertexClipper; //Field offset: 0x20
 	private RectTransform m_RectTransform; //Field offset: 0x28
@@ -15,9 +10,7 @@ public class RectMask2D : UIBehaviour, T, IEnumerable<TValue>
 	private List<RectMask2D> m_Clippers; //Field offset: 0x48
 	private Rect m_LastClipRectCanvasSpace; //Field offset: 0x50
 	private bool m_ForceClip; //Field offset: 0x60
-	[SerializeField]
 	private Vector4 m_Padding; //Field offset: 0x64
-	[SerializeField]
 	private Vector2Int m_Softness; //Field offset: 0x74
 	private Canvas m_Canvas; //Field offset: 0x80
 	private Vector3[] m_Corners; //Field offset: 0x88

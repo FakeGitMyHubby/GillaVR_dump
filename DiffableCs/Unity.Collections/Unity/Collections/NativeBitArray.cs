@@ -1,9 +1,6 @@
 namespace Unity.Collections;
 
-[DebuggerDisplay("Length = {Length}, IsCreated = {IsCreated}")]
-[GenerateTestsForBurstCompatibility]
-[NativeContainer]
-public struct NativeBitArray : T, Func<T, string>
+public struct NativeBitArray : List<ValueTuple<GoreSection, string>>, T
 {
 	public struct NativeArrayStaticId`1
 	{
@@ -14,50 +11,39 @@ public struct NativeBitArray : T, Func<T, string>
 	}
 
 	public const int MaxCapacity = null; //Field offset: 0x0
-	[NativeDisableUnsafePtrRestriction]
 	internal UnsafeBitArray* m_BitArray; //Field offset: 0x0
 	internal AllocatorHandle m_Allocator; //Field offset: 0x8
 
 	public int Capacity
 	{
-		[IsReadOnly]
 		 get { } //Length: 24
 	}
 
 	public bool IsCreated
 	{
-		[IsReadOnly]
 		 get { } //Length: 32
 	}
 
 	public bool IsEmpty
 	{
-		[IsReadOnly]
 		 get { } //Length: 40
 	}
 
 	public int Length
 	{
-		[IsReadOnly]
 		 get { } //Length: 24
 	}
 
 	public NativeBitArray(int numBits, AllocatorHandle allocator, NativeArrayOptions options = null) { }
 
-	[GenerateTestsForBurstCompatibility(GenericTypeArguments = new IL2CPP_TYPE_IL2CPP_TYPE_INDEX[] {typeof(int)})]
 	public NativeArray<T> AsNativeArray() { }
 
 	public ReadOnly AsReadOnly() { }
 
-	[Conditional("ENABLE_UNITY_COLLECTIONS_CHECKS")]
-	[IsReadOnly]
 	private void CheckRead() { }
 
-	[Conditional("ENABLE_UNITY_COLLECTIONS_CHECKS")]
-	[Conditional("UNITY_DOTS_DEBUG")]
 	private void CheckReadBounds() { }
 
-	[Conditional("ENABLE_UNITY_COLLECTIONS_CHECKS")]
 	private void CheckWrite() { }
 
 	public void Clear() { }
@@ -76,16 +62,12 @@ public struct NativeBitArray : T, Func<T, string>
 
 	public int Find(int pos, int count, int numBits) { }
 
-	[IsReadOnly]
 	public int get_Capacity() { }
 
-	[IsReadOnly]
 	public bool get_IsCreated() { }
 
-	[IsReadOnly]
 	public bool get_IsEmpty() { }
 
-	[IsReadOnly]
 	public int get_Length() { }
 
 	public ulong GetBits(int pos, int numBits = null) { }

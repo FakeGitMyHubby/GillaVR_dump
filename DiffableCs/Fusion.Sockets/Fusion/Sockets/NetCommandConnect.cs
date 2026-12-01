@@ -2,8 +2,6 @@ namespace Fusion.Sockets;
 
 internal struct NetCommandConnect
 {
-	[CompilerGenerated]
-	[UnsafeValueType]
 	public struct <TokenData>e__FixedBuffer
 	{
 		public byte FixedElementField; //Field offset: 0x0
@@ -27,9 +25,7 @@ internal struct NetCommandConnect
 	public NetCommandHeader Header; //Field offset: 0x0
 	public int TokenLength; //Field offset: 0x4
 	public NetConnectionId ConnectionId; //Field offset: 0x8
-	[FixedBuffer(typeof(byte), 128)]
 	public <TokenData>e__FixedBuffer TokenData; //Field offset: 0x10
-	[FixedBuffer(typeof(byte), 8)]
 	public <UniqueId>e__FixedBuffer UniqueId; //Field offset: 0x90
 
 	public static int ClampTokenLength(int tokenLength) { }

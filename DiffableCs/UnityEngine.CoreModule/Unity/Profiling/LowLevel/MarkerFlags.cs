@@ -1,6 +1,5 @@
 namespace Unity.Profiling.LowLevel;
 
-[Flags]
 public enum MarkerFlags : ushort
 {
 	Default = null,

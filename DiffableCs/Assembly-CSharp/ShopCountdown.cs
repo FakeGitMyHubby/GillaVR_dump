@@ -1,6 +1,5 @@
 //Type is in global namespace
 
-[RequireComponent(typeof(PixelLabel))]
 public class ShopCountdown : MonoBehaviour
 {
 	private PixelLabel label; //Field offset: 0x20

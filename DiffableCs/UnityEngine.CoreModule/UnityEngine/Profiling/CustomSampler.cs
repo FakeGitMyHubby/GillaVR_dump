@@ -1,11 +1,8 @@
 namespace UnityEngine.Profiling;
 
-[NativeHeader("Runtime/Profiler/ScriptBindings/Sampler.bindings.h")]
-[NativeHeader("Runtime/Profiler/Marker.h")]
-[UsedByNativeCode]
 public sealed class CustomSampler : Sampler
 {
-	private class Enumerator : T
+	private class Enumerator : JsonConverter<ulong>
 	{
 		private Transform outer; //Field offset: 0x10
 		private int currentIndex; //Field offset: 0x18

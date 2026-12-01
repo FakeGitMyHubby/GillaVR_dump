@@ -2,7 +2,6 @@ namespace Oculus.Platform;
 
 public class AndroidClient
 {
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass5_0
 	{
 		public string AppID; //Field offset: 0x10
@@ -36,7 +35,6 @@ public class AndroidClient
 
 	public static ulong GlobalSession() { }
 
-	[AsyncStateMachine(typeof(<InitAsync>d__5))]
 	public static Task<HorizonStatus> InitAsync(string AppID) { }
 
 	public static HorizonStatus Initialize(string AppID) { }

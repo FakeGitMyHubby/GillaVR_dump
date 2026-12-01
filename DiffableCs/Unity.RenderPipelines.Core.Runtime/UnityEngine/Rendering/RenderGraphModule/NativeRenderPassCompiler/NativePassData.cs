@@ -50,15 +50,12 @@ internal struct NativePassData
 
 	public bool get_hasShadingRateImage() { }
 
-	[IsReadOnly]
 	public void GetGraphPassNames(CompilerContextData ctx, DynamicArray<Name> dest) { }
 
 	public SubPassFlags GetSubPassFlagForMerging() { }
 
-	[IsReadOnly]
 	public ReadOnlySpan<PassData> GraphPasses(CompilerContextData ctx) { }
 
-	[IsReadOnly]
 	public bool IsValid() { }
 
 	public static void SetPassStatesForNativePass(CompilerContextData contextData, int nativePassId) { }

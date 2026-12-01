@@ -1,7 +1,5 @@
 namespace UnityEditor.Analytics;
 
-[ExcludeFromDocs]
-[RequiredByNativeCode(GenerateProxy = True)]
 internal class StallMarkerAnalytic : AnalyticsEventBase
 {
 	public string Name; //Field offset: 0x30
@@ -10,7 +8,6 @@ internal class StallMarkerAnalytic : AnalyticsEventBase
 
 	public StallMarkerAnalytic() { }
 
-	[RequiredByNativeCode]
 	internal static StallMarkerAnalytic CreateStallMarkerAnalytic() { }
 
 }

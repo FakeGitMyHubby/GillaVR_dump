@@ -1,7 +1,5 @@
 namespace UnityEngine;
 
-[NativeHeader("Modules/IMGUI/GUIContent.h")]
-[RequiredByNativeCode(Optional = True, GenerateProxy = True)]
 public class GUIContent
 {
 	private static readonly GUIContent s_Text; //Field offset: 0x0
@@ -9,22 +7,15 @@ public class GUIContent
 	private static readonly GUIContent s_TextImage; //Field offset: 0x10
 	internal static string k_ZeroWidthSpace; //Field offset: 0x18
 	public static GUIContent none; //Field offset: 0x20
-	[SerializeField]
 	private string m_Text; //Field offset: 0x10
-	[SerializeField]
 	private Texture m_Image; //Field offset: 0x18
-	[SerializeField]
 	private string m_Tooltip; //Field offset: 0x20
-	[SerializeField]
 	private string m_TextWithWhitespace; //Field offset: 0x28
-	[CompilerGenerated]
 	private Action OnTextChanged; //Field offset: 0x30
 
 	internal event Action OnTextChanged
 	{
-		[CompilerGenerated]
 		 add { } //Length: 156
-		[CompilerGenerated]
 		 remove { } //Length: 156
 	}
 
@@ -63,10 +54,8 @@ public class GUIContent
 
 	public GUIContent() { }
 
-	[CompilerGenerated]
 	internal void add_OnTextChanged(Action value) { }
 
-	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEngine.UIElementsModule"})]
 	internal static void ClearStaticCache() { }
 
 	public string get_text() { }
@@ -75,7 +64,6 @@ public class GUIContent
 
 	public string get_tooltip() { }
 
-	[CompilerGenerated]
 	internal void remove_OnTextChanged(Action value) { }
 
 	public void set_image(Texture value) { }

@@ -2,7 +2,6 @@ namespace System.Xml.Schema;
 
 public abstract class XmlSchemaParticle : XmlSchemaAnnotated
 {
-	[Flags]
 	private enum Occurs : int
 	{
 		None = null,
@@ -10,7 +9,7 @@ public abstract class XmlSchemaParticle : XmlSchemaAnnotated
 		Max = null,
 	}
 
-	internal class XSODictionaryEnumerator : XSOEnumerator, T, Action<DeleteToxModResponse>
+	internal class XSODictionaryEnumerator : XSOEnumerator, INativeList<U>, T
 	{
 
 		public DictionaryEntry Entry
@@ -48,28 +47,24 @@ public abstract class XmlSchemaParticle : XmlSchemaAnnotated
 		 get { } //Length: 108
 	}
 
-	[XmlIgnore]
 	public decimal MaxOccurs
 	{
 		 get { } //Length: 12
 		 set { } //Length: 356
 	}
 
-	[XmlAttribute("maxOccurs")]
 	public string MaxOccursString
 	{
 		 get { } //Length: 292
 		 set { } //Length: 556
 	}
 
-	[XmlIgnore]
 	public decimal MinOccurs
 	{
 		 get { } //Length: 12
 		 set { } //Length: 300
 	}
 
-	[XmlAttribute("minOccurs")]
 	public string MinOccursString
 	{
 		 get { } //Length: 120

@@ -1,6 +1,6 @@
 namespace System;
 
-public struct ValueTuple`1 : T, T, T, T, T, T1, T
+public struct ValueTuple`1 : T, ICollection<TKey>, T, ICollection<T>, T, ICollection<T>, T
 {
 	public T1 Item1; //Field offset: 0x0
 

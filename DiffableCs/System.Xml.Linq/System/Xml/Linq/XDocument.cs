@@ -36,7 +36,7 @@ public class XDocument : XContainer
 
 	public XElement get_Root() { }
 
-	private T GetFirstNode() { }
+	private TEventType GetFirstNode() { }
 
 	internal static bool IsWhitespace(string s) { }
 

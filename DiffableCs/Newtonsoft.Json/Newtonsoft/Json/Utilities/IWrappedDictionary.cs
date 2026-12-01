@@ -1,16 +1,13 @@
 namespace Newtonsoft.Json.Utilities;
 
-internal interface IWrappedDictionary : T, AsyncTaskMethodBuilder<Message<T>>, T
+internal interface IWrappedDictionary : KeyValuePair<XrStructureType, HashSet<XrPollEventCallback>>, T, KeyValuePair<__Canon, KeyValuePair<__Canon, __Canon>>
 {
 
-	[Nullable(1)]
 	public object UnderlyingDictionary
 	{
-		[NullableContext(1)]
 		 get { } //Length: 0
 	}
 
-	[NullableContext(1)]
 	public object get_UnderlyingDictionary() { }
 
 }

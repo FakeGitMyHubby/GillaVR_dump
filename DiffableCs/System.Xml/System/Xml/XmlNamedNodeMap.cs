@@ -1,8 +1,8 @@
 namespace System.Xml;
 
-public class XmlNamedNodeMap : Action<DeleteFacebookInstantGamesResponse>
+public class XmlNamedNodeMap : T
 {
-	private class SingleObjectEnumerator : T
+	private class SingleObjectEnumerator : IMapFn<IEventProperties>
 	{
 		private object loneValue; //Field offset: 0x10
 		private int position; //Field offset: 0x18

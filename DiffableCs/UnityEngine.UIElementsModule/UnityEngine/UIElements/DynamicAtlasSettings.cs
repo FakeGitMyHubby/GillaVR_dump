@@ -2,17 +2,9 @@ namespace UnityEngine.UIElements;
 
 public class DynamicAtlasSettings
 {
-	[HideInInspector]
-	[SerializeField]
 	private int m_MinAtlasSize; //Field offset: 0x10
-	[HideInInspector]
-	[SerializeField]
 	private int m_MaxAtlasSize; //Field offset: 0x14
-	[HideInInspector]
-	[SerializeField]
 	private int m_MaxSubTextureSize; //Field offset: 0x18
-	[HideInInspector]
-	[SerializeField]
 	private DynamicAtlasFilters m_ActiveFilters; //Field offset: 0x1C
 	private DynamicAtlasCustomFilter m_CustomFilter; //Field offset: 0x20
 

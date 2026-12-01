@@ -1,8 +1,7 @@
 namespace Mono.Net.Security;
 
-internal abstract class MobileAuthenticatedStream : AuthenticatedStream, TValue
+internal abstract class MobileAuthenticatedStream : AuthenticatedStream, IEnumerator<Parameter>
 {
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass11_0
 	{
 		public MonoTlsSettings settings; //Field offset: 0x10
@@ -13,7 +12,6 @@ internal abstract class MobileAuthenticatedStream : AuthenticatedStream, TValue
 
 	}
 
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass66_0
 	{
 		public MobileAuthenticatedStream <>4__this; //Field offset: 0x10
@@ -25,8 +23,7 @@ internal abstract class MobileAuthenticatedStream : AuthenticatedStream, TValue
 
 	}
 
-	[CompilerGenerated]
-	private struct <InnerRead>d__66 : TKey
+	private struct <InnerRead>d__66 : IEnumerator<XAttribute>
 	{
 		public int <>1__state; //Field offset: 0x0
 		public AsyncTaskMethodBuilder<int> <>t__builder; //Field offset: 0x8
@@ -38,13 +35,11 @@ internal abstract class MobileAuthenticatedStream : AuthenticatedStream, TValue
 
 		private void MoveNext() { }
 
-		[DebuggerHidden]
 		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
-	[CompilerGenerated]
-	private struct <ProcessAuthentication>d__48 : TKey
+	private struct <ProcessAuthentication>d__48 : IEnumerator<WingedEdge>
 	{
 		public int <>1__state; //Field offset: 0x0
 		public AsyncTaskMethodBuilder <>t__builder; //Field offset: 0x8
@@ -56,12 +51,10 @@ internal abstract class MobileAuthenticatedStream : AuthenticatedStream, TValue
 
 		private void MoveNext() { }
 
-		[DebuggerHidden]
 		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
-	[CompilerGenerated]
 	private struct <StartOperation>d__57 : T
 	{
 		public int <>1__state; //Field offset: 0x0
@@ -74,7 +67,6 @@ internal abstract class MobileAuthenticatedStream : AuthenticatedStream, TValue
 
 		private void MoveNext() { }
 
-		[DebuggerHidden]
 		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
@@ -111,13 +103,9 @@ internal abstract class MobileAuthenticatedStream : AuthenticatedStream, TValue
 	private int closeRequested; //Field offset: 0x78
 	private bool shutdown; //Field offset: 0x7C
 	private Operation operation; //Field offset: 0x80
-	[CompilerGenerated]
 	private readonly SslStream <SslStream>k__BackingField; //Field offset: 0x88
-	[CompilerGenerated]
 	private readonly MonoTlsSettings <Settings>k__BackingField; //Field offset: 0x90
-	[CompilerGenerated]
 	private readonly MobileTlsProvider <Provider>k__BackingField; //Field offset: 0x98
-	[CompilerGenerated]
 	private string <TargetHost>k__BackingField; //Field offset: 0xA0
 	internal readonly int ID; //Field offset: 0xA8
 
@@ -169,7 +157,6 @@ internal abstract class MobileAuthenticatedStream : AuthenticatedStream, TValue
 
 	public MobileTlsProvider Provider
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
 	}
 
@@ -181,21 +168,17 @@ internal abstract class MobileAuthenticatedStream : AuthenticatedStream, TValue
 
 	public MonoTlsSettings Settings
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
 	}
 
 	public SslStream SslStream
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
 	}
 
 	internal string TargetHost
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		private set { } //Length: 8
 	}
 
@@ -209,7 +192,6 @@ internal abstract class MobileAuthenticatedStream : AuthenticatedStream, TValue
 
 	public MobileAuthenticatedStream(Stream innerStream, bool leaveInnerStreamOpen, SslStream owner, MonoTlsSettings settings, MobileTlsProvider provider) { }
 
-	[CompilerGenerated]
 	private void <InnerWrite>b__67_0() { }
 
 	public void AuthenticateAsClient(string targetHost, X509CertificateCollection clientCertificates, SslProtocols enabledSslProtocols, bool checkCertificateRevocation) { }
@@ -244,18 +226,14 @@ internal abstract class MobileAuthenticatedStream : AuthenticatedStream, TValue
 
 	public override long get_Position() { }
 
-	[CompilerGenerated]
 	public MobileTlsProvider get_Provider() { }
 
 	public override int get_ReadTimeout() { }
 
-	[CompilerGenerated]
 	public MonoTlsSettings get_Settings() { }
 
-	[CompilerGenerated]
 	public SslStream get_SslStream() { }
 
-	[CompilerGenerated]
 	internal string get_TargetHost() { }
 
 	public override int get_WriteTimeout() { }
@@ -268,10 +246,8 @@ internal abstract class MobileAuthenticatedStream : AuthenticatedStream, TValue
 
 	internal static Exception GetSSPIException(Exception e) { }
 
-	[AsyncStateMachine(typeof(<InnerRead>d__66))]
 	internal Task<int> InnerRead(bool sync, int requestedSize, CancellationToken cancellationToken) { }
 
-	[AsyncStateMachine(typeof(<InnerWrite>d__67))]
 	internal Task InnerWrite(bool sync, CancellationToken cancellationToken) { }
 
 	private ValueTuple<int, bool> InternalRead(AsyncProtocolRequest asyncRequest, BufferOffsetSize internalBuffer, byte[] buffer, int offset, int size) { }
@@ -282,7 +258,6 @@ internal abstract class MobileAuthenticatedStream : AuthenticatedStream, TValue
 
 	internal bool InternalWrite(byte[] buffer, int offset, int size) { }
 
-	[AsyncStateMachine(typeof(<ProcessAuthentication>d__48))]
 	private Task ProcessAuthentication(bool runSynchronously, MonoSslAuthenticationOptions options, CancellationToken cancellationToken) { }
 
 	internal AsyncOperationStatus ProcessHandshake(AsyncOperationStatus status, bool renegotiate) { }
@@ -301,7 +276,6 @@ internal abstract class MobileAuthenticatedStream : AuthenticatedStream, TValue
 
 	public override void set_ReadTimeout(int value) { }
 
-	[CompilerGenerated]
 	private void set_TargetHost(string value) { }
 
 	public override void set_WriteTimeout(int value) { }
@@ -310,7 +284,6 @@ internal abstract class MobileAuthenticatedStream : AuthenticatedStream, TValue
 
 	public override void SetLength(long value) { }
 
-	[AsyncStateMachine(typeof(<StartOperation>d__57))]
 	private Task<int> StartOperation(OperationType type, AsyncProtocolRequest asyncRequest, CancellationToken cancellationToken) { }
 
 	public override void Write(byte[] buffer, int offset, int count) { }

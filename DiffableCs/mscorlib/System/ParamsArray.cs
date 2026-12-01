@@ -1,7 +1,5 @@
 namespace System;
 
-[DefaultMember("Item")]
-[IsReadOnly]
 internal struct ParamsArray
 {
 	private static readonly object[] s_oneArgArray; //Field offset: 0x0

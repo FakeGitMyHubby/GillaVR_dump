@@ -1,7 +1,6 @@
 namespace System.Data.SqlTypes;
 
-[XmlSchemaProvider("GetXsdType")]
-public struct SqlString : FixedList512Bytes<byte>, T, FixedList64Bytes<T>
+public struct SqlString : T, LinkedList<Action>, T
 {
 	public static readonly SqlString Null; //Field offset: 0x0
 	internal static readonly UnicodeEncoding s_unicodeEncoding; //Field offset: 0x20

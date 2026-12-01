@@ -1,7 +1,6 @@
 namespace Unity.Properties;
 
-[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEngine.UIElementsModule"})]
-internal sealed class ConverterKeyComparer : T
+internal sealed class ConverterKeyComparer : PlayFabRequestEvent<GetMultiplayerSessionLogsBySessionIdRequest>
 {
 	public static readonly ConverterKeyComparer Instance; //Field offset: 0x0
 

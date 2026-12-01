@@ -1,11 +1,7 @@
 namespace System.Diagnostics;
 
-[DefaultEvent("Exited")]
-[DefaultProperty("StartInfo")]
-[MonitoringDescription("Provides access to local and remote processes, enabling starting and stopping of local processes.")]
 public class Process : Component
 {
-	[IsReadOnly]
 	private struct SingleRange
 	{
 		public readonly char First; //Field offset: 0x0
@@ -55,39 +51,26 @@ public class Process : Component
 	internal AsyncStreamReader error; //Field offset: 0xD0
 	private string process_name; //Field offset: 0xD8
 
-	[Browsable(False)]
-	[DesignerSerializationVisibility(0)]
-	[MonitoringDescription("Indicates if the process component is associated with a real process.")]
 	private bool Associated
 	{
 		 get { } //Length: 32
 	}
 
-	[Browsable(False)]
-	[DesignerSerializationVisibility(0)]
-	[MonitoringDescription("Indicates if the associated process has been terminated.")]
 	public bool HasExited
 	{
 		 get { } //Length: 776
 	}
 
-	[DesignerSerializationVisibility(0)]
-	[MonitoringDescription("The unique identifier for the process.")]
 	public int Id
 	{
 		 get { } //Length: 28
 	}
 
-	[DesignerSerializationVisibility(0)]
-	[MonitoringDescription("The name of this process.")]
 	public string ProcessName
 	{
 		 get { } //Length: 616
 	}
 
-	[Browsable(False)]
-	[DefaultValue(null)]
-	[MonitoringDescription("The object used to marshal the event handler calls issued as a result of a Process exit.")]
 	public ISynchronizeInvoke SynchronizingObject
 	{
 		 get { } //Length: 424

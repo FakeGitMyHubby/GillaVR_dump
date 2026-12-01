@@ -1,11 +1,8 @@
 namespace UnityEngine;
 
-[NativeHeader("Runtime/Misc/PlayerSettings.h")]
-[NativeHeader("Runtime/Graphics/QualitySettings.h")]
-[StaticAccessor("GetQualitySettings()", 0)]
 public sealed class QualitySettings : Object
 {
-	internal struct LightProbesQueryDisposeJob : T
+	internal struct LightProbesQueryDisposeJob : JaggedSpan<float4x4>
 	{
 		internal LightProbesQueryDispose Data; //Field offset: 0x0
 
@@ -14,15 +11,11 @@ public sealed class QualitySettings : Object
 	}
 
 	private static QualityLevelRemovalScope s_RemovalScope; //Field offset: 0x0
-	[CompilerGenerated]
 	private static Action<int, int, int> activeQualityLevelIndexChanged; //Field offset: 0x8
-	[CompilerGenerated]
 	private static Action<int, int> activeQualityLevelChanged; //Field offset: 0x10
 
 	public static ColorSpace activeColorSpace
 	{
-		[NativeName("GetColorSpace")]
-		[StaticAccessor("GetPlayerSettings()", 0)]
 		 get { } //Length: 40
 	}
 
@@ -39,7 +32,6 @@ public sealed class QualitySettings : Object
 
 	public static int count
 	{
-		[NativeName("GetQualitySettingsCount")]
 		 get { } //Length: 40
 	}
 
@@ -49,14 +41,12 @@ public sealed class QualitySettings : Object
 		 set { } //Length: 60
 	}
 
-	[NativeName("RenderPipeline")]
 	private static ScriptableObject INTERNAL_renderPipeline
 	{
 		 get { } //Length: 96
 		 set { } //Length: 124
 	}
 
-	[NativeProperty("LODBias")]
 	public static float lodBias
 	{
 		 get { } //Length: 40
@@ -67,7 +57,6 @@ public sealed class QualitySettings : Object
 		 get { } //Length: 40
 	}
 
-	[NativeProperty("MeshLODThreshold")]
 	public static float meshLodThreshold
 	{
 		 get { } //Length: 40
@@ -79,21 +68,17 @@ public sealed class QualitySettings : Object
 		 set { } //Length: 96
 	}
 
-	[NativeProperty("ShadowmaskMode")]
 	public static ShadowmaskMode shadowmaskMode
 	{
 		 get { } //Length: 40
 	}
 
-	[NativeName("GetColorSpace")]
-	[StaticAccessor("GetPlayerSettings()", 0)]
 	public static ColorSpace get_activeColorSpace() { }
 
 	public static int get_antiAliasing() { }
 
 	public static bool get_billboardsFaceCameraPosition() { }
 
-	[NativeName("GetQualitySettingsCount")]
 	public static int get_count() { }
 
 	public static bool get_enableLODCrossFade() { }
@@ -112,7 +97,6 @@ public sealed class QualitySettings : Object
 
 	public static ShadowmaskMode get_shadowmaskMode() { }
 
-	[RequiredByNativeCode]
 	internal static void OnActiveQualityLevelChanged(int previousQualityLevel, int currentQualityLevel) { }
 
 	public static void set_antiAliasing(int value) { }

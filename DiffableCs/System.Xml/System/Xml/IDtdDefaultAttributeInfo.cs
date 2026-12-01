@@ -1,6 +1,6 @@
 namespace System.Xml;
 
-internal interface IDtdDefaultAttributeInfo : T
+internal interface IDtdDefaultAttributeInfo : IList<Product>
 {
 
 	public string DefaultValueExpanded

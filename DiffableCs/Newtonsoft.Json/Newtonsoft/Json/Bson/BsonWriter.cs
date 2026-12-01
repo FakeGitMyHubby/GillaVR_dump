@@ -1,6 +1,5 @@
 namespace Newtonsoft.Json.Bson;
 
-[Obsolete("BSON reading and writing has been moved to its own package. See https://www.nuget.org/packages/Newtonsoft.Json.Bson for more details.")]
 public class BsonWriter : JsonWriter
 {
 	private readonly BsonBinaryWriter _writer; //Field offset: 0x60
@@ -74,12 +73,10 @@ public class BsonWriter : JsonWriter
 
 	public override void WriteValue(decimal value) { }
 
-	[CLSCompliant(False)]
 	public override void WriteValue(sbyte value) { }
 
 	public override void WriteValue(byte value) { }
 
-	[CLSCompliant(False)]
 	public override void WriteValue(ushort value) { }
 
 	public override void WriteValue(short value) { }
@@ -90,12 +87,10 @@ public class BsonWriter : JsonWriter
 
 	public override void WriteValue(float value) { }
 
-	[CLSCompliant(False)]
 	public override void WriteValue(ulong value) { }
 
 	public override void WriteValue(long value) { }
 
-	[CLSCompliant(False)]
 	public override void WriteValue(uint value) { }
 
 	public override void WriteValue(int value) { }

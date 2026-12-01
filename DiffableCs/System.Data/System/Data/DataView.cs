@@ -1,9 +1,6 @@
 namespace System.Data;
 
-[DefaultEvent("PositionChanged")]
-[DefaultMember("Item")]
-[DefaultProperty("Table")]
-public class DataView : MarshalByValueComponent, T, Entry<BindingId, __Canon>, T, EventHandler<SocketAsyncEventArgs>, T, EventHandler<UnobservedTaskExceptionEventArgs>, T, EventHandler<XObjectChangeEventArgs>
+public class DataView : MarshalByValueComponent, LifecycleScopeWithContext<TCleanupDelegate>, T, LifecycleScopeWithContext<T>, T, LifecycleScopeWithContext<TScope>, T, LifecycleScopeWithContext<TContext>, T
 {
 	private sealed class DataRowTree
 	{
@@ -46,14 +43,11 @@ public class DataView : MarshalByValueComponent, T, Entry<BindingId, __Canon>, T
 	private readonly Dictionary<DataRow, DataRowView> _rowViewBuffer; //Field offset: 0xB0
 	private DataViewListener _dvListener; //Field offset: 0xB8
 	private readonly int _objectID; //Field offset: 0xC0
-	[CompilerGenerated]
 	private EventHandler Initialized; //Field offset: 0xC8
 
 	public event EventHandler Initialized
 	{
-		[CompilerGenerated]
 		 add { } //Length: 156
-		[CompilerGenerated]
 		 remove { } //Length: 156
 	}
 
@@ -63,25 +57,21 @@ public class DataView : MarshalByValueComponent, T, Entry<BindingId, __Canon>, T
 		 remove { } //Length: 264
 	}
 
-	[DefaultValue(True)]
 	public bool AllowDelete
 	{
 		 get { } //Length: 8
 	}
 
-	[DefaultValue(True)]
 	public bool AllowEdit
 	{
 		 get { } //Length: 8
 	}
 
-	[DefaultValue(True)]
 	public bool AllowNew
 	{
 		 get { } //Length: 8
 	}
 
-	[Browsable(False)]
 	public int Count
 	{
 		 get { } //Length: 80
@@ -92,19 +82,16 @@ public class DataView : MarshalByValueComponent, T, Entry<BindingId, __Canon>, T
 		 get { } //Length: 28
 	}
 
-	[Browsable(False)]
 	public DataViewManager DataViewManager
 	{
 		 get { } //Length: 8
 	}
 
-	[Browsable(False)]
 	public bool IsInitialized
 	{
 		 get { } //Length: 16
 	}
 
-	[Browsable(False)]
 	protected bool IsOpen
 	{
 		 get { } //Length: 8
@@ -120,21 +107,18 @@ public class DataView : MarshalByValueComponent, T, Entry<BindingId, __Canon>, T
 		 get { } //Length: 8
 	}
 
-	[DefaultValue(null)]
 	public virtual string RowFilter
 	{
 		 get { } //Length: 164
 		 set { } //Length: 444
 	}
 
-	[DefaultValue(22)]
 	public DataViewRowState RowStateFilter
 	{
 		 get { } //Length: 8
 		 set { } //Length: 312
 	}
 
-	[DefaultValue(null)]
 	public string Sort
 	{
 		 get { } //Length: 84
@@ -238,9 +222,6 @@ public class DataView : MarshalByValueComponent, T, Entry<BindingId, __Canon>, T
 		 get { } //Length: 8
 	}
 
-	[DefaultValue(null)]
-	[RefreshProperties(1)]
-	[TypeConverter(typeof(DataTableTypeConverter))]
 	public DataTable Table
 	{
 		 get { } //Length: 8
@@ -253,7 +234,6 @@ public class DataView : MarshalByValueComponent, T, Entry<BindingId, __Canon>, T
 
 	public DataView(DataTable table) { }
 
-	[CompilerGenerated]
 	public void add_Initialized(EventHandler value) { }
 
 	public void add_ListChanged(ListChangedEventHandler value) { }
@@ -354,7 +334,6 @@ public class DataView : MarshalByValueComponent, T, Entry<BindingId, __Canon>, T
 
 	internal void ParentRelationCollectionChanged(object sender, CollectionChangeEventArgs e) { }
 
-	[CompilerGenerated]
 	public void remove_Initialized(EventHandler value) { }
 
 	public void remove_ListChanged(ListChangedEventHandler value) { }

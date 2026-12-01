@@ -1,6 +1,5 @@
 namespace System.Collections.Specialized;
 
-[DefaultMember("Item")]
 public class NameValueCollection : NameObjectCollectionBase
 {
 	private string[] _all; //Field offset: 0x58

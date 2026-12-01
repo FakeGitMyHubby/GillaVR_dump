@@ -1,8 +1,5 @@
 namespace System.Reflection;
 
-[ClassInterface(0)]
-[ComDefaultInterface(typeof(_Module))]
-[ComVisible(True)]
 internal class RuntimeModule : Module
 {
 	internal nint _impl; //Field offset: 0x10

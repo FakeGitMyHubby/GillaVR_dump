@@ -1,6 +1,6 @@
 namespace UnityEngine.Rendering;
 
-internal struct RenderWorld : IEnumerable<T>
+internal struct RenderWorld : T
 {
 	internal static class FreeLODGroupData_00000152$BurstDirectCall
 	{
@@ -8,7 +8,6 @@ internal struct RenderWorld : IEnumerable<T>
 
 		private static nint GetFunctionPointer() { }
 
-		[BurstDiscard]
 		private static void GetFunctionPointerDiscard(ref nint unnamed_param_0) { }
 
 		public static int Invoke(in NativeArray<EntityId> destroyedLODGroups, ref NativeList<LODGroupData> lodGroupsData, ref NativeParallelHashMap<EntityId, GPUInstanceIndex> lodGroupDataHash, ref NativeList<GPUInstanceIndex> freeLODGroupDataHandles) { }
@@ -34,7 +33,7 @@ internal struct RenderWorld : IEnumerable<T>
 
 	}
 
-	private struct UnsafePerCameraInstanceData : T
+	private struct UnsafePerCameraInstanceData : List<Knuckle>
 	{
 		public UnsafeList<byte> meshLods; //Field offset: 0x0
 		public UnsafeList<byte> crossFades; //Field offset: 0x18

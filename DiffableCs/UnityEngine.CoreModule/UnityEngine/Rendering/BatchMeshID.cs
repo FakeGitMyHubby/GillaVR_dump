@@ -1,9 +1,6 @@
 namespace UnityEngine.Rendering;
 
-[NativeClass("BatchMeshID")]
-[NativeHeader("Runtime/Camera/BatchRendererGroup.h")]
-[RequiredByNativeCode(Optional = True, GenerateProxy = True)]
-public struct BatchMeshID : T
+public struct BatchMeshID : KeyValuePair<BindingId, __Canon>
 {
 	public static readonly BatchMeshID Null; //Field offset: 0x0
 	public uint value; //Field offset: 0x0

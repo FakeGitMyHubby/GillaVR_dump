@@ -6,14 +6,11 @@ internal class DelaunayTriangle
 	public FixedArray3<DelaunayTriangle> Neighbors; //Field offset: 0x28
 	public FixedBitArray3 EdgeIsConstrained; //Field offset: 0x40
 	public FixedBitArray3 EdgeIsDelaunay; //Field offset: 0x43
-	[CompilerGenerated]
 	private bool <IsInterior>k__BackingField; //Field offset: 0x46
 
 	public bool IsInterior
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		 set { } //Length: 8
 	}
 
@@ -27,7 +24,6 @@ internal class DelaunayTriangle
 
 	public int EdgeIndex(TriangulationPoint p1, TriangulationPoint p2) { }
 
-	[CompilerGenerated]
 	public bool get_IsInterior() { }
 
 	public bool GetConstrainedEdgeAcross(TriangulationPoint p) { }
@@ -80,7 +76,6 @@ internal class DelaunayTriangle
 
 	private void RotateCW() { }
 
-	[CompilerGenerated]
 	public void set_IsInterior(bool value) { }
 
 	public void SetConstrainedEdgeAcross(TriangulationPoint p, bool ce) { }

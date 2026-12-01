@@ -4,7 +4,6 @@ public class TrafficStatsSnapshot : TrafficStatsBase
 {
 	public long SnapshotTimestamp; //Field offset: 0x60
 
-	[Obsolete("Use SnapshotTimestamp (without incorrect uppercase Stamp).")]
 	public long SnapshotTimeStamp
 	{
 		 get { } //Length: 8

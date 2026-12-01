@@ -1,6 +1,6 @@
 namespace UnityEngine.XR.OpenXR.NativeTypes;
 
-public struct XrPosef : IComparable<FixedList4096Bytes<T>>
+public struct XrPosef : T
 {
 	public XrQuaternionf Orientation; //Field offset: 0x0
 	public XrVector3f Position; //Field offset: 0x10

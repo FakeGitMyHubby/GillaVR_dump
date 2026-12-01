@@ -1,6 +1,5 @@
 namespace Mono.Security;
 
-[DefaultMember("Item")]
 internal class ASN1
 {
 	private byte m_nTag; //Field offset: 0x10

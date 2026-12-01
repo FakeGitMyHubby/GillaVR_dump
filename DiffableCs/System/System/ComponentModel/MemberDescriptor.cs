@@ -1,6 +1,5 @@
 namespace System.ComponentModel;
 
-[ComVisible(True)]
 public abstract class MemberDescriptor
 {
 	private string name; //Field offset: 0x10
@@ -106,7 +105,6 @@ public abstract class MemberDescriptor
 
 	protected virtual object GetInvocationTarget(Type type, object instance) { }
 
-	[Obsolete("This method has been deprecated. Use GetInvocationTarget instead.  http://go.microsoft.com/fwlink/?linkid=14202")]
 	protected static object GetInvokee(Type componentClass, object component) { }
 
 	protected static ISite GetSite(object component) { }

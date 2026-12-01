@@ -1,6 +1,6 @@
 namespace UnityEngine.UIElements;
 
-internal abstract class EventCallbackFunctorBase : T2
+internal abstract class EventCallbackFunctorBase : IEnumerable<Parameter>
 {
 	public long eventTypeId; //Field offset: 0x10
 	public CallbackOptions callbackOptions; //Field offset: 0x18

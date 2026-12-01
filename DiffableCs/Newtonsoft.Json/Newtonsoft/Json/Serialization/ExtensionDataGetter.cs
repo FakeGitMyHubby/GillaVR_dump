@@ -9,7 +9,6 @@ public delegate ExtensionDataGetter
 
 	public virtual IEnumerable<KeyValuePair<object, object>> EndInvoke(IAsyncResult result) { }
 
-	[NullableContext(1)]
 	public virtual IEnumerable<KeyValuePair<object, object>> Invoke(object o) { }
 
 }

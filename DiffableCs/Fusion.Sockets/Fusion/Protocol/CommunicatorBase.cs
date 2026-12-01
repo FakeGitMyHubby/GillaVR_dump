@@ -1,6 +1,6 @@
 namespace Fusion.Protocol;
 
-internal abstract class CommunicatorBase : IEnumerable<KeyValue<TKey, TValue>>
+internal abstract class CommunicatorBase : T
 {
 	public delegate ArrayElementSerializer`1
 	{
@@ -40,7 +40,7 @@ internal abstract class CommunicatorBase : IEnumerable<KeyValue<TKey, TValue>>
 
 	public int ReceivePackage(out int senderActor, byte* buffer, int bufferLength) { }
 
-	public void RegisterPackageCallback(Action<int, K> callback) { }
+	public void RegisterPackageCallback(Action<int, T> callback) { }
 
 	public void SendMessage(int targetActor, IMessage message) { }
 

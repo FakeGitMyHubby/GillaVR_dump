@@ -2,37 +2,36 @@ namespace System.Runtime.CompilerServices;
 
 public struct AsyncTaskMethodBuilder`1
 {
-	internal static readonly Task<TResult> s_defaultResultTask; //Field offset: 0x0
+	internal static readonly Task<TAwaiter> s_defaultResultTask; //Field offset: 0x0
 	private AsyncMethodBuilderCore m_coreState; //Field offset: 0x0
-	private Task<TResult> m_task; //Field offset: 0x0
+	private Task<TAwaiter> m_task; //Field offset: 0x0
 
-	public Task<TResult> Task
+	public Task<TAwaiter> Task
 	{
 		 get { } //Length: 136
 	}
 
 	private static AsyncTaskMethodBuilder`1() { }
 
-	public void AwaitOnCompleted(ref TAwaiter awaiter, ref TStateMachine stateMachine) { }
+	public void AwaitOnCompleted(ref TStateMachine awaiter, ref TStateMachine stateMachine) { }
 
 	public void AwaitUnsafeOnCompleted(ref TAwaiter awaiter, ref TStateMachine stateMachine) { }
 
-	public static AsyncTaskMethodBuilder<TResult> Create() { }
+	public static AsyncTaskMethodBuilder<TAwaiter> Create() { }
 
-	public Task<TResult> get_Task() { }
+	public Task<TAwaiter> get_Task() { }
 
-	internal static Task<TResult> GetTaskForResult(TResult result) { }
+	internal static Task<TAwaiter> GetTaskForResult(TAwaiter result) { }
 
 	public void SetException(Exception exception) { }
 
-	public void SetResult(TResult result) { }
+	public void SetResult(TAwaiter result) { }
 
-	internal void SetResult(Task<TResult> completedTask) { }
+	internal void SetResult(Task<TAwaiter> completedTask) { }
 
 	public void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
-	[DebuggerStepThrough]
-	public void Start(ref TStateMachine stateMachine) { }
+	public void Start(ref TAwaiter stateMachine) { }
 
 }
 

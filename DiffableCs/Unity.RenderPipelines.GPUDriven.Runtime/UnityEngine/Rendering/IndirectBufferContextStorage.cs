@@ -1,6 +1,6 @@
 namespace UnityEngine.Rendering;
 
-internal struct IndirectBufferContextStorage : T
+internal struct IndirectBufferContextStorage : List<UxmlSerializedDataOverride>
 {
 	private const int kAllocatorCount = null; //Field offset: 0x0
 	internal const int kInstanceInfoGpuOffsetMultiplier = null; //Field offset: 0x0

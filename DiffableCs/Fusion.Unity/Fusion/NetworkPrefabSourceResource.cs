@@ -1,6 +1,6 @@
 namespace Fusion;
 
-public class NetworkPrefabSourceResource : T, Func<HandPoser, bool>
+public class NetworkPrefabSourceResource : List<Glyph>, T
 {
 	public NetworkObjectGuid AssetGuid; //Field offset: 0x2C
 	public string AssetPath; //Field offset: 0x40

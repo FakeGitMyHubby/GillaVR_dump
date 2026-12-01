@@ -1,6 +1,6 @@
 namespace UnityEngine.UIElements.Experimental;
 
-internal struct EventDebuggerLogIMGUICall : TResult
+internal struct EventDebuggerLogIMGUICall : IEnumerator<InterpretedFrameInfo>
 {
 
 	public EventDebuggerLogIMGUICall(EventBase evt) { }

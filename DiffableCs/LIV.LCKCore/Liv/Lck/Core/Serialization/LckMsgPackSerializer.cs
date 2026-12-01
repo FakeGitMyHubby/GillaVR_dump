@@ -1,7 +1,6 @@
 namespace Liv.Lck.Core.Serialization;
 
-[Preserve]
-internal class LckMsgPackSerializer : IEquatable<BatchMeshID>
+internal class LckMsgPackSerializer : T
 {
 	private readonly MessagePackFormatter _formatter; //Field offset: 0x10
 
@@ -10,7 +9,6 @@ internal class LckMsgPackSerializer : IEquatable<BatchMeshID>
 		 get { } //Length: 8
 	}
 
-	[Preserve]
 	public LckMsgPackSerializer() { }
 
 	public T Deserialize(byte[] data) { }

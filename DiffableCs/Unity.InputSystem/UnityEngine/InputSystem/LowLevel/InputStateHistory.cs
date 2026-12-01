@@ -1,17 +1,14 @@
 namespace UnityEngine.InputSystem.LowLevel;
 
-[DefaultMember("Item")]
-public class InputStateHistory : T, <GetOrLoadGlobalInstanceAsync>d__21<T>, T, <ReceiveAsyncPrivate>d__61<TWebSocketReceiveResultGetter, TWebSocketReceiveResult>
+public class InputStateHistory : IList<V>, T, IList<TCompare>, T
 {
-	[CompilerGenerated]
-	[UnsafeValueType]
 	public struct <m_StateWithoutControlIndex>e__FixedBuffer
 	{
 		public byte FixedElementField; //Field offset: 0x0
 
 	}
 
-	private struct Enumerator : T, <Gen>d__9<__Il2CppInt32Enum>, T
+	private struct Enumerator : IList<TState>, T, IList<T>
 	{
 		private readonly InputStateHistory m_History; //Field offset: 0x0
 		private int m_Index; //Field offset: 0x8
@@ -42,8 +39,6 @@ public class InputStateHistory : T, <GetOrLoadGlobalInstanceAsync>d__21<T>, T, <
 
 	protected internal struct RecordHeader
 	{
-		[CompilerGenerated]
-		[UnsafeValueType]
 		public struct <m_StateWithControlIndex>e__FixedBuffer
 		{
 			public byte FixedElementField; //Field offset: 0x0
@@ -79,9 +74,7 @@ public class InputStateHistory : T, <GetOrLoadGlobalInstanceAsync>d__21<T>, T, <
 		public double time; //Field offset: 0x0
 		public uint version; //Field offset: 0x8
 		public int controlIndex; //Field offset: 0xC
-		[FixedBuffer(typeof(byte), 1)]
 		private <m_StateWithoutControlIndex>e__FixedBuffer m_StateWithoutControlIndex; //Field offset: 0xC
-		[FixedBuffer(typeof(byte), 1)]
 		private <m_StateWithControlIndex>e__FixedBuffer m_StateWithControlIndex; //Field offset: 0x10
 
 		public byte* statePtrWithControlIndex
@@ -101,9 +94,7 @@ public class InputStateHistory : T, <GetOrLoadGlobalInstanceAsync>d__21<T>, T, <
 	}
 
 	private const int kDefaultHistorySize = null; //Field offset: 0x0
-	[CompilerGenerated]
 	private Action<Record> <onRecordAdded>k__BackingField; //Field offset: 0x10
-	[CompilerGenerated]
 	private Func<InputControl, double, InputEventPtr, bool> <onShouldRecordStateChange>k__BackingField; //Field offset: 0x18
 	internal InputControl[] m_Controls; //Field offset: 0x20
 	internal int m_ControlCount; //Field offset: 0x28
@@ -152,17 +143,13 @@ public class InputStateHistory : T, <GetOrLoadGlobalInstanceAsync>d__21<T>, T, <
 
 	public Action<Record> onRecordAdded
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		 set { } //Length: 8
 	}
 
 	public Func<InputControl, double, InputEventPtr, bool> onShouldRecordStateChange
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		 set { } //Length: 8
 	}
 
@@ -211,10 +198,8 @@ public class InputStateHistory : T, <GetOrLoadGlobalInstanceAsync>d__21<T>, T, <
 
 	public Record get_Item(int index) { }
 
-	[CompilerGenerated]
 	public Action<Record> get_onRecordAdded() { }
 
-	[CompilerGenerated]
 	public Func<InputControl, double, InputEventPtr, bool> get_onShouldRecordStateChange() { }
 
 	public InputUpdateType get_updateMask() { }
@@ -227,7 +212,7 @@ public class InputStateHistory : T, <GetOrLoadGlobalInstanceAsync>d__21<T>, T, <
 
 	internal RecordHeader* GetRecordUnchecked(int index) { }
 
-	protected TValue ReadValue(RecordHeader* data) { }
+	protected TState ReadValue(RecordHeader* data) { }
 
 	protected object ReadValueAsObject(RecordHeader* data) { }
 
@@ -243,10 +228,8 @@ public class InputStateHistory : T, <GetOrLoadGlobalInstanceAsync>d__21<T>, T, <
 
 	public void set_Item(int index, Record value) { }
 
-	[CompilerGenerated]
 	public void set_onRecordAdded(Action<Record> value) { }
 
-	[CompilerGenerated]
 	public void set_onShouldRecordStateChange(Func<InputControl, double, InputEventPtr, bool> value) { }
 
 	public void set_updateMask(InputUpdateType value) { }

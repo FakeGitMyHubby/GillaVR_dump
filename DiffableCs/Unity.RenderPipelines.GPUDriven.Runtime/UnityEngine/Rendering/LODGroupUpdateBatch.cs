@@ -1,6 +1,6 @@
 namespace UnityEngine.Rendering;
 
-internal struct LODGroupUpdateBatch : T
+internal struct LODGroupUpdateBatch : List<SlotDefinition>
 {
 	public JaggedSpan<EntityId> instanceIDs; //Field offset: 0x0
 	public JaggedSpan<float3> worldSpaceReferencePoints; //Field offset: 0x20

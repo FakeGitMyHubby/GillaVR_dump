@@ -1,9 +1,7 @@
 namespace UnityEngine.Rendering.Universal;
 
-[BurstCompile(FloatMode = 0, DisableSafetyChecks = True, OptimizeFor = 1)]
-internal struct TilingJob : T
+internal struct TilingJob : KeyValuePair<ProjectionAxis, List<Face>>
 {
-	[CompilerGenerated]
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
@@ -20,7 +18,6 @@ internal struct TilingJob : T
 
 	}
 
-	[CompilerGenerated]
 	private struct <>c__DisplayClass20_0
 	{
 		public VisibleLight light; //Field offset: 0x0
@@ -33,13 +30,9 @@ internal struct TilingJob : T
 
 	private static readonly float3[] k_CubePoints; //Field offset: 0x0
 	private static readonly int4[] k_CubeLineIndices; //Field offset: 0x8
-	[ReadOnly]
 	public NativeArray<VisibleLight> lights; //Field offset: 0x0
-	[ReadOnly]
 	public NativeArray<VisibleReflectionProbe> reflectionProbes; //Field offset: 0x10
-	[ReadOnly]
 	public bool reflectionProbeRotation; //Field offset: 0x20
-	[NativeDisableParallelForRestriction]
 	public NativeArray<InclusiveRange> tileRanges; //Field offset: 0x28
 	public int itemsPerTile; //Field offset: 0x38
 	public int rangesPerItem; //Field offset: 0x3C
@@ -59,13 +52,10 @@ internal struct TilingJob : T
 
 	private static TilingJob() { }
 
-	[CompilerGenerated]
 	internal static bool <TileLight>g__ConicPointIsValid|20_1(float3 p, ref <>c__DisplayClass20_0 unnamed_param_1) { }
 
-	[CompilerGenerated]
 	internal static bool <TileLight>g__SpherePointIsValid|20_0(float3 p, ref <>c__DisplayClass20_0 unnamed_param_1) { }
 
-	[CompilerGenerated]
 	internal static bool <TileLightOrthographic>g__SpherePointIsValid|21_0(float3 p, ref <>c__DisplayClass21_0 unnamed_param_1) { }
 
 	private static float3 EvaluateNearConic(float near, float3 o, float3 d, float r, float3 u, float3 v, float theta) { }

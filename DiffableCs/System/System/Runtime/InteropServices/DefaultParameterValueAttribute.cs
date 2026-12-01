@@ -1,6 +1,5 @@
 namespace System.Runtime.InteropServices;
 
-[AttributeUsage(2048)]
 public sealed class DefaultParameterValueAttribute : Attribute
 {
 	private object value; //Field offset: 0x10

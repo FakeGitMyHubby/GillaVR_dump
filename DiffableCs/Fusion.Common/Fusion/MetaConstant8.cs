@@ -1,7 +1,6 @@
 namespace Fusion;
 
-[IsReadOnly]
-public struct MetaConstant8 : T
+public struct MetaConstant8 : NativeHashMap<TKey, TValue>
 {
 
 	public int ExpectedSize

@@ -1,8 +1,7 @@
 namespace UnityEngine.Rendering.Universal;
 
-public class DebugDisplaySettingsLighting : T, AlignOfHelper<CullingSplit>, T
+public class DebugDisplaySettingsLighting : KeyValuePair<Edge, List<Edge>>, T, KeyValuePair<int, Vector3>
 {
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass2_0
 	{
 		public DebugDisplaySettingsLighting data; //Field offset: 0x10
@@ -31,7 +30,6 @@ public class DebugDisplaySettingsLighting : T, AlignOfHelper<CullingSplit>, T
 
 	internal static class WidgetFactory
 	{
-		[CompilerGenerated]
 		private sealed class <>c__DisplayClass0_0
 		{
 			public DebugDisplaySettingsLighting data; //Field offset: 0x10
@@ -48,7 +46,6 @@ public class DebugDisplaySettingsLighting : T, AlignOfHelper<CullingSplit>, T
 
 		}
 
-		[CompilerGenerated]
 		private sealed class <>c__DisplayClass1_0
 		{
 			public DebugDisplaySettingsLighting data; //Field offset: 0x10
@@ -61,16 +58,11 @@ public class DebugDisplaySettingsLighting : T, AlignOfHelper<CullingSplit>, T
 
 		}
 
-		[DisplayInfo(name = "Frequently Used", order = -1)]
 		private class SettingsPanel : DebugDisplaySettingsPanel
 		{
-			[Obsolete("Moved to UniversalRenderPipelineRuntimeTextures on GraphicsSettings. #from(2023.3)")]
-			[ReloadGroup]
 			public sealed class TextureResources
 			{
-				[Reload("Textures/BlueNoise64/L/LDR_LLL1_0.png", 1)]
 				public Texture2D blueNoise64LTex; //Field offset: 0x10
-				[Reload("Textures/BayerMatrix.png", 1)]
 				public Texture2D bayerMatrixTex; //Field offset: 0x18
 
 				public TextureResources() { }
@@ -95,11 +87,8 @@ public class DebugDisplaySettingsLighting : T, AlignOfHelper<CullingSplit>, T
 
 	}
 
-	[CompilerGenerated]
 	private DebugLightingMode <lightingDebugMode>k__BackingField; //Field offset: 0x10
-	[CompilerGenerated]
 	private DebugLightingFeatureFlags <lightingFeatureFlags>k__BackingField; //Field offset: 0x14
-	[CompilerGenerated]
 	private HDRDebugMode <hdrDebugMode>k__BackingField; //Field offset: 0x18
 
 	public bool AreAnySettingsActive
@@ -109,9 +98,7 @@ public class DebugDisplaySettingsLighting : T, AlignOfHelper<CullingSplit>, T
 
 	public HDRDebugMode hdrDebugMode
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		 set { } //Length: 8
 	}
 
@@ -127,17 +114,13 @@ public class DebugDisplaySettingsLighting : T, AlignOfHelper<CullingSplit>, T
 
 	public DebugLightingMode lightingDebugMode
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		 set { } //Length: 8
 	}
 
 	public DebugLightingFeatureFlags lightingFeatureFlags
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		 set { } //Length: 8
 	}
 
@@ -145,26 +128,20 @@ public class DebugDisplaySettingsLighting : T, AlignOfHelper<CullingSplit>, T
 
 	public bool get_AreAnySettingsActive() { }
 
-	[CompilerGenerated]
 	public HDRDebugMode get_hdrDebugMode() { }
 
 	public bool get_IsLightingActive() { }
 
 	public bool get_IsPostProcessingAllowed() { }
 
-	[CompilerGenerated]
 	public DebugLightingMode get_lightingDebugMode() { }
 
-	[CompilerGenerated]
 	public DebugLightingFeatureFlags get_lightingFeatureFlags() { }
 
-	[CompilerGenerated]
 	public void set_hdrDebugMode(HDRDebugMode value) { }
 
-	[CompilerGenerated]
 	public void set_lightingDebugMode(DebugLightingMode value) { }
 
-	[CompilerGenerated]
 	public void set_lightingFeatureFlags(DebugLightingFeatureFlags value) { }
 
 	private IDebugDisplaySettingsPanelDisposable UnityEngine.Rendering.IDebugDisplaySettingsData.CreatePanel() { }

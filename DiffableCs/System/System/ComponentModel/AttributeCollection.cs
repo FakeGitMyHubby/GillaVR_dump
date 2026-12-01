@@ -1,7 +1,6 @@
 namespace System.ComponentModel;
 
-[DefaultMember("Item")]
-public class AttributeCollection : T, TValue
+public class AttributeCollection : T, IEqualityComparer<NetworkObjectGuid>
 {
 	private class ArrayPropertyDescriptor : SimplePropertyDescriptor
 	{

@@ -1,6 +1,6 @@
 namespace Fusion.Protocol;
 
-internal abstract class Message : T
+internal abstract class Message : NativeArray<GPUComponentJaggedUpdate>
 {
 	private const int CustomDataLength = null; //Field offset: 0x0
 	public ProtocolMessageVersion ProtocolVersion; //Field offset: 0x10

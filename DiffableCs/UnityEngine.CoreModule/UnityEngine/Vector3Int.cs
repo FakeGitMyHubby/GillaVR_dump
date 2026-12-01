@@ -1,9 +1,6 @@
 namespace UnityEngine;
 
-[DefaultMember("Item")]
-[Il2CppEagerStaticClassConstruction]
-[UsedByNativeCode]
-public struct Vector3Int : T, Action<Object[], nint, nint, int, int, Action<TypeDispatchData>>
+public struct Vector3Int : JobStruct<ConstructJob>, T
 {
 	private static readonly Vector3Int s_Zero; //Field offset: 0x0
 	private static readonly Vector3Int s_One; //Field offset: 0xC
@@ -24,21 +21,18 @@ public struct Vector3Int : T, Action<Object[], nint, nint, int, int, Action<Type
 
 	public int x
 	{
-		[IsReadOnly]
 		 get { } //Length: 8
 		 set { } //Length: 8
 	}
 
 	public int y
 	{
-		[IsReadOnly]
 		 get { } //Length: 8
 		 set { } //Length: 8
 	}
 
 	public int z
 	{
-		[IsReadOnly]
 		 get { } //Length: 8
 		 set { } //Length: 8
 	}
@@ -52,29 +46,22 @@ public struct Vector3Int : T, Action<Object[], nint, nint, int, int, Action<Type
 
 	public Vector3Int(int x, int y, int z) { }
 
-	[IsReadOnly]
 	public bool Equals(in Vector3Int other) { }
 
-	[IsReadOnly]
 	public bool Equals(Vector3Int other) { }
 
-	[IsReadOnly]
 	public override bool Equals(object other) { }
 
 	public static Vector3Int get_one() { }
 
-	[IsReadOnly]
 	public int get_x() { }
 
-	[IsReadOnly]
 	public int get_y() { }
 
-	[IsReadOnly]
 	public int get_z() { }
 
 	public static Vector3Int get_zero() { }
 
-	[IsReadOnly]
 	public override int GetHashCode() { }
 
 	public static Vector3Int Max(Vector3Int lhs, Vector3Int rhs) { }
@@ -99,10 +86,8 @@ public struct Vector3Int : T, Action<Object[], nint, nint, int, int, Action<Type
 
 	public void set_z(int value) { }
 
-	[IsReadOnly]
 	public override string ToString() { }
 
-	[IsReadOnly]
 	public string ToString(string format, IFormatProvider formatProvider) { }
 
 }

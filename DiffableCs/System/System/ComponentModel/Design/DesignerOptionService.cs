@@ -2,10 +2,7 @@ namespace System.ComponentModel.Design;
 
 public abstract class DesignerOptionService
 {
-	[DefaultMember("Item")]
-	[Editor(null, "System.Drawing.Design.UITypeEditor, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a")]
-	[TypeConverter(typeof(DesignerOptionConverter))]
-	public sealed class DesignerOptionCollection : T3
+	public sealed class DesignerOptionCollection : IEquatable<T>
 	{
 		private sealed class EqualityWeakReference : WeakReference
 		{

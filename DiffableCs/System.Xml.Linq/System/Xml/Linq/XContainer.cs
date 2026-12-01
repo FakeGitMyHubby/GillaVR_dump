@@ -59,7 +59,6 @@ public abstract class XContainer : XNode
 
 	internal static string GetStringValue(object value) { }
 
-	[IteratorStateMachine(typeof(<Nodes>d__18))]
 	public IEnumerable<XNode> Nodes() { }
 
 	internal void ReadContentFrom(XmlReader r) { }

@@ -1,6 +1,6 @@
 namespace System.ComponentModel;
 
-public class Container : T3, T
+public class Container : IEquatable<T>, T
 {
 	private sealed class EmptyCustomTypeDescriptor : CustomTypeDescriptor
 	{

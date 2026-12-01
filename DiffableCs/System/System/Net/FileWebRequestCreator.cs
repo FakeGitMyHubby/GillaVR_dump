@@ -1,6 +1,6 @@
 namespace System.Net;
 
-internal class FileWebRequestCreator : T4
+internal class FileWebRequestCreator : T
 {
 
 	internal FileWebRequestCreator() { }

@@ -1,6 +1,5 @@
 namespace UnityEngine.UIElements;
 
-[IsReadOnly]
 public struct DataSourceContextChanged
 {
 	private readonly VisualElement m_TargetElement; //Field offset: 0x0

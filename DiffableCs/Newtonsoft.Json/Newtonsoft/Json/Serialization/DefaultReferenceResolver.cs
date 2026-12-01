@@ -1,8 +1,6 @@
 namespace Newtonsoft.Json.Serialization;
 
-[Nullable(0)]
-[NullableContext(1)]
-internal class DefaultReferenceResolver : T
+internal class DefaultReferenceResolver : KeyValuePair<__Canon, bool>
 {
 	private int _referenceCount; //Field offset: 0x10
 

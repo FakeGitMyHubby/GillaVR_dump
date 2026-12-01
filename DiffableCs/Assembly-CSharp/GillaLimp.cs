@@ -1,10 +1,7 @@
 //Type is in global namespace
 
-[DefaultExecutionOrder(150)]
 public class GillaLimp : MonoBehaviour
 {
-	private const float EaseBack = null; //Field offset: 0x0
-	private const float NoWordAfter = null; //Field offset: 0x0
 	private NetworkApe who; //Field offset: 0x20
 	private ApeAvatarDriver driver; //Field offset: 0x28
 	private GillaCorpse limp; //Field offset: 0x30

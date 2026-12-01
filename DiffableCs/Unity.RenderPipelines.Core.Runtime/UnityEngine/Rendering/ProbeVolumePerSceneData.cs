@@ -1,7 +1,5 @@
 namespace UnityEngine.Rendering;
 
-[AddComponentMenu(null)]
-[ExecuteAlways]
 public class ProbeVolumePerSceneData : MonoBehaviour
 {
 	internal struct ObsoletePerScenarioData
@@ -19,22 +17,11 @@ public class ProbeVolumePerSceneData : MonoBehaviour
 
 	}
 
-	[FormerlySerializedAs("bakingSet")]
-	[SerializeField]
 	internal ProbeVolumeBakingSet serializedBakingSet; //Field offset: 0x20
-	[SerializeField]
 	internal string sceneGUID; //Field offset: 0x28
-	[FormerlySerializedAs("asset")]
-	[SerializeField]
 	internal ObsoleteProbeVolumeAsset obsoleteAsset; //Field offset: 0x30
-	[FormerlySerializedAs("cellSharedDataAsset")]
-	[SerializeField]
 	internal TextAsset obsoleteCellSharedDataAsset; //Field offset: 0x38
-	[FormerlySerializedAs("cellSupportDataAsset")]
-	[SerializeField]
 	internal TextAsset obsoleteCellSupportDataAsset; //Field offset: 0x40
-	[FormerlySerializedAs("serializedScenarios")]
-	[SerializeField]
 	private List<ObsoleteSerializablePerScenarioDataItem> obsoleteSerializedScenarios; //Field offset: 0x48
 
 	public ProbeVolumeBakingSet bakingSet

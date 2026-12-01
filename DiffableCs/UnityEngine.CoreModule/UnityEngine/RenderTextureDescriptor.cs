@@ -2,29 +2,18 @@ namespace UnityEngine;
 
 public struct RenderTextureDescriptor
 {
-	[CompilerGenerated]
 	private int <width>k__BackingField; //Field offset: 0x0
-	[CompilerGenerated]
 	private int <height>k__BackingField; //Field offset: 0x4
-	[CompilerGenerated]
 	private int <msaaSamples>k__BackingField; //Field offset: 0x8
-	[CompilerGenerated]
 	private int <volumeDepth>k__BackingField; //Field offset: 0xC
-	[CompilerGenerated]
 	private int <mipCount>k__BackingField; //Field offset: 0x10
 	private GraphicsFormat _graphicsFormat; //Field offset: 0x14
-	[CompilerGenerated]
 	private GraphicsFormat <stencilFormat>k__BackingField; //Field offset: 0x18
-	[CompilerGenerated]
 	private GraphicsFormat <depthStencilFormat>k__BackingField; //Field offset: 0x1C
-	[CompilerGenerated]
 	private TextureDimension <dimension>k__BackingField; //Field offset: 0x20
-	[CompilerGenerated]
 	private ShadowSamplingMode <shadowSamplingMode>k__BackingField; //Field offset: 0x24
-	[CompilerGenerated]
 	private VRTextureUsage <vrUsage>k__BackingField; //Field offset: 0x28
 	private RenderTextureCreationFlags _flags; //Field offset: 0x2C
-	[CompilerGenerated]
 	private RenderTextureMemoryless <memoryless>k__BackingField; //Field offset: 0x30
 
 	public bool autoGenerateMips
@@ -58,19 +47,13 @@ public struct RenderTextureDescriptor
 
 	public GraphicsFormat depthStencilFormat
 	{
-		[CompilerGenerated]
-		[IsReadOnly]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		 set { } //Length: 8
 	}
 
 	public TextureDimension dimension
 	{
-		[CompilerGenerated]
-		[IsReadOnly]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		 set { } //Length: 8
 	}
 
@@ -94,46 +77,31 @@ public struct RenderTextureDescriptor
 
 	public int height
 	{
-		[CompilerGenerated]
-		[IsReadOnly]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		 set { } //Length: 8
 	}
 
 	public RenderTextureMemoryless memoryless
 	{
-		[CompilerGenerated]
-		[IsReadOnly]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		 set { } //Length: 8
 	}
 
 	public int mipCount
 	{
-		[CompilerGenerated]
-		[IsReadOnly]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		 set { } //Length: 8
 	}
 
 	public int msaaSamples
 	{
-		[CompilerGenerated]
-		[IsReadOnly]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		 set { } //Length: 8
 	}
 
 	public ShadowSamplingMode shadowSamplingMode
 	{
-		[CompilerGenerated]
-		[IsReadOnly]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		 set { } //Length: 8
 	}
 
@@ -145,7 +113,6 @@ public struct RenderTextureDescriptor
 
 	public GraphicsFormat stencilFormat
 	{
-		[CompilerGenerated]
 		 set { } //Length: 8
 	}
 
@@ -169,55 +136,38 @@ public struct RenderTextureDescriptor
 
 	public int volumeDepth
 	{
-		[CompilerGenerated]
-		[IsReadOnly]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		 set { } //Length: 8
 	}
 
 	public VRTextureUsage vrUsage
 	{
-		[CompilerGenerated]
-		[IsReadOnly]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		 set { } //Length: 8
 	}
 
 	public int width
 	{
-		[CompilerGenerated]
-		[IsReadOnly]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		 set { } //Length: 8
 	}
 
-	[ExcludeFromDocs]
 	public RenderTextureDescriptor(int width, int height, GraphicsFormat colorFormat, GraphicsFormat depthStencilFormat, int mipCount) { }
 
-	[ExcludeFromDocs]
 	public RenderTextureDescriptor(int width, int height) { }
 
-	[ExcludeFromDocs]
 	public RenderTextureDescriptor(int width, int height, RenderTextureFormat colorFormat) { }
 
-	[ExcludeFromDocs]
 	public RenderTextureDescriptor(int width, int height, GraphicsFormat colorFormat, GraphicsFormat depthStencilFormat) { }
 
-	[ExcludeFromDocs]
 	public RenderTextureDescriptor(int width, int height, RenderTextureFormat colorFormat, int depthBufferBits) { }
 
-	[ExcludeFromDocs]
 	public RenderTextureDescriptor(int width, int height, RenderTextureFormat colorFormat, int depthBufferBits, int mipCount) { }
 
 	public RenderTextureDescriptor(int width, int height, RenderTextureFormat colorFormat, int depthBufferBits, int mipCount, RenderTextureReadWrite readWrite) { }
 
-	[ExcludeFromDocs]
 	public RenderTextureDescriptor(int width, int height, GraphicsFormat colorFormat, int depthBufferBits) { }
 
-	[ExcludeFromDocs]
 	public RenderTextureDescriptor(int width, int height, GraphicsFormat colorFormat, int depthBufferBits, int mipCount) { }
 
 	public bool get_autoGenerateMips() { }
@@ -228,12 +178,8 @@ public struct RenderTextureDescriptor
 
 	public int get_depthBufferBits() { }
 
-	[CompilerGenerated]
-	[IsReadOnly]
 	public GraphicsFormat get_depthStencilFormat() { }
 
-	[CompilerGenerated]
-	[IsReadOnly]
 	public TextureDimension get_dimension() { }
 
 	public bool get_enableRandomWrite() { }
@@ -242,24 +188,14 @@ public struct RenderTextureDescriptor
 
 	public GraphicsFormat get_graphicsFormat() { }
 
-	[CompilerGenerated]
-	[IsReadOnly]
 	public int get_height() { }
 
-	[CompilerGenerated]
-	[IsReadOnly]
 	public RenderTextureMemoryless get_memoryless() { }
 
-	[CompilerGenerated]
-	[IsReadOnly]
 	public int get_mipCount() { }
 
-	[CompilerGenerated]
-	[IsReadOnly]
 	public int get_msaaSamples() { }
 
-	[CompilerGenerated]
-	[IsReadOnly]
 	public ShadowSamplingMode get_shadowSamplingMode() { }
 
 	public bool get_sRGB() { }
@@ -270,16 +206,10 @@ public struct RenderTextureDescriptor
 
 	public bool get_useMipMap() { }
 
-	[CompilerGenerated]
-	[IsReadOnly]
 	public int get_volumeDepth() { }
 
-	[CompilerGenerated]
-	[IsReadOnly]
 	public VRTextureUsage get_vrUsage() { }
 
-	[CompilerGenerated]
-	[IsReadOnly]
 	public int get_width() { }
 
 	public void set_autoGenerateMips(bool value) { }
@@ -292,10 +222,8 @@ public struct RenderTextureDescriptor
 
 	public void set_depthBufferBits(int value) { }
 
-	[CompilerGenerated]
 	public void set_depthStencilFormat(GraphicsFormat value) { }
 
-	[CompilerGenerated]
 	public void set_dimension(TextureDimension value) { }
 
 	public void set_enableRandomWrite(bool value) { }
@@ -304,24 +232,18 @@ public struct RenderTextureDescriptor
 
 	public void set_graphicsFormat(GraphicsFormat value) { }
 
-	[CompilerGenerated]
 	public void set_height(int value) { }
 
-	[CompilerGenerated]
 	public void set_memoryless(RenderTextureMemoryless value) { }
 
-	[CompilerGenerated]
 	public void set_mipCount(int value) { }
 
-	[CompilerGenerated]
 	public void set_msaaSamples(int value) { }
 
-	[CompilerGenerated]
 	public void set_shadowSamplingMode(ShadowSamplingMode value) { }
 
 	public void set_sRGB(bool value) { }
 
-	[CompilerGenerated]
 	public void set_stencilFormat(GraphicsFormat value) { }
 
 	public void set_useDynamicScale(bool value) { }
@@ -330,13 +252,10 @@ public struct RenderTextureDescriptor
 
 	public void set_useMipMap(bool value) { }
 
-	[CompilerGenerated]
 	public void set_volumeDepth(int value) { }
 
-	[CompilerGenerated]
 	public void set_vrUsage(VRTextureUsage value) { }
 
-	[CompilerGenerated]
 	public void set_width(int value) { }
 
 	private void SetOrClearRenderTextureCreationFlag(bool value, RenderTextureCreationFlags flag) { }

@@ -1,6 +1,5 @@
 namespace UnityEngine;
 
-[NativeHeader("Modules/JSONSerialize/Public/JsonUtility.bindings.h")]
 public static class JsonUtility
 {
 
@@ -8,7 +7,6 @@ public static class JsonUtility
 
 	public static object FromJson(string json, Type type) { }
 
-	[FreeFunction("FromJsonInternal", True, ThrowsException = True, IsThreadSafe = True)]
 	private static object FromJsonInternal(string json, object objectToOverwrite, Type type) { }
 
 	private static object FromJsonInternal_Injected(ref ManagedSpanWrapper json, object objectToOverwrite, Type type) { }
@@ -19,7 +17,6 @@ public static class JsonUtility
 
 	public static string ToJson(object obj, bool prettyPrint) { }
 
-	[FreeFunction("ToJsonInternal", IsThreadSafe = True)]
 	private static string ToJsonInternal(object obj, bool prettyPrint) { }
 
 	private static void ToJsonInternal_Injected(object obj, bool prettyPrint, out ManagedSpanWrapper ret) { }

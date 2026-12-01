@@ -1,6 +1,6 @@
 namespace POpusCodec;
 
-public class OpusEncoder : IEnumerator<TValue>
+public class OpusEncoder : T
 {
 	public const int BitrateMax = null; //Field offset: 0x0
 	private const int RecommendedMaxPacketSize = null; //Field offset: 0x0
@@ -102,7 +102,6 @@ public class OpusEncoder : IEnumerator<TValue>
 
 	private void dataCallback(nint p, int count) { }
 
-	[MonoPInvokeCallback(typeof(System.Action`3<System.IntPtr, System.IntPtr, System.Int32>))]
 	public static void DataCallbackStatic(nint handle, nint p, int count) { }
 
 	public void Dispose() { }

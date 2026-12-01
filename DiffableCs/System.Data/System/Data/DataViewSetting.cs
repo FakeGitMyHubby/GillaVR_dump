@@ -1,6 +1,5 @@
 namespace System.Data;
 
-[TypeConverter(typeof(ExpandableObjectConverter))]
 public class DataViewSetting
 {
 	private DataViewManager _dataViewManager; //Field offset: 0x10

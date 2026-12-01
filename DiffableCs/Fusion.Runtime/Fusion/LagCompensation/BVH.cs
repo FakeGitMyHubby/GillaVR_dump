@@ -1,6 +1,6 @@
 namespace Fusion.LagCompensation;
 
-internal class BVH : Action<Record>
+internal class BVH : T
 {
 	private const float DEFAULT_EXPANSION_FACTOR = null; //Field offset: 0x0
 	private const int DEFAULT_PARENTS_TO_EXPAND = null; //Field offset: 0x0

@@ -1,6 +1,6 @@
 namespace System.Drawing;
 
-public struct SizeF : IEquatable<T>
+public struct SizeF : T
 {
 	private float width; //Field offset: 0x0
 	private float height; //Field offset: 0x4

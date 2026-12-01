@@ -2,7 +2,6 @@ namespace UnityEngine.Rendering.Universal.Internal;
 
 public class FinalBlitPass : ScriptableRenderPass
 {
-	[CompilerGenerated]
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
@@ -68,7 +67,6 @@ public class FinalBlitPass : ScriptableRenderPass
 
 	internal void Render(RenderGraph renderGraph, UniversalCameraData cameraData, UniversalResourceData resourceData, TextureHandle sourceTexture, bool useFullScreenViewport = null) { }
 
-	[Obsolete("Use RTHandles for colorHandle. #from(2022.1) #breakingFrom(2023.1)", True)]
 	public void Setup(RenderTextureDescriptor baseDescriptor, RenderTargetHandle colorHandle) { }
 
 	public void Setup(RenderTextureDescriptor baseDescriptor, RTHandle colorHandle) { }

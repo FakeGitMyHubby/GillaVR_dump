@@ -2,7 +2,7 @@ namespace System.Xml.Schema;
 
 internal sealed class DtdValidator : BaseValidator
 {
-	private class SchemaDatatypeMap : T
+	private class SchemaDatatypeMap : INamedProperties<MaterialDefinition>
 	{
 		private string name; //Field offset: 0x10
 		private DatatypeImplementation type; //Field offset: 0x18

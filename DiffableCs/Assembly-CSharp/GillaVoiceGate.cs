@@ -1,44 +1,64 @@
 //Type is in global namespace
 
-[RequireComponent(typeof(Recorder))]
 public class GillaVoiceGate : MonoBehaviour
 {
-	[CompilerGenerated]
-	private sealed class <Fetching>d__16 : TKey, T, T
+	private sealed class <Fetching>d__21 : T, Func<PlayerRef, PlayerRef>, T
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
-		public GillaVoiceClient <>4__this; //Field offset: 0x20
-		private <>c__DisplayClass16_0 <>8__1; //Field offset: 0x28
+		public GillaVoiceClient client; //Field offset: 0x20
+		private <>c__DisplayClass21_0 <>8__1; //Field offset: 0x28
 
 		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
-			[DebuggerHidden]
 			 get { } //Length: 8
 		}
 
 		private object System.Collections.IEnumerator.Current
 		{
-			[DebuggerHidden]
 			 get { } //Length: 8
 		}
 
-		[DebuggerHidden]
-		public <Fetching>d__16(int <>1__state) { }
+		public <Fetching>d__21(int <>1__state) { }
 
 		private bool MoveNext() { }
 
-		[DebuggerHidden]
 		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
-		[DebuggerHidden]
 		private object System.Collections.IEnumerator.get_Current() { }
 
-		[DebuggerHidden]
 		private void System.Collections.IEnumerator.Reset() { }
 
-		[DebuggerHidden]
 		private void System.IDisposable.Dispose() { }
+
+	}
+
+	private class KeepFloat : Func<Region, string>, T
+	{
+		private readonly int rate; //Field offset: 0x10
+		private readonly int channels; //Field offset: 0x14
+		private readonly Recording to; //Field offset: 0x18
+
+		public KeepFloat(int rate, int channels) { }
+
+		public void Dispose() { }
+
+		public float[] Process(float[] buf) { }
+
+	}
+
+	private class KeepShort : Func<Renderer, ValueTuple<Renderer, Mesh>>, T
+	{
+		private readonly int rate; //Field offset: 0x10
+		private readonly int channels; //Field offset: 0x14
+		private readonly Recording to; //Field offset: 0x18
+		private float[] f; //Field offset: 0x20
+
+		public KeepShort(int rate, int channels) { }
+
+		public void Dispose() { }
+
+		public short[] Process(short[] buf) { }
 
 	}
 

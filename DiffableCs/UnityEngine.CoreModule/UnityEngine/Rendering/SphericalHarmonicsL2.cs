@@ -1,9 +1,6 @@
 namespace UnityEngine.Rendering;
 
-[DefaultMember("Item")]
-[NativeHeader("Runtime/Export/Math/SphericalHarmonicsL2.bindings.h")]
-[UsedByNativeCode]
-public struct SphericalHarmonicsL2 : T
+public struct SphericalHarmonicsL2 : KeyCollection<TKey, TValue>
 {
 	private float shr0; //Field offset: 0x0
 	private float shr1; //Field offset: 0x4
@@ -35,32 +32,24 @@ public struct SphericalHarmonicsL2 : T
 
 	public float Item
 	{
-		[IsReadOnly]
 		 get { } //Length: 328
 		 set { } //Length: 328
 	}
 
-	[IsReadOnly]
 	public override bool Equals(object other) { }
 
-	[IsReadOnly]
 	public bool Equals(SphericalHarmonicsL2 other) { }
 
-	[IsReadOnly]
 	public bool Equals(in SphericalHarmonicsL2 other) { }
 
-	[IsReadOnly]
 	public void Evaluate(Vector3[] directions, Color[] results) { }
 
-	[FreeFunction]
 	private static void EvaluateInternal(in SphericalHarmonicsL2 sh, Vector3[] directions, out Color[] results) { }
 
 	private static void EvaluateInternal_Injected(in SphericalHarmonicsL2 sh, ref ManagedSpanWrapper directions, out BlittableArrayWrapper results) { }
 
-	[IsReadOnly]
 	public float get_Item(int rgb, int coefficient) { }
 
-	[IsReadOnly]
 	public override int GetHashCode() { }
 
 	public static bool op_Equality(SphericalHarmonicsL2 lhs, SphericalHarmonicsL2 rhs) { }

@@ -1,17 +1,14 @@
 namespace System.ComponentModel;
 
-[AttributeUsage(32767)]
 public sealed class BrowsableAttribute : Attribute
 {
 	public static readonly BrowsableAttribute Yes; //Field offset: 0x0
 	public static readonly BrowsableAttribute No; //Field offset: 0x8
 	public static readonly BrowsableAttribute Default; //Field offset: 0x10
-	[CompilerGenerated]
 	private readonly bool <Browsable>k__BackingField; //Field offset: 0x10
 
 	public bool Browsable
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
 	}
 
@@ -21,7 +18,6 @@ public sealed class BrowsableAttribute : Attribute
 
 	public override bool Equals(object obj) { }
 
-	[CompilerGenerated]
 	public bool get_Browsable() { }
 
 	public override int GetHashCode() { }

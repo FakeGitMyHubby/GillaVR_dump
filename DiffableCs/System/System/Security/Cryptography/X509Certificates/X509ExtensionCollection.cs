@@ -1,7 +1,6 @@
 namespace System.Security.Cryptography.X509Certificates;
 
-[DefaultMember("Item")]
-public sealed class X509ExtensionCollection : TCleanupDelegate, T
+public sealed class X509ExtensionCollection : IEqualityComparer<IDebugDisplaySettingsData>, T
 {
 	private static byte[] Empty; //Field offset: 0x0
 	private ArrayList _list; //Field offset: 0x10

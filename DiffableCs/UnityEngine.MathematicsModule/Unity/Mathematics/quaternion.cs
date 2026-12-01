@@ -1,7 +1,6 @@
 namespace Unity.Mathematics;
 
-[Il2CppEagerStaticClassConstruction]
-public struct quaternion : IEquatable<VolumeParameter<RenderingLayerMask>>, T
+public struct quaternion : T, PlayFabRequestEvent<LoginWithSteamRequest>
 {
 	public static readonly quaternion identity; //Field offset: 0x0
 	public float4 value; //Field offset: 0x0

@@ -75,7 +75,6 @@ internal class X509ChainImplMono : X509ChainImpl
 
 	public override void AddStatus(X509ChainStatusFlags error) { }
 
-	[MonoTODO("Not totally RFC3280 compliant, but neither is MS implementation...")]
 	public override bool Build(X509Certificate2 certificate) { }
 
 	private X509ChainStatusFlags BuildChainFrom(X509Certificate2 certificate) { }

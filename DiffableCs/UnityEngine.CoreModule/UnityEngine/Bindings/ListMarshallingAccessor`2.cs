@@ -1,8 +1,6 @@
 namespace UnityEngine.Bindings;
 
-[DefaultMember("Item")]
-[VisibleToOtherModules]
-internal struct ListMarshallingAccessor`2 : AlignOfHelper<UnsafeList<GPUComponentDesc>>
+internal struct ListMarshallingAccessor`2 : T
 {
 	private List<TManagedElementType> list; //Field offset: 0x0
 	private TMarshalledElementType[] array; //Field offset: 0x0

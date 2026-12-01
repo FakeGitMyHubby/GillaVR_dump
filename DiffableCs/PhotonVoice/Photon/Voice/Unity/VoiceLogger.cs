@@ -1,7 +1,5 @@
 namespace Photon.Voice.Unity;
 
-[AddComponentMenu("Photon Voice/Voice Logger")]
-[DisallowMultipleComponent]
 public class VoiceLogger : MonoBehaviour
 {
 	public LogLevel LogLevel; //Field offset: 0x20

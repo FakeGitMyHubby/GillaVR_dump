@@ -1,9 +1,7 @@
 namespace UnityEngine.UIElements;
 
-[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIToolkitAuthoringModule"})]
 internal static class UIElementsRuntimeUtility
 {
-	[CompilerGenerated]
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
@@ -221,7 +219,6 @@ internal static class UIElementsRuntimeUtility
 
 	}
 
-	[CompilerGenerated]
 	private static class <>O
 	{
 		public static Action<bool> <0>__RepaintPanels; //Field offset: 0x0
@@ -238,9 +235,7 @@ internal static class UIElementsRuntimeUtility
 
 	}
 
-	[CompilerGenerated]
 	private static Action<IRuntimePanel> onCreatePanel; //Field offset: 0x0
-	[CompilerGenerated]
 	private static Action<IRuntimePanel> onWillDestroyPanel; //Field offset: 0x8
 	public static readonly ProfilerMarker s_PreUpdatePanelRenderersMarker; //Field offset: 0x10
 	public static readonly ProfilerMarker s_UpdatePanelRenderersMarker; //Field offset: 0x18
@@ -253,36 +248,27 @@ internal static class UIElementsRuntimeUtility
 	private static readonly HashSet<PanelRenderer> s_AllPanelRenderers; //Field offset: 0x48
 	private static readonly HashSet<PanelRenderer> s_DirtyPanelRenderers; //Field offset: 0x50
 	private static int currentOverlayIndex; //Field offset: 0x58
-	[CompilerGenerated]
 	private static Object <activeEventSystem>k__BackingField; //Field offset: 0x60
-	[CompilerGenerated]
 	private static Nullable<bool> <overrideUseDefaultEventSystem>k__BackingField; //Field offset: 0x68
-	[CompilerGenerated]
 	private static bool <autoUpdateEventSystem>k__BackingField; //Field offset: 0x6A
-	[CompilerGenerated]
 	private static UpdateMode <eventSystemUpdateMode>k__BackingField; //Field offset: 0x6C
 	private static DefaultEventSystem s_DefaultEventSystem; //Field offset: 0x70
 	private static List<PanelSettings> s_PotentiallyEmptyPanelSettings; //Field offset: 0x78
 
 	public static event Action<IRuntimePanel> onCreatePanel
 	{
-		[CompilerGenerated]
 		 add { } //Length: 240
-		[CompilerGenerated]
 		 remove { } //Length: 240
 	}
 
 	internal static Object activeEventSystem
 	{
-		[CompilerGenerated]
 		 get { } //Length: 88
-		[CompilerGenerated]
 		private set { } //Length: 96
 	}
 
 	internal static bool autoUpdateEventSystem
 	{
-		[CompilerGenerated]
 		 get { } //Length: 88
 	}
 
@@ -293,13 +279,11 @@ internal static class UIElementsRuntimeUtility
 
 	internal static UpdateMode eventSystemUpdateMode
 	{
-		[CompilerGenerated]
 		 get { } //Length: 88
 	}
 
 	internal static Nullable<bool> overrideUseDefaultEventSystem
 	{
-		[CompilerGenerated]
 		 get { } //Length: 88
 	}
 
@@ -312,7 +296,6 @@ internal static class UIElementsRuntimeUtility
 
 	private static UIElementsRuntimeUtility() { }
 
-	[CompilerGenerated]
 	public static void add_onCreatePanel(Action<IRuntimePanel> value) { }
 
 	internal static void BeginRenderOverlays(int displayIndex) { }
@@ -333,18 +316,14 @@ internal static class UIElementsRuntimeUtility
 
 	internal static Vector2 FlipY(Vector2 p, float displayHeight) { }
 
-	[CompilerGenerated]
 	internal static Object get_activeEventSystem() { }
 
-	[CompilerGenerated]
 	internal static bool get_autoUpdateEventSystem() { }
 
 	internal static DefaultEventSystem get_defaultEventSystem() { }
 
-	[CompilerGenerated]
 	internal static UpdateMode get_eventSystemUpdateMode() { }
 
-	[CompilerGenerated]
 	internal static Nullable<bool> get_overrideUseDefaultEventSystem() { }
 
 	internal static bool get_useDefaultEventSystem() { }
@@ -377,7 +356,6 @@ internal static class UIElementsRuntimeUtility
 
 	public static void RegisterEventSystem(Object eventSystem) { }
 
-	[CompilerGenerated]
 	public static void remove_onCreatePanel(Action<IRuntimePanel> value) { }
 
 	private static void RemoveCachedPanelInternal(EntityId entityId) { }
@@ -400,7 +378,6 @@ internal static class UIElementsRuntimeUtility
 
 	internal static Vector2 ScreenBottomLeftToPanelPosition(Vector2 position, int targetDisplay) { }
 
-	[CompilerGenerated]
 	private static void set_activeEventSystem(Object value) { }
 
 	internal static void SetPanelOrderingDirty() { }

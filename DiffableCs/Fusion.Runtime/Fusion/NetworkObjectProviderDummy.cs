@@ -1,6 +1,6 @@
 namespace Fusion;
 
-public class NetworkObjectProviderDummy : Action<SetDataConnectionActiveResponse>
+public class NetworkObjectProviderDummy : T
 {
 
 	public NetworkObjectProviderDummy() { }

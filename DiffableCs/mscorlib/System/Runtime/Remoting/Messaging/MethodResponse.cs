@@ -1,8 +1,6 @@
 namespace System.Runtime.Remoting.Messaging;
 
-[CLSCompliant(False)]
-[ComVisible(True)]
-public class MethodResponse : T, T, T, T, T
+public class MethodResponse : T, IDictionary<string, KeyValuePair<Type, SetDelegate>>, T, IDictionary<string, JsonSchema>, T
 {
 	private string _methodName; //Field offset: 0x10
 	private string _uri; //Field offset: 0x18

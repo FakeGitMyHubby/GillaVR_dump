@@ -1,7 +1,5 @@
 namespace UnityEngine.UI;
 
-[AddComponentMenu("UI (Canvas)/Raycast Receiver")]
-[RequireComponent(typeof(CanvasRenderer))]
 public class RaycastReceiver : Graphic
 {
 

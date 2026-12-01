@@ -1,6 +1,6 @@
 namespace UnityEngine.Rendering;
 
-internal class GPUResidentContext : IEnumerable<T>
+internal class GPUResidentContext : T
 {
 	private InstanceDataSystem m_InstanceDataSystem; //Field offset: 0x10
 	private LODGroupDataSystem m_LODGroupDataSystem; //Field offset: 0x18

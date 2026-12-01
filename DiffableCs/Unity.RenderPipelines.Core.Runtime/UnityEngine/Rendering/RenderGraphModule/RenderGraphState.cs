@@ -1,6 +1,5 @@
 namespace UnityEngine.Rendering.RenderGraphModule;
 
-[Flags]
 internal enum RenderGraphState : int
 {
 	Idle = null,

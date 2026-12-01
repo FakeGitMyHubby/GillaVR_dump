@@ -1,6 +1,6 @@
 namespace System.Collections.Generic;
 
-internal class EnumEqualityComparer`1 : T
+internal class EnumEqualityComparer`1 : IEnumerable<JToken>
 {
 
 	public EnumEqualityComparer`1() { }

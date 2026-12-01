@@ -8,29 +8,23 @@ internal struct StyleDataRef`1 : T
 		{
 			private class AngleProperty
 			{
-				[CompilerGenerated]
 				private readonly string <Name>k__BackingField; //Field offset: 0x18
-				[CompilerGenerated]
 				private readonly bool <IsReadOnly>k__BackingField; //Field offset: 0x20
 
 				public override bool IsReadOnly
 				{
-					[CompilerGenerated]
 					 get { } //Length: 8
 				}
 
 				public override string Name
 				{
-					[CompilerGenerated]
 					 get { } //Length: 8
 				}
 
 				public AngleProperty() { }
 
-				[CompilerGenerated]
 				public override bool get_IsReadOnly() { }
 
-				[CompilerGenerated]
 				public override string get_Name() { }
 
 				public override Angle GetValue(ref Rotate container) { }
@@ -45,7 +39,6 @@ internal struct StyleDataRef`1 : T
 				{
 					internal class PropertyBag
 					{
-						[CompilerGenerated]
 						private sealed class <>c
 						{
 							public static readonly <>c <>9; //Field offset: 0x0
@@ -616,29 +609,23 @@ internal struct StyleDataRef`1 : T
 
 						private class ValueProperty
 						{
-							[CompilerGenerated]
 							private readonly string <Name>k__BackingField; //Field offset: 0x18
-							[CompilerGenerated]
 							private readonly bool <IsReadOnly>k__BackingField; //Field offset: 0x20
 
 							public override bool IsReadOnly
 							{
-								[CompilerGenerated]
 								 get { } //Length: 8
 							}
 
 							public override string Name
 							{
-								[CompilerGenerated]
 								 get { } //Length: 8
 							}
 
 							public ValueProperty() { }
 
-							[CompilerGenerated]
 							public override bool get_IsReadOnly() { }
 
-							[CompilerGenerated]
 							public override string get_Name() { }
 
 							public override float GetValue(ref Length container) { }
@@ -659,29 +646,23 @@ internal struct StyleDataRef`1 : T
 
 				private class ValueProperty
 				{
-					[CompilerGenerated]
 					private readonly string <Name>k__BackingField; //Field offset: 0x18
-					[CompilerGenerated]
 					private readonly bool <IsReadOnly>k__BackingField; //Field offset: 0x20
 
 					public override bool IsReadOnly
 					{
-						[CompilerGenerated]
 						 get { } //Length: 8
 					}
 
 					public override string Name
 					{
-						[CompilerGenerated]
 						 get { } //Length: 8
 					}
 
 					public ValueProperty() { }
 
-					[CompilerGenerated]
 					public override bool get_IsReadOnly() { }
 
-					[CompilerGenerated]
 					public override string get_Name() { }
 
 					public override float GetValue(ref Ratio container) { }
@@ -725,14 +706,12 @@ internal struct StyleDataRef`1 : T
 
 	public override int GetHashCode() { }
 
-	[IsReadOnly]
 	public T* GetValuePtr() { }
 
 	public bool IsAlive() { }
 
 	public static bool op_Equality(StyleDataRef<T> lhs, StyleDataRef<T> rhs) { }
 
-	[IsReadOnly]
 	public T Read() { }
 
 	public bool ReferenceEquals(StyleDataRef<T> other) { }

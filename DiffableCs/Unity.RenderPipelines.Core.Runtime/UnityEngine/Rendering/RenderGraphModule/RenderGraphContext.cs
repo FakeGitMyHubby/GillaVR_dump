@@ -1,8 +1,6 @@
 namespace UnityEngine.Rendering.RenderGraphModule;
 
-[MovedFrom(True, "UnityEngine.Experimental.Rendering.RenderGraphModule", "UnityEngine.Rendering.RenderGraphModule", null)]
-[Obsolete("RenderGraphContext is deprecated, use RasterGraphContext/ComputeGraphContext/UnsafeGraphContext instead.", True)]
-public struct RenderGraphContext : T
+public struct RenderGraphContext : IEquatable<VolumeParameter<AnimationCurve>>
 {
 	private InternalRenderGraphContext wrappedContext; //Field offset: 0x0
 
@@ -36,7 +34,6 @@ public struct RenderGraphContext : T
 
 	public RenderGraphObjectPool get_renderGraphPool() { }
 
-	[IsReadOnly]
 	public TextureUVOrigin GetTextureUVOrigin(in TextureHandle textureHandle) { }
 
 	private TextureUVOrigin UnityEngine.Rendering.RenderGraphModule.IDerivedRendergraphContext.GetTextureUVOrigin(in TextureHandle textureHandle) { }

@@ -2,27 +2,20 @@ namespace UnityEngine.UIElements;
 
 internal class DefaultEventSystem
 {
-	[CompilerGenerated]
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
 		public static Func<Event, EventBase> <>9__28_0; //Field offset: 0x8
-		[TupleElementNames(new IL2CPP_TYPE_STRING[] {"modifiers", "scrollDelta"})]
 		public static Func<Vector3, Vector3, ValueTuple<EventModifiers, Vector2>, EventBase> <>9__28_1; //Field offset: 0x10
 		public static Func<Vector3, Vector3, Event, EventBase> <>9__28_2; //Field offset: 0x18
-		[TupleElementNames(new IL2CPP_TYPE_STRING[] {"modifiers", "targetDisplay"})]
 		public static Func<Vector3, Vector3, ValueTuple<EventModifiers, Nullable<int>>, EventBase> <>9__29_0; //Field offset: 0x20
-		[TupleElementNames(new IL2CPP_TYPE_STRING[] {"button", "clickCount", "modifiers", "targetDisplay"})]
 		public static Func<Vector3, Vector3, ValueTuple<int, int, EventModifiers, Nullable<int>>, EventBase> <>9__29_1; //Field offset: 0x28
-		[TupleElementNames(new IL2CPP_TYPE_STRING[] {"button", "clickCount", "modifiers", "targetDisplay"})]
 		public static Func<Vector3, Vector3, ValueTuple<int, int, EventModifiers, Nullable<int>>, EventBase> <>9__29_2; //Field offset: 0x30
 		public static Func<LegacyInputProcessor, EventBase> <>9__30_0; //Field offset: 0x38
 		public static Func<LegacyInputProcessor, EventBase> <>9__30_1; //Field offset: 0x40
 		public static Func<LegacyInputProcessor, EventBase> <>9__30_2; //Field offset: 0x48
-		[TupleElementNames(new IL2CPP_TYPE_STRING[] {"touch", "pointerId", "targetDisplay"})]
 		public static Func<Vector3, Vector3, ValueTuple<Touch, int, Nullable<int>>, EventBase> <>9__31_0; //Field offset: 0x50
 		public static Func<Vector3, Vector3, PenData, EventBase> <>9__32_0; //Field offset: 0x58
-		[TupleElementNames(new IL2CPP_TYPE_STRING[] {"direction", "modifiers", "input"})]
 		public static Func<ValueTuple<Direction, EventModifiers, IInput>, EventBase> <>9__39_0; //Field offset: 0x60
 
 		private static <>c() { }
@@ -55,7 +48,6 @@ internal class DefaultEventSystem
 
 	}
 
-	[CompilerGenerated]
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
@@ -68,7 +60,7 @@ internal class DefaultEventSystem
 
 	}
 
-	internal struct FocusBasedEventSequenceContext : T2
+	internal struct FocusBasedEventSequenceContext : IEnumerator<R>
 	{
 		private DefaultEventSystem es; //Field offset: 0x0
 
@@ -80,31 +72,19 @@ internal class DefaultEventSystem
 
 	private class InputForUIProcessor
 	{
-		[CompilerGenerated]
 		private sealed class <>c
 		{
 			public static readonly <>c <>9; //Field offset: 0x0
-			[TupleElementNames(new IL2CPP_TYPE_STRING[] {"pointerEvent", "pointerId", "deltaTime"})]
 			public static Func<Vector3, ValueTuple<PointerEvent, int, float>, EventBase> <>9__9_0; //Field offset: 0x8
-			[TupleElementNames(new IL2CPP_TYPE_STRING[] {"pointerEvent", "pointerId", "deltaTime"})]
 			public static Func<Vector3, ValueTuple<PointerEvent, int, float>, EventBase> <>9__9_1; //Field offset: 0x10
-			[TupleElementNames(new IL2CPP_TYPE_STRING[] {"pointerEvent", "pointerId", "deltaTime"})]
 			public static Func<Vector3, ValueTuple<PointerEvent, int, float>, EventBase> <>9__9_2; //Field offset: 0x18
-			[TupleElementNames(new IL2CPP_TYPE_STRING[] {"pointerEvent", "pointerId", "deltaTime"})]
 			public static Func<Vector3, ValueTuple<PointerEvent, int, float>, EventBase> <>9__9_3; //Field offset: 0x20
-			[TupleElementNames(new IL2CPP_TYPE_STRING[] {"move", "deviceType", "mod"})]
 			public static Func<ValueTuple<Vector2, NavigationDeviceType, EventModifiers>, EventBase> <>9__10_2; //Field offset: 0x28
-			[TupleElementNames(new IL2CPP_TYPE_STRING[] {"direction", "deviceType", "mod"})]
 			public static Func<ValueTuple<Direction, NavigationDeviceType, EventModifiers>, EventBase> <>9__10_3; //Field offset: 0x30
-			[TupleElementNames(new IL2CPP_TYPE_STRING[] {"deviceType", "mod"})]
 			public static Func<ValueTuple<NavigationDeviceType, EventModifiers>, EventBase> <>9__10_0; //Field offset: 0x38
-			[TupleElementNames(new IL2CPP_TYPE_STRING[] {"deviceType", "mod"})]
 			public static Func<ValueTuple<NavigationDeviceType, EventModifiers>, EventBase> <>9__10_1; //Field offset: 0x40
-			[TupleElementNames(new IL2CPP_TYPE_STRING[] {"modifiers", "keyCode"})]
 			public static Func<ValueTuple<EventModifiers, KeyCode>, EventBase> <>9__11_0; //Field offset: 0x48
-			[TupleElementNames(new IL2CPP_TYPE_STRING[] {"modifiers", "keyCode"})]
 			public static Func<ValueTuple<EventModifiers, KeyCode>, EventBase> <>9__11_1; //Field offset: 0x50
-			[TupleElementNames(new IL2CPP_TYPE_STRING[] {"modifiers", "character"})]
 			public static Func<ValueTuple<EventModifiers, char>, EventBase> <>9__12_0; //Field offset: 0x58
 
 			private static <>c() { }
@@ -149,7 +129,6 @@ internal class DefaultEventSystem
 
 		public InputForUIProcessor(DefaultEventSystem eventSystem) { }
 
-		[CompilerGenerated]
 		private EventBase <ProcessPointerEvent>b__9_4(Vector3 panelPosition, ValueTuple<PointerEvent, int, float> t) { }
 
 		private EventModifiers GetModifiers(EventModifiers eventModifiers) { }
@@ -176,7 +155,6 @@ internal class DefaultEventSystem
 
 	internal class LegacyInputProcessor
 	{
-		[CompilerGenerated]
 		private sealed class <>c__DisplayClass14_0
 		{
 			public IMECompositionEvent compositionEvent; //Field offset: 0x10
@@ -255,7 +233,7 @@ internal class DefaultEventSystem
 
 		}
 
-		private class Input : T2
+		private class Input : IEnumerator<T>
 		{
 
 			public bool anyKey
@@ -545,9 +523,9 @@ internal class DefaultEventSystem
 
 	private void RemoveInputProcessor() { }
 
-	internal void SendFocusBasedEvent(Func<TArg, EventBase> evtFactory, TArg arg) { }
+	internal void SendFocusBasedEvent(Func<T, EventBase> evtFactory, T arg) { }
 
-	internal void SendPositionBasedEvent(Vector3 mousePosition, Vector3 delta, int pointerId, Nullable<int> targetDisplay, Func<Vector3, Vector3, TArg, EventBase> evtFactory, TArg arg, bool deselectIfNoTarget = null) { }
+	internal void SendPositionBasedEvent(Vector3 mousePosition, Vector3 delta, int pointerId, Nullable<int> targetDisplay, Func<Vector3, Vector3, T, EventBase> evtFactory, T arg, bool deselectIfNoTarget = null) { }
 
 	internal void SendPositionBasedEvent(Vector3 mousePosition, Vector3 delta, int pointerId, Nullable<int> targetDisplay, Func<Vector3, TArg, EventBase> evtFactory, TArg arg, bool deselectIfNoTarget = null) { }
 

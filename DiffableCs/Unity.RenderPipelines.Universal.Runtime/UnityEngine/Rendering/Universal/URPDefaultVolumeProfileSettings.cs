@@ -1,18 +1,13 @@
 namespace UnityEngine.Rendering.Universal;
 
-[CategoryInfo(Name = "Volume", Order = 0)]
-[SupportedOnRenderPipeline(typeof(UniversalRenderPipelineAsset))]
-public class URPDefaultVolumeProfileSettings : T, AlignOfHelper<Quaternion>
+public class URPDefaultVolumeProfileSettings : KeyValuePair<PlayerRef, __Canon>, T
 {
 	internal enum Version : int
 	{
 		Initial = null,
 	}
 
-	[HideInInspector]
-	[SerializeField]
 	private Version m_Version; //Field offset: 0x10
-	[SerializeField]
 	private VolumeProfile m_VolumeProfile; //Field offset: 0x18
 
 	public int version

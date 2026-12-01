@@ -1,7 +1,6 @@
 namespace System.Data.SqlTypes;
 
-[XmlSchemaProvider("GetXsdType")]
-public struct SqlMoney : FixedList32Bytes<T>, T, FixedList32Bytes<byte>
+public struct SqlMoney : T, LinkedList<Action<A, B, A>>, T
 {
 	internal static readonly int s_iMoneyScale; //Field offset: 0x0
 	private static readonly long s_lTickBase; //Field offset: 0x8

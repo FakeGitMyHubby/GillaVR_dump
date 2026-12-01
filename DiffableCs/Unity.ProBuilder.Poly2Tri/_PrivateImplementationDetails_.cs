@@ -1,6 +1,5 @@
 //Type is in global namespace
 
-[CompilerGenerated]
 internal sealed class <PrivateImplementationDetails>
 {
 	internal struct __StaticArrayInitTypeSize=1405
@@ -8,8 +7,7 @@ internal sealed class <PrivateImplementationDetails>
 
 	}
 
-	[CompilerGenerated]
-	private sealed class <Enumerate>d__10 : IEquatable<T>, T, IEquatable<T>, T, IEquatable<T>
+	private sealed class <Enumerate>d__10 : T, PlayFabRequestEvent<ListMultiplayerServersRequest>, T, PlayFabRequestEvent<ListMultiplayerServersRequest>, T
 	{
 		private int <>1__state; //Field offset: 0x10
 		private bool <>2__current; //Field offset: 0x14
@@ -20,37 +18,28 @@ internal sealed class <PrivateImplementationDetails>
 
 		private bool System.Collections.Generic.IEnumerator<System.Boolean>.Current
 		{
-			[DebuggerHidden]
 			 get { } //Length: 8
 		}
 
 		private object System.Collections.IEnumerator.Current
 		{
-			[DebuggerHidden]
 			 get { } //Length: 40
 		}
 
-		[DebuggerHidden]
 		public <Enumerate>d__10(int <>1__state) { }
 
 		private bool MoveNext() { }
 
-		[DebuggerHidden]
 		private IEnumerator<bool> System.Collections.Generic.IEnumerable<System.Boolean>.GetEnumerator() { }
 
-		[DebuggerHidden]
 		private bool System.Collections.Generic.IEnumerator<System.Boolean>.get_Current() { }
 
-		[DebuggerHidden]
 		private IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
 
-		[DebuggerHidden]
 		private object System.Collections.IEnumerator.get_Current() { }
 
-		[DebuggerHidden]
 		private void System.Collections.IEnumerator.Reset() { }
 
-		[DebuggerHidden]
 		private void System.IDisposable.Dispose() { }
 
 	}

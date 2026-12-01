@@ -1,7 +1,5 @@
 namespace UnityEngine;
 
-[NativeHeader("Runtime/Graphics/GraphicsScriptBindings.h")]
-[NativeHeader("Runtime/Graphics/LineRenderer.h")]
 public sealed class LineRenderer : Renderer
 {
 
@@ -25,7 +23,6 @@ public sealed class LineRenderer : Renderer
 		 set { } //Length: 128
 	}
 
-	[NativeProperty("PositionsCount")]
 	public int positionCount
 	{
 		 set { } //Length: 128
@@ -93,7 +90,6 @@ public sealed class LineRenderer : Renderer
 
 	private static void SetPosition_Injected(nint _unity_self, int index, in Vector3 position) { }
 
-	[FreeFunction(Name = "LineRendererScripting::SetPositions", HasExplicitThis = True)]
 	public void SetPositions(Vector3[] positions) { }
 
 	private static void SetPositions_Injected(nint _unity_self, ref ManagedSpanWrapper positions) { }

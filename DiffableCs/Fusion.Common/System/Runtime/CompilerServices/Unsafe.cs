@@ -3,14 +3,13 @@ namespace System.Runtime.CompilerServices;
 internal static class Unsafe
 {
 
-	public static T Add(ref T source, int elementOffset) { }
+	public static THandler Add(ref THandler source, int elementOffset) { }
 
-	public static TTo As(ref TFrom source) { }
+	public static T As(ref TEncryption source) { }
 
-	[Obsolete("This is likely to give code which will break with a moving GC. Prefer keeping ref or pinning.")]
-	public static void* AsPointer(ref T value) { }
+	public static void* AsPointer(ref TFrom value) { }
 
-	public static T AsRef(void* source) { }
+	public static TTo AsRef(void* source) { }
 
 	public static T AsRef(in T source) { }
 

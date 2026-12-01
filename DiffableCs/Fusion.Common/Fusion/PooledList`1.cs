@@ -1,6 +1,6 @@
 namespace Fusion;
 
-internal struct PooledList`1 : IEnumerator<U>
+internal struct PooledList`1 : T
 {
 	private ArrayPool<T> _pool; //Field offset: 0x0
 	private T[] _array; //Field offset: 0x0
@@ -9,19 +9,16 @@ internal struct PooledList`1 : IEnumerator<U>
 
 	public int Capacity
 	{
-		[IsReadOnly]
 		 get { } //Length: 32
 	}
 
 	public int Count
 	{
-		[IsReadOnly]
 		 get { } //Length: 8
 	}
 
 	public bool IsValid
 	{
-		[IsReadOnly]
 		 get { } //Length: 16
 	}
 
@@ -33,16 +30,12 @@ internal struct PooledList`1 : IEnumerator<U>
 
 	public Span<T> AsSpan() { }
 
-	[Obsolete("Do not call directly. Use Simulation methods, as they do trace references.")]
 	public void Dispose() { }
 
-	[IsReadOnly]
 	public int get_Capacity() { }
 
-	[IsReadOnly]
 	public int get_Count() { }
 
-	[IsReadOnly]
 	public bool get_IsValid() { }
 
 	private void Grow() { }

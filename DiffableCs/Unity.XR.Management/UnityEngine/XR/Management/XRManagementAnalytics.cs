@@ -2,7 +2,7 @@ namespace UnityEngine.XR.Management;
 
 internal static class XRManagementAnalytics
 {
-	private struct BuildEvent : IEquatable<MaterialEffectPlayable>
+	private struct BuildEvent : T
 	{
 		public string buildGuid; //Field offset: 0x0
 		public string buildTarget; //Field offset: 0x8

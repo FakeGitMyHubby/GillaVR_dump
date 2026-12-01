@@ -2,7 +2,6 @@ namespace Fusion;
 
 public static class LogUtils
 {
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass9_0
 	{
 		public ExceptionDispatchInfo edi; //Field offset: 0x10
@@ -13,10 +12,8 @@ public static class LogUtils
 
 	}
 
-	[IsReadOnly]
 	public struct DumpDeferredPtr`1
 	{
-		[CompilerGenerated]
 		private readonly T* <ptr>P; //Field offset: 0x0
 
 		public DumpDeferredPtr`1(T* ptr) { }
@@ -25,10 +22,8 @@ public static class LogUtils
 
 	}
 
-	[IsReadOnly]
 	public struct DumpDeferredStruct`1
 	{
-		[CompilerGenerated]
 		private readonly T <obj>P; //Field offset: 0x0
 
 		public DumpDeferredStruct`1(T obj) { }

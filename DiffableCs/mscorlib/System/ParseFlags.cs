@@ -1,6 +1,5 @@
 namespace System;
 
-[Flags]
 internal enum ParseFlags : int
 {
 	HaveYear = null,

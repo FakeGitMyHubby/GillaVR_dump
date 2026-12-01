@@ -2,16 +2,12 @@ namespace UnityEngine.XR.OpenXR.Features.Interactions;
 
 public class AndroidMouseInteractionProfile : OpenXRInteractionFeature
 {
-	private struct AndroidMouseInteractionState : IComparable<FixedList64Bytes<T>>
+	private struct AndroidMouseInteractionState : T
 	{
 		private const int k_SizeInBytes = null; //Field offset: 0x0
-		[InputControl(layout = "Button", usage = "Click")]
 		public bool click; //Field offset: 0x0
-		[InputControl(layout = "Button", usage = "SecondaryClick")]
 		public bool secondaryClick; //Field offset: 0x1
-		[InputControl(layout = "Button", usage = "TertiaryClick")]
 		public bool tertiaryClick; //Field offset: 0x2
-		[InputControl(layout = "Vector2", usage = "Scroll")]
 		public Vector2 scroll; //Field offset: 0x4
 
 		public FourCC format

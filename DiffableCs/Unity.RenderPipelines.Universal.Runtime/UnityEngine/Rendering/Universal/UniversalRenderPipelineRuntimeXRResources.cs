@@ -1,18 +1,9 @@
 namespace UnityEngine.Rendering.Universal;
 
-[CategoryInfo(Name = "R: Runtime XR", Order = 1000)]
-[HideInInspector]
-[SupportedOnRenderPipeline(typeof(UniversalRenderPipelineAsset))]
-public class UniversalRenderPipelineRuntimeXRResources : T, AlignOfHelper<LODGroupData>
+public class UniversalRenderPipelineRuntimeXRResources : KeyValuePair<PieceKey, __Canon>, T
 {
-	[ResourcePath("Shaders/XR/XROcclusionMesh.shader", 0)]
-	[SerializeField]
 	private Shader m_xrOcclusionMeshPS; //Field offset: 0x10
-	[ResourcePath("Shaders/XR/XRMirrorView.shader", 0)]
-	[SerializeField]
 	private Shader m_xrMirrorViewPS; //Field offset: 0x18
-	[ResourcePath("Shaders/XR/XRMotionVector.shader", 0)]
-	[SerializeField]
 	private Shader m_xrMotionVector; //Field offset: 0x20
 
 	private bool UnityEngine.Rendering.IRenderPipelineGraphicsSettings.isAvailableInPlayerBuild

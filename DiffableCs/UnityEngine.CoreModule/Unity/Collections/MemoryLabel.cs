@@ -1,7 +1,5 @@
 namespace Unity.Collections;
 
-[IsReadOnly]
-[UnityMarshalAs(0, CustomMarshaller = typeof(BindingsMarshaller))]
 public struct MemoryLabel
 {
 	internal enum CountOptions : int
@@ -10,7 +8,6 @@ public struct MemoryLabel
 		MaxCount = null,
 	}
 
-	[NativeDisableUnsafePtrRestriction]
 	internal readonly nint pointer; //Field offset: 0x0
 	internal readonly Allocator allocator; //Field offset: 0x8
 

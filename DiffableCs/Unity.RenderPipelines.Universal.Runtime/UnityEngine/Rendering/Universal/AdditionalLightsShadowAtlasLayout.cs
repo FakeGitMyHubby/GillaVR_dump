@@ -2,7 +2,6 @@ namespace UnityEngine.Rendering.Universal;
 
 internal struct AdditionalLightsShadowAtlasLayout
 {
-	[Flags]
 	private enum SettingsOptions : ushort
 	{
 		None = null,
@@ -13,7 +12,6 @@ internal struct AdditionalLightsShadowAtlasLayout
 
 	internal struct ShadowResolutionRequest
 	{
-		[CompilerGenerated]
 		private struct <>c__DisplayClass4_0`1
 		{
 			public T[] data; //Field offset: 0x0

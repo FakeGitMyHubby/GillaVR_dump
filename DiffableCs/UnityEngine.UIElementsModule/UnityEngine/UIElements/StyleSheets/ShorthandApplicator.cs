@@ -1,6 +1,5 @@
 namespace UnityEngine.UIElements.StyleSheets;
 
-[VisibleToOtherModules]
 internal static class ShorthandApplicator
 {
 	private static List<TimeValue> s_TransitionDelayList; //Field offset: 0x0
@@ -10,7 +9,6 @@ internal static class ShorthandApplicator
 
 	private static ShorthandApplicator() { }
 
-	[CompilerGenerated]
 	internal static void <CompileBackgroundPosition>g__SwapKeyword|15_0(ref BackgroundPositionKeyword a, ref BackgroundPositionKeyword b) { }
 
 	public static void ApplyBackgroundPosition(StylePropertyReader reader, ref ComputedStyle computedStyle) { }

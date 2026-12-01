@@ -1,15 +1,13 @@
 namespace Newtonsoft.Json.Utilities;
 
-[Nullable(0)]
-[NullableContext(1)]
 internal class ThreadSafeStore`2
 {
-	private readonly ConcurrentDictionary<TKey, TValue> _concurrentStore; //Field offset: 0x0
-	private readonly Func<TKey, TValue> _creator; //Field offset: 0x0
+	private readonly ConcurrentDictionary<T1, T2> _concurrentStore; //Field offset: 0x0
+	private readonly Func<T1, T2> _creator; //Field offset: 0x0
 
-	public ThreadSafeStore`2(Func<TKey, TValue> creator) { }
+	public ThreadSafeStore`2(Func<T1, T2> creator) { }
 
-	public TValue Get(TKey key) { }
+	public T2 Get(T1 key) { }
 
 }
 

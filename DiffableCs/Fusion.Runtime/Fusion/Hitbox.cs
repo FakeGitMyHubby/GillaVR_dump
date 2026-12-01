@@ -1,35 +1,16 @@
 namespace Fusion;
 
-[AddComponentMenu("Fusion/Lag Compensation/Hitbox")]
-[HelpURL("https://doc.photonengine.com/fusion/v2/manual/advanced/lag-compensation")]
 public class Hitbox : Behaviour
 {
-	[InlineHelp]
 	public HitboxTypes Type; //Field offset: 0x20
-	[DrawIf("Type", 2, 0, 0, Hide = True)]
-	[InlineHelp]
-	[Unit(16)]
 	public float SphereRadius; //Field offset: 0x24
-	[DrawIf("Type", 3, 0, 0, Hide = True)]
-	[InlineHelp]
-	[Unit(16)]
 	public float CapsuleRadius; //Field offset: 0x28
-	[DrawIf("Type", 1, 0, 0, Hide = True)]
-	[InlineHelp]
 	public Vector3 BoxExtents; //Field offset: 0x2C
-	[DrawIf("Type", 3, 0, 0, Hide = True)]
-	[InlineHelp]
-	[Unit(16)]
 	public float CapsuleExtents; //Field offset: 0x38
-	[DrawIf("Type", Hide = True)]
 	public Vector3 Offset; //Field offset: 0x3C
-	[HideInInspector]
 	public HitboxRoot Root; //Field offset: 0x48
 	internal int _hitboxIndex; //Field offset: 0x50
-	[CompilerGenerated]
-	[DebuggerBrowsable(0)]
 	private int <ColliderIndex>k__BackingField; //Field offset: 0x54
-	[InlineHelp]
 	public Color GizmosColor; //Field offset: 0x58
 	private int _cachedLayerMask; //Field offset: 0x68
 	private Transform _cachedTransform; //Field offset: 0x70
@@ -61,9 +42,7 @@ public class Hitbox : Behaviour
 
 	public int ColliderIndex
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		internal set { } //Length: 8
 	}
 
@@ -106,7 +85,6 @@ public class Hitbox : Behaviour
 
 	internal Vector3 get_CapsuleTopCenter() { }
 
-	[CompilerGenerated]
 	public int get_ColliderIndex() { }
 
 	public bool get_HitboxActive() { }
@@ -119,7 +97,6 @@ public class Hitbox : Behaviour
 
 	public void OnDrawGizmos() { }
 
-	[CompilerGenerated]
 	internal void set_ColliderIndex(int value) { }
 
 	public void set_HitboxActive(bool value) { }

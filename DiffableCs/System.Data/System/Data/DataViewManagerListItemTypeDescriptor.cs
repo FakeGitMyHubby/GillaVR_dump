@@ -1,6 +1,6 @@
 namespace System.Data;
 
-internal sealed class DataViewManagerListItemTypeDescriptor : Fixed2<float>
+internal sealed class DataViewManagerListItemTypeDescriptor : T
 {
 	private DataViewManager _dataViewManager; //Field offset: 0x10
 	private PropertyDescriptorCollection _propsCollection; //Field offset: 0x18

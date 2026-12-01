@@ -1,6 +1,6 @@
 namespace Liv.NativeAudioBridge.Android;
 
-public class NativeAudioPlayerAndroid : T, IEquatable<LoadableScene>
+public class NativeAudioPlayerAndroid : PlayFabRequestEvent<ReportPlayerClientRequest>, T
 {
 	private AndroidJavaObject _javaNativeAudioBridgeClass; //Field offset: 0x10
 

@@ -1,10 +1,9 @@
 namespace Liv.Lck;
 
-internal class LckEventBus : T
+internal class LckEventBus : List<TimeProviderCallback>
 {
 	private readonly Dictionary<Type, Delegate> _delegates; //Field offset: 0x10
 
-	[Preserve]
 	public LckEventBus() { }
 
 	public void AddListener(Action<T> listener) { }

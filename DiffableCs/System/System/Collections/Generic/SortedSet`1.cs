@@ -1,10 +1,7 @@
 namespace System.Collections.Generic;
 
-[DebuggerDisplay("Count = {Count}")]
-[DebuggerTypeProxy(typeof(ICollectionDebugView`1))]
-public class SortedSet`1 : T3, T, T3, T, T4, T, T4, T
+public class SortedSet`1 : T, IEquatable<T>, T, IEquatable<T>, T, IEquatable<T>, T, IEquatable<T>
 {
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass52_0
 	{
 		public int index; //Field offset: 0x0
@@ -17,16 +14,16 @@ public class SortedSet`1 : T3, T, T3, T, T4, T, T4, T
 
 	}
 
-	public struct Enumerator : T, T3, T, T3, T
+	public struct Enumerator : IEquatable<T>, T, IEquatable<T>, T, IEquatable<T>
 	{
-		private static readonly Node<T> s_dummyNode; //Field offset: 0x0
-		private SortedSet<T> _tree; //Field offset: 0x0
+		private static readonly Node<TValue> s_dummyNode; //Field offset: 0x0
+		private SortedSet<TValue> _tree; //Field offset: 0x0
 		private int _version; //Field offset: 0x0
-		private Stack<Node<T>> _stack; //Field offset: 0x0
-		private Node<T> _current; //Field offset: 0x0
+		private Stack<Node<TValue>> _stack; //Field offset: 0x0
+		private Node<TValue> _current; //Field offset: 0x0
 		private bool _reverse; //Field offset: 0x0
 
-		public T Current
+		public TValue Current
 		{
 			 get { } //Length: 56
 		}
@@ -43,13 +40,13 @@ public class SortedSet`1 : T3, T, T3, T, T4, T, T4, T
 
 		private static Enumerator() { }
 
-		internal Enumerator(SortedSet<T> set) { }
+		internal Enumerator(SortedSet<TValue> set) { }
 
-		internal Enumerator(SortedSet<T> set, bool reverse) { }
+		internal Enumerator(SortedSet<TValue> set, bool reverse) { }
 
 		public void Dispose() { }
 
-		public T get_Current() { }
+		public TValue get_Current() { }
 
 		internal bool get_NotStartedOrEnded() { }
 
@@ -71,20 +68,14 @@ public class SortedSet`1 : T3, T, T3, T, T4, T, T4, T
 
 	internal sealed class Node
 	{
-		[CompilerGenerated]
-		private T <Item>k__BackingField; //Field offset: 0x0
-		[CompilerGenerated]
-		private Node<T> <Left>k__BackingField; //Field offset: 0x0
-		[CompilerGenerated]
-		private Node<T> <Right>k__BackingField; //Field offset: 0x0
-		[CompilerGenerated]
+		private TKey <Item>k__BackingField; //Field offset: 0x0
+		private Node<TKey> <Left>k__BackingField; //Field offset: 0x0
+		private Node<TKey> <Right>k__BackingField; //Field offset: 0x0
 		private NodeColor <Color>k__BackingField; //Field offset: 0x0
 
 		public NodeColor Color
 		{
-			[CompilerGenerated]
 			 get { } //Length: 8
-			[CompilerGenerated]
 			 set { } //Length: 8
 		}
 
@@ -108,37 +99,30 @@ public class SortedSet`1 : T3, T, T3, T, T4, T, T4, T
 			 get { } //Length: 16
 		}
 
-		public T Item
+		public TKey Item
 		{
-			[CompilerGenerated]
 			 get { } //Length: 12
-			[CompilerGenerated]
 			 set { } //Length: 20
 		}
 
-		public Node<T> Left
+		public Node<TKey> Left
 		{
-			[CompilerGenerated]
 			 get { } //Length: 8
-			[CompilerGenerated]
 			 set { } //Length: 8
 		}
 
-		public Node<T> Right
+		public Node<TKey> Right
 		{
-			[CompilerGenerated]
 			 get { } //Length: 8
-			[CompilerGenerated]
 			 set { } //Length: 8
 		}
 
-		public Node(T item, NodeColor color) { }
+		public Node(TKey item, NodeColor color) { }
 
 		public void ColorBlack() { }
 
 		public void ColorRed() { }
 
-		[CompilerGenerated]
 		public NodeColor get_Color() { }
 
 		public bool get_Is2Node() { }
@@ -149,57 +133,47 @@ public class SortedSet`1 : T3, T, T3, T, T4, T, T4, T
 
 		public bool get_IsRed() { }
 
-		[CompilerGenerated]
-		public T get_Item() { }
+		public TKey get_Item() { }
 
-		[CompilerGenerated]
-		public Node<T> get_Left() { }
+		public Node<TKey> get_Left() { }
 
-		[CompilerGenerated]
-		public Node<T> get_Right() { }
+		public Node<TKey> get_Right() { }
 
-		public TreeRotation GetRotation(Node<T> current, Node<T> sibling) { }
+		public TreeRotation GetRotation(Node<TKey> current, Node<TKey> sibling) { }
 
-		public Node<T> GetSibling(Node<T> node) { }
+		public Node<TKey> GetSibling(Node<TKey> node) { }
 
-		public static bool IsNonNullRed(Node<T> node) { }
+		public static bool IsNonNullRed(Node<TKey> node) { }
 
-		public static bool IsNullOrBlack(Node<T> node) { }
+		public static bool IsNullOrBlack(Node<TKey> node) { }
 
 		public void Merge2Nodes() { }
 
-		public void ReplaceChild(Node<T> child, Node<T> newChild) { }
+		public void ReplaceChild(Node<TKey> child, Node<TKey> newChild) { }
 
-		public Node<T> Rotate(TreeRotation rotation) { }
+		public Node<TKey> Rotate(TreeRotation rotation) { }
 
-		public Node<T> RotateLeft() { }
+		public Node<TKey> RotateLeft() { }
 
-		public Node<T> RotateLeftRight() { }
+		public Node<TKey> RotateLeftRight() { }
 
-		public Node<T> RotateRight() { }
+		public Node<TKey> RotateRight() { }
 
-		public Node<T> RotateRightLeft() { }
+		public Node<TKey> RotateRightLeft() { }
 
-		[CompilerGenerated]
 		public void set_Color(NodeColor value) { }
 
-		[CompilerGenerated]
-		public void set_Item(T value) { }
+		public void set_Item(TKey value) { }
 
-		[CompilerGenerated]
-		public void set_Left(Node<T> value) { }
+		public void set_Left(Node<TKey> value) { }
 
-		[CompilerGenerated]
-		public void set_Right(Node<T> value) { }
+		public void set_Right(Node<TKey> value) { }
 
 		public void Split4Node() { }
 
 	}
 
-	[DebuggerDisplay("Count = {Count}")]
-	[DebuggerTypeProxy(typeof(DictionaryValueCollectionDebugView`2))]
-	[DefaultMember("Item")]
-	private sealed class ValueList : T3, T, T3, T, T3
+	private sealed class ValueList : T, IEquatable<T>, T, IEquatable<T>, T
 	{
 		private SortedList<TKey, TValue> _dict; //Field offset: 0x0
 

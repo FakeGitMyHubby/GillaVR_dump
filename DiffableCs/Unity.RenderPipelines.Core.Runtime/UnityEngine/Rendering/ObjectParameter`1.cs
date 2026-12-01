@@ -1,6 +1,5 @@
 namespace UnityEngine.Rendering;
 
-[DebuggerDisplay("{m_Value} ({m_OverrideState})")]
 public class ObjectParameter`1
 {
 	public enum DisplayType : int
@@ -9,7 +8,6 @@ public class ObjectParameter`1
 		EnumPopup = null,
 	}
 
-	[CompilerGenerated]
 	private ReadOnlyCollection<VolumeParameter> <parameters>k__BackingField; //Field offset: 0x0
 
 	public sealed override bool overrideState
@@ -20,9 +18,7 @@ public class ObjectParameter`1
 
 	internal ReadOnlyCollection<VolumeParameter> parameters
 	{
-		[CompilerGenerated]
 		 get { } //Length: 36
-		[CompilerGenerated]
 		private set { } //Length: 28
 	}
 
@@ -34,12 +30,10 @@ public class ObjectParameter`1
 
 	public ObjectParameter`1(T value) { }
 
-	[CompilerGenerated]
 	private VolumeParameter <set_value>b__9_2(FieldInfo t) { }
 
 	public sealed override bool get_overrideState() { }
 
-	[CompilerGenerated]
 	internal ReadOnlyCollection<VolumeParameter> get_parameters() { }
 
 	public sealed override T get_value() { }
@@ -48,7 +42,6 @@ public class ObjectParameter`1
 
 	public sealed override void set_overrideState(bool value) { }
 
-	[CompilerGenerated]
 	private void set_parameters(ReadOnlyCollection<VolumeParameter> value) { }
 
 	public sealed override void set_value(T value) { }

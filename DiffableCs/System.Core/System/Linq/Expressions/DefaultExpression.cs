@@ -1,9 +1,7 @@
 namespace System.Linq.Expressions;
 
-[DebuggerTypeProxy(typeof(DefaultExpressionProxy))]
 public sealed class DefaultExpression : Expression
 {
-	[CompilerGenerated]
 	private readonly Type <Type>k__BackingField; //Field offset: 0x10
 
 	public sealed override ExpressionType NodeType
@@ -13,7 +11,6 @@ public sealed class DefaultExpression : Expression
 
 	public sealed override Type Type
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
 	}
 
@@ -23,7 +20,6 @@ public sealed class DefaultExpression : Expression
 
 	public sealed override ExpressionType get_NodeType() { }
 
-	[CompilerGenerated]
 	public sealed override Type get_Type() { }
 
 }

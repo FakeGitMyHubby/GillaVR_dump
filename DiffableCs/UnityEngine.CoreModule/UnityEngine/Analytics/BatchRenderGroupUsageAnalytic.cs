@@ -1,6 +1,5 @@
 namespace UnityEngine.Analytics;
 
-[RequiredByNativeCode(GenerateProxy = True)]
 internal class BatchRenderGroupUsageAnalytic : AnalyticsEventBase
 {
 	public int maxBRGInstance; //Field offset: 0x2C
@@ -10,7 +9,6 @@ internal class BatchRenderGroupUsageAnalytic : AnalyticsEventBase
 
 	public BatchRenderGroupUsageAnalytic() { }
 
-	[RequiredByNativeCode]
 	public static BatchRenderGroupUsageAnalytic CreateBatchRenderGroupUsageAnalytic() { }
 
 }

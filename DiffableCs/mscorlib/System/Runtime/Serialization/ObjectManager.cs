@@ -1,6 +1,5 @@
 namespace System.Runtime.Serialization;
 
-[ComVisible(True)]
 public class ObjectManager
 {
 	private DeserializationEventHandler m_onDeserializationHandler; //Field offset: 0x10

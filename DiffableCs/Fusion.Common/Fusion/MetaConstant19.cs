@@ -1,7 +1,6 @@
 namespace Fusion;
 
-[IsReadOnly]
-public struct MetaConstant19 : IEnumerable<Color>
+public struct MetaConstant19 : T
 {
 
 	public int ExpectedSize

@@ -1,9 +1,5 @@
 namespace UnityEngine;
 
-[NativeHeader("Runtime/Graphics/LOD/LODGroupManager.h")]
-[NativeHeader("Runtime/Graphics/LOD/LODGroup.h")]
-[NativeHeader("Runtime/Graphics/LOD/LODUtility.h")]
-[StaticAccessor("GetLODGroupManager()", 0)]
 public class LODGroup : Component
 {
 
@@ -25,7 +21,6 @@ public class LODGroup : Component
 
 	private static float get_size_Injected(nint _unity_self) { }
 
-	[FreeFunction("GetLODs_Binding", HasExplicitThis = True)]
 	public LOD[] GetLODs() { }
 
 	private static LOD[] GetLODs_Injected(nint _unity_self) { }

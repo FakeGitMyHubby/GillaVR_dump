@@ -2,7 +2,6 @@ namespace UnityEngine.InputSystem;
 
 public abstract class InputBindingComposite
 {
-	[CompilerGenerated]
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
@@ -44,7 +43,6 @@ public abstract class InputBindingComposite
 
 	public static string GetExpectedControlLayoutName(string composite, string part) { }
 
-	[IteratorStateMachine(typeof(<GetPartNames>d__12))]
 	internal static IEnumerable<string> GetPartNames(string composite) { }
 
 	internal static Type GetValueType(string composite) { }

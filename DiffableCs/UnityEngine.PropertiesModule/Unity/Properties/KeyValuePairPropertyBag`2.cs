@@ -1,8 +1,7 @@
 namespace Unity.Properties;
 
-public class KeyValuePairPropertyBag`2 : IEqualityComparer<NetworkObjectGuid>
+public class KeyValuePairPropertyBag`2 : T
 {
-	[CompilerGenerated]
 	private sealed class <>c
 	{
 		public static readonly <>c<TKey, TValue> <>9; //Field offset: 0x0
@@ -17,10 +16,9 @@ public class KeyValuePairPropertyBag`2 : IEqualityComparer<NetworkObjectGuid>
 
 	}
 
-	[IsReadOnly]
-	private struct Enumerable : IEqualityComparer<ConverterKey>, T
+	private struct Enumerable : T, PlayFabRequestEvent<GetEntityItemReviewRequest>
 	{
-		private class ListElementProperty : IEqualityComparer<TKey>
+		private class ListElementProperty : T
 		{
 			internal int m_Index; //Field offset: 0x0
 			internal bool m_IsReadOnly; //Field offset: 0x0
@@ -48,18 +46,18 @@ public class KeyValuePairPropertyBag`2 : IEqualityComparer<NetworkObjectGuid>
 
 			public override string get_Name() { }
 
-			public override TElement GetValue(ref TList container) { }
+			public override TContainer GetValue(ref TContainer container) { }
 
-			public override void SetValue(ref TList container, TElement value) { }
+			public override void SetValue(ref TContainer container, TContainer value) { }
 
 		}
 
-		private readonly TDictionary m_Dictionary; //Field offset: 0x0
-		private readonly KeyValuePairProperty<TDictionary, TKey, TValue> m_Property; //Field offset: 0x0
+		private readonly TKey m_Dictionary; //Field offset: 0x0
+		private readonly KeyValuePairProperty<TKey, TValue, TDictionary> m_Property; //Field offset: 0x0
 
-		public Enumerable(TDictionary dictionary, KeyValuePairProperty<TDictionary, TKey, TValue> property) { }
+		public Enumerable(TKey dictionary, KeyValuePairProperty<TKey, TValue, TDictionary> property) { }
 
-		private IEnumerator<IProperty<TDictionary>> System.Collections.Generic.IEnumerable<Unity.Properties.IProperty<TDictionary>>.GetEnumerator() { }
+		private IEnumerator<IProperty<TKey>> System.Collections.Generic.IEnumerable<Unity.Properties.IProperty<TDictionary>>.GetEnumerator() { }
 
 		private IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
 
@@ -76,7 +74,6 @@ public class KeyValuePairPropertyBag`2 : IEqualityComparer<NetworkObjectGuid>
 
 	public override PropertyCollection<KeyValuePair<TKey, TValue>> GetProperties(ref KeyValuePair<TKey, TValue> container) { }
 
-	[IteratorStateMachine(typeof(<GetPropertiesEnumerable>d__4))]
 	private static IEnumerable<IProperty<KeyValuePair<TKey, TValue>>> GetPropertiesEnumerable() { }
 
 	public bool TryGetProperty(ref KeyValuePair<TKey, TValue> container, string name, out IProperty<KeyValuePair<TKey, TValue>> property) { }

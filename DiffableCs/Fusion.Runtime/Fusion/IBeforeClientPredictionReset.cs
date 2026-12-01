@@ -1,6 +1,6 @@
 namespace Fusion;
 
-public interface IBeforeClientPredictionReset : T
+public interface IBeforeClientPredictionReset : IPropertyAccept<BoundsInt>
 {
 
 	public void BeforeClientPredictionReset() { }

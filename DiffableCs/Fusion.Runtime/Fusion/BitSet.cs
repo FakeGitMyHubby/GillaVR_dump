@@ -1,8 +1,5 @@
 namespace Fusion;
 
-[IsByRefLike]
-[IsReadOnly]
-[Obsolete("Types with embedded references are not supported in this version of your compiler.", True)]
 internal struct BitSet
 {
 	private readonly Span<ulong> _words; //Field offset: 0x0

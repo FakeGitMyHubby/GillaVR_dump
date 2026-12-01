@@ -2,8 +2,6 @@ namespace System.Globalization;
 
 public class UmAlQuraCalendar : Calendar
 {
-	[IsByRefLike]
-	[Obsolete("Types with embedded references are not supported in this version of your compiler.", True)]
 	private struct StringParser
 	{
 		private ReadOnlySpan<char> _str; //Field offset: 0x0

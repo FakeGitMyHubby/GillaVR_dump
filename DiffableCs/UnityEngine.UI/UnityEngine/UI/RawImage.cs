@@ -1,14 +1,8 @@
 namespace UnityEngine.UI;
 
-[AddComponentMenu("UI (Canvas)/Raw Image", 12)]
-[RequireComponent(typeof(CanvasRenderer))]
-[UGUIHelpURL("RawImage")]
 public class RawImage : MaskableGraphic
 {
-	[FormerlySerializedAs("m_Tex")]
-	[SerializeField]
 	private Texture m_Texture; //Field offset: 0xD8
-	[SerializeField]
 	private Rect m_UVRect; //Field offset: 0xE0
 
 	public override Texture mainTexture

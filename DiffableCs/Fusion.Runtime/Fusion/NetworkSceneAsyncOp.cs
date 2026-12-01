@@ -1,9 +1,7 @@
 namespace Fusion;
 
-[IsReadOnly]
-public struct NetworkSceneAsyncOp : Action<UpdatePlayerCustomPropertiesResult>
+public struct NetworkSceneAsyncOp : T
 {
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass18_0
 	{
 		public Action<NetworkSceneAsyncOp> action; //Field offset: 0x10
@@ -19,7 +17,6 @@ public struct NetworkSceneAsyncOp : Action<UpdatePlayerCustomPropertiesResult>
 
 	}
 
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass5_1
 	{
 		public SynchronizationContext capturedContext; //Field offset: 0x10
@@ -31,9 +28,8 @@ public struct NetworkSceneAsyncOp : Action<UpdatePlayerCustomPropertiesResult>
 
 	}
 
-	public struct Awaiter : Action<UpdateInventoryItemsResponse>
+	public struct Awaiter : T
 	{
-		[CompilerGenerated]
 		private sealed class <>c
 		{
 			public static readonly <>c <>9; //Field offset: 0x0
@@ -47,7 +43,6 @@ public struct NetworkSceneAsyncOp : Action<UpdatePlayerCustomPropertiesResult>
 
 		}
 
-		[CompilerGenerated]
 		private sealed class <>c__DisplayClass5_0
 		{
 			public Action continuation; //Field offset: 0x10
@@ -63,13 +58,11 @@ public struct NetworkSceneAsyncOp : Action<UpdatePlayerCustomPropertiesResult>
 
 		public bool IsCompleted
 		{
-			[IsReadOnly]
 			 get { } //Length: 4
 		}
 
 		public Awaiter(in NetworkSceneAsyncOp op) { }
 
-		[IsReadOnly]
 		public bool get_IsCompleted() { }
 
 		public void GetResult() { }
@@ -107,8 +100,6 @@ public struct NetworkSceneAsyncOp : Action<UpdatePlayerCustomPropertiesResult>
 
 	public void AddOnCompleted(Action<NetworkSceneAsyncOp> action) { }
 
-	[AsyncStateMachine(typeof(<CreateDeferredOpTask>d__17))]
-	[DebuggerStepThrough]
 	private static Task CreateDeferredOpTask(SceneRef sceneRef, Task blockingTask, NetworkRunner runner, Func<NetworkRunner, SceneRef, NetworkSceneAsyncOp> op) { }
 
 	public static NetworkSceneAsyncOp FromAsyncOperation(SceneRef sceneRef, AsyncOperation asyncOp) { }

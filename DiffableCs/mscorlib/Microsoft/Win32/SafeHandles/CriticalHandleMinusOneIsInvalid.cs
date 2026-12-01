@@ -8,7 +8,6 @@ public abstract class CriticalHandleMinusOneIsInvalid : CriticalHandle
 		 get { } //Length: 56
 	}
 
-	[ReliabilityContract(3, 1)]
 	protected CriticalHandleMinusOneIsInvalid() { }
 
 	public override bool get_IsInvalid() { }

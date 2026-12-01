@@ -2,13 +2,9 @@ namespace TMPro;
 
 public struct MarkToMarkAdjustmentRecord
 {
-	[SerializeField]
 	private uint m_BaseMarkGlyphID; //Field offset: 0x0
-	[SerializeField]
 	private GlyphAnchorPoint m_BaseMarkGlyphAnchorPoint; //Field offset: 0x4
-	[SerializeField]
 	private uint m_CombiningMarkGlyphID; //Field offset: 0xC
-	[SerializeField]
 	private MarkPositionAdjustment m_CombiningMarkPositionAdjustment; //Field offset: 0x10
 
 	public GlyphAnchorPoint baseMarkGlyphAnchorPoint

@@ -1,6 +1,6 @@
 namespace Fusion;
 
-public interface IInputAuthorityLost : Action<InputActionAsset>
+public interface IInputAuthorityLost : T
 {
 
 	public void InputAuthorityLost() { }

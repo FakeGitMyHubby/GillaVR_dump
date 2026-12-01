@@ -1,6 +1,6 @@
 namespace System.Security.Cryptography;
 
-public sealed class AesGcm : T
+public sealed class AesGcm : IDataReader<T>
 {
 
 	public static KeySizes NonceByteSizes

@@ -1,15 +1,9 @@
 namespace UnityEngine.ProBuilder.Shapes;
 
-[Shape("Cylinder")]
 public class Cylinder : Shape
 {
-	[Range(3, 64)]
-	[SerializeField]
 	private int m_AxisDivisions; //Field offset: 0x10
-	[Min(0)]
-	[SerializeField]
 	private int m_HeightCuts; //Field offset: 0x14
-	[SerializeField]
 	private bool m_Smooth; //Field offset: 0x18
 
 	public Cylinder() { }

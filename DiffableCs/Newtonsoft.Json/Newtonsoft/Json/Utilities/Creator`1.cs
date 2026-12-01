@@ -9,7 +9,6 @@ internal delegate Creator`1
 
 	public virtual T EndInvoke(IAsyncResult result) { }
 
-	[NullableContext(1)]
 	public virtual T Invoke() { }
 
 }

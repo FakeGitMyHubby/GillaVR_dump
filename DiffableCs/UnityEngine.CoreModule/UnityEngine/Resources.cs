@@ -1,18 +1,14 @@
 namespace UnityEngine;
 
-[NativeHeader("Runtime/Export/Resources/Resources.bindings.h")]
-[NativeHeader("Runtime/Misc/ResourceManagerUtility.h")]
 public sealed class Resources
 {
 
 	internal static T[] ConvertObjects(Object[] rawObjects) { }
 
-	[FreeFunction("Resources_Bindings::DoesObjectWithInstanceIDExist", IsThreadSafe = True)]
 	public static bool EntityIdIsValid(EntityId entityId) { }
 
 	private static bool EntityIdIsValid_Injected(in EntityId entityId) { }
 
-	[FreeFunction("Resources_Bindings::InstanceIDToObject")]
 	public static Object EntityIdToObject(EntityId entityId) { }
 
 	private static nint EntityIdToObject_Injected(in EntityId entityId) { }
@@ -21,8 +17,6 @@ public sealed class Resources
 
 	public static T[] FindObjectsOfTypeAll() { }
 
-	[FreeFunction("GetScriptingBuiltinResource", ThrowsException = True)]
-	[TypeInferenceRule(0)]
 	public static Object GetBuiltinResource(Type type, string path) { }
 
 	public static T GetBuiltinResource(string path) { }

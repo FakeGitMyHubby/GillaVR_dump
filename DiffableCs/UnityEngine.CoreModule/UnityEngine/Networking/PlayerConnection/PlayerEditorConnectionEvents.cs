@@ -2,7 +2,6 @@ namespace UnityEngine.Networking.PlayerConnection;
 
 internal class PlayerEditorConnectionEvents
 {
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass21_0
 	{
 		public bool msgReceived; //Field offset: 0x10
@@ -27,12 +26,9 @@ internal class PlayerEditorConnectionEvents
 
 	}
 
-	[SerializeField]
 	private List<MessageTypeSubscribers> m_MessageTypeSubscribers; //Field offset: 0x10
 	private Dictionary<Guid, MessageTypeSubscribers> m_SubscriberLookup; //Field offset: 0x18
-	[SerializeField]
 	public ConnectionChangeEvent connectionEvent; //Field offset: 0x20
-	[SerializeField]
 	public ConnectionChangeEvent disconnectionEvent; //Field offset: 0x28
 
 	public IReadOnlyList<MessageTypeSubscribers> messageTypeSubscribers

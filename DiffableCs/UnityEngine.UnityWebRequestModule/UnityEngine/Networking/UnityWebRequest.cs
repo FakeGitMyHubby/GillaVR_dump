@@ -1,7 +1,6 @@
 namespace UnityEngine.Networking;
 
-[NativeHeader("Modules/UnityWebRequest/Public/UnityWebRequest.h")]
-public class UnityWebRequest : IEquatable<AnimationClipPlayable>
+public class UnityWebRequest : T
 {
 	internal static class BindingsMarshaller
 	{
@@ -78,11 +77,8 @@ public class UnityWebRequest : IEquatable<AnimationClipPlayable>
 	internal UploadHandler m_UploadHandler; //Field offset: 0x20
 	internal CertificateHandler m_CertificateHandler; //Field offset: 0x28
 	internal Uri m_Uri; //Field offset: 0x30
-	[CompilerGenerated]
 	private bool <disposeCertificateHandlerOnDispose>k__BackingField; //Field offset: 0x38
-	[CompilerGenerated]
 	private bool <disposeDownloadHandlerOnDispose>k__BackingField; //Field offset: 0x39
-	[CompilerGenerated]
 	private bool <disposeUploadHandlerOnDispose>k__BackingField; //Field offset: 0x3A
 
 	public CertificateHandler certificateHandler
@@ -92,25 +88,19 @@ public class UnityWebRequest : IEquatable<AnimationClipPlayable>
 
 	public bool disposeCertificateHandlerOnDispose
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		 set { } //Length: 8
 	}
 
 	public bool disposeDownloadHandlerOnDispose
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		 set { } //Length: 8
 	}
 
 	public bool disposeUploadHandlerOnDispose
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		 set { } //Length: 8
 	}
 
@@ -127,7 +117,6 @@ public class UnityWebRequest : IEquatable<AnimationClipPlayable>
 
 	public bool isModifiable
 	{
-		[NativeMethod("IsModifiable")]
 		 get { } //Length: 80
 	}
 
@@ -143,7 +132,6 @@ public class UnityWebRequest : IEquatable<AnimationClipPlayable>
 
 	public Result result
 	{
-		[NativeMethod("GetResult")]
 		 get { } //Length: 80
 	}
 
@@ -169,17 +157,14 @@ public class UnityWebRequest : IEquatable<AnimationClipPlayable>
 
 	public UnityWebRequest(string url) { }
 
-	[NativeMethod(IsThreadSafe = True)]
 	public void Abort() { }
 
 	private static void Abort_Injected(nint _unity_self) { }
 
-	[NativeMethod(ThrowsException = True)]
 	internal UnityWebRequestAsyncOperation BeginWebRequest() { }
 
 	private static nint BeginWebRequest_Injected(nint _unity_self) { }
 
-	[NativeMethod(ThrowsException = True)]
 	internal static nint Create() { }
 
 	public void Dispose() { }
@@ -192,20 +177,16 @@ public class UnityWebRequest : IEquatable<AnimationClipPlayable>
 
 	public CertificateHandler get_certificateHandler() { }
 
-	[CompilerGenerated]
 	public bool get_disposeCertificateHandlerOnDispose() { }
 
-	[CompilerGenerated]
 	public bool get_disposeDownloadHandlerOnDispose() { }
 
-	[CompilerGenerated]
 	public bool get_disposeUploadHandlerOnDispose() { }
 
 	public DownloadHandler get_downloadHandler() { }
 
 	public string get_error() { }
 
-	[NativeMethod("IsModifiable")]
 	public bool get_isModifiable() { }
 
 	private static bool get_isModifiable_Injected(nint _unity_self) { }
@@ -214,7 +195,6 @@ public class UnityWebRequest : IEquatable<AnimationClipPlayable>
 
 	private static long get_responseCode_Injected(nint _unity_self) { }
 
-	[NativeMethod("GetResult")]
 	public Result get_result() { }
 
 	private static Result get_result_Injected(nint _unity_self) { }
@@ -225,7 +205,6 @@ public class UnityWebRequest : IEquatable<AnimationClipPlayable>
 
 	private static UnityWebRequestError GetError_Injected(nint _unity_self) { }
 
-	[VisibleToOtherModules]
 	internal static string GetHTTPStatusString(long responseCode) { }
 
 	private static void GetHTTPStatusString_Injected(long responseCode, out ManagedSpanWrapper ret) { }
@@ -234,8 +213,6 @@ public class UnityWebRequest : IEquatable<AnimationClipPlayable>
 
 	private static void GetResponseHeader_Injected(nint _unity_self, ref ManagedSpanWrapper name, out ManagedSpanWrapper ret) { }
 
-	[NativeConditional("ENABLE_UNITYWEBREQUEST")]
-	[NativeMethod(IsThreadSafe = True)]
 	private static string GetWebErrorString(UnityWebRequestError err) { }
 
 	private static void GetWebErrorString_Injected(UnityWebRequestError err, out ManagedSpanWrapper ret) { }
@@ -248,7 +225,6 @@ public class UnityWebRequest : IEquatable<AnimationClipPlayable>
 
 	internal void InternalSetMethod(UnityWebRequestMethod methodType) { }
 
-	[NativeMethod("SetRequestHeader")]
 	internal UnityWebRequestError InternalSetRequestHeader(string name, string value) { }
 
 	private static UnityWebRequestError InternalSetRequestHeader_Injected(nint _unity_self, ref ManagedSpanWrapper name, ref ManagedSpanWrapper value) { }
@@ -257,20 +233,16 @@ public class UnityWebRequest : IEquatable<AnimationClipPlayable>
 
 	public static UnityWebRequest Put(string uri, byte[] bodyData) { }
 
-	[NativeMethod(IsThreadSafe = True)]
 	private void Release() { }
 
 	private static void Release_Injected(nint _unity_self) { }
 
 	public UnityWebRequestAsyncOperation SendWebRequest() { }
 
-	[CompilerGenerated]
 	public void set_disposeCertificateHandlerOnDispose(bool value) { }
 
-	[CompilerGenerated]
 	public void set_disposeDownloadHandlerOnDispose(bool value) { }
 
-	[CompilerGenerated]
 	public void set_disposeUploadHandlerOnDispose(bool value) { }
 
 	public void set_downloadHandler(DownloadHandler value) { }

@@ -1,6 +1,6 @@
 namespace Liv.NGFX;
 
-public class NativeRenderBuffer : T
+public class NativeRenderBuffer : List<string>
 {
 	public enum Format : int
 	{

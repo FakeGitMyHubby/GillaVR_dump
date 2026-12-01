@@ -1,6 +1,5 @@
 namespace System.Xml.Schema;
 
-[DefaultMember("Item")]
 internal class SymbolsDictionary
 {
 	private int last; //Field offset: 0x10

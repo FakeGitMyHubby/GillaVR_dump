@@ -1,10 +1,6 @@
 namespace Unity.Hierarchy;
 
-[NativeHeader("Modules/HierarchyCore/Public/Hierarchy.h")]
-[NativeHeader("Modules/HierarchyCore/HierarchyBindings.h")]
-[NativeHeader("Modules/HierarchyCore/Public/HierarchyNodeTypeHandlerBase.h")]
-[RequiredByNativeCode]
-public sealed class Hierarchy : T
+public sealed class Hierarchy : PlayFabRequestEvent<PurchaseItemRequest>
 {
 	internal static class BindingsMarshaller
 	{
@@ -13,7 +9,7 @@ public sealed class Hierarchy : T
 
 	}
 
-	public struct Enumerator : T
+	public struct Enumerator : PlayFabRequestEvent<PurchaseInventoryItemsRequest>
 	{
 		private readonly nint[] m_Handlers; //Field offset: 0x0
 		private readonly int m_Count; //Field offset: 0x8
@@ -38,15 +34,12 @@ public sealed class Hierarchy : T
 	private readonly nint m_RootPtr; //Field offset: 0x18
 	private readonly nint m_VersionPtr; //Field offset: 0x20
 	private readonly bool m_IsOwner; //Field offset: 0x28
-	[CompilerGenerated]
 	private HandlerCreatedEventHandler HandlerCreated; //Field offset: 0x30
 
 	private Hierarchy(nint nativePtr, nint rootPtr, nint versionPtr) { }
 
-	[RequiredByNativeCode]
 	private static nint CreateHierarchy(nint nativePtr, nint rootPtr, nint versionPtr) { }
 
-	[FreeFunction("HierarchyBindings::Destroy", IsThreadSafe = True)]
 	private static void Destroy(nint nativePtr) { }
 
 	public void Dispose() { }
@@ -59,19 +52,14 @@ public sealed class Hierarchy : T
 
 	internal static Hierarchy FromIntPtr(nint handlePtr) { }
 
-	[FreeFunction("HierarchyBindings::GetNodeTypeHandlersBaseCount", HasExplicitThis = True, IsThreadSafe = True)]
-	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEngine.HierarchyModule"})]
 	internal int GetNodeTypeHandlersBaseCount() { }
 
 	private static int GetNodeTypeHandlersBaseCount_Injected(nint _unity_self) { }
 
-	[FreeFunction("HierarchyBindings::GetNodeTypeHandlersBaseSpan", HasExplicitThis = True, IsThreadSafe = True, ThrowsException = True)]
-	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEngine.HierarchyModule"})]
 	internal int GetNodeTypeHandlersBaseSpan(Span<nint> outHandlers) { }
 
 	private static int GetNodeTypeHandlersBaseSpan_Injected(nint _unity_self, ref ManagedSpanWrapper outHandlers) { }
 
-	[RequiredByNativeCode]
 	private static void InvokeHandlerCreated(nint hierarchyPtr, nint handlerPtr) { }
 
 }

@@ -1,6 +1,5 @@
 namespace UnityEngine.Rendering;
 
-[GenerateHLSL(0, True, False, False, 1, False, False, False, -1, ".\\Library\\PackageCache\\com.unity.render-pipelines.core@9fe9377312a8\\Runtime\\Lighting\\ProbeVolume\\ShaderVariablesProbeVolumes.cs", needAccessors = False, generateCBuffer = True, constantRegister = 6)]
 internal struct ShaderVariablesProbeVolumes
 {
 	public Vector4 _Offset_LayerCount; //Field offset: 0x0

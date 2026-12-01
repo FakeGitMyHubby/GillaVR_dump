@@ -1,7 +1,6 @@
 namespace Fusion;
 
-[IsReadOnly]
-public struct MetaConstant99 : IEnumerable<LckCaptureError>
+public struct MetaConstant99 : T
 {
 
 	public int ExpectedSize

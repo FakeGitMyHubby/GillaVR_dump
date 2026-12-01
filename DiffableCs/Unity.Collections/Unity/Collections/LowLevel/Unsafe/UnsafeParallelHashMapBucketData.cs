@@ -1,6 +1,5 @@
 namespace Unity.Collections.LowLevel.Unsafe;
 
-[GenerateTestsForBurstCompatibility]
 public struct UnsafeParallelHashMapBucketData
 {
 	public readonly byte* values; //Field offset: 0x0

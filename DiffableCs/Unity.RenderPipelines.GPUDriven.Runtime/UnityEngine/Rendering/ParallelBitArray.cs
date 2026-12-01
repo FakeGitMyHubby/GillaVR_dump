@@ -1,6 +1,6 @@
 namespace UnityEngine.Rendering;
 
-internal struct ParallelBitArray : T
+internal struct ParallelBitArray : List<XmlSchemaObjectEntry>
 {
 	private Allocator m_Allocator; //Field offset: 0x0
 	private NativeArray<long> m_Bits; //Field offset: 0x8

@@ -1,6 +1,6 @@
 namespace SouthPointe.Serialization.MessagePack;
 
-public class UriHandler : T
+public class UriHandler : PlayFabRequestEvent<ListBuildAliasesRequest>
 {
 	private readonly SerializationContext context; //Field offset: 0x10
 	private ITypeHandler stringHandler; //Field offset: 0x18

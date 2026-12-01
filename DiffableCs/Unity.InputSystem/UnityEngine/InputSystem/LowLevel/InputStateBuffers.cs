@@ -2,7 +2,7 @@ namespace UnityEngine.InputSystem.LowLevel;
 
 internal struct InputStateBuffers
 {
-	private class StateChangeMonitorDelegate : <Gen>d__9<bool>
+	private class StateChangeMonitorDelegate : T
 	{
 		public Action<InputControl, double, InputEventPtr, long> valueChangeCallback; //Field offset: 0x10
 		public Action<InputControl, double, long, int> timerExpiredCallback; //Field offset: 0x18

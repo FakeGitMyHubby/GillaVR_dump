@@ -1,7 +1,5 @@
 namespace System.Dynamic;
 
-[DebuggerDisplay("{DebugView}")]
-[DebuggerTypeProxy(typeof(BindingRestrictionsProxy))]
 public abstract class BindingRestrictions
 {
 	private struct AndNode
@@ -53,7 +51,7 @@ public abstract class BindingRestrictions
 
 	private sealed class TestBuilder
 	{
-		private class Enumerator : T, IComparable<T>, T
+		private class Enumerator : List<Rect>, T, List<RectInt>
 		{
 			private readonly ReadOnlyCollectionBuilder<T> _builder; //Field offset: 0x0
 			private readonly int _version; //Field offset: 0x0

@@ -1,6 +1,5 @@
 namespace System.Data;
 
-[DefaultMember("Item")]
 internal sealed class RecordManager
 {
 	private readonly DataTable _table; //Field offset: 0x10

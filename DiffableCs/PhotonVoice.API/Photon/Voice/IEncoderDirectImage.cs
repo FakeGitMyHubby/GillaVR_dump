@@ -1,6 +1,6 @@
 namespace Photon.Voice;
 
-public interface IEncoderDirectImage : IEnumerator<Expression>, T, IEnumerator<GameObject>
+public interface IEncoderDirectImage : T, PlayFabRequestEvent<CancelAllServerBackfillTicketsForPlayerRequest>, T
 {
 
 	public ImageFormat ImageFormat

@@ -1,6 +1,5 @@
 namespace System;
 
-[ComVisible(True)]
 public class TypeLoadException : SystemException, T
 {
 	private string ClassName; //Field offset: 0x90

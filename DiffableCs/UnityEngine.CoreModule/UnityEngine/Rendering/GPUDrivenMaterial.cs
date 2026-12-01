@@ -1,6 +1,5 @@
 namespace UnityEngine.Rendering;
 
-[UsedByNativeCode]
 internal struct GPUDrivenMaterial
 {
 	public BatchMaterialID materialID; //Field offset: 0x0

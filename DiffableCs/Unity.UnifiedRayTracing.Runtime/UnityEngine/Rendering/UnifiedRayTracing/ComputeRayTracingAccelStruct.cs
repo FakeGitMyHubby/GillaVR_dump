@@ -1,6 +1,6 @@
 namespace UnityEngine.Rendering.UnifiedRayTracing;
 
-internal class ComputeRayTracingAccelStruct : IEnumerator<UxmlAsset>, T
+internal class ComputeRayTracingAccelStruct : T, PlayFabRequestEvent<DeleteGroupRequest>
 {
 	public struct Allocation
 	{
@@ -10,20 +10,17 @@ internal class ComputeRayTracingAccelStruct : IEnumerator<UxmlAsset>, T
 
 		public bool valid
 		{
-			[IsReadOnly]
 			 get { } //Length: 16
 		}
 
 		private static Allocation() { }
 
-		[IsReadOnly]
 		public bool get_valid() { }
 
 	}
 
 	private sealed class RadeonRaysInstance
 	{
-		[TupleElementNames(new IL2CPP_TYPE_STRING[] {"mesh", "subMeshIndex"})]
 		public ValueTuple<int, int> geomKey; //Field offset: 0x10
 		public MeshBlas blas; //Field offset: 0x18
 		public uint instanceMask; //Field offset: 0x20
@@ -49,7 +46,6 @@ internal class ComputeRayTracingAccelStruct : IEnumerator<UxmlAsset>, T
 	private readonly RadeonRaysAPI m_RadeonRaysAPI; //Field offset: 0x18
 	private readonly BuildFlags m_BuildFlags; //Field offset: 0x20
 	private readonly ReferenceCounter m_Counter; //Field offset: 0x28
-	[TupleElementNames(new IL2CPP_TYPE_STRING[] {"mesh", "subMeshIndex"})]
 	private readonly Dictionary<ValueTuple<int, int>, MeshBlas> m_Blases; //Field offset: 0x30
 	internal BlockAllocator m_BlasAllocator; //Field offset: 0x38
 	private GraphicsBuffer m_BlasBuffer; //Field offset: 0x58
@@ -96,7 +92,6 @@ internal class ComputeRayTracingAccelStruct : IEnumerator<UxmlAsset>, T
 
 	private void BuildTopLevelAccelStruct(CommandBuffer cmd, GraphicsBuffer scratchBuffer) { }
 
-	[Conditional("UNITY_ASSERTIONS")]
 	private void CheckInstanceHandleIsValid(int instanceHandle) { }
 
 	public void ClearInstances() { }

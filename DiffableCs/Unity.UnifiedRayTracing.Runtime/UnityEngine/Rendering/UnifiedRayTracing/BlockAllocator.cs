@@ -1,6 +1,6 @@
 namespace UnityEngine.Rendering.UnifiedRayTracing;
 
-internal struct BlockAllocator : T
+internal struct BlockAllocator : PlayFabRequestEvent<DeleteGoogleRequest>
 {
 	public struct Block
 	{

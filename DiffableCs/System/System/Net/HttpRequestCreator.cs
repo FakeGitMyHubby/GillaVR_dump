@@ -1,6 +1,6 @@
 namespace System.Net;
 
-internal class HttpRequestCreator : T
+internal class HttpRequestCreator : IEquatable<T>
 {
 
 	internal HttpRequestCreator() { }

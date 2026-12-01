@@ -17,7 +17,6 @@ internal class LagCompensationStatisticsManager
 
 	internal LagCompensationStatisticsManager() { }
 
-	[Conditional("DEBUG")]
 	internal void FinishPendingSnapshot() { }
 
 	public LagCompensationStatisticsSnapshot get_CompletedSnapshot() { }

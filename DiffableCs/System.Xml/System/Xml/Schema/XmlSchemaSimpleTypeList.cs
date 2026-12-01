@@ -6,21 +6,18 @@ public class XmlSchemaSimpleTypeList : XmlSchemaSimpleTypeContent
 	private XmlSchemaSimpleType itemType; //Field offset: 0x58
 	private XmlSchemaSimpleType baseItemType; //Field offset: 0x60
 
-	[XmlIgnore]
 	public XmlSchemaSimpleType BaseItemType
 	{
 		 get { } //Length: 8
 		 set { } //Length: 8
 	}
 
-	[XmlElement("simpleType", typeof(XmlSchemaSimpleType))]
 	public XmlSchemaSimpleType ItemType
 	{
 		 get { } //Length: 8
 		 set { } //Length: 8
 	}
 
-	[XmlAttribute("itemType")]
 	public XmlQualifiedName ItemTypeName
 	{
 		 get { } //Length: 8

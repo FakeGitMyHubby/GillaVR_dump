@@ -1,6 +1,6 @@
 namespace Fusion;
 
-public class NetworkPrefabSourceStatic : T, Func<GillaSplashPool, Hall>
+public class NetworkPrefabSourceStatic : List<GillaWounds>, T
 {
 	public NetworkObjectGuid AssetGuid; //Field offset: 0x18
 	public string AssetPath; //Field offset: 0x28

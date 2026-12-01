@@ -2,7 +2,6 @@ namespace System.Threading;
 
 internal class OSSpecificSynchronizationContext : SynchronizationContext
 {
-	[Flags]
 	internal enum CaptureOptions : int
 	{
 		None = null,
@@ -43,7 +42,6 @@ internal class OSSpecificSynchronizationContext : SynchronizationContext
 
 	private static object GetOSContext() { }
 
-	[MonoPInvokeCallback(typeof(InvocationEntryDelegate))]
 	private static void InvocationEntry(nint arg) { }
 
 	public override void Post(SendOrPostCallback d, object state) { }

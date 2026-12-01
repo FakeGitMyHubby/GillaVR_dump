@@ -1,8 +1,5 @@
 namespace UnityEngine;
 
-[NativeClass("UI::RectTransform")]
-[NativeHeader("Runtime/Transform/RectTransform.h")]
-[UIModuleHelpURL("class-RectTransform")]
 public sealed class RectTransform : Transform
 {
 	public enum Axis : int
@@ -11,7 +8,7 @@ public sealed class RectTransform : Transform
 		Vertical = null,
 	}
 
-	private class ScriptingCoreDebugForIl2AndMonoCpp : AlignOfHelper<UnsafeList<DrawInstance>>
+	private class ScriptingCoreDebugForIl2AndMonoCpp : T
 	{
 
 		public ScriptingCoreDebugForIl2AndMonoCpp() { }
@@ -30,14 +27,11 @@ public sealed class RectTransform : Transform
 
 	}
 
-	[CompilerGenerated]
 	private static ReapplyDrivenProperties reapplyDrivenProperties; //Field offset: 0x0
 
 	public static event ReapplyDrivenProperties reapplyDrivenProperties
 	{
-		[CompilerGenerated]
 		 add { } //Length: 184
-		[CompilerGenerated]
 		 remove { } //Length: 184
 	}
 
@@ -100,7 +94,6 @@ public sealed class RectTransform : Transform
 
 	public RectTransform() { }
 
-	[CompilerGenerated]
 	public static void add_reapplyDrivenProperties(ReapplyDrivenProperties value) { }
 
 	public Vector2 get_anchoredPosition() { }
@@ -137,10 +130,8 @@ public sealed class RectTransform : Transform
 
 	public void GetWorldCorners(Vector3[] fourCornersArray) { }
 
-	[CompilerGenerated]
 	public static void remove_reapplyDrivenProperties(ReapplyDrivenProperties value) { }
 
-	[RequiredByNativeCode]
 	internal static void SendReapplyDrivenProperties(RectTransform driven) { }
 
 	public void set_anchoredPosition(Vector2 value) { }

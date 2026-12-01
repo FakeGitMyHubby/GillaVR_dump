@@ -1,7 +1,6 @@
 namespace UnityEngine.Audio;
 
-[UsedByNativeCode]
-public interface IAudioGenerator : T
+public interface IAudioGenerator : PlayFabRequestEvent<ListGroupApplicationsRequest>
 {
 
 	public GeneratorInstance CreateInstance(ControlContext context, Nullable<AudioFormat> nestedFormat, CreationParameters creationParameters) { }

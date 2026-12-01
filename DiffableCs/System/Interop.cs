@@ -2,7 +2,6 @@
 
 internal static class Interop
 {
-	[Flags]
 	internal enum GssFlags : uint
 	{
 		GSS_C_DELEG_FLAG = null,

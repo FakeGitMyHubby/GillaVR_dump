@@ -1,24 +1,17 @@
 namespace System.Globalization;
 
-[ComVisible(True)]
-public class TextInfo : T, T
+public class TextInfo : T, IEnumerable<T>
 {
 	internal static TextInfo s_Invariant; //Field offset: 0x0
-	[OptionalField(VersionAdded = 2)]
 	private bool m_isReadOnly; //Field offset: 0x10
-	[OptionalField(VersionAdded = 3)]
 	private string m_cultureName; //Field offset: 0x18
 	private CultureData m_cultureData; //Field offset: 0x20
 	private string m_textInfoName; //Field offset: 0x28
 	private Nullable<bool> m_IsAsciiCasingSameAsInvariant; //Field offset: 0x30
-	[OptionalField(VersionAdded = 2)]
 	private string customCultureName; //Field offset: 0x38
-	[OptionalField(VersionAdded = 1)]
 	internal bool m_useUserOverride; //Field offset: 0x40
-	[OptionalField(VersionAdded = 1)]
 	internal int m_win32LangID; //Field offset: 0x44
 
-	[ComVisible(False)]
 	public string CultureName
 	{
 		 get { } //Length: 8
@@ -34,7 +27,6 @@ public class TextInfo : T, T
 		 get { } //Length: 260
 	}
 
-	[ComVisible(False)]
 	public bool IsReadOnly
 	{
 		 get { } //Length: 8
@@ -50,7 +42,6 @@ public class TextInfo : T, T
 
 	internal void ChangeCase(ReadOnlySpan<char> source, Span<char> destination, bool toUpper) { }
 
-	[ComVisible(False)]
 	public virtual object Clone() { }
 
 	public override bool Equals(object obj) { }
@@ -73,16 +64,12 @@ public class TextInfo : T, T
 
 	private void OnDeserialized() { }
 
-	[OnDeserialized]
 	private void OnDeserialized(StreamingContext ctx) { }
 
-	[OnDeserializing]
 	private void OnDeserializing(StreamingContext ctx) { }
 
-	[OnSerializing]
 	private void OnSerializing(StreamingContext ctx) { }
 
-	[ComVisible(False)]
 	public static TextInfo ReadOnly(TextInfo textInfo) { }
 
 	internal void SetReadOnlyState(bool readOnly) { }

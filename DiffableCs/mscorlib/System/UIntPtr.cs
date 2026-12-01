@@ -1,9 +1,6 @@
 namespace System;
 
-[CLSCompliant(False)]
-[ComVisible(True)]
-[IsReadOnly]
-public struct nuint : T, T
+public struct nuint : T, IComparer<TKey>
 {
 	public static readonly nuint Zero; //Field offset: 0x0
 	private readonly void* _pointer; //Field offset: 0x0
@@ -15,7 +12,6 @@ public struct nuint : T, T
 
 	private static nuint() { }
 
-	[CLSCompliant(False)]
 	public nuint(void* value) { }
 
 	public nuint(ulong value) { }
@@ -32,7 +28,6 @@ public struct nuint : T, T
 
 	public static nuint op_Explicit(ulong value) { }
 
-	[CLSCompliant(False)]
 	public static void* op_Explicit(nuint value) { }
 
 	public static nuint op_Explicit(uint value) { }
@@ -43,7 +38,6 @@ public struct nuint : T, T
 
 	private void System.Runtime.Serialization.ISerializable.GetObjectData(SerializationInfo info, StreamingContext context) { }
 
-	[CLSCompliant(False)]
 	public void* ToPointer() { }
 
 	public override string ToString() { }

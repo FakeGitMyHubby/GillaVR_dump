@@ -1,7 +1,6 @@
 namespace Unity.Collections;
 
-[BurstCompile]
-internal struct NativeReferenceDisposeJob : Func<TSource, TResult>
+internal struct NativeReferenceDisposeJob : T
 {
 	internal NativeReferenceDispose Data; //Field offset: 0x0
 

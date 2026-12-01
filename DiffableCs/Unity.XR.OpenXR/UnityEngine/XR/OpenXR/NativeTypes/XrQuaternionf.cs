@@ -1,6 +1,6 @@
 namespace UnityEngine.XR.OpenXR.NativeTypes;
 
-public struct XrQuaternionf : T
+public struct XrQuaternionf : List<SkinnedMeshRenderer>
 {
 	public float X; //Field offset: 0x0
 	public float Y; //Field offset: 0x4

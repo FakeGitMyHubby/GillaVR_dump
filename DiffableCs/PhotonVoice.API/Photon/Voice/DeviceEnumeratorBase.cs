@@ -1,18 +1,15 @@
 namespace Photon.Voice;
 
-public abstract class DeviceEnumeratorBase : IEnumerator<KVPair<TKey, TValue>>, T, IEnumerator<KVPair<TKey, TValue>>, T
+public abstract class DeviceEnumeratorBase : T, ParallelForJobStruct<UpdateLODGroupTransformJob>, T, ParallelForJobStruct<WriteGPUComponentDataJob>
 {
 	protected List<DeviceInfo> devices; //Field offset: 0x10
 	protected ILogger logger; //Field offset: 0x18
-	[CompilerGenerated]
 	private string <Error>k__BackingField; //Field offset: 0x20
 	private Action onReady; //Field offset: 0x28
 
 	public virtual string Error
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		protected set { } //Length: 8
 	}
 
@@ -31,7 +28,6 @@ public abstract class DeviceEnumeratorBase : IEnumerator<KVPair<TKey, TValue>>, 
 
 	public abstract void Dispose() { }
 
-	[CompilerGenerated]
 	public virtual string get_Error() { }
 
 	public virtual bool get_IsSupported() { }
@@ -42,7 +38,6 @@ public abstract class DeviceEnumeratorBase : IEnumerator<KVPair<TKey, TValue>>, 
 
 	public abstract void Refresh() { }
 
-	[CompilerGenerated]
 	protected virtual void set_Error(string value) { }
 
 	public void set_OnReady(Action value) { }

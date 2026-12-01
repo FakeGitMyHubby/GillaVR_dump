@@ -1,70 +1,27 @@
 namespace UnityEngine.TextCore;
 
-[UsedByNativeCode]
 public struct FaceInfo
 {
-	[NativeName("faceIndex")]
-	[SerializeField]
 	private int m_FaceIndex; //Field offset: 0x0
-	[NativeName("familyName")]
-	[SerializeField]
 	private string m_FamilyName; //Field offset: 0x8
-	[NativeName("styleName")]
-	[SerializeField]
 	private string m_StyleName; //Field offset: 0x10
-	[NativeName("pointSize")]
-	[SerializeField]
 	private float m_PointSize; //Field offset: 0x18
-	[NativeName("scale")]
-	[SerializeField]
 	private float m_Scale; //Field offset: 0x1C
-	[NativeName("unitsPerEM")]
-	[SerializeField]
 	private int m_UnitsPerEM; //Field offset: 0x20
-	[NativeName("lineHeight")]
-	[SerializeField]
 	private float m_LineHeight; //Field offset: 0x24
-	[NativeName("ascentLine")]
-	[SerializeField]
 	private float m_AscentLine; //Field offset: 0x28
-	[NativeName("capLine")]
-	[SerializeField]
 	private float m_CapLine; //Field offset: 0x2C
-	[NativeName("meanLine")]
-	[SerializeField]
 	private float m_MeanLine; //Field offset: 0x30
-	[NativeName("baseline")]
-	[SerializeField]
 	private float m_Baseline; //Field offset: 0x34
-	[NativeName("descentLine")]
-	[SerializeField]
 	private float m_DescentLine; //Field offset: 0x38
-	[NativeName("superscriptOffset")]
-	[SerializeField]
 	private float m_SuperscriptOffset; //Field offset: 0x3C
-	[NativeName("superscriptSize")]
-	[SerializeField]
 	private float m_SuperscriptSize; //Field offset: 0x40
-	[NativeName("subscriptOffset")]
-	[SerializeField]
 	private float m_SubscriptOffset; //Field offset: 0x44
-	[NativeName("subscriptSize")]
-	[SerializeField]
 	private float m_SubscriptSize; //Field offset: 0x48
-	[NativeName("underlineOffset")]
-	[SerializeField]
 	private float m_UnderlineOffset; //Field offset: 0x4C
-	[NativeName("underlineThickness")]
-	[SerializeField]
 	private float m_UnderlineThickness; //Field offset: 0x50
-	[NativeName("strikethroughOffset")]
-	[SerializeField]
 	private float m_StrikethroughOffset; //Field offset: 0x54
-	[NativeName("strikethroughThickness")]
-	[SerializeField]
 	private float m_StrikethroughThickness; //Field offset: 0x58
-	[NativeName("tabWidth")]
-	[SerializeField]
 	private float m_TabWidth; //Field offset: 0x5C
 
 	public float ascentLine
@@ -88,7 +45,6 @@ public struct FaceInfo
 		 get { } //Length: 8
 	}
 
-	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEngine.TextCoreTextEngineModule"})]
 	internal int faceIndex
 	{
 		 get { } //Length: 8
@@ -167,7 +123,6 @@ public struct FaceInfo
 		 get { } //Length: 8
 	}
 
-	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEngine.TextCoreTextEngineModule"})]
 	internal int unitsPerEM
 	{
 		 get { } //Length: 8

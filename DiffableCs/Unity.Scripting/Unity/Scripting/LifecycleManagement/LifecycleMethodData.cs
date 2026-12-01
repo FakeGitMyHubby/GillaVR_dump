@@ -1,7 +1,5 @@
 namespace Unity.Scripting.LifecycleManagement;
 
-[Nullable(0)]
-[NullableContext(1)]
 internal sealed class LifecycleMethodData
 {
 	public readonly string FullName; //Field offset: 0x10

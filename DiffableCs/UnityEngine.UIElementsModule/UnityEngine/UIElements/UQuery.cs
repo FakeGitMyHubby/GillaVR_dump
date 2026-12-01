@@ -2,7 +2,6 @@ namespace UnityEngine.UIElements;
 
 public static class UQuery
 {
-	[CompilerGenerated]
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
@@ -16,9 +15,9 @@ public static class UQuery
 
 	}
 
-	internal class IsOfType`1 : TValue
+	internal class IsOfType`1 : IEnumerator<TValue>
 	{
-		public static IsOfType<T> s_Instance; //Field offset: 0x0
+		public static IsOfType<TEnum> s_Instance; //Field offset: 0x0
 
 		private static IsOfType`1() { }
 
@@ -37,14 +36,11 @@ public static class UQuery
 
 	internal abstract class SingleQueryMatcher : UQueryMatcher
 	{
-		[CompilerGenerated]
 		private VisualElement <match>k__BackingField; //Field offset: 0x18
 
 		public VisualElement match
 		{
-			[CompilerGenerated]
 			 get { } //Length: 8
-			[CompilerGenerated]
 			 set { } //Length: 8
 		}
 
@@ -52,21 +48,18 @@ public static class UQuery
 
 		public abstract SingleQueryMatcher CreateNew() { }
 
-		[CompilerGenerated]
 		public VisualElement get_match() { }
 
 		public bool IsInUse() { }
 
 		public override void Run(VisualElement root, List<RuleMatcher> matchers) { }
 
-		[CompilerGenerated]
 		public void set_match(VisualElement value) { }
 
 	}
 
 	internal abstract class UQueryMatcher : HierarchyTraversal
 	{
-		[CompilerGenerated]
 		private sealed class <>c
 		{
 			public static readonly <>c <>9; //Field offset: 0x0

@@ -1,37 +1,22 @@
 namespace UnityEngine;
 
-[NativeClass("UI::Canvas")]
-[NativeHeader("Modules/UI/UIStructs.h")]
-[NativeHeader("Modules/UI/Canvas.h")]
-[NativeHeader("Modules/UI/CanvasManager.h")]
-[RequireComponent(typeof(RectTransform))]
-[UIModuleHelpURL("class-Canvas")]
 public sealed class Canvas : Behaviour
 {
-	[CompilerGenerated]
 	private static WillRenderCanvases preWillRenderCanvases; //Field offset: 0x0
-	[CompilerGenerated]
 	private static WillRenderCanvases willRenderCanvases; //Field offset: 0x8
-	[CompilerGenerated]
 	private static Action<int> <externBeginRenderOverlays>k__BackingField; //Field offset: 0x10
-	[CompilerGenerated]
 	private static Action<int, int> <externRenderOverlaysBefore>k__BackingField; //Field offset: 0x18
-	[CompilerGenerated]
 	private static Action<int> <externEndRenderOverlays>k__BackingField; //Field offset: 0x20
 
 	public static event WillRenderCanvases preWillRenderCanvases
 	{
-		[CompilerGenerated]
 		 add { } //Length: 184
-		[CompilerGenerated]
 		 remove { } //Length: 184
 	}
 
 	public static event WillRenderCanvases willRenderCanvases
 	{
-		[CompilerGenerated]
 		 add { } //Length: 188
-		[CompilerGenerated]
 		 remove { } //Length: 188
 	}
 
@@ -43,28 +28,19 @@ public sealed class Canvas : Behaviour
 
 	internal static Action<int> externBeginRenderOverlays
 	{
-		[CompilerGenerated]
 		 get { } //Length: 72
-		[CompilerGenerated]
-		[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEngine.UIElementsModule"})]
 		 set { } //Length: 80
 	}
 
 	internal static Action<int> externEndRenderOverlays
 	{
-		[CompilerGenerated]
 		 get { } //Length: 72
-		[CompilerGenerated]
-		[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEngine.UIElementsModule"})]
 		 set { } //Length: 80
 	}
 
 	internal static Action<int, int> externRenderOverlaysBefore
 	{
-		[CompilerGenerated]
 		 get { } //Length: 72
-		[CompilerGenerated]
-		[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEngine.UIElementsModule"})]
 		 set { } //Length: 80
 	}
 
@@ -145,7 +121,6 @@ public sealed class Canvas : Behaviour
 		 set { } //Length: 128
 	}
 
-	[NativeProperty("Camera", False, 0)]
 	public Camera worldCamera
 	{
 		 get { } //Length: 148
@@ -154,16 +129,12 @@ public sealed class Canvas : Behaviour
 
 	public Canvas() { }
 
-	[CompilerGenerated]
 	public static void add_preWillRenderCanvases(WillRenderCanvases value) { }
 
-	[CompilerGenerated]
 	public static void add_willRenderCanvases(WillRenderCanvases value) { }
 
-	[RequiredByNativeCode]
 	private static void BeginRenderExtraOverlays(int displayIndex) { }
 
-	[RequiredByNativeCode]
 	private static void EndRenderExtraOverlays(int displayIndex) { }
 
 	public static void ForceUpdateCanvases() { }
@@ -172,13 +143,10 @@ public sealed class Canvas : Behaviour
 
 	private static AdditionalCanvasShaderChannels get_additionalShaderChannels_Injected(nint _unity_self) { }
 
-	[CompilerGenerated]
 	internal static Action<int> get_externBeginRenderOverlays() { }
 
-	[CompilerGenerated]
 	internal static Action<int> get_externEndRenderOverlays() { }
 
-	[CompilerGenerated]
 	internal static Action<int, int> get_externRenderOverlaysBefore() { }
 
 	public bool get_isRootCanvas() { }
@@ -237,45 +205,32 @@ public sealed class Canvas : Behaviour
 
 	private static nint get_worldCamera_Injected(nint _unity_self) { }
 
-	[FreeFunction("UI::GetDefaultUIMaterial")]
 	public static Material GetDefaultCanvasMaterial() { }
 
 	private static nint GetDefaultCanvasMaterial_Injected() { }
 
-	[FreeFunction("UI::GetETC1SupportedCanvasMaterial")]
 	public static Material GetETC1SupportedCanvasMaterial() { }
 
 	private static nint GetETC1SupportedCanvasMaterial_Injected() { }
 
-	[CompilerGenerated]
 	public static void remove_preWillRenderCanvases(WillRenderCanvases value) { }
 
-	[CompilerGenerated]
 	public static void remove_willRenderCanvases(WillRenderCanvases value) { }
 
-	[RequiredByNativeCode]
 	private static void RenderExtraOverlaysBefore(int displayIndex, int sortingOrder) { }
 
-	[RequiredByNativeCode]
 	private static void SendPreWillRenderCanvases() { }
 
-	[RequiredByNativeCode]
 	private static void SendWillRenderCanvases() { }
 
 	public void set_additionalShaderChannels(AdditionalCanvasShaderChannels value) { }
 
 	private static void set_additionalShaderChannels_Injected(nint _unity_self, AdditionalCanvasShaderChannels value) { }
 
-	[CompilerGenerated]
-	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEngine.UIElementsModule"})]
 	internal static void set_externBeginRenderOverlays(Action<int> value) { }
 
-	[CompilerGenerated]
-	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEngine.UIElementsModule"})]
 	internal static void set_externEndRenderOverlays(Action<int> value) { }
 
-	[CompilerGenerated]
-	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEngine.UIElementsModule"})]
 	internal static void set_externRenderOverlaysBefore(Action<int, int> value) { }
 
 	public void set_overrideSorting(bool value) { }
@@ -314,8 +269,6 @@ public sealed class Canvas : Behaviour
 
 	private static void set_worldCamera_Injected(nint _unity_self, nint value) { }
 
-	[FreeFunction("UI::CanvasManager::SetExternalCanvasEnabled")]
-	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEngine.UIElementsModule"})]
 	internal static void SetExternalCanvasEnabled(bool enabled) { }
 
 }

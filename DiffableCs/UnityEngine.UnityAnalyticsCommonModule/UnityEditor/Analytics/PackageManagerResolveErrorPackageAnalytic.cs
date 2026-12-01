@@ -1,7 +1,5 @@
 namespace UnityEditor.Analytics;
 
-[ExcludeFromDocs]
-[RequiredByNativeCode(GenerateProxy = True)]
 public class PackageManagerResolveErrorPackageAnalytic : PackageManagerBaseAnalytic
 {
 	public string reason; //Field offset: 0x60
@@ -9,7 +7,6 @@ public class PackageManagerResolveErrorPackageAnalytic : PackageManagerBaseAnaly
 
 	public PackageManagerResolveErrorPackageAnalytic() { }
 
-	[RequiredByNativeCode]
 	internal static PackageManagerResolveErrorPackageAnalytic CreatePackageManagerResolveErrorPackageAnalytic() { }
 
 }

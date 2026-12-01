@@ -1,9 +1,6 @@
 namespace System.Reflection;
 
-[ClassInterface(0)]
-[ComDefaultInterface(typeof(_AssemblyName))]
-[ComVisible(True)]
-public sealed class AssemblyName : TSource, T, TSource, T
+public sealed class AssemblyName : IElementReaderWriter<V>, T, IElementReaderWriter<V>, T
 {
 	private string name; //Field offset: 0x10
 	private string codebase; //Field offset: 0x18

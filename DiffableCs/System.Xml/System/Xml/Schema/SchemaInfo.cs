@@ -1,6 +1,6 @@
 namespace System.Xml.Schema;
 
-internal class SchemaInfo : Action<DeleteKongregateResponse>
+internal class SchemaInfo : T
 {
 	private Dictionary<XmlQualifiedName, SchemaElementDecl> elementDecls; //Field offset: 0x10
 	private Dictionary<XmlQualifiedName, SchemaElementDecl> undeclaredElementDecls; //Field offset: 0x18

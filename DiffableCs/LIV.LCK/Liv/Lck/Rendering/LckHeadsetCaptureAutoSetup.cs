@@ -10,7 +10,6 @@ internal static class LckHeadsetCaptureAutoSetup
 
 	private static bool EnsureFeaturePresent(bool suppressWarnings) { }
 
-	[RuntimeInitializeOnLoadMethod(1)]
 	private static void EnsureFeaturePresentBeforeFirstRender() { }
 
 	private static ScriptableRendererData[] GetRendererDataList(UniversalRenderPipelineAsset asset) { }

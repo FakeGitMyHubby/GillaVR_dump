@@ -1,7 +1,6 @@
 namespace System.Collections.Specialized;
 
-[DefaultMember("Item")]
-public class OrderedDictionary : T, T2, T, T3, T
+public class OrderedDictionary : T, IEquatable<T>, T, IEquatable<T>, T
 {
 	public class DictionaryNode
 	{
@@ -13,7 +12,7 @@ public class OrderedDictionary : T, T2, T, T3, T
 
 	}
 
-	private class OrderedDictionaryEnumerator : T, T3
+	private class OrderedDictionaryEnumerator : T, IEquatable<T>
 	{
 		private int _objectReturnType; //Field offset: 0x10
 		private IEnumerator _arrayEnumerator; //Field offset: 0x18

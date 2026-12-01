@@ -1,6 +1,5 @@
 namespace UnityEngine.UIElements;
 
-[NativeHeader("Modules/UIElements/Core/Native/UIElementsRuntimeUtilityNative.h")]
 internal static class UIElementsRuntimeUtilityNative
 {
 	private static Action UpdatePanelsCallback; //Field offset: 0x0
@@ -9,10 +8,8 @@ internal static class UIElementsRuntimeUtilityNative
 
 	private static void RegisterRenderingCallbacks() { }
 
-	[RequiredByNativeCode]
 	public static void RenderOffscreenPanels() { }
 
-	[RequiredByNativeCode]
 	public static void RepaintPanels(bool onlyOffscreen) { }
 
 	public static void SetRenderingCallbacks(Action<bool> repaintPanels, Action renderOffscreenPanels) { }
@@ -23,7 +20,6 @@ internal static class UIElementsRuntimeUtilityNative
 
 	public static void UnsetRenderingCallbacks() { }
 
-	[RequiredByNativeCode]
 	public static void UpdatePanels() { }
 
 	public static void VisualElementCreation() { }

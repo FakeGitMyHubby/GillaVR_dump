@@ -1,7 +1,6 @@
 namespace Unity.Collections.LowLevel.Unsafe;
 
-[BurstCompile]
-internal struct UnsafeParallelHashMapDataDisposeJob : Func<Color, T>
+internal struct UnsafeParallelHashMapDataDisposeJob : T
 {
 	internal UnsafeParallelHashMapDataDispose Data; //Field offset: 0x0
 

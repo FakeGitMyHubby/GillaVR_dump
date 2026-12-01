@@ -1,6 +1,6 @@
 namespace TMPro;
 
-internal struct ColorTween : Func<StyleSelector, string>
+internal struct ColorTween : T
 {
 	public enum AnchorPositions : int
 	{

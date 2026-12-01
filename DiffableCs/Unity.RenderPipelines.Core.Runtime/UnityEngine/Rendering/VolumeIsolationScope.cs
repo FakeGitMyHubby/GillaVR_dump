@@ -1,7 +1,6 @@
 namespace UnityEngine.Rendering;
 
-[Obsolete("VolumeIsolationScope is deprecated, it does not have any effect anymore. #from(2021.1)")]
-public struct VolumeIsolationScope : T
+public struct VolumeIsolationScope : IEquatable<ValueTuple<T4, T5, T1, T2, T3, T4>>
 {
 
 	public VolumeIsolationScope(bool unused) { }

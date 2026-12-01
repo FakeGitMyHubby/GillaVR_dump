@@ -1,6 +1,5 @@
 namespace Photon.Client;
 
-[DefaultMember("Item")]
 public class OperationResponse
 {
 	public byte OperationCode; //Field offset: 0x10

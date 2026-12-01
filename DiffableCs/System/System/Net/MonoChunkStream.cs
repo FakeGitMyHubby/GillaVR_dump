@@ -2,8 +2,7 @@ namespace System.Net;
 
 internal class MonoChunkStream : WebReadStream
 {
-	[CompilerGenerated]
-	private struct <ProcessReadAsync>d__7 : T
+	private struct <ProcessReadAsync>d__7 : IEquatable<T>
 	{
 		public int <>1__state; //Field offset: 0x0
 		public AsyncTaskMethodBuilder<int> <>t__builder; //Field offset: 0x8
@@ -17,7 +16,6 @@ internal class MonoChunkStream : WebReadStream
 
 		private void MoveNext() { }
 
-		[DebuggerHidden]
 		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
@@ -33,39 +31,29 @@ internal class MonoChunkStream : WebReadStream
 
 	}
 
-	[CompilerGenerated]
 	private readonly WebHeaderCollection <Headers>k__BackingField; //Field offset: 0x40
-	[CompilerGenerated]
 	private readonly MonoChunkParser <Decoder>k__BackingField; //Field offset: 0x48
 
 	protected MonoChunkParser Decoder
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
 	}
 
 	protected WebHeaderCollection Headers
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
 	}
 
 	public MonoChunkStream(WebOperation operation, Stream innerStream, WebHeaderCollection headers) { }
 
-	[CompilerGenerated]
-	[DebuggerHidden]
 	private Task <>n__0(CancellationToken cancellationToken) { }
 
-	[AsyncStateMachine(typeof(<FinishReading>d__8))]
 	internal override Task FinishReading(CancellationToken cancellationToken) { }
 
-	[CompilerGenerated]
 	protected MonoChunkParser get_Decoder() { }
 
-	[CompilerGenerated]
 	protected WebHeaderCollection get_Headers() { }
 
-	[AsyncStateMachine(typeof(<ProcessReadAsync>d__7))]
 	protected override Task<int> ProcessReadAsync(byte[] buffer, int offset, int size, CancellationToken cancellationToken) { }
 
 	private static void ThrowExpectingChunkTrailer() { }

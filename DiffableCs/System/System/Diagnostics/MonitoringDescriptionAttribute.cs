@@ -1,6 +1,5 @@
 namespace System.Diagnostics;
 
-[AttributeUsage(32767)]
 public class MonitoringDescriptionAttribute : DescriptionAttribute
 {
 

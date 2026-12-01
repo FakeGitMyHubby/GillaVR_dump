@@ -1,6 +1,5 @@
 namespace UnityEngine.InputSystem.Processors;
 
-[DesignTimeVisible(False)]
 internal class CompensateDirectionProcessor
 {
 

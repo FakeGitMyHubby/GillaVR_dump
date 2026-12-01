@@ -1,6 +1,6 @@
 namespace UnityEngine.Rendering;
 
-public struct DepthState : AlignOfHelper<UnsafeList<InternalMeshLodRendererSettings>>
+public struct DepthState : T
 {
 	private byte m_WriteEnabled; //Field offset: 0x0
 	private sbyte m_CompareFunction; //Field offset: 0x1

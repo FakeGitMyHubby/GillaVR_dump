@@ -1,39 +1,29 @@
 namespace Newtonsoft.Json.Linq;
 
-[Nullable(0)]
-[NullableContext(1)]
-public abstract class JContainer : JToken, Comparison<T>, T, Comparison<T>, T, Comparison<T>, T, Comparison<T>, T, Comparison<T>
+public abstract class JContainer : JToken, T, KeyValuePair<__Il2CppInt32Enum, AccumulatedTiming<__Il2CppInt32Enum>>, T, KeyValuePair<__Il2CppInt32Enum, bool>, T, KeyValuePair<__Il2CppUInt32Enum, __Canon>, T, KeyValuePair<Stage, string>, T
 {
-	[CompilerGenerated]
-	private sealed class <GetDescendants>d__36 : T, Collection<JToken>, T, Comparer<KeyValuePair<TKey, TValue>>, T
+	private sealed class <GetDescendants>d__36 : KeyValuePair<__Canon, Vector3>, T, KeyValuePair<__Canon, __Canon>, T, KeyValuePair<__Canon, __Il2CppInt32Enum>
 	{
 		private int <>1__state; //Field offset: 0x10
 		private JToken <>2__current; //Field offset: 0x18
 		private int <>l__initialThreadId; //Field offset: 0x20
 		private bool self; //Field offset: 0x24
 		public bool <>3__self; //Field offset: 0x25
-		[Nullable(0)]
 		public JContainer <>4__this; //Field offset: 0x28
-		[Nullable(new IL2CPP_TYPE_U1[] {0, 1})]
 		private IEnumerator<JToken> <>7__wrap1; //Field offset: 0x30
-		[Nullable(0)]
 		private JToken <o>5__3; //Field offset: 0x38
-		[Nullable(new IL2CPP_TYPE_U1[] {0, 1})]
 		private IEnumerator<JToken> <>7__wrap3; //Field offset: 0x40
 
 		private JToken System.Collections.Generic.IEnumerator<Newtonsoft.Json.Linq.JToken>.Current
 		{
-			[DebuggerHidden]
 			 get { } //Length: 8
 		}
 
 		private object System.Collections.IEnumerator.Current
 		{
-			[DebuggerHidden]
 			 get { } //Length: 8
 		}
 
-		[DebuggerHidden]
 		public <GetDescendants>d__36(int <>1__state) { }
 
 		private void <>m__Finally1() { }
@@ -42,82 +32,59 @@ public abstract class JContainer : JToken, Comparison<T>, T, Comparison<T>, T, C
 
 		private bool MoveNext() { }
 
-		[DebuggerHidden]
 		private IEnumerator<JToken> System.Collections.Generic.IEnumerable<Newtonsoft.Json.Linq.JToken>.GetEnumerator() { }
 
-		[DebuggerHidden]
 		private JToken System.Collections.Generic.IEnumerator<Newtonsoft.Json.Linq.JToken>.get_Current() { }
 
-		[DebuggerHidden]
 		private IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
 
-		[DebuggerHidden]
 		private object System.Collections.IEnumerator.get_Current() { }
 
-		[DebuggerHidden]
 		private void System.Collections.IEnumerator.Reset() { }
 
-		[DebuggerHidden]
 		private void System.IDisposable.Dispose() { }
 
 	}
 
-	[CompilerGenerated]
-	private struct <ReadContentFromAsync>d__1 : Comparer<Nullable<T>>
+	private struct <ReadContentFromAsync>d__1 : T
 	{
 		public int <>1__state; //Field offset: 0x0
 		public AsyncTaskMethodBuilder <>t__builder; //Field offset: 0x8
-		[Nullable(0)]
 		public JsonReader reader; //Field offset: 0x20
-		[Nullable(0)]
 		public JContainer <>4__this; //Field offset: 0x28
-		[Nullable(0)]
 		public JsonLoadSettings settings; //Field offset: 0x30
 		public CancellationToken cancellationToken; //Field offset: 0x38
-		[Nullable(0)]
 		private IJsonLineInfo <lineInfo>5__2; //Field offset: 0x40
-		[Nullable(0)]
 		private JContainer <parent>5__3; //Field offset: 0x48
 		private ConfiguredTaskAwaiter <>u__1; //Field offset: 0x50
-		[Nullable(0)]
 		private ConfiguredTaskAwaiter<bool> <>u__2; //Field offset: 0x60
 
 		private void MoveNext() { }
 
-		[DebuggerHidden]
 		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
-	[CompilerGenerated]
-	private struct <WriteToAsync>d__0 : ClampedDragger<TValueType>
+	private struct <WriteToAsync>d__0 : T
 	{
 		public int <>1__state; //Field offset: 0x0
 		public AsyncTaskMethodBuilder <>t__builder; //Field offset: 0x8
-		[Nullable(0)]
 		public JsonWriter writer; //Field offset: 0x20
-		[Nullable(0)]
 		public JConstructor <>4__this; //Field offset: 0x28
 		public CancellationToken cancellationToken; //Field offset: 0x30
-		[Nullable(new IL2CPP_TYPE_U1[] {0, 1})]
 		public JsonConverter[] converters; //Field offset: 0x38
 		private ConfiguredTaskAwaiter <>u__1; //Field offset: 0x40
 		private int <i>5__2; //Field offset: 0x50
 
 		private void MoveNext() { }
 
-		[DebuggerHidden]
 		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
-	[Nullable(2)]
 	internal ListChangedEventHandler _listChanged; //Field offset: 0x30
-	[Nullable(2)]
 	internal AddingNewEventHandler _addingNew; //Field offset: 0x38
-	[Nullable(2)]
 	internal NotifyCollectionChangedEventHandler _collectionChanged; //Field offset: 0x40
-	[Nullable(2)]
 	private object _syncRoot; //Field offset: 0x48
 	private bool _busy; //Field offset: 0x50
 
@@ -127,12 +94,9 @@ public abstract class JContainer : JToken, Comparison<T>, T, Comparison<T>, T, C
 		 remove { } //Length: 144
 	}
 
-	[Nullable(2)]
 	public event NotifyCollectionChangedEventHandler CollectionChanged
 	{
-		[NullableContext(2)]
 		 add { } //Length: 144
-		[NullableContext(2)]
 		 remove { } //Length: 144
 	}
 
@@ -152,10 +116,8 @@ public abstract class JContainer : JToken, Comparison<T>, T, Comparison<T>, T, C
 		 get { } //Length: 180
 	}
 
-	[Nullable(2)]
 	public override JToken First
 	{
-		[NullableContext(2)]
 		 get { } //Length: 316
 	}
 
@@ -164,10 +126,8 @@ public abstract class JContainer : JToken, Comparison<T>, T, Comparison<T>, T, C
 		 get { } //Length: 192
 	}
 
-	[Nullable(2)]
 	public override JToken Last
 	{
-		[NullableContext(2)]
 		 get { } //Length: 316
 	}
 
@@ -202,12 +162,9 @@ public abstract class JContainer : JToken, Comparison<T>, T, Comparison<T>, T, C
 		 get { } //Length: 8
 	}
 
-	[Nullable(2)]
 	private object System.Collections.IList.Item
 	{
-		[NullableContext(2)]
 		 get { } //Length: 16
-		[NullableContext(2)]
 		 set { } //Length: 64
 	}
 
@@ -236,10 +193,8 @@ public abstract class JContainer : JToken, Comparison<T>, T, Comparison<T>, T, C
 		 get { } //Length: 8
 	}
 
-	[Nullable(2)]
 	private PropertyDescriptor System.ComponentModel.IBindingList.SortProperty
 	{
-		[NullableContext(2)]
 		 get { } //Length: 8
 	}
 
@@ -262,19 +217,16 @@ public abstract class JContainer : JToken, Comparison<T>, T, Comparison<T>, T, C
 
 	internal JContainer(JContainer other, JsonCloneSettings settings) { }
 
-	[NullableContext(2)]
 	public virtual void Add(object content) { }
 
 	public void add_AddingNew(AddingNewEventHandler value) { }
 
-	[NullableContext(2)]
 	public void add_CollectionChanged(NotifyCollectionChangedEventHandler value) { }
 
 	public void add_ListChanged(ListChangedEventHandler value) { }
 
 	internal void AddAndSkipParentCheck(JToken token) { }
 
-	[NullableContext(2)]
 	public void AddFirst(object content) { }
 
 	internal void CheckReentrancy() { }
@@ -283,7 +235,6 @@ public abstract class JContainer : JToken, Comparison<T>, T, Comparison<T>, T, C
 
 	internal virtual void ClearItems() { }
 
-	[NullableContext(2)]
 	internal virtual bool ContainsItem(JToken item) { }
 
 	internal bool ContentsEqual(JContainer container) { }
@@ -304,41 +255,32 @@ public abstract class JContainer : JToken, Comparison<T>, T, Comparison<T>, T, C
 
 	internal JToken EnsureParentToken(JToken item, bool skipParentCheck, bool copyAnnotations) { }
 
-	[NullableContext(2)]
 	private JToken EnsureValue(object value) { }
 
 	protected abstract IList<JToken> get_ChildrenTokens() { }
 
 	public int get_Count() { }
 
-	[NullableContext(2)]
 	public override JToken get_First() { }
 
 	public override bool get_HasValues() { }
 
-	[NullableContext(2)]
 	public override JToken get_Last() { }
 
-	[IteratorStateMachine(typeof(<GetDescendants>d__36))]
 	internal IEnumerable<JToken> GetDescendants(bool self) { }
 
 	internal virtual JToken GetItem(int index) { }
 
-	[NullableContext(2)]
 	internal abstract int IndexOfItem(JToken item) { }
 
-	[NullableContext(2)]
 	internal virtual bool InsertItem(int index, JToken item, bool skipParentCheck, bool copyAnnotations) { }
 
-	[NullableContext(2)]
 	internal bool IsMultiContent(object content) { }
 
 	internal static bool IsTokenUnchanged(JToken currentValue, JToken newValue) { }
 
-	[NullableContext(2)]
 	public void Merge(object content) { }
 
-	[NullableContext(2)]
 	public void Merge(object content, JsonMergeSettings settings) { }
 
 	internal static void MergeEnumerableContent(JContainer target, IEnumerable content, JsonMergeSettings settings) { }
@@ -353,27 +295,22 @@ public abstract class JContainer : JToken, Comparison<T>, T, Comparison<T>, T, C
 
 	internal void ReadContentFrom(JsonReader r, JsonLoadSettings settings) { }
 
-	[AsyncStateMachine(typeof(<ReadContentFromAsync>d__1))]
 	private Task ReadContentFromAsync(JsonReader reader, JsonLoadSettings settings, CancellationToken cancellationToken = null) { }
 
-	[NullableContext(2)]
 	private static JProperty ReadProperty(JsonReader r, JsonLoadSettings settings, IJsonLineInfo lineInfo, JContainer parent) { }
 
 	internal void ReadTokenFrom(JsonReader reader, JsonLoadSettings options) { }
 
-	[AsyncStateMachine(typeof(<ReadTokenFromAsync>d__0))]
 	internal Task ReadTokenFromAsync(JsonReader reader, JsonLoadSettings options, CancellationToken cancellationToken = null) { }
 
 	public void remove_AddingNew(AddingNewEventHandler value) { }
 
-	[NullableContext(2)]
 	public void remove_CollectionChanged(NotifyCollectionChangedEventHandler value) { }
 
 	public void remove_ListChanged(ListChangedEventHandler value) { }
 
 	public void RemoveAll() { }
 
-	[NullableContext(2)]
 	internal virtual bool RemoveItem(JToken item) { }
 
 	internal virtual void RemoveItemAt(int index) { }
@@ -382,7 +319,6 @@ public abstract class JContainer : JToken, Comparison<T>, T, Comparison<T>, T, C
 
 	internal virtual void ReplaceItem(JToken existing, JToken replacement) { }
 
-	[NullableContext(2)]
 	internal virtual void SetItem(int index, JToken item) { }
 
 	private void System.Collections.Generic.ICollection<Newtonsoft.Json.Linq.JToken>.Add(JToken item) { }
@@ -413,33 +349,26 @@ public abstract class JContainer : JToken, Comparison<T>, T, Comparison<T>, T, C
 
 	private object System.Collections.ICollection.get_SyncRoot() { }
 
-	[NullableContext(2)]
 	private int System.Collections.IList.Add(object value) { }
 
 	private void System.Collections.IList.Clear() { }
 
-	[NullableContext(2)]
 	private bool System.Collections.IList.Contains(object value) { }
 
 	private bool System.Collections.IList.get_IsFixedSize() { }
 
 	private bool System.Collections.IList.get_IsReadOnly() { }
 
-	[NullableContext(2)]
 	private object System.Collections.IList.get_Item(int index) { }
 
-	[NullableContext(2)]
 	private int System.Collections.IList.IndexOf(object value) { }
 
-	[NullableContext(2)]
 	private void System.Collections.IList.Insert(int index, object value) { }
 
-	[NullableContext(2)]
 	private void System.Collections.IList.Remove(object value) { }
 
 	private void System.Collections.IList.RemoveAt(int index) { }
 
-	[NullableContext(2)]
 	private void System.Collections.IList.set_Item(int index, object value) { }
 
 	private void System.ComponentModel.IBindingList.AddIndex(PropertyDescriptor property) { }
@@ -460,7 +389,6 @@ public abstract class JContainer : JToken, Comparison<T>, T, Comparison<T>, T, C
 
 	private ListSortDirection System.ComponentModel.IBindingList.get_SortDirection() { }
 
-	[NullableContext(2)]
 	private PropertyDescriptor System.ComponentModel.IBindingList.get_SortProperty() { }
 
 	private bool System.ComponentModel.IBindingList.get_SupportsChangeNotification() { }
@@ -477,18 +405,15 @@ public abstract class JContainer : JToken, Comparison<T>, T, Comparison<T>, T, C
 
 	private string System.ComponentModel.ITypedList.GetListName(PropertyDescriptor[] listAccessors) { }
 
-	[NullableContext(2)]
 	internal bool TryAdd(object content) { }
 
-	[NullableContext(2)]
 	internal bool TryAddInternal(int index, object content, bool skipParentCheck, bool copyAnnotations) { }
 
 	private void ValidateContent(object content) { }
 
 	internal virtual void ValidateToken(JToken o, JToken existing) { }
 
-	[NullableContext(2)]
-	public override IEnumerable<T> Values() { }
+	public override IEnumerable<U> Values() { }
 
 }
 

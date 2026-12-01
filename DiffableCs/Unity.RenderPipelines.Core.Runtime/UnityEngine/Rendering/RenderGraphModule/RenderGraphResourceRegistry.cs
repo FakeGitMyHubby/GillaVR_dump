@@ -66,20 +66,12 @@ internal class RenderGraphResourceRegistry
 
 	internal void BeginRenderGraph(int executionCount) { }
 
-	[Conditional("DEVELOPMENT_BUILD")]
-	[Conditional("UNITY_EDITOR")]
 	private void CheckBufferResource(BufferResource bufferResource) { }
 
-	[Conditional("DEVELOPMENT_BUILD")]
-	[Conditional("UNITY_EDITOR")]
 	private void CheckHandleValidity(in ResourceHandle res) { }
 
-	[Conditional("DEVELOPMENT_BUILD")]
-	[Conditional("UNITY_EDITOR")]
 	private void CheckHandleValidity(RenderGraphResourceType type, int index) { }
 
-	[Conditional("DEVELOPMENT_BUILD")]
-	[Conditional("UNITY_EDITOR")]
 	private void CheckTextureResource(TextureResource texResource) { }
 
 	internal void Cleanup() { }
@@ -236,24 +228,14 @@ internal class RenderGraphResourceRegistry
 
 	internal void UpdateSharedResourceLastFrameIndex(int type, int index) { }
 
-	[Conditional("DEVELOPMENT_BUILD")]
-	[Conditional("UNITY_EDITOR")]
 	private void ValidateBufferDesc(in BufferDesc desc) { }
 
-	[Conditional("DEVELOPMENT_BUILD")]
-	[Conditional("UNITY_EDITOR")]
 	internal void ValidateFormat(GraphicsFormat color, GraphicsFormat depthStencil) { }
 
-	[Conditional("DEVELOPMENT_BUILD")]
-	[Conditional("UNITY_EDITOR")]
 	private void ValidateRendererListDesc(in RendererListDesc desc) { }
 
-	[Conditional("DEVELOPMENT_BUILD")]
-	[Conditional("UNITY_EDITOR")]
 	private void ValidateRenderTarget(in ResourceHandle res) { }
 
-	[Conditional("DEVELOPMENT_BUILD")]
-	[Conditional("UNITY_EDITOR")]
 	private void ValidateTextureDesc(in TextureDesc desc) { }
 
 }

@@ -1,6 +1,5 @@
 namespace PlayFab.Json;
 
-[GeneratedCode("simple-json", "1.0.0")]
 public static class PlayFabSimpleJson
 {
 	public class PlayFabSimpleJsonCuztomization : PocoJsonSerializerStrategy
@@ -14,9 +13,7 @@ public static class PlayFabSimpleJson
 
 	}
 
-	[ThreadStatic]
 	private static StringBuilder _serializeObjectBuilder; //Field offset: 0x80000000
-	[ThreadStatic]
 	private static StringBuilder _parseStringBuilder; //Field offset: 0x80000008
 	private const int BUILDER_INIT = null; //Field offset: 0x0
 	private static readonly char[] EscapeTable; //Field offset: 0x0
@@ -31,7 +28,6 @@ public static class PlayFabSimpleJson
 		 set { } //Length: 96
 	}
 
-	[EditorBrowsable(2)]
 	public static PocoJsonSerializerStrategy PocoJsonSerializerStrategy
 	{
 		 get { } //Length: 168

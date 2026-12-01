@@ -1,9 +1,7 @@
 namespace System.Security.Cryptography.X509Certificates;
 
-[DefaultMember("Item")]
 public class X509CertificateCollection : CollectionBase
 {
-	[CompilerGenerated]
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0

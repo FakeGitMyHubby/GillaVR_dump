@@ -42,7 +42,6 @@ public class UniversalCameraData : ContextItem
 	internal bool rendersOffscreenUI; //Field offset: 0x19E
 	internal bool blitsOffscreenUICover; //Field offset: 0x19F
 	public SortingCriteria defaultOpaqueSortFlags; //Field offset: 0x1A0
-	[CompilerGenerated]
 	private XRPass <xr>k__BackingField; //Field offset: 0x1A8
 	public float maxShadowDistance; //Field offset: 0x1B0
 	public bool postProcessEnabled; //Field offset: 0x1B4
@@ -127,9 +126,7 @@ public class UniversalCameraData : ContextItem
 
 	public XRPass xr
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		internal set { } //Length: 16
 	}
 
@@ -164,7 +161,6 @@ public class UniversalCameraData : ContextItem
 
 	internal bool get_resolveToScreen() { }
 
-	[CompilerGenerated]
 	public XRPass get_xr() { }
 
 	internal XRPassUniversal get_xrUniversal() { }
@@ -195,7 +191,6 @@ public class UniversalCameraData : ContextItem
 
 	public void set_historyManager(UniversalCameraHistory value) { }
 
-	[CompilerGenerated]
 	internal void set_xr(XRPass value) { }
 
 	internal void SetViewAndProjectionMatrix(Matrix4x4 viewMatrix, Matrix4x4 projectionMatrix) { }

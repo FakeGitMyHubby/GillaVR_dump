@@ -1,9 +1,7 @@
 namespace UnityEngine;
 
-[UsedByNativeCode("SubsystemDescriptorBase")]
-public abstract class IntegratedSubsystemDescriptor : T
+public abstract class IntegratedSubsystemDescriptor : PlayFabRequestEvent<RedeemGooglePlayInventoryItemsRequest>
 {
-	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEngine.XRModule"})]
 	internal nint m_Ptr; //Field offset: 0x10
 
 	public string id

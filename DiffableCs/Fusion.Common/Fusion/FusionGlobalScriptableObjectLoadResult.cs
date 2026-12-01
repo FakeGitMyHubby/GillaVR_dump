@@ -1,6 +1,5 @@
 namespace Fusion;
 
-[IsReadOnly]
 public struct FusionGlobalScriptableObjectLoadResult
 {
 	public readonly FusionGlobalScriptableObject Object; //Field offset: 0x0

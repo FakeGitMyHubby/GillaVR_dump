@@ -1,7 +1,6 @@
 namespace Fusion;
 
-[IsReadOnly]
-public struct MetaConstant81 : IEnumerable<InputDevice>
+public struct MetaConstant81 : T
 {
 
 	public int ExpectedSize

@@ -1,6 +1,6 @@
 namespace System.Runtime.Remoting.Messaging;
 
-internal class CallContextRemotingData : T1
+internal class CallContextRemotingData : IDictionary<K, V>
 {
 	private string _logicalCallID; //Field offset: 0x10
 

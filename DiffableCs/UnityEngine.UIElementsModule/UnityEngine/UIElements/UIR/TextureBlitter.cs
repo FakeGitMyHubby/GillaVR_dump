@@ -16,14 +16,11 @@ internal class TextureBlitter : T
 	private RectInt m_Viewport; //Field offset: 0x28
 	private RenderTexture m_PrevRT; //Field offset: 0x38
 	private List<BlitInfo> m_PendingBlits; //Field offset: 0x40
-	[CompilerGenerated]
 	private bool <disposed>k__BackingField; //Field offset: 0x48
 
 	protected bool disposed
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		private set { } //Length: 8
 	}
 
@@ -45,12 +42,10 @@ internal class TextureBlitter : T
 
 	private void EndBlit() { }
 
-	[CompilerGenerated]
 	protected bool get_disposed() { }
 
 	public void QueueBlit(Texture src, RectInt srcRect, Vector2Int dstPos, bool addBorder, Color tint) { }
 
-	[CompilerGenerated]
 	private void set_disposed(bool value) { }
 
 }

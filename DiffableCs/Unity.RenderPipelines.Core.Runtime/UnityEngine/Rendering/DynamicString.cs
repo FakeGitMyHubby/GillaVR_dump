@@ -1,6 +1,5 @@
 namespace UnityEngine.Rendering;
 
-[DebuggerDisplay("Size = {size} Capacity = {capacity}")]
 public class DynamicString
 {
 

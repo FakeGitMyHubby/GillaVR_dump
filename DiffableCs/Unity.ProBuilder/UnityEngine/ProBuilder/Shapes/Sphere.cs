@@ -1,15 +1,11 @@
 namespace UnityEngine.ProBuilder.Shapes;
 
-[Shape("Sphere")]
 public class Sphere : Shape
 {
 	private static readonly Vector3[] k_IcosphereVertices; //Field offset: 0x0
 	private static readonly int[] k_IcosphereTriangles; //Field offset: 0x8
-	[Range(1, 5)]
-	[SerializeField]
 	private int m_Subdivisions; //Field offset: 0x10
 	private int m_BottomMostVertexIndex; //Field offset: 0x14
-	[SerializeField]
 	private bool m_Smooth; //Field offset: 0x18
 
 	private static Sphere() { }

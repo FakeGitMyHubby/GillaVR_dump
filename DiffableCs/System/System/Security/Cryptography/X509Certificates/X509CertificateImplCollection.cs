@@ -1,7 +1,6 @@
 namespace System.Security.Cryptography.X509Certificates;
 
-[DefaultMember("Item")]
-internal class X509CertificateImplCollection : TValue
+internal class X509CertificateImplCollection : IEqualityComparer<byte>
 {
 	private List<X509CertificateImpl> list; //Field offset: 0x10
 

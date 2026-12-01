@@ -1,9 +1,6 @@
 namespace Unity.Mathematics;
 
-[DebuggerTypeProxy(typeof(DebuggerProxy))]
-[DefaultMember("Item")]
-[Il2CppEagerStaticClassConstruction]
-public struct uint4 : IEquatable<VolumeParameter<Texture>>, T
+public struct uint4 : T, PlayFabRequestEvent<PostFunctionResultForFunctionExecutionRequest>
 {
 	internal sealed class DebuggerProxy
 	{
@@ -20,7 +17,6 @@ public struct uint4 : IEquatable<VolumeParameter<Texture>>, T
 		 set { } //Length: 8
 	}
 
-	[EditorBrowsable(1)]
 	public uint3 xyz
 	{
 		 get { } //Length: 16

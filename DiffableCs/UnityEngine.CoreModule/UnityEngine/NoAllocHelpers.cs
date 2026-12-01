@@ -1,6 +1,5 @@
 namespace UnityEngine;
 
-[VisibleToOtherModules]
 internal static class NoAllocHelpers
 {
 	internal static class BindingsMarshaller
@@ -19,7 +18,6 @@ internal static class NoAllocHelpers
 
 	public static void InvalidateListEnumerators(List<T> list) { }
 
-	[RequiredByNativeCode]
 	private static Array PrepareListForNativeFill(object list, Type elementType, int newSize) { }
 
 	public static void ResetListSize(List<T> list, int size) { }

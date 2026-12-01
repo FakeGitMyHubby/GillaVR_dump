@@ -1,9 +1,6 @@
 namespace UnityEngine.UI;
 
-[DisallowMultipleComponent]
-[ExecuteAlways]
-[RequireComponent(typeof(RectTransform))]
-public abstract class LayoutGroup : UIBehaviour, T, IEnumerable<T>, T
+public abstract class LayoutGroup : UIBehaviour, Memory<char>, T, Memory<char>
 {
 	public enum Constraint : int
 	{
@@ -12,9 +9,7 @@ public abstract class LayoutGroup : UIBehaviour, T, IEnumerable<T>, T
 		FixedRowCount = null,
 	}
 
-	[SerializeField]
 	protected RectOffset m_Padding; //Field offset: 0x20
-	[SerializeField]
 	protected TextAnchor m_ChildAlignment; //Field offset: 0x28
 	private RectTransform m_Rect; //Field offset: 0x30
 	protected DrivenRectTransformTracker m_Tracker; //Field offset: 0x38
@@ -91,7 +86,6 @@ public abstract class LayoutGroup : UIBehaviour, T, IEnumerable<T>, T
 
 	public abstract void CalculateLayoutInputVertical() { }
 
-	[IteratorStateMachine(typeof(<DelayedSetDirty>d__57))]
 	private IEnumerator DelayedSetDirty(RectTransform rectTransform) { }
 
 	public TextAnchor get_childAlignment() { }

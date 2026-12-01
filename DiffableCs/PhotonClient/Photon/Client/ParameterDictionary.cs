@@ -1,8 +1,6 @@
 namespace Photon.Client;
 
-[DebuggerDisplay("Parameter count: {Count}")]
-[DefaultMember("Item")]
-public class ParameterDictionary : IEnumerable<KeyValuePair<string, string>>, T
+public class ParameterDictionary : T, NativeArray<EmbeddedArray32<EntityId>>
 {
 	public readonly NonAllocDictionary<byte, object> paramDict; //Field offset: 0x10
 	public readonly StructWrapperPools wrapperPools; //Field offset: 0x18
@@ -42,7 +40,7 @@ public class ParameterDictionary : IEnumerable<KeyValuePair<string, string>>, T
 
 	public bool ContainsKey(byte key) { }
 
-	public T Get(byte key) { }
+	public V Get(byte key) { }
 
 	public int get_Count() { }
 
@@ -66,7 +64,7 @@ public class ParameterDictionary : IEnumerable<KeyValuePair<string, string>>, T
 
 	public bool TryGetValue(byte key, out object value) { }
 
-	public T Unwrap(byte key) { }
+	public K Unwrap(byte key) { }
 
 }
 

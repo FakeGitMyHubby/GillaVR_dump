@@ -2,15 +2,11 @@ namespace TMPro;
 
 public abstract class TMP_Asset : ScriptableObject
 {
-	[SerializeField]
 	internal string m_Version; //Field offset: 0x18
 	internal EntityId m_EntityId; //Field offset: 0x20
 	internal int m_InstanceID; //Field offset: 0x28
 	internal int m_HashCode; //Field offset: 0x2C
-	[SerializeField]
 	internal FaceInfo m_FaceInfo; //Field offset: 0x30
-	[FormerlySerializedAs("material")]
-	[SerializeField]
 	internal Material m_Material; //Field offset: 0x90
 	internal int m_MaterialHashCode; //Field offset: 0x98
 
@@ -31,7 +27,6 @@ public abstract class TMP_Asset : ScriptableObject
 		 set { } //Length: 8
 	}
 
-	[Obsolete("instanceID is obsolete, use entityId instead. This will be removed in a future version.", True)]
 	public int instanceID
 	{
 		 get { } //Length: 40

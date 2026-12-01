@@ -2,7 +2,6 @@ namespace Liv.NativeGalleryBridge;
 
 public static class NativeGallery
 {
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass21_0
 	{
 		public TaskCompletionSource<Permission> tcs; //Field offset: 0x10
@@ -13,7 +12,6 @@ public static class NativeGallery
 
 	}
 
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass28_0
 	{
 		public string existingMediaPath; //Field offset: 0x10
@@ -25,7 +23,6 @@ public static class NativeGallery
 
 	}
 
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass3_0
 	{
 		public PermissionCallbackAsyncAndroid <>4__this; //Field offset: 0x10
@@ -37,8 +34,7 @@ public static class NativeGallery
 
 	}
 
-	[CompilerGenerated]
-	private struct <SaveImageToGallery>d__25 : IEquatable<NetConnectionId>
+	private struct <SaveImageToGallery>d__25 : T
 	{
 		public int <>1__state; //Field offset: 0x0
 		public AsyncTaskMethodBuilder<Permission> <>t__builder; //Field offset: 0x8
@@ -50,13 +46,11 @@ public static class NativeGallery
 
 		private void MoveNext() { }
 
-		[DebuggerHidden]
 		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
-	[CompilerGenerated]
-	private struct <SaveToGallery>d__27 : T
+	private struct <SaveToGallery>d__27 : PlayFabRequestEvent<RemoveMemberFromLobbyRequest>
 	{
 		public int <>1__state; //Field offset: 0x0
 		public AsyncTaskMethodBuilder<Permission> <>t__builder; //Field offset: 0x8
@@ -73,13 +67,11 @@ public static class NativeGallery
 
 		private void MoveNext() { }
 
-		[DebuggerHidden]
 		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
-	[CompilerGenerated]
-	private struct <SaveToGallery>d__28 : IEquatable<NetworkBehaviourId>
+	private struct <SaveToGallery>d__28 : T
 	{
 		public int <>1__state; //Field offset: 0x0
 		public AsyncTaskMethodBuilder<Permission> <>t__builder; //Field offset: 0x8
@@ -95,13 +87,11 @@ public static class NativeGallery
 
 		private void MoveNext() { }
 
-		[DebuggerHidden]
 		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
-	[CompilerGenerated]
-	private struct <SaveVideoToGallery>d__23 : T
+	private struct <SaveVideoToGallery>d__23 : PlayFabRequestEvent<ReportAdActivityRequest>
 	{
 		public int <>1__state; //Field offset: 0x0
 		public AsyncTaskMethodBuilder<Permission> <>t__builder; //Field offset: 0x8
@@ -113,7 +103,6 @@ public static class NativeGallery
 
 		private void MoveNext() { }
 
-		[DebuggerHidden]
 		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
@@ -144,7 +133,6 @@ public static class NativeGallery
 
 	}
 
-	[Flags]
 	public enum MediaType : int
 	{
 		Video = null,
@@ -228,21 +216,16 @@ public static class NativeGallery
 
 	public static Task<Permission> RequestPermissionAsync(PermissionType permissionType, MediaType mediaTypes) { }
 
-	[AsyncStateMachine(typeof(<SaveImageToGallery>d__25))]
 	public static Task<Permission> SaveImageToGallery(string existingMediaPath, string album, string filename, MediaSaveCallback callback = null) { }
 
-	[AsyncStateMachine(typeof(<SaveToGallery>d__27))]
 	private static Task<Permission> SaveToGallery(byte[] mediaBytes, string album, string filename, MediaType mediaType, MediaSaveCallback callback) { }
 
-	[AsyncStateMachine(typeof(<SaveToGallery>d__28))]
 	private static Task<Permission> SaveToGallery(string existingMediaPath, string album, string filename, MediaType mediaType, MediaSaveCallback callback) { }
 
 	private static void SaveToGalleryInternal(string path, string album, MediaType mediaType, MediaSaveCallback callback) { }
 
-	[AsyncStateMachine(typeof(<SaveVideoToGallery>d__23))]
 	public static Task<Permission> SaveVideoToGallery(byte[] mediaBytes, string album, string filename, MediaSaveCallback callback = null) { }
 
-	[AsyncStateMachine(typeof(<SaveVideoToGallery>d__24))]
 	public static Task<Permission> SaveVideoToGallery(string existingMediaPath, string album, string filename, MediaSaveCallback callback = null) { }
 
 }

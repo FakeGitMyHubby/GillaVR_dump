@@ -1,7 +1,5 @@
 namespace Newtonsoft.Json.Linq.JsonPath;
 
-[Nullable(0)]
-[NullableContext(1)]
 internal abstract class QueryExpression
 {
 	internal QueryOperator Operator; //Field offset: 0x10

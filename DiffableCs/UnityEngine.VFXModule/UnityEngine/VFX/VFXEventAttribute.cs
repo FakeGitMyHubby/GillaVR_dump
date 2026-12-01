@@ -1,8 +1,6 @@
 namespace UnityEngine.VFX;
 
-[NativeHeader("Modules/VFX/Public/VFXEventAttribute.h")]
-[RequiredByNativeCode]
-public sealed class VFXEventAttribute : IEquatable<InheritedData>
+public sealed class VFXEventAttribute : T
 {
 	private nint m_Ptr; //Field offset: 0x10
 	private bool m_Owner; //Field offset: 0x18
@@ -18,7 +16,6 @@ public sealed class VFXEventAttribute : IEquatable<InheritedData>
 
 	internal static nint Internal_Create() { }
 
-	[NativeMethod(IsThreadSafe = True)]
 	internal static void Internal_Destroy(nint ptr) { }
 
 	internal void Internal_InitFromAsset(VisualEffectAsset vfxAsset) { }

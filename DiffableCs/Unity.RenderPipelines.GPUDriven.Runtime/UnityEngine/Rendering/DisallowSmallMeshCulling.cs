@@ -1,6 +1,5 @@
 namespace UnityEngine.Rendering;
 
-[ExecuteInEditMode]
 internal class DisallowSmallMeshCulling : MonoBehaviour
 {
 	private bool m_AppliedRecursively; //Field offset: 0x20

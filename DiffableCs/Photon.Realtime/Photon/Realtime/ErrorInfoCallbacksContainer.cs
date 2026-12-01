@@ -1,6 +1,6 @@
 namespace Photon.Realtime;
 
-internal class ErrorInfoCallbacksContainer : T
+internal class ErrorInfoCallbacksContainer : PlayFabRequestEvent<CreateBuildAliasRequest>
 {
 	private RealtimeClient client; //Field offset: 0x28
 

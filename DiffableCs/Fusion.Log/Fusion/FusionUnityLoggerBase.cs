@@ -1,8 +1,7 @@
 namespace Fusion;
 
-public abstract class FusionUnityLoggerBase : IEquatable<T>
+public abstract class FusionUnityLoggerBase : T
 {
-	[IsReadOnly]
 	protected internal struct LogContext
 	{
 		public readonly string Message; //Field offset: 0x0
@@ -14,90 +13,60 @@ public abstract class FusionUnityLoggerBase : IEquatable<T>
 
 	}
 
-	internal class LogTracker : IEquatable<T>
+	internal class LogTracker : T
 	{
-		[CompilerGenerated]
 		private readonly ulong <Threshold>k__BackingField; //Field offset: 0x10
-		[CompilerGenerated]
 		private readonly bool <Repeat>k__BackingField; //Field offset: 0x18
-		[CompilerGenerated]
 		private readonly Dictionary<ulong, ulong> <Tracker>k__BackingField; //Field offset: 0x20
 
-		[CompilerGenerated]
-		[Nullable(1)]
 		protected virtual Type EqualityContract
 		{
-			[CompilerGenerated]
-			[NullableContext(1)]
 			 get { } //Length: 96
 		}
 
 		public bool Repeat
 		{
-			[CompilerGenerated]
 			 get { } //Length: 8
 		}
 
 		public ulong Threshold
 		{
-			[CompilerGenerated]
 			 get { } //Length: 8
 		}
 
 		internal Dictionary<ulong, ulong> Tracker
 		{
-			[CompilerGenerated]
 			 get { } //Length: 8
 		}
 
 		public LogTracker(ulong Threshold, bool Repeat) { }
 
-		[CompilerGenerated]
 		protected LogTracker(LogTracker original) { }
 
-		[CompilerGenerated]
-		[NullableContext(1)]
 		public virtual LogTracker <Clone>$() { }
 
 		public static LogTracker Create(ulong threshold, bool repeat) { }
 
-		[CompilerGenerated]
 		public void Deconstruct(out ulong Threshold, out bool Repeat) { }
 
-		[CompilerGenerated]
-		[NullableContext(2)]
 		public override bool Equals(object obj) { }
 
-		[CompilerGenerated]
-		[NullableContext(2)]
 		public virtual bool Equals(LogTracker other) { }
 
-		[CompilerGenerated]
-		[NullableContext(1)]
 		protected virtual Type get_EqualityContract() { }
 
-		[CompilerGenerated]
 		public bool get_Repeat() { }
 
-		[CompilerGenerated]
 		public ulong get_Threshold() { }
 
-		[CompilerGenerated]
 		internal Dictionary<ulong, ulong> get_Tracker() { }
 
-		[CompilerGenerated]
 		public override int GetHashCode() { }
 
-		[CompilerGenerated]
-		[NullableContext(2)]
 		public static bool op_Equality(LogTracker left, LogTracker right) { }
 
-		[CompilerGenerated]
-		[NullableContext(2)]
 		public static bool op_Inequality(LogTracker left, LogTracker right) { }
 
-		[CompilerGenerated]
-		[NullableContext(1)]
 		protected virtual bool PrintMembers(StringBuilder builder) { }
 
 		internal void ResetAllTrackers() { }
@@ -140,7 +109,6 @@ public abstract class FusionUnityLoggerBase : IEquatable<T>
 
 	public FusionUnityLoggerBase(Thread mainThread = null, bool isDarkMode = null) { }
 
-	[CompilerGenerated]
 	internal static ulong <GetRandomColor>g__NextSplitMix64|22_0(ref ulong x) { }
 
 	public void AppendNameThreadSafe(StringBuilder builder, Object obj) { }

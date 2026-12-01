@@ -1,9 +1,7 @@
 namespace UnityEngine.UIElements;
 
-[Extension]
 internal static class UIRUtility
 {
-	[ThreadStatic]
 	private static Nullable<int> s_ThreadIndex; //Field offset: 0x80000000
 	private static readonly ProfilerMarker k_ComputeTransformMatrixMarker; //Field offset: 0x0
 	public static readonly string k_DefaultShaderName; //Field offset: 0x8

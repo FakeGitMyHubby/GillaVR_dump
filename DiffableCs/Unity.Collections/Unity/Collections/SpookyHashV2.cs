@@ -1,7 +1,5 @@
 namespace Unity.Collections;
 
-[BurstCompile]
-[GenerateTestsForBurstCompatibility]
 internal static class SpookyHashV2
 {
 

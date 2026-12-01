@@ -2,7 +2,6 @@ namespace System.IO.Enumeration;
 
 internal static class FileSystemEnumerableFactory
 {
-	[CompilerGenerated]
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
@@ -22,7 +21,6 @@ internal static class FileSystemEnumerableFactory
 
 	}
 
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass3_0
 	{
 		public string expression; //Field offset: 0x10
@@ -34,7 +32,6 @@ internal static class FileSystemEnumerableFactory
 
 	}
 
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass4_0
 	{
 		public string expression; //Field offset: 0x10

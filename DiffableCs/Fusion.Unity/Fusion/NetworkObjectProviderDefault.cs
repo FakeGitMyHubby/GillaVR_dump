@@ -1,8 +1,7 @@
 namespace Fusion;
 
-public class NetworkObjectProviderDefault : Behaviour, Func<MaterialPropertyValue, UnmanagedMaterialPropertyValue>
+public class NetworkObjectProviderDefault : Behaviour, T
 {
-	[InlineHelp]
 	public bool DelayIfSceneManagerIsBusy; //Field offset: 0x20
 	private Nullable<bool> _isAcquirePrefabInstanceOverriden; //Field offset: 0x21
 
@@ -10,7 +9,6 @@ public class NetworkObjectProviderDefault : Behaviour, Func<MaterialPropertyValu
 
 	public virtual NetworkObjectAcquireResult AcquireInstance(NetworkRunner runner, in NetworkObjectAcquireContext context, out NetworkObject instance) { }
 
-	[Obsolete("Override AcquireInstance instead. It deals with scene objects as well, due to context.AttachableInstance field.")]
 	public virtual NetworkObjectAcquireResult AcquirePrefabInstance(NetworkRunner runner, in NetworkPrefabAcquireContext context, out NetworkObject instance) { }
 
 	protected NetworkObject CreatePrefabInstance(NetworkRunner runner, NetworkPrefabId prefabId, bool synchronous, bool dontDestroyOnLoad) { }
@@ -19,7 +17,6 @@ public class NetworkObjectProviderDefault : Behaviour, Func<MaterialPropertyValu
 
 	protected virtual void DestroyPrefabNestedObject(NetworkRunner runner, NetworkPrefabId prefabId, int index, NetworkObject instance) { }
 
-	[Obsolete("Use the overload with prefabId and index instead")]
 	protected virtual void DestroyPrefabNestedObject(NetworkRunner runner, NetworkObject instance) { }
 
 	protected virtual void DestroySceneObject(NetworkRunner runner, NetworkSceneObjectId sceneObjectId, NetworkObject instance) { }

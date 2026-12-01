@@ -1,14 +1,11 @@
 namespace System.Linq.Expressions;
 
-[DebuggerTypeProxy(typeof(MemberExpressionProxy))]
 public class MemberExpression : Expression
 {
-	[CompilerGenerated]
 	private readonly Expression <Expression>k__BackingField; //Field offset: 0x10
 
 	public Expression Expression
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
 	}
 
@@ -26,14 +23,12 @@ public class MemberExpression : Expression
 
 	protected internal override Expression Accept(ExpressionVisitor visitor) { }
 
-	[CompilerGenerated]
 	public Expression get_Expression() { }
 
 	public MemberInfo get_Member() { }
 
 	public sealed override ExpressionType get_NodeType() { }
 
-	[ExcludeFromCodeCoverage]
 	internal virtual MemberInfo GetMember() { }
 
 	internal static PropertyExpression Make(Expression expression, PropertyInfo property) { }

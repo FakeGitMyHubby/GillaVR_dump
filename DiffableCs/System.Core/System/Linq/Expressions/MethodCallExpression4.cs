@@ -1,6 +1,6 @@
 namespace System.Linq.Expressions;
 
-internal sealed class MethodCallExpression4 : MethodCallExpression, ICollection<KeyValuePair<K, V>>
+internal sealed class MethodCallExpression4 : MethodCallExpression, T
 {
 	private object _arg0; //Field offset: 0x18
 	private readonly Expression _arg1; //Field offset: 0x20

@@ -1,8 +1,7 @@
 namespace UnityEngine.InputSystem.LowLevel;
 
-internal struct GravityState : <>c__37<TArg>
+internal struct GravityState : T
 {
-	[InputControl(displayName = "Gravity", processors = "CompensateDirection", noisy = True)]
 	public Vector3 gravity; //Field offset: 0x0
 
 	public FourCC format

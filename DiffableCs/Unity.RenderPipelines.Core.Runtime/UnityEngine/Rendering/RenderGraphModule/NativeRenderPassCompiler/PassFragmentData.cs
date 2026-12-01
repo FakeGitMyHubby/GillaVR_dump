@@ -1,7 +1,5 @@
 namespace UnityEngine.Rendering.RenderGraphModule.NativeRenderPassCompiler;
 
-[DebuggerDisplay("PassFragmentData: Res({resource.index}):{accessFlags}")]
-[IsReadOnly]
 internal struct PassFragmentData
 {
 	public readonly ResourceHandle resource; //Field offset: 0x0

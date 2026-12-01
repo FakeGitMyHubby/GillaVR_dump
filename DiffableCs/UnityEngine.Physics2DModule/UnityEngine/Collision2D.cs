@@ -1,6 +1,5 @@
 namespace UnityEngine;
 
-[RequiredByNativeCode]
 public class Collision2D
 {
 	internal EntityId m_Collider; //Field offset: 0x10
@@ -25,10 +24,8 @@ public class Collision2D
 
 	public Collision2D() { }
 
-	[RequiredByNativeCode]
 	internal void AssignFields(EntityId collider, EntityId otherCollider, EntityId rigidbody, EntityId otherRigidbody, Vector2 relativeVelocity, int enabled, int contactCount, ContactPoint2D[] reusedContacts, ContactPoint2D[] legacyContacts) { }
 
-	[RequiredByNativeCode]
 	internal static Collision2D CreateNew(EntityId collider, EntityId otherCollider, EntityId rigidbody, EntityId otherRigidbody, Vector2 relativeVelocity, int enabled, int contactCount, ContactPoint2D[] reusedContacts, ContactPoint2D[] legacyContacts) { }
 
 	public int get_contactCount() { }

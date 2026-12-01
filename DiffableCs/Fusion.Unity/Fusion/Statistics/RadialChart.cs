@@ -2,11 +2,8 @@ namespace Fusion.Statistics;
 
 public class RadialChart : MonoBehaviour
 {
-	[SerializeField]
 	protected Image _sourceImage; //Field offset: 0x20
-	[SerializeField]
 	protected Text _titleText; //Field offset: 0x28
-	[SerializeField]
 	protected Text _percentText; //Field offset: 0x30
 	private int _fillShaderPropertyID; //Field offset: 0x38
 	private float _value; //Field offset: 0x3C

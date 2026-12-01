@@ -1,6 +1,6 @@
 namespace Fusion;
 
-public interface IAfterHostMigration : Action<ILckMonitor>
+public interface IAfterHostMigration : T
 {
 
 	public void AfterHostMigration() { }

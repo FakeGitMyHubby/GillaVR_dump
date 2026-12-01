@@ -1,6 +1,5 @@
 namespace Fusion;
 
-[IsReadOnly]
 public struct HostProfilerCounter`1
 {
 	public readonly void* Ptr; //Field offset: 0x0

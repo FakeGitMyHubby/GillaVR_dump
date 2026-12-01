@@ -1,7 +1,6 @@
 namespace UnityEngine.Rendering;
 
-[DefaultMember("Item")]
-internal struct EmbeddedArray32`1 : IEnumerable<T>
+internal struct EmbeddedArray32`1 : T
 {
 	private FixedList32Bytes<T> m_FixedArray; //Field offset: 0x0
 	private UnsafeList<T> m_List; //Field offset: 0x0

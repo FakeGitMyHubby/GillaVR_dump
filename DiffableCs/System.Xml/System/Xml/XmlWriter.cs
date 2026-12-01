@@ -1,6 +1,6 @@
 namespace System.Xml;
 
-public abstract class XmlWriter : Action<CreateRemoteUserResponse>
+public abstract class XmlWriter : T
 {
 	private char[] writeNodeBuffer; //Field offset: 0x10
 

@@ -2,7 +2,6 @@
 
 public static class GillaTeleport
 {
-	private const int Floors = null; //Field offset: 0x0
 
 	public static Vector3 FloorUnder(Vector3 p, float down = null) { }
 

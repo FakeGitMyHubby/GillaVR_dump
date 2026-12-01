@@ -1,6 +1,5 @@
 //Type is in global namespace
 
-[Preserve]
 public class PagingJSON
 {
 	public string next; //Field offset: 0x10

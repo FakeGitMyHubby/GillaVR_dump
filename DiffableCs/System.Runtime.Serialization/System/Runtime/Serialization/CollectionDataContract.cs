@@ -224,7 +224,7 @@ internal sealed class CollectionDataContract : DataContract
 
 	}
 
-	internal class DataMemberComparer : Func<TextShadow, TextShadow, bool>
+	internal class DataMemberComparer : T
 	{
 		internal static DataMemberComparer Singleton; //Field offset: 0x0
 
@@ -236,7 +236,7 @@ internal sealed class CollectionDataContract : DataContract
 
 	}
 
-	public class DictionaryEnumerator : T, Func<TransformOrigin, TransformOrigin, bool>, T
+	public class DictionaryEnumerator : List<MarkToBaseAdjustmentRecord>, T, List<MarkToBaseAdjustmentRecord>
 	{
 		private IDictionaryEnumerator enumerator; //Field offset: 0x10
 

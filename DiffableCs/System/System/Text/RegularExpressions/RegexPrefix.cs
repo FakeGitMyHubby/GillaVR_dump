@@ -1,30 +1,23 @@
 namespace System.Text.RegularExpressions;
 
-[IsReadOnly]
 internal struct RegexPrefix
 {
-	[CompilerGenerated]
 	private static readonly RegexPrefix <Empty>k__BackingField; //Field offset: 0x0
-	[CompilerGenerated]
 	private readonly bool <CaseInsensitive>k__BackingField; //Field offset: 0x0
-	[CompilerGenerated]
 	private readonly string <Prefix>k__BackingField; //Field offset: 0x8
 
 	internal bool CaseInsensitive
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
 	}
 
 	internal static RegexPrefix Empty
 	{
-		[CompilerGenerated]
 		 get { } //Length: 88
 	}
 
 	internal string Prefix
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
 	}
 
@@ -32,13 +25,10 @@ internal struct RegexPrefix
 
 	internal RegexPrefix(string prefix, bool ci) { }
 
-	[CompilerGenerated]
 	internal bool get_CaseInsensitive() { }
 
-	[CompilerGenerated]
 	internal static RegexPrefix get_Empty() { }
 
-	[CompilerGenerated]
 	internal string get_Prefix() { }
 
 }

@@ -2,7 +2,6 @@ namespace UnityEngine.ProBuilder;
 
 internal static class MeshHandles
 {
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass6_0
 	{
 		public string valid; //Field offset: 0x10

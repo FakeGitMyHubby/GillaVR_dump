@@ -3,7 +3,6 @@
 public class Debris : MonoBehaviour
 {
 	private static Material material; //Field offset: 0x0
-	private const int Solid = null; //Field offset: 0x0
 	private static Mesh cube; //Field offset: 0x8
 	private static readonly Color ChipLight; //Field offset: 0x10
 	private static readonly Color ChipDark; //Field offset: 0x20

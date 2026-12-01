@@ -1,6 +1,5 @@
 namespace System.Runtime.Remoting;
 
-[ComVisible(True)]
 public interface IChannelInfo
 {
 

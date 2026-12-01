@@ -1,6 +1,5 @@
 namespace UnityEngine.TextCore.Text;
 
-[DefaultMember("Item")]
 internal struct TextBackingContainer
 {
 	private uint[] m_Array; //Field offset: 0x0

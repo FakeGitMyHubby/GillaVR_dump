@@ -1,9 +1,8 @@
 namespace UnityEngine.UIElements;
 
-[Obsolete("BaseUxmlFactory<TCreatedType, TTraits> is deprecated and will be removed. Use UxmlElementAttribute instead.", False)]
 public abstract class BaseUxmlFactory`2
 {
-	internal TTraits m_Traits; //Field offset: 0x0
+	internal T m_Traits; //Field offset: 0x0
 
 	public virtual string uxmlQualifiedName
 	{

@@ -1,6 +1,5 @@
 namespace UnityEngine.TextCore.Text;
 
-[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEngine.UIElementsModule"})]
 internal class TextHandleTemporaryCache
 {
 	internal LinkedList<TextCacheEntry> s_Cache; //Field offset: 0x10
@@ -17,7 +16,6 @@ internal class TextHandleTemporaryCache
 
 	private void RefreshCaching(TextHandle textHandle) { }
 
-	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEngine.UIElementsModule"})]
 	internal void RemoveFromCache(TextHandle handle) { }
 
 	internal void ResetEntryState(TextHandle handle) { }

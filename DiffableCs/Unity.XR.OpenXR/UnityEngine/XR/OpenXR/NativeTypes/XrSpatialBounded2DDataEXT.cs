@@ -1,22 +1,17 @@
 namespace UnityEngine.XR.OpenXR.NativeTypes;
 
-[IsReadOnly]
-public struct XrSpatialBounded2DDataEXT : IComparable<FixedList512Bytes<T>>
+public struct XrSpatialBounded2DDataEXT : T
 {
-	[CompilerGenerated]
 	private readonly XrPosef <center>k__BackingField; //Field offset: 0x0
-	[CompilerGenerated]
 	private readonly XrExtent2Df <extents>k__BackingField; //Field offset: 0x1C
 
 	public XrPosef center
 	{
-		[CompilerGenerated]
 		 get { } //Length: 20
 	}
 
 	public XrExtent2Df extents
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
 	}
 
@@ -26,10 +21,8 @@ public struct XrSpatialBounded2DDataEXT : IComparable<FixedList512Bytes<T>>
 
 	public override bool Equals(object obj) { }
 
-	[CompilerGenerated]
 	public XrPosef get_center() { }
 
-	[CompilerGenerated]
 	public XrExtent2Df get_extents() { }
 
 	public override int GetHashCode() { }

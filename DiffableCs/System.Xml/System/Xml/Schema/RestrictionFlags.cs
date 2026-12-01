@@ -1,6 +1,5 @@
 namespace System.Xml.Schema;
 
-[Flags]
 internal enum RestrictionFlags : int
 {
 	Length = null,

@@ -1,7 +1,6 @@
 namespace Fusion;
 
-[IsReadOnly]
-public struct MetaConstant104 : T
+public struct MetaConstant104 : NativeList<ulong>
 {
 
 	public int ExpectedSize

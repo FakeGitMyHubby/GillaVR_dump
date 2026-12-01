@@ -1,19 +1,19 @@
 namespace UnityEngine.InputSystem.Utilities;
 
-internal class WhereObservable`1 : Action<TResult>
+internal class WhereObservable`1 : T
 {
-	private class Take : T
+	private class Take : IList<JsonSchema>
 	{
-		private IObserver<TValue> m_Observer; //Field offset: 0x0
+		private IObserver<TSource> m_Observer; //Field offset: 0x0
 		private int m_Remaining; //Field offset: 0x0
 
-		public Take(TakeNObservable<TValue> observable, IObserver<TValue> observer) { }
+		public Take(TakeNObservable<TSource> observable, IObserver<TSource> observer) { }
 
 		public void OnCompleted() { }
 
 		public void OnError(Exception error) { }
 
-		public void OnNext(TValue evt) { }
+		public void OnNext(TSource evt) { }
 
 	}
 

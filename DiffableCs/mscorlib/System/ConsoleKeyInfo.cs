@@ -1,6 +1,5 @@
 namespace System;
 
-[IsReadOnly]
 public struct ConsoleKeyInfo
 {
 	private readonly char _keyChar; //Field offset: 0x0

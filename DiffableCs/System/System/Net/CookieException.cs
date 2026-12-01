@@ -1,6 +1,6 @@
 namespace System.Net;
 
-public class CookieException : FormatException, T4
+public class CookieException : FormatException, T
 {
 
 	public CookieException() { }

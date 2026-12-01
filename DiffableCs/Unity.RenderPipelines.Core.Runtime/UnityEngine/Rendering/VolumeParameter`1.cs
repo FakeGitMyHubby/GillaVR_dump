@@ -1,9 +1,7 @@
 namespace UnityEngine.Rendering;
 
-[DebuggerDisplay("{m_Value} ({m_OverrideState})")]
-public class VolumeParameter`1 : VolumeParameter, T
+public class VolumeParameter`1 : VolumeParameter, IEquatable<ValueTuple<T5, T6, T1, T2, T3, T4, T5, T6>>
 {
-	[SerializeField]
 	protected T m_Value; //Field offset: 0x0
 
 	public virtual T value

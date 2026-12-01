@@ -1,6 +1,6 @@
 namespace UnityEngine.UIElements.UIR;
 
-internal class VectorImageManager : TEnumeratorValue
+internal class VectorImageManager : IEnumerator<BsonProperty>
 {
 	public static List<VectorImageManager> instances; //Field offset: 0x0
 	private static ProfilerMarker s_MarkerRegister; //Field offset: 0x8
@@ -11,7 +11,6 @@ internal class VectorImageManager : TEnumeratorValue
 	private GradientRemapPool m_GradientRemapPool; //Field offset: 0x28
 	private GradientSettingsAtlas m_GradientSettingsAtlas; //Field offset: 0x30
 	private bool m_LoggedExhaustedSettingsAtlas; //Field offset: 0x38
-	[CompilerGenerated]
 	private bool <disposed>k__BackingField; //Field offset: 0x39
 
 	public Texture2D atlas
@@ -21,9 +20,7 @@ internal class VectorImageManager : TEnumeratorValue
 
 	protected bool disposed
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		private set { } //Length: 8
 	}
 
@@ -41,14 +38,12 @@ internal class VectorImageManager : TEnumeratorValue
 
 	public Texture2D get_atlas() { }
 
-	[CompilerGenerated]
 	protected bool get_disposed() { }
 
 	private VectorImageRenderInfo Register(VectorImage vi, VisualElement context) { }
 
 	public void RemoveUser(VectorImage vi) { }
 
-	[CompilerGenerated]
 	private void set_disposed(bool value) { }
 
 	private void Unregister(VectorImage vi, VectorImageRenderInfo renderInfo) { }

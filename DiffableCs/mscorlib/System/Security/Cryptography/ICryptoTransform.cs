@@ -1,7 +1,6 @@
 namespace System.Security.Cryptography;
 
-[ComVisible(True)]
-public interface ICryptoTransform : TKey
+public interface ICryptoTransform : IConstructor<Vector4>
 {
 
 	public bool CanReuseTransform

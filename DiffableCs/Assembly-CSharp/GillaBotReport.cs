@@ -2,12 +2,11 @@
 
 public class GillaBotReport : MonoBehaviour
 {
-	[CompilerGenerated]
-	private sealed class <>c__DisplayClass4_0
+	private sealed class <>c__DisplayClass7_0
 	{
 		public string label; //Field offset: 0x10
 
-		public <>c__DisplayClass4_0() { }
+		public <>c__DisplayClass7_0() { }
 
 		internal bool <Sells>b__0(Item i) { }
 
@@ -38,67 +37,83 @@ public class GillaBotReport : MonoBehaviour
 
 	}
 
-	public const string Monster = null; //Field offset: 0x0
-	private static readonly List<Waiting> waiting; //Field offset: 0x0
-	private const float RetryAfter = null; //Field offset: 0x0
-	private const int MostTries = null; //Field offset: 0x0
-	private const int MostWaiting = null; //Field offset: 0x0
-	public const float Gap = null; //Field offset: 0x0
-	private const float KeepEvery = null; //Field offset: 0x0
-	public const string LoadScene = null; //Field offset: 0x0
-	public const string LobbyCode = null; //Field offset: 0x0
-	public const string GameCode = null; //Field offset: 0x0
-	public const string Anonymous = null; //Field offset: 0x0
-	private const int MostCodes = null; //Field offset: 0x0
-	private static readonly Dictionary<string, float> sentAt; //Field offset: 0x8
-	private static GillaBotReport pump; //Field offset: 0x10
-	private static bool sending; //Field offset: 0x18
-	private static bool toldNoScript; //Field offset: 0x19
-	[CompilerGenerated]
-	private static string <LastSent>k__BackingField; //Field offset: 0x20
-	[CompilerGenerated]
-	private static int <Sent>k__BackingField; //Field offset: 0x28
-	[CompilerGenerated]
-	private static int <Dropped>k__BackingField; //Field offset: 0x2C
-	[CompilerGenerated]
-	private static string <LastAnswer>k__BackingField; //Field offset: 0x30
-	private float nextKeep; //Field offset: 0x20
+	private static string <LastAnswer>k__BackingField; //Field offset: 0x0
+	private static readonly Dictionary<string, float> reachPad; //Field offset: 0x8
+	internal static bool sending; //Field offset: 0x10
+	private static bool lensPalm; //Field offset: 0x11
+	internal static bool toldNoScript; //Field offset: 0x12
+	private static string <WaveShade>k__BackingField; //Field offset: 0x18
+	private static int <LoopNoise>k__BackingField; //Field offset: 0x20
+	private static GillaBotReport stepGap; //Field offset: 0x28
+	internal static GillaBotReport pump; //Field offset: 0x30
+	internal static readonly Dictionary<string, float> sentAt; //Field offset: 0x38
+	private static int <ArmLamp>k__BackingField; //Field offset: 0x40
+	private static readonly List<Waiting> labelGloss; //Field offset: 0x48
+	private static bool dotCell; //Field offset: 0x50
+	private static string <CoolSlots>k__BackingField; //Field offset: 0x58
+	private static readonly List<Waiting> waiting; //Field offset: 0x60
+	private static string <LastSent>k__BackingField; //Field offset: 0x68
+	private static int <Dropped>k__BackingField; //Field offset: 0x70
+	private static int <Sent>k__BackingField; //Field offset: 0x74
+	private float reachDepth; //Field offset: 0x20
+	private float nextKeep; //Field offset: 0x24
+
+	public static int ArmLamp
+	{
+		 get { } //Length: 88
+		private set { } //Length: 92
+	}
+
+	public static string CoolSlots
+	{
+		 get { } //Length: 88
+		private set { } //Length: 96
+	}
 
 	public static int Dropped
 	{
-		[CompilerGenerated]
-		 get { } //Length: 88
-		[CompilerGenerated]
-		private set { } //Length: 92
+		 get { } //Length: 124
+		private set { } //Length: 120
 	}
 
 	public static string LastAnswer
 	{
-		[CompilerGenerated]
-		 get { } //Length: 88
-		[CompilerGenerated]
-		private set { } //Length: 96
+		 get { } //Length: 124
+		private set { } //Length: 120
 	}
 
 	public static string LastSent
 	{
-		[CompilerGenerated]
+		 get { } //Length: 124
+		private set { } //Length: 120
+	}
+
+	public static int LoopNoise
+	{
 		 get { } //Length: 88
-		[CompilerGenerated]
-		private set { } //Length: 96
+		private set { } //Length: 92
+	}
+
+	public static int LowerBounds
+	{
+		 get { } //Length: 112
 	}
 
 	public static int Sent
 	{
-		[CompilerGenerated]
-		 get { } //Length: 88
-		[CompilerGenerated]
-		private set { } //Length: 92
+		 get { } //Length: 124
+		private set { } //Length: 120
 	}
 
 	public static int WaitingCount
 	{
-		 get { } //Length: 112
+		 get { } //Length: 124
+	}
+
+	public static string WaveShade
+	{
+		 get { } //Length: 88
+		private set { } //Length: 96
 	}
 
 	private static GillaBotReport() { }
@@ -109,53 +124,97 @@ public class GillaBotReport : MonoBehaviour
 
 	private static Dictionary<string, object> ArgsOf(Waiting w) { }
 
-	[RuntimeInitializeOnLoadMethod(0)]
 	private static void Boot() { }
+
+	public static string CacheEcho(string frame, int weight) { }
 
 	public static string Clean(string s, int most) { }
 
+	private static Dictionary<string, object> CollectArc(Waiting count) { }
+
+	public static void DimRingDial(string span) { }
+
+	private static void DropSpot(Dictionary<string, object> depth) { }
+
 	private void Failed(Waiting w, string why) { }
 
-	[RuntimeInitializeOnLoadMethod(4)]
+	public static void FillPage(string slot, string rim, string count, string beat, string rim) { }
+
 	private static void Forget() { }
 
-	[CompilerGenerated]
+	public static int get_ArmLamp() { }
+
+	public static string get_CoolSlots() { }
+
 	public static int get_Dropped() { }
 
-	[CompilerGenerated]
 	public static string get_LastAnswer() { }
 
-	[CompilerGenerated]
 	public static string get_LastSent() { }
 
-	[CompilerGenerated]
+	public static int get_LoopNoise() { }
+
+	public static int get_LowerBounds() { }
+
 	public static int get_Sent() { }
 
 	public static int get_WaitingCount() { }
 
+	public static string get_WaveShade() { }
+
 	private static void Handed(Dictionary<string, object> args) { }
+
+	public static void LerpRimPhase(string offset, string cue, string ring, string offset, string index) { }
 
 	public static void LobbyCodeTyped(string code) { }
 
+	private void MergeGrain(Waiting depth, string cue) { }
+
+	private void QueuePivotGauge(Waiting size) { }
+
 	private static void Requeue(Waiting w) { }
+
+	private void RoundFlare(Waiting ratio, string rows) { }
+
+	private void SampleFog(Waiting page, string rim) { }
+
+	public static void SampleShadowArea(string size) { }
 
 	private void Send(Waiting w) { }
 
-	[CompilerGenerated]
+	private static void set_ArmLamp(int ring) { }
+
+	private static void set_CoolSlots(string gap) { }
+
 	private static void set_Dropped(int value) { }
 
-	[CompilerGenerated]
 	private static void set_LastAnswer(string value) { }
 
-	[CompilerGenerated]
 	private static void set_LastSent(string value) { }
 
-	[CompilerGenerated]
+	private static void set_LoopNoise(int layer) { }
+
 	private static void set_Sent(int value) { }
 
-	public static void Tell(string kind, string what, string how = null, string caller = null, string by = null) { }
+	private static void set_WaveShade(string frame) { }
+
+	public static string ShowStripe(string cue, int dot) { }
+
+	private static void SpreadPhase(Waiting rim) { }
+
+	private void SpreadPulse(Waiting span, string count) { }
+
+	private void StampShadow(Waiting rows) { }
+
+	public static void Tell(string kind, string what, string how, string caller, string by) { }
+
+	private static Dictionary<string, object> ToggleCue(Waiting weight) { }
+
+	private static void TogglePulseSeat(Waiting cell) { }
 
 	private void Update() { }
+
+	private static void WakeLamp(Dictionary<string, object> offset) { }
 
 }
 

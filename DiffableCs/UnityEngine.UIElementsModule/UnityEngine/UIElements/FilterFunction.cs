@@ -1,14 +1,10 @@
 namespace UnityEngine.UIElements;
 
-public struct FilterFunction : T2
+public struct FilterFunction : IEnumerator<TSource>
 {
-	[SerializeField]
 	private FilterFunctionType m_Type; //Field offset: 0x0
-	[SerializeField]
 	private FixedBuffer4<FilterParameter> m_Parameters; //Field offset: 0x4
-	[SerializeField]
 	private int m_ParameterCount; //Field offset: 0x64
-	[SerializeField]
 	private FilterFunctionDefinition m_CustomDefinition; //Field offset: 0x68
 
 	public FilterFunctionDefinition customDefinition
@@ -55,7 +51,6 @@ public struct FilterFunction : T2
 
 	public FilterFunctionType get_type() { }
 
-	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIBuilderModule", "UnityEditor.UIToolkitAuthoringModule"})]
 	internal FilterFunctionDefinition GetDefinition() { }
 
 	public override int GetHashCode() { }

@@ -1,16 +1,11 @@
 namespace System.ComponentModel;
 
-[ClassInterface(1)]
-[ComVisible(True)]
-[DesignerCategory("Component")]
-public class Component : MarshalByRefObject, T3, T
+public class Component : MarshalByRefObject, IEquatable<T>, T
 {
 	private static readonly object EventDisposed; //Field offset: 0x0
 	private ISite site; //Field offset: 0x18
 	private EventHandlerList events; //Field offset: 0x20
 
-	[Browsable(False)]
-	[EditorBrowsable(2)]
 	public event EventHandler Disposed
 	{
 		 add { } //Length: 140
@@ -27,15 +22,11 @@ public class Component : MarshalByRefObject, T3, T
 		 get { } //Length: 12
 	}
 
-	[Browsable(False)]
-	[DesignerSerializationVisibility(0)]
 	public IContainer Container
 	{
 		 get { } //Length: 176
 	}
 
-	[Browsable(False)]
-	[DesignerSerializationVisibility(0)]
 	protected bool DesignMode
 	{
 		 get { } //Length: 176
@@ -46,8 +37,6 @@ public class Component : MarshalByRefObject, T3, T
 		 get { } //Length: 120
 	}
 
-	[Browsable(False)]
-	[DesignerSerializationVisibility(0)]
 	public virtual ISite Site
 	{
 		 get { } //Length: 8

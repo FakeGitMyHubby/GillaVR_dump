@@ -1,7 +1,6 @@
 namespace Newtonsoft.Json.Converters;
 
-[NullableContext(1)]
-internal interface IXmlElement : T
+internal interface IXmlElement : LckResult<LckCaptureType>
 {
 
 	public bool IsEmpty

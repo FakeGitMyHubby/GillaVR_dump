@@ -3,7 +3,6 @@
 public class DeserializableListConverter : JsonConverter
 {
 
-	[Preserve]
 	public DeserializableListConverter() { }
 
 	public override bool CanConvert(Type objectType) { }

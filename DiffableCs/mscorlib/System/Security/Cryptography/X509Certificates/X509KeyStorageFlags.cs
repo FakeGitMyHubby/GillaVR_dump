@@ -1,6 +1,5 @@
 namespace System.Security.Cryptography.X509Certificates;
 
-[Flags]
 public enum X509KeyStorageFlags : int
 {
 	DefaultKeySet = null,

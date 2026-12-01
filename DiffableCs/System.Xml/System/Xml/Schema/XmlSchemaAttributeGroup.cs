@@ -11,67 +11,56 @@ public class XmlSchemaAttributeGroup : XmlSchemaAnnotated
 	private XmlSchemaAnyAttribute attributeWildcard; //Field offset: 0x80
 	private int selfReferenceCount; //Field offset: 0x88
 
-	[XmlElement("anyAttribute")]
 	public XmlSchemaAnyAttribute AnyAttribute
 	{
 		 get { } //Length: 8
 		 set { } //Length: 8
 	}
 
-	[XmlElement("attribute", typeof(XmlSchemaAttribute))]
-	[XmlElement("attributeGroup", typeof(XmlSchemaAttributeGroupRef))]
 	public XmlSchemaObjectCollection Attributes
 	{
 		 get { } //Length: 8
 	}
 
-	[XmlIgnore]
 	internal XmlSchemaObjectTable AttributeUses
 	{
 		 get { } //Length: 112
 	}
 
-	[XmlIgnore]
 	internal XmlSchemaAnyAttribute AttributeWildcard
 	{
 		 get { } //Length: 8
 		 set { } //Length: 8
 	}
 
-	[XmlAttribute("name")]
 	public string Name
 	{
 		 get { } //Length: 8
 		 set { } //Length: 8
 	}
 
-	[XmlIgnore]
 	internal override string NameAttribute
 	{
 		 get { } //Length: 8
 		 set { } //Length: 8
 	}
 
-	[XmlIgnore]
 	public XmlQualifiedName QualifiedName
 	{
 		 get { } //Length: 8
 	}
 
-	[XmlIgnore]
 	internal XmlSchemaAttributeGroup Redefined
 	{
 		 get { } //Length: 8
 		 set { } //Length: 8
 	}
 
-	[XmlIgnore]
 	public XmlSchemaAttributeGroup RedefinedAttributeGroup
 	{
 		 get { } //Length: 8
 	}
 
-	[XmlIgnore]
 	internal int SelfReferenceCount
 	{
 		 get { } //Length: 8

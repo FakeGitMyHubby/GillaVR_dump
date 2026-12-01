@@ -1,6 +1,5 @@
 namespace System.Data;
 
-[IsReadOnly]
 internal struct IndexField
 {
 	public readonly DataColumn Column; //Field offset: 0x0

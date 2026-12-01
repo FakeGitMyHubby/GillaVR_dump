@@ -1,6 +1,6 @@
 namespace Liv.Lck;
 
-public class LckResult : IComparable<NetworkPrefabId>
+public class LckResult : T
 {
 	private readonly bool _success; //Field offset: 0x10
 	private readonly string _message; //Field offset: 0x18

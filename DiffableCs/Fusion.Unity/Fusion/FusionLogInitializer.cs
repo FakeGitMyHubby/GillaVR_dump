@@ -2,7 +2,6 @@ namespace Fusion;
 
 public static class FusionLogInitializer
 {
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass9_0
 	{
 		public TaskCompletionSource<FusionGlobalScriptableObjectLoadResult> tcs; //Field offset: 0x10
@@ -17,7 +16,6 @@ public static class FusionLogInitializer
 
 	private static FusionUnityLogger CreateLogger(bool isDarkMode) { }
 
-	[RuntimeInitializeOnLoadMethod]
 	public static void Initialize() { }
 
 	private static void InitializePartial(LogLevel logLevel, TraceChannels traceChannels) { }

@@ -1,7 +1,5 @@
 namespace Unity.Hierarchy;
 
-[Flags]
-[NativeHeader("Modules/HierarchyCore/Public/HierarchyNodeFlags.h")]
 public enum HierarchyNodeFlags : uint
 {
 	None = null,

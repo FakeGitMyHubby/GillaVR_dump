@@ -1,9 +1,8 @@
 namespace System.Net;
 
-[DefaultMember("Item")]
 internal class PathList
 {
-	private class CookieCollectionEnumerator : T4
+	private class CookieCollectionEnumerator : T
 	{
 		private CookieCollection m_cookies; //Field offset: 0x10
 		private int m_count; //Field offset: 0x18

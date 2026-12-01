@@ -1,6 +1,5 @@
 namespace System.Threading.Tasks;
 
-[Flags]
 internal enum InternalTaskOptions : int
 {
 	None = null,

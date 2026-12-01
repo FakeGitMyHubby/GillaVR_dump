@@ -1,6 +1,5 @@
 namespace UnityEngine.Rendering.RenderGraphModule;
 
-[MovedFrom(True, "UnityEngine.Experimental.Rendering.RenderGraphModule", "UnityEngine.Rendering.RenderGraphModule", null)]
 public class InternalRenderGraphContext
 {
 	internal ScriptableRenderContext renderContext; //Field offset: 0x10

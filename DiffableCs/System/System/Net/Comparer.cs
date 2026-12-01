@@ -1,6 +1,6 @@
 namespace System.Net;
 
-internal class Comparer : T
+internal class Comparer : IEquatable<T>
 {
 
 	public Comparer() { }

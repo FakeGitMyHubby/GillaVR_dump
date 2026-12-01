@@ -1,18 +1,17 @@
 namespace UnityEngine.Rendering;
 
-public class DebugDisplaySettingsUI : T8
+public class DebugDisplaySettingsUI : T
 {
-	[DisplayInfo(name = "Display Stats", order = -2147483648)]
 	private class StatsPanel : DebugDisplaySettingsPanel
 	{
-		private readonly DebugDisplaySettingsStats<TProfileId> m_Data; //Field offset: 0x0
+		private readonly DebugDisplaySettingsStats<T> m_Data; //Field offset: 0x0
 
 		public override Flags Flags
 		{
 			 get { } //Length: 8
 		}
 
-		public StatsPanel(DebugDisplaySettingsStats<TProfileId> displaySettingsStats) { }
+		public StatsPanel(DebugDisplaySettingsStats<T> displaySettingsStats) { }
 
 		public override void Dispose() { }
 

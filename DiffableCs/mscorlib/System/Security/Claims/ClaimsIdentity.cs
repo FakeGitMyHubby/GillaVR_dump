@@ -1,9 +1,7 @@
 namespace System.Security.Claims;
 
-[ComVisible(True)]
 public class ClaimsIdentity : T
 {
-	[CompilerGenerated]
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
@@ -22,21 +20,13 @@ public class ClaimsIdentity : T
 	private Collection<IEnumerable<Claim>> m_externalClaims; //Field offset: 0x20
 	private string m_nameType; //Field offset: 0x28
 	private string m_roleType; //Field offset: 0x30
-	[OptionalField(VersionAdded = 2)]
 	private string m_version; //Field offset: 0x38
-	[OptionalField(VersionAdded = 2)]
 	private ClaimsIdentity m_actor; //Field offset: 0x40
-	[OptionalField(VersionAdded = 2)]
 	private string m_authenticationType; //Field offset: 0x48
-	[OptionalField(VersionAdded = 2)]
 	private object m_bootstrapContext; //Field offset: 0x50
-	[OptionalField(VersionAdded = 2)]
 	private string m_label; //Field offset: 0x58
-	[OptionalField(VersionAdded = 2)]
 	private string m_serializedNameType; //Field offset: 0x60
-	[OptionalField(VersionAdded = 2)]
 	private string m_serializedRoleType; //Field offset: 0x68
-	[OptionalField(VersionAdded = 2)]
 	private string m_serializedClaims; //Field offset: 0x70
 
 	public ClaimsIdentity Actor
@@ -52,7 +42,6 @@ public class ClaimsIdentity : T
 
 	public virtual IEnumerable<Claim> Claims
 	{
-		[IteratorStateMachine(typeof(<get_Claims>d__51))]
 		 get { } //Length: 128
 	}
 
@@ -92,7 +81,6 @@ public class ClaimsIdentity : T
 
 	public virtual string get_AuthenticationType() { }
 
-	[IteratorStateMachine(typeof(<get_Claims>d__51))]
 	public virtual IEnumerable<Claim> get_Claims() { }
 
 	public virtual string get_Name() { }
@@ -103,13 +91,10 @@ public class ClaimsIdentity : T
 
 	private bool IsCircular(ClaimsIdentity subject) { }
 
-	[OnDeserialized]
 	private void OnDeserializedMethod(StreamingContext context) { }
 
-	[OnDeserializing]
 	private void OnDeserializingMethod(StreamingContext context) { }
 
-	[OnSerializing]
 	private void OnSerializingMethod(StreamingContext context) { }
 
 	private void SafeAddClaim(Claim claim) { }

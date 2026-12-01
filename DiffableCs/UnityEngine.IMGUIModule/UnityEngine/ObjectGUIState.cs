@@ -1,8 +1,6 @@
 namespace UnityEngine;
 
-[NativeHeader("Modules/IMGUI/GUIState.h")]
-[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEngine.UIElementsModule"})]
-internal class ObjectGUIState : IEnumerator<Substring>
+internal class ObjectGUIState : T
 {
 	internal static class BindingsMarshaller
 	{
@@ -23,7 +21,6 @@ internal class ObjectGUIState : IEnumerator<Substring>
 
 	private static nint Internal_Create() { }
 
-	[NativeMethod(IsThreadSafe = True)]
 	private static void Internal_Destroy(nint ptr) { }
 
 }

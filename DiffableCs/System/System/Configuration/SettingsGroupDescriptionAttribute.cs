@@ -1,6 +1,5 @@
 namespace System.Configuration;
 
-[AttributeUsage(4)]
 public sealed class SettingsGroupDescriptionAttribute : Attribute
 {
 

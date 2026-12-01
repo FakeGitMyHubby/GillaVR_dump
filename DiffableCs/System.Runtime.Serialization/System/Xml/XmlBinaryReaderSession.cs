@@ -1,6 +1,6 @@
 namespace System.Xml;
 
-public class XmlBinaryReaderSession : Func<Rotate, Rotate, bool>
+public class XmlBinaryReaderSession : T
 {
 	private XmlDictionaryString[] strings; //Field offset: 0x10
 	private Dictionary<int, XmlDictionaryString> stringDict; //Field offset: 0x18

@@ -1,6 +1,6 @@
 namespace System.Linq.Expressions.Interpreter;
 
-internal sealed class AssignLocalInstruction : LocalAccessInstruction, T
+internal sealed class AssignLocalInstruction : LocalAccessInstruction, List<RaycastResult>
 {
 
 	public override int ConsumedStack

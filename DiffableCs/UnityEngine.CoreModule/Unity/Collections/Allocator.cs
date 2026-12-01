@@ -1,6 +1,5 @@
 namespace Unity.Collections;
 
-[UsedByNativeCode]
 public enum Allocator : int
 {
 	Invalid = null,

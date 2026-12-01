@@ -1,7 +1,6 @@
 namespace Unity.Properties;
 
-[IsReadOnly]
-public struct AttributesScope : IEnumerator<Record>
+public struct AttributesScope : T
 {
 	private readonly IAttributes m_Target; //Field offset: 0x0
 	private readonly List<Attribute> m_Previous; //Field offset: 0x8

@@ -1,6 +1,5 @@
 namespace UnityEngine.UIElements;
 
-[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIBuilderModule", "UnityEditor.UIToolkitAuthoringModule"})]
 internal class TemplateAsset : VisualElementAsset
 {
 	public struct AttributeOverride
@@ -12,12 +11,12 @@ internal class TemplateAsset : VisualElementAsset
 
 	}
 
-	public struct Enumerator : T, ResType, T
+	public struct Enumerator : T, IEnumerator<TValue>, T
 	{
 		private List<VisualElement> iterationList; //Field offset: 0x0
 		private int currentIndex; //Field offset: 0x0
 
-		public T Current
+		public TElement Current
 		{
 			 get { } //Length: 192
 		}
@@ -27,11 +26,11 @@ internal class TemplateAsset : VisualElementAsset
 			 get { } //Length: 56
 		}
 
-		internal Enumerator(UQueryState<T> queryState) { }
+		internal Enumerator(UQueryState<TElement> queryState) { }
 
 		public void Dispose() { }
 
-		public T get_Current() { }
+		public TElement get_Current() { }
 
 		public bool MoveNext() { }
 
@@ -42,15 +41,11 @@ internal class TemplateAsset : VisualElementAsset
 	}
 
 	public static readonly string UxmlInstanceTypeName; //Field offset: 0x0
-	[SerializeField]
 	private string m_TemplateAlias; //Field offset: 0x88
-	[SerializeField]
 	private List<SlotUsageEntry> m_SlotUsages; //Field offset: 0x90
 
-	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIBuilderModule"})]
 	internal List<SlotUsageEntry> slotUsages
 	{
-		[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIBuilderModule"})]
 		 get { } //Length: 8
 	}
 
@@ -61,7 +56,6 @@ internal class TemplateAsset : VisualElementAsset
 
 	private static TemplateAsset() { }
 
-	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIBuilderModule"})]
 	internal List<SlotUsageEntry> get_slotUsages() { }
 
 	public string get_templateAlias() { }

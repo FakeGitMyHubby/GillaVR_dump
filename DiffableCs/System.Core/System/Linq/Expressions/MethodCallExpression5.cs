@@ -1,6 +1,6 @@
 namespace System.Linq.Expressions;
 
-internal sealed class MethodCallExpression5 : MethodCallExpression, T
+internal sealed class MethodCallExpression5 : MethodCallExpression, List<PurchasePriceAmount>
 {
 	private object _arg0; //Field offset: 0x18
 	private readonly Expression _arg1; //Field offset: 0x20

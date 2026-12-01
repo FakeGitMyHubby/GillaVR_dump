@@ -1,10 +1,8 @@
 namespace UnityEngine.UIElements;
 
-public struct StyleLength : TCollectionAccessor, T
+public struct StyleLength : IEnumerator<TValue>, T
 {
-	[SerializeField]
 	private Length m_Value; //Field offset: 0x0
-	[SerializeField]
 	private StyleKeyword m_Keyword; //Field offset: 0x8
 
 	public StyleKeyword keyword

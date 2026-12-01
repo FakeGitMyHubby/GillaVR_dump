@@ -1,10 +1,8 @@
 namespace UnityEngine.Rendering;
 
-[ExecuteInEditMode]
 internal class DisallowGPUDrivenRendering : MonoBehaviour
 {
 	private bool m_AppliedRecursively; //Field offset: 0x20
-	[FormerlySerializedAs("applyToChildrenRecursively")]
 	public bool m_applyToChildrenRecursively; //Field offset: 0x21
 
 	public bool applyToChildrenRecursively

@@ -1,9 +1,6 @@
 namespace Unity.Mathematics;
 
-[DebuggerTypeProxy(typeof(DebuggerProxy))]
-[DefaultMember("Item")]
-[Il2CppEagerStaticClassConstruction]
-public struct uint3 : IEquatable<VolumeParameter<float>>, T
+public struct uint3 : T, PlayFabRequestEvent<PostFunctionResultForEntityTriggeredActionRequest>
 {
 	internal sealed class DebuggerProxy
 	{

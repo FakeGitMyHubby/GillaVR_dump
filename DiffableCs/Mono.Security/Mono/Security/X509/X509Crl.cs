@@ -1,6 +1,5 @@
 namespace Mono.Security.X509;
 
-[DefaultMember("Item")]
 public class X509Crl
 {
 	public class DeriveBytes

@@ -1,14 +1,11 @@
 namespace UnityEngine.Rendering.RenderGraphModule.NativeRenderPassCompiler;
 
-[Extension]
 internal static class NativeListExtensions
 {
 
-	[Extension]
-	internal static int LastIndex(ref NativeList<T> list) { }
+	internal static int LastIndex(ref NativeList<PassData> list) { }
 
-	[Extension]
-	internal static ReadOnlySpan<T> MakeReadOnlySpan(ref NativeList<T> list, int first, int numElements) { }
+	internal static ReadOnlySpan<ResType> MakeReadOnlySpan(ref NativeList<ResType> list, int first, int numElements) { }
 
 }
 

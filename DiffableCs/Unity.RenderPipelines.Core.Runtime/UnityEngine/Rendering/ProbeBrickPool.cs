@@ -2,7 +2,6 @@ namespace UnityEngine.Rendering;
 
 internal class ProbeBrickPool
 {
-	[DebuggerDisplay("Chunk ({x}, {y}, {z})")]
 	public struct BrickChunkAlloc
 	{
 		public int x; //Field offset: 0x0
@@ -48,7 +47,6 @@ internal class ProbeBrickPool
 	private static LocalKeyword s_DataUpload_ProbeOcclusion; //Field offset: 0x70
 	private static LocalKeyword s_DataUpload_SkyOcclusion; //Field offset: 0x88
 	private static LocalKeyword s_DataUpload_SkyShadingDirection; //Field offset: 0xA0
-	[CompilerGenerated]
 	private int <estimatedVMemCost>k__BackingField; //Field offset: 0x10
 	internal DataLocation m_Pool; //Field offset: 0x18
 	private BrickChunkAlloc m_NextFreeChunk; //Field offset: 0x80
@@ -63,9 +61,7 @@ internal class ProbeBrickPool
 
 	internal int estimatedVMemCost
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		private set { } //Length: 8
 	}
 
@@ -99,7 +95,6 @@ internal class ProbeBrickPool
 
 	internal static int EstimateMemoryCostForBlending(ProbeVolumeTextureMemoryBudget memoryBudget, bool compressed, ProbeVolumeSHBands bands) { }
 
-	[CompilerGenerated]
 	internal int get_estimatedVMemCost() { }
 
 	internal static int GetChunkCount(int brickCount) { }
@@ -130,7 +125,6 @@ internal class ProbeBrickPool
 
 	internal static Vector3Int ProbeCountToDataLocSize(int numProbes) { }
 
-	[CompilerGenerated]
 	private void set_estimatedVMemCost(int value) { }
 
 	internal void Update(DataLocation source, List<BrickChunkAlloc> srcLocations, List<BrickChunkAlloc> dstLocations, int destStartIndex, ProbeVolumeSHBands bands) { }

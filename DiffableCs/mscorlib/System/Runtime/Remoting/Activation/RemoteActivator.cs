@@ -1,6 +1,6 @@
 namespace System.Runtime.Remoting.Activation;
 
-internal class RemoteActivator : MarshalByRefObject, T1
+internal class RemoteActivator : MarshalByRefObject, IDictionary<TKey, TValue>
 {
 
 	public IActivator NextActivator

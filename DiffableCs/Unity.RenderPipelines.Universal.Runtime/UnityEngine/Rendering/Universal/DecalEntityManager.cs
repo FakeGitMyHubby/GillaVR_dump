@@ -1,6 +1,6 @@
 namespace UnityEngine.Rendering.Universal;
 
-internal class DecalEntityManager : T
+internal class DecalEntityManager : KeyValuePair<long, ComputedStyle>
 {
 	private struct CombinedChunks
 	{

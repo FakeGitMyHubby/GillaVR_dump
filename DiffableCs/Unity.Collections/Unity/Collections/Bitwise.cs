@@ -1,6 +1,5 @@
 namespace Unity.Collections;
 
-[GenerateTestsForBurstCompatibility]
 internal struct Bitwise
 {
 

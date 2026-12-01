@@ -1,6 +1,5 @@
 namespace System;
 
-[ComVisible(True)]
 public abstract class ValueType
 {
 

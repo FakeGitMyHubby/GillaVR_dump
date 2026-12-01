@@ -1,6 +1,6 @@
 namespace Photon.Voice;
 
-public class ImageBufferNativeAlloc : ImageBufferNative, IEnumerator<HitboxColliderContainerDraw>
+public class ImageBufferNativeAlloc : ImageBufferNative, T
 {
 	private ImageBufferNativePool<ImageBufferNativeAlloc> pool; //Field offset: 0x68
 

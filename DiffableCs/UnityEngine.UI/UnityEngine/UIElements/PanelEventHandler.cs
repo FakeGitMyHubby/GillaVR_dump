@@ -1,11 +1,8 @@
 namespace UnityEngine.UIElements;
 
-[AddComponentMenu("UI Toolkit/Panel Event Handler (UI Toolkit)")]
-[UGUIHelpURL("PanelEventHandler")]
-public class PanelEventHandler : UIBehaviour, T, IEnumerable<TSource>, T, IEnumerable<TSource>, T, IEnumerable<TSource>, T, IEnumerable<TSource>, T, IEnumerable<TValue>, T, IEnumerable<T>, T, IEnumerable<T>
+public class PanelEventHandler : UIBehaviour, MethodCall<object, object>, T, MethodCall<object, object>, T, MethodCall<object, object>, T, MouseCaptureEventBase<TSrcValue>, T, MouseCaptureEventBase<MouseCaptureOutEvent>, T, MouseEventBase<T>, T, MouseEventBase<ContextClickEvent>, T
 {
-	[CompilerGenerated]
-	private sealed class <Start>d__2 : T, IEnumerable<TResult>, T
+	private sealed class <Start>d__2 : Message<SystemVoipState>, T, Message<SystemVoipStatus>
 	{
 		private int <>1__state; //Field offset: 0x0
 		private object <>2__current; //Field offset: 0x0
@@ -14,31 +11,24 @@ public class PanelEventHandler : UIBehaviour, T, IEnumerable<TSource>, T, IEnume
 
 		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
-			[DebuggerHidden]
 			 get { } //Length: 8
 		}
 
 		private object System.Collections.IEnumerator.Current
 		{
-			[DebuggerHidden]
 			 get { } //Length: 8
 		}
 
-		[DebuggerHidden]
 		public <Start>d__2(int <>1__state) { }
 
 		private bool MoveNext() { }
 
-		[DebuggerHidden]
 		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
-		[DebuggerHidden]
 		private object System.Collections.IEnumerator.get_Current() { }
 
-		[DebuggerHidden]
 		private void System.Collections.IEnumerator.Reset() { }
 
-		[DebuggerHidden]
 		private void System.IDisposable.Dispose() { }
 
 	}

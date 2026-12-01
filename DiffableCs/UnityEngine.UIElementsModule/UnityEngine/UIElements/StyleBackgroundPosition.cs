@@ -1,10 +1,8 @@
 namespace UnityEngine.UIElements;
 
-public struct StyleBackgroundPosition : T, TValue
+public struct StyleBackgroundPosition : T, IEnumerator<K>
 {
-	[SerializeField]
 	private BackgroundPosition m_Value; //Field offset: 0x0
-	[SerializeField]
 	private StyleKeyword m_Keyword; //Field offset: 0xC
 
 	public StyleKeyword keyword

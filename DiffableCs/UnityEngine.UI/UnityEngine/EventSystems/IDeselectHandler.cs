@@ -1,6 +1,6 @@
 namespace UnityEngine.EventSystems;
 
-public interface IDeselectHandler : IEnumerable<T>
+public interface IDeselectHandler : T
 {
 
 	public void OnDeselect(BaseEventData eventData) { }

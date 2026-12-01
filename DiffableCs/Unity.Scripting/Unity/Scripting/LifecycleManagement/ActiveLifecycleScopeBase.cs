@@ -1,18 +1,12 @@
 namespace Unity.Scripting.LifecycleManagement;
 
-[DebuggerDisplay("Active Scope Name = {Scope.Name}")]
-[Nullable(0)]
-[NullableContext(1)]
 internal abstract class ActiveLifecycleScopeBase
 {
-	[CompilerGenerated]
 	private LifecycleScopeBase <Scope>k__BackingField; //Field offset: 0x10
 
 	public LifecycleScopeBase Scope
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		private set { } //Length: 8
 	}
 
@@ -23,7 +17,6 @@ internal abstract class ActiveLifecycleScopeBase
 
 	protected ActiveLifecycleScopeBase(LifecycleScopeBase scope) { }
 
-	[CompilerGenerated]
 	public LifecycleScopeBase get_Scope() { }
 
 	public abstract LifecycleScopeKey get_ScopeKey() { }
@@ -32,7 +25,6 @@ internal abstract class ActiveLifecycleScopeBase
 
 	public abstract void OnExit(ScopeTransitionHelper helper) { }
 
-	[CompilerGenerated]
 	private void set_Scope(LifecycleScopeBase value) { }
 
 }

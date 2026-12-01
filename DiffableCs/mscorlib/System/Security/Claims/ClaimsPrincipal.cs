@@ -1,13 +1,10 @@
 namespace System.Security.Claims;
 
-[ComVisible(True)]
-public class ClaimsPrincipal : TResult
+public class ClaimsPrincipal : IDictionaryPropertyBag<TSet, TValue, TDictionary>
 {
 	private static Func<IEnumerable<ClaimsIdentity>, ClaimsIdentity> s_identitySelector; //Field offset: 0x0
 	private static Func<ClaimsPrincipal> s_principalSelector; //Field offset: 0x8
-	[OptionalField(VersionAdded = 2)]
 	private string m_version; //Field offset: 0x10
-	[OptionalField(VersionAdded = 2)]
 	private string m_serializedClaimsIdentities; //Field offset: 0x18
 	private List<ClaimsIdentity> m_identities; //Field offset: 0x20
 
@@ -28,10 +25,8 @@ public class ClaimsPrincipal : TResult
 
 	public static Func<ClaimsPrincipal> get_ClaimsPrincipalSelector() { }
 
-	[OnDeserialized]
 	private void OnDeserializedMethod(StreamingContext context) { }
 
-	[OnSerializing]
 	private void OnSerializingMethod(StreamingContext context) { }
 
 	private static ClaimsIdentity SelectPrimaryIdentity(IEnumerable<ClaimsIdentity> identities) { }

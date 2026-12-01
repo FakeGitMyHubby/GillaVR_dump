@@ -1,6 +1,6 @@
 namespace UnityEngine.UIElements;
 
-internal struct TransformData : T2, T
+internal struct TransformData : IEnumerator<TKey>, T
 {
 	public Scale scale; //Field offset: 0x0
 	public Rotate rotate; //Field offset: 0x10

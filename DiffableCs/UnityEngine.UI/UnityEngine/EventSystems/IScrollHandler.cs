@@ -1,6 +1,6 @@
 namespace UnityEngine.EventSystems;
 
-public interface IScrollHandler : T
+public interface IScrollHandler : NativeArray<T>
 {
 
 	public void OnScroll(PointerEventData eventData) { }

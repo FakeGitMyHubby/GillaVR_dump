@@ -1,6 +1,6 @@
 namespace System;
 
-public abstract class StringComparer : T, TGlobalRenderPipelineSettings, T, TResult
+public abstract class StringComparer : T, HashSet<PlayerRef>, T, HashSet<Rigidbody>
 {
 	private static readonly CultureAwareComparer s_invariantCulture; //Field offset: 0x0
 	private static readonly CultureAwareComparer s_invariantCultureIgnoreCase; //Field offset: 0x8

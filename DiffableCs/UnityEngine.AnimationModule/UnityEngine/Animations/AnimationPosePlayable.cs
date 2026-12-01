@@ -1,11 +1,6 @@
 namespace UnityEngine.Animations;
 
-[NativeHeader("Modules/Animation/ScriptBindings/AnimationPosePlayable.bindings.h")]
-[NativeHeader("Modules/Animation/Director/AnimationPosePlayable.h")]
-[NativeHeader("Runtime/Director/Core/HPlayable.h")]
-[RequiredByNativeCode]
-[StaticAccessor("AnimationPosePlayableBindings", 2)]
-internal struct AnimationPosePlayable : IEquatable<TKey>
+internal struct AnimationPosePlayable : T
 {
 	private static readonly AnimationPosePlayable m_NullPlayable; //Field offset: 0x0
 	private PlayableHandle m_Handle; //Field offset: 0x0

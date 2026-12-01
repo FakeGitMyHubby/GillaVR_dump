@@ -1,6 +1,5 @@
 namespace UnityEngine.Rendering;
 
-[UsedByNativeCode]
 public enum GraphicsDeviceType : int
 {
 	OpenGL2 = null,

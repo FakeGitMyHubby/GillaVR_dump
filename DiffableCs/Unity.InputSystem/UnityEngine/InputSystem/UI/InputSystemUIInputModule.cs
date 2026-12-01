@@ -1,9 +1,7 @@
 namespace UnityEngine.InputSystem.UI;
 
-[HelpURL("https://docs.unity3d.com/Packages/com.unity.inputsystem@1.19/manual/UISupport.html#setting-up-ui-input")]
 public class InputSystemUIInputModule : BaseInputModule
 {
-	[CompilerGenerated]
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
@@ -31,60 +29,24 @@ public class InputSystemUIInputModule : BaseInputModule
 	private const float kSmallestScrollDeltaPerTick = null; //Field offset: 0x0
 	private static DefaultInputActions defaultActions; //Field offset: 0x0
 	private static Dictionary<InputAction, InputActionReferenceState> s_InputActionReferenceCounts; //Field offset: 0x8
-	[FormerlySerializedAs("m_RepeatDelay")]
-	[SerializeField]
-	[Tooltip("The Initial delay (in seconds) between an initial move action and a repeated move action.")]
 	private float m_MoveRepeatDelay; //Field offset: 0x58
-	[FormerlySerializedAs("m_RepeatRate")]
-	[SerializeField]
-	[Tooltip("The speed (in seconds) that the move action repeats itself once repeating (max 1 per frame).")]
 	private float m_MoveRepeatRate; //Field offset: 0x5C
-	[Tooltip("Scales the Eventsystem.DragThreshold, for tracked devices, to make selection easier.")]
 	private float m_TrackedDeviceDragThresholdMultiplier; //Field offset: 0x60
-	[SerializeField]
-	[Tooltip("Transform representing the real world origin for tracking devices. When using the XR Interaction Toolkit, this should be pointing to the XR Rig's Transform.")]
 	private Transform m_XRTrackingOrigin; //Field offset: 0x68
-	[HideInInspector]
-	[SerializeField]
 	private InputActionAsset m_ActionsAsset; //Field offset: 0x70
-	[HideInInspector]
-	[SerializeField]
 	private InputActionReference m_PointAction; //Field offset: 0x78
-	[HideInInspector]
-	[SerializeField]
 	private InputActionReference m_MoveAction; //Field offset: 0x80
-	[HideInInspector]
-	[SerializeField]
 	private InputActionReference m_SubmitAction; //Field offset: 0x88
-	[HideInInspector]
-	[SerializeField]
 	private InputActionReference m_CancelAction; //Field offset: 0x90
-	[HideInInspector]
-	[SerializeField]
 	private InputActionReference m_LeftClickAction; //Field offset: 0x98
-	[HideInInspector]
-	[SerializeField]
 	private InputActionReference m_MiddleClickAction; //Field offset: 0xA0
-	[HideInInspector]
-	[SerializeField]
 	private InputActionReference m_RightClickAction; //Field offset: 0xA8
-	[HideInInspector]
-	[SerializeField]
 	private InputActionReference m_ScrollWheelAction; //Field offset: 0xB0
-	[HideInInspector]
-	[SerializeField]
 	private InputActionReference m_TrackedDevicePositionAction; //Field offset: 0xB8
-	[HideInInspector]
-	[SerializeField]
 	private InputActionReference m_TrackedDeviceOrientationAction; //Field offset: 0xC0
-	[SerializeField]
 	private bool m_DeselectOnBackgroundClick; //Field offset: 0xC8
-	[SerializeField]
 	private UIPointerBehavior m_PointerBehavior; //Field offset: 0xCC
-	[HideInInspector]
-	[SerializeField]
 	internal CursorLockBehavior m_CursorLockBehavior; //Field offset: 0xD0
-	[SerializeField]
 	private float m_ScrollDeltaPerTick; //Field offset: 0xD4
 	private bool m_ActionsHooked; //Field offset: 0xD8
 	private bool m_NeedToPurgeStalePointers; //Field offset: 0xD9
@@ -184,14 +146,12 @@ public class InputSystemUIInputModule : BaseInputModule
 		 set { } //Length: 8
 	}
 
-	[Obsolete("'repeatDelay' has been obsoleted; use 'moveRepeatDelay' instead. (UnityUpgradable) -> moveRepeatDelay", False)]
 	public float repeatDelay
 	{
 		 get { } //Length: 8
 		 set { } //Length: 8
 	}
 
-	[Obsolete("'repeatRate' has been obsoleted; use 'moveRepeatRate' instead. (UnityUpgradable) -> moveRepeatRate", False)]
 	public float repeatRate
 	{
 		 get { } //Length: 8
@@ -251,7 +211,6 @@ public class InputSystemUIInputModule : BaseInputModule
 		 set { } //Length: 20
 	}
 
-	[Obsolete("'trackedDeviceSelect' has been obsoleted; use 'leftClick' instead.", True)]
 	public InputActionReference trackedDeviceSelect
 	{
 		 get { } //Length: 56
@@ -418,7 +377,6 @@ public class InputSystemUIInputModule : BaseInputModule
 
 	private bool RemovePointerAtIndex(int index) { }
 
-	[RuntimeInitializeOnLoadMethod(4)]
 	private static void ResetDefaultActions() { }
 
 	private void ResetPointers() { }

@@ -1,6 +1,6 @@
 namespace UnityEngine.Rendering.UnifiedRayTracing;
 
-internal class ComputeRayTracingShader : T
+internal class ComputeRayTracingShader : PlayFabRequestEvent<DeleteGroupRequest>
 {
 	private readonly ComputeShader m_Shader; //Field offset: 0x10
 	private readonly int m_KernelIndex; //Field offset: 0x18

@@ -1,10 +1,8 @@
 namespace UnityEngine.UIElements;
 
-public struct StyleFloat : T1, T
+public struct StyleFloat : IEnumerator<TKey>, T
 {
-	[SerializeField]
 	private float m_Value; //Field offset: 0x0
-	[SerializeField]
 	private StyleKeyword m_Keyword; //Field offset: 0x4
 
 	public StyleKeyword keyword

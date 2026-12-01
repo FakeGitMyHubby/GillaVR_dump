@@ -1,7 +1,5 @@
 namespace Newtonsoft.Json.Utilities;
 
-[Nullable(0)]
-[NullableContext(1)]
 internal class NoThrowGetBinderMember : GetMemberBinder
 {
 	private readonly GetMemberBinder _innerBinder; //Field offset: 0x28

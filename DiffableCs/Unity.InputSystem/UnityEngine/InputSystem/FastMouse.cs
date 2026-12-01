@@ -1,6 +1,6 @@
 namespace UnityEngine.InputSystem;
 
-internal class FastMouse : Mouse, T, T12
+internal class FastMouse : Mouse, IEquatable<StyleBackgroundPosition>, T
 {
 	public const string metadata = null; //Field offset: 0x0
 

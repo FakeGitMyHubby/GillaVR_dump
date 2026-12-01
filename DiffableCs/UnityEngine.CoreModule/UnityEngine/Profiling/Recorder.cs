@@ -1,6 +1,5 @@
 namespace UnityEngine.Profiling;
 
-[UsedByNativeCode]
 public sealed class Recorder
 {
 	internal static Recorder s_InvalidRecorder; //Field offset: 0x0

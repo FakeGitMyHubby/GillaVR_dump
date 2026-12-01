@@ -1,6 +1,6 @@
 namespace System.Runtime.Remoting.Lifetime;
 
-internal class Lease : MarshalByRefObject, T1
+internal class Lease : MarshalByRefObject, IDictionary<TKey, TValue>
 {
 	private class TypeInfo
 	{

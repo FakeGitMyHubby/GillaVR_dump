@@ -1,6 +1,5 @@
 namespace System.Data;
 
-[DefaultMember("Item")]
 public class DataRow
 {
 	private static int s_objectTypeCount; //Field offset: 0x0
@@ -89,12 +88,10 @@ public class DataRow
 
 	public void AcceptChanges() { }
 
-	[EditorBrowsable(2)]
 	public void BeginEdit() { }
 
 	private bool BeginEditInternal() { }
 
-	[EditorBrowsable(2)]
 	public void CancelEdit() { }
 
 	private void CheckColumn(DataColumn column) { }
@@ -111,7 +108,6 @@ public class DataRow
 
 	public void Delete() { }
 
-	[EditorBrowsable(2)]
 	public void EndEdit() { }
 
 	public bool get_HasErrors() { }

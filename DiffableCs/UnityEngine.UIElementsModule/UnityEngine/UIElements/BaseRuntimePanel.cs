@@ -1,9 +1,7 @@
 namespace UnityEngine.UIElements;
 
-[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIToolkitAuthoringModule", "UnityEditor.VectorGraphicsModule"})]
 internal abstract class BaseRuntimePanel : Panel
 {
-	[CompilerGenerated]
 	private static class <>O
 	{
 		public static LayoutMeasureFunction <0>__Measure; //Field offset: 0x0
@@ -16,29 +14,22 @@ internal abstract class BaseRuntimePanel : Panel
 	internal readonly int m_RuntimePanelCreationIndex; //Field offset: 0x1D8
 	private float m_SortingPriority; //Field offset: 0x1DC
 	internal int resolvedSortingIndex; //Field offset: 0x1E0
-	[CompilerGenerated]
 	private Action destroyed; //Field offset: 0x1E8
-	[CompilerGenerated]
 	private Action drawsInCamerasChanged; //Field offset: 0x1F0
 	private float m_PixelsPerUnit; //Field offset: 0x1F8
 	internal RenderTexture targetTexture; //Field offset: 0x200
-	[CompilerGenerated]
 	private int <targetDisplay>k__BackingField; //Field offset: 0x208
 	private Func<Vector2, Vector3> m_ScreenToPanelSpace; //Field offset: 0x210
 
 	public event Action destroyed
 	{
-		[CompilerGenerated]
 		 add { } //Length: 156
-		[CompilerGenerated]
 		 remove { } //Length: 156
 	}
 
 	internal event Action drawsInCamerasChanged
 	{
-		[CompilerGenerated]
 		 add { } //Length: 156
-		[CompilerGenerated]
 		 remove { } //Length: 156
 	}
 
@@ -78,9 +69,7 @@ internal abstract class BaseRuntimePanel : Panel
 
 	internal int targetDisplay
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		 set { } //Length: 8
 	}
 
@@ -88,10 +77,8 @@ internal abstract class BaseRuntimePanel : Panel
 
 	protected BaseRuntimePanel(ScriptableObject ownerObject, EventDispatcher dispatcher = null) { }
 
-	[CompilerGenerated]
 	public void add_destroyed(Action value) { }
 
-	[CompilerGenerated]
 	internal void add_drawsInCamerasChanged(Action value) { }
 
 	private void AssignPanelToComponents(BaseRuntimePanel panel) { }
@@ -110,7 +97,6 @@ internal abstract class BaseRuntimePanel : Panel
 
 	public float get_sortingPriority() { }
 
-	[CompilerGenerated]
 	internal int get_targetDisplay() { }
 
 	internal static int getScreenRenderingHeight(int display) { }
@@ -123,10 +109,8 @@ internal abstract class BaseRuntimePanel : Panel
 
 	internal void PointerLeavesPanel(int pointerId) { }
 
-	[CompilerGenerated]
 	public void remove_destroyed(Action value) { }
 
-	[CompilerGenerated]
 	internal void remove_drawsInCamerasChanged(Action value) { }
 
 	public override void Render() { }
@@ -143,10 +127,8 @@ internal abstract class BaseRuntimePanel : Panel
 
 	public void set_sortingPriority(float value) { }
 
-	[CompilerGenerated]
 	internal void set_targetDisplay(int value) { }
 
-	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIToolkitAuthoringModule"})]
 	internal void SetDrawsInCameras(bool value) { }
 
 	internal virtual void Update() { }

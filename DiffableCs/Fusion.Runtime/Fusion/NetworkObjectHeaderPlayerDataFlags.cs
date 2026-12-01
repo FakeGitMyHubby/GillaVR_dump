@@ -1,6 +1,5 @@
 namespace Fusion;
 
-[Flags]
 internal enum NetworkObjectHeaderPlayerDataFlags : int
 {
 	InAreaOfInterest = null,

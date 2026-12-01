@@ -13,7 +13,6 @@ public struct BatchCullingContext
 	public readonly uint cullingLayerMask; //Field offset: 0x90
 	public readonly ulong sceneCullingMask; //Field offset: 0x98
 	public readonly ushort splitExclusionMask; //Field offset: 0xA0
-	[Obsolete("BatchCullingContext.isOrthographic is deprecated. Use BatchCullingContext.projectionType instead.")]
 	public readonly byte isOrthographic; //Field offset: 0xA2
 	public readonly int receiverPlaneOffset; //Field offset: 0xA4
 	public readonly int receiverPlaneCount; //Field offset: 0xA8

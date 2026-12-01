@@ -1,6 +1,6 @@
 namespace System;
 
-internal interface TypeIdentifier : T, T
+internal interface TypeIdentifier : IComparer<T>, T
 {
 
 	public string InternalName

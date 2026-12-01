@@ -1,6 +1,6 @@
 namespace Liv.NativeAudioBridge;
 
-public interface INativeAudioPlayer : IEquatable<LigatureSubstitutionRecord>
+public interface INativeAudioPlayer : T
 {
 
 	public void PlayAudioClip(AudioClip audioClip, float volume) { }

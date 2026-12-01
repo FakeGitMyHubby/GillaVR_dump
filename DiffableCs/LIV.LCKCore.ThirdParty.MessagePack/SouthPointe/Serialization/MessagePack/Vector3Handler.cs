@@ -1,6 +1,6 @@
 namespace SouthPointe.Serialization.MessagePack;
 
-public class Vector3Handler : IEquatable<T>
+public class Vector3Handler : T
 {
 	private readonly SerializationContext context; //Field offset: 0x10
 	private ITypeHandler floatHandler; //Field offset: 0x18

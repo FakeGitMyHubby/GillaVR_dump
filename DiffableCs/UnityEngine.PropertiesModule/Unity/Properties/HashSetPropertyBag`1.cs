@@ -12,7 +12,7 @@ public class HashSetPropertyBag`1
 
 	protected override InstantiationKind get_InstantiationKind() { }
 
-	protected override HashSet<TElement> Instantiate() { }
+	protected override HashSet<TKey> Instantiate() { }
 
 }
 

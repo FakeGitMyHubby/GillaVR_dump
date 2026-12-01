@@ -1,6 +1,5 @@
 namespace UnityEngine.XR.OpenXR.Input;
 
-[Preserve]
 public class HapticControl
 {
 

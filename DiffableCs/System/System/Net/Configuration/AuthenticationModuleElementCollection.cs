@@ -1,7 +1,5 @@
 namespace System.Net.Configuration;
 
-[ConfigurationCollection(typeof(AuthenticationModuleElement))]
-[DefaultMember("Item")]
 public sealed class AuthenticationModuleElementCollection : ConfigurationElementCollection
 {
 

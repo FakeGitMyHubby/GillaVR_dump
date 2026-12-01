@@ -1,6 +1,5 @@
 namespace System.Security.Cryptography;
 
-[ComVisible(True)]
 public class RSAPKCS1SignatureDeformatter : AsymmetricSignatureDeformatter
 {
 	private RSA rsa; //Field offset: 0x10

@@ -1,6 +1,5 @@
 namespace UnityEngine.InputSystem.Utilities;
 
-[Extension]
 internal static class MiscHelpers
 {
 	public struct BitRegion
@@ -24,14 +23,10 @@ internal static class MiscHelpers
 	}
 
 
-	[Extension]
-	[IteratorStateMachine(typeof(<EveryNth>d__1`1))]
-	public static IEnumerable<TValue> EveryNth(IEnumerable<TValue> enumerable, int n, int start = null) { }
+	public static IEnumerable<TKey> EveryNth(IEnumerable<TKey> enumerable, int n, int start = null) { }
 
-	[Extension]
-	public static TValue GetValueOrDefault(Dictionary<TKey, TValue> dictionary, TKey key) { }
+	public static TValue GetValueOrDefault(Dictionary<TValue, TValue> dictionary, TValue key) { }
 
-	[Extension]
 	public static int IndexOf(IEnumerable<TValue> enumerable, TValue value) { }
 
 }

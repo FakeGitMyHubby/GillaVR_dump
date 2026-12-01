@@ -8,7 +8,7 @@ internal static class AsyncTaskCache
 
 	private static AsyncTaskCache() { }
 
-	internal static Task<TResult> CreateCacheableTask(TResult result) { }
+	internal static Task<TStateMachine> CreateCacheableTask(TStateMachine result) { }
 
 	private static Task<int>[] CreateInt32Tasks() { }
 

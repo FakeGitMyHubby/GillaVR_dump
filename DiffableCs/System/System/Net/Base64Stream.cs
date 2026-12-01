@@ -1,6 +1,6 @@
 namespace System.Net;
 
-internal sealed class Base64Stream : DelegatedStream, T
+internal sealed class Base64Stream : DelegatedStream, IEquatable<T>
 {
 	public class Keywords
 	{

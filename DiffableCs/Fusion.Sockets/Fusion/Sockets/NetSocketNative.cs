@@ -1,9 +1,7 @@
 namespace Fusion.Sockets;
 
-internal class NetSocketNative : IEnumerable<T[]>
+internal class NetSocketNative : T
 {
-	[CompilerGenerated]
-	[UnsafeValueType]
 	public struct <Data>e__FixedBuffer
 	{
 		public byte FixedElementField; //Field offset: 0x0

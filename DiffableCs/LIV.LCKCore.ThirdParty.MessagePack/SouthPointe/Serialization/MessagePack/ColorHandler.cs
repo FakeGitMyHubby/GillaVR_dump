@@ -1,6 +1,6 @@
 namespace SouthPointe.Serialization.MessagePack;
 
-public class ColorHandler : IEquatable<T>
+public class ColorHandler : T
 {
 	private readonly SerializationContext context; //Field offset: 0x10
 	private ITypeHandler floatHandler; //Field offset: 0x18

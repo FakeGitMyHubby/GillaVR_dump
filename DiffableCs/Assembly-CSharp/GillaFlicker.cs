@@ -5,10 +5,7 @@ public class GillaFlicker : MonoBehaviour
 	public Light lamp; //Field offset: 0x20
 	public Renderer tube; //Field offset: 0x28
 	public int tubeSlot; //Field offset: 0x30
-	[ColorUsage(False, True)]
 	public Color glow; //Field offset: 0x34
-	[Range(0, 1)]
-	[Tooltip("How much of the time it holds steady.")]
 	public float steadiness; //Field offset: 0x44
 	public int seed; //Field offset: 0x48
 	private Random rng; //Field offset: 0x50

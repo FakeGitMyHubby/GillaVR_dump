@@ -1,7 +1,6 @@
 namespace Mono;
 
-[DefaultMember("Item")]
-internal struct SafeGPtrArrayHandle : TKey
+internal struct SafeGPtrArrayHandle : Func<Task<Task[]>, object, TArg1>
 {
 	private RuntimeGPtrArrayHandle handle; //Field offset: 0x0
 

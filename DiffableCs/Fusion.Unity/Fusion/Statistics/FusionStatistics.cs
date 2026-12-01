@@ -1,17 +1,12 @@
 namespace Fusion.Statistics;
 
-[DisallowMultipleComponent]
-[ScriptHelp(BackColor = 5)]
-public class FusionStatistics : SimulationBehaviour, Func<string, bool>, T, Func<string, InternedString>, T
+public class FusionStatistics : SimulationBehaviour, T, List<HitboxHit>, T, List<HitboxRoot>
 {
 	public const ScriptHeaderBackColor StatisticsBackColor = null; //Field offset: 0x0
-	[CompilerGenerated]
 	private static Canvas <GlobalStatisticsCanvas>k__BackingField; //Field offset: 0x0
 	private const string STATS_ROOT_PREFAB_PATH = null; //Field offset: 0x0
 	private const string STATS_DEFAULT_CONFIG_ASSET_PATH = null; //Field offset: 0x0
-	[CompilerGenerated]
 	private static FusionStatisticsConfig <Config>k__BackingField; //Field offset: 0x8
-	[CompilerGenerated]
 	private static int <EstimateFusionAfterUpdatesPerSecond>k__BackingField; //Field offset: 0x10
 	private FusionStatisticsRoot _statsRootPrefab; //Field offset: 0x48
 	private FusionStatisticsRoot _statsRootInstance; //Field offset: 0x50
@@ -23,25 +18,19 @@ public class FusionStatistics : SimulationBehaviour, Func<string, bool>, T, Func
 
 	public static FusionStatisticsConfig Config
 	{
-		[CompilerGenerated]
 		 get { } //Length: 72
-		[CompilerGenerated]
 		private set { } //Length: 80
 	}
 
 	public static int EstimateFusionAfterUpdatesPerSecond
 	{
-		[CompilerGenerated]
 		 get { } //Length: 72
-		[CompilerGenerated]
 		private set { } //Length: 76
 	}
 
 	public static Canvas GlobalStatisticsCanvas
 	{
-		[CompilerGenerated]
 		 get { } //Length: 72
-		[CompilerGenerated]
 		private set { } //Length: 88
 	}
 
@@ -71,13 +60,10 @@ public class FusionStatistics : SimulationBehaviour, Func<string, bool>, T, Func
 
 	private void Fusion.ISpawned.Spawned() { }
 
-	[CompilerGenerated]
 	public static FusionStatisticsConfig get_Config() { }
 
-	[CompilerGenerated]
 	public static int get_EstimateFusionAfterUpdatesPerSecond() { }
 
-	[CompilerGenerated]
 	public static Canvas get_GlobalStatisticsCanvas() { }
 
 	public List<FusionStatisticsPage> get_Pages() { }
@@ -90,13 +76,10 @@ public class FusionStatistics : SimulationBehaviour, Func<string, bool>, T, Func
 
 	private void InitCanvasRoot() { }
 
-	[CompilerGenerated]
 	private static void set_Config(FusionStatisticsConfig value) { }
 
-	[CompilerGenerated]
 	private static void set_EstimateFusionAfterUpdatesPerSecond(int value) { }
 
-	[CompilerGenerated]
 	private static void set_GlobalStatisticsCanvas(Canvas value) { }
 
 	private void SetupPages(FusionStatisticsManager statisticsManager) { }

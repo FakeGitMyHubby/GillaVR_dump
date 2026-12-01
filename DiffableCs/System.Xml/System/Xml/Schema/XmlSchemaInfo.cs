@@ -1,6 +1,6 @@
 namespace System.Xml.Schema;
 
-public class XmlSchemaInfo : Action<DeletePlayerCustomPropertiesResult>
+public class XmlSchemaInfo : T
 {
 	private bool isDefault; //Field offset: 0x10
 	private bool isNil; //Field offset: 0x11

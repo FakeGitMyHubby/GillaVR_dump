@@ -1,8 +1,7 @@
 namespace UnityEngine.InputSystem.Layouts;
 
-public struct InputDeviceMatcher : T
+public struct InputDeviceMatcher : IList<Column>
 {
-	[CompilerGenerated]
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
@@ -71,7 +70,6 @@ public struct InputDeviceMatcher : T
 
 	public IEnumerable<KeyValuePair<string, object>> patterns
 	{
-		[IteratorStateMachine(typeof(<get_patterns>d__4))]
 		 get { } //Length: 128
 	}
 
@@ -85,7 +83,6 @@ public struct InputDeviceMatcher : T
 
 	public bool get_empty() { }
 
-	[IteratorStateMachine(typeof(<get_patterns>d__4))]
 	public IEnumerable<KeyValuePair<string, object>> get_patterns() { }
 
 	public override int GetHashCode() { }
@@ -106,7 +103,7 @@ public struct InputDeviceMatcher : T
 
 	private InputDeviceMatcher With(InternedString key, object value, bool supportRegex = null) { }
 
-	public InputDeviceMatcher WithCapability(string path, TValue value) { }
+	public InputDeviceMatcher WithCapability(string path, TResult value) { }
 
 	public InputDeviceMatcher WithDeviceClass(string pattern, bool supportRegex = null) { }
 

@@ -1,7 +1,6 @@
 namespace UnityEngine.Rendering;
 
-[UsedByNativeCode]
-public struct ShadowDrawingSettings : AlignOfHelper<UnsafeList<ulong>>
+public struct ShadowDrawingSettings : T
 {
 	private CullingResults m_CullingResults; //Field offset: 0x0
 	private int m_LightIndex; //Field offset: 0x10

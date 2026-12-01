@@ -11,9 +11,9 @@ internal class ExceptionTrace
 
 	private void BreakOnException(Exception exception) { }
 
-	private TException TraceException(TException exception) { }
+	private T TraceException(T exception) { }
 
-	private TException TraceException(TException exception, string eventSource) { }
+	private T TraceException(T exception, string eventSource) { }
 
 	public void TraceHandledException(Exception exception, TraceEventType traceEventType) { }
 

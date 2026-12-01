@@ -2,8 +2,7 @@ namespace System.Net;
 
 internal class WebOperation
 {
-	[CompilerGenerated]
-	private struct <GetRequestStream>d__50 : T
+	private struct <GetRequestStream>d__50 : IEquatable<T>
 	{
 		public int <>1__state; //Field offset: 0x0
 		public AsyncTaskMethodBuilder<Stream> <>t__builder; //Field offset: 0x8
@@ -12,13 +11,11 @@ internal class WebOperation
 
 		private void MoveNext() { }
 
-		[DebuggerHidden]
 		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
-	[CompilerGenerated]
-	private struct <ReadHeaders>d__43 : T4
+	private struct <ReadHeaders>d__43 : T
 	{
 		public int <>1__state; //Field offset: 0x0
 		public AsyncTaskMethodBuilder<ValueTuple<WebHeaderCollection, byte[], int>> <>t__builder; //Field offset: 0x8
@@ -33,20 +30,14 @@ internal class WebOperation
 
 		private void MoveNext() { }
 
-		[DebuggerHidden]
 		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
-	[CompilerGenerated]
 	private readonly HttpWebRequest <Request>k__BackingField; //Field offset: 0x10
-	[CompilerGenerated]
 	private WebConnection <Connection>k__BackingField; //Field offset: 0x18
-	[CompilerGenerated]
 	private ServicePoint <ServicePoint>k__BackingField; //Field offset: 0x20
-	[CompilerGenerated]
 	private readonly BufferOffsetSize <WriteBuffer>k__BackingField; //Field offset: 0x28
-	[CompilerGenerated]
 	private readonly bool <IsNtlmChallenge>k__BackingField; //Field offset: 0x30
 	internal readonly int ID; //Field offset: 0x34
 	private CancellationTokenSource cts; //Field offset: 0x38
@@ -74,9 +65,7 @@ internal class WebOperation
 
 	public WebConnection Connection
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		private set { } //Length: 8
 	}
 
@@ -87,7 +76,6 @@ internal class WebOperation
 
 	public bool IsNtlmChallenge
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
 	}
 
@@ -98,21 +86,17 @@ internal class WebOperation
 
 	public HttpWebRequest Request
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
 	}
 
 	public ServicePoint ServicePoint
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		private set { } //Length: 8
 	}
 
 	public BufferOffsetSize WriteBuffer
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
 	}
 
@@ -123,7 +107,6 @@ internal class WebOperation
 
 	public WebOperation(HttpWebRequest request, BufferOffsetSize writeBuffer, bool isNtlmChallenge, CancellationToken cancellationToken) { }
 
-	[CompilerGenerated]
 	private void <RegisterRequest>b__48_0() { }
 
 	public void Abort() { }
@@ -142,28 +125,22 @@ internal class WebOperation
 
 	public bool get_Closed() { }
 
-	[CompilerGenerated]
 	public WebConnection get_Connection() { }
 
 	internal WebCompletionSource<ValueTuple<bool, WebOperation>> get_Finished() { }
 
-	[CompilerGenerated]
 	public bool get_IsNtlmChallenge() { }
 
 	internal string get_ME() { }
 
-	[CompilerGenerated]
 	public HttpWebRequest get_Request() { }
 
-	[CompilerGenerated]
 	public ServicePoint get_ServicePoint() { }
 
-	[CompilerGenerated]
 	public BufferOffsetSize get_WriteBuffer() { }
 
 	public WebRequestStream get_WriteStream() { }
 
-	[AsyncStateMachine(typeof(<GetRequestStream>d__50))]
 	public Task<Stream> GetRequestStream() { }
 
 	internal Task<WebRequestStream> GetRequestStreamInternal() { }
@@ -172,13 +149,10 @@ internal class WebOperation
 
 	internal void RegisterRequest(ServicePoint servicePoint, WebConnection connection) { }
 
-	[AsyncStateMachine(typeof(<Run>d__58))]
 	internal void Run() { }
 
-	[CompilerGenerated]
 	private void set_Connection(WebConnection value) { }
 
-	[CompilerGenerated]
 	private void set_ServicePoint(ServicePoint value) { }
 
 	private void SetCanceled() { }

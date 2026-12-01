@@ -1,6 +1,5 @@
 namespace System.Xml.Linq;
 
-[Flags]
 public enum LoadOptions : int
 {
 	None = null,

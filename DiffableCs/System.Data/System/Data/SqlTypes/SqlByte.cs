@@ -1,7 +1,6 @@
 namespace System.Data.SqlTypes;
 
-[XmlSchemaProvider("GetXsdType")]
-public struct SqlByte : FixedList32Bytes<T>, T, FixedList32Bytes<T>
+public struct SqlByte : T, LinkedListNode<TValue>, T
 {
 	private static readonly int s_iBitNotByteMax; //Field offset: 0x0
 	public static readonly SqlByte Null; //Field offset: 0x4

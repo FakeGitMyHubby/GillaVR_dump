@@ -4,7 +4,6 @@ public struct FrameData
 {
 	public class MessageTypeSubscribers
 	{
-		[SerializeField]
 		private string m_messageTypeId; //Field offset: 0x10
 		public int subscriberCount; //Field offset: 0x18
 		public MessageEvent messageCallback; //Field offset: 0x20

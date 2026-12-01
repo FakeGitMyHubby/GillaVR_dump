@@ -1,6 +1,6 @@
 namespace System.Drawing;
 
-public struct RectangleF : IEquatable<T>
+public struct RectangleF : T
 {
 	private float x; //Field offset: 0x0
 	private float y; //Field offset: 0x4

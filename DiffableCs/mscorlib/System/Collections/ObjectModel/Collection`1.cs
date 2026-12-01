@@ -1,24 +1,21 @@
 namespace System.Collections.ObjectModel;
 
-[DebuggerDisplay("Count = {Count}")]
-[DebuggerTypeProxy(typeof(ICollectionDebugView`1))]
-[DefaultMember("Item")]
-public class Collection`1 : TKey, T, T, T, T, T, TService, T
+public class Collection`1 : IEnumerable<KeyValue<TKey, TValue>>, T, IEnumerable<KeyValue<TKey, TValue>>, T, IEnumerable<KeyValue<TKey, TValue>>, T, IEnumerable<Record<TValue>>, T
 {
-	private IList<T> items; //Field offset: 0x0
+	private IList<V> items; //Field offset: 0x0
 
 	public int Count
 	{
 		 get { } //Length: 140
 	}
 
-	public T Item
+	public V Item
 	{
 		 get { } //Length: 156
 		 set { } //Length: 364
 	}
 
-	protected IList<T> Items
+	protected IList<V> Items
 	{
 		 get { } //Length: 8
 	}
@@ -56,43 +53,43 @@ public class Collection`1 : TKey, T, T, T, T, T, TService, T
 
 	public Collection`1() { }
 
-	public Collection`1(IList<T> list) { }
+	public Collection`1(IList<V> list) { }
 
-	public void Add(T item) { }
+	public void Add(V item) { }
 
 	public void Clear() { }
 
 	protected virtual void ClearItems() { }
 
-	public bool Contains(T item) { }
+	public bool Contains(V item) { }
 
-	public void CopyTo(T[] array, int index) { }
+	public void CopyTo(V[] array, int index) { }
 
 	public int get_Count() { }
 
-	public T get_Item(int index) { }
+	public V get_Item(int index) { }
 
-	protected IList<T> get_Items() { }
+	protected IList<V> get_Items() { }
 
-	public IEnumerator<T> GetEnumerator() { }
+	public IEnumerator<V> GetEnumerator() { }
 
-	public int IndexOf(T item) { }
+	public int IndexOf(V item) { }
 
-	public void Insert(int index, T item) { }
+	public void Insert(int index, V item) { }
 
-	protected virtual void InsertItem(int index, T item) { }
+	protected virtual void InsertItem(int index, V item) { }
 
 	private static bool IsCompatibleObject(object value) { }
 
-	public bool Remove(T item) { }
+	public bool Remove(V item) { }
 
 	public void RemoveAt(int index) { }
 
 	protected virtual void RemoveItem(int index) { }
 
-	public void set_Item(int index, T value) { }
+	public void set_Item(int index, V value) { }
 
-	protected virtual void SetItem(int index, T item) { }
+	protected virtual void SetItem(int index, V item) { }
 
 	private bool System.Collections.Generic.ICollection<T>.get_IsReadOnly() { }
 

@@ -3,9 +3,7 @@ namespace Photon.Realtime;
 public class TypedLobby
 {
 	private static readonly TypedLobby DefaultLobby; //Field offset: 0x0
-	[CompilerGenerated]
 	private string <Name>k__BackingField; //Field offset: 0x10
-	[CompilerGenerated]
 	private LobbyType <Type>k__BackingField; //Field offset: 0x18
 
 	public static TypedLobby Default
@@ -20,17 +18,13 @@ public class TypedLobby
 
 	public string Name
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		protected set { } //Length: 8
 	}
 
 	public LobbyType Type
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		protected set { } //Length: 8
 	}
 
@@ -44,16 +38,12 @@ public class TypedLobby
 
 	public bool get_IsDefault() { }
 
-	[CompilerGenerated]
 	public string get_Name() { }
 
-	[CompilerGenerated]
 	public LobbyType get_Type() { }
 
-	[CompilerGenerated]
 	protected void set_Name(string value) { }
 
-	[CompilerGenerated]
 	protected void set_Type(LobbyType value) { }
 
 	public override string ToString() { }

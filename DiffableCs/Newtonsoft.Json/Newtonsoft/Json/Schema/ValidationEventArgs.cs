@@ -1,6 +1,5 @@
 namespace Newtonsoft.Json.Schema;
 
-[Obsolete("JSON Schema validation has been moved to its own package. See https://www.newtonsoft.com/jsonschema for more details.")]
 public class ValidationEventArgs : EventArgs
 {
 	private readonly JsonSchemaException _ex; //Field offset: 0x10

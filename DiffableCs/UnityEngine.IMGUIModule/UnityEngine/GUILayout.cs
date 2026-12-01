@@ -2,8 +2,7 @@ namespace UnityEngine;
 
 public class GUILayout
 {
-	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEngine.UIElementsModule", "UnityEditor.UIBuilderModule"})]
-	internal struct ParentClipScope : T
+	internal struct ParentClipScope : PlayFabRequestEvent<CreateDraftItemRequest>
 	{
 		private bool m_Disposed; //Field offset: 0x0
 

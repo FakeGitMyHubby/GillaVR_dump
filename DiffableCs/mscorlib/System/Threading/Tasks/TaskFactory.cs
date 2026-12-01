@@ -2,7 +2,6 @@ namespace System.Threading.Tasks;
 
 public class TaskFactory
 {
-	[CompilerGenerated]
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
@@ -16,7 +15,7 @@ public class TaskFactory
 
 	}
 
-	private sealed class CompleteOnCountdownPromise : T0
+	private sealed class CompleteOnCountdownPromise : IConstructor<Cursor>
 	{
 		private readonly Task[] _tasks; //Field offset: 0x58
 		private int _count; //Field offset: 0x60
@@ -77,15 +76,15 @@ public class TaskFactory
 
 	internal static Task<Task> CommonCWAnyLogic(IList<Task> tasks) { }
 
-	public Task<TResult> ContinueWhenAll(Task[] tasks, Func<Task[], TResult> continuationFunction, CancellationToken cancellationToken, TaskContinuationOptions continuationOptions, TaskScheduler scheduler) { }
+	public Task<TArg1> ContinueWhenAll(Task[] tasks, Func<Task[], TArg1> continuationFunction, CancellationToken cancellationToken, TaskContinuationOptions continuationOptions, TaskScheduler scheduler) { }
 
 	public Task FromAsync(Func<TArg1, TArg2, AsyncCallback, object, IAsyncResult> beginMethod, Action<IAsyncResult> endMethod, TArg1 arg1, TArg2 arg2, object state, TaskCreationOptions creationOptions) { }
 
-	public Task FromAsync(Func<TArg1, TArg2, AsyncCallback, object, IAsyncResult> beginMethod, Action<IAsyncResult> endMethod, TArg1 arg1, TArg2 arg2, object state) { }
+	public Task FromAsync(Func<TArg1, TArg1, AsyncCallback, object, IAsyncResult> beginMethod, Action<IAsyncResult> endMethod, TArg1 arg1, TArg1 arg2, object state) { }
 
-	public Task FromAsync(Func<TArg1, AsyncCallback, object, IAsyncResult> beginMethod, Action<IAsyncResult> endMethod, TArg1 arg1, object state, TaskCreationOptions creationOptions) { }
+	public Task FromAsync(Func<TResult, AsyncCallback, object, IAsyncResult> beginMethod, Action<IAsyncResult> endMethod, TResult arg1, object state, TaskCreationOptions creationOptions) { }
 
-	public Task FromAsync(Func<TArg1, AsyncCallback, object, IAsyncResult> beginMethod, Action<IAsyncResult> endMethod, TArg1 arg1, object state) { }
+	public Task FromAsync(Func<TResult, AsyncCallback, object, IAsyncResult> beginMethod, Action<IAsyncResult> endMethod, TResult arg1, object state) { }
 
 	public TaskContinuationOptions get_ContinuationOptions() { }
 
@@ -99,7 +98,7 @@ public class TaskFactory
 
 	public Task<TResult> StartNew(Func<TResult> function, CancellationToken cancellationToken) { }
 
-	public Task<TResult> StartNew(Func<TResult> function) { }
+	public Task<TAntecedentResult> StartNew(Func<TAntecedentResult> function) { }
 
 	public Task StartNew(Action<object> action, object state, CancellationToken cancellationToken, TaskCreationOptions creationOptions, TaskScheduler scheduler) { }
 

@@ -1,15 +1,10 @@
 namespace UnityEngine.UI;
 
-[AddComponentMenu("UI (Canvas)/Effects/Shadow", 80)]
-[UGUIHelpURL("Shadow")]
 public class Shadow : BaseMeshEffect
 {
 	private const float kMaxEffectDistance = null; //Field offset: 0x0
-	[SerializeField]
 	private Color m_EffectColor; //Field offset: 0x28
-	[SerializeField]
 	private Vector2 m_EffectDistance; //Field offset: 0x38
-	[SerializeField]
 	private bool m_UseGraphicAlpha; //Field offset: 0x40
 
 	public Color effectColor

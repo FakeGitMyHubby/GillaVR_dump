@@ -1,6 +1,5 @@
 namespace System.Xml.Schema;
 
-[DefaultMember("Item")]
 internal class KeySequence
 {
 	private TypedObject[] ks; //Field offset: 0x10

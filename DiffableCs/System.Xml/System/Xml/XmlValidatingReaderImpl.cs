@@ -1,6 +1,6 @@
 namespace System.Xml;
 
-internal sealed class XmlValidatingReaderImpl : XmlReader, T, Action<CreateOrUpdateTwitchResponse>
+internal sealed class XmlValidatingReaderImpl : XmlReader, IList<Type>, T
 {
 	private enum ParsingFunction : int
 	{

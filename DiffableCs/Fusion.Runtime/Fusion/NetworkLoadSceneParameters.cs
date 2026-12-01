@@ -1,7 +1,6 @@
 namespace Fusion;
 
-[IsReadOnly]
-public struct NetworkLoadSceneParameters : Action<UpdateUserDataResult>
+public struct NetworkLoadSceneParameters : T
 {
 	public const int SIZE = null; //Field offset: 0x0
 	public const int WORD_COUNT = null; //Field offset: 0x0

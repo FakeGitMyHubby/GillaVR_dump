@@ -1,8 +1,7 @@
 namespace UnityEngine.Rendering;
 
-public abstract class DebugDisplaySettings`1 : T8
+public abstract class DebugDisplaySettings`1 : T
 {
-	[CompilerGenerated]
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
@@ -21,7 +20,7 @@ public abstract class DebugDisplaySettings`1 : T8
 
 	}
 
-	private class IDebugDisplaySettingsDataComparer : T
+	private class IDebugDisplaySettingsDataComparer : IEquatable<T>
 	{
 
 		public IDebugDisplaySettingsDataComparer() { }
@@ -59,7 +58,7 @@ public abstract class DebugDisplaySettings`1 : T8
 
 	protected DebugDisplaySettings`1() { }
 
-	protected TData Add(TData newData) { }
+	protected T Add(T newData) { }
 
 	public void ForEach(Action<IDebugDisplaySettingsData> onExecute) { }
 

@@ -1,8 +1,6 @@
 namespace System.Data.SqlTypes;
 
-[DefaultMember("Item")]
-[XmlSchemaProvider("GetXsdType")]
-public sealed class SqlChars : FixedList32Bytes<T>, T, FixedList32Bytes<T>
+public sealed class SqlChars : T, LinkedListNode<Action<A>>, T
 {
 	internal char[] _rgchBuf; //Field offset: 0x10
 	private long _lCurLen; //Field offset: 0x18

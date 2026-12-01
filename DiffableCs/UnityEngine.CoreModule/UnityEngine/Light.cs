@@ -1,7 +1,5 @@
 namespace UnityEngine;
 
-[NativeHeader("Runtime/Export/Graphics/Light.bindings.h")]
-[RequireComponent(typeof(Transform))]
 public sealed class Light : Behaviour
 {
 
@@ -81,7 +79,6 @@ public sealed class Light : Behaviour
 
 	public LightRenderMode renderMode
 	{
-		[FreeFunction("Light_Bindings::SetRenderMode", HasExplicitThis = True, ThrowsException = True)]
 		 set { } //Length: 128
 	}
 
@@ -112,9 +109,7 @@ public sealed class Light : Behaviour
 
 	public LightShadows shadows
 	{
-		[NativeMethod("GetShadowType")]
 		 get { } //Length: 120
-		[FreeFunction("Light_Bindings::SetShadowType", HasExplicitThis = True, ThrowsException = True)]
 		 set { } //Length: 128
 	}
 
@@ -129,7 +124,6 @@ public sealed class Light : Behaviour
 		 set { } //Length: 136
 	}
 
-	[NativeProperty("LightType")]
 	public LightType type
 	{
 		 get { } //Length: 120
@@ -213,7 +207,6 @@ public sealed class Light : Behaviour
 
 	private static LightShadowResolution get_ShadowResolution_Injected(nint _unity_self) { }
 
-	[NativeMethod("GetShadowType")]
 	public LightShadows get_shadows() { }
 
 	private static LightShadows get_shadows_Injected(nint _unity_self) { }
@@ -254,12 +247,10 @@ public sealed class Light : Behaviour
 
 	private static void set_renderingLayerMask_Injected(nint _unity_self, int value) { }
 
-	[FreeFunction("Light_Bindings::SetRenderMode", HasExplicitThis = True, ThrowsException = True)]
 	public void set_renderMode(LightRenderMode value) { }
 
 	private static void set_renderMode_Injected(nint _unity_self, LightRenderMode value) { }
 
-	[FreeFunction("Light_Bindings::SetShadowType", HasExplicitThis = True, ThrowsException = True)]
 	public void set_shadows(LightShadows value) { }
 
 	private static void set_shadows_Injected(nint _unity_self, LightShadows value) { }

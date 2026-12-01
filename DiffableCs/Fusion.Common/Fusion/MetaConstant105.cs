@@ -1,7 +1,6 @@
 namespace Fusion;
 
-[IsReadOnly]
-public struct MetaConstant105 : IEnumerable<LocalVoice>
+public struct MetaConstant105 : T
 {
 
 	public int ExpectedSize

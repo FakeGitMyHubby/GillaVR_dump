@@ -1,7 +1,5 @@
 namespace UnityEditor.Analytics;
 
-[ExcludeFromDocs]
-[RequiredByNativeCode(GenerateProxy = True)]
 public class LicensingInitAnalytic : AnalyticsEventBase
 {
 	public string licensingProtocolVersion; //Field offset: 0x30
@@ -14,7 +12,6 @@ public class LicensingInitAnalytic : AnalyticsEventBase
 
 	public LicensingInitAnalytic() { }
 
-	[RequiredByNativeCode]
 	internal static LicensingInitAnalytic CreateLicensingInitAnalytic() { }
 
 }

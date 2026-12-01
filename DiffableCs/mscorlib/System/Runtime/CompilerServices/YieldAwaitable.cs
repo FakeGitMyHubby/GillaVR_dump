@@ -1,9 +1,7 @@
 namespace System.Runtime.CompilerServices;
 
-[IsReadOnly]
 public struct YieldAwaitable
 {
-	[CompilerGenerated]
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0

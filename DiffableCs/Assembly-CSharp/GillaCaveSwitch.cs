@@ -2,28 +2,23 @@
 
 public class GillaCaveSwitch : MonoBehaviour
 {
-	[CompilerGenerated]
 	private static GillaCaveSwitch <Instance>k__BackingField; //Field offset: 0x0
 	public static bool Held; //Field offset: 0x8
-	[Tooltip("What's switched, nearest the way in first.")]
 	public GameObject[] parts; //Field offset: 0x20
-	[Tooltip("The main part of it, world: you're down there.")]
 	public Bounds below; //Field offset: 0x28
-	[Tooltip("Its other parts (the loft's corner, the way in), world.")]
 	public Bounds[] belowToo; //Field offset: 0x40
-	[Tooltip("The dig site and its doorway, world.")]
 	public Bounds room; //Field offset: 0x48
-	[Tooltip("In front of the door, world: it's on from here while the door's open.")]
 	public Bounds front; //Field offset: 0x60
 	public GillaDoor door; //Field offset: 0x78
-	[Tooltip("How many parts a frame.")]
 	public int perFrame; //Field offset: 0x80
-	[Tooltip("Seconds after you've gone before it goes off.")]
 	public float offAfter; //Field offset: 0x84
-	[Tooltip("The cave's ore on the network (Assets/Gilla/Network/Gilla_OreField.prefab): the room's master client makes it, here, wherever they are (GillaOreField.Keep).")]
 	public NetworkObject oreField; //Field offset: 0x88
 	private int on; //Field offset: 0x90
 	private float wantedAt; //Field offset: 0x94
+	private bool leaving; //Field offset: 0x98
+	private bool[] solid; //Field offset: 0xA0
+	private Renderer[][] drawn; //Field offset: 0xA8
+	private bool[][] drawnOn; //Field offset: 0xB0
 
 	public bool AllOff
 	{
@@ -37,10 +32,13 @@ public class GillaCaveSwitch : MonoBehaviour
 
 	public static GillaCaveSwitch Instance
 	{
-		[CompilerGenerated]
 		 get { } //Length: 72
-		[CompilerGenerated]
 		private set { } //Length: 88
+	}
+
+	public bool Solid
+	{
+		 get { } //Length: 8
 	}
 
 	public GillaCaveSwitch() { }
@@ -55,8 +53,13 @@ public class GillaCaveSwitch : MonoBehaviour
 
 	public bool get_AllOn() { }
 
-	[CompilerGenerated]
 	public static GillaCaveSwitch get_Instance() { }
+
+	public bool get_Solid() { }
+
+	public bool Inside(Vector3 p) { }
+
+	public bool IsSolid(int i) { }
 
 	private void LateUpdate() { }
 
@@ -64,10 +67,17 @@ public class GillaCaveSwitch : MonoBehaviour
 
 	public static void Prepare(Vector3 at) { }
 
-	[CompilerGenerated]
 	private static void set_Instance(GillaCaveSwitch value) { }
 
+	public void Sort() { }
+
 	private void Start() { }
+
+	private void Switch(int i, bool state) { }
+
+	public static bool TakesOver(Vector3 p, PlayerRef mover) { }
+
+	public static bool Unsolid(Vector3 p) { }
 
 	public bool Wanted(Vector3 at) { }
 

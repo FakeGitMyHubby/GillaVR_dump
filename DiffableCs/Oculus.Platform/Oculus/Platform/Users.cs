@@ -15,7 +15,6 @@ public static class Users
 
 	public static Request<UserList> GetLoggedInUserFriends() { }
 
-	[Obsolete("Deprecated: This function is no longer supported")]
 	public static string GetLoggedInUserLocale() { }
 
 	public static Request<User> GetLoggedInUserManagedInfo() { }

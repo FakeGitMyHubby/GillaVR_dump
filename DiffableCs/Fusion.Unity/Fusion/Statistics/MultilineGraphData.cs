@@ -1,6 +1,6 @@
 namespace Fusion.Statistics;
 
-public class MultilineGraphData : T
+public class MultilineGraphData : List<IAsyncLocal>
 {
 	public const int MaxThresholds = null; //Field offset: 0x0
 	public const int MaxLines = null; //Field offset: 0x0

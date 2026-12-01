@@ -1,7 +1,5 @@
 namespace Newtonsoft.Json.Utilities;
 
-[Nullable(0)]
-[NullableContext(1)]
 internal static class BoxedPrimitives
 {
 	internal static readonly object BooleanTrue; //Field offset: 0x0

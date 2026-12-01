@@ -1,6 +1,5 @@
 namespace Newtonsoft.Json;
 
-[NullableContext(1)]
 public interface IArrayPool`1
 {
 

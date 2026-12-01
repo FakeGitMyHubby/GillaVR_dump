@@ -17,31 +17,26 @@ public sealed class XmlDictionaryReaderQuotas
 		 get { } //Length: 88
 	}
 
-	[DefaultValue(16384)]
 	public int MaxArrayLength
 	{
 		 get { } //Length: 8
 	}
 
-	[DefaultValue(4096)]
 	public int MaxBytesPerRead
 	{
 		 get { } //Length: 8
 	}
 
-	[DefaultValue(32)]
 	public int MaxDepth
 	{
 		 get { } //Length: 8
 	}
 
-	[DefaultValue(16384)]
 	public int MaxNameTableCharCount
 	{
 		 get { } //Length: 8
 	}
 
-	[DefaultValue(8192)]
 	public int MaxStringContentLength
 	{
 		 get { } //Length: 8

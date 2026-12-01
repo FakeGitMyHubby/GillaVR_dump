@@ -2,7 +2,6 @@ namespace UnityEngine.UIElements.Layout;
 
 internal struct LayoutComputedData
 {
-	[CompilerGenerated]
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
@@ -16,55 +15,40 @@ internal struct LayoutComputedData
 
 	}
 
-	[CompilerGenerated]
-	[UnsafeValueType]
 	public struct <Border>e__FixedBuffer
 	{
 		public float FixedElementField; //Field offset: 0x0
 
 	}
 
-	[CompilerGenerated]
-	[UnsafeValueType]
 	public struct <Dimensions>e__FixedBuffer
 	{
 		public float FixedElementField; //Field offset: 0x0
 
 	}
 
-	[CompilerGenerated]
-	[UnsafeValueType]
 	public struct <Margin>e__FixedBuffer
 	{
 		public float FixedElementField; //Field offset: 0x0
 
 	}
 
-	[CompilerGenerated]
-	[UnsafeValueType]
 	public struct <MeasuredDimensions>e__FixedBuffer
 	{
 		public float FixedElementField; //Field offset: 0x0
 
 	}
 
-	[CompilerGenerated]
-	[UnsafeValueType]
 	public struct <Padding>e__FixedBuffer
 	{
 		public float FixedElementField; //Field offset: 0x0
 
 	}
 
-	[FixedBuffer(typeof(float), 4)]
 	public <Position>e__FixedBuffer Position; //Field offset: 0x0
-	[FixedBuffer(typeof(float), 2)]
 	public <Dimensions>e__FixedBuffer Dimensions; //Field offset: 0x10
-	[FixedBuffer(typeof(float), 6)]
 	public <Margin>e__FixedBuffer Margin; //Field offset: 0x18
-	[FixedBuffer(typeof(float), 6)]
 	public <Border>e__FixedBuffer Border; //Field offset: 0x30
-	[FixedBuffer(typeof(float), 6)]
 	public <Padding>e__FixedBuffer Padding; //Field offset: 0x48
 	public LayoutDirection Direction; //Field offset: 0x60
 	public uint ComputedFlexBasisGeneration; //Field offset: 0x64
@@ -73,7 +57,6 @@ internal struct LayoutComputedData
 	public uint GenerationCount; //Field offset: 0x70
 	public LayoutDirection LastParentDirection; //Field offset: 0x74
 	public float LastPointScaleFactor; //Field offset: 0x78
-	[FixedBuffer(typeof(float), 2)]
 	public <MeasuredDimensions>e__FixedBuffer MeasuredDimensions; //Field offset: 0x7C
 
 	public float* BorderBuffer

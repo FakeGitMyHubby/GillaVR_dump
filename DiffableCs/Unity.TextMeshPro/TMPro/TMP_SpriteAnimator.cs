@@ -1,7 +1,5 @@
 namespace TMPro;
 
-[DisallowMultipleComponent]
-[TMPHelpURL("index")]
 public class TMP_SpriteAnimator : MonoBehaviour
 {
 	public class LineBreakingTable
@@ -22,7 +20,6 @@ public class TMP_SpriteAnimator : MonoBehaviour
 
 	public void DoSpriteAnimation(int currentCharacter, TMP_SpriteAsset spriteAsset, int start, int end, int framerate) { }
 
-	[IteratorStateMachine(typeof(<DoSpriteAnimationInternal>d__7))]
 	private IEnumerator DoSpriteAnimationInternal(int currentCharacter, TMP_SpriteAsset spriteAsset, int start, int end, int framerate) { }
 
 	private void OnDisable() { }

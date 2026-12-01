@@ -1,8 +1,5 @@
 namespace System.Data;
 
-[DefaultEvent("CollectionChanged")]
-[DefaultMember("Item")]
-[ListBindable(False)]
 public sealed class DataTableCollection : InternalDataCollectionBase
 {
 	private static int s_objectTypeCount; //Field offset: 0x0

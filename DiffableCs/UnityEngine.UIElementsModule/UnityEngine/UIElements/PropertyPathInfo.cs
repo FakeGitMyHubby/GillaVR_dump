@@ -1,7 +1,5 @@
 namespace UnityEngine.UIElements;
 
-[IsReadOnly]
-[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIBuilderModule", "UnityEditor.UIToolkitAuthoringModule"})]
 internal struct PropertyPathInfo
 {
 	public readonly PropertyPath propertyPath; //Field offset: 0x0

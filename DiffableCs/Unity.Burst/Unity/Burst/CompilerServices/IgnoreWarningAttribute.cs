@@ -1,6 +1,5 @@
 namespace Unity.Burst.CompilerServices;
 
-[AttributeUsage(64, AllowMultiple = True)]
 public class IgnoreWarningAttribute : Attribute
 {
 

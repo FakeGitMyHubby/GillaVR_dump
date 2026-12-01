@@ -1,7 +1,6 @@
 namespace UnityEngine.Playables;
 
-[RequiredByNativeCode]
-public struct Playable : AlignOfHelper<UnsafeList<DrawBatch>>
+public struct Playable : T
 {
 	private static readonly Playable m_NullPlayable; //Field offset: 0x0
 	private PlayableHandle m_Handle; //Field offset: 0x0
@@ -13,7 +12,6 @@ public struct Playable : AlignOfHelper<UnsafeList<DrawBatch>>
 
 	private static Playable() { }
 
-	[VisibleToOtherModules]
 	internal Playable(PlayableHandle handle) { }
 
 	public bool Equals(Playable other) { }

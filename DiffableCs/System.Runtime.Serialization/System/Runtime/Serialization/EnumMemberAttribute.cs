@@ -1,6 +1,5 @@
 namespace System.Runtime.Serialization;
 
-[AttributeUsage(256, Inherited = False, AllowMultiple = False)]
 public sealed class EnumMemberAttribute : Attribute
 {
 	private string value; //Field offset: 0x10

@@ -1,6 +1,5 @@
 namespace System.Xml.Serialization;
 
-[AttributeUsage(10624)]
 public class XmlAttributeAttribute : Attribute
 {
 	private string attributeName; //Field offset: 0x10

@@ -1,7 +1,6 @@
 namespace System.Linq.Expressions;
 
-[DefaultMember("Item")]
-internal class BlockExpressionList : ICollection<TValue>, T, ICollection<TValue>, T
+internal class BlockExpressionList : T, List<PlayerStatisticVersion>, T, List<PointerEventData>
 {
 	private class ExtensionInfo
 	{
@@ -18,7 +17,6 @@ internal class BlockExpressionList : ICollection<TValue>, T, ICollection<TValue>
 		 get { } //Length: 28
 	}
 
-	[ExcludeFromCodeCoverage]
 	public bool IsReadOnly
 	{
 		 get { } //Length: 40
@@ -27,16 +25,13 @@ internal class BlockExpressionList : ICollection<TValue>, T, ICollection<TValue>
 	public Expression Item
 	{
 		 get { } //Length: 40
-		[ExcludeFromCodeCoverage]
 		 set { } //Length: 40
 	}
 
 	internal BlockExpressionList(BlockExpression provider, Expression arg0) { }
 
-	[ExcludeFromCodeCoverage]
 	public void Add(Expression item) { }
 
-	[ExcludeFromCodeCoverage]
 	public void Clear() { }
 
 	public bool Contains(Expression item) { }
@@ -49,21 +44,16 @@ internal class BlockExpressionList : ICollection<TValue>, T, ICollection<TValue>
 
 	public Expression get_Item(int index) { }
 
-	[IteratorStateMachine(typeof(<GetEnumerator>d__18))]
 	public IEnumerator<Expression> GetEnumerator() { }
 
 	public int IndexOf(Expression item) { }
 
-	[ExcludeFromCodeCoverage]
 	public void Insert(int index, Expression item) { }
 
-	[ExcludeFromCodeCoverage]
 	public bool Remove(Expression item) { }
 
-	[ExcludeFromCodeCoverage]
 	public void RemoveAt(int index) { }
 
-	[ExcludeFromCodeCoverage]
 	public void set_Item(int index, Expression value) { }
 
 	private IEnumerator System.Collections.IEnumerable.GetEnumerator() { }

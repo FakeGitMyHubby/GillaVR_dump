@@ -1,6 +1,6 @@
 namespace System.Xml;
 
-internal sealed class EmptyEnumerator : Action<CreateUploadUrlsResponse>
+internal sealed class EmptyEnumerator : T
 {
 
 	private object System.Collections.IEnumerator.Current

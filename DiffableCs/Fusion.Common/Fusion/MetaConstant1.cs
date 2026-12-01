@@ -1,7 +1,6 @@
 namespace Fusion;
 
-[IsReadOnly]
-public struct MetaConstant1 : IEnumerable<BlockedUser>
+public struct MetaConstant1 : T
 {
 
 	public int ExpectedSize

@@ -1,6 +1,6 @@
 namespace Fusion;
 
-public interface IAfterClientPredictionReset : T
+public interface IAfterClientPredictionReset : IPropertyAccept<T>
 {
 
 	public void AfterClientPredictionReset() { }

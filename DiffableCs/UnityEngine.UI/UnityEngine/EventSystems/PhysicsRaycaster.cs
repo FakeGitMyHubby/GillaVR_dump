@@ -1,11 +1,7 @@
 namespace UnityEngine.EventSystems;
 
-[AddComponentMenu("Event/Physics Raycaster")]
-[RequireComponent(typeof(Camera))]
-[UGUIHelpURL("PhysicsRaycaster")]
 public class PhysicsRaycaster : BaseRaycaster
 {
-	[Obsolete("Mode is no longer needed on input module as it handles both mouse and keyboard simultaneously.", False)]
 	public enum InputMode : int
 	{
 		Mouse = null,
@@ -14,9 +10,7 @@ public class PhysicsRaycaster : BaseRaycaster
 
 	protected const int kNoEventMaskSet = null; //Field offset: 0x0
 	protected Camera m_EventCamera; //Field offset: 0x28
-	[SerializeField]
 	protected LayerMask m_EventMask; //Field offset: 0x30
-	[SerializeField]
 	protected int m_MaxRayIntersections; //Field offset: 0x34
 	protected int m_LastMaxRayIntersections; //Field offset: 0x38
 	private RaycastHit[] m_Hits; //Field offset: 0x40

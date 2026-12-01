@@ -2,7 +2,6 @@ namespace UnityEngine.Rendering;
 
 public sealed class LensFlareCommonSRP
 {
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass56_0
 	{
 		public LensFlareComponentSRP newData; //Field offset: 0x10
@@ -13,7 +12,6 @@ public sealed class LensFlareCommonSRP
 
 	}
 
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass57_0
 	{
 		public LensFlareComponentSRP data; //Field offset: 0x10
@@ -33,7 +31,6 @@ public sealed class LensFlareCommonSRP
 
 	}
 
-	[MovedFrom(False, "UnityEngine.Rendering", "Unity.RenderPipelines.Core.Runtime", "ProbeVolumeBakingSet.StreamableAsset.StreamableCellDesc")]
 	public struct StreamableCellDesc
 	{
 		public int offset; //Field offset: 0x0
@@ -102,19 +99,14 @@ public sealed class LensFlareCommonSRP
 
 	private LensFlareCommonSRP() { }
 
-	[CompilerGenerated]
 	internal static Vector2 <ProcessLensFlareSRPElementsSingle>g__ComputeLocalSize|80_0(Vector2 rayOff, Vector2 rayOff0, Vector2 curSize, AnimationCurve distortionCurve, ref <>c__DisplayClass80_0 unnamed_param_4) { }
 
-	[CompilerGenerated]
 	internal static float <ProcessLensFlareSRPElementsSingle>g__RandomRange|80_1(float min, float max) { }
 
-	[CompilerGenerated]
 	internal static float <ShapeAttenuationAreaTubeLight>g__DiffLineIntegral|63_2(Vector3 p1, Vector3 p2) { }
 
-	[CompilerGenerated]
 	internal static float <ShapeAttenuationAreaTubeLight>g__Fpo|63_0(float d, float l) { }
 
-	[CompilerGenerated]
 	internal static float <ShapeAttenuationAreaTubeLight>g__Fwt|63_1(float d, float l) { }
 
 	public void AddData(LensFlareComponentSRP newData) { }
@@ -151,7 +143,6 @@ public sealed class LensFlareCommonSRP
 
 	private static bool get_requireOcclusionRTRandomWrite() { }
 
-	[Obsolete("This is now deprecated as a public API. Call ComputeOcclusion() or DoLensFlareDataDrivenCommon() instead. #from(6000.3)")]
 	public static Vector4 GetFlareData0(Vector2 screenPos, Vector2 translationScale, Vector2 rayOff0, Vector2 vLocalScreenRatio, float angleDeg, float position, float angularOffset, Vector2 positionOffset, bool autoRotate) { }
 
 	private static Vector2 GetLensFlareRayOffset(Vector2 screenPos, float position, float globalCos0, float globalSin0) { }

@@ -1,7 +1,6 @@
 namespace System.ComponentModel;
 
-[DefaultMember("Item")]
-public sealed class EventHandlerList : TStyleData
+public sealed class EventHandlerList : IEqualityComparer<NetConnectionId>
 {
 	public class X509CertificateEnumerator : T
 	{

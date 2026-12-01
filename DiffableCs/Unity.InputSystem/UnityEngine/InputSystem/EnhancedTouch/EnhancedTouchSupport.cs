@@ -10,8 +10,6 @@ public static class EnhancedTouchSupport
 		 get { } //Length: 80
 	}
 
-	[Conditional("DEVELOPMENT_BUILD")]
-	[Conditional("UNITY_EDITOR")]
 	internal static void CheckEnabled() { }
 
 	public static void Disable() { }

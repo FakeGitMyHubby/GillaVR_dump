@@ -1,6 +1,5 @@
 namespace UnityEngine.UIElements;
 
-[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIBuilderModule", "UnityEditor.UIToolkitAuthoringModule"})]
 internal class StyleVariableContext
 {
 	internal enum OrderedSelectorType : int
@@ -24,7 +23,6 @@ internal class StyleVariableContext
 
 	public StyleVariableContext(StyleVariableContext other) { }
 
-	[CompilerGenerated]
 	internal static int <Add>g__ComputeOrderSensitiveHash|7_0(int index, ref <>c__DisplayClass7_0 unnamed_param_1) { }
 
 	public void Add(StyleVariable sv) { }

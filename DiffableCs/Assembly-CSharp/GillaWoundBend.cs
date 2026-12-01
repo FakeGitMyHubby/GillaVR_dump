@@ -1,6 +1,5 @@
 //Type is in global namespace
 
-[DefaultExecutionOrder(1000)]
 public class GillaWoundBend : MonoBehaviour
 {
 	private static readonly int OtherBone; //Field offset: 0x0

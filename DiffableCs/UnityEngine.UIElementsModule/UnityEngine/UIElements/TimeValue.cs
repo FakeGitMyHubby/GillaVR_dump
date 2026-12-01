@@ -1,32 +1,26 @@
 namespace UnityEngine.UIElements;
 
-public struct TimeValue : U
+public struct TimeValue : IEnumerator<TValue>
 {
 	private class UnitProperty
 	{
-		[CompilerGenerated]
 		private readonly string <Name>k__BackingField; //Field offset: 0x18
-		[CompilerGenerated]
 		private readonly bool <IsReadOnly>k__BackingField; //Field offset: 0x20
 
 		public override bool IsReadOnly
 		{
-			[CompilerGenerated]
 			 get { } //Length: 8
 		}
 
 		public override string Name
 		{
-			[CompilerGenerated]
 			 get { } //Length: 8
 		}
 
 		public UnitProperty() { }
 
-		[CompilerGenerated]
 		public override bool get_IsReadOnly() { }
 
-		[CompilerGenerated]
 		public override string get_Name() { }
 
 		public override TimeUnit GetValue(ref TimeValue container) { }
@@ -35,9 +29,7 @@ public struct TimeValue : U
 
 	}
 
-	[SerializeField]
 	private float m_Value; //Field offset: 0x0
-	[SerializeField]
 	private TimeUnit m_Unit; //Field offset: 0x4
 
 	public TimeUnit unit

@@ -1,6 +1,6 @@
 namespace System.Net;
 
-public class FileWebResponse : WebResponse, T4, T
+public class FileWebResponse : WebResponse, T, IEquatable<T>
 {
 	private const int DefaultFileStreamBufferSize = null; //Field offset: 0x0
 	private const string DefaultFileContentType = null; //Field offset: 0x0
@@ -38,7 +38,6 @@ public class FileWebResponse : WebResponse, T4, T
 
 	internal FileWebResponse(FileWebRequest request, Uri uri, FileAccess access, bool asyncHint) { }
 
-	[Obsolete("Serialization is obsoleted for this type. http://go.microsoft.com/fwlink/?linkid=14202")]
 	protected FileWebResponse(SerializationInfo serializationInfo, StreamingContext streamingContext) { }
 
 	private void CheckDisposed() { }

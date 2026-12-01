@@ -2,8 +2,7 @@ namespace System.Net.WebSockets;
 
 public sealed class ClientWebSocket : WebSocket
 {
-	[CompilerGenerated]
-	private struct <EnsureBufferContainsAsync>d__71 : T
+	private struct <EnsureBufferContainsAsync>d__71 : IEquatable<T>
 	{
 		public int <>1__state; //Field offset: 0x0
 		public AsyncTaskMethodBuilder <>t__builder; //Field offset: 0x8
@@ -15,14 +14,12 @@ public sealed class ClientWebSocket : WebSocket
 
 		private void MoveNext() { }
 
-		[DebuggerHidden]
 		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
-	internal sealed class DefaultWebProxy : T5
+	internal sealed class DefaultWebProxy : T
 	{
-		[CompilerGenerated]
 		private static readonly DefaultWebProxy <Instance>k__BackingField; //Field offset: 0x0
 
 		public ICredentials Credentials
@@ -33,7 +30,6 @@ public sealed class ClientWebSocket : WebSocket
 
 		public static DefaultWebProxy Instance
 		{
-			[CompilerGenerated]
 			 get { } //Length: 88
 		}
 
@@ -43,7 +39,6 @@ public sealed class ClientWebSocket : WebSocket
 
 		public ICredentials get_Credentials() { }
 
-		[CompilerGenerated]
 		public static DefaultWebProxy get_Instance() { }
 
 		public Uri GetProxy(Uri destination) { }
@@ -96,7 +91,6 @@ public sealed class ClientWebSocket : WebSocket
 
 	public Task ConnectAsync(Uri uri, CancellationToken cancellationToken) { }
 
-	[AsyncStateMachine(typeof(<ConnectAsyncCore>d__16))]
 	private Task ConnectAsyncCore(Uri uri, CancellationToken cancellationToken) { }
 
 	public override void Dispose() { }

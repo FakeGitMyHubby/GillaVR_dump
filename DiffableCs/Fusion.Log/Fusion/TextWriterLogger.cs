@@ -1,7 +1,6 @@
 namespace Fusion;
 
-[Obsolete]
-public class TextWriterLogger : IEquatable<T>, T
+public class TextWriterLogger : T, PlayFabRequestEvent<ListQosServersForTitleRequest>
 {
 	private StringBuilder _builder; //Field offset: 0x10
 	private TextWriter _writer; //Field offset: 0x18

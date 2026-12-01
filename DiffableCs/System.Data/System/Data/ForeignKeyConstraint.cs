@@ -1,6 +1,5 @@
 namespace System.Data;
 
-[DefaultProperty("ConstraintName")]
 public class ForeignKeyConstraint : Constraint
 {
 	internal Rule _deleteRule; //Field offset: 0x38
@@ -14,7 +13,6 @@ public class ForeignKeyConstraint : Constraint
 	internal string _parentTableName; //Field offset: 0x70
 	internal string _parentTableNamespace; //Field offset: 0x78
 
-	[DefaultValue(0)]
 	public virtual AcceptRejectRule AcceptRejectRule
 	{
 		 get { } //Length: 28
@@ -31,13 +29,11 @@ public class ForeignKeyConstraint : Constraint
 		 get { } //Length: 28
 	}
 
-	[ReadOnly(True)]
 	public virtual DataColumn[] Columns
 	{
 		 get { } //Length: 32
 	}
 
-	[DefaultValue(1)]
 	public virtual Rule DeleteRule
 	{
 		 get { } //Length: 28
@@ -54,7 +50,6 @@ public class ForeignKeyConstraint : Constraint
 		 get { } //Length: 28
 	}
 
-	[ReadOnly(True)]
 	public virtual DataColumn[] RelatedColumns
 	{
 		 get { } //Length: 32
@@ -65,19 +60,16 @@ public class ForeignKeyConstraint : Constraint
 		 get { } //Length: 28
 	}
 
-	[ReadOnly(True)]
 	public virtual DataTable RelatedTable
 	{
 		 get { } //Length: 32
 	}
 
-	[ReadOnly(True)]
 	public override DataTable Table
 	{
 		 get { } //Length: 32
 	}
 
-	[DefaultValue(1)]
 	public virtual Rule UpdateRule
 	{
 		 get { } //Length: 28
@@ -88,7 +80,6 @@ public class ForeignKeyConstraint : Constraint
 
 	public ForeignKeyConstraint(string constraintName, DataColumn[] parentColumns, DataColumn[] childColumns) { }
 
-	[Browsable(False)]
 	public ForeignKeyConstraint(string constraintName, string parentTableName, string[] parentColumnNames, string[] childColumnNames, AcceptRejectRule acceptRejectRule, Rule deleteRule, Rule updateRule) { }
 
 	internal override bool CanBeRemovedFromCollection(ConstraintCollection constraints, bool fThrowException) { }

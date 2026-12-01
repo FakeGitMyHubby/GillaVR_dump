@@ -1,9 +1,7 @@
 namespace UnityEngine.InputForUI;
 
-[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEngine.UIElementsModule"})]
-internal struct PointerEvent : T
+internal struct PointerEvent : PlayFabRequestEvent<LoginWithBattleNetRequest>
 {
-	[Flags]
 	public enum Button : uint
 	{
 		None = null,
@@ -57,13 +55,9 @@ internal struct PointerEvent : T
 	public Button button; //Field offset: 0x58
 	public ButtonsState buttonsState; //Field offset: 0x5C
 	public int clickCount; //Field offset: 0x60
-	[CompilerGenerated]
 	private DiscreteTime <timestamp>k__BackingField; //Field offset: 0x68
-	[CompilerGenerated]
 	private EventSource <eventSource>k__BackingField; //Field offset: 0x70
-	[CompilerGenerated]
 	private uint <playerId>k__BackingField; //Field offset: 0x74
-	[CompilerGenerated]
 	private EventModifiers <eventModifiers>k__BackingField; //Field offset: 0x78
 
 	public float altitude
@@ -78,19 +72,13 @@ internal struct PointerEvent : T
 
 	public EventModifiers eventModifiers
 	{
-		[CompilerGenerated]
-		[IsReadOnly]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		 set { } //Length: 8
 	}
 
 	public EventSource eventSource
 	{
-		[CompilerGenerated]
-		[IsReadOnly]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		 set { } //Length: 8
 	}
 
@@ -101,16 +89,12 @@ internal struct PointerEvent : T
 
 	public uint playerId
 	{
-		[CompilerGenerated]
 		 set { } //Length: 8
 	}
 
 	public DiscreteTime timestamp
 	{
-		[CompilerGenerated]
-		[IsReadOnly]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		 set { } //Length: 8
 	}
 
@@ -125,32 +109,22 @@ internal struct PointerEvent : T
 
 	public float get_azimuth() { }
 
-	[CompilerGenerated]
-	[IsReadOnly]
 	public EventModifiers get_eventModifiers() { }
 
-	[CompilerGenerated]
-	[IsReadOnly]
 	public EventSource get_eventSource() { }
 
 	public bool get_isPrimaryPointer() { }
 
-	[CompilerGenerated]
-	[IsReadOnly]
 	public DiscreteTime get_timestamp() { }
 
 	public Ray get_worldRay() { }
 
-	[CompilerGenerated]
 	public void set_eventModifiers(EventModifiers value) { }
 
-	[CompilerGenerated]
 	public void set_eventSource(EventSource value) { }
 
-	[CompilerGenerated]
 	public void set_playerId(uint value) { }
 
-	[CompilerGenerated]
 	public void set_timestamp(DiscreteTime value) { }
 
 	public override string ToString() { }

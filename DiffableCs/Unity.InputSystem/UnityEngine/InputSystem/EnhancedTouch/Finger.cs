@@ -2,9 +2,7 @@ namespace UnityEngine.InputSystem.EnhancedTouch;
 
 public class Finger
 {
-	[CompilerGenerated]
 	private readonly Touchscreen <screen>k__BackingField; //Field offset: 0x10
-	[CompilerGenerated]
 	private readonly int <index>k__BackingField; //Field offset: 0x18
 	internal readonly InputStateHistory<TouchState> m_StateHistory; //Field offset: 0x20
 
@@ -15,7 +13,6 @@ public class Finger
 
 	public int index
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
 	}
 
@@ -31,7 +28,6 @@ public class Finger
 
 	public Touchscreen screen
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
 	}
 
@@ -51,14 +47,12 @@ public class Finger
 
 	public Touch get_currentTouch() { }
 
-	[CompilerGenerated]
 	public int get_index() { }
 
 	public bool get_isActive() { }
 
 	public Touch get_lastTouch() { }
 
-	[CompilerGenerated]
 	public Touchscreen get_screen() { }
 
 	public Vector2 get_screenPosition() { }

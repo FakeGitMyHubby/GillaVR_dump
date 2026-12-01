@@ -1,6 +1,5 @@
 namespace System.Security.Cryptography;
 
-[ComVisible(True)]
 public class PasswordDeriveBytes : DeriveBytes
 {
 	private int _extraCount; //Field offset: 0x10
@@ -61,7 +60,6 @@ public class PasswordDeriveBytes : DeriveBytes
 
 	public byte[] get_Salt() { }
 
-	[Obsolete("Rfc2898DeriveBytes replaces PasswordDeriveBytes for deriving key material from a password and is preferred in new applications.")]
 	public override byte[] GetBytes(int cb) { }
 
 	private void HashPrefix(CryptoStream cs) { }

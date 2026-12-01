@@ -1,15 +1,14 @@
 namespace System.Collections.Generic;
 
-[DefaultMember("Item")]
-public interface IReadOnlyList`1 : T, T, K
+public interface IReadOnlyList`1 : IEnumerable<DeviceInfo>, T, IEnumerable<EasingFunction>
 {
 
-	public T Item
+	public TKey Item
 	{
 		 get { } //Length: 0
 	}
 
-	public T get_Item(int index) { }
+	public TKey get_Item(int index) { }
 
 }
 

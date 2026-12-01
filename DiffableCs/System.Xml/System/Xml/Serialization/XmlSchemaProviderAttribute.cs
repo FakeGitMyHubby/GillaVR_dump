@@ -1,6 +1,5 @@
 namespace System.Xml.Serialization;
 
-[AttributeUsage(1036)]
 public sealed class XmlSchemaProviderAttribute : Attribute
 {
 	private string _methodName; //Field offset: 0x10

@@ -15,14 +15,13 @@ public class Framer`1
 
 	}
 
-	protected T[] frame; //Field offset: 0x0
+	protected I[] frame; //Field offset: 0x0
 	protected int sizeofT; //Field offset: 0x0
 	protected int framePos; //Field offset: 0x0
 
 	public Framer`1(int frameSize) { }
 
-	[IteratorStateMachine(typeof(<Frame>d__4))]
-	public virtual IEnumerable<T[]> Frame(T[] buf) { }
+	public virtual IEnumerable<I[]> Frame(I[] buf) { }
 
 }
 

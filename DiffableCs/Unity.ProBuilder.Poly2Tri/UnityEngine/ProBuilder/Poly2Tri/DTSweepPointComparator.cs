@@ -1,6 +1,6 @@
 namespace UnityEngine.ProBuilder.Poly2Tri;
 
-internal class DTSweepPointComparator : T
+internal class DTSweepPointComparator : PlayFabRequestEvent<ListTelemetryKeysRequest>
 {
 
 	public DTSweepPointComparator() { }

@@ -1,9 +1,7 @@
 namespace UnityEngine.Rendering;
 
-[UsedByNativeCode]
-public struct CameraProperties : T
+public struct CameraProperties : KeyValuePair<ValueTuple<Type, ScopeTransitionType>, List<ClassAutoCleanup>>
 {
-	[CompilerGenerated]
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
@@ -19,16 +17,12 @@ public struct CameraProperties : T
 
 	}
 
-	[CompilerGenerated]
-	[UnsafeValueType]
 	public struct <layerCullDistances>e__FixedBuffer
 	{
 		public float FixedElementField; //Field offset: 0x0
 
 	}
 
-	[CompilerGenerated]
-	[UnsafeValueType]
 	public struct <m_CameraCullPlanes>e__FixedBuffer
 	{
 		public byte FixedElementField; //Field offset: 0x0
@@ -57,13 +51,10 @@ public struct CameraProperties : T
 	private Vector3 velocity; //Field offset: 0x260
 	private float farPlaneWorldSpaceLength; //Field offset: 0x26C
 	private uint rendererCount; //Field offset: 0x270
-	[FixedBuffer(typeof(byte), 96)]
 	internal <m_ShadowCullPlanes>e__FixedBuffer m_ShadowCullPlanes; //Field offset: 0x274
-	[FixedBuffer(typeof(byte), 96)]
 	internal <m_CameraCullPlanes>e__FixedBuffer m_CameraCullPlanes; //Field offset: 0x2D4
 	private float baseFarDistance; //Field offset: 0x334
 	private Vector3 shadowCullCenter; //Field offset: 0x338
-	[FixedBuffer(typeof(float), 32)]
 	internal <layerCullDistances>e__FixedBuffer layerCullDistances; //Field offset: 0x344
 	private int layerCullSpherical; //Field offset: 0x3C4
 	private CoreCameraValues coreCameraValues; //Field offset: 0x3C8

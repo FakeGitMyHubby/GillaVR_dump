@@ -1,7 +1,6 @@
 namespace System;
 
-[IsReadOnly]
-public struct short : T, TContainer, T, TContainer, T, T
+public struct short : T, HashMapHelper<TValue>, T, HashMapHelper<TKey>, T, HashMapHelper<T>
 {
 	private readonly short m_value; //Field offset: 0x0
 
@@ -11,7 +10,6 @@ public struct short : T, TContainer, T, TContainer, T, T
 
 	public override bool Equals(object obj) { }
 
-	[NonVersionable]
 	public bool Equals(short obj) { }
 
 	public override int GetHashCode() { }

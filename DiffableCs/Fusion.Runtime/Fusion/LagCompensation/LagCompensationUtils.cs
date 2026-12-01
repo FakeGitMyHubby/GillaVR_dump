@@ -37,110 +37,86 @@ internal static class LagCompensationUtils
 
 		public CustomLine E00
 		{
-			[IsReadOnly]
 			 get { } //Length: 24
 		}
 
 		public CustomLine E01
 		{
-			[IsReadOnly]
 			 get { } //Length: 24
 		}
 
 		public CustomLine E02
 		{
-			[IsReadOnly]
 			 get { } //Length: 24
 		}
 
 		public CustomLine E03
 		{
-			[IsReadOnly]
 			 get { } //Length: 36
 		}
 
 		public CustomLine E04
 		{
-			[IsReadOnly]
 			 get { } //Length: 24
 		}
 
 		public CustomLine E05
 		{
-			[IsReadOnly]
 			 get { } //Length: 24
 		}
 
 		public CustomLine E06
 		{
-			[IsReadOnly]
 			 get { } //Length: 24
 		}
 
 		public CustomLine E07
 		{
-			[IsReadOnly]
 			 get { } //Length: 40
 		}
 
 		public CustomLine E08
 		{
-			[IsReadOnly]
 			 get { } //Length: 36
 		}
 
 		public CustomLine E09
 		{
-			[IsReadOnly]
 			 get { } //Length: 40
 		}
 
 		public CustomLine E10
 		{
-			[IsReadOnly]
 			 get { } //Length: 40
 		}
 
 		public CustomLine E11
 		{
-			[IsReadOnly]
 			 get { } //Length: 40
 		}
 
-		[IsReadOnly]
 		public CustomLine get_E00() { }
 
-		[IsReadOnly]
 		public CustomLine get_E01() { }
 
-		[IsReadOnly]
 		public CustomLine get_E02() { }
 
-		[IsReadOnly]
 		public CustomLine get_E03() { }
 
-		[IsReadOnly]
 		public CustomLine get_E04() { }
 
-		[IsReadOnly]
 		public CustomLine get_E05() { }
 
-		[IsReadOnly]
 		public CustomLine get_E06() { }
 
-		[IsReadOnly]
 		public CustomLine get_E07() { }
 
-		[IsReadOnly]
 		public CustomLine get_E08() { }
 
-		[IsReadOnly]
 		public CustomLine get_E09() { }
 
-		[IsReadOnly]
 		public CustomLine get_E10() { }
 
-		[IsReadOnly]
 		public CustomLine get_E11() { }
 
 	}

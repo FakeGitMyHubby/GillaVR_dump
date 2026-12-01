@@ -1,16 +1,12 @@
 namespace UnityEngine.InputSystem.Utilities;
 
-[Extension]
 internal static class NumberHelpers
 {
 
-	[Extension]
 	public static int AlignToMultipleOf(int number, int alignment) { }
 
-	[Extension]
 	public static long AlignToMultipleOf(long number, long alignment) { }
 
-	[Extension]
 	public static uint AlignToMultipleOf(uint number, uint alignment) { }
 
 	public static bool Approximately(double a, double b) { }

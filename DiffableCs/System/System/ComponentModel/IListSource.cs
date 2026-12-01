@@ -1,6 +1,5 @@
 namespace System.ComponentModel;
 
-[MergableProperty(False)]
 public interface IListSource
 {
 

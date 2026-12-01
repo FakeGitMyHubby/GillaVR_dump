@@ -1,6 +1,5 @@
 namespace TMPro;
 
-[DebuggerDisplay("{DebuggerDisplay()}")]
 internal struct TextProcessingElement
 {
 	private TextProcessingElementType m_ElementType; //Field offset: 0x0

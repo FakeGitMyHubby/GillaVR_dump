@@ -1,6 +1,5 @@
 namespace System.Xml;
 
-[Flags]
 public enum XmlDictionaryReaderQuotaTypes : int
 {
 	MaxDepth = null,

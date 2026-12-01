@@ -1,7 +1,6 @@
 namespace System.Collections.Specialized;
 
-[DefaultMember("Item")]
-internal sealed class ReadOnlyList : T3, T, T3
+internal sealed class ReadOnlyList : IEquatable<T>, T, IEquatable<T>
 {
 	private readonly IList _list; //Field offset: 0x10
 

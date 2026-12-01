@@ -1,6 +1,6 @@
 namespace SouthPointe.Serialization.MessagePack;
 
-public class ByteHandler : T
+public class ByteHandler : PlayFabRequestEvent<LinkKongregateAccountRequest>
 {
 
 	public ByteHandler() { }

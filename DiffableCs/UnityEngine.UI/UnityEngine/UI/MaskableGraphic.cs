@@ -1,8 +1,7 @@
 namespace UnityEngine.UI;
 
-public abstract class MaskableGraphic : Graphic, T, IEnumerable<TKey>, T
+public abstract class MaskableGraphic : Graphic, Message<ApplicationInviteList>, T, Message<AssetDetails>
 {
-	[CompilerGenerated]
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
@@ -40,16 +39,10 @@ public abstract class MaskableGraphic : Graphic, T, IEnumerable<TKey>, T
 	protected bool m_ShouldRecalculateStencil; //Field offset: 0xA1
 	protected Material m_MaskMaterial; //Field offset: 0xA8
 	private RectMask2D m_ParentMask; //Field offset: 0xB0
-	[SerializeField]
 	private bool m_Maskable; //Field offset: 0xB8
 	private bool m_IsMaskingGraphic; //Field offset: 0xB9
-	[EditorBrowsable(1)]
-	[Obsolete("Not used anymore.", True)]
 	protected bool m_IncludeForMasking; //Field offset: 0xBA
-	[SerializeField]
 	private CullStateChangedEvent m_OnCullStateChanged; //Field offset: 0xC0
-	[EditorBrowsable(1)]
-	[Obsolete("Not used anymore", True)]
 	protected bool m_ShouldRecalculate; //Field offset: 0xC8
 	protected int m_StencilValue; //Field offset: 0xCC
 	private readonly Vector3[] m_Corners; //Field offset: 0xD0
@@ -99,8 +92,6 @@ public abstract class MaskableGraphic : Graphic, T, IEnumerable<TKey>, T
 
 	protected override void OnTransformParentChanged() { }
 
-	[EditorBrowsable(1)]
-	[Obsolete("Not used anymore.", True)]
 	public virtual void ParentMaskStateChanged() { }
 
 	public override bool Raycast(Vector2 sp, Camera eventCamera) { }

@@ -1,6 +1,6 @@
 namespace Photon.Client;
 
-public class SocketTcpAsync : PhotonSocket, T
+public class SocketTcpAsync : PhotonSocket, NativeArray<EntityId>
 {
 	public enum GpType : byte
 	{
@@ -55,7 +55,6 @@ public class SocketTcpAsync : PhotonSocket, T
 	private Socket sock; //Field offset: 0x60
 	private readonly object syncer; //Field offset: 0x68
 
-	[Preserve]
 	public SocketTcpAsync(PeerBase npeer) { }
 
 	public override bool Connect() { }

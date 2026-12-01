@@ -1,8 +1,7 @@
 namespace UnityEngine.Rendering;
 
-public abstract class RenderPipelineGlobalSettings : ScriptableObject, T
+public abstract class RenderPipelineGlobalSettings : ScriptableObject, KeyValuePair<ValueTuple<__Canon, float>, __Canon>
 {
-	[CompilerGenerated]
 	private readonly Dictionary<Type, int> <settingsMap>k__BackingField; //Field offset: 0x18
 
 	protected virtual List<IRenderPipelineGraphicsSettings> settingsList
@@ -12,7 +11,6 @@ public abstract class RenderPipelineGlobalSettings : ScriptableObject, T
 
 	private Dictionary<Type, int> settingsMap
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
 	}
 
@@ -22,10 +20,9 @@ public abstract class RenderPipelineGlobalSettings : ScriptableObject, T
 
 	protected virtual List<IRenderPipelineGraphicsSettings> get_settingsList() { }
 
-	[CompilerGenerated]
 	private Dictionary<Type, int> get_settingsMap() { }
 
-	protected internal bool GetSettingsImplementingInterface(out List<TSettingsInterfaceType> settings) { }
+	protected internal bool GetSettingsImplementingInterface(out List<TRenderPipeline> settings) { }
 
 	public virtual void OnAfterDeserialize() { }
 
@@ -35,7 +32,7 @@ public abstract class RenderPipelineGlobalSettings : ScriptableObject, T
 
 	protected internal bool TryGet(Type type, out IRenderPipelineGraphicsSettings settings) { }
 
-	protected internal bool TryGetFirstSettingsImplementingInterface(out TSettingsInterfaceType settings) { }
+	protected internal bool TryGetFirstSettingsImplementingInterface(out RequestData settings) { }
 
 }
 

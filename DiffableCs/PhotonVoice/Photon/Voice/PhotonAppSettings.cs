@@ -5,7 +5,6 @@ public class PhotonAppSettings : ScriptableObject
 	private static PhotonAppSettings instance; //Field offset: 0x0
 	private const string SettingsFileName = null; //Field offset: 0x0
 	private const string PhotonVoiceFolderGUID = null; //Field offset: 0x0
-	[Tooltip("Core Photon Server/Cloud settings.")]
 	public AppSettings AppSettings; //Field offset: 0x18
 
 	public static PhotonAppSettings Instance

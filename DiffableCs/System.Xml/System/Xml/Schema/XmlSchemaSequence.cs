@@ -9,11 +9,6 @@ public class XmlSchemaSequence : XmlSchemaGroupBase
 		 get { } //Length: 60
 	}
 
-	[XmlElement("element", typeof(XmlSchemaElement))]
-	[XmlElement("choice", typeof(XmlSchemaChoice))]
-	[XmlElement("sequence", typeof(XmlSchemaSequence))]
-	[XmlElement("any", typeof(XmlSchemaAny))]
-	[XmlElement("group", typeof(XmlSchemaGroupRef))]
 	public override XmlSchemaObjectCollection Items
 	{
 		 get { } //Length: 8

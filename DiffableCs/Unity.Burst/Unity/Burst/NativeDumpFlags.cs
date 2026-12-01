@@ -1,6 +1,5 @@
 namespace Unity.Burst;
 
-[Flags]
 internal enum NativeDumpFlags : int
 {
 	None = null,

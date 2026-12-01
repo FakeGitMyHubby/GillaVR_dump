@@ -1,11 +1,7 @@
 namespace System.Collections.Generic;
 
-[DebuggerDisplay("Count = {Count}")]
-[DebuggerTypeProxy(typeof(IDictionaryDebugView`2))]
-[DefaultMember("Item")]
-public class SortedDictionary`2 : T, T3, T, T3, T, T3, T, T3
+public class SortedDictionary`2 : IEquatable<T>, T, IEquatable<T>, T, IEquatable<T>, T, IEquatable<T>, T
 {
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass34_0
 	{
 		public bool found; //Field offset: 0x0
@@ -17,7 +13,6 @@ public class SortedDictionary`2 : T, T3, T, T3, T, T3, T, T3
 
 	}
 
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass6_0
 	{
 		public int index; //Field offset: 0x0
@@ -29,12 +24,12 @@ public class SortedDictionary`2 : T, T3, T, T3, T, T3, T, T3
 
 	}
 
-	public struct Enumerator : T, T1, T, T1
+	public struct Enumerator : IEquatable<T>, T, IEquatable<T>, T
 	{
-		private Enumerator<KeyValuePair<TKey, TValue>> _treeEnum; //Field offset: 0x0
+		private Enumerator<KeyValuePair<T, T>> _treeEnum; //Field offset: 0x0
 		private int _getEnumeratorRetType; //Field offset: 0x0
 
-		public KeyValuePair<TKey, TValue> Current
+		public KeyValuePair<T, T> Current
 		{
 			 get { } //Length: 108
 		}
@@ -64,11 +59,11 @@ public class SortedDictionary`2 : T, T3, T, T3, T, T3, T, T3
 			 get { } //Length: 620
 		}
 
-		internal Enumerator(SortedDictionary<TKey, TValue> dictionary, int getEnumeratorRetType) { }
+		internal Enumerator(SortedDictionary<T, T> dictionary, int getEnumeratorRetType) { }
 
 		public void Dispose() { }
 
-		public KeyValuePair<TKey, TValue> get_Current() { }
+		public KeyValuePair<T, T> get_Current() { }
 
 		internal bool get_NotStartedOrEnded() { }
 
@@ -88,11 +83,8 @@ public class SortedDictionary`2 : T, T3, T, T3, T, T3, T, T3
 
 	}
 
-	[DebuggerDisplay("Count = {Count}")]
-	[DebuggerTypeProxy(typeof(DictionaryKeyCollectionDebugView`2))]
-	public sealed class KeyCollection : T1, T, T4, T, T4
+	public sealed class KeyCollection : T, IEquatable<T>, T, IEquatable<T>, T
 	{
-		[CompilerGenerated]
 		private sealed class <>c__DisplayClass5_0
 		{
 			public TKey[] array; //Field offset: 0x0
@@ -104,7 +96,7 @@ public class SortedDictionary`2 : T, T3, T, T3, T, T3, T, T3
 
 		}
 
-		public struct Enumerator : T, T1, T
+		public struct Enumerator : IEquatable<T>, T, IEquatable<T>
 		{
 			private Enumerator<TKey, TValue> _dictEnum; //Field offset: 0x0
 
@@ -132,15 +124,15 @@ public class SortedDictionary`2 : T, T3, T, T3, T, T3, T, T3
 
 		}
 
-		public struct Enumerator : T, T3, T, T3, T
+		public struct Enumerator : IEquatable<T>, T, IEquatable<T>, T, IEquatable<T>
 		{
-			private LinkedList<T> _list; //Field offset: 0x0
-			private LinkedListNode<T> _node; //Field offset: 0x0
+			private LinkedList<TKey> _list; //Field offset: 0x0
+			private LinkedListNode<TKey> _node; //Field offset: 0x0
 			private int _version; //Field offset: 0x0
-			private T _current; //Field offset: 0x0
+			private TKey _current; //Field offset: 0x0
 			private int _index; //Field offset: 0x0
 
-			public T Current
+			public TKey Current
 			{
 				 get { } //Length: 12
 			}
@@ -150,13 +142,13 @@ public class SortedDictionary`2 : T, T3, T, T3, T, T3, T, T3
 				 get { } //Length: 200
 			}
 
-			internal Enumerator(LinkedList<T> list) { }
+			internal Enumerator(LinkedList<TKey> list) { }
 
 			private Enumerator(SerializationInfo info, StreamingContext context) { }
 
 			public void Dispose() { }
 
-			public T get_Current() { }
+			public TKey get_Current() { }
 
 			public bool MoveNext() { }
 
@@ -230,11 +222,8 @@ public class SortedDictionary`2 : T, T3, T, T3, T, T3, T, T3
 
 	}
 
-	[DebuggerDisplay("Count = {Count}")]
-	[DebuggerTypeProxy(typeof(DictionaryValueCollectionDebugView`2))]
-	public sealed class ValueCollection : T3, T, T3, T, T3
+	public sealed class ValueCollection : T, IEquatable<T>, T, IEquatable<T>, T
 	{
-		[CompilerGenerated]
 		private sealed class <>c__DisplayClass5_0
 		{
 			public TValue[] array; //Field offset: 0x0
@@ -246,7 +235,6 @@ public class SortedDictionary`2 : T, T3, T, T3, T, T3, T, T3
 
 		}
 
-		[CompilerGenerated]
 		private sealed class <>c__DisplayClass6_0
 		{
 			public int index; //Field offset: 0x0
@@ -258,7 +246,7 @@ public class SortedDictionary`2 : T, T3, T, T3, T, T3, T, T3
 
 		}
 
-		public struct Enumerator : T, T3, T
+		public struct Enumerator : IEquatable<T>, T, IEquatable<T>
 		{
 			private Enumerator<TKey, TValue> _dictEnum; //Field offset: 0x0
 

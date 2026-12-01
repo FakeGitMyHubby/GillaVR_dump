@@ -1,14 +1,8 @@
 namespace UnityEngine.Rendering;
 
-[CategoryInfo(Name = "Lighting", Order = 20)]
-[SupportedOnRenderPipeline(new IL2CPP_TYPE_IL2CPP_TYPE_INDEX[] {})]
-public class LightmapSamplingSettings : T
+public class LightmapSamplingSettings : IEquatable<Record<TValue>>
 {
-	[HideInInspector]
-	[SerializeField]
 	private int m_Version; //Field offset: 0x10
-	[SerializeField]
-	[Tooltip("Use Bicubic Lightmap Sampling. Enabling this will improve the appearance of lightmaps, but may worsen performance on lower end platforms.")]
 	private bool m_UseBicubicLightmapSampling; //Field offset: 0x14
 
 	private bool UnityEngine.Rendering.IRenderPipelineGraphicsSettings.isAvailableInPlayerBuild

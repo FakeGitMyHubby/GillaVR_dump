@@ -1,35 +1,26 @@
 namespace Newtonsoft.Json.Serialization;
 
-[Nullable(0)]
-[NullableContext(1)]
 internal static class JsonTypeReflector
 {
-	[CompilerGenerated]
 	private sealed class <>c
 	{
-		[Nullable(0)]
 		public static readonly <>c <>9; //Field offset: 0x0
-		[Nullable(0)]
 		public static Func<object, Type> <>9__22_1; //Field offset: 0x8
 
 		private static <>c() { }
 
 		public <>c() { }
 
-		[NullableContext(0)]
 		internal Type <GetCreator>b__22_1(object param) { }
 
 	}
 
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass38_0
 	{
-		[Nullable(0)]
 		public JsonProperty property; //Field offset: 0x10
 
 		public <>c__DisplayClass38_0() { }
 
-		[NullableContext(0)]
 		internal bool <CreateObjectUsingCreatorWithParameters>b__1(CreatorPropertyContext p) { }
 
 	}
@@ -44,11 +35,8 @@ internal static class JsonTypeReflector
 	public const string SpecifiedPostfix = null; //Field offset: 0x0
 	public const string ConcurrentDictionaryTypeName = null; //Field offset: 0x0
 	private static Nullable<bool> _fullyTrusted; //Field offset: 0x2
-	[Nullable(new IL2CPP_TYPE_U1[] {1, 1, 1, 2, 1, 1})]
 	private static readonly ThreadSafeStore<Type, Func<object[], object>> CreatorCache; //Field offset: 0x8
-	[Nullable(new IL2CPP_TYPE_U1[] {1, 1, 2})]
 	private static readonly ThreadSafeStore<Type, Type> AssociatedMetadataTypesCache; //Field offset: 0x10
-	[Nullable(2)]
 	private static ReflectionObject _metadataTypeAttributeReflectionObject; //Field offset: 0x18
 
 	public static bool DynamicCodeGeneration
@@ -90,7 +78,7 @@ internal static class JsonTypeReflector
 
 	public static T GetAttribute(object provider) { }
 
-	public static T GetCachedAttribute(object attributeProvider) { }
+	public static TEnumeratorValue GetCachedAttribute(object attributeProvider) { }
 
 	public static NamingStrategy GetContainerNamingStrategy(JsonContainerAttribute containerAttribute) { }
 

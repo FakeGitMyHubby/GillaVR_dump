@@ -1,6 +1,6 @@
 namespace UnityEngine.InputSystem.LowLevel;
 
-internal struct DualMotorRumbleCommand : <>c<TResult>
+internal struct DualMotorRumbleCommand : T
 {
 	internal const int kSize = null; //Field offset: 0x0
 	public InputDeviceCommand baseCommand; //Field offset: 0x0

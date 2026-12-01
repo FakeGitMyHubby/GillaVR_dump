@@ -1,6 +1,6 @@
 namespace Unity.Properties;
 
-public interface IPropertyBag`1 : IEqualityComparer<T>
+public interface IPropertyBag`1 : T
 {
 
 	public void Accept(IPropertyBagVisitor visitor, ref TContainer container) { }

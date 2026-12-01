@@ -1,6 +1,6 @@
 namespace System;
 
-internal class RuntimeType : TypeInfo, T, T
+internal class RuntimeType : TypeInfo, T, IComparer<TKey>
 {
 	internal enum ExceptionMessageKind : int
 	{
@@ -169,8 +169,6 @@ internal class RuntimeType : TypeInfo, T, T
 
 	private void CreateInstanceCheckThis() { }
 
-	[DebuggerHidden]
-	[DebuggerStepThrough]
 	internal object CreateInstanceDefaultCtor(bool publicOnly, bool skipCheckThis, bool fillCache, bool wrapExceptions, ref StackCrawlMark stackMark) { }
 
 	internal static object CreateInstanceForAnotherGenericParameter(Type genericType, RuntimeType genericArgument) { }
@@ -265,7 +263,6 @@ internal class RuntimeType : TypeInfo, T, T
 
 	protected override ConstructorInfo GetConstructorImpl(BindingFlags bindingAttr, Binder binder, CallingConventions callConvention, Type[] types, ParameterModifier[] modifiers) { }
 
-	[ComVisible(True)]
 	public override ConstructorInfo[] GetConstructors(BindingFlags bindingAttr) { }
 
 	private RuntimeConstructorInfo[] GetConstructors_internal(BindingFlags bindingAttr, RuntimeType reflectedType) { }
@@ -388,8 +385,6 @@ internal class RuntimeType : TypeInfo, T, T
 
 	protected override bool HasElementTypeImpl() { }
 
-	[DebuggerHidden]
-	[DebuggerStepThrough]
 	public override object InvokeMember(string name, BindingFlags bindingFlags, Binder binder, object target, object[] providedArgs, ParameterModifier[] modifiers, CultureInfo culture, string[] namedParams) { }
 
 	protected override bool IsArrayImpl() { }
@@ -418,7 +413,6 @@ internal class RuntimeType : TypeInfo, T, T
 
 	protected override bool IsPrimitiveImpl() { }
 
-	[ComVisible(True)]
 	public override bool IsSubclassOf(Type type) { }
 
 	protected override bool IsValueTypeImpl() { }

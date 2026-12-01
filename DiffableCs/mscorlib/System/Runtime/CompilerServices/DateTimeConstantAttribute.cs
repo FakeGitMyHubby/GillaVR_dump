@@ -1,6 +1,5 @@
 namespace System.Runtime.CompilerServices;
 
-[AttributeUsage(2304, Inherited = False)]
 public sealed class DateTimeConstantAttribute : CustomConstantAttribute
 {
 	private DateTime _date; //Field offset: 0x10

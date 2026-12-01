@@ -2,7 +2,6 @@ namespace Internal.Cryptography.Pal;
 
 internal struct CertificateData
 {
-	[CompilerGenerated]
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
@@ -49,7 +48,6 @@ internal struct CertificateData
 
 	private static string GetSimpleNameInfo(X500DistinguishedName name) { }
 
-	[IteratorStateMachine(typeof(<ReadReverseRdns>d__21))]
 	private static IEnumerable<KeyValuePair<string, string>> ReadReverseRdns(X500DistinguishedName name) { }
 
 }

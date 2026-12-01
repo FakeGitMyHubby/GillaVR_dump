@@ -2,25 +2,19 @@ namespace UnityEngine.XR.OpenXR;
 
 public static class OpenXRRuntime
 {
-	[CompilerGenerated]
 	private static Func<bool> wantsToQuit; //Field offset: 0x0
 	private const string LibraryName = null; //Field offset: 0x0
-	[CompilerGenerated]
 	private static Func<bool> wantsToRestart; //Field offset: 0x8
 
 	public static event Func<bool> wantsToQuit
 	{
-		[CompilerGenerated]
 		 add { } //Length: 204
-		[CompilerGenerated]
 		 remove { } //Length: 204
 	}
 
 	public static event Func<bool> wantsToRestart
 	{
-		[CompilerGenerated]
 		 add { } //Length: 208
-		[CompilerGenerated]
 		 remove { } //Length: 208
 	}
 
@@ -50,10 +44,8 @@ public static class OpenXRRuntime
 		 get { } //Length: 240
 	}
 
-	[CompilerGenerated]
 	public static void add_wantsToQuit(Func<bool> value) { }
 
-	[CompilerGenerated]
 	public static void add_wantsToRestart(Func<bool> value) { }
 
 	public static string get_apiVersion() { }
@@ -118,10 +110,8 @@ public static class OpenXRRuntime
 
 	internal static void LogLastError() { }
 
-	[CompilerGenerated]
 	public static void remove_wantsToQuit(Func<bool> value) { }
 
-	[CompilerGenerated]
 	public static void remove_wantsToRestart(Func<bool> value) { }
 
 	public static void set_retryInitializationOnFormFactorErrors(bool value) { }

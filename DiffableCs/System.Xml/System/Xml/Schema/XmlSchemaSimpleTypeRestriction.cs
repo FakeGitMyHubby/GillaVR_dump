@@ -6,32 +6,18 @@ public class XmlSchemaSimpleTypeRestriction : XmlSchemaSimpleTypeContent
 	private XmlSchemaSimpleType baseType; //Field offset: 0x58
 	private XmlSchemaObjectCollection facets; //Field offset: 0x60
 
-	[XmlElement("simpleType", typeof(XmlSchemaSimpleType))]
 	public XmlSchemaSimpleType BaseType
 	{
 		 get { } //Length: 8
 		 set { } //Length: 8
 	}
 
-	[XmlAttribute("base")]
 	public XmlQualifiedName BaseTypeName
 	{
 		 get { } //Length: 8
 		 set { } //Length: 160
 	}
 
-	[XmlElement("totalDigits", typeof(XmlSchemaTotalDigitsFacet))]
-	[XmlElement("length", typeof(XmlSchemaLengthFacet))]
-	[XmlElement("maxInclusive", typeof(XmlSchemaMaxInclusiveFacet))]
-	[XmlElement("minLength", typeof(XmlSchemaMinLengthFacet))]
-	[XmlElement("maxExclusive", typeof(XmlSchemaMaxExclusiveFacet))]
-	[XmlElement("minExclusive", typeof(XmlSchemaMinExclusiveFacet))]
-	[XmlElement("enumeration", typeof(XmlSchemaEnumerationFacet))]
-	[XmlElement("pattern", typeof(XmlSchemaPatternFacet))]
-	[XmlElement("whiteSpace", typeof(XmlSchemaWhiteSpaceFacet))]
-	[XmlElement("fractionDigits", typeof(XmlSchemaFractionDigitsFacet))]
-	[XmlElement("minInclusive", typeof(XmlSchemaMinInclusiveFacet))]
-	[XmlElement("maxLength", typeof(XmlSchemaMaxLengthFacet))]
 	public XmlSchemaObjectCollection Facets
 	{
 		 get { } //Length: 8

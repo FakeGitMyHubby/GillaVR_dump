@@ -1,6 +1,5 @@
 namespace UnityEngine.Experimental.GlobalIllumination;
 
-[UsedByNativeCode]
 public struct LightDataGI
 {
 	public EntityId entityId; //Field offset: 0x0

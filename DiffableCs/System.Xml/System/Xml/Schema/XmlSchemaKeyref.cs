@@ -4,7 +4,6 @@ public class XmlSchemaKeyref : XmlSchemaIdentityConstraint
 {
 	private XmlQualifiedName refer; //Field offset: 0x78
 
-	[XmlAttribute("refer")]
 	public XmlQualifiedName Refer
 	{
 		 get { } //Length: 8

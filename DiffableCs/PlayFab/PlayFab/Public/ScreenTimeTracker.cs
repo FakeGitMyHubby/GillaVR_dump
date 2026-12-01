@@ -1,6 +1,6 @@
 namespace PlayFab.Public;
 
-public class ScreenTimeTracker : T
+public class ScreenTimeTracker : IObservable<TValue>
 {
 	private const string eventNamespace = null; //Field offset: 0x0
 	private const int maxBatchSizeInEvents = null; //Field offset: 0x0

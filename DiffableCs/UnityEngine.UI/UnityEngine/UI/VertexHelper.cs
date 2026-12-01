@@ -1,6 +1,6 @@
 namespace UnityEngine.UI;
 
-public class VertexHelper : T
+public class VertexHelper : Message<SdkAccountList>
 {
 	private static readonly Vector4 s_DefaultTangent; //Field offset: 0x0
 	private static readonly Vector3 s_DefaultNormal; //Field offset: 0x10

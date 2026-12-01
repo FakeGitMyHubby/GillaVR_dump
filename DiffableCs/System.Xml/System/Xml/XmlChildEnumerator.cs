@@ -1,6 +1,6 @@
 namespace System.Xml;
 
-internal sealed class XmlChildEnumerator : T
+internal sealed class XmlChildEnumerator : IMapFn<EventModifiers>
 {
 	internal XmlNode container; //Field offset: 0x10
 	internal XmlNode child; //Field offset: 0x18

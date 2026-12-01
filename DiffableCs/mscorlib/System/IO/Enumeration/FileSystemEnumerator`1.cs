@@ -1,6 +1,6 @@
 namespace System.IO.Enumeration;
 
-public abstract class FileSystemEnumerator`1 : CriticalFinalizerObject, T, T, TValueType
+public abstract class FileSystemEnumerator`1 : CriticalFinalizerObject, IEnumerable<ProBuilderMesh>, T, IEnumerable<Product>
 {
 	private readonly string _originalRootDirectory; //Field offset: 0x0
 	private readonly string _rootDirectory; //Field offset: 0x0

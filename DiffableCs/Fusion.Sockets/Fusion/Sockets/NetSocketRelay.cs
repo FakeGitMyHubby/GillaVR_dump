@@ -1,6 +1,6 @@
 namespace Fusion.Sockets;
 
-internal class NetSocketRelay : IEnumerable<T[]>
+internal class NetSocketRelay : T
 {
 	private long _handle; //Field offset: 0x10
 	private readonly ICommunicator _communicator; //Field offset: 0x18

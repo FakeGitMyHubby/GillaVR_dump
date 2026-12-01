@@ -1,8 +1,7 @@
 namespace UnityEngine.InputSystem.Layouts;
 
-internal struct InputDeviceBuilder : Action<MessageType>
+internal struct InputDeviceBuilder : T
 {
-	[CompilerGenerated]
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0

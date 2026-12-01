@@ -1,10 +1,8 @@
 namespace UnityEngine.UIElements;
 
-public struct StyleScale : V, T
+public struct StyleScale : IEnumerator<T>, T
 {
-	[SerializeField]
 	private Scale m_Value; //Field offset: 0x0
-	[SerializeField]
 	private StyleKeyword m_Keyword; //Field offset: 0x10
 
 	public StyleKeyword keyword

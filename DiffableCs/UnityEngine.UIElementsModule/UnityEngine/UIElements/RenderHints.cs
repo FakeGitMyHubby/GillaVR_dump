@@ -1,7 +1,5 @@
 namespace UnityEngine.UIElements;
 
-[Flags]
-[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.GraphToolkitModule"})]
 internal enum RenderHints : int
 {
 	None = null,

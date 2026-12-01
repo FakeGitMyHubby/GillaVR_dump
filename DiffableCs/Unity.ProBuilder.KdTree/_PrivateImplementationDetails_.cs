@@ -1,6 +1,5 @@
 //Type is in global namespace
 
-[CompilerGenerated]
 internal sealed class <PrivateImplementationDetails>
 {
 	internal struct __StaticArrayInitTypeSize=671
@@ -8,8 +7,7 @@ internal sealed class <PrivateImplementationDetails>
 
 	}
 
-	[CompilerGenerated]
-	private sealed class <GetEnumerator>d__33 : IEquatable<InputDeviceDescription>, T, IEquatable<InputUserAccountHandle>
+	private sealed class <GetEnumerator>d__33 : T, PlayFabRequestEvent<RegisterForIOSPushNotificationRequest>, T
 	{
 		private int <>1__state; //Field offset: 0x0
 		private KdTreeNode<TKey, TValue> <>2__current; //Field offset: 0x0
@@ -20,31 +18,24 @@ internal sealed class <PrivateImplementationDetails>
 
 		private KdTreeNode<TKey, TValue> System.Collections.Generic.IEnumerator<UnityEngine.ProBuilder.KdTree.KdTreeNode<TKey,TValue>>.Current
 		{
-			[DebuggerHidden]
 			 get { } //Length: 8
 		}
 
 		private object System.Collections.IEnumerator.Current
 		{
-			[DebuggerHidden]
 			 get { } //Length: 8
 		}
 
-		[DebuggerHidden]
 		public <GetEnumerator>d__33(int <>1__state) { }
 
 		private bool MoveNext() { }
 
-		[DebuggerHidden]
 		private KdTreeNode<TKey, TValue> System.Collections.Generic.IEnumerator<UnityEngine.ProBuilder.KdTree.KdTreeNode<TKey,TValue>>.get_Current() { }
 
-		[DebuggerHidden]
 		private object System.Collections.IEnumerator.get_Current() { }
 
-		[DebuggerHidden]
 		private void System.Collections.IEnumerator.Reset() { }
 
-		[DebuggerHidden]
 		private void System.IDisposable.Dispose() { }
 
 	}

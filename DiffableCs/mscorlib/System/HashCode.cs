@@ -16,28 +16,26 @@ public struct HashCode
 
 	private void Add(int value) { }
 
-	public void Add(T value) { }
+	public void Add(T7 value) { }
 
-	public static int Combine(T1 value1, T2 value2) { }
+	public static int Combine(T value1, TEventArgs value2) { }
 
-	public static int Combine(T1 value1, T2 value2, T3 value3) { }
+	public static int Combine(T1 value1, T2 value2, T1 value3) { }
 
-	public static int Combine(T1 value1, T2 value2, T3 value3, T4 value4) { }
+	public static int Combine(T2 value1, T3 value2, T1 value3, T2 value4) { }
 
-	public static int Combine(T1 value1, T2 value2, T3 value3, T4 value4, T5 value5) { }
+	public static int Combine(T3 value1, T4 value2, T1 value3, T2 value4, T3 value5) { }
 
-	public static int Combine(T1 value1, T2 value2, T3 value3, T4 value4, T5 value5, T6 value6) { }
+	public static int Combine(T4 value1, T5 value2, T1 value3, T2 value4, T3 value5, T4 value6) { }
 
-	public static int Combine(T1 value1, T2 value2, T3 value3, T4 value4, T5 value5, T6 value6, T7 value7) { }
+	public static int Combine(T5 value1, T6 value2, T1 value3, T2 value4, T3 value5, T4 value6, T5 value7) { }
 
-	public static int Combine(T1 value1, T2 value2, T3 value3, T4 value4, T5 value5, T6 value6, T7 value7, T8 value8) { }
+	public static int Combine(T6 value1, T7 value2, T1 value3, T2 value4, T3 value5, T4 value6, T5 value7, T6 value8) { }
 
-	[Obsolete("HashCode is a mutable struct and should not be compared with other HashCodes.", True)]
 	public override bool Equals(object obj) { }
 
 	private static uint GenerateGlobalSeed() { }
 
-	[Obsolete("HashCode is a mutable struct and should not be compared with other HashCodes. Use ToHashCode to retrieve the computed hash code.", True)]
 	public override int GetHashCode() { }
 
 	private static void Initialize(out uint v1, out uint v2, out uint v3, out uint v4) { }

@@ -9,20 +9,17 @@ internal class VisualTreeBindingsUpdater : BaseVisualTreeHierarchyTrackerUpdater
 	private static readonly ProfilerMarker s_ProfilerBindingRequestsMarker; //Field offset: 0x18
 	private static ProfilerMarker s_MarkerUpdate; //Field offset: 0x20
 	private static ProfilerMarker s_MarkerPoll; //Field offset: 0x28
-	[CompilerGenerated]
 	private static bool <disableBindingsThrottling>k__BackingField; //Field offset: 0x30
 	private readonly HashSet<VisualElement> m_ElementsWithBindings; //Field offset: 0x40
 	private readonly HashSet<VisualElement> m_ElementsToAdd; //Field offset: 0x48
 	private readonly HashSet<VisualElement> m_ElementsToRemove; //Field offset: 0x50
 	private long m_LastUpdateTime; //Field offset: 0x58
 	private HashSet<VisualElement> m_ElementsToBind; //Field offset: 0x60
-	[CompilerGenerated]
 	private Dictionary<object, object> <temporaryObjectCache>k__BackingField; //Field offset: 0x68
 	private List<IBinding> updatedBindings; //Field offset: 0x70
 
 	public static bool disableBindingsThrottling
 	{
-		[CompilerGenerated]
 		 get { } //Length: 88
 	}
 
@@ -33,7 +30,6 @@ internal class VisualTreeBindingsUpdater : BaseVisualTreeHierarchyTrackerUpdater
 
 	public Dictionary<object, object> temporaryObjectCache
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
 	}
 
@@ -45,12 +41,10 @@ internal class VisualTreeBindingsUpdater : BaseVisualTreeHierarchyTrackerUpdater
 
 	protected override void Dispose(bool disposing) { }
 
-	[CompilerGenerated]
 	public static bool get_disableBindingsThrottling() { }
 
 	public override ProfilerMarker get_profilerMarker() { }
 
-	[CompilerGenerated]
 	public Dictionary<object, object> get_temporaryObjectCache() { }
 
 	public static IBinding GetAdditionalBinding(VisualElement ve) { }

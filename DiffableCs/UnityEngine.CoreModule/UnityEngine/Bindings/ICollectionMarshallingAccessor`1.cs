@@ -1,11 +1,9 @@
 namespace UnityEngine.Bindings;
 
-[DefaultMember("Item")]
-[VisibleToOtherModules]
 internal interface ICollectionMarshallingAccessor`1
 {
 
-	public Span<T> AsSpan() { }
+	public Span<T3> AsSpan() { }
 
 	public void CollectionChanged(int newSize) { }
 

@@ -1,6 +1,5 @@
 namespace UnityEngine;
 
-[NativeHeader("Runtime/Camera/Skybox.h")]
 public sealed class Skybox : Behaviour
 {
 

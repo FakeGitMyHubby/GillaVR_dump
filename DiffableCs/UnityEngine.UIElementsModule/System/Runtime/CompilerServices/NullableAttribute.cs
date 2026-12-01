@@ -1,8 +1,5 @@
 namespace System.Runtime.CompilerServices;
 
-[AttributeUsage(27524, AllowMultiple = False, Inherited = False)]
-[CompilerGenerated]
-[Embedded]
 internal sealed class NullableAttribute : Attribute
 {
 	public readonly byte[] NullableFlags; //Field offset: 0x10

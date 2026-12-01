@@ -1,7 +1,5 @@
 namespace System.Data;
 
-[DefaultProperty("ConstraintName")]
-[TypeConverter(typeof(ConstraintConverter))]
 public abstract class Constraint
 {
 	private string _schemaName; //Field offset: 0x10
@@ -10,20 +8,17 @@ public abstract class Constraint
 	internal string _name; //Field offset: 0x28
 	internal PropertyCollection _extendedProperties; //Field offset: 0x30
 
-	[CLSCompliant(False)]
 	protected virtual DataSet _DataSet
 	{
 		 get { } //Length: 8
 	}
 
-	[DefaultValue(null)]
 	public virtual string ConstraintName
 	{
 		 get { } //Length: 8
 		 set { } //Length: 492
 	}
 
-	[Browsable(False)]
 	public PropertyCollection ExtendedProperties
 	{
 		 get { } //Length: 112

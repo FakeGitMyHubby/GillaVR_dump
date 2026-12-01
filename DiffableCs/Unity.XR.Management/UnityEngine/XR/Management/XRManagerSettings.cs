@@ -2,8 +2,7 @@ namespace UnityEngine.XR.Management;
 
 public sealed class XRManagerSettings : ScriptableObject
 {
-	[AnalyticInfo("xrmanagment_build", "unity.xrmanagement", 1, 1000, 1000)]
-	private class XrInitializeAnalytic : T
+	private class XrInitializeAnalytic : PlayFabRequestEvent<RemoveGroupInvitationRequest>
 	{
 		private Nullable<BuildEvent> data; //Field offset: 0x10
 
@@ -13,35 +12,17 @@ public sealed class XRManagerSettings : ScriptableObject
 
 	}
 
-	[HideInInspector]
 	private bool m_InitializationComplete; //Field offset: 0x18
-	[HideInInspector]
-	[SerializeField]
 	private bool m_RequiresSettingsUpdate; //Field offset: 0x19
-	[FormerlySerializedAs("AutomaticLoading")]
-	[SerializeField]
-	[Tooltip("Determines if the XR Manager instance is responsible for creating and destroying the appropriate loader instance.")]
 	private bool m_AutomaticLoading; //Field offset: 0x1A
-	[FormerlySerializedAs("AutomaticRunning")]
-	[SerializeField]
-	[Tooltip("Determines if the XR Manager instance is responsible for starting and stopping subsystems for the active loader instance.")]
 	private bool m_AutomaticRunning; //Field offset: 0x1B
-	[FormerlySerializedAs("Loaders")]
-	[SerializeField]
-	[Tooltip("List of XR Loader instances arranged in desired load order.")]
 	private List<XRLoader> m_Loaders; //Field offset: 0x20
-	[HideInInspector]
-	[SerializeField]
 	private HashSet<XRLoader> m_RegisteredLoaders; //Field offset: 0x28
-	[CompilerGenerated]
 	private XRLoader <activeLoader>k__BackingField; //Field offset: 0x30
 
-	[HideInInspector]
 	public XRLoader activeLoader
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		private set { } //Length: 8
 	}
 
@@ -73,7 +54,6 @@ public sealed class XRManagerSettings : ScriptableObject
 		 get { } //Length: 8
 	}
 
-	[Obsolete("'XRManagerSettings.loaders' property is obsolete. Use 'XRManagerSettings.activeLoaders' instead to get a list of the current loaders.")]
 	public List<XRLoader> loaders
 	{
 		 get { } //Length: 8
@@ -86,7 +66,7 @@ public sealed class XRManagerSettings : ScriptableObject
 
 	public XRManagerSettings() { }
 
-	public T ActiveLoaderAs() { }
+	public TDescriptor ActiveLoaderAs() { }
 
 	private void Awake() { }
 
@@ -94,7 +74,6 @@ public sealed class XRManagerSettings : ScriptableObject
 
 	public void DeinitializeLoader() { }
 
-	[CompilerGenerated]
 	public XRLoader get_activeLoader() { }
 
 	public IReadOnlyList<XRLoader> get_activeLoaders() { }
@@ -111,7 +90,6 @@ public sealed class XRManagerSettings : ScriptableObject
 
 	internal HashSet<XRLoader> get_registeredLoaders() { }
 
-	[IteratorStateMachine(typeof(<InitializeLoader>d__24))]
 	public IEnumerator InitializeLoader() { }
 
 	public void InitializeLoaderSync() { }
@@ -120,7 +98,6 @@ public sealed class XRManagerSettings : ScriptableObject
 
 	private void OnDisable() { }
 
-	[CompilerGenerated]
 	private void set_activeLoader(XRLoader value) { }
 
 	public void set_automaticLoading(bool value) { }

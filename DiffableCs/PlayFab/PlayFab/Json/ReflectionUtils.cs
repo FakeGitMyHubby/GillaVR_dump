@@ -1,9 +1,7 @@
 namespace PlayFab.Json;
 
-[GeneratedCode("reflection-utils", "1.0.0")]
 internal class ReflectionUtils
 {
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass26_0
 	{
 		public ConstructorInfo constructorInfo; //Field offset: 0x10
@@ -14,7 +12,6 @@ internal class ReflectionUtils
 
 	}
 
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass30_0
 	{
 		public MethodInfo methodInfo; //Field offset: 0x10
@@ -25,7 +22,6 @@ internal class ReflectionUtils
 
 	}
 
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass31_0
 	{
 		public FieldInfo fieldInfo; //Field offset: 0x10
@@ -36,7 +32,6 @@ internal class ReflectionUtils
 
 	}
 
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass34_0
 	{
 		public MethodInfo methodInfo; //Field offset: 0x10
@@ -86,8 +81,7 @@ internal class ReflectionUtils
 
 	}
 
-	[DefaultMember("Item")]
-	public sealed class ThreadSafeDictionary`2 : T, Action<GetLatestScorecardResult>, T, Action<GetLeaderboardAroundCharacterResult>
+	public sealed class ThreadSafeDictionary`2 : IObservable<TResult>, T, IObservable<TValue>, T
 	{
 		private readonly object _lock; //Field offset: 0x0
 		private readonly ThreadSafeDictionaryValueFactory<TKey, TValue> _valueFactory; //Field offset: 0x0
@@ -166,11 +160,11 @@ internal class ReflectionUtils
 
 		public ThreadSafeDictionaryValueFactory`2(object object, nint method) { }
 
-		public virtual IAsyncResult BeginInvoke(TKey key, AsyncCallback callback, object object) { }
+		public virtual IAsyncResult BeginInvoke(T key, AsyncCallback callback, object object) { }
 
-		public virtual TValue EndInvoke(IAsyncResult result) { }
+		public virtual T EndInvoke(IAsyncResult result) { }
 
-		public virtual TValue Invoke(TKey key) { }
+		public virtual T Invoke(T key) { }
 
 	}
 
@@ -190,7 +184,6 @@ internal class ReflectionUtils
 		NULL = null,
 	}
 
-	[ThreadStatic]
 	private static object[] _1ObjArray; //Field offset: 0x80000000
 	private static readonly object[] EmptyObjects; //Field offset: 0x0
 

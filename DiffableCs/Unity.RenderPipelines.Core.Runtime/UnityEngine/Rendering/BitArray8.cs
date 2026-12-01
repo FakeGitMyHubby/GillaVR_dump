@@ -1,10 +1,7 @@
 namespace UnityEngine.Rendering;
 
-[DebuggerDisplay("{this.GetType().Name} {humanizedData}")]
-[DefaultMember("Item")]
-public struct BitArray8 : T9
+public struct BitArray8 : T
 {
-	[SerializeField]
 	private byte data; //Field offset: 0x0
 
 	public bool allFalse

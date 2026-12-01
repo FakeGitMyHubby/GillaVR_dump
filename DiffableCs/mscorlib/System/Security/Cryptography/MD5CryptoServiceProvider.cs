@@ -1,6 +1,5 @@
 namespace System.Security.Cryptography;
 
-[ComVisible(True)]
 public sealed class MD5CryptoServiceProvider : MD5
 {
 	private const int BLOCK_SIZE_BYTES = null; //Field offset: 0x0

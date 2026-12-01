@@ -1,8 +1,6 @@
 namespace UnityEngine.UIElements;
 
-[IsReadOnly]
-[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIBuilderModule", "UnityEditor.UIToolkitAuthoringModule"})]
-internal struct UnmanagedFilterFunction : T2
+internal struct UnmanagedFilterFunction : IEnumerator<T>
 {
 	private readonly FilterFunctionType m_Type; //Field offset: 0x0
 	private readonly FixedBuffer4<FilterParameter> m_Parameters; //Field offset: 0x4

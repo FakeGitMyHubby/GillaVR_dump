@@ -1,7 +1,6 @@
 namespace Fusion;
 
-[IsReadOnly]
-public struct MetaConstant22 : T
+public struct MetaConstant22 : NativeHashSet<T>
 {
 
 	public int ExpectedSize

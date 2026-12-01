@@ -4,12 +4,10 @@ internal class BsonEmpty : BsonToken
 {
 	public static readonly BsonToken Null; //Field offset: 0x0
 	public static readonly BsonToken Undefined; //Field offset: 0x8
-	[CompilerGenerated]
 	private readonly BsonType <Type>k__BackingField; //Field offset: 0x1C
 
 	public override BsonType Type
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
 	}
 
@@ -17,7 +15,6 @@ internal class BsonEmpty : BsonToken
 
 	private BsonEmpty(BsonType type) { }
 
-	[CompilerGenerated]
 	public override BsonType get_Type() { }
 
 }

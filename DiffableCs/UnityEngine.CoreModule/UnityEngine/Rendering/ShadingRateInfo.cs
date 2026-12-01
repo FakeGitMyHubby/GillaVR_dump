@@ -1,6 +1,5 @@
 namespace UnityEngine.Rendering;
 
-[NativeHeader("Runtime/Graphics/ShadingRateInfo.h")]
 public static class ShadingRateInfo
 {
 
@@ -32,23 +31,18 @@ public static class ShadingRateInfo
 
 	public static bool get_supportsPerImageTile() { }
 
-	[FreeFunction("ShadingRateInfo::GetAvailableFragmentSizes")]
 	private static ShadingRateFragmentSize[] GetAvailableFragmentSizes() { }
 
 	private static void GetAvailableFragmentSizes_Injected(out BlittableArrayWrapper ret) { }
 
-	[FreeFunction("ShadingRateInfo::GetImageTileSize")]
 	private static Vector2Int GetImageTileSize() { }
 
 	private static void GetImageTileSize_Injected(out Vector2Int ret) { }
 
-	[FreeFunction("ShadingRateInfo::QueryNativeValue")]
 	public static byte QueryNativeValue(ShadingRateFragmentSize fragmentSize) { }
 
-	[FreeFunction("ShadingRateInfo::SupportsPerDrawCall")]
 	private static bool SupportsPerDrawCall() { }
 
-	[FreeFunction("ShadingRateInfo::SupportsPerImageTile")]
 	private static bool SupportsPerImageTile() { }
 
 }

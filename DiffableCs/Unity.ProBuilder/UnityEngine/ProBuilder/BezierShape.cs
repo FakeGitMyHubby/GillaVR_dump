@@ -1,11 +1,5 @@
 namespace UnityEngine.ProBuilder;
 
-[AddComponentMenu(null)]
-[DisallowMultipleComponent]
-[ExcludeFromObjectFactory]
-[ExcludeFromPreset]
-[HelpURL("https://docs.unity3d.com/Packages/com.unity.probuilder@latest")]
-[RequireComponent(typeof(ProBuilderMesh))]
 internal sealed class BezierShape : MonoBehaviour
 {
 	private const string k_HelpUrl = null; //Field offset: 0x0
@@ -15,7 +9,6 @@ internal sealed class BezierShape : MonoBehaviour
 	public int rows; //Field offset: 0x30
 	public int columns; //Field offset: 0x34
 	public bool smooth; //Field offset: 0x38
-	[SerializeField]
 	private bool m_IsEditing; //Field offset: 0x39
 	private ProBuilderMesh m_Mesh; //Field offset: 0x40
 

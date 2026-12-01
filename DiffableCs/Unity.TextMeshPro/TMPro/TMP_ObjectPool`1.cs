@@ -5,7 +5,6 @@ internal class TMP_ObjectPool`1
 	private readonly Stack<T> m_Stack; //Field offset: 0x0
 	private readonly UnityAction<T> m_ActionOnGet; //Field offset: 0x0
 	private readonly UnityAction<T> m_ActionOnRelease; //Field offset: 0x0
-	[CompilerGenerated]
 	private int <countAll>k__BackingField; //Field offset: 0x0
 
 	public int countActive
@@ -15,9 +14,7 @@ internal class TMP_ObjectPool`1
 
 	public int countAll
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		private set { } //Length: 8
 	}
 
@@ -32,14 +29,12 @@ internal class TMP_ObjectPool`1
 
 	public int get_countActive() { }
 
-	[CompilerGenerated]
 	public int get_countAll() { }
 
 	public int get_countInactive() { }
 
 	public void Release(T element) { }
 
-	[CompilerGenerated]
 	private void set_countAll(int value) { }
 
 }

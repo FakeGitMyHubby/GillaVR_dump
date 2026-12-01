@@ -1,6 +1,5 @@
 namespace UnityEngine;
 
-[Flags]
 internal enum TextGenerationError : int
 {
 	None = null,

@@ -1,7 +1,5 @@
 namespace UnityEditor.Analytics;
 
-[ExcludeFromDocs]
-[RequiredByNativeCode(GenerateProxy = True)]
 public class NavmeshBakingAnalytic : AnalyticsEventBase
 {
 	private bool new_nav_api; //Field offset: 0x2C
@@ -11,7 +9,6 @@ public class NavmeshBakingAnalytic : AnalyticsEventBase
 
 	public NavmeshBakingAnalytic() { }
 
-	[RequiredByNativeCode]
 	internal static NavmeshBakingAnalytic CreateNavmeshBakingAnalytic() { }
 
 }

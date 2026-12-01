@@ -1,7 +1,6 @@
 namespace Fusion;
 
-[IsReadOnly]
-public struct MetaConstant198 : T
+public struct MetaConstant198 : Nullable<RenderQueueRange>
 {
 
 	public int ExpectedSize

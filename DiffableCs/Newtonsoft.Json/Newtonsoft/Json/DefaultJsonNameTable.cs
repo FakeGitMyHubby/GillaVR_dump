@@ -1,7 +1,5 @@
 namespace Newtonsoft.Json;
 
-[Nullable(0)]
-[NullableContext(1)]
 public class DefaultJsonNameTable : JsonNameTable
 {
 	private static readonly int HashCodeRandomizer; //Field offset: 0x0

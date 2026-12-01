@@ -16,7 +16,6 @@ internal class TweenRunner`1
 
 	public void Init(MonoBehaviour coroutineContainer) { }
 
-	[IteratorStateMachine(typeof(<Start>d__2))]
 	private static IEnumerator Start(T tweenInfo) { }
 
 	public void StartTween(T info) { }

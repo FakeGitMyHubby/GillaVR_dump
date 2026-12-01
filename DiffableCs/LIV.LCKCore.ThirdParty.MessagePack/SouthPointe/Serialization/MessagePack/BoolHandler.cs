@@ -1,6 +1,6 @@
 namespace SouthPointe.Serialization.MessagePack;
 
-public class BoolHandler : T
+public class BoolHandler : PlayFabRequestEvent<LinkIOSDeviceIDRequest>
 {
 
 	public BoolHandler() { }

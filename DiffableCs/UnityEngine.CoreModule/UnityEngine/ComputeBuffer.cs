@@ -1,10 +1,6 @@
 namespace UnityEngine;
 
-[NativeClass("GraphicsBuffer")]
-[NativeHeader("Runtime/Shaders/GraphicsBuffer.h")]
-[NativeHeader("Runtime/Export/Graphics/GraphicsBuffer.bindings.h")]
-[UsedByNativeCode]
-public sealed class ComputeBuffer : T
+public sealed class ComputeBuffer : JsonConverter<<access_token>j__TPar>
 {
 	private struct WorkRequest
 	{
@@ -36,7 +32,6 @@ public sealed class ComputeBuffer : T
 
 	private ComputeBuffer(int count, int stride, ComputeBufferType type, ComputeBufferMode usage, int stackDepth) { }
 
-	[FreeFunction("GraphicsBuffer_Bindings::DestroyComputeBuffer")]
 	private static void DestroyBuffer(ComputeBuffer buf) { }
 
 	private static void DestroyBuffer_Injected(nint buf) { }
@@ -55,15 +50,12 @@ public sealed class ComputeBuffer : T
 
 	private static int get_stride_Injected(nint _unity_self) { }
 
-	[FreeFunction("GraphicsBuffer_Bindings::InitComputeBuffer")]
 	private static nint InitBuffer(int count, int stride, ComputeBufferType type, ComputeBufferMode usage) { }
 
-	[FreeFunction(Name = "GraphicsBuffer_Bindings::InternalSetData", HasExplicitThis = True, ThrowsException = True)]
 	private void InternalSetData(Span<byte> data, int managedBufferStartIndex, int computeBufferStartIndex, int count, int elemSize) { }
 
 	private static void InternalSetData_Injected(nint _unity_self, ref ManagedSpanWrapper data, int managedBufferStartIndex, int computeBufferStartIndex, int count, int elemSize) { }
 
-	[FreeFunction(Name = "GraphicsBuffer_Bindings::InternalSetNativeData", HasExplicitThis = True, ThrowsException = True)]
 	private void InternalSetNativeData(nint data, int nativeBufferStartIndex, int computeBufferStartIndex, int count, int elemSize) { }
 
 	private static void InternalSetNativeData_Injected(nint _unity_self, nint data, int nativeBufferStartIndex, int computeBufferStartIndex, int count, int elemSize) { }

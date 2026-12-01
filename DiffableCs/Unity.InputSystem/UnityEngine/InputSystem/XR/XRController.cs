@@ -1,6 +1,5 @@
 namespace UnityEngine.InputSystem.XR;
 
-[InputControlLayout(commonUsages = new IL2CPP_TYPE_STRING[] {"LeftHand", "RightHand"}, isGenericTypeOfDevice = True, displayName = "XR Controller")]
 public class XRController : TrackedDevice
 {
 

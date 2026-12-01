@@ -1,6 +1,6 @@
 namespace System.Linq.Expressions;
 
-internal sealed class InstanceMethodCallExpressionN : InstanceMethodCallExpression, T
+internal sealed class InstanceMethodCallExpressionN : InstanceMethodCallExpression, List<ProbeVolumePerSceneData>
 {
 	private IReadOnlyList<Expression> _arguments; //Field offset: 0x20
 

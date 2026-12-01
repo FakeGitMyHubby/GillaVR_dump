@@ -1,7 +1,6 @@
 namespace Fusion;
 
-[NetworkStructWeaved(1)]
-public struct TickTimer : T
+public struct TickTimer : IStyleDataGroup<TransitionData>
 {
 	public const int SIZE = null; //Field offset: 0x0
 	public const int WORD_COUNT = null; //Field offset: 0x0
@@ -12,7 +11,6 @@ public struct TickTimer : T
 
 	public bool IsRunning
 	{
-		[IsReadOnly]
 		 get { } //Length: 16
 	}
 
@@ -23,7 +21,6 @@ public struct TickTimer : T
 
 	public Nullable<int> TargetTick
 	{
-		[IsReadOnly]
 		 get { } //Length: 100
 	}
 
@@ -35,19 +32,16 @@ public struct TickTimer : T
 
 	public bool ExpiredOrNotRunning(NetworkRunner runner) { }
 
-	[IsReadOnly]
 	public bool get_IsRunning() { }
 
 	public static TickTimer get_None() { }
 
-	[IsReadOnly]
 	public Nullable<int> get_TargetTick() { }
 
 	public Nullable<int> RemainingTicks(NetworkRunner runner) { }
 
 	public Nullable<float> RemainingTime(NetworkRunner runner) { }
 
-	[IsReadOnly]
 	public override string ToString() { }
 
 }

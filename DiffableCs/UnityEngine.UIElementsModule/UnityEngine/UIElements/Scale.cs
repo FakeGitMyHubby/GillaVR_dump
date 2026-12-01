@@ -1,32 +1,26 @@
 namespace UnityEngine.UIElements;
 
-public struct Scale : TValue
+public struct Scale : IEnumerator<T>
 {
 	private class ValueProperty
 	{
-		[CompilerGenerated]
 		private readonly string <Name>k__BackingField; //Field offset: 0x18
-		[CompilerGenerated]
 		private readonly bool <IsReadOnly>k__BackingField; //Field offset: 0x20
 
 		public override bool IsReadOnly
 		{
-			[CompilerGenerated]
 			 get { } //Length: 8
 		}
 
 		public override string Name
 		{
-			[CompilerGenerated]
 			 get { } //Length: 8
 		}
 
 		public ValueProperty() { }
 
-		[CompilerGenerated]
 		public override bool get_IsReadOnly() { }
 
-		[CompilerGenerated]
 		public override string get_Name() { }
 
 		public override Vector3 GetValue(ref Scale container) { }
@@ -35,9 +29,7 @@ public struct Scale : TValue
 
 	}
 
-	[SerializeField]
 	private Vector3 m_Scale; //Field offset: 0x0
-	[SerializeField]
 	private bool m_IsNone; //Field offset: 0xC
 
 	public Vector3 value
@@ -56,7 +48,6 @@ public struct Scale : TValue
 
 	public override int GetHashCode() { }
 
-	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIBuilderModule"})]
 	internal static Scale Initial() { }
 
 	public static Scale None() { }

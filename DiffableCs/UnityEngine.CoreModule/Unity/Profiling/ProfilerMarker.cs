@@ -1,10 +1,8 @@
 namespace Unity.Profiling;
 
-[IgnoredByDeepProfiler]
-[UsedByNativeCode]
 public struct ProfilerMarker
 {
-	public struct TicksPerSecond : Action<Column, int>
+	public struct TicksPerSecond : T
 	{
 		public static readonly TicksPerSecond DefaultTicksPerSecond; //Field offset: 0x0
 		public static readonly TicksPerSecond TicksPerSecond24; //Field offset: 0x8
@@ -19,31 +17,25 @@ public struct ProfilerMarker
 		public static readonly TicksPerSecond TicksPerSecond5994; //Field offset: 0x50
 		public static readonly TicksPerSecond TicksPerSecond11988; //Field offset: 0x58
 		internal static readonly TicksPerSecond DiscreteTimeRate; //Field offset: 0x60
-		[SerializeField]
 		private uint m_Numerator; //Field offset: 0x0
-		[SerializeField]
 		private uint m_Denominator; //Field offset: 0x4
 
 		private static TicksPerSecond() { }
 
 		public TicksPerSecond(uint num, uint den = null) { }
 
-		[IsReadOnly]
 		public bool Equals(TicksPerSecond rhs) { }
 
-		[IsReadOnly]
 		public override bool Equals(object rhs) { }
 
 		private static uint Gcd(uint a, uint b) { }
 
-		[IsReadOnly]
 		public override int GetHashCode() { }
 
 		private static void Simplify(ref uint num, ref uint den) { }
 
 	}
 
-	[NativeDisableUnsafePtrRestriction]
 	internal readonly nint m_Ptr; //Field offset: 0x0
 
 	public nint Handle
@@ -55,7 +47,6 @@ public struct ProfilerMarker
 
 	public ProfilerMarker(ProfilerCategory category, string name) { }
 
-	[Pure]
 	public AutoScope Auto() { }
 
 	public nint get_Handle() { }

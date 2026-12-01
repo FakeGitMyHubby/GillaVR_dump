@@ -1,6 +1,5 @@
 namespace System.Xml.Serialization;
 
-[AttributeUsage(256)]
 public class XmlEnumAttribute : Attribute
 {
 	private string name; //Field offset: 0x10

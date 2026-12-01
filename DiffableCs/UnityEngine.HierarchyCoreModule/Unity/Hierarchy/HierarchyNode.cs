@@ -1,8 +1,6 @@
 namespace Unity.Hierarchy;
 
-[IsReadOnly]
-[NativeHeader("Modules/HierarchyCore/Public/HierarchyNode.h")]
-public struct HierarchyNode : T
+public struct HierarchyNode : PlayFabRequestEvent<RedeemAppleAppStoreInventoryItemsRequest>
 {
 	private static readonly HierarchyNode s_Null; //Field offset: 0x0
 	private readonly int m_Id; //Field offset: 0x0
@@ -13,7 +11,6 @@ public struct HierarchyNode : T
 		 get { } //Length: 8
 	}
 
-	[IsReadOnly]
 	public static HierarchyNode Null
 	{
 		 get { } //Length: 68
@@ -26,10 +23,8 @@ public struct HierarchyNode : T
 
 	public HierarchyNode() { }
 
-	[ExcludeFromDocs]
 	public bool Equals(HierarchyNode other) { }
 
-	[ExcludeFromDocs]
 	public override bool Equals(object obj) { }
 
 	public int get_Id() { }
@@ -38,13 +33,10 @@ public struct HierarchyNode : T
 
 	public int get_Version() { }
 
-	[ExcludeFromDocs]
 	public override int GetHashCode() { }
 
-	[ExcludeFromDocs]
 	public static bool op_Equality(in HierarchyNode lhs, in HierarchyNode rhs) { }
 
-	[ExcludeFromDocs]
 	public override string ToString() { }
 
 }

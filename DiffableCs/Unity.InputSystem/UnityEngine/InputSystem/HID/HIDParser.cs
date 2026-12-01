@@ -2,7 +2,6 @@ namespace UnityEngine.InputSystem.HID;
 
 internal static class HIDParser
 {
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass13_0
 	{
 		public HIDLayoutBuilder layout; //Field offset: 0x10

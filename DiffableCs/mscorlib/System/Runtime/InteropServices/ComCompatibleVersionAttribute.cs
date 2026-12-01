@@ -1,7 +1,5 @@
 namespace System.Runtime.InteropServices;
 
-[AttributeUsage(1, Inherited = False)]
-[ComVisible(True)]
 public sealed class ComCompatibleVersionAttribute : Attribute
 {
 	internal int _major; //Field offset: 0x10

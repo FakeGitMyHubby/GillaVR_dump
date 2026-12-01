@@ -8,7 +8,6 @@ public class DataArrayConverter`1 : JsonConverter
 		 get { } //Length: 8
 	}
 
-	[Preserve]
 	public DataArrayConverter`1() { }
 
 	public override bool CanConvert(Type objectType) { }

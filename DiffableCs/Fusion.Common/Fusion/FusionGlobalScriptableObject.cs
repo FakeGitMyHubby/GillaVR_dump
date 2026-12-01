@@ -10,7 +10,7 @@ public abstract class FusionGlobalScriptableObject : FusionScriptableObject
 
 	}
 
-	private class TypeFullNameComparer : T
+	private class TypeFullNameComparer : ObjectPool<DocumentNode>
 	{
 
 		public TypeFullNameComparer() { }

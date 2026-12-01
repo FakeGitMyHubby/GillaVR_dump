@@ -1,7 +1,5 @@
 namespace UnityEngine.Rendering.RenderGraphModule.NativeRenderPassCompiler;
 
-[DebuggerDisplay("{reason} : {breakPass}")]
-[IsReadOnly]
 internal struct PassBreakAudit
 {
 	public static readonly string[] BreakReasonMessages; //Field offset: 0x0

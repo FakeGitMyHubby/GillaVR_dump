@@ -1,7 +1,6 @@
 namespace System.Xml;
 
-[DefaultMember("ItemOf")]
-public abstract class XmlNodeList : T, Action<CreateTitleMultiplayerServersQuotaChangeResponse>
+public abstract class XmlNodeList : INamedProperties<KeyValuePair<TKey, TValue>>, T
 {
 
 	public abstract int Count

@@ -1,6 +1,5 @@
 namespace UnityEngine;
 
-[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEngine.UnityWebRequestWWWModule"})]
 internal class WWWTranscoder
 {
 	private static byte[] ucHexChars; //Field offset: 0x0

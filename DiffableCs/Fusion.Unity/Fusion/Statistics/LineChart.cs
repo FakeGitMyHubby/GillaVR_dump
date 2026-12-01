@@ -1,19 +1,13 @@
 namespace Fusion.Statistics;
 
-public class LineChart : MonoBehaviour, T, Func<StylePropertyName, StylePropertyId>
+public class LineChart : MonoBehaviour, List<HitboxRoot>, T
 {
 	private const int BUFFER_SAMPLES = null; //Field offset: 0x0
-	[SerializeField]
 	protected float _threshold; //Field offset: 0x20
-	[SerializeField]
 	protected RawImage _sourceImage; //Field offset: 0x28
-	[SerializeField]
 	protected Text _titleText; //Field offset: 0x30
-	[SerializeField]
 	protected Text _peakValueText; //Field offset: 0x38
-	[SerializeField]
 	protected Text _avgValueText; //Field offset: 0x40
-	[SerializeField]
 	protected Text _lastValueText; //Field offset: 0x48
 	protected StatAccumulator _accumulator; //Field offset: 0x50
 	private string _originalTitle; //Field offset: 0x68

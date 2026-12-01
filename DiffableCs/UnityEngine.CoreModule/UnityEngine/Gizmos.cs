@@ -1,7 +1,5 @@
 namespace UnityEngine;
 
-[NativeHeader("Runtime/Export/Gizmos/Gizmos.bindings.h")]
-[StaticAccessor("GizmoBindings", 2)]
 public sealed class Gizmos
 {
 
@@ -15,24 +13,20 @@ public sealed class Gizmos
 		 set { } //Length: 60
 	}
 
-	[NativeMethod(ThrowsException = True)]
 	public static void DrawIcon(Vector3 center, string name, bool allowScaling, Color tint) { }
 
 	private static void DrawIcon_Injected(in Vector3 center, ref ManagedSpanWrapper name, bool allowScaling, in Color tint) { }
 
-	[NativeMethod(ThrowsException = True)]
 	public static void DrawLine(Vector3 from, Vector3 to) { }
 
 	private static void DrawLine_Injected(in Vector3 from, in Vector3 to) { }
 
 	public static void DrawRay(Vector3 from, Vector3 direction) { }
 
-	[NativeMethod(ThrowsException = True)]
 	public static void DrawWireCube(Vector3 center, Vector3 size) { }
 
 	private static void DrawWireCube_Injected(in Vector3 center, in Vector3 size) { }
 
-	[NativeMethod(ThrowsException = True)]
 	public static void DrawWireSphere(Vector3 center, float radius) { }
 
 	private static void DrawWireSphere_Injected(in Vector3 center, float radius) { }

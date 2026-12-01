@@ -1,10 +1,8 @@
 namespace Unity.Properties;
 
-[IsReadOnly]
-internal struct FieldMember : T
+internal struct FieldMember : PlayFabRequestEvent<DeleteStatisticDefinitionRequest>
 {
 	internal readonly FieldInfo m_FieldInfo; //Field offset: 0x0
-	[CompilerGenerated]
 	private readonly string <Name>k__BackingField; //Field offset: 0x8
 
 	public bool IsReadOnly
@@ -14,7 +12,6 @@ internal struct FieldMember : T
 
 	public string Name
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
 	}
 
@@ -27,7 +24,6 @@ internal struct FieldMember : T
 
 	public bool get_IsReadOnly() { }
 
-	[CompilerGenerated]
 	public string get_Name() { }
 
 	public Type get_ValueType() { }

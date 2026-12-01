@@ -1,6 +1,6 @@
 namespace UnityEngine.UIElements;
 
-public struct EventDispatcherGate : T, T2
+public struct EventDispatcherGate : T, IEnumerable<Spot>
 {
 	private readonly EventDispatcher m_Dispatcher; //Field offset: 0x0
 

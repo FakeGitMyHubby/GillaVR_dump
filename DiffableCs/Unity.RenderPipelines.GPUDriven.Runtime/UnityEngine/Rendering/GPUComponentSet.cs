@@ -1,6 +1,6 @@
 namespace UnityEngine.Rendering;
 
-internal struct GPUComponentSet : T, IEnumerable<TSource>, T
+internal struct GPUComponentSet : List<TessellationJobParameters>, T, List<AllocToFree>
 {
 	internal static class CreateDrawBatches_00000040$BurstDirectCall
 	{
@@ -8,22 +8,17 @@ internal struct GPUComponentSet : T, IEnumerable<TSource>, T
 
 		private static nint GetFunctionPointer() { }
 
-		[BurstDiscard]
 		private static void GetFunctionPointerDiscard(ref nint unnamed_param_0) { }
 
 		public static void Invoke(in NativeArray<InstanceHandle> instances, ref RenderWorld renderWorld, in NativeParallelHashMap<EntityId, MeshInfo> meshMap, in NativeParallelHashMap<EntityId, GPUDrivenMaterial> materialMap, ref NativeParallelHashMap<RangeKey, int> rangeHash, ref NativeList<DrawRange> drawRanges, ref NativeParallelHashMap<DrawKey, int> batchHash, ref NativeList<DrawBatch> drawBatches, ref NativeList<DrawInstance> drawInstances) { }
 
 	}
 
-	[CompilerGenerated]
 	private ulong <componentsMask>k__BackingField; //Field offset: 0x0
 
 	public ulong componentsMask
 	{
-		[CompilerGenerated]
-		[IsReadOnly]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		private set { } //Length: 8
 	}
 
@@ -46,8 +41,6 @@ internal struct GPUComponentSet : T, IEnumerable<TSource>, T
 
 	public bool Equals(GPUComponentSet other) { }
 
-	[CompilerGenerated]
-	[IsReadOnly]
 	public ulong get_componentsMask() { }
 
 	public bool get_isEmpty() { }
@@ -58,12 +51,10 @@ internal struct GPUComponentSet : T, IEnumerable<TSource>, T
 
 	public int GetComponentsCount() { }
 
-	[IteratorStateMachine(typeof(<GetEnumerator>d__15))]
 	public IEnumerator GetEnumerator() { }
 
 	public override int GetHashCode() { }
 
-	[CompilerGenerated]
 	private void set_componentsMask(ulong value) { }
 
 }

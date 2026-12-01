@@ -1,7 +1,6 @@
 namespace Fusion;
 
-[IsReadOnly]
-public struct MetaConstant49 : IEnumerable<Group>
+public struct MetaConstant49 : T
 {
 
 	public int ExpectedSize

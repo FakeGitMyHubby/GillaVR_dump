@@ -1,25 +1,13 @@
 namespace UnityEngine.ProBuilder.Shapes;
 
-[Shape("Stairs")]
 public class Stairs : Shape
 {
-	[SerializeField]
 	private StepGenerationType m_StepGenerationType; //Field offset: 0x10
-	[Min(0.01)]
-	[SerializeField]
 	private float m_StepsHeight; //Field offset: 0x14
-	[Range(1, 256)]
-	[SerializeField]
 	private int m_StepsCount; //Field offset: 0x18
-	[SerializeField]
 	private bool m_HomogeneousSteps; //Field offset: 0x1C
-	[Range(-360, 360)]
-	[SerializeField]
 	private float m_Circumference; //Field offset: 0x20
-	[SerializeField]
 	private bool m_Sides; //Field offset: 0x24
-	[Min(0)]
-	[SerializeField]
 	private float m_InnerRadius; //Field offset: 0x28
 
 	internal float circumference

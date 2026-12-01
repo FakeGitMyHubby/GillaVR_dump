@@ -27,7 +27,6 @@ public struct NetConfig
 
 	public int ConnectionsPerGroup
 	{
-		[IsReadOnly]
 		 get { } //Length: 24
 	}
 
@@ -38,16 +37,13 @@ public struct NetConfig
 
 	public int PacketSizeInBits
 	{
-		[IsReadOnly]
 		 get { } //Length: 12
 	}
 
-	[IsReadOnly]
 	public int get_ConnectionsPerGroup() { }
 
 	public static NetConfig get_Defaults() { }
 
-	[IsReadOnly]
 	public int get_PacketSizeInBits() { }
 
 }

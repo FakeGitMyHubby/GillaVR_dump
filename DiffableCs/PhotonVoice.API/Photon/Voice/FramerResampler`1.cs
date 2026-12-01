@@ -2,8 +2,7 @@ namespace Photon.Voice;
 
 public class FramerResampler`1
 {
-	[CompilerGenerated]
-	private sealed class <Frame>d__4 : T, IEnumerator<KeyValue<TKey, TValue>>, T, IEnumerator<KeyValue<TKey, TValue>>, T
+	private sealed class <Frame>d__4 : ParallelForJobStruct<MotionUpdateJob>, T, ParallelForJobStruct<QueryRendererInstancesJob>, T, ParallelForJobStruct<ScatterTetrahedronCacheIndicesJob>
 	{
 		private int <>1__state; //Field offset: 0x0
 		private T[] <>2__current; //Field offset: 0x0
@@ -15,37 +14,28 @@ public class FramerResampler`1
 
 		private T[] System.Collections.Generic.IEnumerator<T[]>.Current
 		{
-			[DebuggerHidden]
 			 get { } //Length: 8
 		}
 
 		private object System.Collections.IEnumerator.Current
 		{
-			[DebuggerHidden]
 			 get { } //Length: 8
 		}
 
-		[DebuggerHidden]
 		public <Frame>d__4(int <>1__state) { }
 
 		private bool MoveNext() { }
 
-		[DebuggerHidden]
 		private IEnumerator<T[]> System.Collections.Generic.IEnumerable<T[]>.GetEnumerator() { }
 
-		[DebuggerHidden]
 		private T[] System.Collections.Generic.IEnumerator<T[]>.get_Current() { }
 
-		[DebuggerHidden]
 		private IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
 
-		[DebuggerHidden]
 		private object System.Collections.IEnumerator.get_Current() { }
 
-		[DebuggerHidden]
 		private void System.Collections.IEnumerator.Reset() { }
 
-		[DebuggerHidden]
 		private void System.IDisposable.Dispose() { }
 
 	}
@@ -66,7 +56,6 @@ public class FramerResampler`1
 
 	public FramerResampler`1(int frameSize, int channels, int resampleNum, int resampleDen, bool interpolate) { }
 
-	[IteratorStateMachine(typeof(<Frame>d__14))]
 	public override IEnumerable<T[]> Frame(T[] bufT) { }
 
 }

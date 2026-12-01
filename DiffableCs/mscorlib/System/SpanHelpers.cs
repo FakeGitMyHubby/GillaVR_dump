@@ -1,6 +1,5 @@
 namespace System;
 
-[Extension]
 internal static class SpanHelpers
 {
 

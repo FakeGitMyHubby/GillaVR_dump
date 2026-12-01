@@ -1,6 +1,5 @@
 namespace UnityEngine.Rendering;
 
-[UsedByNativeCode]
 internal struct GPUDrivenFetchMeshesDataNative
 {
 	public EntityId* meshPtr; //Field offset: 0x0

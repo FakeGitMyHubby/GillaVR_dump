@@ -1,6 +1,6 @@
 namespace UnityEngine.UIElements.UIR;
 
-internal class NativeList`1 : TValue
+internal class NativeList`1 : IEnumerator<ValueTuple<NetworkObject, NetworkObjectHeaderPtr>>
 {
 	private struct AllocToFree
 	{
@@ -15,7 +15,6 @@ internal class NativeList`1 : TValue
 	private NativeArray<T> m_NativeArray; //Field offset: 0x0
 	private int m_Count; //Field offset: 0x0
 	private List<DeferredArray<T>> m_DeferredArrays; //Field offset: 0x0
-	[CompilerGenerated]
 	private bool <disposed>k__BackingField; //Field offset: 0x0
 
 	public int Count
@@ -25,9 +24,7 @@ internal class NativeList`1 : TValue
 
 	protected bool disposed
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		private set { } //Length: 8
 	}
 
@@ -49,12 +46,10 @@ internal class NativeList`1 : TValue
 
 	public int get_Count() { }
 
-	[CompilerGenerated]
 	protected bool get_disposed() { }
 
 	public NativeArray<T> GetBuffer() { }
 
-	[CompilerGenerated]
 	private void set_disposed(bool value) { }
 
 }

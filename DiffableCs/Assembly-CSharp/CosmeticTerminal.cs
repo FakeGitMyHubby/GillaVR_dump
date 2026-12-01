@@ -1,44 +1,48 @@
 //Type is in global namespace
 
-[ExecuteAlways]
 public class CosmeticTerminal : MonoBehaviour
 {
-	[CompilerGenerated]
-	private sealed class <WaitTrying>d__145 : T, T2, T
+	private sealed class <>c
+	{
+		public static readonly <>c <>9; //Field offset: 0x0
+		public static Predicate<byte> <>9__169_0; //Field offset: 0x8
+
+		private static <>c() { }
+
+		public <>c() { }
+
+		internal bool <Refill>b__169_0(byte id) { }
+
+	}
+
+	private sealed class <SeekBatch>d__168 : Func<List<FilterFunction>, List<FilterFunction>, bool>, T, Func<Task<TNewResult>, object, TNewResult>
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
-		public float seconds; //Field offset: 0x20
+		public float palmPad; //Field offset: 0x20
 		public int mine; //Field offset: 0x24
-		private float <until>5__2; //Field offset: 0x28
+		private float <stripSlots>5__2; //Field offset: 0x28
 
 		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
-			[DebuggerHidden]
 			 get { } //Length: 8
 		}
 
 		private object System.Collections.IEnumerator.Current
 		{
-			[DebuggerHidden]
 			 get { } //Length: 8
 		}
 
-		[DebuggerHidden]
-		public <WaitTrying>d__145(int <>1__state) { }
+		public <SeekBatch>d__168(int <>1__state) { }
 
 		private bool MoveNext() { }
 
-		[DebuggerHidden]
 		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
-		[DebuggerHidden]
 		private object System.Collections.IEnumerator.get_Current() { }
 
-		[DebuggerHidden]
 		private void System.Collections.IEnumerator.Reset() { }
 
-		[DebuggerHidden]
 		private void System.IDisposable.Dispose() { }
 
 	}
@@ -52,47 +56,21 @@ public class CosmeticTerminal : MonoBehaviour
 		public int bundle; //Field offset: 0x28
 		public int outfit; //Field offset: 0x2C
 		public int monster; //Field offset: 0x30
-		public float pop; //Field offset: 0x34
-		public Vector2 at; //Field offset: 0x38
-		public Vector2 to; //Field offset: 0x40
-		public float k; //Field offset: 0x48
-		public float kV; //Field offset: 0x4C
-		public Vector2 lean; //Field offset: 0x50
-		public Vector2 leanV; //Field offset: 0x58
-		public RectInt place; //Field offset: 0x60
+		public int skin; //Field offset: 0x34
+		public float pop; //Field offset: 0x38
+		public Vector2 at; //Field offset: 0x3C
+		public Vector2 to; //Field offset: 0x44
+		public float k; //Field offset: 0x4C
+		public float kV; //Field offset: 0x50
+		public Vector2 lean; //Field offset: 0x54
+		public Vector2 leanV; //Field offset: 0x5C
+		public RectInt place; //Field offset: 0x64
 
 		public Tile() { }
 
 	}
 
-	private const float PopStagger = null; //Field offset: 0x0
 	private static readonly int BaseMap; //Field offset: 0x0
-	private const CosmeticSlot BundleSlot = null; //Field offset: 0x0
-	private const CosmeticSlot TitleSlot = null; //Field offset: 0x0
-	private const CosmeticSlot SavedSlot = null; //Field offset: 0x0
-	private const CosmeticSlot MonsterSlot = null; //Field offset: 0x0
-	private const int CatX = null; //Field offset: 0x0
-	private const int CatY = null; //Field offset: 0x0
-	private const int H = null; //Field offset: 0x0
-	private const int CatW = null; //Field offset: 0x0
-	private const int CatStep = null; //Field offset: 0x0
-	private const int CatRows = null; //Field offset: 0x0
-	private const int GridX = null; //Field offset: 0x0
-	private const int GridY = null; //Field offset: 0x0
-	private const int TileW = null; //Field offset: 0x0
-	private const int TileH = null; //Field offset: 0x0
-	private const int TileGap = null; //Field offset: 0x0
-	private const int CatH = null; //Field offset: 0x0
-	private const int Cols = null; //Field offset: 0x0
-	private const int W = null; //Field offset: 0x0
-	private const int Rows = null; //Field offset: 0x0
-	private const float MonsterTileDrop = null; //Field offset: 0x0
-	private const float MonsterTileSize = null; //Field offset: 0x0
-	private const float FrontWide = null; //Field offset: 0x0
-	private const float FrontFrom = null; //Field offset: 0x0
-	private const float GlideRate = null; //Field offset: 0x0
-	private const float PopSeconds = null; //Field offset: 0x0
-	[TupleElementNames(new IL2CPP_TYPE_STRING[] {"label", "slot"})]
 	private static readonly ValueTuple<string, CosmeticSlot>[] Categories; //Field offset: 0x8
 	private static readonly string[] Filters; //Field offset: 0x10
 	private static readonly RectInt ShowRect; //Field offset: 0x18
@@ -116,28 +94,17 @@ public class CosmeticTerminal : MonoBehaviour
 	private static readonly Color32[] DimText; //Field offset: 0xB0
 	private static readonly Color32[] Warning; //Field offset: 0xB8
 	private static readonly Color32[] DarkText; //Field offset: 0xC0
-	[Header("Parts (GillaSetup.Shop builds them)")]
-	[Tooltip("The screen: a quad, its front -Z, scaled to the screen's size.")]
 	public Renderer screen; //Field offset: 0x20
-	[Tooltip("In the screen's place and turn, unscaled: the 3D tiles go under it.")]
 	public Transform tileRoot; //Field offset: 0x28
 	public ScrollDrum drum; //Field offset: 0x30
 	public TryOnTube tube; //Field offset: 0x38
-	[Tooltip("Coins thrown out of the screen when something's bought (they land and shrink away).")]
 	public ParticleSystem buyCoins; //Field offset: 0x40
-	[Tooltip("The points that poke it (the first-person ape's index fingertips), left then right.")]
 	public Transform[] fingertips; //Field offset: 0x48
-	[Tooltip("Assets/Gilla/Fonts: the title's (PixelOperatorHB8), everything else's (GillaLCD).")]
 	public TextAsset titleFont; //Field offset: 0x50
-	[Tooltip("Assets/Gilla/Fonts: the title's (PixelOperatorHB8), everything else's (GillaLCD).")]
 	public TextAsset textFont; //Field offset: 0x58
-	[Tooltip("The tiles' wire boxes, and the brighter one for the one picked (unlit).")]
 	public Material wire; //Field offset: 0x60
-	[Tooltip("The tiles' wire boxes, and the brighter one for the one picked (unlit).")]
 	public Material wirePicked; //Field offset: 0x68
-	[Tooltip("It boots when your head comes this close (m) in front of it, and goes dark past WakeRange + 1.5 or behind its wall.")]
 	public float wakeRange; //Field offset: 0x70
-	[Header("Sounds (Assets/Audio/Shop)")]
 	public AudioClip clickSound; //Field offset: 0x78
 	public AudioClip hoverSound; //Field offset: 0x80
 	public AudioClip bootSound; //Field offset: 0x88
@@ -165,39 +132,48 @@ public class CosmeticTerminal : MonoBehaviour
 	private readonly List<int> shownTitles; //Field offset: 0x130
 	private readonly List<int> shownOutfits; //Field offset: 0x138
 	private readonly List<int> shownMonsters; //Field offset: 0x140
-	private readonly byte[] cart; //Field offset: 0x148
-	private readonly byte[] tryOn; //Field offset: 0x150
-	private int category; //Field offset: 0x158
-	private int filter; //Field offset: 0x15C
-	private int scroll; //Field offset: 0x160
-	private float barAt; //Field offset: 0x164
-	private int catFirst; //Field offset: 0x168
-	private byte picked; //Field offset: 0x16C
-	private int pickedBundle; //Field offset: 0x170
-	private int pickedTitle; //Field offset: 0x174
-	private int pickedOutfit; //Field offset: 0x178
-	private int pickedMonster; //Field offset: 0x17C
-	private int deleteArmed; //Field offset: 0x180
-	private float armedAt; //Field offset: 0x184
-	private int drumAt; //Field offset: 0x188
-	private float awake; //Field offset: 0x18C
-	private bool wanted; //Field offset: 0x190
-	private float holdFill; //Field offset: 0x194
-	private float banner; //Field offset: 0x198
-	private float reboot; //Field offset: 0x19C
-	private float pressFlash; //Field offset: 0x1A0
-	private string bannerText; //Field offset: 0x1A8
-	private bool bannerBad; //Field offset: 0x1B0
-	private string hovered; //Field offset: 0x1B8
-	private string pressedThing; //Field offset: 0x1C0
-	private readonly bool[] down; //Field offset: 0x1C8
-	private readonly string[] downOn; //Field offset: 0x1D0
-	private bool mouseDown; //Field offset: 0x1D8
-	private bool dirty; //Field offset: 0x1D9
-	private int lastBalance; //Field offset: 0x1DC
-	private Vector3 overAt; //Field offset: 0x1E0
-	private float[] tabPush; //Field offset: 0x1F0
-	private float[] tabPushV; //Field offset: 0x1F8
+	private readonly List<int> shownSkins; //Field offset: 0x148
+	private readonly byte[] cart; //Field offset: 0x150
+	private readonly byte[] tryOn; //Field offset: 0x158
+	private int category; //Field offset: 0x160
+	private int filter; //Field offset: 0x164
+	private int scroll; //Field offset: 0x168
+	private float barAt; //Field offset: 0x16C
+	private int catFirst; //Field offset: 0x170
+	private byte picked; //Field offset: 0x174
+	private int pickedBundle; //Field offset: 0x178
+	private int pickedTitle; //Field offset: 0x17C
+	private int pickedOutfit; //Field offset: 0x180
+	private int pickedMonster; //Field offset: 0x184
+	private int pickedSkin; //Field offset: 0x188
+	private bool equipping; //Field offset: 0x18C
+	private int skinsSeen; //Field offset: 0x190
+	private int deleteArmed; //Field offset: 0x194
+	private float armedAt; //Field offset: 0x198
+	private int drumAt; //Field offset: 0x19C
+	private float awake; //Field offset: 0x1A0
+	private bool wanted; //Field offset: 0x1A4
+	private float holdFill; //Field offset: 0x1A8
+	private float banner; //Field offset: 0x1AC
+	private float reboot; //Field offset: 0x1B0
+	private float pressFlash; //Field offset: 0x1B4
+	private string bannerText; //Field offset: 0x1B8
+	private bool bannerBad; //Field offset: 0x1C0
+	private string hovered; //Field offset: 0x1C8
+	private string pressedThing; //Field offset: 0x1D0
+	private readonly bool[] down; //Field offset: 0x1D8
+	private readonly string[] downOn; //Field offset: 0x1E0
+	private bool mouseDown; //Field offset: 0x1E8
+	private bool dirty; //Field offset: 0x1E9
+	private int lastBalance; //Field offset: 0x1EC
+	private Vector3 overAt; //Field offset: 0x1F0
+	private float[] tabPush; //Field offset: 0x200
+	private float[] tabPushV; //Field offset: 0x208
+
+	private static int LabBundleCount
+	{
+		 get { } //Length: 100
+	}
 
 	private static int MonsterNow
 	{
@@ -213,14 +189,11 @@ public class CosmeticTerminal : MonoBehaviour
 
 	public CosmeticTerminal() { }
 
-	[CompilerGenerated]
-	private void <DrawUi>b__176_0() { }
+	private void <DrawUi>b__191_0() { }
 
-	[CompilerGenerated]
-	private void <DrawUi>b__176_1() { }
+	private void <DrawUi>b__191_1() { }
 
-	[CompilerGenerated]
-	internal static byte <FurOf>g__V|184_0(int d) { }
+	internal static byte <FurOf>g__V|200_0(int d) { }
 
 	private void Act(string action) { }
 
@@ -260,13 +233,17 @@ public class CosmeticTerminal : MonoBehaviour
 
 	private void Fill(Tile t, byte id) { }
 
-	private void FillMonster(Tile t) { }
+	private GameObject FillMonster(Tile t, int number) { }
 
 	private void FillRect(RectInt r, Color32 c) { }
+
+	private void FillSkin(Tile t) { }
 
 	private string Fit(string s, int width, int scale) { }
 
 	private static Color32 FurOf(int code) { }
+
+	private static int get_LabBundleCount() { }
 
 	private static int get_MonsterNow() { }
 
@@ -286,15 +263,23 @@ public class CosmeticTerminal : MonoBehaviour
 
 	private static bool Inside(RectInt r, Vector2Int p) { }
 
+	private static bool InTab(CosmeticSlot tab, CosmeticSlot item) { }
+
 	private static bool IsBundles(int c) { }
 
 	private static bool IsMonsters(int c) { }
+
+	private static bool IsMonsterSkins(int c) { }
 
 	private bool IsPicked(Tile t) { }
 
 	private static bool IsSaved(int c) { }
 
 	private static bool IsTitles(int c) { }
+
+	private static bool KeptBundle(int i) { }
+
+	private static Bundle LabBundle(int i) { }
 
 	private Tile MakeTile(int i) { }
 
@@ -312,6 +297,8 @@ public class CosmeticTerminal : MonoBehaviour
 
 	private void Outline(RectInt r, Color32 c) { }
 
+	private static List<int> OwnedSkins() { }
+
 	private void Pick(byte id) { }
 
 	private void PickBundle(int i) { }
@@ -319,6 +306,8 @@ public class CosmeticTerminal : MonoBehaviour
 	private void PickMonster(int m) { }
 
 	private void PickOutfit(int k) { }
+
+	private void PickSkin(int k) { }
 
 	private void PickTitle(int t) { }
 
@@ -341,6 +330,10 @@ public class CosmeticTerminal : MonoBehaviour
 	private void ShowTile(Tile t, RectInt place, float on, float dt) { }
 
 	private void ShowTiles(float on, float dt) { }
+
+	private void SkinsChanged() { }
+
+	private void SkinTile(Tile t, RectInt r, int i) { }
 
 	private static void Spring(ref float p, ref float v, float target, float w, float z, float dt) { }
 
@@ -374,7 +367,7 @@ public class CosmeticTerminal : MonoBehaviour
 
 	private void UpdateTryOn() { }
 
-	private ValueTuple<byte, int, int, int, int> Wanted(int i) { }
+	private ValueTuple<byte, int, int, int, int, int> Wanted(int i) { }
 
 	private bool WearingHere() { }
 

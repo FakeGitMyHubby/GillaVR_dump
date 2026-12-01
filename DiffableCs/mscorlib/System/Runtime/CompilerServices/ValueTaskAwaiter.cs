@@ -1,7 +1,6 @@
 namespace System.Runtime.CompilerServices;
 
-[IsReadOnly]
-public struct ValueTaskAwaiter : T, TValueType
+public struct ValueTaskAwaiter : T, IElementReaderWriter<K>
 {
 	private sealed class ConcreteFormattableString : FormattableString
 	{
@@ -46,7 +45,6 @@ public struct ValueTaskAwaiter : T, TValueType
 
 	public bool get_IsCompleted() { }
 
-	[StackTraceHidden]
 	public void GetResult() { }
 
 	public void OnCompleted(Action continuation) { }

@@ -1,9 +1,7 @@
 namespace UnityEngine.InputSystem.Utilities;
 
-[DefaultMember("Item")]
-internal struct InlinedArray`1 : Action<TEvent>, T
+internal struct InlinedArray`1 : T, IList<IDataNode>
 {
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass34_1`1
 	{
 		public TValue secondValue; //Field offset: 0x0
@@ -16,53 +14,53 @@ internal struct InlinedArray`1 : Action<TEvent>, T
 	}
 
 	public int length; //Field offset: 0x0
-	public TValue firstValue; //Field offset: 0x0
-	public TValue[] additionalValues; //Field offset: 0x0
+	public TOther firstValue; //Field offset: 0x0
+	public TOther[] additionalValues; //Field offset: 0x0
 
 	public int Capacity
 	{
 		 get { } //Length: 28
 	}
 
-	public TValue Item
+	public TOther Item
 	{
 		 get { } //Length: 156
 		 set { } //Length: 152
 	}
 
-	public InlinedArray`1(TValue value) { }
+	public InlinedArray`1(TOther value) { }
 
-	public InlinedArray`1(TValue firstValue, TValue[] additionalValues) { }
+	public InlinedArray`1(TOther firstValue, TOther[] additionalValues) { }
 
-	public InlinedArray`1(IEnumerable<TValue> values) { }
+	public InlinedArray`1(IEnumerable<TOther> values) { }
 
-	public void Append(IEnumerable<TValue> values) { }
+	public void Append(IEnumerable<TOther> values) { }
 
-	public int Append(TValue value) { }
+	public int Append(TOther value) { }
 
-	public int AppendWithCapacity(TValue value, int capacityIncrement = null) { }
+	public int AppendWithCapacity(TOther value, int capacityIncrement = null) { }
 
-	public void AssignWithCapacity(InlinedArray<TValue> values) { }
+	public void AssignWithCapacity(InlinedArray<TOther> values) { }
 
 	public void Clear() { }
 
 	public void ClearWithCapacity() { }
 
-	public InlinedArray<TValue> Clone() { }
+	public InlinedArray<TOther> Clone() { }
 
-	public bool Contains(TValue value, IEqualityComparer<TValue> comparer) { }
+	public bool Contains(TOther value, IEqualityComparer<TOther> comparer) { }
 
 	public int get_Capacity() { }
 
-	public TValue get_Item(int index) { }
+	public TOther get_Item(int index) { }
 
-	public IEnumerator<TValue> GetEnumerator() { }
+	public IEnumerator<TOther> GetEnumerator() { }
 
-	public int IndexOf(TValue value) { }
+	public int IndexOf(TOther value) { }
 
-	public void Merge(InlinedArray<TValue> other) { }
+	public void Merge(InlinedArray<TOther> other) { }
 
-	public void Remove(TValue value) { }
+	public void Remove(TOther value) { }
 
 	public void RemoveAt(int index) { }
 
@@ -70,17 +68,17 @@ internal struct InlinedArray`1 : Action<TEvent>, T
 
 	public void RemoveAtWithCapacity(int index) { }
 
-	public bool RemoveByMovingTailWithCapacity(TValue value) { }
+	public bool RemoveByMovingTailWithCapacity(TOther value) { }
 
-	public void set_Item(int index, TValue value) { }
+	public void set_Item(int index, TOther value) { }
 
 	public void SetLength(int size) { }
 
 	private IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
 
-	public TValue[] ToArray() { }
+	public TOther[] ToArray() { }
 
-	public TOther[] ToArray(Func<TValue, TOther> mapFunction) { }
+	public TValue[] ToArray(Func<TOther, TValue> mapFunction) { }
 
 }
 

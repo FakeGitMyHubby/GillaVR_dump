@@ -1,6 +1,6 @@
 namespace UnityEngine.UIElements;
 
-internal struct RareData : T2, T
+internal struct RareData : IEnumerator<T>, T
 {
 	public Color unityBackgroundImageTintColor; //Field offset: 0x0
 	public Cursor cursor; //Field offset: 0x10

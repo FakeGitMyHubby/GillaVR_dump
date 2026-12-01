@@ -1,6 +1,6 @@
 namespace System.Configuration;
 
-public class LocalFileSettingsProvider : SettingsProvider, T
+public class LocalFileSettingsProvider : SettingsProvider, IEquatable<TKey>
 {
 
 	public override string ApplicationName

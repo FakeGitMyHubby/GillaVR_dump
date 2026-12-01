@@ -1,6 +1,5 @@
 namespace Oculus.Platform;
 
-[Preserve]
 public enum VoipSampleRate : int
 {
 	Unknown = null,

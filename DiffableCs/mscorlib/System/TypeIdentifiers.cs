@@ -2,7 +2,7 @@ namespace System;
 
 internal class TypeIdentifiers
 {
-	internal abstract class ATypeName : T, T
+	internal abstract class ATypeName : IComparer<U>, T
 	{
 
 		public abstract string DisplayName

@@ -1,6 +1,5 @@
 namespace Fusion;
 
-[AddComponentMenu(null)]
 internal class RunnerVisibilityLinksRoot : MonoBehaviour
 {
 

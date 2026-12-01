@@ -2,7 +2,6 @@ namespace Fusion;
 
 public static class JsonUtilityExtensions
 {
-	[CompilerGenerated]
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
@@ -28,7 +27,6 @@ public static class JsonUtilityExtensions
 
 	}
 
-	[CompilerGenerated]
 	private struct <>c__DisplayClass8_0
 	{
 		public string json; //Field offset: 0x0
@@ -84,10 +82,8 @@ public static class JsonUtilityExtensions
 
 	private const string TypePropertyName = null; //Field offset: 0x0
 
-	[CompilerGenerated]
 	internal static int <FromJsonWithTypeAnnotation>g__SkipWhiteOrThrow|8_0(int i, ref <>c__DisplayClass8_0 unnamed_param_1) { }
 
-	[CompilerGenerated]
 	internal static int <FromJsonWithTypeAnnotationInternal>g__SkipWhiteOrThrow|9_0(int i, ref <>c__DisplayClass9_0 unnamed_param_1) { }
 
 	public static string EnquoteIntegers(string json, int minDigits = null) { }

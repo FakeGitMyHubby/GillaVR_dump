@@ -2,9 +2,7 @@ namespace TMPro;
 
 public struct GlyphAnchorPoint
 {
-	[SerializeField]
 	private float m_XCoordinate; //Field offset: 0x0
-	[SerializeField]
 	private float m_YCoordinate; //Field offset: 0x4
 
 	public float xCoordinate

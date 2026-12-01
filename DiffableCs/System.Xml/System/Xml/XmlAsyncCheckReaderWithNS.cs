@@ -1,6 +1,6 @@
 namespace System.Xml;
 
-internal class XmlAsyncCheckReaderWithNS : XmlAsyncCheckReader, Action<ConsumeXboxEntitlementsResult>
+internal class XmlAsyncCheckReaderWithNS : XmlAsyncCheckReader, T
 {
 	private readonly IXmlNamespaceResolver readerAsIXmlNamespaceResolver; //Field offset: 0x20
 

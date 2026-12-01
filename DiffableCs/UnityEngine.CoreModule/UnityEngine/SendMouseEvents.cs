@@ -1,6 +1,5 @@
 namespace UnityEngine;
 
-[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEngine.InputModule"})]
 internal class SendMouseEvents
 {
 	internal static class BindingsMarshaller
@@ -22,17 +21,12 @@ internal class SendMouseEvents
 
 	private static SendMouseEvents() { }
 
-	[RequiredByNativeCode]
-	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEngine.InputModule"})]
 	internal static void DoSendMouseEvents(int skipRTCameras) { }
 
 	private static void SendEvents(int i, HitInfo hit) { }
 
-	[RequiredByNativeCode]
-	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEngine.InputModule"})]
 	internal static void SetMouse(bool pressed, bool pressedThisFrame, float positionX, float positionY) { }
 
-	[RequiredByNativeCode]
 	private static void SetMouseMoved() { }
 
 	private static void UpdateMouse() { }

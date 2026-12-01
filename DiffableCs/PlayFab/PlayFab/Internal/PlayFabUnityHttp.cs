@@ -1,9 +1,8 @@
 namespace PlayFab.Internal;
 
-public class PlayFabUnityHttp : T, Action<GetPlayerSegmentsResult>
+public class PlayFabUnityHttp : IObserver<TValue>, T
 {
-	[CompilerGenerated]
-	private sealed class <Post>d__12 : T, Action<GetMultiplayerServerDetailsResponse>, T
+	private sealed class <Post>d__12 : IObserver<T>, T, IObserver<TValue>
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -13,39 +12,31 @@ public class PlayFabUnityHttp : T, Action<GetPlayerSegmentsResult>
 
 		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
-			[DebuggerHidden]
 			 get { } //Length: 8
 		}
 
 		private object System.Collections.IEnumerator.Current
 		{
-			[DebuggerHidden]
 			 get { } //Length: 8
 		}
 
-		[DebuggerHidden]
 		public <Post>d__12(int <>1__state) { }
 
 		private void <>m__Finally1() { }
 
 		private bool MoveNext() { }
 
-		[DebuggerHidden]
 		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
-		[DebuggerHidden]
 		private object System.Collections.IEnumerator.get_Current() { }
 
-		[DebuggerHidden]
 		private void System.Collections.IEnumerator.Reset() { }
 
-		[DebuggerHidden]
 		private void System.IDisposable.Dispose() { }
 
 	}
 
-	[CompilerGenerated]
-	private sealed class <SendScreenTimeEvents>d__17 : Action<GetLeaderboardResult>, T, Action<GetMatchmakingTicketResult>
+	private sealed class <SendScreenTimeEvents>d__17 : T, IObservable<InputEventPtr>, T
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -54,31 +45,24 @@ public class PlayFabUnityHttp : T, Action<GetPlayerSegmentsResult>
 
 		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
-			[DebuggerHidden]
 			 get { } //Length: 8
 		}
 
 		private object System.Collections.IEnumerator.Current
 		{
-			[DebuggerHidden]
 			 get { } //Length: 8
 		}
 
-		[DebuggerHidden]
 		public <SendScreenTimeEvents>d__17(int <>1__state) { }
 
 		private bool MoveNext() { }
 
-		[DebuggerHidden]
 		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
-		[DebuggerHidden]
 		private object System.Collections.IEnumerator.get_Current() { }
 
-		[DebuggerHidden]
 		private void System.Collections.IEnumerator.Reset() { }
 
-		[DebuggerHidden]
 		private void System.IDisposable.Dispose() { }
 
 	}
@@ -107,10 +91,8 @@ public class PlayFabUnityHttp : T, Action<GetPlayerSegmentsResult>
 
 	public void OnResponse(string response, CallRequestContainer reqContainer) { }
 
-	[IteratorStateMachine(typeof(<Post>d__12))]
 	private IEnumerator Post(CallRequestContainer reqContainer) { }
 
-	[IteratorStateMachine(typeof(<SimpleCallCoroutine>d__10))]
 	private static IEnumerator SimpleCallCoroutine(string method, string fullUrl, byte[] payload, Action<byte[]> successCallback, Action<string> errorCallback) { }
 
 	public void SimpleGetCall(string fullUrl, Action<byte[]> successCallback, Action<string> errorCallback) { }

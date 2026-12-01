@@ -1,6 +1,5 @@
 namespace Unity.Collections;
 
-[GenerateTestsForBurstCompatibility]
 public struct FixedBytes30
 {
 	public FixedBytes16 offset0000; //Field offset: 0x0

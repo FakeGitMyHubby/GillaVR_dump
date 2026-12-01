@@ -1,6 +1,6 @@
 namespace UnityEngine.Rendering.Universal;
 
-internal class DebugHandler : AlignOfHelper<DrawRange>
+internal class DebugHandler : T
 {
 	private class DebugFinalValidationPassData
 	{
@@ -31,10 +31,8 @@ internal class DebugHandler : AlignOfHelper<DrawRange>
 
 	}
 
-	[DisplayInfo(name = "Rendering", order = 1)]
 	internal class SettingsPanel
 	{
-		[CompilerGenerated]
 		private sealed class <>c__DisplayClass9_0
 		{
 			public DebugDisplaySettingsRendering data; //Field offset: 0x10
@@ -259,28 +257,18 @@ internal class DebugHandler : AlignOfHelper<DrawRange>
 
 	internal bool IsActiveForCamera(bool isPreviewCamera) { }
 
-	[Conditional("DEVELOPMENT_BUILD")]
-	[Conditional("UNITY_EDITOR")]
 	internal void Render(RenderGraph renderGraph, UniversalCameraData cameraData, in TextureHandle srcColor, in TextureHandle overlayTexture, in TextureHandle dstColor) { }
 
 	internal void ResetDebugRenderTarget() { }
 
 	internal void SetDebugRenderTarget(RTHandle renderTarget, Rect displayRect, bool supportsStereo, Vector4 dataRangeRemap) { }
 
-	[Conditional("DEVELOPMENT_BUILD")]
-	[Conditional("UNITY_EDITOR")]
 	internal void Setup(RenderGraph renderGraph, bool isPreviewCamera) { }
 
-	[Conditional("DEVELOPMENT_BUILD")]
-	[Conditional("UNITY_EDITOR")]
 	internal void Setup(CommandBuffer cmd, bool isPreviewCamera) { }
 
-	[Conditional("DEVELOPMENT_BUILD")]
-	[Conditional("UNITY_EDITOR")]
 	private static void Setup(RasterCommandBuffer cmd, DebugSetupPassData passData) { }
 
-	[Conditional("DEVELOPMENT_BUILD")]
-	[Conditional("UNITY_EDITOR")]
 	internal void SetupShaderProperties(RasterCommandBuffer cmd, int passIndex = null) { }
 
 	internal bool TryGetFullscreenDebugMode(out DebugFullScreenMode debugFullScreenMode) { }
@@ -289,12 +277,8 @@ internal class DebugHandler : AlignOfHelper<DrawRange>
 
 	public bool TryGetScreenClearColor(ref Color color) { }
 
-	[Conditional("DEVELOPMENT_BUILD")]
-	[Conditional("UNITY_EDITOR")]
 	internal void UpdateShaderGlobalPropertiesForFinalValidationPass(CommandBuffer cmd, UniversalCameraData cameraData, bool isFinalPass) { }
 
-	[Conditional("DEVELOPMENT_BUILD")]
-	[Conditional("UNITY_EDITOR")]
 	internal void UpdateShaderGlobalPropertiesForFinalValidationPass(RenderGraph renderGraph, UniversalCameraData cameraData, bool isFinalPass) { }
 
 	private static void UpdateShaderGlobalPropertiesForFinalValidationPass(RasterCommandBuffer cmd, DebugFinalValidationPassData data) { }

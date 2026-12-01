@@ -1,7 +1,6 @@
 namespace Fusion;
 
-[IsReadOnly]
-public struct MetaConstant92 : T
+public struct MetaConstant92 : NativeList<PassRandomWriteData>
 {
 
 	public int ExpectedSize

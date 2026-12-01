@@ -1,6 +1,5 @@
 namespace System.Text.RegularExpressions;
 
-[Flags]
 public enum RegexOptions : int
 {
 	None = null,

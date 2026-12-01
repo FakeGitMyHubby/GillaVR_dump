@@ -1,7 +1,6 @@
 namespace PlayFab.Json;
 
-[GeneratedCode("simple-json", "1.0.0")]
-public class PocoJsonSerializerStrategy : Action<GetLanguageListResponse>
+public class PocoJsonSerializerStrategy : T
 {
 	internal static readonly Type[] EmptyTypes; //Field offset: 0x0
 	internal static readonly Type[] ArrayConstructorParameterTypes; //Field offset: 0x8

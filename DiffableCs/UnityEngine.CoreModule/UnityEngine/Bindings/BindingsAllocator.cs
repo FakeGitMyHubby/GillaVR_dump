@@ -1,8 +1,5 @@
 namespace UnityEngine.Bindings;
 
-[NativeHeader("Runtime/Scripting/Marshalling/BindingsAllocator.h")]
-[StaticAccessor("Marshalling::BindingsAllocator", 2)]
-[VisibleToOtherModules]
 internal static class BindingsAllocator
 {
 	internal enum DataOwner : int
@@ -20,10 +17,8 @@ internal static class BindingsAllocator
 	}
 
 
-	[NativeMethod(IsThreadSafe = True)]
 	public static void Free(void* ptr) { }
 
-	[NativeMethod(IsThreadSafe = True)]
 	public static void FreeNativeOwnedMemory(void* ptr) { }
 
 	public static void* GetNativeOwnedDataPointer(void* ptr) { }

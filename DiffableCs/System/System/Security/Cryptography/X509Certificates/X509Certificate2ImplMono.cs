@@ -72,7 +72,6 @@ internal class X509Certificate2ImplMono : X509Certificate2ImplUnix
 
 	public override void set_PrivateKey(AsymmetricAlgorithm value) { }
 
-	[MonoTODO("by default this depends on the incomplete X509Chain")]
 	public override bool Verify(X509Certificate2 thisCertificate) { }
 
 }

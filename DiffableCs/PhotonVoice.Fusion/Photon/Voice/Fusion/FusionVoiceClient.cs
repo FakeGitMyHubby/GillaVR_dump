@@ -1,17 +1,13 @@
 namespace Photon.Voice.Fusion;
 
-[AddComponentMenu("Photon Voice/Fusion/Fusion Voice Client")]
-[RequireComponent(typeof(NetworkRunner))]
-public class FusionVoiceClient : VoiceFollowClient, IEquatable<Mask256>, T
+public class FusionVoiceClient : VoiceFollowClient, T, PlayFabRequestEvent<RemoveGroupInvitationRequest>
 {
 	private const byte FusionNetworkIdTypeCode = null; //Field offset: 0x0
 	private static byte[] memCompressedUInt64; //Field offset: 0x0
 	private NetworkRunner networkRunner; //Field offset: 0xE0
 	private EnterRoomParams voiceRoomParams; //Field offset: 0xE8
 	private bool voiceFollowClientStarted; //Field offset: 0xF0
-	[SerializeField]
 	public bool UseFusionAppSettings; //Field offset: 0xF1
-	[SerializeField]
 	public bool UseFusionAuthValues; //Field offset: 0xF2
 	private string fusionOfflineVoiceRoomName; //Field offset: 0xF8
 

@@ -1,7 +1,6 @@
 namespace Fusion;
 
-[IsReadOnly]
-public struct MetaConstant177 : IEnumerator<T>
+public struct MetaConstant177 : T
 {
 
 	public int ExpectedSize

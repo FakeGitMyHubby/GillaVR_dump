@@ -1,6 +1,6 @@
 namespace System.Configuration;
 
-public class SingleTagSectionHandler : T8
+public class SingleTagSectionHandler : T
 {
 
 	public SingleTagSectionHandler() { }

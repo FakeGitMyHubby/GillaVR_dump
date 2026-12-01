@@ -1,6 +1,6 @@
 namespace UnityEngine.InputSystem.Users;
 
-public struct InputUserAccountHandle : TRet
+public struct InputUserAccountHandle : T
 {
 	private string m_ApiName; //Field offset: 0x0
 	private ulong m_Handle; //Field offset: 0x8

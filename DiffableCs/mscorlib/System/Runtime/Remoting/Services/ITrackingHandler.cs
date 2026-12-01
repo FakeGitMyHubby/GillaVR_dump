@@ -1,6 +1,5 @@
 namespace System.Runtime.Remoting.Services;
 
-[ComVisible(True)]
 public interface ITrackingHandler
 {
 

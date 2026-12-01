@@ -20,85 +20,69 @@ public class XmlSchemaAttribute : XmlSchemaAnnotated
 		 set { } //Length: 8
 	}
 
-	[XmlIgnore]
 	public XmlSchemaSimpleType AttributeSchemaType
 	{
 		 get { } //Length: 8
 	}
 
-	[XmlIgnore]
 	internal XmlSchemaDatatype Datatype
 	{
 		 get { } //Length: 24
 	}
 
-	[DefaultValue(null)]
-	[XmlAttribute("default")]
 	public string DefaultValue
 	{
 		 get { } //Length: 8
 		 set { } //Length: 8
 	}
 
-	[DefaultValue(null)]
-	[XmlAttribute("fixed")]
 	public string FixedValue
 	{
 		 get { } //Length: 8
 		 set { } //Length: 8
 	}
 
-	[DefaultValue(0)]
-	[XmlAttribute("form")]
 	public XmlSchemaForm Form
 	{
 		 get { } //Length: 8
 		 set { } //Length: 8
 	}
 
-	[XmlAttribute("name")]
 	public string Name
 	{
 		 get { } //Length: 8
 		 set { } //Length: 8
 	}
 
-	[XmlIgnore]
 	internal override string NameAttribute
 	{
 		 get { } //Length: 8
 		 set { } //Length: 8
 	}
 
-	[XmlIgnore]
 	public XmlQualifiedName QualifiedName
 	{
 		 get { } //Length: 8
 	}
 
-	[XmlAttribute("ref")]
 	public XmlQualifiedName RefName
 	{
 		 get { } //Length: 8
 		 set { } //Length: 160
 	}
 
-	[XmlElement("simpleType")]
 	public XmlSchemaSimpleType SchemaType
 	{
 		 get { } //Length: 8
 		 set { } //Length: 8
 	}
 
-	[XmlAttribute("type")]
 	public XmlQualifiedName SchemaTypeName
 	{
 		 get { } //Length: 8
 		 set { } //Length: 160
 	}
 
-	[DefaultValue(0)]
-	[XmlAttribute("use")]
 	public XmlSchemaUse Use
 	{
 		 get { } //Length: 8

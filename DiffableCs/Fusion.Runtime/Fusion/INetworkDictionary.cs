@@ -1,6 +1,6 @@
 namespace Fusion;
 
-public interface INetworkDictionary : T
+public interface INetworkDictionary : IReadOnlyDictionary<TKey, TValue>
 {
 
 	public void Add(object item) { }

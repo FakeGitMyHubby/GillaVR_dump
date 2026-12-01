@@ -1,8 +1,7 @@
 namespace UnityEngine.InputSystem.LowLevel;
 
-public sealed class InputEventTrace : <>c__85<TDevice>, T, <>c__DisplayClass34_0<TValue>
+public sealed class InputEventTrace : T, IListPropertyAccept<TContainer[]>, T
 {
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass43_0
 	{
 		public int originalDeviceId; //Field offset: 0x10
@@ -13,7 +12,7 @@ public sealed class InputEventTrace : <>c__85<TDevice>, T, <>c__DisplayClass34_0
 
 	}
 
-	private class Enumerator : <>c__61<TWebSocketReceiveResultGetter, TWebSocketReceiveResult>, T, <>c__6<T>
+	private class Enumerator : T, IKeyedProperties<TList, object>, T
 	{
 		private InputEventTrace m_Trace; //Field offset: 0x10
 		private int m_ChangeCounter; //Field offset: 0x18
@@ -43,15 +42,13 @@ public sealed class InputEventTrace : <>c__85<TDevice>, T, <>c__DisplayClass34_0
 
 	}
 
-	[Flags]
 	private enum FileFlags : int
 	{
 		FixedUpdate = null,
 	}
 
-	public class ReplayController : T
+	public class ReplayController : IKeyedProperties<HashSet<TKey>, object>
 	{
-		[CompilerGenerated]
 		private sealed class <>c
 		{
 			public static readonly <>c <>9; //Field offset: 0x0
@@ -65,7 +62,7 @@ public sealed class InputEventTrace : <>c__85<TDevice>, T, <>c__DisplayClass34_0
 
 		}
 
-		private class DisposableObserver : T
+		private class DisposableObserver : IKdTree<TKey, TValue>
 		{
 			public IObserver<InputEventPtr> observer; //Field offset: 0x10
 
@@ -75,11 +72,8 @@ public sealed class InputEventTrace : <>c__85<TDevice>, T, <>c__DisplayClass34_0
 
 		}
 
-		[CompilerGenerated]
 		private bool <finished>k__BackingField; //Field offset: 0x10
-		[CompilerGenerated]
 		private bool <paused>k__BackingField; //Field offset: 0x11
-		[CompilerGenerated]
 		private int <position>k__BackingField; //Field offset: 0x14
 		private InputEventTrace m_EventTrace; //Field offset: 0x18
 		private Enumerator m_Enumerator; //Field offset: 0x20
@@ -100,25 +94,19 @@ public sealed class InputEventTrace : <>c__85<TDevice>, T, <>c__DisplayClass34_0
 
 		public bool finished
 		{
-			[CompilerGenerated]
 			 get { } //Length: 8
-			[CompilerGenerated]
 			private set { } //Length: 8
 		}
 
 		public bool paused
 		{
-			[CompilerGenerated]
 			 get { } //Length: 8
-			[CompilerGenerated]
 			 set { } //Length: 8
 		}
 
 		public int position
 		{
-			[CompilerGenerated]
 			 get { } //Length: 8
-			[CompilerGenerated]
 			private set { } //Length: 8
 		}
 
@@ -137,13 +125,10 @@ public sealed class InputEventTrace : <>c__85<TDevice>, T, <>c__DisplayClass34_0
 
 		public IEnumerable<InputDevice> get_createdDevices() { }
 
-		[CompilerGenerated]
 		public bool get_finished() { }
 
-		[CompilerGenerated]
 		public bool get_paused() { }
 
-		[CompilerGenerated]
 		public int get_position() { }
 
 		public InputEventTrace get_trace() { }
@@ -168,13 +153,10 @@ public sealed class InputEventTrace : <>c__85<TDevice>, T, <>c__DisplayClass34_0
 
 		public ReplayController Rewind() { }
 
-		[CompilerGenerated]
 		private void set_finished(bool value) { }
 
-		[CompilerGenerated]
 		public void set_paused(bool value) { }
 
-		[CompilerGenerated]
 		private void set_position(int value) { }
 
 		public ReplayController WithAllDevicesMappedToNewInstances() { }
@@ -191,30 +173,18 @@ public sealed class InputEventTrace : <>c__85<TDevice>, T, <>c__DisplayClass34_0
 	private int m_ChangeCounter; //Field offset: 0x10
 	private bool m_Enabled; //Field offset: 0x14
 	private Func<InputEventPtr, InputDevice, bool> m_OnFilterEvent; //Field offset: 0x18
-	[SerializeField]
 	private int m_DeviceId; //Field offset: 0x20
 	private CallbackArray<Action<InputEventPtr>> m_EventListeners; //Field offset: 0x28
-	[SerializeField]
 	private long m_EventBufferSize; //Field offset: 0x78
-	[SerializeField]
 	private long m_MaxEventBufferSize; //Field offset: 0x80
-	[SerializeField]
 	private long m_GrowIncrementSize; //Field offset: 0x88
-	[SerializeField]
 	private long m_EventCount; //Field offset: 0x90
-	[SerializeField]
 	private long m_EventSizeInBytes; //Field offset: 0x98
-	[SerializeField]
 	private ulong m_EventBufferStorage; //Field offset: 0xA0
-	[SerializeField]
 	private ulong m_EventBufferHeadStorage; //Field offset: 0xA8
-	[SerializeField]
 	private ulong m_EventBufferTailStorage; //Field offset: 0xB0
-	[SerializeField]
 	private bool m_HasWrapped; //Field offset: 0xB8
-	[SerializeField]
 	private bool m_RecordFrameMarkers; //Field offset: 0xB9
-	[SerializeField]
 	private DeviceInfo[] m_DeviceInfos; //Field offset: 0xC0
 
 	public event Action<InputEventPtr> onEvent

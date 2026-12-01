@@ -3,19 +3,19 @@ namespace System.Runtime.InteropServices;
 public static class MemoryMarshal
 {
 
-	public static Span<byte> AsBytes(Span<T> span) { }
+	public static Span<byte> AsBytes(Span<TResult> span) { }
 
 	public static ReadOnlySpan<byte> AsBytes(ReadOnlySpan<T> span) { }
 
 	public static Memory<T> AsMemory(ReadOnlyMemory<T> memory) { }
 
-	public static Span<TTo> Cast(Span<TFrom> span) { }
+	public static Span<T> Cast(Span<T> span) { }
 
 	public static ReadOnlySpan<TTo> Cast(ReadOnlySpan<TFrom> span) { }
 
-	public static ReadOnlySpan<T> CreateReadOnlySpan(ref T reference, int length) { }
+	public static ReadOnlySpan<TTo> CreateReadOnlySpan(ref TTo reference, int length) { }
 
-	public static Span<T> CreateSpan(ref T reference, int length) { }
+	public static Span<TFrom> CreateSpan(ref TFrom reference, int length) { }
 
 	internal static T GetNonNullPinnableReference(Span<T> span) { }
 

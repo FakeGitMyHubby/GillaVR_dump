@@ -10,7 +10,6 @@ internal sealed class InterpretedFrame
 
 			public DebugView(InstructionArray array) { }
 
-			[CompilerGenerated]
 			private int <GetInstructionViews>b__4_0(int index) { }
 
 			public InstructionView[] GetInstructionViews(bool includeDebugCookies = null) { }
@@ -22,7 +21,6 @@ internal sealed class InterpretedFrame
 
 	}
 
-	[ThreadStatic]
 	private static InterpretedFrame s_currentFrame; //Field offset: 0x80000000
 	internal readonly Interpreter Interpreter; //Field offset: 0x10
 	internal InterpretedFrame _parent; //Field offset: 0x18
@@ -57,7 +55,6 @@ internal sealed class InterpretedFrame
 
 	public DebugInfo GetDebugInfo(int instructionIndex) { }
 
-	[IteratorStateMachine(typeof(<GetStackTraceDebugInfo>d__29))]
 	public IEnumerable<InterpretedFrameInfo> GetStackTraceDebugInfo() { }
 
 	public int Goto(int labelIndex, object value, bool gotoExceptionHandler) { }

@@ -1,6 +1,6 @@
 namespace Fusion;
 
-public class NetworkPrefabSourceAssetBundle : T, Func<IAsyncResult, TResult>
+public class NetworkPrefabSourceAssetBundle : List<Glyph>, T
 {
 	public NetworkObjectGuid AssetGuid; //Field offset: 0x34
 

@@ -1,9 +1,5 @@
 namespace UnityEngine;
 
-[Il2CppEagerStaticClassConstruction]
-[NativeHeader("NativeKernel/Math/FloatConversion.h")]
-[NativeHeader("Runtime/Math/PerlinNoise.h")]
-[NativeHeader("Runtime/Math/ColorSpaceConversion.h")]
 public struct Mathf
 {
 	public static readonly float Epsilon; //Field offset: 0x0
@@ -35,12 +31,10 @@ public struct Mathf
 
 	public static float Clamp01(float value) { }
 
-	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEngine.UIElementsModule"})]
 	internal static float ClampToFloat(double value) { }
 
 	public static int ClosestPowerOfTwo(int value) { }
 
-	[FreeFunction(IsThreadSafe = True)]
 	public static Color CorrelatedColorTemperatureToRGB(float kelvin) { }
 
 	private static void CorrelatedColorTemperatureToRGB_Injected(float kelvin, out Color ret) { }
@@ -51,17 +45,14 @@ public struct Mathf
 
 	public static float Exp(float power) { }
 
-	[FreeFunction(IsThreadSafe = True)]
 	public static ushort FloatToHalf(float val) { }
 
 	public static float Floor(float f) { }
 
 	public static int FloorToInt(float f) { }
 
-	[FreeFunction(IsThreadSafe = True)]
 	public static float GammaToLinearSpace(float value) { }
 
-	[FreeFunction(IsThreadSafe = True)]
 	public static float HalfToFloat(ushort val) { }
 
 	public static float InverseLerp(float a, float b, float value) { }
@@ -74,7 +65,6 @@ public struct Mathf
 
 	public static float LerpUnclamped(float a, float b, float t) { }
 
-	[FreeFunction(IsThreadSafe = True)]
 	public static float LinearToGammaSpace(float value) { }
 
 	public static float Log(float f) { }
@@ -89,15 +79,16 @@ public struct Mathf
 
 	public static float Max(float a, float b) { }
 
-	public static int Min(int a, int b) { }
+	public static float Min(float[] values) { }
 
 	public static float Min(float a, float b) { }
+
+	public static int Min(int a, int b) { }
 
 	public static float MoveTowards(float current, float target, float maxDelta) { }
 
 	public static int NextPowerOfTwo(int value) { }
 
-	[FreeFunction("PerlinNoise::NoiseNormalized", IsThreadSafe = True)]
 	public static float PerlinNoise(float x, float y) { }
 
 	public static float PingPong(float t, float length) { }

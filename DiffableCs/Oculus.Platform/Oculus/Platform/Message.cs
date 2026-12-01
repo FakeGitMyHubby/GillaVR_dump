@@ -167,7 +167,6 @@ public class Message
 		 get { } //Length: 8
 	}
 
-	[Obsolete("Type checking is no longer necessary — the OnComplete callback guarantees the correct type. This property always returns Unknown. If needed, use Message<T>.DataType instead.", True)]
 	public MessageType Type
 	{
 		 get { } //Length: 8
@@ -301,7 +300,6 @@ public class Message
 
 	public virtual UserProof GetUserProof() { }
 
-	[Obsolete("PopMessage is now called automatically upon initialization", False)]
 	public static Message PopMessage() { }
 
 }

@@ -1,6 +1,5 @@
 namespace UnityEngine.VFX;
 
-[RequiredByNativeCode]
 internal struct VFXBatchInfo
 {
 	public uint capacity; //Field offset: 0x0

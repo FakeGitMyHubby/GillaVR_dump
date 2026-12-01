@@ -1,7 +1,6 @@
 namespace System.Security.Cryptography;
 
-[ComVisible(True)]
-public abstract class AsymmetricAlgorithm : T
+public abstract class AsymmetricAlgorithm : IConstructor<Vector2Int>
 {
 	protected int KeySizeValue; //Field offset: 0x10
 	protected KeySizes[] LegalKeySizesValue; //Field offset: 0x18

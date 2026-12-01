@@ -2,8 +2,7 @@ namespace TMPro;
 
 internal class TMP_DynamicFontAssetUtilities
 {
-	[CompilerGenerated]
-	private sealed class <DelayedDestroyDropdownList>d__90 : Func<Triangle, IEnumerable<int>>, T, Func<Triangle, bool>
+	private sealed class <DelayedDestroyDropdownList>d__90 : T, List<InputDeviceDescription>, T
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -12,31 +11,24 @@ internal class TMP_DynamicFontAssetUtilities
 
 		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
-			[DebuggerHidden]
 			 get { } //Length: 8
 		}
 
 		private object System.Collections.IEnumerator.Current
 		{
-			[DebuggerHidden]
 			 get { } //Length: 8
 		}
 
-		[DebuggerHidden]
 		public <DelayedDestroyDropdownList>d__90(int <>1__state) { }
 
 		private bool MoveNext() { }
 
-		[DebuggerHidden]
 		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
-		[DebuggerHidden]
 		private object System.Collections.IEnumerator.get_Current() { }
 
-		[DebuggerHidden]
 		private void System.Collections.IEnumerator.Reset() { }
 
-		[DebuggerHidden]
 		private void System.IDisposable.Dispose() { }
 
 	}

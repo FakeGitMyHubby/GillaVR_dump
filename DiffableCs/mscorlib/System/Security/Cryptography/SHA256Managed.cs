@@ -1,6 +1,5 @@
 namespace System.Security.Cryptography;
 
-[ComVisible(True)]
 public class SHA256Managed : SHA256
 {
 	private static readonly uint[] _K; //Field offset: 0x0

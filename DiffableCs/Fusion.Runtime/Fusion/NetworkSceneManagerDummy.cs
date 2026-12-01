@@ -1,6 +1,6 @@
 namespace Fusion;
 
-internal sealed class NetworkSceneManagerDummy : T
+internal sealed class NetworkSceneManagerDummy : IndexedCollectionPropertyBagEnumerable<TContainer>
 {
 
 	public bool IsBusy

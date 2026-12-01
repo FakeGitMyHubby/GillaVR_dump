@@ -4,7 +4,6 @@ public class UnityEvent`2 : UnityEventBase
 {
 	private object[] m_InvokeArray; //Field offset: 0x0
 
-	[RequiredByNativeCode]
 	public UnityEvent`2() { }
 
 	protected override MethodInfo FindMethod_Impl(string name, Type targetObjType) { }

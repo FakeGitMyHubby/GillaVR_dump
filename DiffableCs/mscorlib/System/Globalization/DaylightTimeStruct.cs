@@ -1,6 +1,5 @@
 namespace System.Globalization;
 
-[IsReadOnly]
 internal struct DaylightTimeStruct
 {
 	public readonly DateTime Start; //Field offset: 0x0

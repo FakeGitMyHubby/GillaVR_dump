@@ -1,12 +1,8 @@
 namespace UnityEngine.XR;
 
-[NativeConditional("ENABLE_VR")]
-[NativeHeader("Modules/XR/Subsystems/Input/Public/XRInputDevices.h")]
-[RequiredByNativeCode]
-public struct InputFeatureUsage : T
+public struct InputFeatureUsage : PlayFabRequestEvent<ListGroupMembersRequest>
 {
 	internal string m_Name; //Field offset: 0x0
-	[NativeName("m_FeatureType")]
 	internal InputFeatureType m_InternalType; //Field offset: 0x8
 
 	internal InputFeatureType internalType

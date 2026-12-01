@@ -1,6 +1,5 @@
 namespace System.Configuration;
 
-[ComVisible(False)]
 public interface IConfigurationSystem
 {
 

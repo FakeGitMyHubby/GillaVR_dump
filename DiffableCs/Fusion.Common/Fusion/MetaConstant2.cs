@@ -1,7 +1,6 @@
 namespace Fusion;
 
-[IsReadOnly]
-public struct MetaConstant2 : T
+public struct MetaConstant2 : NativeArray<Painter2DJobData>
 {
 
 	public int ExpectedSize

@@ -19,7 +19,6 @@ public struct RaycastResult
 	public IPanelComponent panelComponent; //Field offset: 0x60
 	internal IEventHandler m_element; //Field offset: 0x68
 
-	[Obsolete("RaycastResult.document is obsolete. Use RaycastResult.panelComponent instead.")]
 	public UIDocument document
 	{
 		 get { } //Length: 96

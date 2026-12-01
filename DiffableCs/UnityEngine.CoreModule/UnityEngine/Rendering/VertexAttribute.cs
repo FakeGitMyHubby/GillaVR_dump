@@ -1,6 +1,5 @@
 namespace UnityEngine.Rendering;
 
-[MovedFrom("UnityEngine.Experimental.Rendering")]
 public enum VertexAttribute : int
 {
 	Position = null,

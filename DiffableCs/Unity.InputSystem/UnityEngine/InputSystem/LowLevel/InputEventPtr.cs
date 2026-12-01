@@ -1,6 +1,6 @@
 namespace UnityEngine.InputSystem.LowLevel;
 
-public struct InputEventPtr : T
+public struct InputEventPtr : IKeyGetter<TOldValue, Hash128>
 {
 	private readonly InputEvent* m_EventPtr; //Field offset: 0x0
 

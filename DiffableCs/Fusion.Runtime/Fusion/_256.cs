@@ -1,10 +1,7 @@
 namespace Fusion;
 
-[NetworkStructWeaved(256)]
-public struct _256 : T, Action<ListVirtualMachineSummariesResponse>, T
+public struct _256 : IReadOnlyCollection<TValue>, T, IReadOnlyCollection<TValue>
 {
-	[CompilerGenerated]
-	[UnsafeValueType]
 	public struct <Data>e__FixedBuffer
 	{
 		public uint FixedElementField; //Field offset: 0x0
@@ -12,7 +9,6 @@ public struct _256 : T, Action<ListVirtualMachineSummariesResponse>, T
 	}
 
 	public const int SIZE = null; //Field offset: 0x0
-	[FixedBuffer(typeof(uint), 256)]
 	public <Data>e__FixedBuffer Data; //Field offset: 0x0
 	private uint _data0; //Field offset: 0x0
 	private uint _data1; //Field offset: 0x4

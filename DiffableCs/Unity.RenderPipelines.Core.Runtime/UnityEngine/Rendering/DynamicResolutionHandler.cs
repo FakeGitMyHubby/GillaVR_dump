@@ -47,9 +47,7 @@ public class DynamicResolutionHandler
 	private float m_PrevHWScaleHeight; //Field offset: 0x30
 	private Vector2Int m_LastScaledSize; //Field offset: 0x34
 	private Vector2Int cachedOriginalSize; //Field offset: 0x3C
-	[CompilerGenerated]
 	private DynamicResUpscaleFilter <filter>k__BackingField; //Field offset: 0x44
-	[CompilerGenerated]
 	private Vector2Int <finalViewport>k__BackingField; //Field offset: 0x48
 	private DynamicResolutionType type; //Field offset: 0x50
 	private GlobalDynamicResolutionSettings m_CachedSettings; //Field offset: 0x58
@@ -58,17 +56,13 @@ public class DynamicResolutionHandler
 
 	public DynamicResUpscaleFilter filter
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		private set { } //Length: 8
 	}
 
 	public Vector2Int finalViewport
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		 set { } //Length: 8
 	}
 
@@ -114,10 +108,8 @@ public class DynamicResolutionHandler
 
 	public void ForceSoftwareFallback() { }
 
-	[CompilerGenerated]
 	public DynamicResUpscaleFilter get_filter() { }
 
-	[CompilerGenerated]
 	public Vector2Int get_finalViewport() { }
 
 	public bool get_forcingResolution() { }
@@ -150,10 +142,8 @@ public class DynamicResolutionHandler
 
 	private void Reset() { }
 
-	[CompilerGenerated]
 	private void set_filter(DynamicResUpscaleFilter value) { }
 
-	[CompilerGenerated]
 	public void set_finalViewport(Vector2Int value) { }
 
 	public void set_runUpscalerFilterOnFullResolution(bool value) { }

@@ -1,6 +1,6 @@
 namespace UnityEngine.InputSystem.LowLevel;
 
-public struct DeviceRemoveEvent : <>c__241<T>
+public struct DeviceRemoveEvent : T
 {
 	public const int Type = null; //Field offset: 0x0
 	public InputEvent baseEvent; //Field offset: 0x0

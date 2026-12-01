@@ -2,20 +2,34 @@
 
 public class RipButton : MonoBehaviour
 {
-	[CompilerGenerated]
-	private struct <Leave>d__180 : T
+	private sealed class <SpreadArm>d__181 : T, Func<Type, SerializationEvents>, T
 	{
-		public int <>1__state; //Field offset: 0x0
-		public AsyncTaskMethodBuilder <>t__builder; //Field offset: 0x8
-		public NetworkRunner r; //Field offset: 0x20
-		public string what; //Field offset: 0x28
-		private Task <done>5__2; //Field offset: 0x30
-		private TaskAwaiter<Task> <>u__1; //Field offset: 0x38
+		private int <>1__state; //Field offset: 0x10
+		private object <>2__current; //Field offset: 0x18
+		public NetworkBootstrap <>4__this; //Field offset: 0x20
+		public string chainPath; //Field offset: 0x28
 
-		private void MoveNext() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
+		{
+			 get { } //Length: 8
+		}
 
-		[DebuggerHidden]
-		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
+		private object System.Collections.IEnumerator.Current
+		{
+			 get { } //Length: 8
+		}
+
+		public <SpreadArm>d__181(int <>1__state) { }
+
+		private bool MoveNext() { }
+
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+
+		private object System.Collections.IEnumerator.get_Current() { }
+
+		private void System.Collections.IEnumerator.Reset() { }
+
+		private void System.IDisposable.Dispose() { }
 
 	}
 

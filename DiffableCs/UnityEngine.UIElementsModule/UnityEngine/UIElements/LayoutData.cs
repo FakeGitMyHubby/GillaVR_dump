@@ -1,7 +1,6 @@
 namespace UnityEngine.UIElements;
 
-[NativeHeader("Modules/UIElements/Core/Layout/Native/LayoutModel.h")]
-internal struct LayoutData : T2
+internal struct LayoutData : IEnumerator<TValue>
 {
 	public static LayoutData Default; //Field offset: 0x0
 	public LayoutDirection Direction; //Field offset: 0x0

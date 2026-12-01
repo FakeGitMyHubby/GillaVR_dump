@@ -1,6 +1,6 @@
 namespace UnityEngine.InputSystem.LowLevel;
 
-public struct TextEvent : <>c__DisplayClass4_1<T>
+public struct TextEvent : T
 {
 	public const int Type = null; //Field offset: 0x0
 	public InputEvent baseEvent; //Field offset: 0x0

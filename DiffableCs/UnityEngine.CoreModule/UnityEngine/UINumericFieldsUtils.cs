@@ -1,6 +1,5 @@
 namespace UnityEngine;
 
-[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEngine.UIElementsModule", "UnityEditor.UIBuilderModule"})]
 internal static class UINumericFieldsUtils
 {
 	public static readonly string k_AllowedCharactersForFloat; //Field offset: 0x0

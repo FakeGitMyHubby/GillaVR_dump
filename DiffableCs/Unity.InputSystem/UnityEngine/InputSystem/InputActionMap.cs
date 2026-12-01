@@ -1,10 +1,8 @@
 namespace UnityEngine.InputSystem;
 
-[DefaultMember("Item")]
-public sealed class InputActionMap : TRet, T, T9, T, T9, T, T9
+public sealed class InputActionMap : T, IEquatable<CameraPlayable>, T, IEquatable<CameraProperties>, T, IEquatable<CancellationTokenRegistration>, T
 {
-	[CompilerGenerated]
-	private sealed class <get_bindings>d__9 : T, T9, T, T9, T
+	private sealed class <get_bindings>d__9 : IEquatable<BatchRendererGroupGlobals>, T, IEquatable<BindingId>, T, IEquatable<BitSet256>
 	{
 		private int <>1__state; //Field offset: 0x10
 		private InputBinding <>2__current; //Field offset: 0x18
@@ -18,37 +16,28 @@ public sealed class InputActionMap : TRet, T, T9, T, T9, T, T9
 
 		private InputBinding System.Collections.Generic.IEnumerator<UnityEngine.InputSystem.InputBinding>.Current
 		{
-			[DebuggerHidden]
 			 get { } //Length: 16
 		}
 
 		private object System.Collections.IEnumerator.Current
 		{
-			[DebuggerHidden]
 			 get { } //Length: 100
 		}
 
-		[DebuggerHidden]
 		public <get_bindings>d__9(int <>1__state) { }
 
 		private bool MoveNext() { }
 
-		[DebuggerHidden]
 		private IEnumerator<InputBinding> System.Collections.Generic.IEnumerable<UnityEngine.InputSystem.InputBinding>.GetEnumerator() { }
 
-		[DebuggerHidden]
 		private InputBinding System.Collections.Generic.IEnumerator<UnityEngine.InputSystem.InputBinding>.get_Current() { }
 
-		[DebuggerHidden]
 		private IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
 
-		[DebuggerHidden]
 		private object System.Collections.IEnumerator.get_Current() { }
 
-		[DebuggerHidden]
 		private void System.Collections.IEnumerator.Reset() { }
 
-		[DebuggerHidden]
 		private void System.IDisposable.Dispose() { }
 
 	}
@@ -109,7 +98,6 @@ public sealed class InputActionMap : TRet, T, T9, T, T9, T, T9
 
 	}
 
-	[Flags]
 	private enum Flags : int
 	{
 		NeedToResolveBindings = null,
@@ -182,15 +170,10 @@ public sealed class InputActionMap : TRet, T, T9, T, T9, T, T9
 	private static readonly ProfilerMarker k_ResolveBindingsProfilerMarker; //Field offset: 0x0
 	internal static int s_DeferBindingResolution; //Field offset: 0x8
 	internal static bool s_NeedToResolveBindings; //Field offset: 0xC
-	[SerializeField]
 	internal string m_Name; //Field offset: 0x10
-	[SerializeField]
 	internal string m_Id; //Field offset: 0x18
-	[SerializeField]
 	internal InputActionAsset m_Asset; //Field offset: 0x20
-	[SerializeField]
 	internal InputAction[] m_Actions; //Field offset: 0x28
-	[SerializeField]
 	internal InputBinding[] m_Bindings; //Field offset: 0x30
 	private InputBinding[] m_BindingsForEachAction; //Field offset: 0x38
 	private InputControl[] m_ControlsForEachAction; //Field offset: 0x40

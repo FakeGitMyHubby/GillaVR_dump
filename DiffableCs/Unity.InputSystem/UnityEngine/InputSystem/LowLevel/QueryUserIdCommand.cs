@@ -1,9 +1,7 @@
 namespace UnityEngine.InputSystem.LowLevel;
 
-internal struct QueryUserIdCommand : T
+internal struct QueryUserIdCommand : IEventWithResult<LckResult>
 {
-	[CompilerGenerated]
-	[UnsafeValueType]
 	public struct <nameBuffer>e__FixedBuffer
 	{
 		public byte FixedElementField; //Field offset: 0x0
@@ -13,7 +11,6 @@ internal struct QueryUserIdCommand : T
 	public const int kMaxIdLength = null; //Field offset: 0x0
 	internal const int kSize = null; //Field offset: 0x0
 	public InputDeviceCommand baseCommand; //Field offset: 0x0
-	[FixedBuffer(typeof(byte), 512)]
 	public <idBuffer>e__FixedBuffer idBuffer; //Field offset: 0x8
 
 	public static FourCC Type

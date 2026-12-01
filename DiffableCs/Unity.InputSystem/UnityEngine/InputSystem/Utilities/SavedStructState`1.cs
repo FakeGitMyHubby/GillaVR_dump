@@ -1,15 +1,15 @@
 namespace UnityEngine.InputSystem.Utilities;
 
-internal sealed class SavedStructState`1 : T
+internal sealed class SavedStructState`1 : IList<NetSyncVoipAttenuationValue>
 {
-	public struct Enumerator : Action<BasicNode<T>>, T, Action<Dictionary<string, string>>
+	public struct Enumerator : T, IList<LinkedAccount>, T
 	{
-		private readonly TValue[] m_Array; //Field offset: 0x0
+		private readonly TList[] m_Array; //Field offset: 0x0
 		private readonly int m_IndexStart; //Field offset: 0x0
 		private readonly int m_IndexEnd; //Field offset: 0x0
 		private int m_Index; //Field offset: 0x0
 
-		public TValue Current
+		public TList Current
 		{
 			 get { } //Length: 152
 		}
@@ -19,11 +19,11 @@ internal sealed class SavedStructState`1 : T
 			 get { } //Length: 120
 		}
 
-		internal Enumerator(TValue[] array, int index, int length) { }
+		internal Enumerator(TList[] array, int index, int length) { }
 
 		public void Dispose() { }
 
-		public TValue get_Current() { }
+		public TList get_Current() { }
 
 		public bool MoveNext() { }
 
@@ -33,11 +33,11 @@ internal sealed class SavedStructState`1 : T
 
 	}
 
-	private T m_State; //Field offset: 0x0
-	private TypedRestore<T> m_RestoreAction; //Field offset: 0x0
+	private TValue m_State; //Field offset: 0x0
+	private TypedRestore<TValue> m_RestoreAction; //Field offset: 0x0
 	private Action m_StaticDisposeCurrentState; //Field offset: 0x0
 
-	internal SavedStructState`1(ref T state, TypedRestore<T> restoreAction, Action staticDisposeCurrentState = null) { }
+	internal SavedStructState`1(ref TValue state, TypedRestore<TValue> restoreAction, Action staticDisposeCurrentState = null) { }
 
 	public void RestoreSavedState() { }
 

@@ -1,6 +1,5 @@
 namespace System.Security.Cryptography;
 
-[ComVisible(True)]
 public abstract class SHA256 : HashAlgorithm
 {
 

@@ -1,13 +1,11 @@
 namespace Unity.Properties;
 
-public abstract class PropertyBag`1 : T, IEqualityComparer<NetworkObjectTypeId>, T, IEqualityComparer<PluginContractKey>, T
+public abstract class PropertyBag`1 : PlayFabRequestEvent<GetGoogleRequest>, T, PlayFabRequestEvent<GetGroupRequest>, T, PlayFabRequestEvent<GetGroupRequest>
 {
-	[CompilerGenerated]
 	private readonly InstantiationKind <InstantiationKind>k__BackingField; //Field offset: 0x0
 
 	protected virtual InstantiationKind InstantiationKind
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
 	}
 
@@ -22,7 +20,6 @@ public abstract class PropertyBag`1 : T, IEqualityComparer<NetworkObjectTypeId>,
 
 	public void Accept(ITypeVisitor visitor) { }
 
-	[CompilerGenerated]
 	protected virtual InstantiationKind get_InstantiationKind() { }
 
 	public abstract PropertyCollection<TContainer> GetProperties() { }

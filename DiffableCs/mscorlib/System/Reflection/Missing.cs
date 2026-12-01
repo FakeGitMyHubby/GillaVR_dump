@@ -1,6 +1,6 @@
 namespace System.Reflection;
 
-public sealed class Missing : T
+public sealed class Missing : IElementReaderWriter<T>
 {
 	public static readonly Missing Value; //Field offset: 0x0
 

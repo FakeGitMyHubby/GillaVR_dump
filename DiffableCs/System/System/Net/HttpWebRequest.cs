@@ -1,8 +1,7 @@
 namespace System.Net;
 
-public class HttpWebRequest : WebRequest, T
+public class HttpWebRequest : WebRequest, IEquatable<T>
 {
-	[CompilerGenerated]
 	private sealed class <>c__241`1
 	{
 		public static readonly <>c__241<T> <>9; //Field offset: 0x0
@@ -16,11 +15,9 @@ public class HttpWebRequest : WebRequest, T
 
 	}
 
-	[CompilerGenerated]
-	private struct <GetResponseFromData>d__244 : T
+	private struct <GetResponseFromData>d__244 : IEquatable<T>
 	{
 		public int <>1__state; //Field offset: 0x0
-		[TupleElementNames(new IL2CPP_TYPE_STRING[] {"response", "redirect", "mustReadAll", "writeBuffer", "ntlm"})]
 		public AsyncTaskMethodBuilder<ValueTuple<HttpWebResponse, bool, bool, BufferOffsetSize, WebOperation>> <>t__builder; //Field offset: 0x8
 		public HttpWebRequest <>4__this; //Field offset: 0x20
 		public WebResponseStream stream; //Field offset: 0x28
@@ -34,13 +31,11 @@ public class HttpWebRequest : WebRequest, T
 
 		private void MoveNext() { }
 
-		[DebuggerHidden]
 		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
-	[CompilerGenerated]
-	private struct <MyGetResponseAsync>d__243 : T4
+	private struct <MyGetResponseAsync>d__243 : T
 	{
 		public int <>1__state; //Field offset: 0x0
 		public AsyncTaskMethodBuilder<HttpWebResponse> <>t__builder; //Field offset: 0x8
@@ -58,18 +53,15 @@ public class HttpWebRequest : WebRequest, T
 		private ConfiguredTaskAwaiter<WebRequestStream> <>u__1; //Field offset: 0x70
 		private ConfiguredTaskAwaiter <>u__2; //Field offset: 0x80
 		private TaskAwaiter<WebResponseStream> <>u__3; //Field offset: 0x90
-		[TupleElementNames(new IL2CPP_TYPE_STRING[] {"response", "redirect", "mustReadAll", "writeBuffer", "ntlm"})]
 		private ConfiguredTaskAwaiter<ValueTuple<HttpWebResponse, bool, bool, BufferOffsetSize, WebOperation>> <>u__4; //Field offset: 0x98
 
 		private void MoveNext() { }
 
-		[DebuggerHidden]
 		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
-	[CompilerGenerated]
-	private struct <RunWithTimeoutWorker>d__241`1 : T
+	private struct <RunWithTimeoutWorker>d__241`1 : IEquatable<T>
 	{
 		public int <>1__state; //Field offset: 0x0
 		public AsyncTaskMethodBuilder<T> <>t__builder; //Field offset: 0x0
@@ -82,7 +74,6 @@ public class HttpWebRequest : WebRequest, T
 
 		private void MoveNext() { }
 
-		[DebuggerHidden]
 		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
@@ -203,10 +194,8 @@ public class HttpWebRequest : WebRequest, T
 	private AuthorizationState proxy_auth_state; //Field offset: 0x178
 	internal Func<Stream, Task> ResendContentFactory; //Field offset: 0x188
 	internal readonly int ID; //Field offset: 0x190
-	[CompilerGenerated]
 	private bool <ThrowOnError>k__BackingField; //Field offset: 0x194
 	private bool unsafe_auth_blah; //Field offset: 0x195
-	[CompilerGenerated]
 	private bool <ReuseConnection>k__BackingField; //Field offset: 0x196
 
 	internal bool Aborted
@@ -291,7 +280,6 @@ public class HttpWebRequest : WebRequest, T
 		 set { } //Length: 8
 	}
 
-	[MonoTODO]
 	public int ContinueTimeout
 	{
 		 get { } //Length: 8
@@ -316,14 +304,12 @@ public class HttpWebRequest : WebRequest, T
 		 set { } //Length: 88
 	}
 
-	[MonoTODO]
 	public static int DefaultMaximumErrorResponseLength
 	{
 		 get { } //Length: 88
 		 set { } //Length: 92
 	}
 
-	[MonoTODO("Use this")]
 	public static int DefaultMaximumResponseHeadersLength
 	{
 		 get { } //Length: 88
@@ -398,7 +384,6 @@ public class HttpWebRequest : WebRequest, T
 		 set { } //Length: 116
 	}
 
-	[MonoTODO("Use this")]
 	public int MaximumResponseHeadersLength
 	{
 		 get { } //Length: 8
@@ -470,9 +455,7 @@ public class HttpWebRequest : WebRequest, T
 
 	internal bool ReuseConnection
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		 set { } //Length: 8
 	}
 
@@ -510,9 +493,7 @@ public class HttpWebRequest : WebRequest, T
 
 	internal bool ThrowOnError
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		 set { } //Length: 8
 	}
 
@@ -558,22 +539,16 @@ public class HttpWebRequest : WebRequest, T
 
 	private static HttpWebRequest() { }
 
-	[Obsolete("Serialization is obsoleted for this type.  http://go.microsoft.com/fwlink/?linkid=14202")]
 	protected HttpWebRequest(SerializationInfo serializationInfo, StreamingContext streamingContext) { }
 
-	[EditorBrowsable(1)]
-	[Obsolete("This API supports the .NET Framework infrastructure and is not intended to be used directly from your code.", True)]
 	public HttpWebRequest() { }
 
 	public HttpWebRequest(Uri uri) { }
 
 	internal HttpWebRequest(Uri uri, MobileTlsProvider tlsProvider, MonoTlsSettings settings = null) { }
 
-	[AsyncStateMachine(typeof(<<GetRewriteHandler>b__271_0>d))]
-	[CompilerGenerated]
 	private Task<BufferOffsetSize> <GetRewriteHandler>b__271_0() { }
 
-	[CompilerGenerated]
 	private bool <RunWithTimeout>b__242_0() { }
 
 	public override void Abort() { }
@@ -706,7 +681,6 @@ public class HttpWebRequest : WebRequest, T
 
 	public override Uri get_RequestUri() { }
 
-	[CompilerGenerated]
 	internal bool get_ReuseConnection() { }
 
 	public bool get_SendChunked() { }
@@ -721,7 +695,6 @@ public class HttpWebRequest : WebRequest, T
 
 	public virtual bool get_SupportsCookieContainer() { }
 
-	[CompilerGenerated]
 	internal bool get_ThrowOnError() { }
 
 	public override int get_Timeout() { }
@@ -748,14 +721,12 @@ public class HttpWebRequest : WebRequest, T
 
 	public override Stream GetRequestStream() { }
 
-	[MonoTODO]
 	public Stream GetRequestStream(out TransportContext context) { }
 
 	public override Task<Stream> GetRequestStreamAsync() { }
 
 	public override WebResponse GetResponse() { }
 
-	[AsyncStateMachine(typeof(<GetResponseFromData>d__244))]
 	private Task<ValueTuple<HttpWebResponse, bool, bool, BufferOffsetSize, WebOperation>> GetResponseFromData(WebResponseStream stream, CancellationToken cancellationToken) { }
 
 	private ValueTuple<Task<BufferOffsetSize>, WebException> GetRewriteHandler(HttpWebResponse response, bool redirect) { }
@@ -770,7 +741,6 @@ public class HttpWebRequest : WebRequest, T
 
 	private Task<Stream> MyGetRequestStreamAsync(CancellationToken cancellationToken) { }
 
-	[AsyncStateMachine(typeof(<MyGetResponseAsync>d__243))]
 	private Task<HttpWebResponse> MyGetResponseAsync(CancellationToken cancellationToken) { }
 
 	private bool Redirect(HttpStatusCode code, WebResponse response) { }
@@ -781,9 +751,8 @@ public class HttpWebRequest : WebRequest, T
 
 	private Task<T> RunWithTimeout(Func<CancellationToken, Task<T>> func) { }
 
-	internal static Task<T> RunWithTimeout(Func<CancellationToken, Task<T>> func, int timeout, Action abort, Func<bool> aborted, CancellationToken cancellationToken) { }
+	internal static Task<TCompletionDelegate> RunWithTimeout(Func<CancellationToken, Task<TCompletionDelegate>> func, int timeout, Action abort, Func<bool> aborted, CancellationToken cancellationToken) { }
 
-	[AsyncStateMachine(typeof(<RunWithTimeoutWorker>d__241`1))]
 	private static Task<T> RunWithTimeoutWorker(Task<T> workerTask, int timeout, Action abort, Func<bool> aborted, CancellationTokenSource cts) { }
 
 	private WebOperation SendRequest(bool redirecting, BufferOffsetSize writeBuffer, CancellationToken cancellationToken) { }
@@ -860,14 +829,12 @@ public class HttpWebRequest : WebRequest, T
 
 	public void set_Referer(string value) { }
 
-	[CompilerGenerated]
 	internal void set_ReuseConnection(bool value) { }
 
 	public void set_SendChunked(bool value) { }
 
 	public void set_ServerCertificateValidationCallback(RemoteCertificateValidationCallback value) { }
 
-	[CompilerGenerated]
 	internal void set_ThrowOnError(bool value) { }
 
 	public override void set_Timeout(int value) { }

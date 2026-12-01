@@ -2,14 +2,14 @@ namespace UnityEngine.InputSystem.Utilities;
 
 internal static class MemoryHelpers
 {
-	public struct JsonValue : T
+	public struct JsonValue : IList<IDtdDefaultAttributeInfo>
 	{
-		private struct Enumerator : T, Action<T>, T
+		private struct Enumerator : IList<Face>, T, IList<GameObject>
 		{
-			public InlinedArray<TValue> array; //Field offset: 0x0
+			public InlinedArray<TReturn> array; //Field offset: 0x0
 			public int index; //Field offset: 0x0
 
-			public TValue Current
+			public TReturn Current
 			{
 				 get { } //Length: 64
 			}
@@ -21,7 +21,7 @@ internal static class MemoryHelpers
 
 			public void Dispose() { }
 
-			public TValue get_Current() { }
+			public TReturn get_Current() { }
 
 			public bool MoveNext() { }
 

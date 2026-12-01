@@ -1,7 +1,6 @@
 namespace System;
 
-[ComVisible(True)]
-public class Exception : T
+public class Exception : IComparable<Version>
 {
 	private class ValuesAndNames
 	{
@@ -12,7 +11,6 @@ public class Exception : T
 
 	}
 
-	[OptionalField]
 	private static object s_EDILock; //Field offset: 0x0
 	private const int _COMPlusExceptionCode = null; //Field offset: 0x0
 	private string _className; //Field offset: 0x10
@@ -27,7 +25,6 @@ public class Exception : T
 	private object _dynamicMethods; //Field offset: 0x58
 	internal int _HResult; //Field offset: 0x60
 	private string _source; //Field offset: 0x68
-	[OptionalField(VersionAdded = 4)]
 	private SafeSerializationManager _safeSerializationManager; //Field offset: 0x70
 	internal StackTrace[] captured_traces; //Field offset: 0x78
 	private nint[] native_trace_ips; //Field offset: 0x80
@@ -103,7 +100,6 @@ public class Exception : T
 
 	private void Init() { }
 
-	[OnDeserialized]
 	private void OnDeserialized(StreamingContext context) { }
 
 	internal static void ReportUnhandledException(Exception exception) { }

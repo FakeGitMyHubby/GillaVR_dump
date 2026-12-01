@@ -1,6 +1,5 @@
 namespace System.Xml.Schema;
 
-[DefaultMember("Item")]
 internal class Positions
 {
 	private ArrayList positions; //Field offset: 0x10

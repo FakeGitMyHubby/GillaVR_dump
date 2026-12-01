@@ -1,122 +1,97 @@
 //Type is in global namespace
 
-[NetworkBehaviourWeaved(488)]
 public class GillaModeRound : NetworkBehaviour
 {
-	[CompilerGenerated]
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Action<string> <>9__4_0; //Field offset: 0x8
-		public static Action<string> <>9__4_1; //Field offset: 0x10
-		public static Action<string> <>9__4_2; //Field offset: 0x18
+		public static Func<PlayerRef, PlayerRef> <>9__210_2; //Field offset: 0x8
 
 		private static <>c() { }
 
 		public <>c() { }
 
-		internal void <AskOnce>b__4_0(string _) { }
-
-		internal void <AskOnce>b__4_1(string _) { }
-
-		internal void <AskOnce>b__4_2(string _) { }
+		internal PlayerRef <DrawMany>b__210_2(PlayerRef p) { }
 
 	}
 
-	[CompilerGenerated]
-	private sealed class <>c
-	{
-		public static readonly <>c <>9; //Field offset: 0x0
-		public static Func<float> <>9__116_0; //Field offset: 0x8
-		public static Func<double> <>9__117_0; //Field offset: 0x10
-		public static Func<PlayerRef, PlayerRef> <>9__129_2; //Field offset: 0x18
-
-		private static <>c() { }
-
-		public <>c() { }
-
-		internal float <Begin>b__116_0() { }
-
-		internal PlayerRef <DrawMany>b__129_2(PlayerRef p) { }
-
-		internal double <PickMonsters>b__117_0() { }
-
-	}
-
-	[CompilerGenerated]
-	private sealed class <>c__DisplayClass100_0
+	private sealed class <>c__DisplayClass178_0
 	{
 		public PlayerRef besides; //Field offset: 0x10
 		public GillaModeRound <>4__this; //Field offset: 0x18
 
-		public <>c__DisplayClass100_0() { }
+		public <>c__DisplayClass178_0() { }
 
 		internal bool <HuntersIn>b__0(KeyValuePair<PlayerRef, byte> kv) { }
 
 	}
 
-	[CompilerGenerated]
-	private sealed class <>c__DisplayClass103_0
+	private sealed class <>c__DisplayClass183_0
 	{
 		public int[] counts; //Field offset: 0x10
 		public int most; //Field offset: 0x18
 
-		public <>c__DisplayClass103_0() { }
+		public <>c__DisplayClass183_0() { }
 
 		internal bool <PickMode>b__0(int i) { }
 
 	}
 
-	[CompilerGenerated]
-	private sealed class <>c__DisplayClass104_0
+	private sealed class <>c__DisplayClass184_0
 	{
 		public int mode; //Field offset: 0x10
 		public GillaModeRound <>4__this; //Field offset: 0x18
 
-		public <>c__DisplayClass104_0() { }
+		public <>c__DisplayClass184_0() { }
 
 		internal bool <ModeVotesFor>b__0(KeyValuePair<PlayerRef, byte> kv) { }
 
 	}
 
-	[CompilerGenerated]
-	private sealed class <>c__DisplayClass112_0
+	private sealed class <>c__DisplayClass193_0
 	{
 		public int map; //Field offset: 0x10
 		public GillaModeRound <>4__this; //Field offset: 0x18
 
-		public <>c__DisplayClass112_0() { }
+		public <>c__DisplayClass193_0() { }
 
 		internal bool <VotesFor>b__0(KeyValuePair<PlayerRef, byte> kv) { }
 
 	}
 
-	[CompilerGenerated]
-	private sealed class <>c__DisplayClass115_0
+	private sealed class <>c__DisplayClass196_0
 	{
 		public int[] counts; //Field offset: 0x10
-		public int most; //Field offset: 0x18
 
-		public <>c__DisplayClass115_0() { }
+		public <>c__DisplayClass196_0() { }
 
-		internal bool <MapChosen>b__0(int i) { }
+		internal int <MapChosen>b__0(int i) { }
 
 	}
 
-	[CompilerGenerated]
-	private sealed class <>c__DisplayClass125_0
+	private sealed class <>c__DisplayClass196_1
+	{
+		public int most; //Field offset: 0x10
+		public <>c__DisplayClass196_0 CS$<>8__locals1; //Field offset: 0x18
+
+		public <>c__DisplayClass196_1() { }
+
+		internal bool <MapChosen>b__1(int i) { }
+
+	}
+
+	private sealed class <>c__DisplayClass206_0
 	{
 		public int n; //Field offset: 0x10
 		public int k; //Field offset: 0x14
 
-		public <>c__DisplayClass125_0() { }
+		public <>c__DisplayClass206_0() { }
 
 		internal double <Chances>b__0(int w) { }
 
 	}
 
-	[CompilerGenerated]
-	private sealed class <>c__DisplayClass129_0
+	private sealed class <>c__DisplayClass210_0
 	{
 		public Dictionary<PlayerRef, int> waited; //Field offset: 0x10
 		public int n; //Field offset: 0x18
@@ -126,7 +101,7 @@ public class GillaModeRound : NetworkBehaviour
 		public Dictionary<PlayerRef, int> next; //Field offset: 0x30
 		public int dueAt; //Field offset: 0x38
 
-		public <>c__DisplayClass129_0() { }
+		public <>c__DisplayClass210_0() { }
 
 		internal int <DrawMany>b__0(PlayerRef p) { }
 
@@ -138,115 +113,69 @@ public class GillaModeRound : NetworkBehaviour
 
 	}
 
-	public const byte Vote = null; //Field offset: 0x0
-	public const int NewcomerWait = null; //Field offset: 0x0
-	public const int MostMonsters = null; //Field offset: 0x0
-	public const int DueBit = null; //Field offset: 0x0
-	public static int TwoMonstersLeast; //Field offset: 0x0
-	public const int Modes = null; //Field offset: 0x0
-	public const byte TwoMonsters = null; //Field offset: 0x0
-	public const byte Infection = null; //Field offset: 0x0
-	public const byte OneMonster = null; //Field offset: 0x0
-	public const int MostWait = null; //Field offset: 0x0
-	public const byte ApesWin = null; //Field offset: 0x0
-	public const byte MonsterWins = null; //Field offset: 0x0
-	public const byte Hunter = null; //Field offset: 0x0
-	public const byte Dead = null; //Field offset: 0x0
-	public const byte Alive = null; //Field offset: 0x0
-	public const byte ModePick = null; //Field offset: 0x0
-	public const byte Hunt = null; //Field offset: 0x0
-	public const byte Over = null; //Field offset: 0x0
-	public const int Maps = null; //Field offset: 0x0
-	public static float VoteSeconds; //Field offset: 0x4
-	public static float HuntSeconds; //Field offset: 0x8
-	public static float OverSeconds; //Field offset: 0xC
-	public static float ModeSeconds; //Field offset: 0x10
-	public static float BigHuntSeconds; //Field offset: 0x14
-	public static int BigHunt; //Field offset: 0x18
-	public static int LeastPlayers; //Field offset: 0x1C
-	public static bool HeldForTest; //Field offset: 0x20
-	public static int TwoMonstersFrom; //Field offset: 0x24
-	private static readonly Single<GillaModeRound> rounds; //Field offset: 0x28
-	[DefaultForProperty("Phase", 0, 1)]
-	[DrawIf("IsEditorWritable", True, 0, 0)]
-	[SerializeField]
-	[WeaverGenerated]
+	public class Zone
+	{
+		public string name; //Field offset: 0x10
+		public Bounds[] boxes; //Field offset: 0x18
+		public Renderer[] drawn; //Field offset: 0x20
+
+		public Zone() { }
+
+	}
+
+	public static int MimicLeast; //Field offset: 0x0
+	public static int TwoMonstersLeast; //Field offset: 0x4
+	public static float VoteSeconds; //Field offset: 0x8
+	public static float HuntSeconds; //Field offset: 0xC
+	public static float OverSeconds; //Field offset: 0x10
+	public static float ModeSeconds; //Field offset: 0x14
+	public static float BigHuntSeconds; //Field offset: 0x18
+	public static int BigHunt; //Field offset: 0x1C
+	public static int LeastPlayers; //Field offset: 0x20
+	public static bool HeldForTest; //Field offset: 0x24
+	public static int TwoMonstersFrom; //Field offset: 0x28
+	public static bool EveryMapForTest; //Field offset: 0x2C
+	private static readonly Single<GillaModeRound> rounds; //Field offset: 0x30
 	private byte _Phase; //Field offset: 0x68
-	[DefaultForProperty("VoteEnds", 1, 1)]
-	[DrawIf("IsEditorWritable", True, 0, 0)]
-	[SerializeField]
-	[WeaverGenerated]
 	private float _VoteEnds; //Field offset: 0x6C
-	[DefaultForProperty("Votes", 2, 119)]
-	[DrawIf("IsEditorWritable", True, 0, 0)]
-	[SerializeField]
-	[WeaverGenerated]
 	private SerializableDictionary<PlayerRef, byte> _Votes; //Field offset: 0x70
-	[DefaultForProperty("Map", 121, 1)]
-	[DrawIf("IsEditorWritable", True, 0, 0)]
-	[SerializeField]
-	[WeaverGenerated]
 	private byte _Map; //Field offset: 0x78
-	[DefaultForProperty("Monster", 122, 1)]
-	[DrawIf("IsEditorWritable", True, 0, 0)]
-	[SerializeField]
-	[WeaverGenerated]
 	private PlayerRef _Monster; //Field offset: 0x79
-	[DefaultForProperty("Round", 123, 1)]
-	[DrawIf("IsEditorWritable", True, 0, 0)]
-	[SerializeField]
-	[WeaverGenerated]
 	private int _Round; //Field offset: 0x80
-	[DefaultForProperty("HuntEnds", 124, 1)]
-	[DrawIf("IsEditorWritable", True, 0, 0)]
-	[SerializeField]
-	[WeaverGenerated]
 	private float _HuntEnds; //Field offset: 0x84
-	[DefaultForProperty("OverEnds", 125, 1)]
-	[DrawIf("IsEditorWritable", True, 0, 0)]
-	[SerializeField]
-	[WeaverGenerated]
 	private float _OverEnds; //Field offset: 0x88
-	[DefaultForProperty("Players", 126, 119)]
-	[DrawIf("IsEditorWritable", True, 0, 0)]
-	[SerializeField]
-	[WeaverGenerated]
 	private SerializableDictionary<PlayerRef, byte> _Players; //Field offset: 0x90
-	[DefaultForProperty("Winner", 245, 1)]
-	[DrawIf("IsEditorWritable", True, 0, 0)]
-	[SerializeField]
-	[WeaverGenerated]
 	private byte _Winner; //Field offset: 0x98
-	[DefaultForProperty("Turns", 246, 119)]
-	[DrawIf("IsEditorWritable", True, 0, 0)]
-	[SerializeField]
-	[WeaverGenerated]
 	private SerializableDictionary<PlayerRef, byte> _Turns; //Field offset: 0xA0
-	[DefaultForProperty("Mode", 365, 1)]
-	[DrawIf("IsEditorWritable", True, 0, 0)]
-	[SerializeField]
-	[WeaverGenerated]
 	private byte _Mode; //Field offset: 0xA8
-	[DefaultForProperty("ModeEnds", 366, 1)]
-	[DrawIf("IsEditorWritable", True, 0, 0)]
-	[SerializeField]
-	[WeaverGenerated]
 	private float _ModeEnds; //Field offset: 0xAC
-	[DefaultForProperty("ModeVotes", 367, 119)]
-	[DrawIf("IsEditorWritable", True, 0, 0)]
-	[SerializeField]
-	[WeaverGenerated]
 	private SerializableDictionary<PlayerRef, byte> _ModeVotes; //Field offset: 0xB0
-	[DefaultForProperty("StartApes", 486, 1)]
-	[DrawIf("IsEditorWritable", True, 0, 0)]
-	[SerializeField]
-	[WeaverGenerated]
 	private byte _StartApes; //Field offset: 0xB8
-	[DefaultForProperty("StartMonsters", 487, 1)]
-	[DrawIf("IsEditorWritable", True, 0, 0)]
-	[SerializeField]
-	[WeaverGenerated]
 	private byte _StartMonsters; //Field offset: 0xB9
+	private ushort _HuntFor; //Field offset: 0xBA
+	private PlayerRef _PanelBy; //Field offset: 0xBC
+	private byte _PanelMap; //Field offset: 0xC0
+	private byte _PanelMode; //Field offset: 0xC1
+	private byte _PanelMinutes; //Field offset: 0xC2
+	private SerializableDictionary<PlayerRef, byte> _PanelMonsters; //Field offset: 0xC8
+	private byte _Chose; //Field offset: 0xD0
+	private byte _PanelQuiet; //Field offset: 0xD1
+	private int[] offer; //Field offset: 0xD8
+	private string offerRoom; //Field offset: 0xE0
+	private int offerHunt; //Field offset: 0xE8
+	private int offerMaps; //Field offset: 0xEC
+	private bool offerEvery; //Field offset: 0xF0
+
+	public bool AnnouncerOff
+	{
+		 get { } //Length: 52
+	}
+
+	public byte Chose
+	{
+		 get { } //Length: 92
+		 set { } //Length: 92
+	}
 
 	public static GillaModeRound Current
 	{
@@ -258,9 +187,13 @@ public class GillaModeRound : NetworkBehaviour
 		 get { } //Length: 224
 	}
 
-	[Networked]
-	[NetworkedWeaved(124, 1)]
 	public float HuntEnds
+	{
+		 get { } //Length: 92
+		 set { } //Length: 92
+	}
+
+	public ushort HuntFor
 	{
 		 get { } //Length: 92
 		 set { } //Length: 92
@@ -268,7 +201,7 @@ public class GillaModeRound : NetworkBehaviour
 
 	public float HuntLength
 	{
-		 get { } //Length: 256
+		 get { } //Length: 212
 	}
 
 	public bool Live
@@ -276,41 +209,39 @@ public class GillaModeRound : NetworkBehaviour
 		 get { } //Length: 228
 	}
 
-	[Networked]
-	[NetworkedWeaved(121, 1)]
 	public byte Map
 	{
 		 get { } //Length: 92
 		 set { } //Length: 92
 	}
 
-	[Networked]
-	[NetworkedWeaved(365, 1)]
+	public static int MapsHere
+	{
+		 get { } //Length: 476
+	}
+
+	public bool MimicOpen
+	{
+		 get { } //Length: 220
+	}
+
 	public byte Mode
 	{
 		 get { } //Length: 92
 		 set { } //Length: 92
 	}
 
-	[Networked]
-	[NetworkedWeaved(366, 1)]
 	public float ModeEnds
 	{
 		 get { } //Length: 92
 		 set { } //Length: 92
 	}
 
-	[Capacity(24)]
-	[Networked]
-	[NetworkedWeaved(367, 119)]
-	[NetworkedWeavedDictionary(29, 1, 1, typeof(Fusion.ElementReaderWriterUnmanaged`2<Fusion.PlayerRef, Fusion.MetaConstant1>), typeof(Fusion.ElementReaderWriterUnmanaged`2<System.Byte, Fusion.MetaConstant1>))]
 	public NetworkDictionary<PlayerRef, byte> ModeVotes
 	{
 		 get { } //Length: 256
 	}
 
-	[Networked]
-	[NetworkedWeaved(122, 1)]
 	public PlayerRef Monster
 	{
 		 get { } //Length: 92
@@ -319,12 +250,12 @@ public class GillaModeRound : NetworkBehaviour
 
 	public int MonstersNext
 	{
-		 get { } //Length: 236
+		 get { } //Length: 268
 	}
 
 	public byte NextMode
 	{
-		 get { } //Length: 224
+		 get { } //Length: 280
 	}
 
 	public float Now
@@ -332,59 +263,111 @@ public class GillaModeRound : NetworkBehaviour
 		 get { } //Length: 136
 	}
 
-	[Networked]
-	[NetworkedWeaved(125, 1)]
+	public int[] OfferedNow
+	{
+		 get { } //Length: 360
+	}
+
+	public int OfferHunt
+	{
+		 get { } //Length: 76
+	}
+
 	public float OverEnds
 	{
 		 get { } //Length: 92
 		 set { } //Length: 92
 	}
 
-	[Networked]
-	[NetworkedWeaved(0, 1)]
+	public PlayerRef PanelBy
+	{
+		 get { } //Length: 92
+		 set { } //Length: 92
+	}
+
+	public byte PanelMap
+	{
+		 get { } //Length: 92
+		 set { } //Length: 92
+	}
+
+	public int PanelMapNow
+	{
+		 get { } //Length: 84
+	}
+
+	public byte PanelMinutes
+	{
+		 get { } //Length: 92
+		 set { } //Length: 92
+	}
+
+	public int PanelMinutesNow
+	{
+		 get { } //Length: 80
+	}
+
+	public byte PanelMode
+	{
+		 get { } //Length: 92
+		 set { } //Length: 92
+	}
+
+	public int PanelModeNow
+	{
+		 get { } //Length: 84
+	}
+
+	public NetworkDictionary<PlayerRef, byte> PanelMonsters
+	{
+		 get { } //Length: 256
+	}
+
+	public bool PanelOn
+	{
+		 get { } //Length: 88
+	}
+
+	public int PanelPicked
+	{
+		 get { } //Length: 252
+	}
+
+	public byte PanelQuiet
+	{
+		 get { } //Length: 92
+		 set { } //Length: 92
+	}
+
 	public byte Phase
 	{
 		 get { } //Length: 92
 		 set { } //Length: 92
 	}
 
-	[Capacity(24)]
-	[Networked]
-	[NetworkedWeaved(126, 119)]
-	[NetworkedWeavedDictionary(29, 1, 1, typeof(Fusion.ElementReaderWriterUnmanaged`2<Fusion.PlayerRef, Fusion.MetaConstant1>), typeof(Fusion.ElementReaderWriterUnmanaged`2<System.Byte, Fusion.MetaConstant1>))]
 	public NetworkDictionary<PlayerRef, byte> Players
 	{
 		 get { } //Length: 256
 	}
 
-	[Networked]
-	[NetworkedWeaved(123, 1)]
 	public int Round
 	{
 		 get { } //Length: 92
 		 set { } //Length: 92
 	}
 
-	[Networked]
-	[NetworkedWeaved(486, 1)]
 	public byte StartApes
 	{
 		 get { } //Length: 92
 		 set { } //Length: 92
 	}
 
-	[Networked]
-	[NetworkedWeaved(487, 1)]
 	public byte StartMonsters
 	{
 		 get { } //Length: 92
 		 set { } //Length: 92
 	}
 
-	[Capacity(24)]
-	[Networked]
-	[NetworkedWeaved(246, 119)]
-	[NetworkedWeavedDictionary(29, 1, 1, typeof(Fusion.ElementReaderWriterUnmanaged`2<Fusion.PlayerRef, Fusion.MetaConstant1>), typeof(Fusion.ElementReaderWriterUnmanaged`2<System.Byte, Fusion.MetaConstant1>))]
 	public NetworkDictionary<PlayerRef, byte> Turns
 	{
 		 get { } //Length: 256
@@ -395,25 +378,17 @@ public class GillaModeRound : NetworkBehaviour
 		 get { } //Length: 220
 	}
 
-	[Networked]
-	[NetworkedWeaved(1, 1)]
 	public float VoteEnds
 	{
 		 get { } //Length: 92
 		 set { } //Length: 92
 	}
 
-	[Capacity(24)]
-	[Networked]
-	[NetworkedWeaved(2, 119)]
-	[NetworkedWeavedDictionary(29, 1, 1, typeof(Fusion.ElementReaderWriterUnmanaged`2<Fusion.PlayerRef, Fusion.MetaConstant1>), typeof(Fusion.ElementReaderWriterUnmanaged`2<System.Byte, Fusion.MetaConstant1>))]
 	public NetworkDictionary<PlayerRef, byte> Votes
 	{
 		 get { } //Length: 256
 	}
 
-	[Networked]
-	[NetworkedWeaved(245, 1)]
 	public byte Winner
 	{
 		 get { } //Length: 92
@@ -424,25 +399,27 @@ public class GillaModeRound : NetworkBehaviour
 
 	public GillaModeRound() { }
 
-	[CompilerGenerated]
-	private bool <FixedUpdateNetwork>b__114_0(KeyValuePair<PlayerRef, byte> kv) { }
+	private bool <FixedUpdateNetwork>b__195_0(KeyValuePair<PlayerRef, byte> kv) { }
 
-	[CompilerGenerated]
-	private bool <FixedUpdateNetwork>b__114_1(PlayerRef p) { }
+	private bool <FixedUpdateNetwork>b__195_1(PlayerRef p) { }
+
+	private bool <get_PanelPicked>b__141_0(KeyValuePair<PlayerRef, byte> kv) { }
 
 	public ValueTuple<int, int> Apes() { }
+
+	public bool BaresEyes(PlayerRef p) { }
 
 	private void Begin() { }
 
 	public static Dictionary<PlayerRef, float> Chances(IEnumerable<PlayerRef> everyone, Func<PlayerRef, int> waitedOf, Func<PlayerRef, bool> dueOf, int monsters = null) { }
 
-	[WeaverGenerated]
 	public override void CopyBackingFieldsToState(bool unnamed_param_0) { }
 
-	[WeaverGenerated]
 	public override void CopyStateToBackingFields() { }
 
 	public override void Despawned(NetworkRunner runner, bool hasState) { }
+
+	public bool Disguised(PlayerRef p) { }
 
 	public static PlayerRef Draw(List<PlayerRef> everyone, Dictionary<PlayerRef, int> waited, HashSet<PlayerRef> due, Func<double> roll) { }
 
@@ -456,8 +433,11 @@ public class GillaModeRound : NetworkBehaviour
 
 	public override void FixedUpdateNetwork() { }
 
-	[RuntimeInitializeOnLoadMethod(4)]
 	private static void Fresh() { }
+
+	public bool get_AnnouncerOff() { }
+
+	public byte get_Chose() { }
 
 	public static GillaModeRound get_Current() { }
 
@@ -465,11 +445,17 @@ public class GillaModeRound : NetworkBehaviour
 
 	public float get_HuntEnds() { }
 
+	public ushort get_HuntFor() { }
+
 	public float get_HuntLength() { }
 
 	public bool get_Live() { }
 
 	public byte get_Map() { }
+
+	public static int get_MapsHere() { }
+
+	public bool get_MimicOpen() { }
 
 	public byte get_Mode() { }
 
@@ -485,7 +471,33 @@ public class GillaModeRound : NetworkBehaviour
 
 	public float get_Now() { }
 
+	public int[] get_OfferedNow() { }
+
+	public int get_OfferHunt() { }
+
 	public float get_OverEnds() { }
+
+	public PlayerRef get_PanelBy() { }
+
+	public byte get_PanelMap() { }
+
+	public int get_PanelMapNow() { }
+
+	public byte get_PanelMinutes() { }
+
+	public int get_PanelMinutesNow() { }
+
+	public byte get_PanelMode() { }
+
+	public int get_PanelModeNow() { }
+
+	public NetworkDictionary<PlayerRef, byte> get_PanelMonsters() { }
+
+	public bool get_PanelOn() { }
+
+	public int get_PanelPicked() { }
+
+	public byte get_PanelQuiet() { }
 
 	public byte get_Phase() { }
 
@@ -533,11 +545,21 @@ public class GillaModeRound : NetworkBehaviour
 
 	public static int MonstersFor(byte mode, int players) { }
 
+	public static float NormalLength(int players) { }
+
+	public static int[] Offered(string room, int hunt, int maps) { }
+
+	public bool OnOfferNow(int map) { }
+
 	public bool OthersTurn(PlayerRef p) { }
 
 	public static bool OthersTurnOf(IEnumerable<PlayerRef> here, PlayerRef p, Func<PlayerRef, int> waitedOf, Func<PlayerRef, bool> dueOf, float chance) { }
 
 	public static byte Outcome(byte mode, int startApes, int alive, int huntersIn, bool monsterIn, bool timeUp) { }
+
+	public bool PanelPicks(PlayerRef p) { }
+
+	public static bool PanelRoom(NetworkRunner runner) { }
 
 	public static byte PartWhenOut(byte mode, byte part) { }
 
@@ -549,31 +571,29 @@ public class GillaModeRound : NetworkBehaviour
 
 	private static double Pull(int[] waits, bool[] dues, double[] weights, int most, int i) { }
 
-	[Rpc(7, 1, Key = 855452797)]
+	public override void Render() { }
+
 	public void RPC_ModeVote(byte mode, RpcInfo info = null) { }
 
-	[NetworkRpcWeavedInvoker(855452797)]
-	[Preserve]
-	[WeaverGenerated]
 	protected static void RPC_ModeVote@Invoker855452797(in RpcInvokeContext context) { }
 
-	[Rpc(7, 1, Key = 2511415377)]
 	public void RPC_Out(RpcInfo info = null) { }
 
-	[NetworkRpcWeavedInvoker(2511415377)]
-	[Preserve]
-	[WeaverGenerated]
 	protected static void RPC_Out@Invoker2511415377(in RpcInvokeContext context) { }
 
-	[Rpc(7, 1, Key = 1408835608)]
+	public void RPC_Panel(byte what, byte value, PlayerRef who, RpcInfo info = null) { }
+
+	protected static void RPC_Panel@Invoker2384867985(in RpcInvokeContext context) { }
+
 	public void RPC_Vote(byte map, RpcInfo info = null) { }
 
-	[NetworkRpcWeavedInvoker(1408835608)]
-	[Preserve]
-	[WeaverGenerated]
 	protected static void RPC_Vote@Invoker1408835608(in RpcInvokeContext context) { }
 
+	public void set_Chose(byte value) { }
+
 	public void set_HuntEnds(float value) { }
+
+	public void set_HuntFor(ushort value) { }
 
 	public void set_Map(byte value) { }
 
@@ -584,6 +604,16 @@ public class GillaModeRound : NetworkBehaviour
 	public void set_Monster(PlayerRef value) { }
 
 	public void set_OverEnds(float value) { }
+
+	public void set_PanelBy(PlayerRef value) { }
+
+	public void set_PanelMap(byte value) { }
+
+	public void set_PanelMinutes(byte value) { }
+
+	public void set_PanelMode(byte value) { }
+
+	public void set_PanelQuiet(byte value) { }
 
 	public void set_Phase(byte value) { }
 
@@ -598,6 +628,8 @@ public class GillaModeRound : NetworkBehaviour
 	public void set_Winner(byte value) { }
 
 	public override void Spawned() { }
+
+	private void StartNow() { }
 
 	public int VotesFor(int map) { }
 

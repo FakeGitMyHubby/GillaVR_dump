@@ -1,6 +1,6 @@
 namespace Photon.Client;
 
-public struct DictionaryEntryEnumerator : IEnumerable<KeyValuePair<string, JToken>>, T, IEnumerable<KeyValuePair<string, object>>
+public struct DictionaryEntryEnumerator : T, NativeArray<T>, T
 {
 	private Enumerator<object, object> enumerator; //Field offset: 0x0
 

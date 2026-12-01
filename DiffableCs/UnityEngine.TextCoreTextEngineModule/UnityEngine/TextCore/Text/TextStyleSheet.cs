@@ -1,10 +1,7 @@
 namespace UnityEngine.TextCore.Text;
 
-[ExcludeFromObjectFactory]
-[ExcludeFromPreset]
 public class TextStyleSheet : ScriptableObject
 {
-	[SerializeField]
 	private List<TextStyle> m_StyleList; //Field offset: 0x18
 	private Dictionary<int, TextStyle> m_StyleLookupDictionary; //Field offset: 0x20
 	private object styleLookupLock; //Field offset: 0x28

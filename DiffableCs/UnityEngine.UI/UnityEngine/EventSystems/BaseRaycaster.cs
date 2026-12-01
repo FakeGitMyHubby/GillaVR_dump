@@ -9,7 +9,6 @@ public abstract class BaseRaycaster : UIBehaviour
 		 get { } //Length: 0
 	}
 
-	[Obsolete("Please use sortOrderPriority and renderOrderPriority", False)]
 	public virtual int priority
 	{
 		 get { } //Length: 8

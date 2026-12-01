@@ -1,6 +1,5 @@
 namespace System.Runtime.CompilerServices;
 
-[AttributeUsage(2304, Inherited = False)]
 public abstract class CustomConstantAttribute : Attribute
 {
 

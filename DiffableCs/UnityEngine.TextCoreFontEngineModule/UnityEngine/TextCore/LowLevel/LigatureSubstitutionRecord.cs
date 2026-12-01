@@ -1,14 +1,8 @@
 namespace UnityEngine.TextCore.LowLevel;
 
-[UsedByNativeCode]
-[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEngine.TextCoreTextEngineModule", "UnityEditor.TextCoreTextEngineModule"})]
-internal struct LigatureSubstitutionRecord : T
+internal struct LigatureSubstitutionRecord : PlayFabRequestEvent<RedeemMicrosoftStoreInventoryItemsRequest>
 {
-	[NativeName("componentGlyphs")]
-	[SerializeField]
 	private uint[] m_ComponentGlyphIDs; //Field offset: 0x0
-	[NativeName("ligatureGlyph")]
-	[SerializeField]
 	private uint m_LigatureGlyphID; //Field offset: 0x8
 
 	public uint[] componentGlyphIDs

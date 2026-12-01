@@ -2,7 +2,6 @@ namespace System.Net.WebSockets;
 
 internal sealed class ManagedWebSocket : WebSocket
 {
-	[CompilerGenerated]
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
@@ -16,7 +15,6 @@ internal sealed class ManagedWebSocket : WebSocket
 
 	}
 
-	[CompilerGenerated]
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
@@ -42,10 +40,9 @@ internal sealed class ManagedWebSocket : WebSocket
 
 	}
 
-	[CompilerGenerated]
 	private sealed class <>c__61`2
 	{
-		public static readonly <>c__61<TWebSocketReceiveResultGetter, TWebSocketReceiveResult> <>9; //Field offset: 0x0
+		public static readonly <>c__61<TWebSocketReceiveResult, TResult> <>9; //Field offset: 0x0
 		public static Action<object> <>9__61_0; //Field offset: 0x0
 
 		private static <>c__61`2() { }
@@ -56,8 +53,7 @@ internal sealed class ManagedWebSocket : WebSocket
 
 	}
 
-	[CompilerGenerated]
-	private struct <CloseAsyncPrivate>d__68 : T
+	private struct <CloseAsyncPrivate>d__68 : IEquatable<U>
 	{
 		public int <>1__state; //Field offset: 0x0
 		public AsyncTaskMethodBuilder <>t__builder; //Field offset: 0x8
@@ -70,13 +66,11 @@ internal sealed class ManagedWebSocket : WebSocket
 
 		private void MoveNext() { }
 
-		[DebuggerHidden]
 		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
-	[CompilerGenerated]
-	private struct <CloseWithReceiveErrorAndThrowAsync>d__66 : T3
+	private struct <CloseWithReceiveErrorAndThrowAsync>d__66 : T
 	{
 		public int <>1__state; //Field offset: 0x0
 		public AsyncTaskMethodBuilder <>t__builder; //Field offset: 0x8
@@ -88,13 +82,11 @@ internal sealed class ManagedWebSocket : WebSocket
 
 		private void MoveNext() { }
 
-		[DebuggerHidden]
 		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
-	[CompilerGenerated]
-	private struct <HandleReceivedCloseAsync>d__62 : T
+	private struct <HandleReceivedCloseAsync>d__62 : IEquatable<T>
 	{
 		public int <>1__state; //Field offset: 0x0
 		public AsyncTaskMethodBuilder <>t__builder; //Field offset: 0x8
@@ -107,13 +99,11 @@ internal sealed class ManagedWebSocket : WebSocket
 
 		private void MoveNext() { }
 
-		[DebuggerHidden]
 		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
-	[CompilerGenerated]
-	private struct <HandleReceivedPingPongAsync>d__64 : T
+	private struct <HandleReceivedPingPongAsync>d__64 : IEquatable<T>
 	{
 		public int <>1__state; //Field offset: 0x0
 		public AsyncTaskMethodBuilder <>t__builder; //Field offset: 0x8
@@ -125,13 +115,11 @@ internal sealed class ManagedWebSocket : WebSocket
 
 		private void MoveNext() { }
 
-		[DebuggerHidden]
 		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
-	[CompilerGenerated]
-	private struct <ReceiveAsyncPrivate>d__61`2 : T3
+	private struct <ReceiveAsyncPrivate>d__61`2 : T
 	{
 		public int <>1__state; //Field offset: 0x0
 		public AsyncValueTaskMethodBuilder<TWebSocketReceiveResult> <>t__builder; //Field offset: 0x0
@@ -147,13 +135,11 @@ internal sealed class ManagedWebSocket : WebSocket
 
 		private void MoveNext() { }
 
-		[DebuggerHidden]
 		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
-	[CompilerGenerated]
-	private struct <SendCloseFrameAsync>d__69 : T5
+	private struct <SendCloseFrameAsync>d__69 : T
 	{
 		public int <>1__state; //Field offset: 0x0
 		public AsyncTaskMethodBuilder <>t__builder; //Field offset: 0x8
@@ -167,13 +153,11 @@ internal sealed class ManagedWebSocket : WebSocket
 
 		private void MoveNext() { }
 
-		[DebuggerHidden]
 		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
-	[CompilerGenerated]
-	private struct <SendFrameFallbackAsync>d__56 : T
+	private struct <SendFrameFallbackAsync>d__56 : IEquatable<T>
 	{
 		public int <>1__state; //Field offset: 0x0
 		public AsyncTaskMethodBuilder <>t__builder; //Field offset: 0x8
@@ -188,13 +172,11 @@ internal sealed class ManagedWebSocket : WebSocket
 
 		private void MoveNext() { }
 
-		[DebuggerHidden]
 		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
-	[CompilerGenerated]
-	private struct <WaitForServerToCloseConnectionAsync>d__63 : T3
+	private struct <WaitForServerToCloseConnectionAsync>d__63 : T
 	{
 		public int <>1__state; //Field offset: 0x0
 		public AsyncTaskMethodBuilder <>t__builder; //Field offset: 0x8
@@ -206,13 +188,11 @@ internal sealed class ManagedWebSocket : WebSocket
 
 		private void MoveNext() { }
 
-		[DebuggerHidden]
 		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
-	[CompilerGenerated]
-	private struct <WaitForWriteTaskAsync>d__55 : T3
+	private struct <WaitForWriteTaskAsync>d__55 : T
 	{
 		public int <>1__state; //Field offset: 0x0
 		public AsyncTaskMethodBuilder <>t__builder; //Field offset: 0x8
@@ -222,7 +202,6 @@ internal sealed class ManagedWebSocket : WebSocket
 
 		private void MoveNext() { }
 
-		[DebuggerHidden]
 		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
@@ -230,7 +209,7 @@ internal sealed class ManagedWebSocket : WebSocket
 	private interface IWebSocketReceiveResultGetter`1
 	{
 
-		public TResult GetResult(int count, WebSocketMessageType messageType, bool endOfMessage, Nullable<WebSocketCloseStatus> closeStatus, string closeDescription) { }
+		public TWebSocketReceiveResultGetter GetResult(int count, WebSocketMessageType messageType, bool endOfMessage, Nullable<WebSocketCloseStatus> closeStatus, string closeDescription) { }
 
 	}
 
@@ -264,8 +243,7 @@ internal sealed class ManagedWebSocket : WebSocket
 
 	}
 
-	[IsReadOnly]
-	private struct WebSocketReceiveResultGetter : T
+	private struct WebSocketReceiveResultGetter : IEquatable<TKey>
 	{
 
 		public WebSocketReceiveResult GetResult(int count, WebSocketMessageType messageType, bool endOfMessage, Nullable<WebSocketCloseStatus> closeStatus, string closeDescription) { }
@@ -340,12 +318,10 @@ internal sealed class ManagedWebSocket : WebSocket
 
 	public override Task CloseAsync(WebSocketCloseStatus closeStatus, string statusDescription, CancellationToken cancellationToken) { }
 
-	[AsyncStateMachine(typeof(<CloseAsyncPrivate>d__68))]
 	private Task CloseAsyncPrivate(WebSocketCloseStatus closeStatus, string statusDescription, CancellationToken cancellationToken) { }
 
 	public override Task CloseOutputAsync(WebSocketCloseStatus closeStatus, string statusDescription, CancellationToken cancellationToken) { }
 
-	[AsyncStateMachine(typeof(<CloseWithReceiveErrorAndThrowAsync>d__66))]
 	private Task CloseWithReceiveErrorAndThrowAsync(WebSocketCloseStatus closeStatus, WebSocketError error, Exception innerException = null) { }
 
 	private static int CombineMaskBytes(Span<byte> buffer, int maskOffset) { }
@@ -360,7 +336,6 @@ internal sealed class ManagedWebSocket : WebSocket
 
 	private void DisposeCore() { }
 
-	[AsyncStateMachine(typeof(<EnsureBufferContainsAsync>d__71))]
 	private Task EnsureBufferContainsAsync(int minimumRequiredBytes, CancellationToken cancellationToken, bool throwOnPrematureClosure = null) { }
 
 	public override Nullable<WebSocketCloseStatus> get_CloseStatus() { }
@@ -373,29 +348,24 @@ internal sealed class ManagedWebSocket : WebSocket
 
 	private object get_StateUpdateLock() { }
 
-	[AsyncStateMachine(typeof(<HandleReceivedCloseAsync>d__62))]
 	private Task HandleReceivedCloseAsync(MessageHeader header, CancellationToken cancellationToken) { }
 
-	[AsyncStateMachine(typeof(<HandleReceivedPingPongAsync>d__64))]
 	private Task HandleReceivedPingPongAsync(MessageHeader header, CancellationToken cancellationToken) { }
 
 	private static bool IsValidCloseStatus(WebSocketCloseStatus closeStatus) { }
 
 	public override Task<WebSocketReceiveResult> ReceiveAsync(ArraySegment<byte> buffer, CancellationToken cancellationToken) { }
 
-	[AsyncStateMachine(typeof(<ReceiveAsyncPrivate>d__61`2))]
-	private ValueTask<TWebSocketReceiveResult> ReceiveAsyncPrivate(Memory<byte> payloadBuffer, CancellationToken cancellationToken, TWebSocketReceiveResultGetter resultGetter = null) { }
+	private ValueTask<TResult> ReceiveAsyncPrivate(Memory<byte> payloadBuffer, CancellationToken cancellationToken, T resultGetter = null) { }
 
 	private void ReleaseSendBuffer() { }
 
 	public override Task SendAsync(ArraySegment<byte> buffer, WebSocketMessageType messageType, bool endOfMessage, CancellationToken cancellationToken) { }
 
-	[AsyncStateMachine(typeof(<SendCloseFrameAsync>d__69))]
 	private Task SendCloseFrameAsync(WebSocketCloseStatus closeStatus, string closeStatusDescription, CancellationToken cancellationToken) { }
 
 	private ValueTask SendFrameAsync(MessageOpcode opcode, bool endOfMessage, ReadOnlyMemory<byte> payloadBuffer, CancellationToken cancellationToken) { }
 
-	[AsyncStateMachine(typeof(<SendFrameFallbackAsync>d__56))]
 	private Task SendFrameFallbackAsync(MessageOpcode opcode, bool endOfMessage, ReadOnlyMemory<byte> payloadBuffer, CancellationToken cancellationToken) { }
 
 	private ValueTask SendFrameLockAcquiredNonCancelableAsync(MessageOpcode opcode, bool endOfMessage, ReadOnlyMemory<byte> payloadBuffer) { }
@@ -416,10 +386,8 @@ internal sealed class ManagedWebSocket : WebSocket
 
 	private Task ValidateAndReceiveAsync(Task receiveTask, byte[] buffer, CancellationToken cancellationToken) { }
 
-	[AsyncStateMachine(typeof(<WaitForServerToCloseConnectionAsync>d__63))]
 	private Task WaitForServerToCloseConnectionAsync(CancellationToken cancellationToken) { }
 
-	[AsyncStateMachine(typeof(<WaitForWriteTaskAsync>d__55))]
 	private Task WaitForWriteTaskAsync(ValueTask writeTask) { }
 
 	private int WriteFrameToSendBuffer(MessageOpcode opcode, bool endOfMessage, ReadOnlySpan<byte> payloadBuffer) { }

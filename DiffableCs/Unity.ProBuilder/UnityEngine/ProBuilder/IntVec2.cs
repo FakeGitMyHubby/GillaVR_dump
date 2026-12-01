@@ -1,6 +1,6 @@
 namespace UnityEngine.ProBuilder;
 
-internal struct IntVec2 : T
+internal struct IntVec2 : List<ScorecardDataRow>
 {
 	public Vector2 value; //Field offset: 0x0
 

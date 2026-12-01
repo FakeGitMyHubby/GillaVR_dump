@@ -1,7 +1,6 @@
 namespace Fusion;
 
-[IsReadOnly]
-public struct MetaConstant142 : T
+public struct MetaConstant142 : Nullable<JsonSchemaType>
 {
 
 	public int ExpectedSize

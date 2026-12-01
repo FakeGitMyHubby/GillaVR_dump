@@ -1,8 +1,7 @@
 namespace Mono.Http;
 
-internal class NtlmClient : T1
+internal class NtlmClient : IEnumerator<ParsedPathComponent>
 {
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass6_0
 	{
 		public MonoLocalCertificateSelectionCallback callback; //Field offset: 0x10

@@ -1,24 +1,24 @@
 namespace System;
 
-public struct ValueTuple`4 : TKey, T, TKey, T, T, T, TInitDelegate
+public struct ValueTuple`4 : ICollection<int>, T, ICollection<Leaderboard>, T, ICollection<ulong>, T, IComparable<T>
 {
-	public T1 Item1; //Field offset: 0x0
-	public T2 Item2; //Field offset: 0x0
-	public T3 Item3; //Field offset: 0x0
-	public T4 Item4; //Field offset: 0x0
+	public T2 Item1; //Field offset: 0x0
+	public T3 Item2; //Field offset: 0x0
+	public T1 Item3; //Field offset: 0x0
+	public T2 Item4; //Field offset: 0x0
 
 	private int System.Runtime.CompilerServices.ITuple.Length
 	{
 		 get { } //Length: 8
 	}
 
-	public ValueTuple`4(T1 item1, T2 item2, T3 item3, T4 item4) { }
+	public ValueTuple`4(T2 item1, T3 item2, T1 item3, T2 item4) { }
 
-	public int CompareTo(ValueTuple<T1, T2, T3, T4> other) { }
+	public int CompareTo(ValueTuple<T2, T3, T1, T2> other) { }
 
 	public override bool Equals(object obj) { }
 
-	public bool Equals(ValueTuple<T1, T2, T3, T4> other) { }
+	public bool Equals(ValueTuple<T2, T3, T1, T2> other) { }
 
 	public override int GetHashCode() { }
 

@@ -1,7 +1,6 @@
 namespace Fusion;
 
-[IsReadOnly]
-public struct MetaConstant41 : IEnumerable<FaceRebuildData>
+public struct MetaConstant41 : T
 {
 
 	public int ExpectedSize

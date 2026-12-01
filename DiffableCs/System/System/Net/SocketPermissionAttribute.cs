@@ -1,6 +1,5 @@
 namespace System.Net;
 
-[AttributeUsage(109, AllowMultiple = True, Inherited = False)]
 public sealed class SocketPermissionAttribute : CodeAccessSecurityAttribute
 {
 	private string m_access; //Field offset: 0x18

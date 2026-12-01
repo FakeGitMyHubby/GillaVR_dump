@@ -2,7 +2,6 @@ namespace TMPro;
 
 public class TMP_ResourceManager
 {
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass9_0
 	{
 		public Material stencilMaterial; //Field offset: 0x10

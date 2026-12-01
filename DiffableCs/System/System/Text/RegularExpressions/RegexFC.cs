@@ -4,14 +4,11 @@ internal sealed class RegexFC
 {
 	private RegexCharClass _cc; //Field offset: 0x10
 	public bool _nullable; //Field offset: 0x18
-	[CompilerGenerated]
 	private bool <CaseInsensitive>k__BackingField; //Field offset: 0x19
 
 	public bool CaseInsensitive
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		private set { } //Length: 8
 	}
 
@@ -23,12 +20,10 @@ internal sealed class RegexFC
 
 	public bool AddFC(RegexFC fc, bool concatenate) { }
 
-	[CompilerGenerated]
 	public bool get_CaseInsensitive() { }
 
 	public string GetFirstChars(CultureInfo culture) { }
 
-	[CompilerGenerated]
 	private void set_CaseInsensitive(bool value) { }
 
 }

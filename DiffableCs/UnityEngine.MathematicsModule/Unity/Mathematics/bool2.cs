@@ -1,9 +1,6 @@
 namespace Unity.Mathematics;
 
-[DebuggerTypeProxy(typeof(DebuggerProxy))]
-[DefaultMember("Item")]
-[Il2CppEagerStaticClassConstruction]
-public struct bool2 : IEquatable<U>
+public struct bool2 : T
 {
 	internal struct LongDoubleUnion
 	{

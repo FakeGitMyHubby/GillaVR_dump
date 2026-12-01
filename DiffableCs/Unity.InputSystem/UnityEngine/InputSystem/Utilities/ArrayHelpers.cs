@@ -1,9 +1,7 @@
 namespace UnityEngine.InputSystem.Utilities;
 
-[Extension]
 internal static class ArrayHelpers
 {
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass33_0`1
 	{
 		public TValue secondValue; //Field offset: 0x0
@@ -14,7 +12,6 @@ internal static class ArrayHelpers
 
 	}
 
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass34_0`1
 	{
 		public IEqualityComparer<TValue> comparer; //Field offset: 0x0
@@ -23,7 +20,7 @@ internal static class ArrayHelpers
 
 	}
 
-	private struct Enumerator : Action<T>, T, Action<T>
+	private struct Enumerator : T, IList<DelaunayTriangle>, T
 	{
 		private readonly InputActionTrace m_Trace; //Field offset: 0x0
 		private readonly ActionEvent* m_Buffer; //Field offset: 0x8
@@ -60,7 +57,7 @@ internal static class ArrayHelpers
 
 	public static int Append(ref TValue[] array, IEnumerable<TValue> values) { }
 
-	public static int AppendListWithCapacity(ref TValue[] array, ref int length, TValues values, int capacityIncrement = null) { }
+	public static int AppendListWithCapacity(ref TValue[] array, ref int length, TValue values, int capacityIncrement = null) { }
 
 	public static int AppendToImmutable(ref TValue[] array, TValue[] values) { }
 
@@ -68,26 +65,20 @@ internal static class ArrayHelpers
 
 	public static int AppendWithCapacity(ref NativeArray<TValue> array, ref int count, TValue value, int capacityIncrement = null, Allocator allocator = null) { }
 
-	[Extension]
 	public static void Clear(TValue[] array, ref int count) { }
 
-	[Extension]
 	public static void Clear(TValue[] array) { }
 
-	[Extension]
 	public static void Clear(TValue[] array, int count) { }
 
 	public static TValue[] Clone(TValue[] array) { }
 
 	public static bool Contains(TValue[] array, TValue value) { }
 
-	[Extension]
 	public static bool ContainsReference(TFirst[] array, int startIndex, int count, TSecond value) { }
 
-	[Extension]
-	public static bool ContainsReference(TFirst[] array, int count, TSecond value) { }
+	public static bool ContainsReference(TValue[] array, int count, TValue value) { }
 
-	[Extension]
 	public static bool ContainsReference(TValue[] array, TValue value) { }
 
 	public static TValue[] Copy(TValue[] array) { }
@@ -104,7 +95,6 @@ internal static class ArrayHelpers
 
 	public static void EraseAtWithCapacity(NativeArray<TValue> array, ref int count, int index) { }
 
-	[Extension]
 	public static void EraseAtWithCapacity(TValue[] array, ref int count, int index) { }
 
 	public static void EraseSliceWithCapacity(ref TValue[] array, ref int length, int index, int count) { }
@@ -117,55 +107,46 @@ internal static class ArrayHelpers
 
 	public static int GrowWithCapacity(ref NativeArray<TValue> array, ref int count, int growBy, int capacityIncrement = null, Allocator allocator = null) { }
 
-	[Extension]
 	public static bool HaveDuplicateReferences(TFirst[] first, int index, int count) { }
 
-	public static bool HaveEqualElements(TValue[] first, TValue[] second, int count = null) { }
+	public static bool HaveEqualElements(TSecond[] first, TSecond[] second, int count = null) { }
 
-	[Extension]
 	public static int IndexOf(TValue[] array, Predicate<TValue> predicate) { }
 
-	public static int IndexOf(TValue[] array, TValue value, int startIndex = null, int count = null) { }
+	public static int IndexOf(TFirst[] array, TFirst value, int startIndex = null, int count = null) { }
 
-	[Extension]
 	public static int IndexOf(TValue[] array, Predicate<TValue> predicate, int startIndex = null, int count = null) { }
 
-	[Extension]
-	public static int IndexOfReference(TFirst[] array, TSecond value, int count = null) { }
+	public static int IndexOfReference(TValue[] array, TValue value, int count = null) { }
 
-	[Extension]
 	public static int IndexOfReference(TFirst[] array, TSecond value, int startIndex, int count) { }
 
-	[Extension]
-	public static int IndexOfValue(TValue[] array, TValue value, int startIndex = null, int count = null) { }
+	public static int IndexOfValue(TFirst[] array, TFirst value, int startIndex = null, int count = null) { }
 
-	public static void InsertAt(ref TValue[] array, int index, TValue value) { }
+	public static void InsertAt(ref TValues[] array, int index, TValues value) { }
 
 	public static void InsertAtWithCapacity(ref TValue[] array, ref int count, int index, TValue value, int capacityIncrement = null) { }
 
 	public static TValue[] Join(TValue value, TValue[] values) { }
 
-	[Extension]
 	public static int LengthSafe(TValue[] array) { }
 
 	public static TValue[] Merge(TValue[] first, TValue[] second) { }
 
 	public static TValue[] Merge(TValue[] first, TValue[] second, IEqualityComparer<TValue> comparer) { }
 
-	public static void MoveSlice(TValue[] array, int sourceIndex, int destinationIndex, int count) { }
+	public static void MoveSlice(TNew[] array, int sourceIndex, int destinationIndex, int count) { }
 
 	public static void PutAtIfNotSet(ref TValue[] array, int index, Func<TValue> valueFn) { }
 
-	public static void Resize(ref NativeArray<TValue> array, int newSize, Allocator allocator) { }
+	public static void Resize(ref NativeArray<TSecond> array, int newSize, Allocator allocator) { }
 
-	public static TNew[] Select(TOld[] array, Func<TOld, TNew> converter) { }
+	public static TValue[] Select(TValue[] array, Func<TValue, TValue> converter) { }
 
-	private static void Swap(ref TValue first, ref TValue second) { }
+	private static void Swap(ref TOld first, ref TOld second) { }
 
-	[Extension]
 	public static void SwapElements(TValue[] array, int index1, int index2) { }
 
-	[Extension]
 	public static void SwapElements(NativeArray<TValue> array, int index1, int index2) { }
 
 }

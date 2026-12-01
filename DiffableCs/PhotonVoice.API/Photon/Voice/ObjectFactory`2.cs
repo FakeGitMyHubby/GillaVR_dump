@@ -1,15 +1,15 @@
 namespace Photon.Voice;
 
-public interface ObjectFactory`2 : T
+public interface ObjectFactory`2 : ParallelForJobStruct<TessellationJob>
 {
 
-	public bool Free(TType obj) { }
+	public bool Free(T obj) { }
 
-	public bool Free(TType obj, TInfo info) { }
+	public bool Free(T obj, T info) { }
 
-	public TType New() { }
+	public T New() { }
 
-	public TType New(TInfo info) { }
+	public T New(T info) { }
 
 }
 

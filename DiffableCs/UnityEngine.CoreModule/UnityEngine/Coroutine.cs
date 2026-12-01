@@ -1,10 +1,7 @@
 namespace UnityEngine;
 
-[NativeHeader("Runtime/Mono/Coroutine.h")]
-[RequiredByNativeCode]
 public sealed class Coroutine : YieldInstruction
 {
-	[CompilerGenerated]
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
@@ -26,7 +23,6 @@ public sealed class Coroutine : YieldInstruction
 
 	protected override void Finalize() { }
 
-	[FreeFunction("Coroutine::CleanupCoroutineGC", True)]
 	private static void ReleaseCoroutine(nint ptr) { }
 
 }

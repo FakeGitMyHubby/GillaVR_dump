@@ -2,7 +2,7 @@ namespace System.ComponentModel;
 
 internal sealed class ReflectTypeDescriptionProvider : TypeDescriptionProvider
 {
-	private class Site : T3, T
+	private class Site : IEquatable<T>, T
 	{
 		private IComponent component; //Field offset: 0x10
 		private Container container; //Field offset: 0x18

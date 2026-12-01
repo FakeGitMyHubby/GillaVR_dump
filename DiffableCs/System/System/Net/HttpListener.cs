@@ -1,6 +1,6 @@
 namespace System.Net;
 
-public sealed class HttpListener : T4
+public sealed class HttpListener : T
 {
 	private enum LineState : int
 	{
@@ -46,7 +46,6 @@ public sealed class HttpListener : T4
 		 get { } //Length: 24
 	}
 
-	[MonoTODO("not used anywhere in the implementation")]
 	public ExtendedProtectionPolicy ExtendedProtectionPolicy
 	{
 		 get { } //Length: 8
@@ -86,13 +85,11 @@ public sealed class HttpListener : T4
 		 set { } //Length: 44
 	}
 
-	[MonoTODO]
 	public HttpListenerTimeoutManager TimeoutManager
 	{
 		 get { } //Length: 56
 	}
 
-	[MonoTODO("Support for NTLM needs some loving.")]
 	public bool UnsafeConnectionNtlmAuthentication
 	{
 		 get { } //Length: 8

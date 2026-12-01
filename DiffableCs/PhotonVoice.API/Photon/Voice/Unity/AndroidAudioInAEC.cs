@@ -1,8 +1,8 @@
 namespace Photon.Voice.Unity;
 
-public class AndroidAudioInAEC : IEnumerator<InputControl>, T, IEnumerator<InputEventPtr>, T
+public class AndroidAudioInAEC : T, PlayFabRequestEvent<ChangeMemberRoleRequest>, T, PlayFabRequestEvent<ConfigurePSNEventStreamsRequest>
 {
-	private class LBCLogger : T
+	private class LBCLogger : PlayFabRequestEvent<CancelTradeRequest>
 	{
 		private Realtime5Transport lbt; //Field offset: 0x10
 
@@ -24,7 +24,6 @@ public class AndroidAudioInAEC : IEnumerator<InputControl>, T, IEnumerator<Input
 	private ILogger logger; //Field offset: 0x20
 	private int audioInSampleRate; //Field offset: 0x28
 	private DataCallback callback; //Field offset: 0x30
-	[CompilerGenerated]
 	private string <Error>k__BackingField; //Field offset: 0x38
 
 	public int Channels
@@ -34,9 +33,7 @@ public class AndroidAudioInAEC : IEnumerator<InputControl>, T, IEnumerator<Input
 
 	public string Error
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		private set { } //Length: 8
 	}
 
@@ -51,14 +48,12 @@ public class AndroidAudioInAEC : IEnumerator<InputControl>, T, IEnumerator<Input
 
 	public int get_Channels() { }
 
-	[CompilerGenerated]
 	public string get_Error() { }
 
 	public int get_SamplingRate() { }
 
 	public void Reset() { }
 
-	[CompilerGenerated]
 	private void set_Error(string value) { }
 
 	public void SetCallback(Action<short[]> callback, ObjectFactory<short[], int> bufferFactory, int optimalFrameSize) { }

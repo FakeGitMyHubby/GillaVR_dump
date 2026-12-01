@@ -2,7 +2,6 @@ namespace UnityEngine.Playables;
 
 public struct PlayableBinding
 {
-	[Flags]
 	internal enum Flags : int
 	{
 		Evaluate = null,

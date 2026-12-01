@@ -1,6 +1,6 @@
 namespace UnityEngine.EventSystems;
 
-public interface IUpdateSelectedHandler : IEnumerable<TKey>
+public interface IUpdateSelectedHandler : T
 {
 
 	public void OnUpdateSelected(BaseEventData eventData) { }

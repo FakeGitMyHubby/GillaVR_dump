@@ -1,6 +1,6 @@
 namespace System.ComponentModel;
 
-public abstract class License : T2
+public abstract class License : IEqualityComparer<StunServer>
 {
 
 	public abstract string LicenseKey

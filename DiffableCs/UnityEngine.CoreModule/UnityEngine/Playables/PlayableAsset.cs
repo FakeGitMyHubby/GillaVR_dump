@@ -1,7 +1,5 @@
 namespace UnityEngine.Playables;
 
-[AssetFileNameExtension("playable", new IL2CPP_TYPE_STRING[] {})]
-[RequiredByNativeCode]
 public abstract class PlayableAsset : ScriptableObject
 {
 
@@ -23,10 +21,8 @@ public abstract class PlayableAsset : ScriptableObject
 
 	public virtual IEnumerable<PlayableBinding> get_outputs() { }
 
-	[RequiredByNativeCode]
 	internal static void Internal_CreatePlayable(PlayableAsset asset, PlayableGraph graph, GameObject go, nint ptr) { }
 
-	[RequiredByNativeCode]
 	internal static void Internal_GetPlayableAssetDuration(PlayableAsset asset, nint ptrToDouble) { }
 
 }

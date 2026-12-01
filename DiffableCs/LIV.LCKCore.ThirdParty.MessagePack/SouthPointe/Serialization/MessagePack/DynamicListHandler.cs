@@ -1,6 +1,6 @@
 namespace SouthPointe.Serialization.MessagePack;
 
-public class DynamicListHandler : IEquatable<T>
+public class DynamicListHandler : T
 {
 	private readonly SerializationContext context; //Field offset: 0x10
 	private readonly Type innerType; //Field offset: 0x18

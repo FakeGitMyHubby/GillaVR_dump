@@ -7,31 +7,23 @@ public class XmlSchemaComplexContentRestriction : XmlSchemaContent
 	private XmlSchemaAnyAttribute anyAttribute; //Field offset: 0x60
 	private XmlQualifiedName baseTypeName; //Field offset: 0x68
 
-	[XmlElement("anyAttribute")]
 	public XmlSchemaAnyAttribute AnyAttribute
 	{
 		 get { } //Length: 8
 		 set { } //Length: 8
 	}
 
-	[XmlElement("attribute", typeof(XmlSchemaAttribute))]
-	[XmlElement("attributeGroup", typeof(XmlSchemaAttributeGroupRef))]
 	public XmlSchemaObjectCollection Attributes
 	{
 		 get { } //Length: 8
 	}
 
-	[XmlAttribute("base")]
 	public XmlQualifiedName BaseTypeName
 	{
 		 get { } //Length: 8
 		 set { } //Length: 160
 	}
 
-	[XmlElement("group", typeof(XmlSchemaGroupRef))]
-	[XmlElement("choice", typeof(XmlSchemaChoice))]
-	[XmlElement("all", typeof(XmlSchemaAll))]
-	[XmlElement("sequence", typeof(XmlSchemaSequence))]
 	public XmlSchemaParticle Particle
 	{
 		 get { } //Length: 8

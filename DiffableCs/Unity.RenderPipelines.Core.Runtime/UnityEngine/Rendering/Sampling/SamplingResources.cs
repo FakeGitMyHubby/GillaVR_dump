@@ -1,8 +1,7 @@
 namespace UnityEngine.Rendering.Sampling;
 
-internal sealed class SamplingResources : T9
+internal sealed class SamplingResources : T
 {
-	[CompilerGenerated]
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0

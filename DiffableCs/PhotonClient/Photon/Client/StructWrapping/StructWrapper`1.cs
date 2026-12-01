@@ -2,18 +2,14 @@ namespace Photon.Client.StructWrapping;
 
 public class StructWrapper`1 : StructWrapper
 {
-	internal static StructWrapperPool<T> staticPool; //Field offset: 0x0
-	[CompilerGenerated]
-	[DebuggerBrowsable(0)]
-	private StructWrapperPool<T> <ReturnPool>k__BackingField; //Field offset: 0x0
+	internal static StructWrapperPool<K> staticPool; //Field offset: 0x0
+	private StructWrapperPool<K> <ReturnPool>k__BackingField; //Field offset: 0x0
 	internal Pooling pooling; //Field offset: 0x0
-	internal T value; //Field offset: 0x0
+	internal K value; //Field offset: 0x0
 
-	public StructWrapperPool<T> ReturnPool
+	public StructWrapperPool<K> ReturnPool
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		internal set { } //Length: 8
 	}
 
@@ -29,27 +25,25 @@ public class StructWrapper`1 : StructWrapper
 
 	public override void Dispose() { }
 
-	[CompilerGenerated]
-	public StructWrapperPool<T> get_ReturnPool() { }
+	public StructWrapperPool<K> get_ReturnPool() { }
 
-	public static StructWrapper<T> op_Implicit(T value) { }
+	public static StructWrapper<K> op_Implicit(K value) { }
 
-	public T Peek() { }
+	public K Peek() { }
 
-	public StructWrapper<T> Poke(byte value) { }
+	public StructWrapper<K> Poke(byte value) { }
 
-	public StructWrapper<T> Poke(bool value) { }
+	public StructWrapper<K> Poke(bool value) { }
 
-	public StructWrapper<T> Poke(T value) { }
+	public StructWrapper<K> Poke(K value) { }
 
-	[CompilerGenerated]
-	internal void set_ReturnPool(StructWrapperPool<T> value) { }
+	internal void set_ReturnPool(StructWrapperPool<K> value) { }
 
 	public override string ToString() { }
 
 	public override string ToString(bool writeTypeInfo) { }
 
-	public T Unwrap() { }
+	public K Unwrap() { }
 
 }
 

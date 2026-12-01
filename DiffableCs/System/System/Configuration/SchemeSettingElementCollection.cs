@@ -1,7 +1,5 @@
 namespace System.Configuration;
 
-[ConfigurationCollection(typeof(SchemeSettingElement), CollectionType = 1, AddItemName = "add", ClearItemsName = "clear", RemoveItemName = "remove")]
-[DefaultMember("Item")]
 public sealed class SchemeSettingElementCollection : ConfigurationElementCollection
 {
 

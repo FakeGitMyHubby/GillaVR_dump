@@ -1,6 +1,5 @@
 namespace Liv.Lck.UI;
 
-[CreateAssetMenu(fileName = "LckButtonColors", menuName = "LIV/LCK/LCK Button Colors", order = 0)]
 public class LckButtonColors : ScriptableObject
 {
 	public Color NormalColor; //Field offset: 0x18

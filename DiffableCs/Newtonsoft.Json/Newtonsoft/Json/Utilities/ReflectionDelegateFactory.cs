@@ -1,7 +1,5 @@
 namespace Newtonsoft.Json.Utilities;
 
-[Nullable(0)]
-[NullableContext(1)]
 internal abstract class ReflectionDelegateFactory
 {
 
@@ -9,7 +7,7 @@ internal abstract class ReflectionDelegateFactory
 
 	public abstract Func<T> CreateDefaultConstructor(Type type) { }
 
-	public Func<T, object> CreateGet(MemberInfo memberInfo) { }
+	public Func<TResult, object> CreateGet(MemberInfo memberInfo) { }
 
 	public abstract Func<T, object> CreateGet(PropertyInfo propertyInfo) { }
 

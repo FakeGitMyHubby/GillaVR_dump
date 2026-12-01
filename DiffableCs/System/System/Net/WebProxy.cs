@@ -1,6 +1,6 @@
 namespace System.Net;
 
-public class WebProxy : T4, T, T4
+public class WebProxy : T, IEquatable<T>, T
 {
 	private bool _UseRegistry; //Field offset: 0x10
 	private bool _BypassOnLocal; //Field offset: 0x11
@@ -113,7 +113,6 @@ public class WebProxy : T4, T, T4
 
 	public bool get_UseDefaultCredentials() { }
 
-	[Obsolete("This method has been deprecated. Please use the proxy selected for you by default. http://go.microsoft.com/fwlink/?linkid=14202")]
 	public static WebProxy GetDefaultProxy() { }
 
 	protected virtual void GetObjectData(SerializationInfo serializationInfo, StreamingContext streamingContext) { }

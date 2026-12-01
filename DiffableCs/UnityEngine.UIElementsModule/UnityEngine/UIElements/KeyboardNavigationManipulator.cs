@@ -19,7 +19,6 @@ public class KeyboardNavigationManipulator : Manipulator
 
 	public KeyboardNavigationManipulator(Action<KeyboardNavigationOperation, EventBase> action) { }
 
-	[CompilerGenerated]
 	internal static KeyboardNavigationOperation <OnKeyDown>g__GetOperation|4_0(ref <>c__DisplayClass4_0 unnamed_param_0) { }
 
 	private void Invoke(KeyboardNavigationOperation operation, EventBase evt) { }

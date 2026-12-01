@@ -1,7 +1,6 @@
 namespace UnityEngine.Rendering.RenderGraphModule;
 
-[IsReadOnly]
-internal struct ResourceHandle : T
+internal struct ResourceHandle : IEquatable<VolumeParameter<TextureGradient>>
 {
 	private const uint kIndexMask = null; //Field offset: 0x0
 	private const uint kVersionMask = null; //Field offset: 0x0

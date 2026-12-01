@@ -1,7 +1,5 @@
 namespace System.Runtime.Serialization;
 
-[ComVisible(True)]
-[IsReadOnly]
 public struct StreamingContext
 {
 	internal readonly object m_additionalContext; //Field offset: 0x0

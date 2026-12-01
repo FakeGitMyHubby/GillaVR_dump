@@ -1,11 +1,9 @@
 namespace Fusion.Sockets;
 
-[GenerateIntrusiveLinkedList("_node", FreeMethod = "FusionUnsafe.Free")]
 internal struct NetDelayedPacket
 {
 	private class DebuggerProxy
 	{
-		[DebuggerBrowsable(3)]
 		public readonly NetDelayedPacket*[] Items; //Field offset: 0x10
 
 		public DebuggerProxy(List list) { }

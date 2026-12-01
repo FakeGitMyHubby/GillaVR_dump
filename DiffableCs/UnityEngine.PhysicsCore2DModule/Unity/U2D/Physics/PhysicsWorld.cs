@@ -1,10 +1,7 @@
 namespace Unity.U2D.Physics;
 
-[IsReadOnly]
-[MovedFrom(True, "UnityEngine.LowLevelPhysics2D", "UnityEngine.Physics2DModule", null)]
-public struct PhysicsWorld : IEquatable<T>
+public struct PhysicsWorld : T
 {
-	[DefaultMember("Item")]
 	private struct ConstraintGraphArray
 	{
 		public Color graphConstraint0; //Field offset: 0x0
@@ -42,7 +39,6 @@ public struct PhysicsWorld : IEquatable<T>
 		Average = null,
 	}
 
-	[Flags]
 	public enum DrawFillOptions : int
 	{
 		Interior = null,
@@ -51,7 +47,6 @@ public struct PhysicsWorld : IEquatable<T>
 		All = null,
 	}
 
-	[Flags]
 	public enum DrawOptions : int
 	{
 		Off = null,
@@ -74,10 +69,8 @@ public struct PhysicsWorld : IEquatable<T>
 		DefaultSelected = null,
 	}
 
-	[IsReadOnly]
 	public struct DrawResults
 	{
-		[IsReadOnly]
 		public struct CapsuleGeometryElement
 		{
 			public readonly PhysicsTransform transform; //Field offset: 0x0
@@ -91,7 +84,6 @@ public struct PhysicsWorld : IEquatable<T>
 
 		}
 
-		[IsReadOnly]
 		public struct CircleGeometryElement
 		{
 			public readonly PhysicsTransform transform; //Field offset: 0x0
@@ -104,7 +96,6 @@ public struct PhysicsWorld : IEquatable<T>
 
 		}
 
-		[IsReadOnly]
 		public struct LineElement
 		{
 			public readonly PhysicsTransform transform; //Field offset: 0x0
@@ -116,7 +107,6 @@ public struct PhysicsWorld : IEquatable<T>
 
 		}
 
-		[IsReadOnly]
 		public struct PolygonGeometryElement
 		{
 			public readonly PhysicsTransform transform; //Field offset: 0x0
@@ -190,7 +180,6 @@ public struct PhysicsWorld : IEquatable<T>
 
 	}
 
-	[Flags]
 	public enum IgnoreFilter : int
 	{
 		None = null,
@@ -228,7 +217,6 @@ public struct PhysicsWorld : IEquatable<T>
 		Update = null,
 	}
 
-	[Flags]
 	public enum TransformChangeReason : int
 	{
 		WorldPosition = null,
@@ -252,14 +240,10 @@ public struct PhysicsWorld : IEquatable<T>
 		Custom = null,
 	}
 
-	public struct TransformPlaneCustom : T
+	public struct TransformPlaneCustom : PlayFabRequestEvent<GetPlayerTagsRequest>
 	{
-		[SerializeField]
 		internal Vector3 m_Translate; //Field offset: 0x0
-		[SerializeField]
 		internal Vector3 m_Rotate; //Field offset: 0xC
-		[Range(0.001, 10)]
-		[SerializeField]
 		internal float m_Scale; //Field offset: 0x18
 		private Matrix4x4 m_ToCustom; //Field offset: 0x1C
 		private Matrix4x4 m_FromCustom; //Field offset: 0x5C
@@ -267,7 +251,6 @@ public struct PhysicsWorld : IEquatable<T>
 
 		public Matrix4x4 toCustom
 		{
-			[IsReadOnly]
 			 get { } //Length: 28
 		}
 
@@ -275,13 +258,10 @@ public struct PhysicsWorld : IEquatable<T>
 
 		private void CalculatePlaneCustom() { }
 
-		[IsReadOnly]
 		public Matrix4x4 get_toCustom() { }
 
-		[IsReadOnly]
 		internal void PlaneProjection(in PhysicsTransform physicsTransform, out Vector3 position, out Quaternion rotation) { }
 
-		[IsReadOnly]
 		public Vector3 ToPosition(Vector2 position) { }
 
 		private void UnityEngine.ISerializationCallbackReceiver.OnAfterDeserialize() { }
@@ -308,20 +288,10 @@ public struct PhysicsWorld : IEquatable<T>
 
 	public struct WorldCapacity
 	{
-		[Min(0)]
-		[SerializeField]
 		private int m_StaticShapeCount; //Field offset: 0x0
-		[Min(0)]
-		[SerializeField]
 		private int m_DynamicShapeCount; //Field offset: 0x4
-		[Min(0)]
-		[SerializeField]
 		private int m_StaticBodyCount; //Field offset: 0x8
-		[Min(0)]
-		[SerializeField]
 		private int m_DynamicBodyCount; //Field offset: 0xC
-		[Min(0)]
-		[SerializeField]
 		private int m_ContactCount; //Field offset: 0x10
 
 	}

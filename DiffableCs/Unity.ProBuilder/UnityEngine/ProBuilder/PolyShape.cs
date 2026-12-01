@@ -1,14 +1,7 @@
 namespace UnityEngine.ProBuilder;
 
-[AddComponentMenu(null)]
-[DisallowMultipleComponent]
-[ExcludeFromObjectFactory]
-[ExcludeFromPreset]
-[HelpURL("https://docs.unity3d.com/Packages/com.unity.probuilder@latest")]
-[ProGridsConditionalSnap]
 public sealed class PolyShape : MonoBehaviour
 {
-	[CompilerGenerated]
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
@@ -25,19 +18,10 @@ public sealed class PolyShape : MonoBehaviour
 	private const string k_HelpUrl = null; //Field offset: 0x0
 	private const string k_IconPath = null; //Field offset: 0x0
 	private ProBuilderMesh m_Mesh; //Field offset: 0x20
-	[FormerlySerializedAs("points")]
-	[SerializeField]
 	internal List<Vector3> m_Points; //Field offset: 0x28
-	[FormerlySerializedAs("extrude")]
-	[SerializeField]
 	private float m_Extrude; //Field offset: 0x30
-	[FormerlySerializedAs("polyEditMode")]
-	[SerializeField]
 	private PolyEditMode m_EditMode; //Field offset: 0x34
-	[FormerlySerializedAs("flipNormals")]
-	[SerializeField]
 	private bool m_FlipNormals; //Field offset: 0x38
-	[SerializeField]
 	internal bool isOnGrid; //Field offset: 0x39
 
 	public ReadOnlyCollection<Vector3> controlPoints

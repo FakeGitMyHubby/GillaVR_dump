@@ -1,6 +1,5 @@
 namespace System.Collections.Generic;
 
-[DefaultMember("Item")]
 internal struct ArrayBuilder`1
 {
 	private T[] _array; //Field offset: 0x0

@@ -2,8 +2,7 @@ namespace System.IO;
 
 public abstract class TextReader : MarshalByRefObject, T
 {
-	[CompilerGenerated]
-	private struct <FlushAsyncInternal>d__74 : TKey
+	private struct <FlushAsyncInternal>d__74 : IEnumerable<Material>
 	{
 		public int <>1__state; //Field offset: 0x0
 		public AsyncTaskMethodBuilder <>t__builder; //Field offset: 0x8
@@ -23,7 +22,6 @@ public abstract class TextReader : MarshalByRefObject, T
 
 		private void MoveNext() { }
 
-		[DebuggerHidden]
 		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}

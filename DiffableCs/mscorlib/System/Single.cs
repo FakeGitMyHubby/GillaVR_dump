@@ -1,7 +1,6 @@
 namespace System;
 
-[IsReadOnly]
-public struct float : T, PassData, T, Type, T, DescType
+public struct float : T, HashSet<Mesh>, T, HashSet<PlayerRef>, T, HashSet<PlayerRef>
 {
 	private readonly float m_value; //Field offset: 0x0
 
@@ -17,22 +16,16 @@ public struct float : T, PassData, T, Type, T, DescType
 
 	public TypeCode GetTypeCode() { }
 
-	[NonVersionable]
 	public static bool IsFinite(float f) { }
 
-	[NonVersionable]
 	public static bool IsInfinity(float f) { }
 
-	[NonVersionable]
 	public static bool IsNaN(float f) { }
 
-	[NonVersionable]
 	public static bool IsNegative(float f) { }
 
-	[NonVersionable]
 	public static bool IsNegativeInfinity(float f) { }
 
-	[NonVersionable]
 	public static bool IsPositiveInfinity(float f) { }
 
 	public static float Parse(string s, IFormatProvider provider) { }

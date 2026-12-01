@@ -1,6 +1,6 @@
 namespace UnityEngine.Rendering;
 
-public struct SortingLayerRange : AlignOfHelper<UnsafeList<Block>>
+public struct SortingLayerRange : T
 {
 	private short m_LowerBound; //Field offset: 0x0
 	private short m_UpperBound; //Field offset: 0x2

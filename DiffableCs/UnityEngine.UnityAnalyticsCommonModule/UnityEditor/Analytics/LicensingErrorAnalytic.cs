@@ -1,7 +1,5 @@
 namespace UnityEditor.Analytics;
 
-[ExcludeFromDocs]
-[RequiredByNativeCode(GenerateProxy = True)]
 public class LicensingErrorAnalytic : AnalyticsEventBase
 {
 	public string licensingErrorType; //Field offset: 0x30
@@ -12,7 +10,6 @@ public class LicensingErrorAnalytic : AnalyticsEventBase
 
 	public LicensingErrorAnalytic() { }
 
-	[RequiredByNativeCode]
 	internal static LicensingErrorAnalytic CreateLicensingErrorAnalytic() { }
 
 }

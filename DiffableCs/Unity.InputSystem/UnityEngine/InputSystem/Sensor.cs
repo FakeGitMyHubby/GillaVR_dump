@@ -1,6 +1,5 @@
 namespace UnityEngine.InputSystem;
 
-[InputControlLayout(isGenericTypeOfDevice = True)]
 public class Sensor : InputDevice
 {
 

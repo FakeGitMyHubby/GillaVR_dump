@@ -1,6 +1,6 @@
 namespace System.Runtime.Remoting;
 
-internal class EnvoyInfo : TResult
+internal class EnvoyInfo : IDictionaryPropertyBag<TKey, TValue, TDictionary>
 {
 	private IMessageSink envoySinks; //Field offset: 0x10
 

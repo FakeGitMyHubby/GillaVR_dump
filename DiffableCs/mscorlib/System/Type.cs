@@ -413,21 +413,16 @@ public abstract class Type : MemberInfo
 
 	protected abstract TypeAttributes GetAttributeFlagsImpl() { }
 
-	[ComVisible(True)]
 	public ConstructorInfo GetConstructor(BindingFlags bindingAttr, Binder binder, Type[] types, ParameterModifier[] modifiers) { }
 
-	[ComVisible(True)]
 	public ConstructorInfo GetConstructor(BindingFlags bindingAttr, Binder binder, CallingConventions callConvention, Type[] types, ParameterModifier[] modifiers) { }
 
-	[ComVisible(True)]
 	public ConstructorInfo GetConstructor(Type[] types) { }
 
 	protected abstract ConstructorInfo GetConstructorImpl(BindingFlags bindingAttr, Binder binder, CallingConventions callConvention, Type[] types, ParameterModifier[] modifiers) { }
 
-	[ComVisible(True)]
 	public ConstructorInfo[] GetConstructors() { }
 
-	[ComVisible(True)]
 	public abstract ConstructorInfo[] GetConstructors(BindingFlags bindingAttr) { }
 
 	public abstract Type GetElementType() { }
@@ -470,7 +465,6 @@ public abstract class Type : MemberInfo
 
 	public abstract Type GetInterface(string name, bool ignoreCase) { }
 
-	[ComVisible(True)]
 	public virtual InterfaceMapping GetInterfaceMap(Type interfaceType) { }
 
 	public abstract Type[] GetInterfaces() { }
@@ -575,7 +569,6 @@ public abstract class Type : MemberInfo
 
 	internal bool IsRuntimeImplemented() { }
 
-	[ComVisible(True)]
 	public virtual bool IsSubclassOf(Type c) { }
 
 	protected virtual bool IsValueTypeImpl() { }

@@ -14,12 +14,10 @@ internal class ContentDecodeStream : WebReadStream
 
 	}
 
-	[CompilerGenerated]
 	private readonly Stream <OriginalInnerStream>k__BackingField; //Field offset: 0x40
 
 	private Stream OriginalInnerStream
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
 	}
 
@@ -29,7 +27,6 @@ internal class ContentDecodeStream : WebReadStream
 
 	internal override Task FinishReading(CancellationToken cancellationToken) { }
 
-	[CompilerGenerated]
 	private Stream get_OriginalInnerStream() { }
 
 	protected override Task<int> ProcessReadAsync(byte[] buffer, int offset, int size, CancellationToken cancellationToken) { }

@@ -1,9 +1,8 @@
 namespace System.Dynamic;
 
-public sealed class ExpandoObject : T, IComparable<T>, T, IComparable<T>, T, IComparable<TValue>
+public sealed class ExpandoObject : List<RenderTexture>, T, List<ResourceHandle>, T, List<Review>, T
 {
-	[CompilerGenerated]
-	private sealed class <GetDynamicMemberNames>d__6 : T, IComparable<T>, T, IComparable<T>, T
+	private sealed class <GetDynamicMemberNames>d__6 : List<RenderGraph>, T, List<RenderGraphPass>, T, List<RenderGraphPass>
 	{
 		private int <>1__state; //Field offset: 0x10
 		private string <>2__current; //Field offset: 0x18
@@ -15,42 +14,32 @@ public sealed class ExpandoObject : T, IComparable<T>, T, IComparable<T>, T, ICo
 
 		private string System.Collections.Generic.IEnumerator<System.String>.Current
 		{
-			[DebuggerHidden]
 			 get { } //Length: 8
 		}
 
 		private object System.Collections.IEnumerator.Current
 		{
-			[DebuggerHidden]
 			 get { } //Length: 8
 		}
 
-		[DebuggerHidden]
 		public <GetDynamicMemberNames>d__6(int <>1__state) { }
 
 		private bool MoveNext() { }
 
-		[DebuggerHidden]
 		private IEnumerator<string> System.Collections.Generic.IEnumerable<System.String>.GetEnumerator() { }
 
-		[DebuggerHidden]
 		private string System.Collections.Generic.IEnumerator<System.String>.get_Current() { }
 
-		[DebuggerHidden]
 		private IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
 
-		[DebuggerHidden]
 		private object System.Collections.IEnumerator.get_Current() { }
 
-		[DebuggerHidden]
 		private void System.Collections.IEnumerator.Reset() { }
 
-		[DebuggerHidden]
 		private void System.IDisposable.Dispose() { }
 
 	}
 
-	[DefaultMember("Item")]
 	private class ExpandoData
 	{
 		internal static ExpandoData Empty; //Field offset: 0x0
@@ -94,9 +83,7 @@ public sealed class ExpandoObject : T, IComparable<T>, T, IComparable<T>, T, ICo
 
 	}
 
-	[DebuggerDisplay("Count = {Count}")]
-	[DebuggerTypeProxy(typeof(KeyCollectionDebugView))]
-	private class KeyCollection : IComparable<T>, T, IComparable<T>
+	private class KeyCollection : T, List<RegionInfo>, T
 	{
 		private sealed class BindingRestrictionsProxy
 		{
@@ -134,7 +121,6 @@ public sealed class ExpandoObject : T, IComparable<T>, T, IComparable<T>, T, ICo
 
 		public bool get_IsReadOnly() { }
 
-		[IteratorStateMachine(typeof(<GetEnumerator>d__15))]
 		public IEnumerator<string> GetEnumerator() { }
 
 		public bool Remove(string item) { }
@@ -150,7 +136,6 @@ public sealed class ExpandoObject : T, IComparable<T>, T, IComparable<T>, T, ICo
 
 	private class MetaExpando : DynamicMetaObject
 	{
-		[CompilerGenerated]
 		private sealed class <>c__DisplayClass3_0
 		{
 			public InvokeMemberBinder binder; //Field offset: 0x10
@@ -162,8 +147,7 @@ public sealed class ExpandoObject : T, IComparable<T>, T, IComparable<T>, T, ICo
 
 		}
 
-		[CompilerGenerated]
-		private sealed class <GetEnumerator>d__15 : T, IComparable<T>, T
+		private sealed class <GetEnumerator>d__15 : List<RegionPinger>, T, List<RemoteVoiceLink>
 		{
 			private int <>1__state; //Field offset: 0x10
 			private object <>2__current; //Field offset: 0x18
@@ -173,31 +157,24 @@ public sealed class ExpandoObject : T, IComparable<T>, T, IComparable<T>, T, ICo
 
 			private object System.Collections.Generic.IEnumerator<System.Object>.Current
 			{
-				[DebuggerHidden]
 				 get { } //Length: 8
 			}
 
 			private object System.Collections.IEnumerator.Current
 			{
-				[DebuggerHidden]
 				 get { } //Length: 8
 			}
 
-			[DebuggerHidden]
 			public <GetEnumerator>d__15(int <>1__state) { }
 
 			private bool MoveNext() { }
 
-			[DebuggerHidden]
 			private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
-			[DebuggerHidden]
 			private object System.Collections.IEnumerator.get_Current() { }
 
-			[DebuggerHidden]
 			private void System.Collections.IEnumerator.Reset() { }
 
-			[DebuggerHidden]
 			private void System.IDisposable.Dispose() { }
 
 		}
@@ -226,7 +203,6 @@ public sealed class ExpandoObject : T, IComparable<T>, T, IComparable<T>, T, ICo
 
 		private ExpandoClass GetClassEnsureIndex(string name, bool caseInsensitive, ExpandoObject obj, out ExpandoClass klass, out int index) { }
 
-		[IteratorStateMachine(typeof(<GetDynamicMemberNames>d__6))]
 		public override IEnumerable<string> GetDynamicMemberNames() { }
 
 		private Expression GetLimitedSelf() { }
@@ -235,12 +211,9 @@ public sealed class ExpandoObject : T, IComparable<T>, T, IComparable<T>, T, ICo
 
 	}
 
-	[DebuggerDisplay("Count = {Count}")]
-	[DebuggerTypeProxy(typeof(ValueCollectionDebugView))]
-	private class ValueCollection : IComparable<T>, T, IComparable<T>
+	private class ValueCollection : T, List<RenderData>, T
 	{
-		[CompilerGenerated]
-		private sealed class <GetEnumerator>d__15 : T, IComparable<T>, T
+		private sealed class <GetEnumerator>d__15 : List<RegionInfo>, T, List<RegionInfo>
 		{
 			private int <>1__state; //Field offset: 0x10
 			private string <>2__current; //Field offset: 0x18
@@ -250,31 +223,24 @@ public sealed class ExpandoObject : T, IComparable<T>, T, IComparable<T>, T, ICo
 
 			private string System.Collections.Generic.IEnumerator<System.String>.Current
 			{
-				[DebuggerHidden]
 				 get { } //Length: 8
 			}
 
 			private object System.Collections.IEnumerator.Current
 			{
-				[DebuggerHidden]
 				 get { } //Length: 8
 			}
 
-			[DebuggerHidden]
 			public <GetEnumerator>d__15(int <>1__state) { }
 
 			private bool MoveNext() { }
 
-			[DebuggerHidden]
 			private string System.Collections.Generic.IEnumerator<System.String>.get_Current() { }
 
-			[DebuggerHidden]
 			private object System.Collections.IEnumerator.get_Current() { }
 
-			[DebuggerHidden]
 			private void System.Collections.IEnumerator.Reset() { }
 
-			[DebuggerHidden]
 			private void System.IDisposable.Dispose() { }
 
 		}
@@ -310,7 +276,6 @@ public sealed class ExpandoObject : T, IComparable<T>, T, IComparable<T>, T, ICo
 
 		public bool get_IsReadOnly() { }
 
-		[IteratorStateMachine(typeof(<GetEnumerator>d__15))]
 		public IEnumerator<object> GetEnumerator() { }
 
 		public bool Remove(object item) { }
@@ -380,7 +345,6 @@ public sealed class ExpandoObject : T, IComparable<T>, T, IComparable<T>, T, ICo
 
 	internal ExpandoClass get_Class() { }
 
-	[IteratorStateMachine(typeof(<GetExpandoEnumerator>d__51))]
 	private IEnumerator<KeyValuePair<string, object>> GetExpandoEnumerator(ExpandoData data, int version) { }
 
 	internal bool IsDeletedMember(int index) { }

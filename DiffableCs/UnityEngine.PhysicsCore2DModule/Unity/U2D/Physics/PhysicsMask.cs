@@ -1,11 +1,9 @@
 namespace Unity.U2D.Physics;
 
-[MovedFrom(True, "UnityEngine.LowLevelPhysics2D", "UnityEngine.Physics2DModule", null)]
-public struct PhysicsMask : T, IEquatable<T>
+public struct PhysicsMask : PlayFabRequestEvent<GetTransactionHistoryRequest>, T
 {
-	public class LayerNames : T
+	public class LayerNames : PlayFabRequestEvent<GetTelemetryKeyRequest>
 	{
-		[SerializeField]
 		internal string[] m_Names; //Field offset: 0x10
 		private Dictionary<string, int> m_NameMap; //Field offset: 0x18
 
@@ -45,15 +43,12 @@ public struct PhysicsMask : T, IEquatable<T>
 
 	private static PhysicsMask() { }
 
-	[IsReadOnly]
 	public IEnumerator<int> GetEnumerator() { }
 
 	public static ulong op_Implicit(PhysicsMask bitMask) { }
 
-	[IsReadOnly]
 	private IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
 
-	[IsReadOnly]
 	public override string ToString() { }
 
 }

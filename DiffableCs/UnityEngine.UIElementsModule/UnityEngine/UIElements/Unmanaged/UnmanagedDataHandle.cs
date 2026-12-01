@@ -1,10 +1,7 @@
 namespace UnityEngine.UIElements.Unmanaged;
 
-[IsReadOnly]
-[NativeHeader("Modules/UIElements/Core/Native/Unmanaged/UnmanagedDataHandle.h")]
 internal struct UnmanagedDataHandle
 {
-	[DefaultMember("Item")]
 	private class UpdaterArray
 	{
 		private IVisualTreeUpdater[] m_VisualTreeUpdaters; //Field offset: 0x10

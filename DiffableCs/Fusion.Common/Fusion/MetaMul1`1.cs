@@ -1,9 +1,8 @@
 namespace Fusion;
 
-[IsReadOnly]
-public struct MetaMul1`1 : IEnumerator<T>
+public struct MetaMul1`1 : T
 {
-	private readonly T _0; //Field offset: 0x0
+	private readonly A _0; //Field offset: 0x0
 
 	public int ExpectedSize
 	{

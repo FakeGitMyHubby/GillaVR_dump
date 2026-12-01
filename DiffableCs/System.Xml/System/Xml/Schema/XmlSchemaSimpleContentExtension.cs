@@ -6,21 +6,17 @@ public class XmlSchemaSimpleContentExtension : XmlSchemaContent
 	private XmlSchemaAnyAttribute anyAttribute; //Field offset: 0x58
 	private XmlQualifiedName baseTypeName; //Field offset: 0x60
 
-	[XmlElement("anyAttribute")]
 	public XmlSchemaAnyAttribute AnyAttribute
 	{
 		 get { } //Length: 8
 		 set { } //Length: 8
 	}
 
-	[XmlElement("attributeGroup", typeof(XmlSchemaAttributeGroupRef))]
-	[XmlElement("attribute", typeof(XmlSchemaAttribute))]
 	public XmlSchemaObjectCollection Attributes
 	{
 		 get { } //Length: 8
 	}
 
-	[XmlAttribute("base")]
 	public XmlQualifiedName BaseTypeName
 	{
 		 get { } //Length: 8

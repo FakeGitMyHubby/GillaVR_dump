@@ -2,36 +2,33 @@ namespace Liv.Lck.Utilities;
 
 public static class FileUtility
 {
-	private struct <<CopyToGallery>g__WrappedMediaSaveCallback|0>d : IElementReaderWriter<T>
+	private struct <<CopyToGalleryLiv>g__WrappedMediaSaveCallback|0>d : T
 	{
 		public int <>1__state; //Field offset: 0x0
 		public AsyncVoidMethodBuilder <>t__builder; //Field offset: 0x8
-		public <>c__DisplayClass1_0 <>4__this; //Field offset: 0x28
+		public <>c__DisplayClass3_0 <>4__this; //Field offset: 0x28
 		public bool success; //Field offset: 0x30
 		public string path; //Field offset: 0x38
 		private TaskAwaiter <>u__1; //Field offset: 0x40
 
 		private void MoveNext() { }
 
-		[DebuggerHidden]
 		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
-	[CompilerGenerated]
-	private sealed class <>c__DisplayClass1_0
+	private sealed class <>c__DisplayClass3_0
 	{
-		[CompilerGenerated]
-		private struct <StopRecordingAsync>d__37 : T
+		private struct <StopRecordingAsync>d__38 : List<Going>
 		{
 			public int <>1__state; //Field offset: 0x0
 			public AsyncTaskMethodBuilder <>t__builder; //Field offset: 0x8
 			public LckRecorder <>4__this; //Field offset: 0x20
-			private TaskAwaiter<LckResult> <>u__1; //Field offset: 0x28
+			private <>c__DisplayClass38_0 <>8__1; //Field offset: 0x28
+			private TaskAwaiter<LckResult> <>u__1; //Field offset: 0x30
 
 			private void MoveNext() { }
 
-			[DebuggerHidden]
 			private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 		}
@@ -39,64 +36,60 @@ public static class FileUtility
 		public Action<bool, string> callback; //Field offset: 0x10
 		public string sourceFilePath; //Field offset: 0x18
 
-		public <>c__DisplayClass1_0() { }
+		public <>c__DisplayClass3_0() { }
 
-		[AsyncStateMachine(typeof(<<CopyToGallery>g__WrappedMediaSaveCallback|0>d))]
-		internal void <CopyToGallery>g__WrappedMediaSaveCallback|0(bool success, string path) { }
+		internal void <CopyToGalleryLiv>g__WrappedMediaSaveCallback|0(bool success, string path) { }
 
 	}
 
-	[CompilerGenerated]
-	private sealed class <>c__DisplayClass1_1
+	private sealed class <>c__DisplayClass3_1
 	{
 		public string destinationFilePath; //Field offset: 0x10
-		public <>c__DisplayClass1_0 CS$<>8__locals1; //Field offset: 0x18
+		public <>c__DisplayClass3_0 CS$<>8__locals1; //Field offset: 0x18
 
-		public <>c__DisplayClass1_1() { }
+		public <>c__DisplayClass3_1() { }
 
-		internal void <CopyToGallery>b__1() { }
+		internal void <CopyToGalleryLiv>b__1() { }
 
 	}
 
-	[CompilerGenerated]
-	private sealed class <>c__DisplayClass6_0
+	private sealed class <>c__DisplayClass8_0
 	{
 		public string folderPath; //Field offset: 0x10
 		public string fileExtension; //Field offset: 0x18
 		public bool sourceIsEcho; //Field offset: 0x20
 
-		public <>c__DisplayClass6_0() { }
+		public <>c__DisplayClass8_0() { }
 
 		internal void <DeleteMatchingFilesAsync>b__0() { }
 
 	}
 
-	[CompilerGenerated]
-	private struct <CopyToGallery>d__1 : T
+	private struct <CopyToGalleryLiv>d__3 : List<Under>
 	{
 		public int <>1__state; //Field offset: 0x0
 		public AsyncTaskMethodBuilder <>t__builder; //Field offset: 0x8
 		public Action<bool, string> callback; //Field offset: 0x20
 		public string sourceFilePath; //Field offset: 0x28
 		public string albumName; //Field offset: 0x30
-		private <>c__DisplayClass1_0 <>8__1; //Field offset: 0x38
-		private <>c__DisplayClass1_1 <>8__2; //Field offset: 0x40
+		private <>c__DisplayClass3_0 <>8__1; //Field offset: 0x38
+		private <>c__DisplayClass3_1 <>8__2; //Field offset: 0x40
 		private TaskAwaiter<Permission> <>u__1; //Field offset: 0x48
 		private TaskAwaiter <>u__2; //Field offset: 0x50
 
 		private void MoveNext() { }
 
-		[DebuggerHidden]
 		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
+	public static Func<string, string, Action<bool, string>, Task> CopyToGalleryOverride; //Field offset: 0x0
 	private const string EchoFileMarker = null; //Field offset: 0x0
 
-	[AsyncStateMachine(typeof(<CopyToGallery>d__1))]
 	public static Task CopyToGallery(string sourceFilePath, string albumName, Action<bool, string> callback) { }
 
-	[AsyncStateMachine(typeof(<DeleteMatchingFilesAsync>d__6))]
+	public static Task CopyToGalleryLiv(string sourceFilePath, string albumName, Action<bool, string> callback) { }
+
 	private static Task DeleteMatchingFilesAsync(string filePath) { }
 
 	public static string GenerateEchoFilename(string extension) { }

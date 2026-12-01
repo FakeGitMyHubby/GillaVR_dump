@@ -1,6 +1,5 @@
 namespace System.Xml;
 
-[Obsolete("Use XmlReader created by XmlReader.Create() method using appropriate XmlReaderSettings instead. https://go.microsoft.com/fwlink/?linkid=14202")]
 public class XmlValidatingReader : XmlReader
 {
 	private XmlValidatingReaderImpl impl; //Field offset: 0x10

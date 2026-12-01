@@ -1,6 +1,5 @@
 namespace Oculus.Platform;
 
-[Preserve]
 public enum ChallengeViewerFilter : int
 {
 	Unknown = null,

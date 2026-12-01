@@ -1,6 +1,5 @@
 namespace System.Runtime.Serialization.Formatters.Binary;
 
-[DefaultMember("Item")]
 internal sealed class IntSizedArray : T
 {
 	internal int[] objects; //Field offset: 0x10

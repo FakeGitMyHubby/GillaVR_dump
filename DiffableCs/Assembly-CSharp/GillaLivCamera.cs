@@ -1,58 +1,233 @@
 //Type is in global namespace
 
-[DefaultExecutionOrder(200)]
-public class GillaLivCamera : MonoBehaviour, TKey
+public class GillaLivCamera : MonoBehaviour, Func<int, ColorSubmissionModeGroup>
 {
-	[CompilerGenerated]
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Comparison<Row> <>9__87_0; //Field offset: 0x8
-		public static Comparison<Friend> <>9__87_1; //Field offset: 0x10
+		public static BaseRenderFunc<PassData, RasterGraphContext> <>9__6_0; //Field offset: 0x8
 
 		private static <>c() { }
 
 		public <>c() { }
 
-		internal int <Gather>b__87_0(Row p, Row q) { }
-
-		internal int <Gather>b__87_1(Friend a, Friend b) { }
+		internal void <RecordRenderGraph>b__6_0(PassData p, RasterGraphContext ctx) { }
 
 	}
 
-	[CompilerGenerated]
-	private sealed class <>c__DisplayClass236_0
+	private sealed class <>c__DisplayClass270_0
 	{
-		public LckResult r; //Field offset: 0x10
-		public GillaLivCamera <>4__this; //Field offset: 0x18
+		public GillaLivCamera <>4__this; //Field offset: 0x10
+		public LckResult r; //Field offset: 0x18
 
-		public <>c__DisplayClass236_0() { }
+		public <>c__DisplayClass270_0() { }
 
 		internal void <Started>b__0() { }
 
 	}
 
-	[CompilerGenerated]
-	private sealed class <>c__DisplayClass237_0
+	private sealed class <>c__DisplayClass271_0
 	{
-		public LckResult r; //Field offset: 0x10
-		public GillaLivCamera <>4__this; //Field offset: 0x18
+		public GillaLivCamera <>4__this; //Field offset: 0x10
+		public LckResult r; //Field offset: 0x18
 
-		public <>c__DisplayClass237_0() { }
+		public <>c__DisplayClass271_0() { }
 
 		internal void <Stopped>b__0() { }
 
 	}
 
-	[CompilerGenerated]
-	private sealed class <>c__DisplayClass238_0
+	private sealed class <>c__DisplayClass272_0
 	{
 		public GillaLivCamera <>4__this; //Field offset: 0x10
 		public LckResult<RecordingData> r; //Field offset: 0x18
 
-		public <>c__DisplayClass238_0() { }
+		public <>c__DisplayClass272_0() { }
 
 		internal void <Saved>b__0() { }
+
+	}
+
+	private sealed class <>c__DisplayClass280_0
+	{
+		public GillaLivCamera <>4__this; //Field offset: 0x10
+		public LckResult r; //Field offset: 0x18
+
+		public <>c__DisplayClass280_0() { }
+
+		internal void <PhotoSaved>b__0() { }
+
+	}
+
+	private sealed class <>c__DisplayClass346_0
+	{
+		public LckResult r; //Field offset: 0x10
+		public GillaLivCamera <>4__this; //Field offset: 0x18
+
+		public <>c__DisplayClass346_0() { }
+
+		internal void <StreamStarted>b__0() { }
+
+	}
+
+	private sealed class <>c__DisplayClass350_0
+	{
+		public GillaLivCamera <>4__this; //Field offset: 0x10
+		public LckResult r; //Field offset: 0x18
+
+		public <>c__DisplayClass350_0() { }
+
+		internal void <StreamStopped>b__0() { }
+
+	}
+
+	private sealed class <>c__DisplayClass351_0
+	{
+		public ApplicationLifecycleEventType e; //Field offset: 0x10
+		public GillaLivCamera <>4__this; //Field offset: 0x18
+
+		public <>c__DisplayClass351_0() { }
+
+		internal void <Lifecycle>b__0() { }
+
+	}
+
+	private struct <CheckStream>d__340 : T
+	{
+		public int <>1__state; //Field offset: 0x0
+		public AsyncTaskMethodBuilder <>t__builder; //Field offset: 0x8
+		public GillaLivCamera <>4__this; //Field offset: 0x20
+		public CancellationToken stop; //Field offset: 0x28
+		private TaskAwaiter<Result<bool>> <>u__1; //Field offset: 0x30
+		private TaskAwaiter <>u__2; //Field offset: 0x38
+
+		private void MoveNext() { }
+
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
+
+	}
+
+	private struct <GoLive>d__345 : Func<int, int>
+	{
+		public int <>1__state; //Field offset: 0x0
+		public AsyncTaskMethodBuilder <>t__builder; //Field offset: 0x8
+		public GillaLivCamera <>4__this; //Field offset: 0x20
+		public CancellationToken stop; //Field offset: 0x28
+		private TaskAwaiter<Result<bool>> <>u__1; //Field offset: 0x30
+		private TaskAwaiter <>u__2; //Field offset: 0x38
+
+		private void MoveNext() { }
+
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
+
+	}
+
+	private struct <ShowCode>d__341 : T
+	{
+		public int <>1__state; //Field offset: 0x0
+		public AsyncTaskMethodBuilder <>t__builder; //Field offset: 0x8
+		public GillaLivCamera <>4__this; //Field offset: 0x20
+		public CancellationToken stop; //Field offset: 0x28
+		private ILckCore <c>5__2; //Field offset: 0x30
+		private TaskAwaiter<Result<string>> <>u__1; //Field offset: 0x38
+		private TaskAwaiter <>u__2; //Field offset: 0x40
+		private TaskAwaiter<bool> <>u__3; //Field offset: 0x48
+
+		private void MoveNext() { }
+
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
+
+	}
+
+	private struct <StreamFailedFrom>d__356 : Func<int, int>
+	{
+		public int <>1__state; //Field offset: 0x0
+		public AsyncTaskMethodBuilder <>t__builder; //Field offset: 0x8
+		public Nullable<CoreError> e; //Field offset: 0x20
+		public GillaLivCamera <>4__this; //Field offset: 0x28
+		public string message; //Field offset: 0x30
+		private float <wait>5__2; //Field offset: 0x38
+		private TaskAwaiter<Result<float>> <>u__1; //Field offset: 0x40
+
+		private void MoveNext() { }
+
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
+
+	}
+
+	private struct <Wait>d__339 : T
+	{
+		public int <>1__state; //Field offset: 0x0
+		public AsyncTaskMethodBuilder<bool> <>t__builder; //Field offset: 0x8
+		public int ms; //Field offset: 0x20
+		public CancellationToken stop; //Field offset: 0x28
+		private TaskAwaiter <>u__1; //Field offset: 0x30
+
+		private void MoveNext() { }
+
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
+
+	}
+
+	private struct <WaitForLogin>d__342 : Func<int, Vector4>
+	{
+		public int <>1__state; //Field offset: 0x0
+		public AsyncTaskMethodBuilder <>t__builder; //Field offset: 0x8
+		public GillaLivCamera <>4__this; //Field offset: 0x20
+		public CancellationToken stop; //Field offset: 0x28
+		private ILckCore <c>5__2; //Field offset: 0x30
+		private float <since>5__3; //Field offset: 0x38
+		private int <inside>5__4; //Field offset: 0x3C
+		private TaskAwaiter<Result<bool>> <>u__1; //Field offset: 0x40
+		private TaskAwaiter <>u__2; //Field offset: 0x48
+		private TaskAwaiter<bool> <>u__3; //Field offset: 0x50
+
+		private void MoveNext() { }
+
+		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
+
+	}
+
+	private sealed class LensHud : ScriptableRenderPass
+	{
+		private sealed class Draw
+		{
+			public Mesh mesh; //Field offset: 0x10
+			public Material material; //Field offset: 0x18
+			public Matrix4x4 at; //Field offset: 0x20
+			public readonly MaterialPropertyBlock block; //Field offset: 0x60
+
+			public Draw() { }
+
+		}
+
+		private sealed class PassData
+		{
+			public List<Draw> draws; //Field offset: 0x10
+			public int count; //Field offset: 0x18
+
+			public PassData() { }
+
+		}
+
+		private enum State : int
+		{
+			Bottom = null,
+			Ride = null,
+			Follow = null,
+			Top = null,
+			Back = null,
+		}
+
+		public static int Drawn; //Field offset: 0x0
+		private readonly List<Draw> draws; //Field offset: 0x60
+		private int count; //Field offset: 0x68
+
+		public LensHud() { }
+
+		public bool Gather(Transform lens, List<Renderer> from) { }
+
+		public override void RecordRenderGraph(RenderGraph renderGraph, ContextContainer frameData) { }
 
 	}
 
@@ -63,111 +238,81 @@ public class GillaLivCamera : MonoBehaviour, TKey
 		ThirdPerson = null,
 	}
 
-	private const float RecallAhead = null; //Field offset: 0x0
-	private const float FollowAfter = null; //Field offset: 0x0
-	private const float DockSnap = null; //Field offset: 0x0
-	private const float HomeAfter = null; //Field offset: 0x0
-	private const float HomeFar = null; //Field offset: 0x0
-	private const float WakeNear = null; //Field offset: 0x0
-	private const string MonitorName = null; //Field offset: 0x0
-	private const int FovStep = null; //Field offset: 0x0
-	private const int SmoothMost = null; //Field offset: 0x0
-	private const float DistMin = null; //Field offset: 0x0
-	private const float DistMax = null; //Field offset: 0x0
-	private const float DistStep = null; //Field offset: 0x0
-	private const float ThirdHeight = null; //Field offset: 0x0
+	public enum StreamStep : int
+	{
+		Off = null,
+		Checking = null,
+		Code = null,
+		Pick = null,
+		Ready = null,
+		Live = null,
+		Trouble = null,
+	}
+
 	public static readonly RectInt Preview; //Field offset: 0x0
-	public const int H = null; //Field offset: 0x0
-	private const int FovMin = null; //Field offset: 0x0
-	public const int W = null; //Field offset: 0x0
-	private const float ThirdTurnTime = null; //Field offset: 0x0
-	private const float RecallTime = null; //Field offset: 0x0
-	private const float LookBack = null; //Field offset: 0x0
-	private const float RunningFrom = null; //Field offset: 0x0
-	private const float InFrontBefore = null; //Field offset: 0x0
-	private const float PokeFastest = null; //Field offset: 0x0
-	private const int Trail = null; //Field offset: 0x0
-	private const float TapLongest = null; //Field offset: 0x0
-	private const float GripOpenUnder = null; //Field offset: 0x0
-	private const int FovMax = null; //Field offset: 0x0
-	private const float RecallBelow = null; //Field offset: 0x0
 	public static readonly RectInt PortraitPreview; //Field offset: 0x10
-	[TupleElementNames(new IL2CPP_TYPE_STRING[] {"id", "box"})]
 	public static readonly ValueTuple<string, RectInt>[] Buttons; //Field offset: 0x20
-	[CompilerGenerated]
 	private static GillaLivCamera <Yours>k__BackingField; //Field offset: 0x28
-	private static readonly int BaseMap; //Field offset: 0x30
-	private static readonly int PreviewTex; //Field offset: 0x34
-	private static readonly int PreviewOn; //Field offset: 0x38
-	private static readonly int PreviewBox; //Field offset: 0x3C
-	private static readonly int BaseColor; //Field offset: 0x40
-	private static ILckService service; //Field offset: 0x48
-	private static string trouble; //Field offset: 0x50
-	private static bool started; //Field offset: 0x58
-	private static readonly List<InputDevice> lefts; //Field offset: 0x60
-	private static int solidMask; //Field offset: 0x68
-	private static int firstPersonLayer; //Field offset: 0x6C
-	private static int mirrorOnlyLayer; //Field offset: 0x70
-	private static int rigLayer; //Field offset: 0x74
-	private static readonly Color32[] Silver; //Field offset: 0x78
-	private static readonly Color32[] Milk; //Field offset: 0x80
-	private static readonly Color32[] Orange; //Field offset: 0x88
-	private static readonly Color32[] Lime; //Field offset: 0x90
-	private static readonly Color32[] Grey; //Field offset: 0x98
-	private static readonly Color32[] Dim; //Field offset: 0xA0
-	private static readonly Color32[] Red; //Field offset: 0xA8
-	private static readonly Color32 Shadow; //Field offset: 0xB0
-	private static readonly Color32 Clear; //Field offset: 0xB4
-	private static readonly Color32 ButtonFill; //Field offset: 0xB8
-	private static readonly Color32 ButtonLit; //Field offset: 0xBC
-	private static readonly Color32 PickedFill; //Field offset: 0xC0
-	private static readonly Color32 RecFill; //Field offset: 0xC4
-	private static readonly Color32 Band; //Field offset: 0xC8
-	[Tooltip("Its mesh: the screen and the tally lamps are among its materials (screenSlot, tallySlot).")]
+	public static Func<bool> StartForTest; //Field offset: 0x30
+	public static Func<bool> StopForTest; //Field offset: 0x38
+	public static Nullable<bool> RecordingForTest; //Field offset: 0x40
+	public static ILckCore CoreForTest; //Field offset: 0x48
+	public static Nullable<bool> LiveForTest; //Field offset: 0x50
+	private static readonly int BaseMap; //Field offset: 0x54
+	private static readonly int PreviewTex; //Field offset: 0x58
+	private static readonly int PreviewOn; //Field offset: 0x5C
+	private static readonly int PreviewBox; //Field offset: 0x60
+	private static readonly int BaseColor; //Field offset: 0x64
+	private static ILckService service; //Field offset: 0x68
+	private static string trouble; //Field offset: 0x70
+	private static bool started; //Field offset: 0x78
+	private static float savingSince; //Field offset: 0x7C
+	private static float savingFor; //Field offset: 0x80
+	private static float startingSince; //Field offset: 0x84
+	private static float recordingSince; //Field offset: 0x88
+	private static readonly List<InputDevice> lefts; //Field offset: 0x90
+	private static int solidMask; //Field offset: 0x98
+	private static int firstPersonLayer; //Field offset: 0x9C
+	private static int mirrorOnlyLayer; //Field offset: 0xA0
+	private static int rigLayer; //Field offset: 0xA4
+	private static readonly Color32[] Silver; //Field offset: 0xA8
+	private static readonly Color32[] Milk; //Field offset: 0xB0
+	private static readonly Color32[] Orange; //Field offset: 0xB8
+	private static readonly Color32[] Lime; //Field offset: 0xC0
+	private static readonly Color32[] Grey; //Field offset: 0xC8
+	private static readonly Color32[] Dim; //Field offset: 0xD0
+	private static readonly Color32[] Red; //Field offset: 0xD8
+	private static readonly Color32 Shadow; //Field offset: 0xE0
+	private static readonly Color32 Clear; //Field offset: 0xE4
+	private static readonly Color32 ButtonFill; //Field offset: 0xE8
+	private static readonly Color32 ButtonLit; //Field offset: 0xEC
+	private static readonly Color32 PickedFill; //Field offset: 0xF0
+	private static readonly Color32 RecFill; //Field offset: 0xF4
+	private static readonly Color32 Band; //Field offset: 0xF8
+	private static readonly List<Renderer> pinned; //Field offset: 0x100
 	public Renderer body; //Field offset: 0x20
 	public int screenSlot; //Field offset: 0x28
 	public int tallySlot; //Field offset: 0x2C
-	[Tooltip("Where its two lenses are and where each looks (the model's empties), and which way is its up.")]
 	public Transform selfieEye; //Field offset: 0x30
-	[Tooltip("Where its two lenses are and where each looks (the model's empties), and which way is its up.")]
 	public Transform selfieAim; //Field offset: 0x38
-	[Tooltip("Where its two lenses are and where each looks (the model's empties), and which way is its up.")]
 	public Transform lensEye; //Field offset: 0x40
-	[Tooltip("Where its two lenses are and where each looks (the model's empties), and which way is its up.")]
 	public Transform lensAim; //Field offset: 0x48
-	[Tooltip("Where its two lenses are and where each looks (the model's empties), and which way is its up.")]
 	public Transform upMark; //Field offset: 0x50
-	[Tooltip("Where it rests in its dock, and how it's turned there (the dock's empties: its front toward SeatAim, its top toward SeatUp). The base desk's: a mode's lobby has its own (GillaLivDock).")]
 	public Transform seat; //Field offset: 0x58
-	[Tooltip("Where it rests in its dock, and how it's turned there (the dock's empties: its front toward SeatAim, its top toward SeatUp). The base desk's: a mode's lobby has its own (GillaLivDock).")]
 	public Transform seatAim; //Field offset: 0x60
-	[Tooltip("Where it rests in its dock, and how it's turned there (the dock's empties: its front toward SeatAim, its top toward SeatUp). The base desk's: a mode's lobby has its own (GillaLivDock).")]
 	public Transform seatUp; //Field offset: 0x68
-	[Tooltip("The touch screen's buttons, by id (Buttons).")]
 	public PressKey[] keys; //Field offset: 0x70
-	[Tooltip("Assets/Gilla/Fonts: GillaOS's (PixelOperatorHB8), and everything else's (GillaLCD).")]
 	public TextAsset titleFont; //Field offset: 0x78
-	[Tooltip("Assets/Gilla/Fonts: GillaOS's (PixelOperatorHB8), and everything else's (GillaLCD).")]
 	public TextAsset textFont; //Field offset: 0x80
-	[Tooltip("The video's sizes on each headset (Assets/Gilla/LIV/GillaLckQuality.asset).")]
 	public LckQualityConfig quality; //Field offset: 0x88
-	[Tooltip("LIV's own sounds (its package's Art/Audio).")]
 	public AudioClip startSound; //Field offset: 0x90
-	[Tooltip("LIV's own sounds (its package's Art/Audio).")]
 	public AudioClip saveSound; //Field offset: 0x98
-	[Tooltip("LIV's own sounds (its package's Art/Audio).")]
 	public AudioClip shutterSound; //Field offset: 0xA0
-	[CompilerGenerated]
 	private bool <MadeKeys>k__BackingField; //Field offset: 0xA8
-	[CompilerGenerated]
 	private string <LastSaved>k__BackingField; //Field offset: 0xB0
-	[CompilerGenerated]
 	private int <PhotosSaved>k__BackingField; //Field offset: 0xB8
-	[CompilerGenerated]
 	private int <VideosSaved>k__BackingField; //Field offset: 0xBC
-	[CompilerGenerated]
 	private int <PressesRefused>k__BackingField; //Field offset: 0xC0
-	[CompilerGenerated]
 	private string <LastRefusal>k__BackingField; //Field offset: 0xC8
 	private GillaItem item; //Field offset: 0xD0
 	private GillaLivLens lens; //Field offset: 0xD8
@@ -218,23 +363,39 @@ public class GillaLivCamera : MonoBehaviour, TKey
 	private int trailCount; //Field offset: 0x1DC
 	private Transform[] tips; //Field offset: 0x1E0
 	private Rigidbody you; //Field offset: 0x1E8
-	private float flyT; //Field offset: 0x1F0
-	private bool equipped; //Field offset: 0x1F4
-	private bool hidden; //Field offset: 0x1F5
-	private bool xWas; //Field offset: 0x1F6
-	private bool xSpoilt; //Field offset: 0x1F7
-	private bool recNow; //Field offset: 0x1F8
-	private float xDownAt; //Field offset: 0x1FC
-	private readonly List<Renderer> hiddenLooks; //Field offset: 0x200
-	private Camera eyesCam; //Field offset: 0x208
-	private UniversalAdditionalCameraData eyesData; //Field offset: 0x210
-	private Vector3 thirdOffset; //Field offset: 0x218
-	private Renderer[] ownLooks; //Field offset: 0x228
-	private Vector3 flyFrom; //Field offset: 0x230
-	private Vector3 flyTo; //Field offset: 0x23C
-	private Quaternion flyFromTurn; //Field offset: 0x248
-	private Quaternion flyToTurn; //Field offset: 0x258
-	private int dockedIn; //Field offset: 0x268
+	private Transform[] apeTips; //Field offset: 0x1F0
+	private Transform[] monsterTips; //Field offset: 0x1F8
+	private bool onMonster; //Field offset: 0x200
+	private bool testTips; //Field offset: 0x201
+	private float flyT; //Field offset: 0x204
+	private bool equipped; //Field offset: 0x208
+	private bool hidden; //Field offset: 0x209
+	private bool xWas; //Field offset: 0x20A
+	private bool xSpoilt; //Field offset: 0x20B
+	private bool recNow; //Field offset: 0x20C
+	private bool streamNow; //Field offset: 0x20D
+	private float xDownAt; //Field offset: 0x210
+	private readonly List<Renderer> hiddenLooks; //Field offset: 0x218
+	private Camera eyesCam; //Field offset: 0x220
+	private UniversalAdditionalCameraData eyesData; //Field offset: 0x228
+	private Vector3 thirdOffset; //Field offset: 0x230
+	private Renderer[] ownLooks; //Field offset: 0x240
+	private Vector3 flyFrom; //Field offset: 0x248
+	private Vector3 flyTo; //Field offset: 0x254
+	private Quaternion flyFromTurn; //Field offset: 0x260
+	private Quaternion flyToTurn; //Field offset: 0x270
+	private int dockedIn; //Field offset: 0x280
+	private LensHud lensHud; //Field offset: 0x288
+	private StreamStep streamStep; //Field offset: 0x290
+	private string streamCode; //Field offset: 0x298
+	private string streamTrouble; //Field offset: 0x2A0
+	private string streamHint; //Field offset: 0x2A8
+	private string streamDetail; //Field offset: 0x2B0
+	private bool setupWanted; //Field offset: 0x2B8
+	private CancellationTokenSource setupStop; //Field offset: 0x2C0
+	private ILckCore core; //Field offset: 0x2C8
+	private float liveSince; //Field offset: 0x2D0
+	private string awayWords; //Field offset: 0x2D8
 
 	public static bool CanRecordHere
 	{
@@ -283,17 +444,13 @@ public class GillaLivCamera : MonoBehaviour, TKey
 
 	public string LastRefusal
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		private set { } //Length: 8
 	}
 
 	public string LastSaved
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		private set { } //Length: 8
 	}
 
@@ -302,11 +459,14 @@ public class GillaLivCamera : MonoBehaviour, TKey
 		 get { } //Length: 8
 	}
 
+	public static int LensHudDrawn
+	{
+		 get { } //Length: 72
+	}
+
 	public bool MadeKeys
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		private set { } //Length: 8
 	}
 
@@ -332,9 +492,7 @@ public class GillaLivCamera : MonoBehaviour, TKey
 
 	public int PhotosSaved
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		private set { } //Length: 8
 	}
 
@@ -350,9 +508,7 @@ public class GillaLivCamera : MonoBehaviour, TKey
 
 	public int PressesRefused
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		private set { } //Length: 8
 	}
 
@@ -368,12 +524,52 @@ public class GillaLivCamera : MonoBehaviour, TKey
 
 	public bool Recording
 	{
-		 get { } //Length: 252
+		 get { } //Length: 320
+	}
+
+	public static bool Saving
+	{
+		 get { } //Length: 164
 	}
 
 	public int Smoothing
 	{
 		 get { } //Length: 68
+	}
+
+	public static bool Starting
+	{
+		 get { } //Length: 168
+	}
+
+	public StreamStep Stream
+	{
+		 get { } //Length: 8
+	}
+
+	public string StreamCode
+	{
+		 get { } //Length: 8
+	}
+
+	public string StreamDetail
+	{
+		 get { } //Length: 8
+	}
+
+	public string StreamHint
+	{
+		 get { } //Length: 8
+	}
+
+	public bool Streaming
+	{
+		 get { } //Length: 320
+	}
+
+	public string StreamTrouble
+	{
+		 get { } //Length: 8
 	}
 
 	public string Trouble
@@ -383,17 +579,13 @@ public class GillaLivCamera : MonoBehaviour, TKey
 
 	public int VideosSaved
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		private set { } //Length: 8
 	}
 
 	public static GillaLivCamera Yours
 	{
-		[CompilerGenerated]
 		 get { } //Length: 88
-		[CompilerGenerated]
 		private set { } //Length: 96
 	}
 
@@ -401,8 +593,7 @@ public class GillaLivCamera : MonoBehaviour, TKey
 
 	public GillaLivCamera() { }
 
-	[CompilerGenerated]
-	private void <LowStorage>b__240_0() { }
+	private void <LowStorage>b__281_0() { }
 
 	private void AddMissingKeys() { }
 
@@ -418,7 +609,11 @@ public class GillaLivCamera : MonoBehaviour, TKey
 
 	private static Color32 C(byte r, byte g, byte b) { }
 
+	private Task CheckStream(CancellationToken stop) { }
+
 	public void ComeToYou(bool now = null) { }
+
+	private ILckCore Core() { }
 
 	public void Dock() { }
 
@@ -426,15 +621,24 @@ public class GillaLivCamera : MonoBehaviour, TKey
 
 	private void DrawStandby() { }
 
+	private void DrawStreamSteps() { }
+
+	private void Expired() { }
+
+	public static void EyesOnly(Renderer r) { }
+
 	public void FingertipsForTest(Transform[] t) { }
 
 	private void Fly() { }
+
+	private void FollowMonsterTips() { }
 
 	private void Foot(int i, string name, string value, Color32[] colours, string pressed) { }
 
 	public ValueTuple<byte, Vector3, Quaternion> ForOthers() { }
 
-	[RuntimeInitializeOnLoadMethod(4)]
+	private CancellationToken Fresh(bool wanted) { }
+
 	private static void Fresh() { }
 
 	private static Color32 G(byte v) { }
@@ -457,15 +661,14 @@ public class GillaLivCamera : MonoBehaviour, TKey
 
 	public bool get_IsAwake() { }
 
-	[CompilerGenerated]
 	public string get_LastRefusal() { }
 
-	[CompilerGenerated]
 	public string get_LastSaved() { }
 
 	public GillaLivLens get_Lens() { }
 
-	[CompilerGenerated]
+	public static int get_LensHudDrawn() { }
+
 	public bool get_MadeKeys() { }
 
 	public bool get_Mic() { }
@@ -476,14 +679,12 @@ public class GillaLivCamera : MonoBehaviour, TKey
 
 	public Texture2D get_Page() { }
 
-	[CompilerGenerated]
 	public int get_PhotosSaved() { }
 
 	public RectInt get_Picture() { }
 
 	public bool get_Portrait() { }
 
-	[CompilerGenerated]
 	public int get_PressesRefused() { }
 
 	public RenderTexture get_PreviewTexture() { }
@@ -492,17 +693,33 @@ public class GillaLivCamera : MonoBehaviour, TKey
 
 	public bool get_Recording() { }
 
+	public static bool get_Saving() { }
+
 	public int get_Smoothing() { }
+
+	public static bool get_Starting() { }
+
+	public StreamStep get_Stream() { }
+
+	public string get_StreamCode() { }
+
+	public string get_StreamDetail() { }
+
+	public string get_StreamHint() { }
+
+	public bool get_Streaming() { }
+
+	public string get_StreamTrouble() { }
 
 	public string get_Trouble() { }
 
-	[CompilerGenerated]
 	public int get_VideosSaved() { }
 
-	[CompilerGenerated]
 	public static GillaLivCamera get_Yours() { }
 
 	public void GoHome() { }
+
+	private Task GoLive(CancellationToken stop) { }
 
 	private void Hide() { }
 
@@ -518,7 +735,11 @@ public class GillaLivCamera : MonoBehaviour, TKey
 
 	private void LetGo() { }
 
+	private void Lifecycle(ApplicationLifecycleEventType e) { }
+
 	private int Line(ScreenFont font, int x, int y, string line, Style style, bool centred = null) { }
+
+	public static string LivWords(string s) { }
 
 	private void LowStorage(LckResult r) { }
 
@@ -544,9 +765,13 @@ public class GillaLivCamera : MonoBehaviour, TKey
 
 	private void Outline(int x, int y, int w, int h, Color32 colour) { }
 
+	private void PauseSetup() { }
+
 	private void Photo() { }
 
 	private void PhotoSaved(LckResult r) { }
+
+	public static void Pin(Renderer r) { }
 
 	public void Press(string id) { }
 
@@ -560,9 +785,15 @@ public class GillaLivCamera : MonoBehaviour, TKey
 
 	private bool Refuse(string why) { }
 
+	private void ResumeSetup() { }
+
 	private void Round(int x, int y, int size) { }
 
 	private void Saved(LckResult<RecordingData> r) { }
+
+	public void SavedForTest(bool ok) { }
+
+	private static void SavingNow() { }
 
 	private void Say(string words, Color32[] colours, float seconds) { }
 
@@ -572,34 +803,31 @@ public class GillaLivCamera : MonoBehaviour, TKey
 
 	private ILckService Service() { }
 
-	[CompilerGenerated]
 	private void set_LastRefusal(string value) { }
 
-	[CompilerGenerated]
 	private void set_LastSaved(string value) { }
 
-	[CompilerGenerated]
 	private void set_MadeKeys(bool value) { }
 
-	[CompilerGenerated]
 	private void set_PhotosSaved(int value) { }
 
-	[CompilerGenerated]
 	private void set_PressesRefused(int value) { }
 
-	[CompilerGenerated]
 	private void set_VideosSaved(int value) { }
 
-	[CompilerGenerated]
 	private static void set_Yours(GillaLivCamera value) { }
 
 	private void SetAwake(bool on) { }
 
 	public void SetRenderTexture(RenderTexture renderTexture) { }
 
+	private void SetUp() { }
+
 	private static string Short(LckResult r, string doing) { }
 
 	private void Show() { }
+
+	private Task ShowCode(CancellationToken stop) { }
 
 	private void Showing(bool on) { }
 
@@ -609,9 +837,37 @@ public class GillaLivCamera : MonoBehaviour, TKey
 
 	private void Started(LckResult r) { }
 
+	public void StartedForTest(bool ok) { }
+
+	private void StartFailed(string message) { }
+
+	public static ValueTuple<string, string> StartTrouble(string message) { }
+
+	private void Step(StreamStep to) { }
+
 	private void Stepper(int i, string value, string pressed) { }
 
+	private bool StepsOpen() { }
+
+	private void StopForAway(bool quitting) { }
+
 	private void Stopped(LckResult r) { }
+
+	public void StoppedForTest(bool ok) { }
+
+	private void StopSetup(bool forget = null) { }
+
+	private void StreamFailed(Nullable<CoreError> e, string message, float wait = null) { }
+
+	private Task StreamFailedFrom(Nullable<CoreError> e, string message) { }
+
+	private void StreamPressed() { }
+
+	private void StreamStarted(LckResult r) { }
+
+	private void StreamStopped(LckResult r) { }
+
+	private string StreamTime() { }
 
 	private void Switch(Mode to) { }
 
@@ -621,7 +877,23 @@ public class GillaLivCamera : MonoBehaviour, TKey
 
 	private void Trace() { }
 
+	public static void Unpin(Renderer r) { }
+
 	private void Update() { }
+
+	private void UseTips(Transform[] t) { }
+
+	private static Task<bool> Wait(int ms, CancellationToken stop) { }
+
+	private Task WaitForLogin(CancellationToken stop) { }
+
+	private Task WaitForPick(CancellationToken stop) { }
+
+	private void WasSaved(bool ok, string where) { }
+
+	private void WasStarted(bool ok, string why) { }
+
+	private void WasStopped(bool ok, string why) { }
 
 	private void XInput(bool down, float grip) { }
 

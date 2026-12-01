@@ -1,14 +1,9 @@
 namespace Fusion;
 
-[GenerateIntrusiveLinkedList("_nodeAreaOfInterest")]
-[GenerateIntrusiveLinkedList("_nodeMigration")]
 public class NetworkObjectMeta
 {
-	[DebuggerTypeProxy(typeof(DebuggerProxy))]
-	internal struct AreaOfInterestList : Action<ReviewItemResponse>, T
+	internal struct AreaOfInterestList : T, IStyleValue<Background>
 	{
-		[CompilerGenerated]
-		[UnsafeValueType]
 		public struct <_padding>e__FixedBuffer
 		{
 			public int FixedElementField; //Field offset: 0x0
@@ -69,7 +64,6 @@ public class NetworkObjectMeta
 
 	private class DebuggerProxy
 	{
-		[DebuggerBrowsable(3)]
 		public readonly NetworkObjectMeta[] Items; //Field offset: 0x10
 
 		public DebuggerProxy(MigrationList list) { }
@@ -243,7 +237,6 @@ public class NetworkObjectMeta
 	internal PlayerRef StateAuthority
 	{
 		 get { } //Length: 12
-		[Obsolete("Don't call the setter on this, call Simulation.SetStateAuthority() instead")]
 		 set { } //Length: 12
 	}
 
@@ -339,7 +332,7 @@ public class NetworkObjectMeta
 
 	private NetworkObjectHeaderSnapshot GetSnapshot(bool copyState) { }
 
-	internal T GetStructData() { }
+	internal TKey GetStructData() { }
 
 	internal static bool IsActive(int level) { }
 
@@ -355,7 +348,6 @@ public class NetworkObjectMeta
 
 	internal void ResetMigrationSnapshot() { }
 
-	[Obsolete("Don't call the setter on this, call Simulation.SetStateAuthority() instead")]
 	internal void set_StateAuthority(PlayerRef value) { }
 
 	internal void SetChangedTick(ChangeTick tick, string member = null) { }

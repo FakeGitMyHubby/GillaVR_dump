@@ -2,8 +2,7 @@ namespace System.Xml;
 
 public class XmlDictionaryString
 {
-	[DefaultMember("Item")]
-	private class XmlWrappedReader : XmlDictionaryReader, T
+	private class XmlWrappedReader : XmlDictionaryReader, List<LigatureSubstitutionRecord>
 	{
 		private XmlReader reader; //Field offset: 0x10
 		private XmlNamespaceManager nsMgr; //Field offset: 0x18

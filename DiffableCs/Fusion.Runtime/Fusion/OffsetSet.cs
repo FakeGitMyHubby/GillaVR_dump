@@ -2,8 +2,6 @@ namespace Fusion;
 
 internal class OffsetSet
 {
-	[CompilerGenerated]
-	[DebuggerBrowsable(0)]
 	private int[] <sortedOffsets>P; //Field offset: 0x10
 
 	public int[] AsArray

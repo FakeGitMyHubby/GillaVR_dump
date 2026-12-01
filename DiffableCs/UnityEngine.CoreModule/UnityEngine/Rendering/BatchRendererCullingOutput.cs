@@ -1,7 +1,5 @@
 namespace UnityEngine.Rendering;
 
-[NativeHeader("Runtime/Camera/BatchRendererGroup.h")]
-[UsedByNativeCode]
 internal struct BatchRendererCullingOutput
 {
 	public JobHandle cullingJobsFence; //Field offset: 0x0

@@ -1,7 +1,6 @@
 namespace Fusion;
 
-[IsReadOnly]
-public struct MetaConstant147 : IEnumerable<Vector3>
+public struct MetaConstant147 : T
 {
 
 	public int ExpectedSize

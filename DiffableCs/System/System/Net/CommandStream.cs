@@ -2,7 +2,6 @@ namespace System.Net;
 
 internal class CommandStream : NetworkStreamWrapper
 {
-	[Flags]
 	internal enum PipelineEntryFlags : int
 	{
 		UserCommand = null,

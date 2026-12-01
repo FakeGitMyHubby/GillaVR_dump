@@ -2,7 +2,6 @@ namespace UnityEngine.Rendering.Universal;
 
 public sealed class UniversalRenderer : ScriptableRenderer
 {
-	[CompilerGenerated]
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
@@ -15,7 +14,6 @@ public sealed class UniversalRenderer : ScriptableRenderer
 
 	}
 
-	[IsReadOnly]
 	private struct ClearCameraParams
 	{
 		internal readonly bool mustClearColor; //Field offset: 0x0
@@ -123,17 +121,11 @@ public sealed class UniversalRenderer : ScriptableRenderer
 	private Material m_StencilDeferredMaterial; //Field offset: 0x1A0
 	private Material m_ClusterDeferredMaterial; //Field offset: 0x1A8
 	private Material m_CameraMotionVecMaterial; //Field offset: 0x1B0
-	[CompilerGenerated]
 	private bool <postProcessEnabled>k__BackingField; //Field offset: 0x1B8
-	[CompilerGenerated]
 	private LayerMask <prepassLayerMask>k__BackingField; //Field offset: 0x1BC
-	[CompilerGenerated]
 	private LayerMask <opaqueLayerMask>k__BackingField; //Field offset: 0x1C0
-	[CompilerGenerated]
 	private LayerMask <transparentLayerMask>k__BackingField; //Field offset: 0x1C4
-	[CompilerGenerated]
 	private bool <shadowTransparentReceive>k__BackingField; //Field offset: 0x1C8
-	[CompilerGenerated]
 	private readonly bool <useTileOnlyMode>k__BackingField; //Field offset: 0x1C9
 	private ValidationHandler m_ValidationHandler; //Field offset: 0x1D0
 	private Material m_DebugBlitMaterial; //Field offset: 0x1D8
@@ -195,25 +187,19 @@ public sealed class UniversalRenderer : ScriptableRenderer
 
 	internal LayerMask opaqueLayerMask
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		 set { } //Length: 8
 	}
 
 	internal bool postProcessEnabled
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		 set { } //Length: 8
 	}
 
 	internal LayerMask prepassLayerMask
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		 set { } //Length: 8
 	}
 
@@ -229,9 +215,7 @@ public sealed class UniversalRenderer : ScriptableRenderer
 
 	internal bool shadowTransparentReceive
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		 set { } //Length: 8
 	}
 
@@ -242,9 +226,7 @@ public sealed class UniversalRenderer : ScriptableRenderer
 
 	internal LayerMask transparentLayerMask
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		 set { } //Length: 8
 	}
 
@@ -260,7 +242,6 @@ public sealed class UniversalRenderer : ScriptableRenderer
 
 	internal bool useTileOnlyMode
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
 	}
 
@@ -342,32 +323,26 @@ public sealed class UniversalRenderer : ScriptableRenderer
 
 	private RTHandle get_nextRenderGraphCameraColorHandle() { }
 
-	[CompilerGenerated]
 	internal LayerMask get_opaqueLayerMask() { }
 
-	[CompilerGenerated]
 	internal bool get_postProcessEnabled() { }
 
-	[CompilerGenerated]
 	internal LayerMask get_prepassLayerMask() { }
 
 	internal RenderingMode get_renderingModeActual() { }
 
 	internal RenderingMode get_renderingModeRequested() { }
 
-	[CompilerGenerated]
 	internal bool get_shadowTransparentReceive() { }
 
 	public override bool get_supportsGPUOcclusion() { }
 
-	[CompilerGenerated]
 	internal LayerMask get_transparentLayerMask() { }
 
 	internal bool get_usesClusterLightLoop() { }
 
 	internal bool get_usesDeferredLighting() { }
 
-	[CompilerGenerated]
 	internal bool get_useTileOnlyMode() { }
 
 	private ClearCameraParams GetClearCameraParams(UniversalCameraData cameraData) { }
@@ -432,19 +407,14 @@ public sealed class UniversalRenderer : ScriptableRenderer
 
 	public void set_depthPrimingMode(DepthPrimingMode value) { }
 
-	[CompilerGenerated]
 	internal void set_opaqueLayerMask(LayerMask value) { }
 
-	[CompilerGenerated]
 	internal void set_postProcessEnabled(bool value) { }
 
-	[CompilerGenerated]
 	internal void set_prepassLayerMask(LayerMask value) { }
 
-	[CompilerGenerated]
 	internal void set_shadowTransparentReceive(bool value) { }
 
-	[CompilerGenerated]
 	internal void set_transparentLayerMask(LayerMask value) { }
 
 	internal void SetRenderingLayersGlobalTextures(RenderGraph renderGraph) { }

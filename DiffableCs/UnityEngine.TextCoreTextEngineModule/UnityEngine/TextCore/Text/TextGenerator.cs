@@ -1,9 +1,7 @@
 namespace UnityEngine.TextCore.Text;
 
-[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEngine.UIElementsModule"})]
 internal class TextGenerator
 {
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass99_0
 	{
 		public List<nint> globalFontAssetFallbacks; //Field offset: 0x10
@@ -29,15 +27,12 @@ internal class TextGenerator
 
 	}
 
-	[CompilerGenerated]
 	private static bool <IsExecutingJob>k__BackingField; //Field offset: 0x0
-	[CompilerGenerated]
 	private static MissingCharacterEventCallback OnMissingCharacter; //Field offset: 0x8
 	internal static readonly bool EnableTextAlignmentAssertions; //Field offset: 0x10
 	private TextBackingContainer m_TextBackingArray; //Field offset: 0x10
 	internal TextProcessingElement[] m_TextProcessingArray; //Field offset: 0x20
 	internal int m_InternalTextProcessingArraySize; //Field offset: 0x28
-	[SerializeField]
 	protected bool m_VertexBufferAutoSizeReduction; //Field offset: 0x2C
 	private char[] m_HtmlTag; //Field offset: 0x30
 	internal HighlightState m_HighlightState; //Field offset: 0x38
@@ -151,12 +146,9 @@ internal class TextGenerator
 	protected SpecialCharacter m_Underline; //Field offset: 0x1A18
 	private TextElementInfo[] m_InternalTextElementInfo; //Field offset: 0x1A38
 
-	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEngine.UIElementsModule"})]
 	internal static bool IsExecutingJob
 	{
-		[CompilerGenerated]
 		 get { } //Length: 72
-		[CompilerGenerated]
 		 set { } //Length: 80
 	}
 
@@ -220,10 +212,8 @@ internal class TextGenerator
 
 	public void GenerateText(TextGenerationSettings settings, TextInfo textInfo) { }
 
-	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEngine.UIElementsModule"})]
 	internal void GenerateTextMesh(TextGenerationSettings generationSettings, TextInfo textInfo) { }
 
-	[CompilerGenerated]
 	internal static bool get_IsExecutingJob() { }
 
 	public bool get_isTextTruncated() { }
@@ -266,7 +256,6 @@ internal class TextGenerator
 
 	private void PopulateTextProcessingArray(TextGenerationSettings generationSettings) { }
 
-	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEngine.UIElementsModule"})]
 	internal void Prepare(TextGenerationSettings generationSettings, TextInfo textInfo) { }
 
 	internal bool PrepareFontAsset(TextGenerationSettings generationSettings) { }
@@ -281,7 +270,6 @@ internal class TextGenerator
 
 	private void SaveWordWrappingState(ref WordWrapState state, int index, int count, TextInfo textInfo) { }
 
-	[CompilerGenerated]
 	internal static void set_IsExecutingJob(bool value) { }
 
 	private void set_m_BaselineOffset(float value) { }

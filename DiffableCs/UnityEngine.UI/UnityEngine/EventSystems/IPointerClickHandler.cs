@@ -1,6 +1,6 @@
 namespace UnityEngine.EventSystems;
 
-public interface IPointerClickHandler : T
+public interface IPointerClickHandler : NativeArray<T>
 {
 
 	public void OnPointerClick(PointerEventData eventData) { }

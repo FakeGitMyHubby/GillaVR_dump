@@ -1,23 +1,17 @@
 namespace UnityEngine.Bindings;
 
-[AttributeUsage(204)]
-[VisibleToOtherModules]
 internal class NativeConditionalAttribute : Attribute
 {
-	[CompilerGenerated]
 	private string <Condition>k__BackingField; //Field offset: 0x10
-	[CompilerGenerated]
 	private string <StubReturnStatement>k__BackingField; //Field offset: 0x18
 
 	public string Condition
 	{
-		[CompilerGenerated]
 		 set { } //Length: 8
 	}
 
 	public string StubReturnStatement
 	{
-		[CompilerGenerated]
 		 set { } //Length: 8
 	}
 
@@ -25,10 +19,8 @@ internal class NativeConditionalAttribute : Attribute
 
 	public NativeConditionalAttribute(string condition, string stubReturnStatement) { }
 
-	[CompilerGenerated]
 	public void set_Condition(string value) { }
 
-	[CompilerGenerated]
 	public void set_StubReturnStatement(string value) { }
 
 }

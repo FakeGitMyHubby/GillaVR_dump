@@ -1,8 +1,6 @@
 namespace Unity.Properties;
 
-[IsReadOnly]
-[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEngine.UIElementsModule"})]
-internal struct ConversionRegistry : IEquatable<T>
+internal struct ConversionRegistry : T
 {
 	private readonly Dictionary<ConverterKey, Delegate> m_Converters; //Field offset: 0x0
 	private readonly Dictionary<ConverterKey, Func<Delegate>> m_LazyConverters; //Field offset: 0x8

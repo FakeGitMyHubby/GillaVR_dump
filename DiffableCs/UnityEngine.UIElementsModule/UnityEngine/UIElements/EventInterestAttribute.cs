@@ -1,6 +1,5 @@
 namespace UnityEngine.UIElements;
 
-[AttributeUsage(64, AllowMultiple = True)]
 public class EventInterestAttribute : Attribute
 {
 	internal Type[] eventTypes; //Field offset: 0x10

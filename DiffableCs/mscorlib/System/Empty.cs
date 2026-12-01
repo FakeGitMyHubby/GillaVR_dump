@@ -1,6 +1,6 @@
 namespace System;
 
-internal sealed class Empty : T
+internal sealed class Empty : IComparable<NetworkPrefabRef>
 {
 	public static readonly Empty Value; //Field offset: 0x0
 

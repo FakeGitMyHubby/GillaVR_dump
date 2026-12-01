@@ -1,7 +1,6 @@
 namespace UnityEngine;
 
-[Obsolete("Use SubsystemWithProvider instead.", False)]
-public abstract class Subsystem : IEquatable<HierarchyNode>
+public abstract class Subsystem : T
 {
 
 	protected Subsystem() { }

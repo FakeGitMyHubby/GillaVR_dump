@@ -1,9 +1,7 @@
 namespace System.Runtime.CompilerServices;
 
-[IsReadOnly]
 public struct ConfiguredTaskAwaitable
 {
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass11_0
 	{
 		public Task task; //Field offset: 0x10

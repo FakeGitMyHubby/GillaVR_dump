@@ -1,10 +1,6 @@
 namespace UnityEngine;
 
-[DefaultMember("Item")]
-[Il2CppEagerStaticClassConstruction]
-[NativeClass("Vector2f")]
-[RequiredByNativeCode(Optional = True, GenerateProxy = True)]
-public struct Vector2 : T, Action<NetworkRunner, PlayerRef, ReliableKey, float>
+public struct Vector2 : JobStruct<NativeQueueDisposeJob>, T
 {
 	private static readonly Vector2 zeroVector; //Field offset: 0x0
 	private static readonly Vector2 oneVector; //Field offset: 0x8
@@ -24,7 +20,6 @@ public struct Vector2 : T, Action<NetworkRunner, PlayerRef, ReliableKey, float>
 
 	public float Item
 	{
-		[IsReadOnly]
 		 get { } //Length: 100
 		 set { } //Length: 100
 	}
@@ -36,7 +31,6 @@ public struct Vector2 : T, Action<NetworkRunner, PlayerRef, ReliableKey, float>
 
 	public float magnitude
 	{
-		[IsReadOnly]
 		 get { } //Length: 104
 	}
 
@@ -47,7 +41,6 @@ public struct Vector2 : T, Action<NetworkRunner, PlayerRef, ReliableKey, float>
 
 	public Vector2 normalized
 	{
-		[IsReadOnly]
 		 get { } //Length: 4
 	}
 
@@ -68,7 +61,6 @@ public struct Vector2 : T, Action<NetworkRunner, PlayerRef, ReliableKey, float>
 
 	public float sqrMagnitude
 	{
-		[IsReadOnly]
 		 get { } //Length: 16
 	}
 
@@ -98,28 +90,22 @@ public struct Vector2 : T, Action<NetworkRunner, PlayerRef, ReliableKey, float>
 
 	public static float Dot(Vector2 lhs, Vector2 rhs) { }
 
-	[IsReadOnly]
 	public bool Equals(in Vector2 other) { }
 
-	[IsReadOnly]
 	public bool Equals(Vector2 other) { }
 
-	[IsReadOnly]
 	public override bool Equals(object other) { }
 
 	public static Vector2 get_down() { }
 
-	[IsReadOnly]
 	public float get_Item(int index) { }
 
 	public static Vector2 get_left() { }
 
-	[IsReadOnly]
 	public float get_magnitude() { }
 
 	public static Vector2 get_negativeInfinity() { }
 
-	[IsReadOnly]
 	public Vector2 get_normalized() { }
 
 	public static Vector2 get_one() { }
@@ -128,14 +114,12 @@ public struct Vector2 : T, Action<NetworkRunner, PlayerRef, ReliableKey, float>
 
 	public static Vector2 get_right() { }
 
-	[IsReadOnly]
 	public float get_sqrMagnitude() { }
 
 	public static Vector2 get_up() { }
 
 	public static Vector2 get_zero() { }
 
-	[IsReadOnly]
 	public override int GetHashCode() { }
 
 	public static Vector2 Lerp(Vector2 a, Vector2 b, float t) { }
@@ -186,13 +170,10 @@ public struct Vector2 : T, Action<NetworkRunner, PlayerRef, ReliableKey, float>
 
 	public static float SignedAngle(Vector2 from, Vector2 to) { }
 
-	[IsReadOnly]
 	public string ToString(string format, IFormatProvider formatProvider) { }
 
-	[IsReadOnly]
 	public string ToString(string format) { }
 
-	[IsReadOnly]
 	public override string ToString() { }
 
 }

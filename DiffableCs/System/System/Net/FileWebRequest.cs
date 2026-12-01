@@ -1,6 +1,6 @@
 namespace System.Net;
 
-public class FileWebRequest : WebRequest, T
+public class FileWebRequest : WebRequest, IEquatable<T>
 {
 	private static WaitCallback s_GetRequestStreamCallback; //Field offset: 0x0
 	private static WaitCallback s_GetResponseCallback; //Field offset: 0x8
@@ -98,7 +98,6 @@ public class FileWebRequest : WebRequest, T
 
 	internal FileWebRequest(Uri uri) { }
 
-	[Obsolete("Serialization is obsoleted for this type. http://go.microsoft.com/fwlink/?linkid=14202")]
 	protected FileWebRequest(SerializationInfo serializationInfo, StreamingContext streamingContext) { }
 
 	public override void Abort() { }

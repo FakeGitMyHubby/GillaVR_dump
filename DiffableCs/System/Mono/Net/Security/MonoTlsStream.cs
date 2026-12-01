@@ -2,7 +2,6 @@ namespace Mono.Net.Security;
 
 internal class MonoTlsStream : T
 {
-	[CompilerGenerated]
 	private struct <InnerWrite>d__67 : T
 	{
 		public int <>1__state; //Field offset: 0x0
@@ -14,7 +13,6 @@ internal class MonoTlsStream : T
 
 		private void MoveNext() { }
 
-		[DebuggerHidden]
 		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
@@ -26,14 +24,11 @@ internal class MonoTlsStream : T
 	private SslStream sslStream; //Field offset: 0x30
 	private readonly object sslStreamLock; //Field offset: 0x38
 	private WebExceptionStatus status; //Field offset: 0x40
-	[CompilerGenerated]
 	private bool <CertificateValidationFailed>k__BackingField; //Field offset: 0x44
 
 	internal bool CertificateValidationFailed
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		 set { } //Length: 8
 	}
 
@@ -51,19 +46,16 @@ internal class MonoTlsStream : T
 
 	private void CloseSslStream() { }
 
-	[AsyncStateMachine(typeof(<CreateStream>d__18))]
 	internal Task<Stream> CreateStream(WebConnectionTunnel tunnel, CancellationToken cancellationToken) { }
 
 	public void Dispose() { }
 
-	[CompilerGenerated]
 	internal bool get_CertificateValidationFailed() { }
 
 	internal WebExceptionStatus get_ExceptionStatus() { }
 
 	internal HttpWebRequest get_Request() { }
 
-	[CompilerGenerated]
 	internal void set_CertificateValidationFailed(bool value) { }
 
 }

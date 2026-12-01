@@ -1,6 +1,5 @@
 namespace System.Diagnostics;
 
-[AttributeUsage(4)]
 public sealed class SwitchLevelAttribute : Attribute
 {
 	private Type type; //Field offset: 0x10

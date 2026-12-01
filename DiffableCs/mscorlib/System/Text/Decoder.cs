@@ -24,7 +24,6 @@ public abstract class Decoder
 
 	public virtual void Convert(byte[] bytes, int byteIndex, int byteCount, char[] chars, int charIndex, int charCount, bool flush, out int bytesUsed, out int charsUsed, out bool completed) { }
 
-	[CLSCompliant(False)]
 	public virtual void Convert(byte* bytes, int byteCount, char* chars, int charCount, bool flush, out int bytesUsed, out int charsUsed, out bool completed) { }
 
 	public DecoderFallback get_Fallback() { }
@@ -37,14 +36,12 @@ public abstract class Decoder
 
 	public virtual int GetCharCount(byte[] bytes, int index, int count, bool flush) { }
 
-	[CLSCompliant(False)]
 	public virtual int GetCharCount(byte* bytes, int count, bool flush) { }
 
 	public abstract int GetChars(byte[] bytes, int byteIndex, int byteCount, char[] chars, int charIndex) { }
 
 	public virtual int GetChars(byte[] bytes, int byteIndex, int byteCount, char[] chars, int charIndex, bool flush) { }
 
-	[CLSCompliant(False)]
 	public virtual int GetChars(byte* bytes, int byteCount, char* chars, int charCount, bool flush) { }
 
 	public virtual int GetChars(ReadOnlySpan<byte> bytes, Span<char> chars, bool flush) { }

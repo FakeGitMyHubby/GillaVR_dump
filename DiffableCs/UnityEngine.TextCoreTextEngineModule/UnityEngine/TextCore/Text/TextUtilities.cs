@@ -1,6 +1,5 @@
 namespace UnityEngine.TextCore.Text;
 
-[Extension]
 internal static class TextUtilities
 {
 

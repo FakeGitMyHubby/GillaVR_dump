@@ -1,8 +1,6 @@
 namespace UnityEngine.Rendering;
 
-[IsReadOnly]
-[NativeHeader("Runtime/Shaders/Keywords/KeywordSpaceScriptBindings.h")]
-public struct LocalKeywordSpace : AlignOfHelper<BatchDrawRange>
+public struct LocalKeywordSpace : T
 {
 	private readonly nint m_KeywordSpace; //Field offset: 0x0
 
@@ -19,7 +17,6 @@ public struct LocalKeywordSpace : AlignOfHelper<BatchDrawRange>
 
 	public override int GetHashCode() { }
 
-	[FreeFunction("keywords::GetKeywordCount", HasExplicitThis = True)]
 	private uint GetKeywordCount() { }
 
 	public static bool op_Equality(LocalKeywordSpace lhs, LocalKeywordSpace rhs) { }

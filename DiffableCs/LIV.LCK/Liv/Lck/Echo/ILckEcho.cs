@@ -1,6 +1,6 @@
 namespace Liv.Lck.Echo;
 
-internal interface ILckEcho : T
+internal interface ILckEcho : List<XRFeatureDescriptor>
 {
 
 	public bool IsEnabled

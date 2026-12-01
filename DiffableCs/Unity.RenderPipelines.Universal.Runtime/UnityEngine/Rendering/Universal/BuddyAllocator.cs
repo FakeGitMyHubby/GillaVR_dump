@@ -1,8 +1,8 @@
 namespace UnityEngine.Rendering.Universal;
 
-internal struct BuddyAllocator : T
+internal struct BuddyAllocator : KeyValuePair<InternedString, InternedString>
 {
-	private class LightCookieShaderData : T
+	private class LightCookieShaderData : KeyValuePair<IntVec3, __Canon>
 	{
 		private int m_Size; //Field offset: 0x10
 		private bool m_UseStructuredBuffer; //Field offset: 0x14
@@ -13,7 +13,6 @@ internal struct BuddyAllocator : T
 		private ComputeBuffer m_WorldToLightBuffer; //Field offset: 0x38
 		private ComputeBuffer m_AtlasUVRectBuffer; //Field offset: 0x40
 		private ComputeBuffer m_LightTypeBuffer; //Field offset: 0x48
-		[CompilerGenerated]
 		private bool <isUploaded>k__BackingField; //Field offset: 0x50
 
 		public Vector4[] atlasUVRects
@@ -28,9 +27,7 @@ internal struct BuddyAllocator : T
 
 		public bool isUploaded
 		{
-			[CompilerGenerated]
 			 get { } //Length: 8
-			[CompilerGenerated]
 			 set { } //Length: 8
 		}
 
@@ -54,7 +51,6 @@ internal struct BuddyAllocator : T
 
 		public ShaderBitArray get_cookieEnableBits() { }
 
-		[CompilerGenerated]
 		public bool get_isUploaded() { }
 
 		public float[] get_lightTypes() { }
@@ -63,7 +59,6 @@ internal struct BuddyAllocator : T
 
 		public void Resize(int size) { }
 
-		[CompilerGenerated]
 		public void set_isUploaded(bool value) { }
 
 		public void Upload(CommandBuffer cmd) { }

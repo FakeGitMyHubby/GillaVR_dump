@@ -1,6 +1,5 @@
 namespace System.Security.Cryptography;
 
-[ComVisible(True)]
 public abstract class HMAC : KeyedHashAlgorithm
 {
 	private int blockSizeValue; //Field offset: 0x30

@@ -1,6 +1,5 @@
 //Type is in global namespace
 
-[CompilerGenerated]
 internal sealed class <PrivateImplementationDetails>
 {
 	internal struct __StaticArrayInitTypeSize=13
@@ -13,11 +12,9 @@ internal sealed class <PrivateImplementationDetails>
 
 	}
 
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass6_0
 	{
-		[CompilerGenerated]
-		private sealed class <RegionPingCoroutine>d__23 : T, IEnumerator<string>, T
+		private sealed class <RegionPingCoroutine>d__23 : PlayFabRequestEvent<CreateBuildWithManagedContainerRequest>, T, PlayFabRequestEvent<CreateBuildWithProcessBasedServerRequest>
 		{
 			private int <>1__state; //Field offset: 0x10
 			private object <>2__current; //Field offset: 0x18
@@ -29,31 +26,24 @@ internal sealed class <PrivateImplementationDetails>
 
 			private object System.Collections.Generic.IEnumerator<System.Object>.Current
 			{
-				[DebuggerHidden]
 				 get { } //Length: 8
 			}
 
 			private object System.Collections.IEnumerator.Current
 			{
-				[DebuggerHidden]
 				 get { } //Length: 8
 			}
 
-			[DebuggerHidden]
 			public <RegionPingCoroutine>d__23(int <>1__state) { }
 
 			private bool MoveNext() { }
 
-			[DebuggerHidden]
 			private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
-			[DebuggerHidden]
 			private object System.Collections.IEnumerator.get_Current() { }
 
-			[DebuggerHidden]
 			private void System.Collections.IEnumerator.Reset() { }
 
-			[DebuggerHidden]
 			private void System.IDisposable.Dispose() { }
 
 		}
@@ -63,7 +53,6 @@ internal sealed class <PrivateImplementationDetails>
 
 		public <>c__DisplayClass6_0() { }
 
-		[IteratorStateMachine(typeof(<<StartCoroutineAndDestroy>g__Routine|0>d))]
 		internal IEnumerator <StartCoroutineAndDestroy>g__Routine|0() { }
 
 	}

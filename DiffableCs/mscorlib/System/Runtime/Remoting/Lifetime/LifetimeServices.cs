@@ -1,6 +1,5 @@
 namespace System.Runtime.Remoting.Lifetime;
 
-[ComVisible(True)]
 public sealed class LifetimeServices
 {
 	private static TimeSpan _leaseManagerPollTime; //Field offset: 0x0

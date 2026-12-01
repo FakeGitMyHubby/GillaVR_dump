@@ -1,9 +1,6 @@
 namespace System.Text.RegularExpressions;
 
-[DebuggerDisplay("Count = {Count}")]
-[DebuggerTypeProxy(typeof(System.Text.RegularExpressions.CollectionDebuggerProxy`1<System.Text.RegularExpressions.Group>))]
-[DefaultMember("Item")]
-public class GroupCollection : T, TValue, T, TValue, T, TResult, T, TValue
+public class GroupCollection : T, IEqualityComparer<T>, T, IEqualityComparer<TOther>, T, IEqualityComparer<TKey>, T, IEqualityComparer<TValue>
 {
 	private class BuiltInUriParser : UriParser
 	{

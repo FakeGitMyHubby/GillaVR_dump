@@ -1,11 +1,7 @@
 namespace Unity.Hierarchy;
 
-[NativeHeader("Modules/HierarchyCore/HierarchyCommandListBindings.h")]
-[NativeHeader("Modules/HierarchyCore/Public/HierarchyCommandList.h")]
-[RequiredByNativeCode]
-public sealed class HierarchyCommandList : IEquatable<GlyphRect>
+public sealed class HierarchyCommandList : T
 {
-	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEngine.HierarchyModule"})]
 	internal delegate HandlerCreatedEventHandler
 	{
 
@@ -20,10 +16,8 @@ public sealed class HierarchyCommandList : IEquatable<GlyphRect>
 
 	private HierarchyCommandList(nint nativePtr) { }
 
-	[RequiredByNativeCode]
 	private static nint CreateCommandList(nint nativePtr) { }
 
-	[FreeFunction("HierarchyCommandListBindings::Destroy", IsThreadSafe = True)]
 	private static void Destroy(nint nativePtr) { }
 
 	public void Dispose() { }

@@ -1,6 +1,6 @@
 namespace System.Security.Cryptography;
 
-public abstract class HashAlgorithm : T, TKey
+public abstract class HashAlgorithm : T, IConstructor<Translate>
 {
 	private bool _disposed; //Field offset: 0x10
 	protected int HashSizeValue; //Field offset: 0x14

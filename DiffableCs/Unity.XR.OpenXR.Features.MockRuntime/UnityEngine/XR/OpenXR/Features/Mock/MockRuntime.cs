@@ -50,17 +50,13 @@ public class MockRuntime : OpenXRFeature
 	public const string featureId = null; //Field offset: 0x0
 	private const string extLib = null; //Field offset: 0x0
 	private static Dictionary<string, BeforeFunctionDelegate> s_BeforeFunctionCallbacks; //Field offset: 0x8
-	[CompilerGenerated]
 	private static ScriptEventDelegate onScriptEvent; //Field offset: 0x10
-	[Tooltip("Don't fail to build if there are validation errors.")]
 	public bool ignoreValidationErrors; //Field offset: 0x69
 	internal Func<nint, nint> MockFunctionInterceptor; //Field offset: 0x70
 
 	public static event ScriptEventDelegate onScriptEvent
 	{
-		[CompilerGenerated]
 		 add { } //Length: 188
-		[CompilerGenerated]
 		 remove { } //Length: 188
 	}
 
@@ -73,15 +69,12 @@ public class MockRuntime : OpenXRFeature
 
 	internal static void ActivateSecondaryView(XrViewConfigurationType viewConfigurationType, bool activate) { }
 
-	[CompilerGenerated]
 	public static void add_onScriptEvent(ScriptEventDelegate value) { }
 
 	internal void AddTestHookGetInstanceProcAddr(Func<nint, nint> nativeFunctionHook) { }
 
-	[MonoPInvokeCallback(typeof(AfterFunctionDelegate))]
 	private static void AfterFunctionCallback(string function, XrResult result) { }
 
-	[MonoPInvokeCallback(typeof(BeforeFunctionDelegate))]
 	private static XrResult BeforeFunctionCallback(string function) { }
 
 	public static void CauseInstanceLoss() { }
@@ -130,10 +123,8 @@ public class MockRuntime : OpenXRFeature
 
 	internal static PerformanceLevelHint PerformanceSettings_GetPerformanceLevelHint(PerformanceDomain domain) { }
 
-	[MonoPInvokeCallback(typeof(ScriptEventDelegate))]
 	private static void ReceiveScriptEvent(ScriptEvent evt, ulong param) { }
 
-	[CompilerGenerated]
 	public static void remove_onScriptEvent(ScriptEventDelegate value) { }
 
 	public static void RequestExitSession() { }

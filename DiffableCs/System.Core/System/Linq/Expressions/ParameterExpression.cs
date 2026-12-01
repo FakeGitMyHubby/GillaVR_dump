@@ -1,9 +1,7 @@
 namespace System.Linq.Expressions;
 
-[DebuggerTypeProxy(typeof(ParameterExpressionProxy))]
 public class ParameterExpression : Expression
 {
-	[CompilerGenerated]
 	private readonly string <Name>k__BackingField; //Field offset: 0x10
 
 	public bool IsByRef
@@ -13,7 +11,6 @@ public class ParameterExpression : Expression
 
 	public string Name
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
 	}
 
@@ -33,7 +30,6 @@ public class ParameterExpression : Expression
 
 	public bool get_IsByRef() { }
 
-	[CompilerGenerated]
 	public string get_Name() { }
 
 	public sealed override ExpressionType get_NodeType() { }

@@ -23,7 +23,6 @@ public class ScrollView : VisualElement
 		Block = null,
 	}
 
-	[Obsolete("UxmlObjectTraits<T> is deprecated and will be removed. Use UxmlElementAttribute instead.", False)]
 	internal class UxmlObjectTraits`1
 	{
 
@@ -73,8 +72,6 @@ public class ScrollView : VisualElement
 	private float m_SingleLineHeight; //Field offset: 0x1E8
 	private bool m_SingleLineHeightDirtyFlag; //Field offset: 0x1EC
 	internal bool m_MouseWheelScrollSizeIsInline; //Field offset: 0x1ED
-	[DontCreateProperty]
-	[SerializeField]
 	private Vector2 m_ScrollOffset; //Field offset: 0x1F0
 	private float m_HorizontalPageSize; //Field offset: 0x1F8
 	private float m_VerticalPageSize; //Field offset: 0x1FC
@@ -85,11 +82,8 @@ public class ScrollView : VisualElement
 	private float m_Elasticity; //Field offset: 0x210
 	private TouchScrollBehavior m_TouchScrollBehavior; //Field offset: 0x214
 	private NestedInteractionKind m_NestedInteractionKind; //Field offset: 0x218
-	[CompilerGenerated]
 	private readonly VisualElement <contentViewport>k__BackingField; //Field offset: 0x220
-	[CompilerGenerated]
 	private readonly Scroller <horizontalScroller>k__BackingField; //Field offset: 0x228
-	[CompilerGenerated]
 	private readonly Scroller <verticalScroller>k__BackingField; //Field offset: 0x230
 	private VisualElement m_ContentContainer; //Field offset: 0x238
 	private VisualElement m_ContentAndVerticalScrollContainer; //Field offset: 0x240
@@ -122,18 +116,15 @@ public class ScrollView : VisualElement
 
 	public VisualElement contentViewport
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
 	}
 
-	[CreateProperty]
 	public long elasticAnimationIntervalMs
 	{
 		 get { } //Length: 8
 		 set { } //Length: 496
 	}
 
-	[CreateProperty]
 	public float elasticity
 	{
 		 get { } //Length: 8
@@ -145,7 +136,6 @@ public class ScrollView : VisualElement
 		 get { } //Length: 16
 	}
 
-	[CreateProperty]
 	public float horizontalPageSize
 	{
 		 get { } //Length: 8
@@ -154,11 +144,9 @@ public class ScrollView : VisualElement
 
 	public Scroller horizontalScroller
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
 	}
 
-	[CreateProperty]
 	public ScrollerVisibility horizontalScrollerVisibility
 	{
 		 get { } //Length: 8
@@ -175,14 +163,12 @@ public class ScrollView : VisualElement
 		 get { } //Length: 192
 	}
 
-	[CreateProperty]
 	public ScrollViewMode mode
 	{
 		 get { } //Length: 8
 		 set { } //Length: 140
 	}
 
-	[CreateProperty]
 	public float mouseWheelScrollSize
 	{
 		 get { } //Length: 8
@@ -196,11 +182,9 @@ public class ScrollView : VisualElement
 
 	internal bool needsVertical
 	{
-		[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIBuilderModule"})]
 		 get { } //Length: 76
 	}
 
-	[CreateProperty]
 	public NestedInteractionKind nestedInteractionKind
 	{
 		 get { } //Length: 8
@@ -217,28 +201,24 @@ public class ScrollView : VisualElement
 		 get { } //Length: 388
 	}
 
-	[CreateProperty]
 	public float scrollDecelerationRate
 	{
 		 get { } //Length: 8
 		 set { } //Length: 244
 	}
 
-	[CreateProperty]
 	public Vector2 scrollOffset
 	{
 		 get { } //Length: 12
 		 set { } //Length: 636
 	}
 
-	[CreateProperty]
 	public TouchScrollBehavior touchScrollBehavior
 	{
 		 get { } //Length: 8
 		 set { } //Length: 240
 	}
 
-	[CreateProperty]
 	public float verticalPageSize
 	{
 		 get { } //Length: 8
@@ -247,11 +227,9 @@ public class ScrollView : VisualElement
 
 	public Scroller verticalScroller
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
 	}
 
-	[CreateProperty]
 	public ScrollerVisibility verticalScrollerVisibility
 	{
 		 get { } //Length: 8
@@ -264,10 +242,8 @@ public class ScrollView : VisualElement
 
 	public ScrollView(ScrollViewMode scrollViewMode) { }
 
-	[CompilerGenerated]
 	private void <.ctor>b__148_0(float value) { }
 
-	[CompilerGenerated]
 	private void <.ctor>b__148_1(float value) { }
 
 	private void AdjustScrollers() { }
@@ -288,7 +264,6 @@ public class ScrollView : VisualElement
 
 	public override VisualElement get_contentContainer() { }
 
-	[CompilerGenerated]
 	public VisualElement get_contentViewport() { }
 
 	public long get_elasticAnimationIntervalMs() { }
@@ -299,7 +274,6 @@ public class ScrollView : VisualElement
 
 	public float get_horizontalPageSize() { }
 
-	[CompilerGenerated]
 	public Scroller get_horizontalScroller() { }
 
 	public ScrollerVisibility get_horizontalScrollerVisibility() { }
@@ -314,7 +288,6 @@ public class ScrollView : VisualElement
 
 	internal bool get_needsHorizontal() { }
 
-	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIBuilderModule"})]
 	internal bool get_needsVertical() { }
 
 	public NestedInteractionKind get_nestedInteractionKind() { }
@@ -331,7 +304,6 @@ public class ScrollView : VisualElement
 
 	public float get_verticalPageSize() { }
 
-	[CompilerGenerated]
 	public Scroller get_verticalScroller() { }
 
 	public ScrollerVisibility get_verticalScrollerVisibility() { }

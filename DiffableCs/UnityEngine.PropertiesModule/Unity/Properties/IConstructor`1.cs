@@ -1,9 +1,9 @@
 namespace Unity.Properties;
 
-internal interface IConstructor`1 : T
+internal interface IConstructor`1 : PlayFabRequestEvent<GetPlayFabIDsFromBattleNetAccountIdsRequest>
 {
 
-	public T Instantiate() { }
+	public TDestination Instantiate() { }
 
 }
 

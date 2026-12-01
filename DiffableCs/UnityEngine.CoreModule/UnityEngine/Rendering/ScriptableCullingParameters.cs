@@ -1,18 +1,13 @@
 namespace UnityEngine.Rendering;
 
-[UsedByNativeCode]
-public struct ScriptableCullingParameters : AlignOfHelper<UnsafeList<InternalLODGroupSettings>>
+public struct ScriptableCullingParameters : T
 {
-	[CompilerGenerated]
-	[UnsafeValueType]
 	public struct <m_CullingPlanes>e__FixedBuffer
 	{
 		public byte FixedElementField; //Field offset: 0x0
 
 	}
 
-	[CompilerGenerated]
-	[UnsafeValueType]
 	public struct <m_ShadowCullPlanes>e__FixedBuffer
 	{
 		public byte FixedElementField; //Field offset: 0x0
@@ -22,13 +17,11 @@ public struct ScriptableCullingParameters : AlignOfHelper<UnsafeList<InternalLOD
 	public static readonly int maximumCullingPlaneCount; //Field offset: 0x0
 	public static readonly int layerCount; //Field offset: 0x4
 	private LODParameters m_LODParameters; //Field offset: 0x0
-	[FixedBuffer(typeof(byte), 160)]
 	internal <m_CullingPlanes>e__FixedBuffer m_CullingPlanes; //Field offset: 0x1C
 	private int m_CullingPlaneCount; //Field offset: 0xBC
 	private uint m_CullingMask; //Field offset: 0xC0
 	private ulong m_SceneMask; //Field offset: 0xC8
 	private ulong m_ViewID; //Field offset: 0xD0
-	[FixedBuffer(typeof(float), 32)]
 	internal <m_LayerFarCullDistances>e__FixedBuffer m_LayerFarCullDistances; //Field offset: 0xD8
 	private int m_LayerCull; //Field offset: 0x158
 	private Matrix4x4 m_CullingMatrix; //Field offset: 0x15C

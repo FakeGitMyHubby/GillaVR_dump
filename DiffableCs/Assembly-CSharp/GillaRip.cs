@@ -2,7 +2,6 @@
 
 public static class GillaRip
 {
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass10_1
 	{
 		public int e; //Field offset: 0x10
@@ -14,7 +13,6 @@ public static class GillaRip
 
 	}
 
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass23_0`1
 	{
 		public Func<T> work; //Field offset: 0x0
@@ -25,7 +23,6 @@ public static class GillaRip
 
 	}
 
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass25_0
 	{
 		public Source source; //Field offset: 0x10
@@ -38,7 +35,6 @@ public static class GillaRip
 
 	}
 
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass31_0
 	{
 		public Mesh m; //Field offset: 0x10
@@ -53,51 +49,47 @@ public static class GillaRip
 
 	}
 
-	[CompilerGenerated]
-	private sealed class <>c__DisplayClass39_0
+	private sealed class <>c__DisplayClass40_0
 	{
 		public int sign; //Field offset: 0x10
 		public int seed; //Field offset: 0x14
 		public Along along; //Field offset: 0x18
 		public Source read; //Field offset: 0x40
 
-		public <>c__DisplayClass39_0() { }
+		public <>c__DisplayClass40_0() { }
 
 		internal Half <Cut>b__0() { }
 
 	}
 
-	[CompilerGenerated]
-	private sealed class <>c__DisplayClass40_0
+	private sealed class <>c__DisplayClass41_0
 	{
 		public int seed; //Field offset: 0x10
 		public Along along; //Field offset: 0x14
 
-		public <>c__DisplayClass40_0() { }
+		public <>c__DisplayClass41_0() { }
 
 	}
 
-	[CompilerGenerated]
-	private sealed class <>c__DisplayClass40_1
+	private sealed class <>c__DisplayClass41_1
 	{
 		public Source r; //Field offset: 0x10
 		public int side; //Field offset: 0x18
-		public <>c__DisplayClass40_0 CS$<>8__locals1; //Field offset: 0x20
+		public <>c__DisplayClass41_0 CS$<>8__locals1; //Field offset: 0x20
 
-		public <>c__DisplayClass40_1() { }
+		public <>c__DisplayClass41_1() { }
 
 		internal Half <Begin>b__0() { }
 
 	}
 
-	[CompilerGenerated]
-	private sealed class <>c__DisplayClass44_0
+	private sealed class <>c__DisplayClass45_0
 	{
 		public float gone; //Field offset: 0x10
 		public int sign; //Field offset: 0x14
 		public int seed; //Field offset: 0x18
 
-		public <>c__DisplayClass44_0() { }
+		public <>c__DisplayClass45_0() { }
 
 		internal bool <Work>b__0(Vector3 a, Vector3 b) { }
 
@@ -105,8 +97,7 @@ public static class GillaRip
 
 	}
 
-	[CompilerGenerated]
-	private sealed class <>c__DisplayClass47_0
+	private sealed class <>c__DisplayClass48_0
 	{
 		public Stopwatch clock; //Field offset: 0x10
 		public Half half; //Field offset: 0x18
@@ -114,7 +105,7 @@ public static class GillaRip
 		public Shape s; //Field offset: 0x28
 		public float fine; //Field offset: 0x30
 
-		public <>c__DisplayClass47_0() { }
+		public <>c__DisplayClass48_0() { }
 
 		internal int <Bowl>b__1(List<int> a, List<int> b) { }
 
@@ -124,14 +115,13 @@ public static class GillaRip
 
 	}
 
-	[CompilerGenerated]
-	private sealed class <>c__DisplayClass52_0
+	private sealed class <>c__DisplayClass53_0
 	{
 		public Shape s; //Field offset: 0x10
 		public Dictionary<Vector3Int, List<int>> cells; //Field offset: 0x18
 		public Dictionary<int, List<int>> onward; //Field offset: 0x20
 
-		public <>c__DisplayClass52_0() { }
+		public <>c__DisplayClass53_0() { }
 
 		internal int <Loops>b__2(int x, int y) { }
 
@@ -141,15 +131,13 @@ public static class GillaRip
 
 	}
 
-	[CompilerGenerated]
-	private struct <>c__DisplayClass56_0
+	private struct <>c__DisplayClass57_0
 	{
 		public Shape c; //Field offset: 0x0
 
 	}
 
-	[CompilerGenerated]
-	private sealed class <>c__DisplayClass58_0
+	private sealed class <>c__DisplayClass59_0
 	{
 		public BoneShape s; //Field offset: 0x10
 		public float gone; //Field offset: 0x18
@@ -164,7 +152,7 @@ public static class GillaRip
 		public float faceAcross; //Field offset: 0x50
 		public Along along; //Field offset: 0x54
 
-		public <>c__DisplayClass58_0() { }
+		public <>c__DisplayClass59_0() { }
 
 		internal object <Bones>b__0() { }
 
@@ -249,12 +237,12 @@ public static class GillaRip
 
 		public Mesh inside
 		{
-			 get { } //Length: 192
+			 get { } //Length: 196
 		}
 
 		public Mesh skin
 		{
-			 get { } //Length: 188
+			 get { } //Length: 192
 		}
 
 		public Half() { }
@@ -267,7 +255,6 @@ public static class GillaRip
 
 	private sealed class RimGrid
 	{
-		[CompilerGenerated]
 		private sealed class <>c__DisplayClass10_0
 		{
 			public RimGrid <>4__this; //Field offset: 0x10
@@ -281,7 +268,6 @@ public static class GillaRip
 
 		}
 
-		[CompilerGenerated]
 		private struct <>c__DisplayClass7_0
 		{
 			public Dictionary<long, int> on; //Field offset: 0x0
@@ -290,7 +276,6 @@ public static class GillaRip
 
 		}
 
-		[TupleElementNames(new IL2CPP_TYPE_STRING[] {"a", "b"})]
 		private readonly List<ValueTuple<Vector2, Vector2>> edges; //Field offset: 0x10
 		private readonly float size; //Field offset: 0x18
 		private readonly float x0; //Field offset: 0x1C
@@ -316,7 +301,6 @@ public static class GillaRip
 
 	private class Shape
 	{
-		[CompilerGenerated]
 		private struct <>c__DisplayClass6_0
 		{
 			public Func<Vector3, Vector3, bool> splits; //Field offset: 0x0
@@ -324,24 +308,21 @@ public static class GillaRip
 
 		}
 
-		[CompilerGenerated]
 		private struct <>c__DisplayClass6_1
 		{
 			public Dictionary<long, int> mids; //Field offset: 0x0
 
 		}
 
-		[CompilerGenerated]
 		private struct <>c__DisplayClass6_2
 		{
 			public List<int> now; //Field offset: 0x0
 
 		}
 
-		[CompilerGenerated]
-		private struct <>c__DisplayClass71_0
+		private struct <>c__DisplayClass74_0
 		{
-			public bool[] inside; //Field offset: 0x0
+			public bool[] gapIndex; //Field offset: 0x0
 
 		}
 
@@ -353,13 +334,10 @@ public static class GillaRip
 
 		public Shape() { }
 
-		[CompilerGenerated]
 		private int <Clip>g__Cross|7_0(int keep, int gone, ref <>c__DisplayClass7_0 unnamed_param_2) { }
 
-		[CompilerGenerated]
 		internal static void <Refine>g__Add|6_1(int a, int b, int c, ref <>c__DisplayClass6_2 unnamed_param_3) { }
 
-		[CompilerGenerated]
 		private int <Refine>g__Mid|6_0(int a, int b, ref <>c__DisplayClass6_0 unnamed_param_2, ref <>c__DisplayClass6_1 unnamed_param_3) { }
 
 		public int Between(int a, int b, float t) { }
@@ -384,17 +362,7 @@ public static class GillaRip
 
 	}
 
-	public const int Seeds = null; //Field offset: 0x0
 	public static readonly ConcurrentQueue<string> OwnCutTimes; //Field offset: 0x0
-	private const float PastFlesh = null; //Field offset: 0x0
-	private const float MostOff = null; //Field offset: 0x0
-	private const float FineInsideSaw = null; //Field offset: 0x0
-	public const float Deep = null; //Field offset: 0x0
-	private const float FineSkin = null; //Field offset: 0x0
-	private const float Band = null; //Field offset: 0x0
-	public const float SawTear = null; //Field offset: 0x0
-	public const int SawSeed = null; //Field offset: 0x0
-	private const float FineInside = null; //Field offset: 0x0
 	private static readonly Dictionary<ValueTuple<string, int, int>, Task<Half>> cuts; //Field offset: 0x8
 	private static Task queue; //Field offset: 0x10
 	private static readonly ProfilerMarker CutMark; //Field offset: 0x18
@@ -409,20 +377,15 @@ public static class GillaRip
 
 	private static GillaRip() { }
 
-	[CompilerGenerated]
-	internal static int <Bone>g__Put|60_0(Vector3 at, Vector3 face, float isBreak, float byBreak, ref <>c__DisplayClass60_0 unnamed_param_4) { }
+	internal static int <Bone>g__Put|61_0(Vector3 at, Vector3 face, float isBreak, float byBreak, ref <>c__DisplayClass61_0 unnamed_param_4) { }
 
-	[CompilerGenerated]
-	internal static Vector2Int <Bowl>g__SquareOf|47_3(Vector2 p) { }
+	internal static Vector2Int <Bowl>g__SquareOf|48_3(Vector2 p) { }
 
-	[CompilerGenerated]
-	internal static float <EarClip>g__Turn|55_0(Vector2 a, Vector2 b, Vector2 d) { }
+	internal static float <EarClip>g__Turn|56_0(Vector2 a, Vector2 b, Vector2 d) { }
 
-	[CompilerGenerated]
-	internal static float <Flip>g__Across|56_0(int a, int b, int d, ref <>c__DisplayClass56_0 unnamed_param_3) { }
+	internal static float <Flip>g__Across|57_0(int a, int b, int d, ref <>c__DisplayClass57_0 unnamed_param_3) { }
 
-	[CompilerGenerated]
-	internal static float <Flip>g__Turn|56_1(Vector2 a, Vector2 b, Vector2 d) { }
+	internal static float <Flip>g__Turn|57_1(Vector2 a, Vector2 b, Vector2 d) { }
 
 	private static int AddBone(Span<int> bone, Span<float> much, int n, int which, float how) { }
 
@@ -445,6 +408,8 @@ public static class GillaRip
 	public static Half Cut(Mesh source, int sign, int seed) { }
 
 	public static Half Cut(Mesh source, int sign, int seed, Along along) { }
+
+	public static bool Cuttable(Mesh m) { }
 
 	public static bool DrawsFlesh(Material[] mats) { }
 
@@ -496,9 +461,9 @@ public static class GillaRip
 
 	public static Mesh Trim(Mesh whole, int sign, int seed, Along along) { }
 
-	private static Half Work(Source source, int sign, int seed) { }
-
 	private static Half Work(Source source, int sign, int seed, Along along) { }
+
+	private static Half Work(Source source, int sign, int seed) { }
 
 	private static Vector2 YZ(Vector3 p) { }
 

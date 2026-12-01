@@ -1,23 +1,14 @@
 namespace UnityEngine.UI;
 
-[ExecuteAlways]
 public abstract class HorizontalOrVerticalLayoutGroup : LayoutGroup
 {
-	[SerializeField]
 	protected float m_Spacing; //Field offset: 0x60
-	[SerializeField]
 	protected bool m_ChildForceExpandWidth; //Field offset: 0x64
-	[SerializeField]
 	protected bool m_ChildForceExpandHeight; //Field offset: 0x65
-	[SerializeField]
 	protected bool m_ChildControlWidth; //Field offset: 0x66
-	[SerializeField]
 	protected bool m_ChildControlHeight; //Field offset: 0x67
-	[SerializeField]
 	protected bool m_ChildScaleWidth; //Field offset: 0x68
-	[SerializeField]
 	protected bool m_ChildScaleHeight; //Field offset: 0x69
-	[SerializeField]
 	protected bool m_ReverseArrangement; //Field offset: 0x6A
 
 	public bool childControlHeight

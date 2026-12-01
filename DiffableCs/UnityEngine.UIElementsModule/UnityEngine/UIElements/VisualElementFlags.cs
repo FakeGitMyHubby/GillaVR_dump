@@ -1,6 +1,5 @@
 namespace UnityEngine.UIElements;
 
-[Flags]
 internal enum VisualElementFlags : int
 {
 	WorldClipDirty = null,

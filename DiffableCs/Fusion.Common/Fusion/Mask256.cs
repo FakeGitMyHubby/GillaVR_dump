@@ -1,7 +1,6 @@
 namespace Fusion;
 
-[DefaultMember("Item")]
-public struct Mask256 : IEnumerator<TValue>
+public struct Mask256 : T
 {
 	public static class Counters
 	{
@@ -337,13 +336,10 @@ public struct Mask256 : IEnumerator<TValue>
 
 	}
 
-	[FixedBuffer(typeof(long), 4)]
-	[SerializeField]
 	private <values>e__FixedBuffer values; //Field offset: 0x0
 
 	public long Item
 	{
-		[IsReadOnly]
 		 get { } //Length: 8
 		 set { } //Length: 8
 	}
@@ -352,22 +348,16 @@ public struct Mask256 : IEnumerator<TValue>
 
 	public void Clear() { }
 
-	[IsReadOnly]
 	public override bool Equals(object obj) { }
 
-	[IsReadOnly]
 	public bool Equals(Mask256 other) { }
 
-	[IsReadOnly]
 	public long get_Item(int i) { }
 
-	[IsReadOnly]
 	public bool GetBit(int bitIndex) { }
 
-	[IsReadOnly]
 	public override int GetHashCode() { }
 
-	[IsReadOnly]
 	public bool IsNothing() { }
 
 	public static Mask256 op_BitwiseAnd(Mask256 a, Mask256 b) { }
@@ -384,7 +374,6 @@ public struct Mask256 : IEnumerator<TValue>
 
 	public void SetBit(int bitIndex, bool set) { }
 
-	[IsReadOnly]
 	public override string ToString() { }
 
 }

@@ -1,6 +1,5 @@
 namespace UnityEngine;
 
-[VisibleToOtherModules]
 internal class SystemClock
 {
 	private static readonly DateTime s_Epoch; //Field offset: 0x0

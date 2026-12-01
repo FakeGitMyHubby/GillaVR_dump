@@ -15,16 +15,12 @@ public class CameraSwitcher : MonoBehaviour
 
 	public CameraSwitcher() { }
 
-	[CompilerGenerated]
 	private int <OnEnable>b__10_0() { }
 
-	[CompilerGenerated]
 	private void <OnEnable>b__10_1(int value) { }
 
-	[CompilerGenerated]
 	private int <OnEnable>b__10_2() { }
 
-	[CompilerGenerated]
 	private void <OnEnable>b__10_3(int value) { }
 
 	private int GetCameraCount() { }

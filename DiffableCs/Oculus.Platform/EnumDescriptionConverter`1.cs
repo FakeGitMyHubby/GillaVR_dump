@@ -3,14 +3,13 @@
 public class EnumDescriptionConverter`1
 {
 
-	[Preserve]
 	public EnumDescriptionConverter`1() { }
 
-	private string GetDescription(T value) { }
+	private string GetDescription(<access_token>j__TPar value) { }
 
-	public override T ReadJson(JsonReader reader, Type objectType, T existingValue, bool hasExistingValue, JsonSerializer serializer) { }
+	public override <access_token>j__TPar ReadJson(JsonReader reader, Type objectType, <access_token>j__TPar existingValue, bool hasExistingValue, JsonSerializer serializer) { }
 
-	public override void WriteJson(JsonWriter writer, T value, JsonSerializer serializer) { }
+	public override void WriteJson(JsonWriter writer, <access_token>j__TPar value, JsonSerializer serializer) { }
 
 }
 

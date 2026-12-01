@@ -1,6 +1,6 @@
 namespace System.Drawing;
 
-public struct Rectangle : T
+public struct Rectangle : PlayFabRequestEvent<ListContainerImageTagsRequest>
 {
 	private int x; //Field offset: 0x0
 	private int y; //Field offset: 0x4

@@ -1,40 +1,39 @@
 namespace System.Collections.Generic;
 
-[DefaultMember("Item")]
-public interface IDictionary`2 : K, T, K
+public interface IDictionary`2 : IEnumerable<Color>, T, IEnumerable<Column>
 {
 
-	public TValue Item
+	public T Item
 	{
 		 get { } //Length: 0
 		 set { } //Length: 0
 	}
 
-	public ICollection<TKey> Keys
+	public ICollection<T> Keys
 	{
 		 get { } //Length: 0
 	}
 
-	public ICollection<TValue> Values
+	public ICollection<T> Values
 	{
 		 get { } //Length: 0
 	}
 
-	public void Add(TKey key, TValue value) { }
+	public void Add(T key, T value) { }
 
-	public bool ContainsKey(TKey key) { }
+	public bool ContainsKey(T key) { }
 
-	public TValue get_Item(TKey key) { }
+	public T get_Item(T key) { }
 
-	public ICollection<TKey> get_Keys() { }
+	public ICollection<T> get_Keys() { }
 
-	public ICollection<TValue> get_Values() { }
+	public ICollection<T> get_Values() { }
 
-	public bool Remove(TKey key) { }
+	public bool Remove(T key) { }
 
-	public void set_Item(TKey key, TValue value) { }
+	public void set_Item(T key, T value) { }
 
-	public bool TryGetValue(TKey key, out TValue value) { }
+	public bool TryGetValue(T key, out T value) { }
 
 }
 

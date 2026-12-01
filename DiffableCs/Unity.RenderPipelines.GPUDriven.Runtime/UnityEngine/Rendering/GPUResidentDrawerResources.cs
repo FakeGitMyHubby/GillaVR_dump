@@ -1,9 +1,6 @@
 namespace UnityEngine.Rendering;
 
-[CategoryInfo(Name = "R: GPU Resident Drawers", Order = 1000)]
-[HideInInspector]
-[SupportedOnRenderPipeline(new IL2CPP_TYPE_IL2CPP_TYPE_INDEX[] {})]
-internal class GPUResidentDrawerResources : T, IEnumerable<T>
+internal class GPUResidentDrawerResources : List<SlotDefinition>, T
 {
 	private static class Strings
 	{
@@ -19,35 +16,15 @@ internal class GPUResidentDrawerResources : T, IEnumerable<T>
 
 	}
 
-	[HideInInspector]
-	[SerializeField]
 	private Version m_Version; //Field offset: 0x10
-	[ResourcePath("Runtime/RenderPipelineResources/GPUDriven/InstanceDataBufferCopyKernels.compute", 0)]
-	[SerializeField]
 	private ComputeShader m_InstanceDataBufferCopyKernels; //Field offset: 0x18
-	[ResourcePath("Runtime/RenderPipelineResources/GPUDriven/InstanceDataBufferUploadKernels.compute", 0)]
-	[SerializeField]
 	private ComputeShader m_InstanceDataBufferUploadKernels; //Field offset: 0x20
-	[ResourcePath("Runtime/RenderPipelineResources/GPUDriven/InstanceTransformUpdateKernels.compute", 0)]
-	[SerializeField]
 	private ComputeShader m_TransformUpdaterKernels; //Field offset: 0x28
-	[ResourcePath("Runtime/RenderPipelineResources/GPUDriven/InstanceWindDataUpdateKernels.compute", 0)]
-	[SerializeField]
 	public ComputeShader m_WindDataUpdaterKernels; //Field offset: 0x30
-	[ResourcePath("Runtime/RenderPipelineResources/GPUDriven/OccluderDepthPyramidKernels.compute", 0)]
-	[SerializeField]
 	private ComputeShader m_OccluderDepthPyramidKernels; //Field offset: 0x38
-	[ResourcePath("Runtime/RenderPipelineResources/GPUDriven/InstanceOcclusionCullingKernels.compute", 0)]
-	[SerializeField]
 	private ComputeShader m_InstanceOcclusionCullingKernels; //Field offset: 0x40
-	[ResourcePath("Runtime/RenderPipelineResources/GPUDriven/OcclusionCullingDebug.compute", 0)]
-	[SerializeField]
 	private ComputeShader m_OcclusionCullingDebugKernels; //Field offset: 0x48
-	[ResourcePath("Runtime/RenderPipelineResources/GPUDriven/DebugOcclusionTest.shader", 0)]
-	[SerializeField]
 	private Shader m_DebugOcclusionTestPS; //Field offset: 0x50
-	[ResourcePath("Runtime/RenderPipelineResources/GPUDriven/DebugOccluder.shader", 0)]
-	[SerializeField]
 	private Shader m_DebugOccluderPS; //Field offset: 0x58
 
 	public Shader debugOccluderPS

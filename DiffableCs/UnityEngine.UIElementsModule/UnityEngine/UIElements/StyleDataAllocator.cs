@@ -1,6 +1,5 @@
 namespace UnityEngine.UIElements;
 
-[NativeHeader("Modules/UIElements/Core/Native/Unmanaged/StyleDataAllocator.bindings.h")]
 internal static class StyleDataAllocator
 {
 

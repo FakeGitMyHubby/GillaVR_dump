@@ -1,6 +1,5 @@
 namespace UnityEngine.Rendering;
 
-[DefaultMember("Item")]
 public struct ListBuffer`1
 {
 	private T* m_BufferPtr; //Field offset: 0x0

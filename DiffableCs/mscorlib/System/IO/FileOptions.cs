@@ -1,6 +1,5 @@
 namespace System.IO;
 
-[Flags]
 public enum FileOptions : int
 {
 	None = null,

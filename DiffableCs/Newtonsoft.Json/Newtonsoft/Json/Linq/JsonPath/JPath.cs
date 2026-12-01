@@ -1,18 +1,14 @@
 namespace Newtonsoft.Json.Linq.JsonPath;
 
-[Nullable(0)]
-[NullableContext(1)]
 internal class JPath
 {
 	private static readonly char[] FloatCharacters; //Field offset: 0x0
 	private readonly string _expression; //Field offset: 0x10
-	[CompilerGenerated]
 	private readonly List<PathFilter> <Filters>k__BackingField; //Field offset: 0x18
 	private int _currentIndex; //Field offset: 0x20
 
 	public List<PathFilter> Filters
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
 	}
 
@@ -32,7 +28,6 @@ internal class JPath
 
 	internal static IEnumerable<JToken> Evaluate(List<PathFilter> filters, JToken root, JToken t, JsonSelectSettings settings) { }
 
-	[CompilerGenerated]
 	public List<PathFilter> get_Filters() { }
 
 	private bool Match(string s) { }
@@ -61,7 +56,6 @@ internal class JPath
 
 	private bool TryParseExpression(out List<PathFilter> expressionPath) { }
 
-	[NullableContext(2)]
 	private bool TryParseValue(out object value) { }
 
 }

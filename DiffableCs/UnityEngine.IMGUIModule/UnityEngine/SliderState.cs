@@ -6,7 +6,6 @@ internal class SliderState
 	public float dragStartValue; //Field offset: 0x14
 	public bool isDragging; //Field offset: 0x18
 
-	[RequiredByNativeCode]
 	public SliderState() { }
 
 }

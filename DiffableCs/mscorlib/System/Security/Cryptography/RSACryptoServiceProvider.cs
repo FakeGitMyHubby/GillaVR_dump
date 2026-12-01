@@ -1,7 +1,6 @@
 namespace System.Security.Cryptography;
 
-[ComVisible(True)]
-public sealed class RSACryptoServiceProvider : RSA, T
+public sealed class RSACryptoServiceProvider : RSA, IDataReader<T>
 {
 	private static CspProviderFlags s_UseMachineKeyStore; //Field offset: 0x0
 	private const int PROV_RSA_FULL = null; //Field offset: 0x0
@@ -14,7 +13,6 @@ public sealed class RSACryptoServiceProvider : RSA, T
 	private bool m_disposed; //Field offset: 0x2B
 	private RSAManaged rsa; //Field offset: 0x30
 
-	[ComVisible(False)]
 	public CspKeyContainerInfo CspKeyContainerInfo
 	{
 		 get { } //Length: 140
@@ -36,7 +34,6 @@ public sealed class RSACryptoServiceProvider : RSA, T
 		 set { } //Length: 16
 	}
 
-	[ComVisible(False)]
 	public bool PublicOnly
 	{
 		 get { } //Length: 24
@@ -79,7 +76,6 @@ public sealed class RSACryptoServiceProvider : RSA, T
 
 	public override byte[] EncryptValue(byte[] rgb) { }
 
-	[ComVisible(False)]
 	public byte[] ExportCspBlob(bool includePrivateParameters) { }
 
 	public override RSAParameters ExportParameters(bool includePrivateParameters) { }
@@ -112,7 +108,6 @@ public sealed class RSACryptoServiceProvider : RSA, T
 
 	protected override byte[] HashData(byte[] data, int offset, int count, HashAlgorithmName hashAlgorithm) { }
 
-	[ComVisible(False)]
 	public void ImportCspBlob(byte[] keyBlob) { }
 
 	public override void ImportParameters(RSAParameters parameters) { }

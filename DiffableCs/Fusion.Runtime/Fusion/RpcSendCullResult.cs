@@ -1,6 +1,5 @@
 namespace Fusion;
 
-[Obsolete]
 public enum RpcSendCullResult : int
 {
 	NotCulled = null,

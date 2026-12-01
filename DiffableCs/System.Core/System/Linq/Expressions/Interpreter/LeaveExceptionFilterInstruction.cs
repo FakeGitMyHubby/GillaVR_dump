@@ -22,7 +22,6 @@ internal sealed class LeaveExceptionFilterInstruction : Instruction
 
 	public override string get_InstructionName() { }
 
-	[ExcludeFromCodeCoverage]
 	public override int Run(InterpretedFrame frame) { }
 
 }

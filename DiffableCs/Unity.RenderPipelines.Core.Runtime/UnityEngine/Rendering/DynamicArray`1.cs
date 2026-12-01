@@ -1,22 +1,20 @@
 namespace UnityEngine.Rendering;
 
-[DebuggerDisplay("Size = {size} Capacity = {capacity}")]
-[DefaultMember("Item")]
 public class DynamicArray`1
 {
 	public struct Iterator
 	{
-		private readonly DynamicArray<T> owner; //Field offset: 0x0
+		private readonly DynamicArray<TKey> owner; //Field offset: 0x0
 		private int index; //Field offset: 0x0
 
-		public T Current
+		public TKey Current
 		{
 			 get { } //Length: 76
 		}
 
-		public Iterator(DynamicArray<T> setOwner) { }
+		public Iterator(DynamicArray<TKey> setOwner) { }
 
-		public T get_Current() { }
+		public TKey get_Current() { }
 
 		public bool MoveNext() { }
 
@@ -26,7 +24,7 @@ public class DynamicArray`1
 
 	public struct RangeEnumerable
 	{
-		internal struct UlongKeyGetter : T7
+		internal struct UlongKeyGetter : T
 		{
 
 			public ulong Get(ref ulong v) { }
@@ -62,7 +60,6 @@ public class DynamicArray`1
 	}
 
 	protected T[] m_Array; //Field offset: 0x0
-	[CompilerGenerated]
 	private int <size>k__BackingField; //Field offset: 0x0
 
 	public int capacity
@@ -77,9 +74,7 @@ public class DynamicArray`1
 
 	public int size
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		protected set { } //Length: 8
 	}
 
@@ -109,7 +104,6 @@ public class DynamicArray`1
 
 	public T get_Item(int index) { }
 
-	[CompilerGenerated]
 	public int get_size() { }
 
 	public Iterator<T> GetEnumerator() { }
@@ -122,7 +116,6 @@ public class DynamicArray`1
 
 	public void Insert(int index, T item) { }
 
-	[Obsolete("This is deprecated because it returns an incorrect value. It may returns an array with elements beyond the size. Please use Span/ReadOnly if you want safe raw access to the DynamicArray memory. #from(2023.2)")]
 	public static T[] op_Implicit(DynamicArray<T> array) { }
 
 	public static ReadOnlySpan<T> op_Implicit(DynamicArray<T> array) { }
@@ -141,7 +134,6 @@ public class DynamicArray`1
 
 	public void ResizeAndClear(int newSize) { }
 
-	[CompilerGenerated]
 	protected void set_size(int value) { }
 
 	public RangeEnumerable<T> SubRange(int first, int numItems) { }

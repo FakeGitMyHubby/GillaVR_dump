@@ -17,14 +17,12 @@ public class XmlSchemaComplexType : XmlSchemaType
 	private XmlSchemaAnyAttribute attributeWildcard; //Field offset: 0xD8
 	private byte pvFlags; //Field offset: 0xE0
 
-	[XmlElement("anyAttribute")]
 	public XmlSchemaAnyAttribute AnyAttribute
 	{
 		 get { } //Length: 8
 		 set { } //Length: 8
 	}
 
-	[XmlIgnore]
 	internal static XmlSchemaComplexType AnyType
 	{
 		 get { } //Length: 88
@@ -35,54 +33,43 @@ public class XmlSchemaComplexType : XmlSchemaType
 		 get { } //Length: 112
 	}
 
-	[XmlElement("attribute", typeof(XmlSchemaAttribute))]
-	[XmlElement("attributeGroup", typeof(XmlSchemaAttributeGroupRef))]
 	public XmlSchemaObjectCollection Attributes
 	{
 		 get { } //Length: 112
 	}
 
-	[XmlIgnore]
 	public XmlSchemaObjectTable AttributeUses
 	{
 		 get { } //Length: 112
 	}
 
-	[XmlIgnore]
 	public XmlSchemaAnyAttribute AttributeWildcard
 	{
 		 get { } //Length: 8
 	}
 
-	[DefaultValue(256)]
-	[XmlAttribute("block")]
 	public XmlSchemaDerivationMethod Block
 	{
 		 get { } //Length: 8
 		 set { } //Length: 8
 	}
 
-	[XmlIgnore]
 	public XmlSchemaDerivationMethod BlockResolved
 	{
 		 get { } //Length: 8
 	}
 
-	[XmlElement("simpleContent", typeof(XmlSchemaSimpleContent))]
-	[XmlElement("complexContent", typeof(XmlSchemaComplexContent))]
 	public XmlSchemaContentModel ContentModel
 	{
 		 get { } //Length: 8
 		 set { } //Length: 8
 	}
 
-	[XmlIgnore]
 	public XmlSchemaContentType ContentType
 	{
 		 get { } //Length: 8
 	}
 
-	[XmlIgnore]
 	public XmlSchemaParticle ContentTypeParticle
 	{
 		 get { } //Length: 8
@@ -93,39 +80,29 @@ public class XmlSchemaComplexType : XmlSchemaType
 		 set { } //Length: 20
 	}
 
-	[DefaultValue(False)]
-	[XmlAttribute("abstract")]
 	public bool IsAbstract
 	{
 		 get { } //Length: 12
 		 set { } //Length: 32
 	}
 
-	[DefaultValue(False)]
-	[XmlAttribute("mixed")]
 	public override bool IsMixed
 	{
 		 get { } //Length: 12
 		 set { } //Length: 32
 	}
 
-	[XmlIgnore]
 	internal XmlSchemaObjectTable LocalElements
 	{
 		 get { } //Length: 112
 	}
 
-	[XmlElement("all", typeof(XmlSchemaAll))]
-	[XmlElement("group", typeof(XmlSchemaGroupRef))]
-	[XmlElement("sequence", typeof(XmlSchemaSequence))]
-	[XmlElement("choice", typeof(XmlSchemaChoice))]
 	public XmlSchemaParticle Particle
 	{
 		 get { } //Length: 8
 		 set { } //Length: 8
 	}
 
-	[XmlIgnore]
 	internal static XmlSchemaComplexType UntypedAnyType
 	{
 		 get { } //Length: 88

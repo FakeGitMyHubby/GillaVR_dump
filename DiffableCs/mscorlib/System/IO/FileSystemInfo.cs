@@ -1,6 +1,6 @@
 namespace System.IO;
 
-public abstract class FileSystemInfo : MarshalByRefObject, TKey
+public abstract class FileSystemInfo : MarshalByRefObject, IEnumerable<NetworkObject>
 {
 	private FileStatus _fileStatus; //Field offset: 0x18
 	protected string FullPath; //Field offset: 0x90
@@ -20,6 +20,11 @@ public abstract class FileSystemInfo : MarshalByRefObject, TKey
 	internal bool ExistsCore
 	{
 		 get { } //Length: 152
+	}
+
+	public virtual string FullName
+	{
+		 get { } //Length: 8
 	}
 
 	internal long LengthCore
@@ -47,13 +52,14 @@ public abstract class FileSystemInfo : MarshalByRefObject, TKey
 
 	internal bool get_ExistsCore() { }
 
+	public virtual string get_FullName() { }
+
 	internal long get_LengthCore() { }
 
 	public virtual string get_Name() { }
 
 	internal string get_NormalizedPath() { }
 
-	[ComVisible(False)]
 	public virtual void GetObjectData(SerializationInfo info, StreamingContext context) { }
 
 	public override string ToString() { }

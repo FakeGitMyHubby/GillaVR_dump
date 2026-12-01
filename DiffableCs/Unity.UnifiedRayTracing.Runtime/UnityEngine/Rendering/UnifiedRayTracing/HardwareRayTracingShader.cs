@@ -1,6 +1,6 @@
 namespace UnityEngine.Rendering.UnifiedRayTracing;
 
-internal class HardwareRayTracingShader : T
+internal class HardwareRayTracingShader : PlayFabRequestEvent<DeleteLeaderboardEntriesRequest>
 {
 	private readonly RayTracingShader m_Shader; //Field offset: 0x10
 	private readonly string m_ShaderDispatchFuncName; //Field offset: 0x18

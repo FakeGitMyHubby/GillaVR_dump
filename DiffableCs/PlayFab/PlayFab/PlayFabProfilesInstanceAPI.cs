@@ -1,6 +1,6 @@
 namespace PlayFab;
 
-public class PlayFabProfilesInstanceAPI : Action<GetEntityTokenResponse>
+public class PlayFabProfilesInstanceAPI : T
 {
 	public readonly PlayFabApiSettings apiSettings; //Field offset: 0x10
 	public readonly PlayFabAuthenticationContext authenticationContext; //Field offset: 0x18

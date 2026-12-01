@@ -4,60 +4,45 @@ internal class BindingUpdater
 {
 	private sealed class CastDataSourceVisitor : ConcreteTypeVisitor
 	{
-		[CompilerGenerated]
 		private DataBinding <Binding>k__BackingField; //Field offset: 0x10
-		[CompilerGenerated]
 		private BindingContext <bindingContext>k__BackingField; //Field offset: 0x18
-		[CompilerGenerated]
 		private BindingResult <result>k__BackingField; //Field offset: 0x150
 
 		public DataBinding Binding
 		{
-			[CompilerGenerated]
 			 get { } //Length: 8
-			[CompilerGenerated]
 			 set { } //Length: 8
 		}
 
 		public BindingContext bindingContext
 		{
-			[CompilerGenerated]
 			 get { } //Length: 16
-			[CompilerGenerated]
 			 set { } //Length: 36
 		}
 
 		public BindingResult result
 		{
-			[CompilerGenerated]
 			 get { } //Length: 12
-			[CompilerGenerated]
 			 set { } //Length: 24
 		}
 
 		public CastDataSourceVisitor() { }
 
-		[CompilerGenerated]
 		public DataBinding get_Binding() { }
 
-		[CompilerGenerated]
 		public BindingContext get_bindingContext() { }
 
-		[CompilerGenerated]
 		public BindingResult get_result() { }
 
 		public void Reset() { }
 
-		[CompilerGenerated]
 		public void set_Binding(DataBinding value) { }
 
-		[CompilerGenerated]
 		public void set_bindingContext(BindingContext value) { }
 
-		[CompilerGenerated]
 		public void set_result(BindingResult value) { }
 
-		protected override void VisitContainer(ref TContainer container) { }
+		protected override void VisitContainer(ref TResult container) { }
 
 	}
 
@@ -69,29 +54,23 @@ internal class BindingUpdater
 			{
 				private class KeywordProperty
 				{
-					[CompilerGenerated]
 					private readonly string <Name>k__BackingField; //Field offset: 0x18
-					[CompilerGenerated]
 					private readonly bool <IsReadOnly>k__BackingField; //Field offset: 0x20
 
 					public override bool IsReadOnly
 					{
-						[CompilerGenerated]
 						 get { } //Length: 8
 					}
 
 					public override string Name
 					{
-						[CompilerGenerated]
 						 get { } //Length: 8
 					}
 
 					public KeywordProperty() { }
 
-					[CompilerGenerated]
 					public override bool get_IsReadOnly() { }
 
-					[CompilerGenerated]
 					public override string get_Name() { }
 
 					public override BackgroundPositionKeyword GetValue(ref BackgroundPosition container) { }
@@ -125,29 +104,23 @@ internal class BindingUpdater
 
 			private class XProperty
 			{
-				[CompilerGenerated]
 				private readonly string <Name>k__BackingField; //Field offset: 0x18
-				[CompilerGenerated]
 				private readonly bool <IsReadOnly>k__BackingField; //Field offset: 0x20
 
 				public override bool IsReadOnly
 				{
-					[CompilerGenerated]
 					 get { } //Length: 8
 				}
 
 				public override string Name
 				{
-					[CompilerGenerated]
 					 get { } //Length: 8
 				}
 
 				public XProperty() { }
 
-				[CompilerGenerated]
 				public override bool get_IsReadOnly() { }
 
-				[CompilerGenerated]
 				public override string get_Name() { }
 
 				public override Repeat GetValue(ref BackgroundRepeat container) { }
@@ -163,29 +136,23 @@ internal class BindingUpdater
 
 		private class SizeTypeProperty
 		{
-			[CompilerGenerated]
 			private readonly string <Name>k__BackingField; //Field offset: 0x18
-			[CompilerGenerated]
 			private readonly bool <IsReadOnly>k__BackingField; //Field offset: 0x20
 
 			public override bool IsReadOnly
 			{
-				[CompilerGenerated]
 				 get { } //Length: 8
 			}
 
 			public override string Name
 			{
-				[CompilerGenerated]
 				 get { } //Length: 8
 			}
 
 			public SizeTypeProperty() { }
 
-			[CompilerGenerated]
 			public override bool get_IsReadOnly() { }
 
-			[CompilerGenerated]
 			public override string get_Name() { }
 
 			public override BackgroundSizeType GetValue(ref BackgroundSize container) { }
@@ -196,29 +163,23 @@ internal class BindingUpdater
 
 		private class XProperty
 		{
-			[CompilerGenerated]
 			private readonly string <Name>k__BackingField; //Field offset: 0x18
-			[CompilerGenerated]
 			private readonly bool <IsReadOnly>k__BackingField; //Field offset: 0x20
 
 			public override bool IsReadOnly
 			{
-				[CompilerGenerated]
 				 get { } //Length: 8
 			}
 
 			public override string Name
 			{
-				[CompilerGenerated]
 				 get { } //Length: 8
 			}
 
 			public XProperty() { }
 
-			[CompilerGenerated]
 			public override bool get_IsReadOnly() { }
 
-			[CompilerGenerated]
 			public override string get_Name() { }
 
 			public override Length GetValue(ref BackgroundSize container) { }
@@ -265,7 +226,7 @@ internal class BindingUpdater
 
 	private BindingResult UpdateUI(in BindingContext context, DataBinding dataBinding) { }
 
-	private static ValueTuple<bool, VisitReturnCode, VisitReturnCode, BindingResult> VisitAtPath(DataBinding dataBinding, BindingUpdateStage direction, ref TContainer container, in PropertyPath path, in BindingContext context) { }
+	private static ValueTuple<bool, VisitReturnCode, VisitReturnCode, BindingResult> VisitAtPath(DataBinding dataBinding, BindingUpdateStage direction, ref TResult container, in PropertyPath path, in BindingContext context) { }
 
 	private static ValueTuple<bool, VisitReturnCode, BindingResult> VisitRoot(DataBinding dataBinding, ref object container, in BindingContext context) { }
 

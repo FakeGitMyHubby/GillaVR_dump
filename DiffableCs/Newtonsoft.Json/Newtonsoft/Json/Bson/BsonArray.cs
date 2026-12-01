@@ -1,6 +1,6 @@
 namespace Newtonsoft.Json.Bson;
 
-internal class BsonArray : BsonToken, T, Entry<ValueTuple<PlayerRef, __Il2CppInt32Enum>, Vector2>
+internal class BsonArray : BsonToken, LckResult<RenderTexture>, T
 {
 	private readonly List<BsonToken> _children; //Field offset: 0x20
 

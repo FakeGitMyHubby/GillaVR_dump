@@ -1,7 +1,6 @@
 namespace UnityEngine.Rendering.RenderGraphModule;
 
-[MovedFrom(True, "UnityEngine.Experimental.Rendering.RenderGraphModule", "UnityEngine.Rendering.RenderGraphModule", null)]
-public struct RenderGraphProfilingScope : T
+public struct RenderGraphProfilingScope : IEquatable<VolumeParameter<ScreenSpaceLensFlareResolution>>
 {
 
 	public RenderGraphProfilingScope(RenderGraph renderGraph, ProfilingSampler sampler) { }

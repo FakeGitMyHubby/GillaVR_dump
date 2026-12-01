@@ -2,8 +2,7 @@ namespace Liv.Lck.Streaming;
 
 internal static class StreamingModuleInitializer
 {
-	[CompilerGenerated]
-	private struct <StopStreamingAsync>d__29 : IEquatable<InternedString>
+	private struct <StopStreamingAsync>d__29 : T
 	{
 		public int <>1__state; //Field offset: 0x0
 		public AsyncTaskMethodBuilder <>t__builder; //Field offset: 0x8
@@ -12,13 +11,11 @@ internal static class StreamingModuleInitializer
 
 		private void MoveNext() { }
 
-		[DebuggerHidden]
 		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
 
-	[RuntimeInitializeOnLoadMethod(1)]
 	private static void Initialize() { }
 
 }

@@ -1,7 +1,6 @@
 namespace System;
 
-[IsReadOnly]
-public struct DateTimeOffset : T, T, T, T, T, T, Type
+public struct DateTimeOffset : Func<Vector3, Vector3, TArg, EventBase>, T, Func<Vector3, Vector3, ValueTuple<EventModifiers, Nullable<int>>, EventBase>, T, Func<Vector3, Vector3, ValueTuple<EventModifiers, Nullable<int>>, EventBase>, T, Func<Vector3, Vector3, ValueTuple<Touch, int, Nullable<int>>, EventBase>
 {
 	public static readonly DateTimeOffset MinValue; //Field offset: 0x0
 	public static readonly DateTimeOffset MaxValue; //Field offset: 0x10

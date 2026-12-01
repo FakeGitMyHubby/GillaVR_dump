@@ -6,7 +6,6 @@ internal sealed class BeginEndAwaitableAdapter
 	{
 		private sealed class ValueTaskSourceAsTask
 		{
-			[CompilerGenerated]
 			private sealed class <>c__DisplayClass3_0
 			{
 				public AsyncCallback callback; //Field offset: 0x10

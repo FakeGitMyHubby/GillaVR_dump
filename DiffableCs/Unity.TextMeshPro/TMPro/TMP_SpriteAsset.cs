@@ -1,11 +1,8 @@
 namespace TMPro;
 
-[ExcludeFromPreset]
-[TMPHelpURL("Sprites")]
 public class TMP_SpriteAsset : TMP_Asset
 {
-	[CompilerGenerated]
-	private sealed class <DoSpriteAnimationInternal>d__7 : Func<InputControl, InputEventPtr, float>, T, Func<InputControl, InputEventPtr, float>
+	private sealed class <DoSpriteAnimationInternal>d__7 : T, List<JsonSchemaNode>, T
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -26,31 +23,24 @@ public class TMP_SpriteAsset : TMP_Asset
 
 		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
-			[DebuggerHidden]
 			 get { } //Length: 8
 		}
 
 		private object System.Collections.IEnumerator.Current
 		{
-			[DebuggerHidden]
 			 get { } //Length: 8
 		}
 
-		[DebuggerHidden]
 		public <DoSpriteAnimationInternal>d__7(int <>1__state) { }
 
 		private bool MoveNext() { }
 
-		[DebuggerHidden]
 		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
-		[DebuggerHidden]
 		private object System.Collections.IEnumerator.get_Current() { }
 
-		[DebuggerHidden]
 		private void System.Collections.IEnumerator.Reset() { }
 
-		[DebuggerHidden]
 		private void System.IDisposable.Dispose() { }
 
 	}
@@ -59,15 +49,11 @@ public class TMP_SpriteAsset : TMP_Asset
 	internal Dictionary<int, int> m_NameLookup; //Field offset: 0xA0
 	internal Dictionary<uint, int> m_GlyphIndexLookup; //Field offset: 0xA8
 	public Texture spriteSheet; //Field offset: 0xB0
-	[SerializeField]
 	private List<TMP_SpriteCharacter> m_SpriteCharacterTable; //Field offset: 0xB8
 	internal Dictionary<uint, TMP_SpriteCharacter> m_SpriteCharacterLookup; //Field offset: 0xC0
-	[FormerlySerializedAs("m_SpriteGlyphTable")]
-	[SerializeField]
 	private List<TMP_SpriteGlyph> m_GlyphTable; //Field offset: 0xC8
 	internal Dictionary<uint, TMP_SpriteGlyph> m_SpriteGlyphLookup; //Field offset: 0xD0
 	public List<TMP_Sprite> spriteInfoList; //Field offset: 0xD8
-	[SerializeField]
 	public List<TMP_SpriteAsset> fallbackSpriteAssets; //Field offset: 0xE0
 	internal bool m_IsSpriteAssetLookupTablesDirty; //Field offset: 0xE8
 

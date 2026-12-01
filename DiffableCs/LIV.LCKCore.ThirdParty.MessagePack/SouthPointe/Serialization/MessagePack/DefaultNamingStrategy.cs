@@ -1,6 +1,6 @@
 namespace SouthPointe.Serialization.MessagePack;
 
-public class DefaultNamingStrategy : T
+public class DefaultNamingStrategy : PlayFabRequestEvent<LinkGooglePlayGamesServicesAccountRequest>
 {
 
 	public DefaultNamingStrategy() { }

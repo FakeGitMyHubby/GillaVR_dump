@@ -25,7 +25,6 @@ internal class ProbeGlobalIndirection
 
 	private const int kUintPerEntry = null; //Field offset: 0x0
 	internal const int kEntryMaxSubdivLevel = null; //Field offset: 0x0
-	[CompilerGenerated]
 	private int <estimatedVMemCost>k__BackingField; //Field offset: 0x10
 	private ComputeBuffer m_IndexOfIndicesBuffer; //Field offset: 0x18
 	private uint[] m_IndexOfIndicesData; //Field offset: 0x20
@@ -47,9 +46,7 @@ internal class ProbeGlobalIndirection
 
 	internal int estimatedVMemCost
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		private set { } //Length: 8
 	}
 
@@ -61,7 +58,6 @@ internal class ProbeGlobalIndirection
 
 	private int get_entrySizeInBricks() { }
 
-	[CompilerGenerated]
 	internal int get_estimatedVMemCost() { }
 
 	internal int GetFlatIdxForEntry(Vector3Int entryPosition) { }
@@ -82,7 +78,6 @@ internal class ProbeGlobalIndirection
 
 	internal void PushComputeData() { }
 
-	[CompilerGenerated]
 	private void set_estimatedVMemCost(int value) { }
 
 	internal void UpdateCell(CellIndexInfo cellInfo) { }

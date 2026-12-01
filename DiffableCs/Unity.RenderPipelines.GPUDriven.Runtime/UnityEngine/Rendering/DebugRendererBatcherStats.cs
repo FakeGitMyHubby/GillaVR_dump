@@ -1,6 +1,6 @@
 namespace UnityEngine.Rendering;
 
-internal class DebugRendererBatcherStats : T
+internal class DebugRendererBatcherStats : List<AssetEntry>
 {
 	public NativeList<InstanceCullerViewStats> instanceCullerStats; //Field offset: 0x10
 	public NativeList<InstanceOcclusionEventStats> instanceOcclusionEventStats; //Field offset: 0x18

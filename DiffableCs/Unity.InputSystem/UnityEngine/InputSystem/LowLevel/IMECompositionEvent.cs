@@ -1,6 +1,6 @@
 namespace UnityEngine.InputSystem.LowLevel;
 
-public struct IMECompositionEvent : <>c__2<T>
+public struct IMECompositionEvent : T
 {
 	internal const int kIMECharBufferSize = null; //Field offset: 0x0
 	public const int Type = null; //Field offset: 0x0

@@ -2,10 +2,10 @@ namespace PlayFab.Internal;
 
 public class SingletonMonoBehaviour`1 : MonoBehaviour
 {
-	private static T _instance; //Field offset: 0x0
+	private static TResult _instance; //Field offset: 0x0
 	protected bool initialized; //Field offset: 0x0
 
-	public static T instance
+	public static TResult instance
 	{
 		 get { } //Length: 84
 	}
@@ -16,7 +16,7 @@ public class SingletonMonoBehaviour`1 : MonoBehaviour
 
 	public static void CreateInstance() { }
 
-	public static T get_instance() { }
+	public static TResult get_instance() { }
 
 	protected virtual void Initialize() { }
 

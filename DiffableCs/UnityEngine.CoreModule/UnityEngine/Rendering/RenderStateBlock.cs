@@ -1,6 +1,6 @@
 namespace UnityEngine.Rendering;
 
-public struct RenderStateBlock : T
+public struct RenderStateBlock : KeyValuePair<ValueTuple<__Canon, __Canon>, __Canon>
 {
 	private BlendState m_BlendState; //Field offset: 0x0
 	private RasterState m_RasterState; //Field offset: 0x44

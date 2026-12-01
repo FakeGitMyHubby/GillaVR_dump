@@ -1,7 +1,6 @@
 namespace Fusion;
 
-[IsReadOnly]
-public struct MetaConstant254 : T
+public struct MetaConstant254 : ObjectFactory<T, ImageBufferInfo>
 {
 
 	public int ExpectedSize

@@ -1,6 +1,6 @@
 namespace System.Data;
 
-internal sealed class RelatedView : DataView, FixedAttachmentArray<StoreAudit>
+internal sealed class RelatedView : DataView, T
 {
 	private readonly Nullable<DataKey> _parentKey; //Field offset: 0xD0
 	private readonly DataKey _childKey; //Field offset: 0xE0

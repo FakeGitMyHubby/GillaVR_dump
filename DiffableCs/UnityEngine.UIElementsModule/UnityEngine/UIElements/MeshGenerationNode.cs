@@ -1,6 +1,5 @@
 namespace UnityEngine.UIElements;
 
-[NativeContainer]
 public struct MeshGenerationNode
 {
 	private UnsafeMeshGenerationNode m_UnsafeNode; //Field offset: 0x0

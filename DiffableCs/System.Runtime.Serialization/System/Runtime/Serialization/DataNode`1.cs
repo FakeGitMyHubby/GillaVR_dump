@@ -1,9 +1,9 @@
 namespace System.Runtime.Serialization;
 
-internal class DataNode`1 : T
+internal class DataNode`1 : List<MarkToMarkAdjustmentRecord>
 {
 	protected Type dataType; //Field offset: 0x0
-	private T value; //Field offset: 0x0
+	private K value; //Field offset: 0x0
 	private string dataContractName; //Field offset: 0x0
 	private string dataContractNamespace; //Field offset: 0x0
 	private string clrTypeName; //Field offset: 0x0
@@ -65,7 +65,7 @@ internal class DataNode`1 : T
 
 	internal DataNode`1() { }
 
-	internal DataNode`1(T value) { }
+	internal DataNode`1(K value) { }
 
 	internal void AddQualifiedNameAttribute(ElementData element, string elementPrefix, string elementName, string elementNs, string valueName, string valueNs) { }
 
@@ -89,7 +89,7 @@ internal class DataNode`1 : T
 
 	public virtual void GetData(ElementData element) { }
 
-	public T GetValue() { }
+	public K GetValue() { }
 
 	public void set_ClrAssemblyName(string value) { }
 

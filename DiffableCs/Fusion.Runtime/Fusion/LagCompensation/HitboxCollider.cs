@@ -16,34 +16,26 @@ internal struct HitboxCollider
 	internal bool Used; //Field offset: 0x80
 	internal int Next; //Field offset: 0x84
 	internal BoxNarrowData BoxNarrowData; //Field offset: 0x88
-	[CompilerGenerated]
-	[DebuggerBrowsable(0)]
 	private bool <IsBoxNarrowDataInitialized>k__BackingField; //Field offset: 0x1B4
 	internal Vector3 Position; //Field offset: 0x1B8
 	internal Quaternion Rotation; //Field offset: 0x1C4
 
 	internal Vector3 CapsuleLocalBottomCenter
 	{
-		[IsReadOnly]
 		 get { } //Length: 140
 	}
 
 	internal Vector3 CapsuleLocalTopCenter
 	{
-		[IsReadOnly]
 		 get { } //Length: 140
 	}
 
 	internal bool IsBoxNarrowDataInitialized
 	{
-		[CompilerGenerated]
-		[IsReadOnly]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		 set { } //Length: 8
 	}
 
-	[CanMutate]
 	internal Matrix4x4 LocalToWorld
 	{
 		 get { } //Length: 248
@@ -51,14 +43,10 @@ internal struct HitboxCollider
 
 	private static void CustomTRS(ref Matrix4x4 res, Vector3 t, Quaternion r, Vector3 s) { }
 
-	[IsReadOnly]
 	internal Vector3 get_CapsuleLocalBottomCenter() { }
 
-	[IsReadOnly]
 	internal Vector3 get_CapsuleLocalTopCenter() { }
 
-	[CompilerGenerated]
-	[IsReadOnly]
 	internal bool get_IsBoxNarrowDataInitialized() { }
 
 	internal Matrix4x4 get_LocalToWorld() { }
@@ -69,7 +57,6 @@ internal struct HitboxCollider
 
 	internal void ResetCachedMatrix() { }
 
-	[CompilerGenerated]
 	internal void set_IsBoxNarrowDataInitialized(bool value) { }
 
 }

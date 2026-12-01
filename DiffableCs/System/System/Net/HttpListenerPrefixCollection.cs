@@ -1,6 +1,6 @@
 namespace System.Net;
 
-public class HttpListenerPrefixCollection : T, T4, T
+public class HttpListenerPrefixCollection : IEquatable<T>, T, IEquatable<T>
 {
 	private List<string> prefixes; //Field offset: 0x10
 	private HttpListener listener; //Field offset: 0x18

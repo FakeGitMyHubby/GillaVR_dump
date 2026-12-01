@@ -1,10 +1,8 @@
 namespace UnityEngine.EventSystems;
 
-[RequireComponent(typeof(EventSystem))]
 public abstract class BaseInputModule : UIBehaviour
 {
 	protected List<RaycastResult> m_RaycastResultCache; //Field offset: 0x20
-	[SerializeField]
 	private bool m_SendPointerHoverToParent; //Field offset: 0x28
 	private AxisEventData m_AxisEventData; //Field offset: 0x30
 	private EventSystem m_EventSystem; //Field offset: 0x38

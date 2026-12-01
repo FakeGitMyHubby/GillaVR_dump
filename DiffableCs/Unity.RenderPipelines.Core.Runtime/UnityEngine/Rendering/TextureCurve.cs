@@ -1,20 +1,13 @@
 namespace UnityEngine.Rendering;
 
-[DefaultMember("Item")]
-public class TextureCurve : T
+public class TextureCurve : IEquatable<ValueTuple<T3, T4, T1, T2, T3>>
 {
 	private const int k_Precision = null; //Field offset: 0x0
 	private const float k_Step = null; //Field offset: 0x0
-	[CompilerGenerated]
-	[SerializeField]
 	private int <length>k__BackingField; //Field offset: 0x10
-	[SerializeField]
 	private bool m_Loop; //Field offset: 0x14
-	[SerializeField]
 	private float m_ZeroValue; //Field offset: 0x18
-	[SerializeField]
 	private float m_Range; //Field offset: 0x1C
-	[SerializeField]
 	private AnimationCurve m_Curve; //Field offset: 0x20
 	private AnimationCurve m_LoopingCurve; //Field offset: 0x28
 	private Texture2D m_Texture; //Field offset: 0x30
@@ -28,9 +21,7 @@ public class TextureCurve : T
 
 	public int length
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		private set { } //Length: 8
 	}
 
@@ -46,7 +37,6 @@ public class TextureCurve : T
 
 	public Keyframe get_Item(int index) { }
 
-	[CompilerGenerated]
 	public int get_length() { }
 
 	public Texture2D GetTexture() { }
@@ -59,7 +49,6 @@ public class TextureCurve : T
 
 	public void RemoveKey(int index) { }
 
-	[CompilerGenerated]
 	private void set_length(int value) { }
 
 	public void SetDirty() { }

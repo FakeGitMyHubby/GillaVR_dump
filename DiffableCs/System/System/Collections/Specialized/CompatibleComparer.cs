@@ -1,6 +1,6 @@
 namespace System.Collections.Specialized;
 
-internal class CompatibleComparer : TValue
+internal class CompatibleComparer : IEquatable<T>
 {
 	private static IComparer defaultComparer; //Field offset: 0x0
 	private static IHashCodeProvider defaultHashProvider; //Field offset: 0x8

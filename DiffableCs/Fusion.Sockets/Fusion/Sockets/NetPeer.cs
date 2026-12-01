@@ -30,25 +30,21 @@ public struct NetPeer
 
 	public NetAddress Address
 	{
-		[IsReadOnly]
 		 get { } //Length: 20
 	}
 
 	public NetConfig Config
 	{
-		[IsReadOnly]
 		 get { } //Length: 16
 	}
 
 	public int GroupCount
 	{
-		[IsReadOnly]
 		 get { } //Length: 8
 	}
 
 	public bool IsShutdown
 	{
-		[IsReadOnly]
 		 get { } //Length: 28
 	}
 
@@ -58,16 +54,12 @@ public struct NetPeer
 
 	private static short FindGroupWithLeastAssignedAddresses(NetPeer* p) { }
 
-	[IsReadOnly]
 	public NetAddress get_Address() { }
 
-	[IsReadOnly]
 	public NetConfig get_Config() { }
 
-	[IsReadOnly]
 	public int get_GroupCount() { }
 
-	[IsReadOnly]
 	public bool get_IsShutdown() { }
 
 	public static NetConfig* GetConfigPointer(NetPeer* p) { }

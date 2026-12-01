@@ -2,7 +2,6 @@ namespace UnityEngine.UIElements;
 
 public class ValidateCommandEvent
 {
-	[CompilerGenerated]
 	private sealed class <>c
 	{
 		public static readonly <>c<T> <>9; //Field offset: 0x0

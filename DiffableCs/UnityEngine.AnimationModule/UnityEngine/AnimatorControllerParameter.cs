@@ -1,8 +1,5 @@
 namespace UnityEngine;
 
-[NativeAsStruct]
-[NativeHeader("Modules/Animation/AnimatorControllerParameter.h")]
-[UsedByNativeCode]
 public class AnimatorControllerParameter
 {
 	internal string m_Name; //Field offset: 0x10

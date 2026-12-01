@@ -1,6 +1,5 @@
 namespace UnityEngine.Rendering.RenderGraphModule.Util;
 
-[Extension]
 public static class RenderGraphUtils
 {
 	public enum BlitFilterMode : int
@@ -124,23 +123,18 @@ public static class RenderGraphUtils
 
 	private static RenderGraphUtils() { }
 
-	[Extension]
 	public static IBaseRenderGraphBuilder AddBlitPass(RenderGraph graph, TextureHandle source, TextureHandle destination, Vector2 scale, Vector2 offset, int sourceSlice = null, int destinationSlice = null, int numSlices = null, int sourceMip = null, int destinationMip = null, int numMips = null, BlitFilterMode filterMode = null, string passName = null, bool returnBuilder = null, string file = null, int line = null) { }
 
-	[Extension]
 	public static IBaseRenderGraphBuilder AddBlitPass(RenderGraph graph, BlitMaterialParameters blitParameters, string passName = null, bool returnBuilder = null, string file = null, int line = null) { }
 
-	[Extension]
 	public static IBaseRenderGraphBuilder AddCopyPass(RenderGraph graph, TextureHandle source, TextureHandle destination, string passName = null, bool returnBuilder = null, string file = null, int line = null) { }
 
-	[Extension]
 	public static void AddCopyPass(RenderGraph graph, TextureHandle source, TextureHandle destination, int sourceSlice, int destinationSlice = null, int sourceMip = null, int destinationMip = null, string passName = null, string file = null, int line = null) { }
 
 	private static void BlitMaterialRenderFunc(BlitMaterialPassData data, UnsafeGraphContext context) { }
 
 	private static void BlitRenderFunc(BlitPassData data, UnsafeGraphContext context) { }
 
-	[Extension]
 	public static bool CanAddCopyPass(RenderGraph graph, TextureHandle source, TextureHandle destination) { }
 
 	public static bool CanAddCopyPassMSAA() { }
@@ -153,7 +147,6 @@ public static class RenderGraphUtils
 
 	internal static bool IsFramebufferFetchEmulationMSAASupportedOnCurrentPlatform() { }
 
-	[Extension]
 	public static bool IsFramebufferFetchSupportedOnCurrentPlatform(RenderGraph graph, in TextureHandle tex) { }
 
 	internal static bool IsTextureXR(ref RenderTargetInfo destDesc, int sourceSlice, int destinationSlice, int numSlices, int numMips) { }

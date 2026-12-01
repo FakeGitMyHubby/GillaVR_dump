@@ -1,6 +1,6 @@
 namespace UnityEngine.UIElements;
 
-internal class CodeStrippingSafeUIElementsRuntimeUtilityImpl : T2, T
+internal class CodeStrippingSafeUIElementsRuntimeUtilityImpl : IEnumerator<TOutput>, T
 {
 
 	public Object activeEventSystem

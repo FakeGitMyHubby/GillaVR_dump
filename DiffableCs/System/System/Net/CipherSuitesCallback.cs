@@ -1,6 +1,5 @@
 namespace System.Net;
 
-[Obsolete("This API is no longer supported.")]
 public delegate CipherSuitesCallback
 {
 

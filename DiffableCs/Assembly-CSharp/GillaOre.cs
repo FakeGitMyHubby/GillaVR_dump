@@ -2,8 +2,7 @@
 
 public class GillaOre : MonoBehaviour
 {
-	[CompilerGenerated]
-	private sealed class <Look>d__25 : T, T, T
+	private sealed class <Look>d__25 : T, Func<OpenWriteCompletedEventArgs, Stream>, T
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -20,31 +19,24 @@ public class GillaOre : MonoBehaviour
 
 		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
-			[DebuggerHidden]
 			 get { } //Length: 8
 		}
 
 		private object System.Collections.IEnumerator.Current
 		{
-			[DebuggerHidden]
 			 get { } //Length: 8
 		}
 
-		[DebuggerHidden]
 		public <Look>d__25(int <>1__state) { }
 
 		private bool MoveNext() { }
 
-		[DebuggerHidden]
 		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
-		[DebuggerHidden]
 		private object System.Collections.IEnumerator.get_Current() { }
 
-		[DebuggerHidden]
 		private void System.Collections.IEnumerator.Reset() { }
 
-		[DebuggerHidden]
 		private void System.IDisposable.Dispose() { }
 
 	}
@@ -56,64 +48,82 @@ public class GillaOre : MonoBehaviour
 		Silver = null,
 		Gold = null,
 		Amethyst = null,
+		Cyanite = null,
+		Emerald = null,
 	}
 
 	public static readonly Look[] Kinds; //Field offset: 0x0
-	private const float GrowFor = null; //Field offset: 0x0
-	private const float FlashFor = null; //Field offset: 0x0
-	private const float Apart = null; //Field offset: 0x0
 	public static readonly string[] Sizes; //Field offset: 0x8
 	public static readonly float[] SizeChance; //Field offset: 0x10
 	private static readonly int HealthId; //Field offset: 0x18
 	private static readonly int FlashId; //Field offset: 0x1C
-	[Tooltip("Its place among the veins' (GillaOreVeins.nodes).")]
+	private static readonly int CrackAtId; //Field offset: 0x20
 	public int node; //Field offset: 0x20
-	[Tooltip("The metal ores' rock (copper, silver, gold: one of Tools/gilla_ores.py's three, chosen per place).")]
 	public MeshRenderer mineralView; //Field offset: 0x28
-	[Tooltip("The crystal's.")]
 	public MeshRenderer crystalView; //Field offset: 0x30
-	[CompilerGenerated]
-	private Kind <Shown>k__BackingField; //Field offset: 0x38
-	[CompilerGenerated]
-	private bool <BrokeHere>k__BackingField; //Field offset: 0x39
-	[CompilerGenerated]
-	private int <HitsTaken>k__BackingField; //Field offset: 0x3C
-	private GillaOreVeins veins; //Field offset: 0x40
-	private Collider solid; //Field offset: 0x48
-	private MaterialPropertyBlock block; //Field offset: 0x50
-	private Vector3 size; //Field offset: 0x58
-	private float lastHit; //Field offset: 0x64
-	private float flash; //Field offset: 0x68
-	private float grow; //Field offset: 0x6C
-	private float kick; //Field offset: 0x70
-	private float kickSpeed; //Field offset: 0x74
-	private float brokeAt; //Field offset: 0x78
-	private float health; //Field offset: 0x7C
-	private float painted; //Field offset: 0x80
-	private int hereDamage; //Field offset: 0x84
+	public bool giant; //Field offset: 0x38
+	public GillaOreVeins veinsOf; //Field offset: 0x40
+	private Kind <Shown>k__BackingField; //Field offset: 0x48
+	private bool <BrokeHere>k__BackingField; //Field offset: 0x49
+	private int <HitsTaken>k__BackingField; //Field offset: 0x4C
+	private GillaOreVeins veins; //Field offset: 0x50
+	private Collider solid; //Field offset: 0x58
+	private MaterialPropertyBlock block; //Field offset: 0x60
+	private Vector3 size; //Field offset: 0x68
+	private Vector3 tipAxis; //Field offset: 0x74
+	private Vector3 crackAt; //Field offset: 0x80
+	private Quaternion rest; //Field offset: 0x8C
+	private float lastHit; //Field offset: 0x9C
+	private float flash; //Field offset: 0xA0
+	private float grow; //Field offset: 0xA4
+	private float squash; //Field offset: 0xA8
+	private float squashSpeed; //Field offset: 0xAC
+	private float tip; //Field offset: 0xB0
+	private float tipSpeed; //Field offset: 0xB4
+	private float brokeAt; //Field offset: 0xB8
+	private float health; //Field offset: 0xBC
+	private float cracked; //Field offset: 0xC0
+	private bool crackFrom; //Field offset: 0xC4
+	private int hereDamage; //Field offset: 0xC8
+	private Vector3 middle; //Field offset: 0xCC
+	private float reach; //Field offset: 0xD8
 
 	public bool BrokeHere
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		private set { } //Length: 8
 	}
 
 	public int HitsTaken
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		private set { } //Length: 8
+	}
+
+	public Vector3 Middle
+	{
+		 get { } //Length: 148
+	}
+
+	public float Reach
+	{
+		 get { } //Length: 24
 	}
 
 	public Kind Shown
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		private set { } //Length: 8
+	}
+
+	private MeshRenderer View
+	{
+		 get { } //Length: 176
+	}
+
+	public int Worth
+	{
+		 get { } //Length: 140
 	}
 
 	private static GillaOre() { }
@@ -124,14 +134,21 @@ public class GillaOre : MonoBehaviour
 
 	private void Awake() { }
 
-	[CompilerGenerated]
 	public bool get_BrokeHere() { }
 
-	[CompilerGenerated]
 	public int get_HitsTaken() { }
 
-	[CompilerGenerated]
+	public Vector3 get_Middle() { }
+
+	public float get_Reach() { }
+
 	public Kind get_Shown() { }
+
+	private MeshRenderer get_View() { }
+
+	public int get_Worth() { }
+
+	public int HealthOf(Kind kind) { }
 
 	private static Color Hex(int rgb) { }
 
@@ -145,18 +162,17 @@ public class GillaOre : MonoBehaviour
 
 	private void Paint() { }
 
-	[CompilerGenerated]
 	private void set_BrokeHere(bool value) { }
 
-	[CompilerGenerated]
 	private void set_HitsTaken(int value) { }
 
-	[CompilerGenerated]
 	private void set_Shown(Kind value) { }
 
 	public void Show(Kind kind, int damage, bool fresh) { }
 
-	public void Struck(Vector3 at, Vector3 normal, int damage) { }
+	public bool Struck(Vector3 at, Vector3 normal, int damage) { }
+
+	public void Unsolid() { }
 
 	private void Update() { }
 

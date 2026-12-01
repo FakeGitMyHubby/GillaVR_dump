@@ -1,25 +1,14 @@
 namespace Liv.Lck.UI;
 
-public class LckButton : MonoBehaviour, IComparer<T>, T, IComparer<T>, T, IComparer<T>
+public class LckButton : MonoBehaviour, T, List<SerializedDataOverrideRange>, T, List<SerializedDataOverrideRange>, T
 {
-	[Header("Settings")]
-	[SerializeField]
 	private string _name; //Field offset: 0x20
-	[SerializeField]
 	private LckButtonColors _colors; //Field offset: 0x28
-	[Header("References")]
-	[SerializeField]
 	private TextMeshProUGUI _labelText; //Field offset: 0x30
-	[SerializeField]
 	private Image _iconImage; //Field offset: 0x38
-	[SerializeField]
 	private Renderer _renderer; //Field offset: 0x40
-	[SerializeField]
 	private RectTransform _visuals; //Field offset: 0x48
-	[SerializeField]
 	private Button _button; //Field offset: 0x50
-	[Header("Audio")]
-	[SerializeField]
 	private LckDiscreetAudioController _audioController; //Field offset: 0x58
 	private GameObject _clickedObject; //Field offset: 0x60
 	private bool _hasCollided; //Field offset: 0x68

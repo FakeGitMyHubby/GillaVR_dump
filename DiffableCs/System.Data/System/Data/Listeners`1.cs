@@ -2,7 +2,6 @@ namespace System.Data;
 
 internal sealed class Listeners`1
 {
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass86_0
 	{
 		public ListChangedType changedType; //Field offset: 0x10
@@ -18,12 +17,12 @@ internal sealed class Listeners`1
 
 		public Action`4(object object, nint method) { }
 
-		public virtual void Invoke(T1 arg1, T2 arg2, T3 arg3, T4 arg4) { }
+		public virtual void Invoke(T3 arg1, TElem arg2, T1 arg3, T2 arg4) { }
 
 	}
 
-	private readonly List<TElem> _listeners; //Field offset: 0x0
-	private readonly Func<TElem, TElem, bool> _filter; //Field offset: 0x0
+	private readonly List<T1> _listeners; //Field offset: 0x0
+	private readonly Func<T1, T1, bool> _filter; //Field offset: 0x0
 	private readonly int _objectID; //Field offset: 0x0
 	private int _listenerReaderCount; //Field offset: 0x0
 
@@ -32,17 +31,17 @@ internal sealed class Listeners`1
 		 get { } //Length: 32
 	}
 
-	internal Listeners`1(int ObjectID, Func<TElem, TElem, bool> notifyFilter) { }
+	internal Listeners`1(int ObjectID, Func<T1, T1, bool> notifyFilter) { }
 
-	internal void Add(TElem listener) { }
+	internal void Add(T1 listener) { }
 
 	internal bool get_HasListeners() { }
 
-	internal int IndexOfReference(TElem listener) { }
+	internal int IndexOfReference(T1 listener) { }
 
-	internal void Notify(T1 arg1, T2 arg2, T3 arg3, Action<TElem, TElem, T1, T2, T3> action) { }
+	internal void Notify(K arg1, T arg2, T1 arg3, Action<T1, T1, K, T, T1> action) { }
 
-	internal void Remove(TElem listener) { }
+	internal void Remove(T1 listener) { }
 
 	private void RemoveNullListeners(int nullIndex) { }
 

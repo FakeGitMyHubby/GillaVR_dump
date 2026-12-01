@@ -1,6 +1,6 @@
 namespace Photon.Client;
 
-internal class NCommand : T
+internal class NCommand : NativeArray<T>
 {
 	internal const byte Ack2FeatureFlag = null; //Field offset: 0x0
 	internal const byte CT_EG_ACK_UNSEQUENCED = null; //Field offset: 0x0

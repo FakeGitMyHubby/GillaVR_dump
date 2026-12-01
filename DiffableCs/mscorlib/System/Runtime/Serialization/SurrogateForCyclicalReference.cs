@@ -1,6 +1,6 @@
 namespace System.Runtime.Serialization;
 
-internal sealed class SurrogateForCyclicalReference : TValue
+internal sealed class SurrogateForCyclicalReference : IDictionary<string, string>
 {
 	private ISerializationSurrogate innerSurrogate; //Field offset: 0x10
 

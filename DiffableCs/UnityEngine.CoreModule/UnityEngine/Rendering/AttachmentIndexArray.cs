@@ -1,6 +1,5 @@
 namespace UnityEngine.Rendering;
 
-[DefaultMember("Item")]
 public struct AttachmentIndexArray
 {
 	public static AttachmentIndexArray Emtpy; //Field offset: 0x0

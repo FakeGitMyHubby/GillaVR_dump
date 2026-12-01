@@ -1,6 +1,6 @@
 namespace System.Drawing;
 
-public struct PointF : IEquatable<T>
+public struct PointF : T
 {
 	private float x; //Field offset: 0x0
 	private float y; //Field offset: 0x4

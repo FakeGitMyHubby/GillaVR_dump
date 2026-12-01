@@ -1,6 +1,5 @@
 namespace System.Numerics;
 
-[Il2CppEagerStaticClassConstruction]
 internal static class BitOperations
 {
 	private const uint DebruijnSeq32 = null; //Field offset: 0x0

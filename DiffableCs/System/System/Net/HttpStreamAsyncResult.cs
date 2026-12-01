@@ -1,6 +1,6 @@
 namespace System.Net;
 
-internal class HttpStreamAsyncResult : T4
+internal class HttpStreamAsyncResult : T
 {
 	private object locker; //Field offset: 0x10
 	private ManualResetEvent handle; //Field offset: 0x18

@@ -1,11 +1,9 @@
 namespace Fusion.Sockets.V2;
 
-[GenerateIntrusiveLinkedList("_node", FreeMethod = "Free")]
 internal struct PacketGroup
 {
 	private class DebuggerProxy
 	{
-		[DebuggerBrowsable(3)]
 		public readonly PacketGroup*[] Items; //Field offset: 0x10
 
 		public DebuggerProxy(List list) { }
@@ -14,7 +12,6 @@ internal struct PacketGroup
 
 	public struct StateType
 	{
-		[NativeInteger]
 		public nuint UserToken; //Field offset: 0x0
 		public bool WasLost; //Field offset: 0x8
 		public bool WasDelivered; //Field offset: 0x9
@@ -23,7 +20,6 @@ internal struct PacketGroup
 		public ulong* FragmentsDelivered; //Field offset: 0x18
 		public int FragmentsDeliveredCount; //Field offset: 0x20
 
-		[IsReadOnly]
 		public override string ToString() { }
 
 	}

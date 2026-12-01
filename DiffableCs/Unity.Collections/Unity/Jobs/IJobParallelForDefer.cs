@@ -1,6 +1,5 @@
 namespace Unity.Jobs;
 
-[JobProducerType(typeof(JobParallelForDeferProducer`1))]
 public interface IJobParallelForDefer
 {
 

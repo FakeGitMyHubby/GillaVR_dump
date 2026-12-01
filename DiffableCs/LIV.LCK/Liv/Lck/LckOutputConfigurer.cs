@@ -1,9 +1,8 @@
 namespace Liv.Lck;
 
-internal class LckOutputConfigurer : T
+internal class LckOutputConfigurer : List<Vector3>
 {
-	[CompilerGenerated]
-	private sealed class <StartEncodingAfterWarmupFrames>d__21 : T, IComparable<JValue>, T
+	private sealed class <StartEncodingAfterWarmupFrames>d__21 : List<Vector3>, T, List<Vector3>
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -12,31 +11,24 @@ internal class LckOutputConfigurer : T
 
 		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
-			[DebuggerHidden]
 			 get { } //Length: 8
 		}
 
 		private object System.Collections.IEnumerator.Current
 		{
-			[DebuggerHidden]
 			 get { } //Length: 8
 		}
 
-		[DebuggerHidden]
 		public <StartEncodingAfterWarmupFrames>d__21(int <>1__state) { }
 
 		private bool MoveNext() { }
 
-		[DebuggerHidden]
 		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
-		[DebuggerHidden]
 		private object System.Collections.IEnumerator.get_Current() { }
 
-		[DebuggerHidden]
 		private void System.Collections.IEnumerator.Reset() { }
 
-		[DebuggerHidden]
 		private void System.IDisposable.Dispose() { }
 
 	}
@@ -46,7 +38,6 @@ internal class LckOutputConfigurer : T
 	private CameraTrackDescriptor _streamingCameraTrackDescriptor; //Field offset: 0x2C
 	private LckCaptureType _activeCaptureType; //Field offset: 0x40
 
-	[Preserve]
 	public LckOutputConfigurer(ILckQualityConfig qualityConfig, ILckEventBus eventBus) { }
 
 	private void ConfigureDefaultSettings(ILckQualityConfig qualityConfig) { }

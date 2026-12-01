@@ -1,12 +1,10 @@
 namespace System.Security.Cryptography;
 
-[ComVisible(True)]
 public class CryptoConfig
 {
 	private static readonly object lockObject; //Field offset: 0x0
 	private static Dictionary<string, Type> algorithms; //Field offset: 0x8
 
-	[MonoLimitation("nothing is FIPS certified so it never make sense to restrict to this (empty) subset")]
 	public static bool AllowOnlyFipsAlgorithms
 	{
 		 get { } //Length: 8

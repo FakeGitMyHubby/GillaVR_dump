@@ -1,6 +1,6 @@
 namespace UnityEngine.InputSystem;
 
-public struct InputControlScheme : T
+public struct InputControlScheme : IEquatable<LocalKeyword>
 {
 	public struct DeviceJson
 	{
@@ -14,9 +14,9 @@ public struct InputControlScheme : T
 
 	}
 
-	public struct DeviceRequirement : T11
+	public struct DeviceRequirement : T
 	{
-		private struct Enumerator : T10, T, T11
+		private struct Enumerator : T, IEquatable<JobHandle>, T
 		{
 			internal int m_Index; //Field offset: 0x0
 			internal DeviceRequirement[] m_Requirements; //Field offset: 0x8
@@ -44,9 +44,7 @@ public struct InputControlScheme : T
 
 		}
 
-		[SerializeField]
 		internal string m_ControlPath; //Field offset: 0x0
-		[SerializeField]
 		internal Flags m_Flags; //Field offset: 0x8
 
 		public string controlPath
@@ -103,11 +101,9 @@ public struct InputControlScheme : T
 
 	}
 
-	[DefaultMember("Item")]
-	public struct MatchResult : T, T11, T
+	public struct MatchResult : IEquatable<LigatureSubstitutionRecord>, T, IEquatable<LoadableScene>
 	{
-		[CompilerGenerated]
-		private sealed class <get_controls>d__2 : T10, T, T10, T, T10
+		private sealed class <get_controls>d__2 : T, IEquatable<HierarchyFlattenedNode>, T, IEquatable<InputControlScheme>, T
 		{
 			private int <>1__state; //Field offset: 0x10
 			private PartBinding <>2__current; //Field offset: 0x18
@@ -122,37 +118,28 @@ public struct InputControlScheme : T
 
 			private PartBinding System.Collections.Generic.IEnumerator<UnityEngine.InputSystem.InputBindingCompositeContext.PartBinding>.Current
 			{
-				[DebuggerHidden]
 				 get { } //Length: 12
 			}
 
 			private object System.Collections.IEnumerator.Current
 			{
-				[DebuggerHidden]
 				 get { } //Length: 92
 			}
 
-			[DebuggerHidden]
 			public <get_controls>d__2(int <>1__state) { }
 
 			private bool MoveNext() { }
 
-			[DebuggerHidden]
 			private IEnumerator<PartBinding> System.Collections.Generic.IEnumerable<UnityEngine.InputSystem.InputBindingCompositeContext.PartBinding>.GetEnumerator() { }
 
-			[DebuggerHidden]
 			private PartBinding System.Collections.Generic.IEnumerator<UnityEngine.InputSystem.InputBindingCompositeContext.PartBinding>.get_Current() { }
 
-			[DebuggerHidden]
 			private IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
 
-			[DebuggerHidden]
 			private object System.Collections.IEnumerator.get_Current() { }
 
-			[DebuggerHidden]
 			private void System.Collections.IEnumerator.Reset() { }
 
-			[DebuggerHidden]
 			private void System.IDisposable.Dispose() { }
 
 		}
@@ -263,11 +250,8 @@ public struct InputControlScheme : T
 
 	}
 
-	[SerializeField]
 	internal string m_Name; //Field offset: 0x0
-	[SerializeField]
 	internal string m_BindingGroup; //Field offset: 0x8
-	[SerializeField]
 	internal DeviceRequirement[] m_DeviceRequirements; //Field offset: 0x10
 
 	public string bindingGroup
@@ -292,9 +276,9 @@ public struct InputControlScheme : T
 
 	public bool Equals(InputControlScheme other) { }
 
-	public static Nullable<InputControlScheme> FindControlSchemeForDevice(InputDevice device, TSchemes schemes) { }
+	public static Nullable<InputControlScheme> FindControlSchemeForDevice(InputDevice device, TDevices schemes) { }
 
-	public static Nullable<InputControlScheme> FindControlSchemeForDevices(TDevices devices, TSchemes schemes, InputDevice mustIncludeDevice = null, bool allowUnsuccesfulMatch = null) { }
+	public static Nullable<InputControlScheme> FindControlSchemeForDevices(TValue devices, TType schemes, InputDevice mustIncludeDevice = null, bool allowUnsuccesfulMatch = null) { }
 
 	public static bool FindControlSchemeForDevices(TDevices devices, TSchemes schemes, out InputControlScheme controlScheme, out MatchResult matchResult, InputDevice mustIncludeDevice = null, bool allowUnsuccessfulMatch = null) { }
 
@@ -310,7 +294,7 @@ public struct InputControlScheme : T
 
 	public static bool op_Inequality(InputControlScheme left, InputControlScheme right) { }
 
-	public MatchResult PickDevicesFrom(TDevices devices, InputDevice favorDevice = null) { }
+	public MatchResult PickDevicesFrom(TSchemes devices, InputDevice favorDevice = null) { }
 
 	public void set_bindingGroup(string value) { }
 

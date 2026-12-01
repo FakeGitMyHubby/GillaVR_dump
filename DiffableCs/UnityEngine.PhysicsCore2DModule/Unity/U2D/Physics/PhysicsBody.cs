@@ -1,10 +1,7 @@
 namespace Unity.U2D.Physics;
 
-[IsReadOnly]
-[MovedFrom(True, "UnityEngine.LowLevelPhysics2D", "UnityEngine.Physics2DModule", null)]
-public struct PhysicsBody : T
+public struct PhysicsBody : PlayFabRequestEvent<GetStatisticsRequest>
 {
-	[Flags]
 	public enum BodyConstraints : int
 	{
 		None = null,
@@ -24,7 +21,6 @@ public struct PhysicsBody : T
 
 	public struct DrawColors
 	{
-		[IsReadOnly]
 		public struct PointElement
 		{
 			public readonly Vector2 position; //Field offset: 0x0

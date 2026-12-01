@@ -1,9 +1,7 @@
 //Type is in global namespace
 
-[DisallowMultipleComponent]
 public class RobotSaw : MonoBehaviour
 {
-	[CompilerGenerated]
 	private struct <>c__DisplayClass63_0
 	{
 		public Transform at; //Field offset: 0x0
@@ -12,8 +10,7 @@ public class RobotSaw : MonoBehaviour
 
 	}
 
-	[CompilerGenerated]
-	private sealed class <Prepare>d__87 : TValue, T, TValue
+	private sealed class <Prepare>d__87 : Func<Substring, string>, T, Func<SwitchCase, bool>
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -31,31 +28,24 @@ public class RobotSaw : MonoBehaviour
 
 		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
-			[DebuggerHidden]
 			 get { } //Length: 8
 		}
 
 		private object System.Collections.IEnumerator.Current
 		{
-			[DebuggerHidden]
 			 get { } //Length: 8
 		}
 
-		[DebuggerHidden]
 		public <Prepare>d__87(int <>1__state) { }
 
 		private bool MoveNext() { }
 
-		[DebuggerHidden]
 		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
-		[DebuggerHidden]
 		private object System.Collections.IEnumerator.get_Current() { }
 
-		[DebuggerHidden]
 		private void System.Collections.IEnumerator.Reset() { }
 
-		[DebuggerHidden]
 		private void System.IDisposable.Dispose() { }
 
 	}
@@ -68,48 +58,25 @@ public class RobotSaw : MonoBehaviour
 		Retract = null,
 	}
 
-	public const string LayerName = null; //Field offset: 0x0
-	private const float LetGoAt = null; //Field offset: 0x0
-	private const float PressAt = null; //Field offset: 0x0
-	private const float DemoRound = null; //Field offset: 0x0
-	private const float DemoHeld = null; //Field offset: 0x0
-	private const float DemoRest = null; //Field offset: 0x0
-	public const string TimeParam = null; //Field offset: 0x0
 	private static AnimationCurve fall; //Field offset: 0x0
-	private const float BiteHolds = null; //Field offset: 0x0
 	private static AnimationCurve wet; //Field offset: 0x8
 	private static AudioListener ears; //Field offset: 0x10
 	public static readonly string[] States; //Field offset: 0x18
 	public static float TestTrigger; //Field offset: 0x20
 	private static readonly int TimeId; //Field offset: 0x24
 	private static readonly int[] StateIds; //Field offset: 0x28
-	[Header("Sounds")]
-	[Tooltip("The hand turning into the saw, from the deploy's start, and back, from the retract's start (Robot_Transform_Deploy / _Retract).")]
 	public AudioClip deploySound; //Field offset: 0x20
-	[Header("Sounds")]
-	[Tooltip("The hand turning into the saw, from the deploy's start, and back, from the retract's start (Robot_Transform_Deploy / _Retract).")]
 	public AudioClip retractSound; //Field offset: 0x28
-	[Tooltip("The saw running, looped for as long as it's out (Robot_Saw_Loop); in someone, Cut in its place (Robot_Saw_Cut).")]
 	public AudioClip motorRun; //Field offset: 0x30
-	[Tooltip("The saw running, looped for as long as it's out (Robot_Saw_Loop); in someone, Cut in its place (Robot_Saw_Cut).")]
 	public AudioClip motorCut; //Field offset: 0x38
-	[Tooltip("(s into the deploy) When it's heard: as its chain starts to run (gilla_robot_saw.py F_CHAIN0, design frame 57), up to full in Spin Up s (the chain's CHAIN_ACC_S, standstill to full speed).")]
 	public float motorAt; //Field offset: 0x40
-	[Tooltip("(s into the deploy) When it's heard: as its chain starts to run (gilla_robot_saw.py F_CHAIN0, design frame 57), up to full in Spin Up s (the chain's CHAIN_ACC_S, standstill to full speed).")]
 	public float spinUp; //Field offset: 0x44
-	[Tooltip("Let go: the chain brakes (gilla_robot_saw.py BRAKE_S), its sound gone in Brake Seconds, dropping to Brake Pitch as it goes.")]
 	public float brakeSeconds; //Field offset: 0x48
-	[Tooltip("Let go: the chain brakes (gilla_robot_saw.py BRAKE_S), its sound gone in Brake Seconds, dropping to Brake Pitch as it goes.")]
 	public float brakePitch; //Field offset: 0x4C
-	[Tooltip("How loud its mechanism is, and the saw running (0 to 1).")]
 	public float mechVolume; //Field offset: 0x50
-	[Tooltip("How loud its mechanism is, and the saw running (0 to 1).")]
 	public float motorVolume; //Field offset: 0x54
-	[Tooltip("(m) How far it carries: full within a couple of metres, about a third at a fifth of this, gone at it (a monster's footsteps' fall).")]
 	public float range; //Field offset: 0x58
-	[Tooltip("On show in the GILLA-LAB's tube (demo): this much as loud, and heard only this far (m).")]
 	public float demoVolume; //Field offset: 0x5C
-	[Tooltip("On show in the GILLA-LAB's tube (demo): this much as loud, and heard only this far (m).")]
 	public float demoRange; //Field offset: 0x60
 	private AudioSource[] mech; //Field offset: 0x68
 	private AudioSource run; //Field offset: 0x70
@@ -135,33 +102,20 @@ public class RobotSaw : MonoBehaviour
 	private float mechLaterFrom; //Field offset: 0xD0
 	private float mechLaterAt; //Field offset: 0xD4
 	private GillaSawHits hits; //Field offset: 0xD8
-	[Tooltip("The robot's Animator (on this object), with its Saw layer.")]
 	public Animator animator; //Field offset: 0xE0
-	[Tooltip("The clips' lengths (s), from the imported clips (MonsterSetup).")]
 	public float deploySeconds; //Field offset: 0xE8
-	[Tooltip("The clips' lengths (s), from the imported clips (MonsterSetup).")]
 	public float spinSeconds; //Field offset: 0xEC
-	[Tooltip("The clips' lengths (s), from the imported clips (MonsterSetup).")]
 	public float retractSeconds; //Field offset: 0xF0
-	[Tooltip("Let go part-way out, it folds back this many times as fast as it came out (the retract's own fold: gilla_robot_saw.py BACK_SPEED).")]
 	public float foldBackSpeed; //Field offset: 0xF4
-	[Tooltip("The retract's fold (gilla_robot_saw.py): where it starts (s: BRAKE_S + REEL_S, the chain braked and reeled in), how long it takes (s), and the deploy's design frame it folds back from (BACK_FROM), of the deploy's all (F_END).")]
 	public float foldStarts; //Field offset: 0xF8
-	[Tooltip("The retract's fold (gilla_robot_saw.py): where it starts (s: BRAKE_S + REEL_S, the chain braked and reeled in), how long it takes (s), and the deploy's design frame it folds back from (BACK_FROM), of the deploy's all (F_END).")]
 	public float foldSeconds; //Field offset: 0xFC
-	[Tooltip("The retract's fold (gilla_robot_saw.py): where it starts (s: BRAKE_S + REEL_S, the chain braked and reeled in), how long it takes (s), and the deploy's design frame it folds back from (BACK_FROM), of the deploy's all (F_END).")]
 	public float foldFrom; //Field offset: 0x100
-	[Tooltip("The retract's fold (gilla_robot_saw.py): where it starts (s: BRAKE_S + REEL_S, the chain braked and reeled in), how long it takes (s), and the deploy's design frame it folds back from (BACK_FROM), of the deploy's all (F_END).")]
 	public float deployFrames; //Field offset: 0x104
-	[Tooltip("Held again as it folds: the deploy carries on from the same pose once the fold's at or under this design frame (F_SPROCKET's start, less one).")]
 	public float takeOverAt; //Field offset: 0x108
-	[Tooltip("On show (GILLA-LAB's try-on tube): out, running, away, over and over, with no trigger.")]
 	public bool demo; //Field offset: 0x10C
-	[Tooltip("At rest, how far its fingers curl with the grip and its thumb with A or B (degrees at the knuckle; the joint past it takes Tip More of that).")]
+	public bool keepOut; //Field offset: 0x10D
 	public float fingerCurl; //Field offset: 0x110
-	[Tooltip("At rest, how far its fingers curl with the grip and its thumb with A or B (degrees at the knuckle; the joint past it takes Tip More of that).")]
 	public float thumbCurl; //Field offset: 0x114
-	[Tooltip("At rest, how far its fingers curl with the grip and its thumb with A or B (degrees at the knuckle; the joint past it takes Tip More of that).")]
 	public float tipMore; //Field offset: 0x118
 	private Phase phase; //Field offset: 0x11C
 	private float t; //Field offset: 0x120
@@ -235,16 +189,12 @@ public class RobotSaw : MonoBehaviour
 
 	public RobotSaw() { }
 
-	[CompilerGenerated]
-	private Transform <BuildCurl>g__Bone|121_0(string n) { }
+	private Transform <BuildCurl>g__Bone|122_0(string n) { }
 
-	[CompilerGenerated]
-	internal static Vector3 <BuildCurl>g__Past|121_1(Transform a, Transform b) { }
+	internal static Vector3 <BuildCurl>g__Past|122_1(Transform a, Transform b) { }
 
-	[CompilerGenerated]
 	internal static bool <Hear>g__Blocked|65_0(Vector3 a, Vector3 b, ref <>c__DisplayClass65_0 unnamed_param_2) { }
 
-	[CompilerGenerated]
 	private AudioSource <MakeVoices>g__Voice|63_0(string name, bool loop, int priority, ref <>c__DisplayClass63_0 unnamed_param_3) { }
 
 	public void Bit() { }
@@ -297,7 +247,6 @@ public class RobotSaw : MonoBehaviour
 
 	private void Reach() { }
 
-	[RuntimeInitializeOnLoadMethod(4)]
 	private static void ResetStatics() { }
 
 	private void Show() { }

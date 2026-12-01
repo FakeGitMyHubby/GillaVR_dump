@@ -1,6 +1,5 @@
 namespace Fusion;
 
-[IsReadOnly]
 public struct SceneLoadDoneArgs
 {
 	public readonly SceneRef SceneRef; //Field offset: 0x0

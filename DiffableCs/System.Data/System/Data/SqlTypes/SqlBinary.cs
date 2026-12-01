@@ -1,8 +1,6 @@
 namespace System.Data.SqlTypes;
 
-[DefaultMember("Item")]
-[XmlSchemaProvider("GetXsdType")]
-public struct SqlBinary : FixedBuffer4<FilterParameter>, T, FixedBuffer4<FilterParameter>
+public struct SqlBinary : T, LifecycleScopeWithContext<TScope>, T
 {
 	public static readonly SqlBinary Null; //Field offset: 0x0
 	private byte[] _value; //Field offset: 0x0

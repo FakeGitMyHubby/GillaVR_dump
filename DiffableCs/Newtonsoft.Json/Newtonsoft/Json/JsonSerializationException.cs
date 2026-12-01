@@ -1,34 +1,23 @@
 namespace Newtonsoft.Json;
 
-[Nullable(0)]
-[NullableContext(1)]
 public class JsonSerializationException : JsonException
 {
-	[CompilerGenerated]
 	private readonly int <LineNumber>k__BackingField; //Field offset: 0x8C
-	[CompilerGenerated]
 	private readonly int <LinePosition>k__BackingField; //Field offset: 0x90
-	[CompilerGenerated]
-	[Nullable(2)]
 	private readonly string <Path>k__BackingField; //Field offset: 0x98
 
 	public int LineNumber
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
 	}
 
 	public int LinePosition
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
 	}
 
-	[Nullable(2)]
 	public string Path
 	{
-		[CompilerGenerated]
-		[NullableContext(2)]
 		 get { } //Length: 8
 	}
 
@@ -48,14 +37,10 @@ public class JsonSerializationException : JsonException
 
 	internal static JsonSerializationException Create(IJsonLineInfo lineInfo, string path, string message, Exception ex) { }
 
-	[CompilerGenerated]
 	public int get_LineNumber() { }
 
-	[CompilerGenerated]
 	public int get_LinePosition() { }
 
-	[CompilerGenerated]
-	[NullableContext(2)]
 	public string get_Path() { }
 
 }

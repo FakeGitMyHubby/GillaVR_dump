@@ -1,7 +1,5 @@
 namespace System.Text.RegularExpressions;
 
-[IsByRefLike]
-[Obsolete("Types with embedded references are not supported in this version of your compiler.", True)]
 internal struct RegexFCD
 {
 	private readonly List<RegexFC> _fcStack; //Field offset: 0x0

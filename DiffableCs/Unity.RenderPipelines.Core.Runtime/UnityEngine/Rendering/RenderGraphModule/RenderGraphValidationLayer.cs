@@ -1,6 +1,6 @@
 namespace UnityEngine.Rendering.RenderGraphModule;
 
-internal class RenderGraphValidationLayer : T9, T, T9, T
+internal class RenderGraphValidationLayer : T, IEquatable<VolumeParameter<TonemappingMode>>, T, IEquatable<VolumeParameter<Vector2>>
 {
 	private class RenderGraphResourcesData
 	{
@@ -12,7 +12,7 @@ internal class RenderGraphValidationLayer : T9, T, T9, T
 
 		public RenderGraphResourcesData() { }
 
-		public int AddNewRenderGraphResource(out ResType outRes, bool pooledResource = null) { }
+		public int AddNewRenderGraphResource(out Type outRes, bool pooledResource = null) { }
 
 		public void Cleanup() { }
 
@@ -63,7 +63,7 @@ internal class RenderGraphValidationLayer : T9, T, T9, T
 
 	public virtual void SetRenderAttachmentDepth(TextureHandle tex, AccessFlags flags, int mipLevel, int depthSlice) { }
 
-	public void SetRenderFunc(BaseRenderFunc<PassData, RasterGraphContext> renderFunc) { }
+	public void SetRenderFunc(BaseRenderFunc<DescType, RasterGraphContext> renderFunc) { }
 
 	public void SetShadingRateCombiner(ShadingRateCombinerStage stage, ShadingRateCombiner combiner) { }
 

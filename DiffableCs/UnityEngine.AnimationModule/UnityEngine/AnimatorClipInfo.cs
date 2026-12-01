@@ -1,8 +1,5 @@
 namespace UnityEngine;
 
-[NativeHeader("Modules/Animation/AnimatorInfo.h")]
-[NativeHeader("Modules/Animation/ScriptBindings/Animation.bindings.h")]
-[UsedByNativeCode]
 public struct AnimatorClipInfo
 {
 	private EntityId m_ClipEntityId; //Field offset: 0x0
@@ -22,7 +19,6 @@ public struct AnimatorClipInfo
 
 	public float get_weight() { }
 
-	[FreeFunction("AnimationBindings::InstanceIDToAnimationClipPPtr")]
 	private static AnimationClip InstanceIDToAnimationClipPPtr(EntityId entityId) { }
 
 	private static nint InstanceIDToAnimationClipPPtr_Injected(in EntityId entityId) { }

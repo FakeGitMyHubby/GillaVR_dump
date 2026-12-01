@@ -20,8 +20,6 @@ public abstract class ConstructorInfo : MethodBase
 
 	public override int GetHashCode() { }
 
-	[DebuggerHidden]
-	[DebuggerStepThrough]
 	public object Invoke(object[] parameters) { }
 
 	public abstract object Invoke(BindingFlags invokeAttr, Binder binder, object[] parameters, CultureInfo culture) { }

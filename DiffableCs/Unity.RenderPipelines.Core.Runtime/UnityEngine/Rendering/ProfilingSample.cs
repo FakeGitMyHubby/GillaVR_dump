@@ -1,8 +1,6 @@
 namespace UnityEngine.Rendering;
 
-[IgnoredByDeepProfiler]
-[Obsolete("Please use ProfilingScope. #from(2021.1)")]
-public struct ProfilingSample : T8
+public struct ProfilingSample : T
 {
 	private readonly CommandBuffer m_Cmd; //Field offset: 0x0
 	private readonly string m_Name; //Field offset: 0x8

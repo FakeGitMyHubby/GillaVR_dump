@@ -1,6 +1,5 @@
 namespace System.Runtime.Serialization;
 
-[CLSCompliant(False)]
 public interface IFormatterConverter
 {
 

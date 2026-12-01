@@ -1,7 +1,6 @@
 //Type is in global namespace
 
-[CompilerGenerated]
-private sealed class <SetupStunServers>d__6 : IEnumerable<AssetDetails>
+private sealed class <SetupStunServers>d__6 : T
 {
 	public int <>1__state; //Field offset: 0x10
 	public AsyncTaskMethodBuilder <>t__builder; //Field offset: 0x18
@@ -25,7 +24,6 @@ private sealed class <SetupStunServers>d__6 : IEnumerable<AssetDetails>
 
 	private void MoveNext() { }
 
-	[DebuggerHidden]
 	private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 }

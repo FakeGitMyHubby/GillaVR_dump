@@ -1,25 +1,22 @@
 namespace UnityEngine.Networking.PlayerConnection;
 
-public class PlayerConnection : ScriptableObject, T
+public class PlayerConnection : ScriptableObject, KVPair<TKey, TKey>
 {
-	[CompilerGenerated]
 	private sealed class <>c
 	{
-		public static readonly <>c<T> <>9; //Field offset: 0x0
+		public static readonly <>c<TCollection> <>9; //Field offset: 0x0
 
 		private static <>c() { }
 
 		public <>c() { }
 
-		internal T <.cctor>b__5_0() { }
+		internal TCollection <.cctor>b__5_0() { }
 
 	}
 
 	internal static IPlayerEditorConnectionNative connectionNative; //Field offset: 0x0
 	private static PlayerConnection s_Instance; //Field offset: 0x8
-	[SerializeField]
 	private PlayerEditorConnectionEvents m_PlayerEditorConnectionEvents; //Field offset: 0x18
-	[SerializeField]
 	private List<int> m_connectedPlayers; //Field offset: 0x20
 	private bool m_IsInitilized; //Field offset: 0x28
 
@@ -37,14 +34,12 @@ public class PlayerConnection : ScriptableObject, T
 
 	public bool BlockUntilRecvMsg(Guid messageId, int timeout) { }
 
-	[RequiredByNativeCode]
 	private static void ConnectedCallbackInternal(int playerId) { }
 
 	private static PlayerConnection CreateInstance() { }
 
 	public void DisconnectAll() { }
 
-	[RequiredByNativeCode]
 	private static void DisconnectedCallback(int playerId) { }
 
 	public static PlayerConnection get_instance() { }
@@ -55,7 +50,6 @@ public class PlayerConnection : ScriptableObject, T
 
 	private bool HasSubscriber(Guid messageId) { }
 
-	[RequiredByNativeCode]
 	private static void MessageCallbackInternal(nint data, ulong size, ulong guid, string messageId) { }
 
 	public void OnEnable() { }

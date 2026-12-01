@@ -7,7 +7,6 @@ public static class Monitor
 
 	public static void Enter(object obj, ref bool lockTaken) { }
 
-	[ReliabilityContract(3, 2)]
 	public static void Exit(object obj) { }
 
 	private static void Monitor_pulse(object obj) { }

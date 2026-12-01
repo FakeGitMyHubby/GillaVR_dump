@@ -2,7 +2,7 @@ namespace System.Data;
 
 internal sealed class XmlToDatasetMap
 {
-	private sealed class NameType : T
+	private sealed class NameType : LifecycleScopeWithContext<TScope>
 	{
 		public readonly string name; //Field offset: 0x10
 		public readonly Type type; //Field offset: 0x18
@@ -26,7 +26,6 @@ internal sealed class XmlToDatasetMap
 
 	}
 
-	[DefaultMember("Item")]
 	internal sealed class XmlNodeIdHashtable : Hashtable
 	{
 		private XmlNodeIdentety _id; //Field offset: 0x50

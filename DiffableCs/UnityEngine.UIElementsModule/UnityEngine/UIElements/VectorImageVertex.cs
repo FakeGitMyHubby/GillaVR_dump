@@ -1,6 +1,5 @@
 namespace UnityEngine.UIElements;
 
-[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEngine.VectorGraphicsModule", "UnityEditor.VectorGraphicsModule"})]
 internal struct VectorImageVertex
 {
 	public Vector3 position; //Field offset: 0x0

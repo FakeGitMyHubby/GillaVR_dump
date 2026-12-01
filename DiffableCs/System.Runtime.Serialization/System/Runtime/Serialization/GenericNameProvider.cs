@@ -1,6 +1,6 @@
 namespace System.Runtime.Serialization;
 
-internal class GenericNameProvider : T
+internal class GenericNameProvider : List<MarkToMarkAdjustmentRecord>
 {
 	private string genericTypeName; //Field offset: 0x10
 	private object[] genericParams; //Field offset: 0x18

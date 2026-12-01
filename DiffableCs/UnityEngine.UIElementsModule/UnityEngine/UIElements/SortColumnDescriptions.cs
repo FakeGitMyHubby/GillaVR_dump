@@ -1,10 +1,7 @@
 namespace UnityEngine.UIElements;
 
-[DefaultMember("Item")]
-[UxmlObject]
-public class SortColumnDescriptions : T2, T, T2
+public class SortColumnDescriptions : IEnumerable<VolumeParameter>, T, IEnumerable<XAttribute>
 {
-	[Obsolete("UxmlObjectFactory is deprecated and will be removed. Use UxmlElementAttribute instead.", False)]
 	internal class UxmlObjectFactory
 	{
 
@@ -12,7 +9,6 @@ public class SortColumnDescriptions : T2, T, T2
 
 	}
 
-	[Obsolete("UxmlObjectFactory<T> is deprecated and will be removed. Use UxmlElementAttribute instead.", False)]
 	internal class UxmlObjectFactory`1
 	{
 
@@ -20,7 +16,6 @@ public class SortColumnDescriptions : T2, T, T2
 
 	}
 
-	[Obsolete("UxmlObjectTraits<T> is deprecated and will be removed. Use UxmlElementAttribute instead.", False)]
 	internal class UxmlObjectTraits`1
 	{
 
@@ -29,11 +24,8 @@ public class SortColumnDescriptions : T2, T, T2
 	}
 
 	private static readonly BindingId sortColumnDescriptionsProperty; //Field offset: 0x0
-	[SerializeField]
 	private readonly IList<SortColumnDescription> m_Descriptions; //Field offset: 0x10
-	[CompilerGenerated]
 	private Action changed; //Field offset: 0x18
-	[CompilerGenerated]
 	private EventHandler<BindablePropertyChangedEventArgs> propertyChanged; //Field offset: 0x20
 
 	public int Count

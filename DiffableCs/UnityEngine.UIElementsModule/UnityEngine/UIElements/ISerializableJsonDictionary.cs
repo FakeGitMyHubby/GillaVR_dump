@@ -7,7 +7,7 @@ internal interface ISerializableJsonDictionary
 
 	public void Overwrite(object obj, string key) { }
 
-	public void Set(string key, T value) { }
+	public void Set(string key, TArg value) { }
 
 }
 

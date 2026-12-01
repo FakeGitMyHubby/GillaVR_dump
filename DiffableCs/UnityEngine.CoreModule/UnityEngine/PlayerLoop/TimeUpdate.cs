@@ -1,6 +1,5 @@
 namespace UnityEngine.PlayerLoop;
 
-[RequiredByNativeCode]
 public struct TimeUpdate
 {
 	public delegate UpdateFunction

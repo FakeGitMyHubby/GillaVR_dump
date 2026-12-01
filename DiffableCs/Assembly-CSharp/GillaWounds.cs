@@ -2,231 +2,31 @@
 
 public class GillaWounds : MonoBehaviour
 {
-	[CompilerGenerated]
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Predicate<Part> <>9__158_0; //Field offset: 0x8
-		[TupleElementNames(new IL2CPP_TYPE_STRING[] {"b", "version", "made"})]
-		public static Predicate<ValueTuple<Broken, int, Task<BoneOut>>> <>9__229_0; //Field offset: 0x10
+		public static Predicate<Mesh> <>9__22_0; //Field offset: 0x8
+		public static Predicate<Part> <>9__213_0; //Field offset: 0x10
+		public static Predicate<ValueTuple<Broken, Task<Squashed>>> <>9__285_0; //Field offset: 0x18
+		public static Predicate<ValueTuple<Broken, int, Task<BoneOut>>> <>9__285_1; //Field offset: 0x20
 
 		private static <>c() { }
 
 		public <>c() { }
 
-		internal int <.cctor>b__282_0(int i) { }
+		internal int <.cctor>b__340_0(int i) { }
 
-		internal bool <get_Headless>b__158_0(Part p) { }
+		internal bool <CrushedToo>b__22_0(Mesh x) { }
 
-		internal bool <Step>b__229_0(ValueTuple<Broken, int, Task<BoneOut>> x) { }
+		internal bool <get_Headless>b__213_0(Part p) { }
 
-	}
+		internal bool <Step>b__285_0(ValueTuple<Broken, Task<Squashed>> x) { }
 
-	[CompilerGenerated]
-	private struct <>c__DisplayClass187_0
-	{
-		public Vector3 at; //Field offset: 0x0
-		public float size; //Field offset: 0xC
-		[TupleElementNames(new IL2CPP_TYPE_STRING[] {"section", "bone"})]
-		public List<ValueTuple<GoreSection, string>> all; //Field offset: 0x10
-		public float reach; //Field offset: 0x18
-		public float nearestD; //Field offset: 0x1C
-		public GoreSection nearestSection; //Field offset: 0x20
-		public string nearestBone; //Field offset: 0x28
-		public Vector3 nearestWay; //Field offset: 0x30
-		public Vector3 nearestAt; //Field offset: 0x3C
+		internal bool <Step>b__285_1(ValueTuple<Broken, int, Task<BoneOut>> x) { }
 
 	}
 
-	[CompilerGenerated]
-	private struct <>c__DisplayClass199_0
-	{
-		public Random rng; //Field offset: 0x0
-
-	}
-
-	[CompilerGenerated]
-	private sealed class <>c__DisplayClass205_0
-	{
-		public CraterIn c; //Field offset: 0x10
-
-		public <>c__DisplayClass205_0() { }
-
-		internal CraterOut <OnItsWay>b__0() { }
-
-	}
-
-	[CompilerGenerated]
-	private sealed class <>c__DisplayClass209_0
-	{
-		public GameObject wall; //Field offset: 0x10
-
-		public <>c__DisplayClass209_0() { }
-
-		internal bool <ArmTorn>b__0(ValueTuple<GameObject, GoreSection> x) { }
-
-	}
-
-	[CompilerGenerated]
-	private sealed class <>c__DisplayClass209_1
-	{
-		public GameObject go; //Field offset: 0x10
-
-		public <>c__DisplayClass209_1() { }
-
-		internal bool <ArmTorn>b__1(ValueTuple<GameObject, GoreSection> x) { }
-
-	}
-
-	[CompilerGenerated]
-	private struct <>c__DisplayClass210_0
-	{
-		public Random rng; //Field offset: 0x0
-
-	}
-
-	[CompilerGenerated]
-	private sealed class <>c__DisplayClass229_0
-	{
-		public Vector4[] w; //Field offset: 0x10
-		public Vector4[] ax; //Field offset: 0x18
-		public Vector4[] sd; //Field offset: 0x20
-		public int n; //Field offset: 0x28
-
-		public <>c__DisplayClass229_0() { }
-
-	}
-
-	[CompilerGenerated]
-	private sealed class <>c__DisplayClass229_1
-	{
-		public BoneShape shape; //Field offset: 0x10
-		public float gone; //Field offset: 0x18
-		public float thick; //Field offset: 0x1C
-		public Vector4 cut; //Field offset: 0x20
-		public <>c__DisplayClass229_0 CS$<>8__locals1; //Field offset: 0x30
-
-		public <>c__DisplayClass229_1() { }
-
-		internal BoneOut <Step>b__1() { }
-
-	}
-
-	[CompilerGenerated]
-	private sealed class <>c__DisplayClass238_0
-	{
-		public Vector3 from; //Field offset: 0x10
-		public Vector3 side; //Field offset: 0x1C
-		public float half; //Field offset: 0x28
-		public float size; //Field offset: 0x2C
-		public Vector3 side2; //Field offset: 0x30
-		public List<Vector2>[] grid; //Field offset: 0x40
-		public Vector3 axis; //Field offset: 0x48
-		public float pocket; //Field offset: 0x54
-		public float radius; //Field offset: 0x58
-
-		public <>c__DisplayClass238_0() { }
-
-		internal float <UnderSkinAlong>b__0(Vector3 q) { }
-
-	}
-
-	[CompilerGenerated]
-	private sealed class <>c__DisplayClass250_0
-	{
-		public Random rng; //Field offset: 0x10
-		public Vector4 cut; //Field offset: 0x18
-		public Func<Vector3, float> inSkin; //Field offset: 0x28
-		public float shape; //Field offset: 0x30
-		public Vector3 side; //Field offset: 0x34
-		public Vector3 side2; //Field offset: 0x40
-		public Vector3 axis; //Field offset: 0x4C
-		public float turnPhoto; //Field offset: 0x58
-		public Vector2 shiftPhoto; //Field offset: 0x5C
-		public Vector3 middle; //Field offset: 0x64
-		public float radius; //Field offset: 0x70
-		public float length; //Field offset: 0x74
-
-		public <>c__DisplayClass250_0() { }
-
-		internal float <Crater>b__1(Vector3 p) { }
-
-		internal float <Crater>g__Down|5(Vector3 p) { }
-
-		internal Vector2 <Crater>g__Photo|4(Vector3 p) { }
-
-		internal float <Crater>g__R|0() { }
-
-		internal Vector3 <Crater>g__Way|3(float down, float round) { }
-
-		internal float <Crater>g__Wobble|2(float round) { }
-
-	}
-
-	[CompilerGenerated]
-	private struct <>c__DisplayClass252_0
-	{
-		public Dictionary<Transform, float> says; //Field offset: 0x0
-
-	}
-
-	[CompilerGenerated]
-	private struct <>c__DisplayClass252_1
-	{
-		public Transform[] by; //Field offset: 0x0
-
-	}
-
-	[CompilerGenerated]
-	private struct <>c__DisplayClass252_2
-	{
-		public BoneWeight w; //Field offset: 0x0
-		public Transform[] by; //Field offset: 0x20
-
-	}
-
-	[CompilerGenerated]
-	private struct <>c__DisplayClass264_0
-	{
-		public Vector4[] wounds; //Field offset: 0x0
-		public Vector4[] axes; //Field offset: 0x8
-		public Vector4[] sides; //Field offset: 0x10
-		public List<Vector3> verts; //Field offset: 0x18
-		public List<Vector3> faces; //Field offset: 0x20
-		public List<Vector2> uv; //Field offset: 0x28
-		public List<Vector4> opening; //Field offset: 0x30
-		public List<Vector2> depth; //Field offset: 0x38
-		public List<Vector3> wayOut; //Field offset: 0x40
-
-	}
-
-	[CompilerGenerated]
-	private struct <>c__DisplayClass274_0
-	{
-		public int x; //Field offset: 0x0
-		public int y; //Field offset: 0x4
-		public int z; //Field offset: 0x8
-
-	}
-
-	[CompilerGenerated]
-	private struct <>c__DisplayClass28_0
-	{
-		public List<Mesh> begun; //Field offset: 0x0
-		public Along along; //Field offset: 0x8
-		public CancellationToken drop; //Field offset: 0x30
-
-	}
-
-	[CompilerGenerated]
-	private struct <>c__DisplayClass34_0
-	{
-		public RenderTextureFormat format; //Field offset: 0x0
-
-	}
-
-	[CompilerGenerated]
-	private struct <>c__DisplayClass59_0
+	private struct <>c__DisplayClass110_0
 	{
 		public GillaWounds <>4__this; //Field offset: 0x0
 		public SkinnedMeshRenderer skin; //Field offset: 0x8
@@ -234,46 +34,42 @@ public class GillaWounds : MonoBehaviour
 
 	}
 
-	[CompilerGenerated]
-	private sealed class <>c__DisplayClass62_0
+	private sealed class <>c__DisplayClass113_0
 	{
 		public Along along; //Field offset: 0x10
 		public int keep; //Field offset: 0x38
 		public List<Mesh> past; //Field offset: 0x40
 		public GillaWounds <>4__this; //Field offset: 0x48
 
-		public <>c__DisplayClass62_0() { }
+		public <>c__DisplayClass113_0() { }
 
 		internal void <EarlierFlesh>g__Split|0(SkinnedMeshRenderer r, Action gone) { }
 
 	}
 
-	[CompilerGenerated]
-	private sealed class <>c__DisplayClass62_1
+	private sealed class <>c__DisplayClass113_1
 	{
 		public GameObject go; //Field offset: 0x10
 		public int at; //Field offset: 0x18
-		public <>c__DisplayClass62_0 CS$<>8__locals1; //Field offset: 0x20
+		public <>c__DisplayClass113_0 CS$<>8__locals1; //Field offset: 0x20
 
-		public <>c__DisplayClass62_1() { }
+		public <>c__DisplayClass113_1() { }
 
 		internal void <EarlierFlesh>b__1() { }
 
 	}
 
-	[CompilerGenerated]
-	private sealed class <>c__DisplayClass62_2
+	private sealed class <>c__DisplayClass113_2
 	{
 		public GameObject go; //Field offset: 0x10
 
-		public <>c__DisplayClass62_2() { }
+		public <>c__DisplayClass113_2() { }
 
 		internal void <EarlierFlesh>b__2() { }
 
 	}
 
-	[CompilerGenerated]
-	private struct <>c__DisplayClass63_0
+	private struct <>c__DisplayClass114_0
 	{
 		public int[] map; //Field offset: 0x0
 		public List<Vector3> oAt; //Field offset: 0x8
@@ -291,11 +87,286 @@ public class GillaWounds : MonoBehaviour
 
 	}
 
-	[CompilerGenerated]
-	private sealed class <OpenKerfs>d__34 : T, K, T, T, T
+	private sealed class <>c__DisplayClass20_0
+	{
+		public Action step; //Field offset: 0x10
+
+		public <>c__DisplayClass20_0() { }
+
+		internal void <CrushLater>b__0() { }
+
+	}
+
+	private struct <>c__DisplayClass242_0
+	{
+		public Vector3 at; //Field offset: 0x0
+		public float size; //Field offset: 0xC
+		public List<ValueTuple<GoreSection, string>> all; //Field offset: 0x10
+		public float reach; //Field offset: 0x18
+		public float nearestD; //Field offset: 0x1C
+		public GoreSection nearestSection; //Field offset: 0x20
+		public string nearestBone; //Field offset: 0x28
+		public Vector3 nearestWay; //Field offset: 0x30
+		public Vector3 nearestAt; //Field offset: 0x3C
+
+	}
+
+	private struct <>c__DisplayClass255_0
+	{
+		public Random rng; //Field offset: 0x0
+
+	}
+
+	private sealed class <>c__DisplayClass261_0
+	{
+		public CraterIn c; //Field offset: 0x10
+
+		public <>c__DisplayClass261_0() { }
+
+		internal CraterOut <OnItsWay>b__0() { }
+
+	}
+
+	private sealed class <>c__DisplayClass265_0
+	{
+		public GameObject wall; //Field offset: 0x10
+
+		public <>c__DisplayClass265_0() { }
+
+		internal bool <ArmTorn>b__0(ValueTuple<GameObject, GoreSection> x) { }
+
+	}
+
+	private sealed class <>c__DisplayClass265_1
+	{
+		public GameObject go; //Field offset: 0x10
+
+		public <>c__DisplayClass265_1() { }
+
+		internal bool <ArmTorn>b__1(ValueTuple<GameObject, GoreSection> x) { }
+
+	}
+
+	private struct <>c__DisplayClass266_0
+	{
+		public Random rng; //Field offset: 0x0
+
+	}
+
+	private sealed class <>c__DisplayClass28_0
+	{
+		public GillaWounds <>4__this; //Field offset: 0x10
+		public Vector3 way; //Field offset: 0x18
+		public Blow blow; //Field offset: 0x28
+
+		public <>c__DisplayClass28_0() { }
+
+		internal void <Crush>b__0() { }
+
+	}
+
+	private sealed class <>c__DisplayClass285_0
+	{
+		public Vector4[] w; //Field offset: 0x10
+		public Vector4[] ax; //Field offset: 0x18
+		public Vector4[] sd; //Field offset: 0x20
+		public int n; //Field offset: 0x28
+
+		public <>c__DisplayClass285_0() { }
+
+	}
+
+	private sealed class <>c__DisplayClass285_1
+	{
+		public BoneShape known; //Field offset: 0x10
+		public float gone; //Field offset: 0x18
+		public float thick; //Field offset: 0x1C
+		public Vector4 cut; //Field offset: 0x20
+		public Mesh m; //Field offset: 0x30
+		public <>c__DisplayClass285_0 CS$<>8__locals1; //Field offset: 0x38
+
+		public <>c__DisplayClass285_1() { }
+
+		internal BoneOut <Step>b__2() { }
+
+	}
+
+	private sealed class <>c__DisplayClass285_2
+	{
+		public Vector3[] at; //Field offset: 0x10
+		public Vector3[] faces; //Field offset: 0x18
+		public int[] corners; //Field offset: 0x20
+		public Bounds box; //Field offset: 0x28
+		public <>c__DisplayClass285_1 CS$<>8__locals2; //Field offset: 0x40
+
+		public <>c__DisplayClass285_2() { }
+
+		internal BoneOut <Step>b__3() { }
+
+	}
+
+	private sealed class <>c__DisplayClass294_0
+	{
+		public Vector3 from; //Field offset: 0x10
+		public Vector3 side; //Field offset: 0x1C
+		public float half; //Field offset: 0x28
+		public float size; //Field offset: 0x2C
+		public Vector3 side2; //Field offset: 0x30
+		public List<Vector2>[] grid; //Field offset: 0x40
+		public Vector3 axis; //Field offset: 0x48
+		public float pocket; //Field offset: 0x54
+		public float radius; //Field offset: 0x58
+
+		public <>c__DisplayClass294_0() { }
+
+		internal float <UnderSkinAlong>b__0(Vector3 q) { }
+
+	}
+
+	private sealed class <>c__DisplayClass306_0
+	{
+		public Random rng; //Field offset: 0x10
+		public Vector4 cut; //Field offset: 0x18
+		public Func<Vector3, float> inSkin; //Field offset: 0x28
+		public float shape; //Field offset: 0x30
+		public Vector3 side; //Field offset: 0x34
+		public Vector3 side2; //Field offset: 0x40
+		public Vector3 axis; //Field offset: 0x4C
+		public float turnPhoto; //Field offset: 0x58
+		public Vector2 shiftPhoto; //Field offset: 0x5C
+		public Vector3 middle; //Field offset: 0x64
+		public float radius; //Field offset: 0x70
+		public float length; //Field offset: 0x74
+
+		public <>c__DisplayClass306_0() { }
+
+		internal float <Crater>b__1(Vector3 p) { }
+
+		internal float <Crater>g__Down|5(Vector3 p) { }
+
+		internal Vector2 <Crater>g__Photo|4(Vector3 p) { }
+
+		internal float <Crater>g__R|0() { }
+
+		internal Vector3 <Crater>g__Way|3(float down, float round) { }
+
+		internal float <Crater>g__Wobble|2(float round) { }
+
+	}
+
+	private struct <>c__DisplayClass308_0
+	{
+		public Dictionary<Transform, float> says; //Field offset: 0x0
+
+	}
+
+	private struct <>c__DisplayClass308_1
+	{
+		public Transform[] by; //Field offset: 0x0
+
+	}
+
+	private struct <>c__DisplayClass308_2
+	{
+		public BoneWeight w; //Field offset: 0x0
+		public Transform[] by; //Field offset: 0x20
+
+	}
+
+	private sealed class <>c__DisplayClass31_0
+	{
+		public Blow blow; //Field offset: 0x10
+		public Vector3 at; //Field offset: 0x18
+		public GillaWounds <>4__this; //Field offset: 0x28
+		public Vector3 swing; //Field offset: 0x30
+		public int seed; //Field offset: 0x3C
+
+		public <>c__DisplayClass31_0() { }
+
+		internal void <Afterwards>b__1() { }
+
+		internal Vector3 <Afterwards>g__HoleNow|0() { }
+
+	}
+
+	private sealed class <>c__DisplayClass31_1
+	{
+		public GoreSection other; //Field offset: 0x10
+		public <>c__DisplayClass31_0 CS$<>8__locals1; //Field offset: 0x18
+
+		public <>c__DisplayClass31_1() { }
+
+		internal void <Afterwards>b__2() { }
+
+	}
+
+	private struct <>c__DisplayClass320_0
+	{
+		public Vector4[] wounds; //Field offset: 0x0
+		public Vector4[] axes; //Field offset: 0x8
+		public Vector4[] sides; //Field offset: 0x10
+		public List<Vector3> verts; //Field offset: 0x18
+		public List<Vector3> faces; //Field offset: 0x20
+		public List<Vector2> uv; //Field offset: 0x28
+		public List<Vector4> opening; //Field offset: 0x30
+		public List<Vector2> depth; //Field offset: 0x38
+		public List<Vector3> wayOut; //Field offset: 0x40
+
+	}
+
+	private struct <>c__DisplayClass330_0
+	{
+		public int x; //Field offset: 0x0
+		public int y; //Field offset: 0x4
+		public int z; //Field offset: 0x8
+
+	}
+
+	private struct <>c__DisplayClass38_0
+	{
+		public RenderTextureFormat format; //Field offset: 0x0
+
+	}
+
+	private sealed class <>c__DisplayClass44_0
+	{
+		public CrushShape shape; //Field offset: 0x10
+
+		public <>c__DisplayClass44_0() { }
+
+	}
+
+	private sealed class <>c__DisplayClass44_1
+	{
+		public Vector3[] at; //Field offset: 0x10
+		public Vector3[] faces; //Field offset: 0x18
+		public int[] corners; //Field offset: 0x20
+		public BoneShape known; //Field offset: 0x28
+		public <>c__DisplayClass44_0 CS$<>8__locals1; //Field offset: 0x30
+
+		public <>c__DisplayClass44_1() { }
+
+		internal Squashed <SquashInside>b__0() { }
+
+	}
+
+	private struct <>c__DisplayClass50_0
+	{
+		public float much; //Field offset: 0x0
+
+	}
+
+	private struct <>c__DisplayClass79_0
+	{
+		public List<Mesh> begun; //Field offset: 0x0
+		public Along along; //Field offset: 0x8
+		public CancellationToken drop; //Field offset: 0x30
+
+	}
+
+	private sealed class <OpenKerfs>d__85 : Func<Stream, Task>, T, Func<string, AssetBundle>, T, Func<string, bool>
 	{
 		private int <>1__state; //Field offset: 0x10
-		[TupleElementNames(new IL2CPP_TYPE_STRING[] {"slot", "section", "along", "middle", "way", "half"})]
 		private ValueTuple<int, GoreSection, Along, Vector3, Vector3, Vector3> <>2__current; //Field offset: 0x14
 		private int <>l__initialThreadId; //Field offset: 0x68
 		public GillaWounds <>4__this; //Field offset: 0x70
@@ -303,38 +374,41 @@ public class GillaWounds : MonoBehaviour
 
 		private ValueTuple<int, GoreSection, Along, Vector3, Vector3, Vector3> System.Collections.Generic.IEnumerator<System.ValueTuple<System.Int32,GoreSection,GillaRip.Along,UnityEngine.Vector3,UnityEngine.Vector3,UnityEngine.Vector3>>.Current
 		{
-			[DebuggerHidden]
 			 get { } //Length: 16
 		}
 
 		private object System.Collections.IEnumerator.Current
 		{
-			[DebuggerHidden]
 			 get { } //Length: 100
 		}
 
-		[DebuggerHidden]
-		public <OpenKerfs>d__34(int <>1__state) { }
+		public <OpenKerfs>d__85(int <>1__state) { }
 
 		private bool MoveNext() { }
 
-		[DebuggerHidden]
 		private IEnumerator<ValueTuple<int, GoreSection, Along, Vector3, Vector3, Vector3>> System.Collections.Generic.IEnumerable<System.ValueTuple<System.Int32,GoreSection,GillaRip.Along,UnityEngine.Vector3,UnityEngine.Vector3,UnityEngine.Vector3>>.GetEnumerator() { }
 
-		[DebuggerHidden]
 		private ValueTuple<int, GoreSection, Along, Vector3, Vector3, Vector3> System.Collections.Generic.IEnumerator<System.ValueTuple<System.Int32,GoreSection,GillaRip.Along,UnityEngine.Vector3,UnityEngine.Vector3,UnityEngine.Vector3>>.get_Current() { }
 
-		[DebuggerHidden]
 		private IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
 
-		[DebuggerHidden]
 		private object System.Collections.IEnumerator.get_Current() { }
 
-		[DebuggerHidden]
 		private void System.Collections.IEnumerator.Reset() { }
 
-		[DebuggerHidden]
 		private void System.IDisposable.Dispose() { }
+
+	}
+
+	private sealed class Blow
+	{
+		public bool ok; //Field offset: 0x10
+		public Vector3 landed; //Field offset: 0x14
+		public Vector3 into; //Field offset: 0x20
+		public float radius; //Field offset: 0x2C
+		public SkinnedMeshRenderer chest; //Field offset: 0x30
+
+		public Blow() { }
 
 	}
 
@@ -403,7 +477,6 @@ public class GillaWounds : MonoBehaviour
 		public Transform other; //Field offset: 0x98
 		public Matrix4x4 bind; //Field offset: 0xA0
 		public Matrix4x4 otherBind; //Field offset: 0xE0
-		[TupleElementNames(new IL2CPP_TYPE_STRING[] {"at", "share"})]
 		public List<ValueTuple<Vector3, float>> places; //Field offset: 0x120
 
 		public CraterIn() { }
@@ -424,6 +497,32 @@ public class GillaWounds : MonoBehaviour
 
 	}
 
+	public struct CrushShape
+	{
+		public bool ok; //Field offset: 0x0
+		public Vector3 point; //Field offset: 0x4
+		public Vector3 way; //Field offset: 0x10
+		public float radius; //Field offset: 0x1C
+		public float tmin; //Field offset: 0x20
+		public float floor; //Field offset: 0x24
+
+		public Vector3 Landed
+		{
+			 get { } //Length: 52
+		}
+
+		public Vector3 Facing(Vector3 p, Vector3 n) { }
+
+		public Vector3 get_Landed() { }
+
+		public Vector3 Move(Vector3 p) { }
+
+		public bool Near(Bounds box) { }
+
+		public bool Touches(Vector3 p) { }
+
+	}
+
 	private class KerfCut
 	{
 		public GoreSection section; //Field offset: 0x10
@@ -434,7 +533,6 @@ public class GillaWounds : MonoBehaviour
 		public Vector4 wantC; //Field offset: 0x6C
 		public Vector4 wantD; //Field offset: 0x7C
 		public readonly List<Mesh> meshes; //Field offset: 0x90
-		[TupleElementNames(new IL2CPP_TYPE_STRING[] {"go", "mat", "skin"})]
 		public readonly List<ValueTuple<GameObject, Material, SkinnedMeshRenderer>> walls; //Field offset: 0x98
 		public readonly List<Mesh> made; //Field offset: 0xA0
 		public bool walled; //Field offset: 0xA8
@@ -480,119 +578,122 @@ public class GillaWounds : MonoBehaviour
 
 	}
 
-	public const int Kerfs = null; //Field offset: 0x0
-	public const bool ShowsOrgans = null; //Field offset: 0x0
-	public const bool ShowsLumps = null; //Field offset: 0x0
-	public const bool ShowsBits = null; //Field offset: 0x0
-	public const bool ShowsSpray = null; //Field offset: 0x0
-	public const bool ShowsBones = null; //Field offset: 0x0
-	private const int Spots = null; //Field offset: 0x0
-	public const int Max = null; //Field offset: 0x0
-	private const float Under = null; //Field offset: 0x0
-	private const float ShapesOff = null; //Field offset: 0x0
-	private const double PutMs = null; //Field offset: 0x0
-	private const int Rings = null; //Field offset: 0x0
-	private const float FarOff = null; //Field offset: 0x0
-	private const double AddMsAFrame = null; //Field offset: 0x0
-	private const float KerfEase = null; //Field offset: 0x0
-	private static readonly int[] KerfCIds; //Field offset: 0x0
-	private const int Round = null; //Field offset: 0x0
-	private static readonly int[] KerfNIds; //Field offset: 0x8
-	private static readonly int[] KerfDIds; //Field offset: 0x10
-	private static readonly int KerfOnId; //Field offset: 0x18
-	private static readonly int KerfCId; //Field offset: 0x1C
-	private static readonly int KerfNId; //Field offset: 0x20
-	private static readonly int KerfDId; //Field offset: 0x24
-	private static readonly int RipOnId; //Field offset: 0x28
-	public static float LastSawWaitMs; //Field offset: 0x2C
-	public static float WorstSawWaitMs; //Field offset: 0x30
-	public static string LastSawRefused; //Field offset: 0x38
-	private static GillaGoreAssets assets; //Field offset: 0x40
-	private static readonly ProfilerMarker AddMark; //Field offset: 0x48
-	private static readonly ProfilerMarker BonesMark; //Field offset: 0x50
-	private static readonly ProfilerMarker CraterMark; //Field offset: 0x58
-	private static readonly ProfilerMarker BurstMark; //Field offset: 0x60
-	private static readonly ProfilerMarker PutMark; //Field offset: 0x68
-	private static readonly int[] WoundIds; //Field offset: 0x70
-	private static readonly int[] AxisIds; //Field offset: 0x78
-	private static readonly int[] SideIds; //Field offset: 0x80
-	private static readonly int[] SpotIds; //Field offset: 0x88
-	private static readonly Dictionary<Mesh, Mesh> carrying; //Field offset: 0x90
-	private static readonly Dictionary<Mesh, Vector3[]> vertices; //Field offset: 0x98
-	private static readonly Dictionary<Mesh, Vector3[]> normals; //Field offset: 0xA0
-	private static readonly Dictionary<Mesh, BoneShape> boneShapes; //Field offset: 0xA8
-	private static readonly Dictionary<Mesh, int[]> skinPoints; //Field offset: 0xB0
-	private static readonly Dictionary<Mesh, int[]> skinTriangles; //Field offset: 0xB8
-	private static readonly Dictionary<Mesh, BoneWeight[]> boneWeights; //Field offset: 0xC0
-	private static readonly Dictionary<Mesh, Bounds> boxes; //Field offset: 0xC8
-	private static readonly Dictionary<Mesh, Matrix4x4[]> bindsOf; //Field offset: 0xD0
-	private static readonly Dictionary<SkinnedMeshRenderer, Posed> posedSkins; //Field offset: 0xD8
-	[TupleElementNames(new IL2CPP_TYPE_STRING[] {"section", "bone"})]
-	private static readonly List<ValueTuple<GoreSection, string>> near; //Field offset: 0xE0
-	private static readonly int OffLId; //Field offset: 0xE8
-	private static readonly int OffRId; //Field offset: 0xEC
-	private static readonly List<GillaWounds> busy; //Field offset: 0xF0
-	private static readonly Queue<Action> after; //Field offset: 0xF8
-	[TupleElementNames(new IL2CPP_TYPE_STRING[] {"on", "section", "point", "burst"})]
-	private static readonly Queue<ValueTuple<GillaWounds, GoreSection, Vector3, bool>> waiting; //Field offset: 0x100
-	private static readonly Stopwatch addFor; //Field offset: 0x108
-	private static int addFrame; //Field offset: 0x110
-	private static bool adding; //Field offset: 0x114
-	private static readonly Stopwatch putFor; //Field offset: 0x118
-	private static Mesh lumpFrom; //Field offset: 0x120
-	private static Vector3[] lumpAt; //Field offset: 0x128
-	private static int[] lumpTris; //Field offset: 0x130
-	private readonly KerfCut[] kerfCuts; //Field offset: 0x20
-	private int kerfsOn; //Field offset: 0x28
-	private readonly List<Object> sawnMade; //Field offset: 0x30
-	[TupleElementNames(new IL2CPP_TYPE_STRING[] {"go", "skin"})]
-	private readonly List<ValueTuple<GameObject, SkinnedMeshRenderer>> sawnFlesh; //Field offset: 0x38
-	[TupleElementNames(new IL2CPP_TYPE_STRING[] {"along", "keep"})]
-	private readonly List<ValueTuple<Along, int>>[] sawnAt; //Field offset: 0x40
-	private Dismemberment copy; //Field offset: 0x48
-	private GillaCorpse corpse; //Field offset: 0x50
-	private SkinnedMeshRenderer[] skins; //Field offset: 0x58
-	[TupleElementNames(new IL2CPP_TYPE_STRING[] {"bone", "bind"})]
-	private readonly Dictionary<string, ValueTuple<Transform, Matrix4x4>> bones; //Field offset: 0x60
-	private readonly Vector4[] wounds; //Field offset: 0x68
-	private readonly Vector4[] axes; //Field offset: 0x70
-	private readonly Vector4[] sides; //Field offset: 0x78
-	private readonly GameObject[] walls; //Field offset: 0x80
-	private int count; //Field offset: 0x88
-	private int next; //Field offset: 0x8C
-	private readonly bool[] showing; //Field offset: 0x90
-	private MonsterGore fitted; //Field offset: 0x98
-	private Mesh fittedMesh; //Field offset: 0xA0
-	private readonly bool[] armOff; //Field offset: 0xA8
-	private readonly Vector4[] cuts; //Field offset: 0xB0
-	private readonly GoreSection[] landedOn; //Field offset: 0xB8
-	private readonly bool[] stumps; //Field offset: 0xC0
-	[TupleElementNames(new IL2CPP_TYPE_STRING[] {"go", "section"})]
-	private readonly List<ValueTuple<GameObject, GoreSection>> pieces; //Field offset: 0xC8
-	private readonly Dictionary<Material, Material> wounded; //Field offset: 0xD0
-	[TupleElementNames(new IL2CPP_TYPE_STRING[] {"skin", "mesh", "mats"})]
-	private readonly List<ValueTuple<SkinnedMeshRenderer, Mesh, Material[]>> whole; //Field offset: 0xD8
-	[TupleElementNames(new IL2CPP_TYPE_STRING[] {"eye", "was"})]
-	private readonly List<ValueTuple<Transform, Vector3>> eyesOut; //Field offset: 0xE0
-	private readonly List<Material> skinMats; //Field offset: 0xE8
-	private readonly List<Mesh> wallMeshes; //Field offset: 0xF0
-	private readonly List<Broken> breakable; //Field offset: 0xF8
-	private Material boneMat; //Field offset: 0x100
-	private Material gutMat; //Field offset: 0x108
-	private Material wallMat; //Field offset: 0x110
-	private bool hurt; //Field offset: 0x118
-	private readonly bool[] drawnOn; //Field offset: 0x120
-	private readonly Vector4[] drawn; //Field offset: 0x128
-	private readonly Vector4[] drawnAxes; //Field offset: 0x130
-	private readonly Vector4[] drawnSides; //Field offset: 0x138
-	private readonly List<Soon> soons; //Field offset: 0x140
-	private readonly HashSet<Broken> toBreak; //Field offset: 0x148
-	[TupleElementNames(new IL2CPP_TYPE_STRING[] {"b", "version", "made"})]
-	private List<ValueTuple<Broken, int, Task<BoneOut>>> breaking; //Field offset: 0x150
-	private int serials; //Field offset: 0x158
-	private int breakingUpTo; //Field offset: 0x15C
-	private int brokenUpTo; //Field offset: 0x160
-	private readonly List<Vector4> had; //Field offset: 0x168
+	private sealed class Squashed
+	{
+		public Vector3[] at; //Field offset: 0x10
+		public Vector3[] faces; //Field offset: 0x18
+		public Bounds box; //Field offset: 0x20
+		public BoneShape shape; //Field offset: 0x38
+
+		public Squashed() { }
+
+	}
+
+	private static readonly HashSet<Mesh> crushedMeshes; //Field offset: 0x0
+	private static readonly ProfilerMarker CrushMark; //Field offset: 0x8
+	private static readonly ProfilerMarker CrushChestMark; //Field offset: 0x10
+	private static readonly ProfilerMarker CrushHolesMark; //Field offset: 0x18
+	private static readonly ProfilerMarker CrushInsideMark; //Field offset: 0x20
+	private static readonly ProfilerMarker CrushHoleMark; //Field offset: 0x28
+	private static readonly ProfilerMarker CrushPatchMark; //Field offset: 0x30
+	private static readonly ProfilerMarker CrushShowMark; //Field offset: 0x38
+	private static readonly ProfilerMarker CrushSquashMark; //Field offset: 0x40
+	private static readonly ProfilerMarker CrushOutMark; //Field offset: 0x48
+	private static readonly ProfilerMarker CrushStepMark; //Field offset: 0x50
+	private static readonly int[] KerfCIds; //Field offset: 0x58
+	private static readonly int[] KerfNIds; //Field offset: 0x60
+	private static readonly int[] KerfDIds; //Field offset: 0x68
+	private static readonly int KerfOnId; //Field offset: 0x70
+	private static readonly int KerfCId; //Field offset: 0x74
+	private static readonly int KerfNId; //Field offset: 0x78
+	private static readonly int KerfDId; //Field offset: 0x7C
+	private static readonly int RipOnId; //Field offset: 0x80
+	public static float LastSawWaitMs; //Field offset: 0x84
+	public static float WorstSawWaitMs; //Field offset: 0x88
+	public static string LastSawRefused; //Field offset: 0x90
+	private static GillaGoreAssets assets; //Field offset: 0x98
+	private static readonly ProfilerMarker AddMark; //Field offset: 0xA0
+	private static readonly ProfilerMarker BonesMark; //Field offset: 0xA8
+	private static readonly ProfilerMarker CraterMark; //Field offset: 0xB0
+	private static readonly ProfilerMarker BurstMark; //Field offset: 0xB8
+	private static readonly ProfilerMarker PutMark; //Field offset: 0xC0
+	private static readonly ProfilerMarker LandMark; //Field offset: 0xC8
+	private static readonly ProfilerMarker PrepMark; //Field offset: 0xD0
+	private static readonly ProfilerMarker MarkMark; //Field offset: 0xD8
+	private static readonly int[] WoundIds; //Field offset: 0xE0
+	private static readonly int[] AxisIds; //Field offset: 0xE8
+	private static readonly int[] SideIds; //Field offset: 0xF0
+	private static readonly int[] SpotIds; //Field offset: 0xF8
+	private static readonly Dictionary<Mesh, Mesh> carrying; //Field offset: 0x100
+	private static readonly Dictionary<Mesh, Vector3[]> vertices; //Field offset: 0x108
+	private static readonly Dictionary<Mesh, Vector3[]> normals; //Field offset: 0x110
+	private static readonly Dictionary<Mesh, BoneShape> boneShapes; //Field offset: 0x118
+	private static readonly Dictionary<Mesh, int[]> skinPoints; //Field offset: 0x120
+	private static readonly Dictionary<Mesh, int[]> skinTriangles; //Field offset: 0x128
+	private static readonly Dictionary<Mesh, BoneWeight[]> boneWeights; //Field offset: 0x130
+	private static readonly Dictionary<Mesh, Bounds> boxes; //Field offset: 0x138
+	private static readonly Dictionary<Mesh, Matrix4x4[]> bindsOf; //Field offset: 0x140
+	private static readonly Dictionary<SkinnedMeshRenderer, Posed> posedSkins; //Field offset: 0x148
+	private static readonly List<ValueTuple<GoreSection, string>> near; //Field offset: 0x150
+	private static readonly int OffLId; //Field offset: 0x158
+	private static readonly int OffRId; //Field offset: 0x15C
+	private static readonly List<GillaWounds> busy; //Field offset: 0x160
+	private static readonly Queue<ValueTuple<Action, int>> after; //Field offset: 0x168
+	private static readonly Queue<ValueTuple<GillaWounds, GoreSection, Vector3, bool>> waiting; //Field offset: 0x170
+	private static readonly Stopwatch addFor; //Field offset: 0x178
+	private static int addFrame; //Field offset: 0x180
+	private static bool adding; //Field offset: 0x184
+	private static readonly Stopwatch putFor; //Field offset: 0x188
+	private static Mesh lumpFrom; //Field offset: 0x190
+	private static Vector3[] lumpAt; //Field offset: 0x198
+	private static int[] lumpTris; //Field offset: 0x1A0
+	private readonly List<ValueTuple<SkinnedMeshRenderer, Mesh, Mesh>> crushedSkins; //Field offset: 0x20
+	private readonly List<Mesh> crushedInside; //Field offset: 0x28
+	private List<ValueTuple<Broken, Task<Squashed>>> squashing; //Field offset: 0x30
+	private readonly KerfCut[] kerfCuts; //Field offset: 0x38
+	private int kerfsOn; //Field offset: 0x40
+	private readonly List<Object> sawnMade; //Field offset: 0x48
+	private readonly List<ValueTuple<GameObject, SkinnedMeshRenderer>> sawnFlesh; //Field offset: 0x50
+	private readonly List<ValueTuple<Along, int>>[] sawnAt; //Field offset: 0x58
+	private Dismemberment copy; //Field offset: 0x60
+	private GillaCorpse corpse; //Field offset: 0x68
+	private SkinnedMeshRenderer[] skins; //Field offset: 0x70
+	private readonly Dictionary<string, ValueTuple<Transform, Matrix4x4>> bones; //Field offset: 0x78
+	private readonly Vector4[] wounds; //Field offset: 0x80
+	private readonly Vector4[] axes; //Field offset: 0x88
+	private readonly Vector4[] sides; //Field offset: 0x90
+	private readonly GameObject[] walls; //Field offset: 0x98
+	private int count; //Field offset: 0xA0
+	private int next; //Field offset: 0xA4
+	private readonly bool[] showing; //Field offset: 0xA8
+	private MonsterGore fitted; //Field offset: 0xB0
+	private Mesh fittedMesh; //Field offset: 0xB8
+	private readonly bool[] armOff; //Field offset: 0xC0
+	private readonly Vector4[] cuts; //Field offset: 0xC8
+	private readonly GoreSection[] landedOn; //Field offset: 0xD0
+	private readonly bool[] stumps; //Field offset: 0xD8
+	private readonly List<ValueTuple<GameObject, GoreSection>> pieces; //Field offset: 0xE0
+	private readonly Dictionary<Material, Material> wounded; //Field offset: 0xE8
+	private readonly List<ValueTuple<SkinnedMeshRenderer, Mesh, Material[]>> whole; //Field offset: 0xF0
+	private readonly List<ValueTuple<Transform, Vector3>> eyesOut; //Field offset: 0xF8
+	private readonly List<Material> skinMats; //Field offset: 0x100
+	private readonly List<Mesh> wallMeshes; //Field offset: 0x108
+	private readonly List<Broken> breakable; //Field offset: 0x110
+	private Material boneMat; //Field offset: 0x118
+	private Material gutMat; //Field offset: 0x120
+	private Material wallMat; //Field offset: 0x128
+	private bool hurt; //Field offset: 0x130
+	private readonly bool[] drawnOn; //Field offset: 0x138
+	private readonly Vector4[] drawn; //Field offset: 0x140
+	private readonly Vector4[] drawnAxes; //Field offset: 0x148
+	private readonly Vector4[] drawnSides; //Field offset: 0x150
+	private readonly List<Soon> soons; //Field offset: 0x158
+	private readonly HashSet<Broken> toBreak; //Field offset: 0x160
+	private List<ValueTuple<Broken, int, Task<BoneOut>>> breaking; //Field offset: 0x168
+	private int serials; //Field offset: 0x170
+	private int breakingUpTo; //Field offset: 0x174
+	private int brokenUpTo; //Field offset: 0x178
+	private readonly List<Vector4> had; //Field offset: 0x180
 
 	private static bool AddedEnough
 	{
@@ -601,7 +702,12 @@ public class GillaWounds : MonoBehaviour
 
 	private static GillaGoreAssets Assets
 	{
-		 get { } //Length: 280
+		 get { } //Length: 316
+	}
+
+	private Material BloodOf
+	{
+		 get { } //Length: 188
 	}
 
 	public static bool Coming
@@ -612,6 +718,11 @@ public class GillaWounds : MonoBehaviour
 	public int Count
 	{
 		 get { } //Length: 8
+	}
+
+	public int CrushedParts
+	{
+		 get { } //Length: 72
 	}
 
 	public int EyesOut
@@ -644,53 +755,48 @@ public class GillaWounds : MonoBehaviour
 		 get { } //Length: 232
 	}
 
+	private AudioClip[] Thuds
+	{
+		 get { } //Length: 188
+	}
+
 	private static GillaWounds() { }
 
 	public GillaWounds() { }
 
-	[CompilerGenerated]
-	internal static void <BeginSaw>g__BeginOn|28_0(SkinnedMeshRenderer s, ref <>c__DisplayClass28_0 unnamed_param_1) { }
+	internal static void <BeginSaw>g__BeginOn|79_0(SkinnedMeshRenderer s, ref <>c__DisplayClass79_0 unnamed_param_1) { }
 
-	[CompilerGenerated]
-	internal static float <BendsWith>g__Of|252_1(Transform t, ref <>c__DisplayClass252_2 unnamed_param_1) { }
+	internal static float <BendsWith>g__Of|308_1(Transform t, ref <>c__DisplayClass308_2 unnamed_param_1) { }
 
-	[CompilerGenerated]
-	internal static void <BendsWith>g__Say|252_0(int b, float much, ref <>c__DisplayClass252_0 unnamed_param_2, ref <>c__DisplayClass252_1 unnamed_param_3) { }
+	internal static void <BendsWith>g__Say|308_0(int b, float much, ref <>c__DisplayClass308_0 unnamed_param_2, ref <>c__DisplayClass308_1 unnamed_param_3) { }
 
-	[CompilerGenerated]
-	internal static float <BreakMath>g__OutOfWound|264_0(Vector3 p, int i, ref <>c__DisplayClass264_0 unnamed_param_2) { }
+	internal static int <Blowout>g__Of|50_0(int n, ref <>c__DisplayClass50_0 unnamed_param_1) { }
 
-	[CompilerGenerated]
-	internal static int <BreakMath>g__Put|264_1(Vector3 at, Vector3 face, int w, float isBreak, float byBreak, ref <>c__DisplayClass264_0 unnamed_param_5) { }
+	internal static float <BreakMath>g__OutOfWound|320_0(Vector3 p, int i, ref <>c__DisplayClass320_0 unnamed_param_2) { }
 
-	[CompilerGenerated]
-	internal static int <FleshSide>g__Cross|63_1(int inside, int outside, ref <>c__DisplayClass63_0 unnamed_param_2) { }
+	internal static int <BreakMath>g__Put|320_1(Vector3 at, Vector3 face, int w, float isBreak, float byBreak, ref <>c__DisplayClass320_0 unnamed_param_5) { }
 
-	[CompilerGenerated]
-	internal static int <FleshSide>g__Keep|63_0(int i, ref <>c__DisplayClass63_0 unnamed_param_1) { }
+	internal static int <FleshSide>g__Cross|114_1(int inside, int outside, ref <>c__DisplayClass114_0 unnamed_param_2) { }
 
-	[CompilerGenerated]
-	internal static float <Land>g__R|199_0(ref <>c__DisplayClass199_0 unnamed_param_0) { }
+	internal static int <FleshSide>g__Keep|114_0(int i, ref <>c__DisplayClass114_0 unnamed_param_1) { }
 
-	[CompilerGenerated]
-	internal static float <Lumps>g__At|274_0(int i, int j, int k, ref <>c__DisplayClass274_0 unnamed_param_3) { }
+	internal static float <Land>g__R|255_0(ref <>c__DisplayClass255_0 unnamed_param_0) { }
 
-	[CompilerGenerated]
-	private Mesh <SawPiece>g__Bake|59_1(Mesh m, ref <>c__DisplayClass59_0 unnamed_param_1) { }
+	internal static float <Lumps>g__At|330_0(int i, int j, int k, ref <>c__DisplayClass330_0 unnamed_param_3) { }
 
-	[CompilerGenerated]
-	private Vector3 <SawPiece>g__Bind|59_0(string bone, ref <>c__DisplayClass59_0 unnamed_param_1) { }
+	private Mesh <SawPiece>g__Bake|110_1(Mesh m, ref <>c__DisplayClass110_0 unnamed_param_1) { }
 
-	[CompilerGenerated]
-	internal static void <Shape>g__Try|187_0(GoreSection s, string bone, Vector3 a, Vector3 b, float radius, ref <>c__DisplayClass187_0 unnamed_param_5) { }
+	private Vector3 <SawPiece>g__Bind|110_0(string bone, ref <>c__DisplayClass110_0 unnamed_param_1) { }
 
-	[CompilerGenerated]
-	internal static float <Spot>g__Frac|230_0(float x) { }
+	internal static void <Shape>g__Try|242_0(GoreSection s, string bone, Vector3 a, Vector3 b, float radius, ref <>c__DisplayClass242_0 unnamed_param_5) { }
 
-	[CompilerGenerated]
-	internal static float <Stump>g__R|210_0(ref <>c__DisplayClass210_0 unnamed_param_0) { }
+	internal static float <Spot>g__Frac|286_0(float x) { }
+
+	internal static float <Stump>g__R|266_0(ref <>c__DisplayClass266_0 unnamed_param_0) { }
 
 	public void Add(GoreSection section, Vector3 point, float radius = null) { }
+
+	private void Add(GoreSection section, Vector3 point, float radius, Vector3 inward, float reach) { }
 
 	private void AddLimb(List<ValueTuple<GoreSection, Vector3, Vector3, float>> into, ApePart part, GoreSection section, string bone, Vector3 a, Vector3 b, float radius) { }
 
@@ -702,6 +808,8 @@ public class GillaWounds : MonoBehaviour
 
 	private static void AddWaiting(bool budget, GillaWounds only = null) { }
 
+	private void Afterwards(Blow blow, Vector3 swing, int seed, Vector3 at) { }
+
 	public void ArmTorn(GoreSection section, Vector3 cut, Vector3 way, GameObject piece) { }
 
 	private static string BaseName(string name) { }
@@ -712,9 +820,13 @@ public class GillaWounds : MonoBehaviour
 
 	private Transform BendsWith(GoreSection section, Vector3 at, float reach, ref Transform bone, ref Matrix4x4 bind, out Matrix4x4 otherBind, out List<ValueTuple<Vector3, float>> places) { }
 
+	public static void Blowout(Vector3 at, Vector3 way, float much = null) { }
+
 	internal string BodyBone(GoreSection section, Vector3 body) { }
 
 	public Transform BoneAt(GoreSection section, Vector3 point, out Vector3 local) { }
+
+	private static Bounds BoneBounds(Mesh m) { }
 
 	public int BoneLeftIn(float much) { }
 
@@ -732,7 +844,13 @@ public class GillaWounds : MonoBehaviour
 
 	public void Burst(GoreSection section, Vector3 point) { }
 
+	private void BurstApart(GoreSection section, Vector3 at, Vector3 swing, int seed) { }
+
 	private static Mesh Carrying(Mesh m) { }
+
+	private Vector3 ChestFacing(Vector3 way, out bool found) { }
+
+	private void ChestOpen(Blow blow, Vector3 point, Vector3 way) { }
 
 	public static void Chunks(Vector3 at, Vector3 outward, Mesh looks, Material material, int many, float smallest, float biggest, float fast, float spread = null) { }
 
@@ -742,11 +860,19 @@ public class GillaWounds : MonoBehaviour
 
 	private static Nullable<Vector3> Crossing(Along along, Vector3 a, Vector3 b, out bool found) { }
 
+	public Vector3 Crush(GoreSection section, Vector3 point, Vector3 way) { }
+
+	public static void CrushedToo(Mesh m) { }
+
+	private static void CrushLater(Action step) { }
+
+	private static int CrushSeed(Vector3 p, GoreSection s) { }
+
 	private void Draw(int at, Vector4 wound, Vector4 axis, Vector4 side) { }
 
 	private static bool Drawn(SkinnedMeshRenderer skin) { }
 
-	private bool DrawnSkin(GoreSection section, Vector3 at, out Vector3 surface, out Vector3 normal, out float d, out float far) { }
+	private bool DrawnSkin(GoreSection section, Vector3 at, out Vector3 surface, out Vector3 normal, out float d, out float far, out Vector3 onBody) { }
 
 	private List<Mesh> EarlierFlesh(ApePart part, SkinnedMeshRenderer skin, Along along, int keep) { }
 
@@ -768,22 +894,29 @@ public class GillaWounds : MonoBehaviour
 
 	private static Mesh FleshSide(Mesh m, Along along, int sign, string name) { }
 
+	private static void Forget(Mesh m) { }
+
+	private void ForgetCrushed() { }
+
 	public static void ForgetPoses() { }
 
 	public int FreeKerf(GoreSection section) { }
 
 	private int FreeSlot() { }
 
-	[RuntimeInitializeOnLoadMethod(4)]
 	private static void Fresh() { }
 
 	private static bool get_AddedEnough() { }
 
 	private static GillaGoreAssets get_Assets() { }
 
+	private Material get_BloodOf() { }
+
 	public static bool get_Coming() { }
 
 	public int get_Count() { }
+
+	public int get_CrushedParts() { }
 
 	public int get_EyesOut() { }
 
@@ -797,6 +930,8 @@ public class GillaWounds : MonoBehaviour
 
 	public static bool get_Pending() { }
 
+	private AudioClip[] get_Thuds() { }
+
 	private bool Gone(GoreSection s) { }
 
 	private void Had(GoreSection section, Vector3 point) { }
@@ -805,13 +940,21 @@ public class GillaWounds : MonoBehaviour
 
 	internal bool HasBone(string name) { }
 
+	private bool Here() { }
+
 	public bool Hit(Vector3 at, float reach, Vector3 speed, out GoreSection section, out Vector3 point) { }
+
+	private void Hole(GoreSection section, Vector3 at, Vector3 way, float radius) { }
 
 	public void HoleOf(int i, out Vector3 hole, out Vector3 wayOut, out float across) { }
 
 	public void Holes(out Vector4[] holes, out Vector4[] ways, out Vector4[] holeSides, out int many) { }
 
+	private List<int> HolesIn(GoreSection section) { }
+
 	private Vector3 Inward(GoreSection section, Vector3 point) { }
+
+	public static bool IsCrushed(Mesh m) { }
 
 	private static bool IsLimb(GoreSection s) { }
 
@@ -839,7 +982,7 @@ public class GillaWounds : MonoBehaviour
 
 	internal static bool Knows(Mesh imported) { }
 
-	private int Land(GoreSection section, Vector3 point, ref float radius) { }
+	private int Land(GoreSection section, Vector3 point, ref float radius, Vector3 inwardGiven = null, float reach = null) { }
 
 	public static void Later(Action then) { }
 
@@ -857,21 +1000,25 @@ public class GillaWounds : MonoBehaviour
 
 	private Material MonsterCopy(Material from) { }
 
+	private void MoveHoles(List<int> holes, GoreSection section, CrushShape shape) { }
+
 	public Vector3 NearestSkin(GoreSection section, Vector3 point) { }
 
 	private static Vector3[] Normals(Mesh m) { }
 
-	private bool Off(ApePart p) { }
+	private List<Collider> NotWith() { }
 
 	private static void Off(GameObject go, GameObject piece) { }
 
-	public static GillaWounds On(Dismemberment copy) { }
+	private bool Off(ApePart p) { }
 
 	public static GillaWounds On(GameObject monster, MonsterGore gore, SkinnedMeshRenderer skin, Mesh imported) { }
 
-	public Vector3 OnBody(string bone, Vector3 world) { }
+	public static GillaWounds On(Dismemberment copy) { }
 
 	public static GillaWounds OnBody(GillaCorpse body, Vector4[] holes, Vector4[] ways, Vector4[] holeSides, int many) { }
+
+	public Vector3 OnBody(string bone, Vector3 world) { }
 
 	private void OnDestroy() { }
 
@@ -883,12 +1030,13 @@ public class GillaWounds : MonoBehaviour
 
 	private void Open() { }
 
-	[IteratorStateMachine(typeof(<OpenKerfs>d__34))]
 	internal IEnumerable<ValueTuple<int, GoreSection, Along, Vector3, Vector3, Vector3>> OpenKerfs() { }
 
 	internal static float OutOf(Vector3 p, Vector4 wound, Vector4 way, Vector4 side) { }
 
 	private float OutOf(Vector3 p, int i) { }
+
+	private Mesh OwnCrushed(SkinnedMeshRenderer s, Mesh was) { }
 
 	private static string PartName(GoreSection section) { }
 
@@ -912,6 +1060,8 @@ public class GillaWounds : MonoBehaviour
 
 	private static bool PutEnough(bool budget) { }
 
+	private void PutSquashed(Broken b, Squashed s) { }
+
 	private static float RadiusOf(GoreSection s) { }
 
 	private Material[] Ripped(Material[] mats, bool told) { }
@@ -926,7 +1076,6 @@ public class GillaWounds : MonoBehaviour
 
 	internal string SawBone(GoreSection section, Vector3 world) { }
 
-	[IteratorStateMachine(typeof(<SawnFleshSkins>d__57))]
 	internal IEnumerable<SkinnedMeshRenderer> SawnFleshSkins() { }
 
 	private bool SawnOff(ApePart p) { }
@@ -942,6 +1091,10 @@ public class GillaWounds : MonoBehaviour
 	private bool Shape(Vector3 at, float reach, out GoreSection section, out string on, out Vector3 surface, out Vector3 normal, out float best, List<ValueTuple<GoreSection, string>> all = null) { }
 
 	internal static BoneShape Shaped(Mesh m, Vector3[] at, Vector3[] faces, int[] corners, Bounds bounds) { }
+
+	public static CrushShape ShapeFor(Vector3[] at, Vector3 point, Vector3 way) { }
+
+	private static BoneShape ShapeFrom(Vector3[] at, Vector3[] faces, int[] corners, Bounds bounds) { }
 
 	internal static BoneShape ShapeOf(Mesh m) { }
 
@@ -963,11 +1116,15 @@ public class GillaWounds : MonoBehaviour
 
 	private Vector4 Spot(int wound, int which) { }
 
+	private static Squashed Squash(Vector3[] at, Vector3[] faces, int[] corners, BoneShape known, CrushShape shape) { }
+
+	private void SquashInside(GoreSection section, CrushShape shape) { }
+
 	private bool Step(bool budget) { }
 
-	public void Stump(GoreSection section, Vector3 cut, Vector3 inward, float radius) { }
-
 	internal bool Stump(ApePart part) { }
+
+	public void Stump(GoreSection section, Vector3 cut, Vector3 inward, float radius) { }
 
 	public bool Surface(Vector3 at, float reach, out GoreSection section, out Vector3 world, out Vector3 body, out Vector3 normal, out float inside) { }
 
@@ -987,9 +1144,9 @@ public class GillaWounds : MonoBehaviour
 
 	private void Uniforms() { }
 
-	public Material Unwounded(Material m) { }
-
 	internal static Mesh Unwounded(Mesh m) { }
+
+	public Material Unwounded(Material m) { }
 
 	private static Vector3[] Vertices(Mesh m) { }
 
@@ -998,6 +1155,8 @@ public class GillaWounds : MonoBehaviour
 	private void Wall(int w, GoreSection section) { }
 
 	private void Walls(KerfCut k) { }
+
+	public static void Whole(Material m) { }
 
 	internal static bool WillShape(Mesh m, out Vector3[] at, out Vector3[] faces, out int[] corners, out Bounds bounds) { }
 
@@ -1008,6 +1167,8 @@ public class GillaWounds : MonoBehaviour
 	public Vector3 WorldOn(GoreSection section, Vector3 point) { }
 
 	internal static Material WoundedCopy(Material from) { }
+
+	public bool WoundNow(int pick, out Vector3 at) { }
 
 }
 

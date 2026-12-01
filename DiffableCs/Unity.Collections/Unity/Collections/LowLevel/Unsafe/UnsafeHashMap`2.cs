@@ -1,23 +1,19 @@
 namespace Unity.Collections.LowLevel.Unsafe;
 
-[DebuggerTypeProxy(typeof(UnsafeHashMapDebuggerTypeProxy`2))]
-[DefaultMember("Item")]
-[GenerateTestsForBurstCompatibility(GenericTypeArguments = new IL2CPP_TYPE_IL2CPP_TYPE_INDEX[] {typeof(int), typeof(int)})]
-public struct UnsafeHashMap`2 : T, Func<ValueTuple<NavigationDeviceType, EventModifiers>, EventBase>, T, Func<ValueTuple<Renderer, Mesh>, int>
+public struct UnsafeHashMap`2 : List<EasingFunction>, T, List<EntityId>, T
 {
 	internal struct Enumerator
 	{
-		[NativeDisableUnsafePtrRestriction]
-		internal HashMapHelper<TKey>* m_Data; //Field offset: 0x0
+		internal HashMapHelper<TValue>* m_Data; //Field offset: 0x0
 		internal int m_Index; //Field offset: 0x0
 		internal int m_BucketIndex; //Field offset: 0x0
 		internal int m_NextIndex; //Field offset: 0x0
 
-		internal Enumerator(HashMapHelper<TKey>* data) { }
+		internal Enumerator(HashMapHelper<TValue>* data) { }
 
-		internal KVPair<TKey, TValue> GetCurrent() { }
+		internal KVPair<TValue, TValue> GetCurrent() { }
 
-		internal TKey GetCurrentKey() { }
+		internal TValue GetCurrentKey() { }
 
 		internal bool MoveNext() { }
 
@@ -25,11 +21,11 @@ public struct UnsafeHashMap`2 : T, Func<ValueTuple<NavigationDeviceType, EventMo
 
 	}
 
-	public struct Enumerator : Func<ValueTuple<EventModifiers, KeyCode>, EventBase>, T, Func<Task<RegionHandler>, Task>
+	public struct Enumerator : T, List<DropdownMenuItem>, T
 	{
 		internal Enumerator<TKey> m_Enumerator; //Field offset: 0x0
 
-		public KVPair<TKey, TValue> Current
+		public KVPair<TKey, TKey> Current
 		{
 			 get { } //Length: 48
 		}
@@ -41,7 +37,7 @@ public struct UnsafeHashMap`2 : T, Func<ValueTuple<NavigationDeviceType, EventMo
 
 		public void Dispose() { }
 
-		public KVPair<TKey, TValue> get_Current() { }
+		public KVPair<TKey, TKey> get_Current() { }
 
 		public bool MoveNext() { }
 
@@ -52,31 +48,26 @@ public struct UnsafeHashMap`2 : T, Func<ValueTuple<NavigationDeviceType, EventMo
 	}
 
 	public const int MaxCapacity = null; //Field offset: 0x0
-	[NativeDisableUnsafePtrRestriction]
 	internal HashMapHelper<TKey> m_Data; //Field offset: 0x0
 
 	public int Capacity
 	{
-		[IsReadOnly]
 		 get { } //Length: 8
 		 set { } //Length: 72
 	}
 
 	public int Count
 	{
-		[IsReadOnly]
 		 get { } //Length: 8
 	}
 
 	public bool IsCreated
 	{
-		[IsReadOnly]
 		 get { } //Length: 52
 	}
 
 	public bool IsEmpty
 	{
-		[IsReadOnly]
 		 get { } //Length: 100
 	}
 
@@ -100,16 +91,12 @@ public struct UnsafeHashMap`2 : T, Func<ValueTuple<NavigationDeviceType, EventMo
 
 	public JobHandle Dispose(JobHandle inputDeps) { }
 
-	[IsReadOnly]
 	public int get_Capacity() { }
 
-	[IsReadOnly]
 	public int get_Count() { }
 
-	[IsReadOnly]
 	public bool get_IsCreated() { }
 
-	[IsReadOnly]
 	public bool get_IsEmpty() { }
 
 	public TValue get_Item(TKey key) { }
@@ -132,16 +119,10 @@ public struct UnsafeHashMap`2 : T, Func<ValueTuple<NavigationDeviceType, EventMo
 
 	private IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
 
-	[Conditional("ENABLE_UNITY_COLLECTIONS_CHECKS")]
-	[Conditional("UNITY_DOTS_DEBUG")]
 	private void ThrowAtMaxCapacity() { }
 
-	[Conditional("ENABLE_UNITY_COLLECTIONS_CHECKS")]
-	[Conditional("UNITY_DOTS_DEBUG")]
 	private void ThrowKeyAlreadyAdded(TKey key) { }
 
-	[Conditional("ENABLE_UNITY_COLLECTIONS_CHECKS")]
-	[Conditional("UNITY_DOTS_DEBUG")]
 	private void ThrowKeyNotPresent(TKey key) { }
 
 	public void TrimExcess() { }

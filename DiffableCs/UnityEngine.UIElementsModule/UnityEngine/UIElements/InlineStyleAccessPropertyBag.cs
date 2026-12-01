@@ -1,6 +1,6 @@
 namespace UnityEngine.UIElements;
 
-internal class InlineStyleAccessPropertyBag : T2
+internal class InlineStyleAccessPropertyBag : IEnumerator<U>
 {
 	private class AlignContentProperty
 	{
@@ -1188,7 +1188,7 @@ internal class InlineStyleAccessPropertyBag : T2
 
 	}
 
-	private abstract class InlineStyleProperty`1 : T2, T, T2, T
+	private abstract class InlineStyleProperty`1 : IEnumerator<U>, T, IEnumerator<BUFFER>, T
 	{
 
 		public abstract string ussName
@@ -1251,7 +1251,7 @@ internal class InlineStyleAccessPropertyBag : T2
 
 	}
 
-	internal interface IStyleProperty : T, T2, T
+	internal interface IStyleProperty : T, IEnumerator<T>, T
 	{
 
 		public string ussName

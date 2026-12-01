@@ -1,16 +1,13 @@
 namespace Unity.Collections;
 
-[DebuggerTypeProxy(typeof(FixedList64BytesDebugView`1))]
-[DefaultMember("Item")]
-[GenerateTestsForBurstCompatibility(GenericTypeArguments = new IL2CPP_TYPE_IL2CPP_TYPE_INDEX[] {typeof(int)})]
-public struct FixedList64Bytes`1 : ForJobStruct<CpuCopyJob<Vertex>>, T, ForJobStruct<RadixSortBatchPrefixSumJob<int>>, T, ForJobStruct<RadixSortBatchPrefixSumJob<ulong>>, T, ForJobStruct<RadixSortBucketCountJob<int>>, T, ForJobStruct<RadixSortBucketCountJob<ulong>>, T, ForJobStruct<TileRangeExpansionJob>, T, FrameOut<T>, T
+public struct FixedList64Bytes`1 : T, ListChangedEventHandler<T>, T, ListMarshallingAccessor<TCollectionAccessor, TCollectionAccessor>, T, ListMarshallingAccessor<ParticleSystemVertexStream, ParticleSystemVertexStream>, T, ListMarshallingAccessor<RaycastHit2D, RaycastHit2D>, T, ListMarshallingAccessor<UICharInfo, UICharInfo>, T, ListPrivateFieldAccess<T>, T, List<TCollectionAccessor>
 {
-	public struct Enumerator : FixedList64Bytes<T>, T, FixedList64Bytes<T>
+	public struct Enumerator : T, LinkedSlotVolatile<T>, T
 	{
-		private FixedList32Bytes<T> m_List; //Field offset: 0x0
+		private FixedList32Bytes<BUFFER> m_List; //Field offset: 0x0
 		private int m_Index; //Field offset: 0x0
 
-		public T Current
+		public BUFFER Current
 		{
 			 get { } //Length: 160
 		}
@@ -20,11 +17,11 @@ public struct FixedList64Bytes`1 : ForJobStruct<CpuCopyJob<Vertex>>, T, ForJobSt
 			 get { } //Length: 248
 		}
 
-		public Enumerator(ref FixedList32Bytes<T> list) { }
+		public Enumerator(ref FixedList32Bytes<BUFFER> list) { }
 
 		public void Dispose() { }
 
-		public T get_Current() { }
+		public BUFFER get_Current() { }
 
 		public bool MoveNext() { }
 
@@ -34,29 +31,24 @@ public struct FixedList64Bytes`1 : ForJobStruct<CpuCopyJob<Vertex>>, T, ForJobSt
 
 	}
 
-	[SerializeField]
 	internal FixedBytes64Align8 data; //Field offset: 0x0
 
 	internal byte* buffer
 	{
-		[IsReadOnly]
 		 get { } //Length: 8
 	}
 
 	internal byte* Buffer
 	{
-		[IsReadOnly]
 		 get { } //Length: 80
 	}
 
 	public int Capacity
 	{
-		[IsReadOnly]
 		 get { } //Length: 80
 		 set { } //Length: 4
 	}
 
-	[CreateProperty]
 	private IEnumerable<T> Elements
 	{
 		 get { } //Length: 56
@@ -64,28 +56,23 @@ public struct FixedList64Bytes`1 : ForJobStruct<CpuCopyJob<Vertex>>, T, ForJobSt
 
 	public bool IsEmpty
 	{
-		[IsReadOnly]
 		 get { } //Length: 84
 	}
 
 	public T Item
 	{
-		[IsReadOnly]
 		 get { } //Length: 144
 		 set { } //Length: 148
 	}
 
 	internal ushort length
 	{
-		[IsReadOnly]
 		 get { } //Length: 8
 		 set { } //Length: 8
 	}
 
-	[CreateProperty]
 	public int Length
 	{
-		[IsReadOnly]
 		 get { } //Length: 44
 		 set { } //Length: 56
 	}
@@ -117,10 +104,8 @@ public struct FixedList64Bytes`1 : ForJobStruct<CpuCopyJob<Vertex>>, T, ForJobSt
 
 	public void AddReplicate(in T value, int count) { }
 
-	[IsReadOnly]
 	public ReadOnlySpan<T> AsReadOnlySpan() { }
 
-	[WriteAccessRequired]
 	public Span<T> AsSpan() { }
 
 	public void Clear() { }
@@ -137,7 +122,6 @@ public struct FixedList64Bytes`1 : ForJobStruct<CpuCopyJob<Vertex>>, T, ForJobSt
 
 	public T ElementAt(int index) { }
 
-	[ExcludeFromBurstCompatTesting("Takes managed object")]
 	public override bool Equals(object obj) { }
 
 	public bool Equals(FixedList32Bytes<T> other) { }
@@ -150,27 +134,20 @@ public struct FixedList64Bytes`1 : ForJobStruct<CpuCopyJob<Vertex>>, T, ForJobSt
 
 	public bool Equals(FixedList4096Bytes<T> other) { }
 
-	[IsReadOnly]
 	internal byte* get_buffer() { }
 
-	[IsReadOnly]
 	internal byte* get_Buffer() { }
 
-	[IsReadOnly]
 	public int get_Capacity() { }
 
 	private IEnumerable<T> get_Elements() { }
 
-	[IsReadOnly]
 	public bool get_IsEmpty() { }
 
-	[IsReadOnly]
 	public T get_Item(int index) { }
 
-	[IsReadOnly]
 	internal ushort get_length() { }
 
-	[IsReadOnly]
 	public int get_Length() { }
 
 	internal int get_LengthInBytes() { }
@@ -179,10 +156,8 @@ public struct FixedList64Bytes`1 : ForJobStruct<CpuCopyJob<Vertex>>, T, ForJobSt
 
 	public override int GetHashCode() { }
 
-	[WriteAccessRequired]
 	public T* GetUnsafePtr() { }
 
-	[IsReadOnly]
 	public T* GetUnsafeReadOnlyPtr() { }
 
 	internal int Initialize(in FixedList128Bytes<T> other) { }
@@ -219,7 +194,6 @@ public struct FixedList64Bytes`1 : ForJobStruct<CpuCopyJob<Vertex>>, T, ForJobSt
 
 	public static ReadOnlySpan<T> op_Implicit(in FixedList64Bytes<T> container) { }
 
-	[WriteAccessRequired]
 	public static Span<T> op_Implicit(in FixedList64Bytes<T> container) { }
 
 	public static bool op_Inequality(in FixedList64Bytes<T> a, in FixedList64Bytes<T> b) { }
@@ -252,7 +226,6 @@ public struct FixedList64Bytes`1 : ForJobStruct<CpuCopyJob<Vertex>>, T, ForJobSt
 
 	private IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
 
-	[ExcludeFromBurstCompatTesting("Returns managed array")]
 	public T[] ToArray() { }
 
 	public NativeArray<T> ToNativeArray(AllocatorHandle allocator) { }

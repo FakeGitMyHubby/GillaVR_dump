@@ -1,9 +1,6 @@
 namespace Unity.Mathematics;
 
-[DebuggerTypeProxy(typeof(DebuggerProxy))]
-[DefaultMember("Item")]
-[Il2CppEagerStaticClassConstruction]
-public struct uint2 : IEquatable<VolumeParameter<ScreenSpaceLensFlareResolution>>, T
+public struct uint2 : T, PlayFabRequestEvent<LoginWithXboxRequest>
 {
 	internal sealed class DebuggerProxy
 	{

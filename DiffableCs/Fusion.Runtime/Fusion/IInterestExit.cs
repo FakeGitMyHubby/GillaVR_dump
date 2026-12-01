@@ -1,6 +1,6 @@
 namespace Fusion;
 
-public interface IInterestExit : Action<IVisualElementReferenceHandler>
+public interface IInterestExit : T
 {
 
 	public void InterestExit(PlayerRef player) { }

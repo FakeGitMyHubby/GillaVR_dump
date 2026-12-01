@@ -1,7 +1,6 @@
 namespace Fusion;
 
-[IsReadOnly]
-public struct MetaConstant7 : IEnumerable<byte>
+public struct MetaConstant7 : T
 {
 
 	public int ExpectedSize

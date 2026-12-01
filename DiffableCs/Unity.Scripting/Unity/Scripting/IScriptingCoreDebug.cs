@@ -1,6 +1,5 @@
 namespace Unity.Scripting;
 
-[NullableContext(1)]
 internal interface IScriptingCoreDebug
 {
 

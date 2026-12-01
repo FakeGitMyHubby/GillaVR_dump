@@ -1,6 +1,5 @@
 namespace System.Security;
 
-[ComVisible(True)]
 public sealed class SecurityElement
 {
 	internal class EncodingByteBuffer

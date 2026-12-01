@@ -69,8 +69,6 @@ internal static class TimeSpanParse
 		Overflow = null,
 	}
 
-	[IsByRefLike]
-	[Obsolete("Types with embedded references are not supported in this version of your compiler.", True)]
 	private struct TimeSpanRawInfo
 	{
 		internal TTT _lastSeenTTT; //Field offset: 0x0
@@ -162,7 +160,6 @@ internal static class TimeSpanParse
 
 	}
 
-	[Flags]
 	private enum TimeSpanStandardStyles : byte
 	{
 		None = null,
@@ -172,8 +169,6 @@ internal static class TimeSpanParse
 		Any = null,
 	}
 
-	[IsByRefLike]
-	[Obsolete("Types with embedded references are not supported in this version of your compiler.", True)]
 	private struct TimeSpanToken
 	{
 		internal TTT _ttt; //Field offset: 0x0
@@ -193,8 +188,6 @@ internal static class TimeSpanParse
 
 	}
 
-	[IsByRefLike]
-	[Obsolete("Types with embedded references are not supported in this version of your compiler.", True)]
 	private struct TimeSpanTokenizer
 	{
 		private ReadOnlySpan<char> _value; //Field offset: 0x0

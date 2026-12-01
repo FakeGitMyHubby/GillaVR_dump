@@ -2,7 +2,6 @@ namespace UnityEngine.Rendering.Universal;
 
 internal sealed class BloomPostProcessPass : PostProcessPass
 {
-	[CompilerGenerated]
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
@@ -27,7 +26,6 @@ internal sealed class BloomPostProcessPass : PostProcessPass
 		private string[] m_MipDownPyramidNames; //Field offset: 0x28
 		private string[] m_MipUpPyramidNames; //Field offset: 0x30
 		private BloomFilterMode m_BloomFilterMode; //Field offset: 0x38
-		[CompilerGenerated]
 		private TextureHandle <resultTexture>k__BackingField; //Field offset: 0x3C
 
 		public int mipCapacity
@@ -52,9 +50,7 @@ internal sealed class BloomPostProcessPass : PostProcessPass
 
 		public TextureHandle resultTexture
 		{
-			[CompilerGenerated]
 			 get { } //Length: 16
-			[CompilerGenerated]
 			internal set { } //Length: 12
 		}
 
@@ -68,12 +64,10 @@ internal sealed class BloomPostProcessPass : PostProcessPass
 
 		internal TextureHandle[] get_mipUpTextures() { }
 
-		[CompilerGenerated]
 		public TextureHandle get_resultTexture() { }
 
 		public TextureHandle GetResultMip(int index) { }
 
-		[CompilerGenerated]
 		internal void set_resultTexture(TextureHandle value) { }
 
 		internal void Update(RenderGraph renderGraph, Bloom bloom, in TextureDesc bloomSourceDesc) { }

@@ -1,18 +1,15 @@
 namespace System.Collections.Generic;
 
-[DebuggerDisplay("Count = {Count}")]
-[DebuggerTypeProxy(typeof(StackDebugView`1))]
-[TypeForwardedFrom("System, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089")]
-public class Stack`1 : T, TGlobalRenderPipelineSettings, T, R
+public class Stack`1 : T, IEnumerable<ILobbyCallbacks>, T, IEnumerable<IThreadPoolWorkItem>
 {
-	public struct Enumerator : T, TResult, T
+	public struct Enumerator : T, IEnumerable<Face>, T
 	{
-		private readonly Queue<T> _q; //Field offset: 0x0
+		private readonly Queue<TKey> _q; //Field offset: 0x0
 		private readonly int _version; //Field offset: 0x0
 		private int _index; //Field offset: 0x0
-		private T _currentElement; //Field offset: 0x0
+		private TKey _currentElement; //Field offset: 0x0
 
-		public T Current
+		public TKey Current
 		{
 			 get { } //Length: 60
 		}
@@ -22,11 +19,11 @@ public class Stack`1 : T, TGlobalRenderPipelineSettings, T, R
 			 get { } //Length: 120
 		}
 
-		internal Enumerator(Queue<T> q) { }
+		internal Enumerator(Queue<TKey> q) { }
 
 		public void Dispose() { }
 
-		public T get_Current() { }
+		public TKey get_Current() { }
 
 		public bool MoveNext() { }
 

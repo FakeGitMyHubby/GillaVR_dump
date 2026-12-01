@@ -1,7 +1,6 @@
 namespace Newtonsoft.Json.Converters;
 
-[NullableContext(2)]
-internal interface IXmlDeclaration : T
+internal interface IXmlDeclaration : LckResult<ILckCamera>
 {
 
 	public string Encoding

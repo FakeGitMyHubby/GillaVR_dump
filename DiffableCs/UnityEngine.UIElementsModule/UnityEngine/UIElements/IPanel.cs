@@ -1,6 +1,6 @@
 namespace UnityEngine.UIElements;
 
-public interface IPanel : T2
+public interface IPanel : IEnumerator<TMiddle>
 {
 
 	public ContextType contextType

@@ -1,6 +1,5 @@
 namespace UnityEngine.Rendering.RenderGraphModule;
 
-[DebuggerDisplay("TextureResource ({desc.name})")]
 internal class TextureResource
 {
 	private static int m_TextureCreationIndex; //Field offset: 0x0

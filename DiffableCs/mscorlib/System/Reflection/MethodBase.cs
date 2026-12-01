@@ -122,8 +122,6 @@ public abstract class MethodBase : MemberInfo
 
 	public abstract object Invoke(object obj, BindingFlags invokeAttr, Binder binder, object[] parameters, CultureInfo culture) { }
 
-	[DebuggerHidden]
-	[DebuggerStepThrough]
 	public object Invoke(object obj, object[] parameters) { }
 
 	public static bool op_Equality(MethodBase left, MethodBase right) { }

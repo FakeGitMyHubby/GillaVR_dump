@@ -1,6 +1,5 @@
 namespace UnityEngine.InputSystem.LowLevel;
 
-[Flags]
 public enum InputUpdateType : int
 {
 	None = null,

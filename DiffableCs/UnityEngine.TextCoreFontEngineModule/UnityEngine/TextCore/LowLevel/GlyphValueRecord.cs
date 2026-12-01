@@ -1,19 +1,10 @@
 namespace UnityEngine.TextCore.LowLevel;
 
-[UsedByNativeCode]
-public struct GlyphValueRecord : IEquatable<AnimationMixerPlayable>
+public struct GlyphValueRecord : T
 {
-	[NativeName("xPlacement")]
-	[SerializeField]
 	private float m_XPlacement; //Field offset: 0x0
-	[NativeName("yPlacement")]
-	[SerializeField]
 	private float m_YPlacement; //Field offset: 0x4
-	[NativeName("xAdvance")]
-	[SerializeField]
 	private float m_XAdvance; //Field offset: 0x8
-	[NativeName("yAdvance")]
-	[SerializeField]
 	private float m_YAdvance; //Field offset: 0xC
 
 	public float xAdvance

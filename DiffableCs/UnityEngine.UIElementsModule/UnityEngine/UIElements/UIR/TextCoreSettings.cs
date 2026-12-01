@@ -1,6 +1,6 @@
 namespace UnityEngine.UIElements.UIR;
 
-internal struct TextCoreSettings : TValue
+internal struct TextCoreSettings : IEnumerator<BVHNodeDrawInfo>
 {
 	public Color faceColor; //Field offset: 0x0
 	public Color outlineColor; //Field offset: 0x10

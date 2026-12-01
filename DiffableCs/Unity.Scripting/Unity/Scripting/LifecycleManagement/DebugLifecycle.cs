@@ -1,7 +1,5 @@
 namespace Unity.Scripting.LifecycleManagement;
 
-[Nullable(0)]
-[NullableContext(1)]
 internal static class DebugLifecycle
 {
 	private static readonly bool loggingEnabled; //Field offset: 0x0

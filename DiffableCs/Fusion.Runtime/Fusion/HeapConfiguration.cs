@@ -1,16 +1,11 @@
 namespace Fusion;
 
-public class HeapConfiguration : Action<Reply>
+public class HeapConfiguration : T
 {
 	internal const int PageCountMin = null; //Field offset: 0x0
 	internal const int PageCountMax = null; //Field offset: 0x0
-	[InlineHelp]
 	public PageSizes PageShift; //Field offset: 0x10
-	[InlineHelp]
-	[Range(16, 4096)]
 	public int PageCount; //Field offset: 0x14
-	[HideInInspector]
-	[InlineHelp]
 	public int GlobalsSize; //Field offset: 0x18
 
 	public HeapConfiguration() { }

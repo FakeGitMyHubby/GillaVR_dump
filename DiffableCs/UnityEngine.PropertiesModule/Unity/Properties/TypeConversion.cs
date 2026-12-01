@@ -2,7 +2,6 @@ namespace Unity.Properties;
 
 public static class TypeConversion
 {
-	[CompilerGenerated]
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
@@ -18,8 +17,7 @@ public static class TypeConversion
 
 	private static class PrimitiveConverters
 	{
-		[IsReadOnly]
-		private struct PropertyScope : T
+		private struct PropertyScope : PlayFabRequestEvent<GetLeaderboardAroundPlayerRequest>
 		{
 			private readonly PathVisitor m_Visitor; //Field offset: 0x0
 			private readonly IProperty m_Property; //Field offset: 0x8
@@ -35,7 +33,6 @@ public static class TypeConversion
 
 	}
 
-	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEngine.UIElementsModule"})]
 	internal struct Unsafe
 	{
 
@@ -51,7 +48,6 @@ public static class TypeConversion
 
 	public static bool TryConvert(ref TSource source, out TDestination destination) { }
 
-	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEngine.UIElementsModule"})]
 	internal static bool TryConvert(in ConversionRegistry registry, ref TSource source, out TDestination destination) { }
 
 	private static bool TryConvertEnum(ref TSource source, out TDestination destination) { }

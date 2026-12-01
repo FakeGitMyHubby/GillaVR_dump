@@ -1,6 +1,5 @@
 namespace UnityEngine.UIElements.Layout;
 
-[IsReadOnly]
 internal struct LayoutDataAccess
 {
 	private readonly int m_Manager; //Field offset: 0x0

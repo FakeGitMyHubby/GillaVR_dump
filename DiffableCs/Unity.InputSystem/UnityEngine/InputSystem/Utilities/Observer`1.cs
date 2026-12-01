@@ -1,6 +1,6 @@
 namespace UnityEngine.InputSystem.Utilities;
 
-internal class Observer`1 : Action<MessageType>
+internal class Observer`1 : T
 {
 	private Action<TValue> m_OnNext; //Field offset: 0x0
 	private Action m_OnCompleted; //Field offset: 0x0

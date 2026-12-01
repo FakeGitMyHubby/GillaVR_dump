@@ -1,7 +1,6 @@
 namespace System.Threading;
 
-[ReflectionBlocked]
-public struct LockHolder : T1
+public struct LockHolder : IConstructor<TContainer>
 {
 	private Lock _lock; //Field offset: 0x0
 

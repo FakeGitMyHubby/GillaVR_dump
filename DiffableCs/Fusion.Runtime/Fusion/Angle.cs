@@ -1,7 +1,6 @@
 namespace Fusion;
 
-[NetworkStructWeaved(1)]
-public struct Angle : Action<IsMemberResponse>, T
+public struct Angle : T, IPropertyBag<Background>
 {
 	private const int ACCURACY = null; //Field offset: 0x0
 	private const int DECIMALS = null; //Field offset: 0x0
@@ -17,13 +16,10 @@ public struct Angle : Action<IsMemberResponse>, T
 
 	public static Angle Clamp(Angle value, Angle min, Angle max) { }
 
-	[IsReadOnly]
 	public override bool Equals(object obj) { }
 
-	[IsReadOnly]
 	public bool Equals(Angle other) { }
 
-	[IsReadOnly]
 	public override int GetHashCode() { }
 
 	public static Angle Lerp(Angle a, Angle b, float t) { }
@@ -58,7 +54,6 @@ public struct Angle : Action<IsMemberResponse>, T
 
 	public static Angle op_Subtraction(Angle a, Angle b) { }
 
-	[IsReadOnly]
 	public override string ToString() { }
 
 }

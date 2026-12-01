@@ -1,6 +1,6 @@
 namespace SouthPointe.Serialization.MessagePack;
 
-public class DynamicEnumHandler : T
+public class DynamicEnumHandler : PlayFabRequestEvent<LinkOpenIdConnectRequest>
 {
 	private readonly SerializationContext context; //Field offset: 0x10
 	private readonly Type type; //Field offset: 0x18

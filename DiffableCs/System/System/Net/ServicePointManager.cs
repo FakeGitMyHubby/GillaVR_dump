@@ -2,8 +2,7 @@ namespace System.Net;
 
 public class ServicePointManager
 {
-	[CompilerGenerated]
-	private struct <FinishReading>d__8 : T4
+	private struct <FinishReading>d__8 : T
 	{
 		public int <>1__state; //Field offset: 0x0
 		public AsyncTaskMethodBuilder <>t__builder; //Field offset: 0x8
@@ -15,7 +14,6 @@ public class ServicePointManager
 
 		private void MoveNext() { }
 
-		[DebuggerHidden]
 		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
@@ -36,31 +34,24 @@ public class ServicePointManager
 	private static bool tcp_keepalive; //Field offset: 0x38
 	private static int tcp_keepalive_time; //Field offset: 0x3C
 	private static int tcp_keepalive_interval; //Field offset: 0x40
-	[CompilerGenerated]
 	private static CipherSuitesCallback <ClientCipherSuitesCallback>k__BackingField; //Field offset: 0x48
-	[CompilerGenerated]
 	private static CipherSuitesCallback <ServerCipherSuitesCallback>k__BackingField; //Field offset: 0x50
 
-	[Obsolete("Use ServerCertificateValidationCallback instead", False)]
 	public static ICertificatePolicy CertificatePolicy
 	{
 		 get { } //Length: 196
 		 set { } //Length: 96
 	}
 
-	[MonoTODO("CRL checks not implemented")]
 	public static bool CheckCertificateRevocationList
 	{
 		 get { } //Length: 88
 		 set { } //Length: 88
 	}
 
-	[Obsolete("This API is no longer supported.", True)]
 	public static CipherSuitesCallback ClientCipherSuitesCallback
 	{
-		[CompilerGenerated]
 		 get { } //Length: 88
-		[CompilerGenerated]
 		 set { } //Length: 96
 	}
 
@@ -86,14 +77,12 @@ public class ServicePointManager
 		 set { } //Length: 152
 	}
 
-	[MonoTODO]
 	public static bool EnableDnsRoundRobin
 	{
 		 get { } //Length: 52
 		 set { } //Length: 52
 	}
 
-	[MonoTODO("Always returns EncryptionPolicy.RequireEncryption.")]
 	public static EncryptionPolicy EncryptionPolicy
 	{
 		 get { } //Length: 8
@@ -117,7 +106,6 @@ public class ServicePointManager
 		 set { } //Length: 168
 	}
 
-	[MonoTODO]
 	public static bool ReusePort
 	{
 		 get { } //Length: 8
@@ -141,12 +129,9 @@ public class ServicePointManager
 		 get { } //Length: 88
 	}
 
-	[Obsolete("This API is no longer supported.", True)]
 	public static CipherSuitesCallback ServerCipherSuitesCallback
 	{
-		[CompilerGenerated]
 		 get { } //Length: 88
-		[CompilerGenerated]
 		 set { } //Length: 96
 	}
 
@@ -172,7 +157,6 @@ public class ServicePointManager
 
 	public static bool get_CheckCertificateRevocationList() { }
 
-	[CompilerGenerated]
 	public static CipherSuitesCallback get_ClientCipherSuitesCallback() { }
 
 	public static int get_DefaultConnectionLimit() { }
@@ -201,7 +185,6 @@ public class ServicePointManager
 
 	internal static ServerCertValidationCallback get_ServerCertValidationCallback() { }
 
-	[CompilerGenerated]
 	public static CipherSuitesCallback get_ServerCipherSuitesCallback() { }
 
 	public static bool get_UseNagleAlgorithm() { }
@@ -216,7 +199,6 @@ public class ServicePointManager
 
 	public static void set_CheckCertificateRevocationList(bool value) { }
 
-	[CompilerGenerated]
 	public static void set_ClientCipherSuitesCallback(CipherSuitesCallback value) { }
 
 	public static void set_DefaultConnectionLimit(int value) { }
@@ -237,7 +219,6 @@ public class ServicePointManager
 
 	public static void set_ServerCertificateValidationCallback(RemoteCertificateValidationCallback value) { }
 
-	[CompilerGenerated]
 	public static void set_ServerCipherSuitesCallback(CipherSuitesCallback value) { }
 
 	public static void set_UseNagleAlgorithm(bool value) { }

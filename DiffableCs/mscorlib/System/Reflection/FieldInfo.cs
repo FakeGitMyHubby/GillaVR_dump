@@ -79,7 +79,6 @@ public abstract class FieldInfo : MemberInfo
 
 	public override MemberTypes get_MemberType() { }
 
-	[ComVisible(False)]
 	public static FieldInfo GetFieldFromHandle(RuntimeFieldHandle handle, RuntimeTypeHandle declaringType) { }
 
 	public static FieldInfo GetFieldFromHandle(RuntimeFieldHandle handle) { }
@@ -104,11 +103,8 @@ public abstract class FieldInfo : MemberInfo
 
 	public abstract void SetValue(object obj, object value, BindingFlags invokeAttr, Binder binder, CultureInfo culture) { }
 
-	[DebuggerHidden]
-	[DebuggerStepThrough]
 	public void SetValue(object obj, object value) { }
 
-	[CLSCompliant(False)]
 	public virtual void SetValueDirect(TypedReference obj, object value) { }
 
 }

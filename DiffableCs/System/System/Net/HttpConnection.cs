@@ -2,8 +2,7 @@ namespace System.Net;
 
 internal sealed class HttpConnection
 {
-	[CompilerGenerated]
-	private struct <ProcessReadAsync>d__5 : T
+	private struct <ProcessReadAsync>d__5 : IEquatable<T>
 	{
 		public int <>1__state; //Field offset: 0x0
 		public AsyncTaskMethodBuilder<int> <>t__builder; //Field offset: 0x8
@@ -16,7 +15,6 @@ internal sealed class HttpConnection
 
 		private void MoveNext() { }
 
-		[DebuggerHidden]
 		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
@@ -105,7 +103,6 @@ internal sealed class HttpConnection
 
 	public HttpConnection(Socket sock, EndPointListener epl, bool secure, X509Certificate cert) { }
 
-	[CompilerGenerated]
 	private bool <.ctor>b__24_0(object t, X509Certificate c, X509Chain ch, SslPolicyErrors e) { }
 
 	public void BeginReadRequest() { }

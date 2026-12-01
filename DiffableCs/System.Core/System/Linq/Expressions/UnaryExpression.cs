@@ -1,15 +1,10 @@
 namespace System.Linq.Expressions;
 
-[DebuggerTypeProxy(typeof(UnaryExpressionProxy))]
 public sealed class UnaryExpression : Expression
 {
-	[CompilerGenerated]
 	private readonly Type <Type>k__BackingField; //Field offset: 0x10
-	[CompilerGenerated]
 	private readonly ExpressionType <NodeType>k__BackingField; //Field offset: 0x18
-	[CompilerGenerated]
 	private readonly Expression <Operand>k__BackingField; //Field offset: 0x20
-	[CompilerGenerated]
 	private readonly MethodInfo <Method>k__BackingField; //Field offset: 0x28
 
 	public override bool CanReduce
@@ -34,25 +29,21 @@ public sealed class UnaryExpression : Expression
 
 	public MethodInfo Method
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
 	}
 
 	public sealed override ExpressionType NodeType
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
 	}
 
 	public Expression Operand
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
 	}
 
 	public sealed override Type Type
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
 	}
 
@@ -70,16 +61,12 @@ public sealed class UnaryExpression : Expression
 
 	private bool get_IsPrefix() { }
 
-	[CompilerGenerated]
 	public MethodInfo get_Method() { }
 
-	[CompilerGenerated]
 	public sealed override ExpressionType get_NodeType() { }
 
-	[CompilerGenerated]
 	public Expression get_Operand() { }
 
-	[CompilerGenerated]
 	public sealed override Type get_Type() { }
 
 	public override Expression Reduce() { }

@@ -1,8 +1,6 @@
 namespace System.Runtime.Remoting.Messaging;
 
-[CLSCompliant(False)]
-[ComVisible(True)]
-public class ConstructionCall : MethodCall, T1, T, T, T
+public class ConstructionCall : MethodCall, IDictionary<TValue, TDictionary>, T, IDictionary<V, D>, T
 {
 	private IActivator _activator; //Field offset: 0x68
 	private object[] _activationAttributes; //Field offset: 0x70

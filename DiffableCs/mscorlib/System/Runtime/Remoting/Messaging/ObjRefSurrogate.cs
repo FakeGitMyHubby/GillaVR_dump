@@ -1,6 +1,6 @@
 namespace System.Runtime.Remoting.Messaging;
 
-internal class ObjRefSurrogate : TKey
+internal class ObjRefSurrogate : IDictionary<string, JsonSchemaModel>
 {
 
 	public ObjRefSurrogate() { }

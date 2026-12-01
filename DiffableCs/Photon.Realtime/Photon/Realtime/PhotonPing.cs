@@ -1,6 +1,6 @@
 namespace Photon.Realtime;
 
-public abstract class PhotonPing : T
+public abstract class PhotonPing : PlayFabRequestEvent<CreateBuildWithManagedContainerRequest>
 {
 	private static readonly Random RandomIdProvider; //Field offset: 0x0
 	public string DebugString; //Field offset: 0x10

@@ -1,7 +1,6 @@
 namespace UnityEngine.InputSystem.Utilities;
 
-[DefaultMember("Item")]
-internal struct Substring : Action<float[]>, T
+internal struct Substring : T, IList<ProBuilderMesh>
 {
 	private readonly string m_String; //Field offset: 0x0
 	private readonly int m_Index; //Field offset: 0x8

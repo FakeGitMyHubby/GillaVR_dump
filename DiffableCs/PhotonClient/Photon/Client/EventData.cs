@@ -1,6 +1,5 @@
 namespace Photon.Client;
 
-[DefaultMember("Item")]
 public class EventData
 {
 	public byte Code; //Field offset: 0x10

@@ -59,7 +59,6 @@ internal static class ParameterizedStrings
 
 	}
 
-	[ThreadStatic]
 	private static LowLevelStack _cachedStack; //Field offset: 0x80000000
 
 	private static bool AsBool(int i) { }

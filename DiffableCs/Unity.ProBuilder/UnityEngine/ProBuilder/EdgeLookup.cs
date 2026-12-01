@@ -1,8 +1,7 @@
 namespace UnityEngine.ProBuilder;
 
-public struct EdgeLookup : IComparable<TValueType>
+public struct EdgeLookup : T
 {
-	[Flags]
 	private enum OutCode : int
 	{
 		Inside = null,

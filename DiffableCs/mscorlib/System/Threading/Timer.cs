@@ -1,10 +1,8 @@
 namespace System.Threading;
 
-[ComVisible(True)]
-public sealed class Timer : MarshalByRefObject, T
+public sealed class Timer : MarshalByRefObject, IConstructor<Angle>
 {
-	[CompilerGenerated]
-	private sealed class <EnumerateQueuedWorkItems>d__23 : T, T, T, T, T
+	private sealed class <EnumerateQueuedWorkItems>d__23 : IConstructor<HashSet<TKey>>, T, IConstructor<KeyValuePair<TKey, TValue>>, T, IConstructor<List<TKey>>
 	{
 		private int <>1__state; //Field offset: 0x10
 		private IThreadPoolWorkItem <>2__current; //Field offset: 0x18
@@ -21,42 +19,33 @@ public sealed class Timer : MarshalByRefObject, T
 
 		private IThreadPoolWorkItem System.Collections.Generic.IEnumerator<System.Threading.IThreadPoolWorkItem>.Current
 		{
-			[DebuggerHidden]
 			 get { } //Length: 8
 		}
 
 		private object System.Collections.IEnumerator.Current
 		{
-			[DebuggerHidden]
 			 get { } //Length: 8
 		}
 
-		[DebuggerHidden]
 		public <EnumerateQueuedWorkItems>d__23(int <>1__state) { }
 
 		private bool MoveNext() { }
 
-		[DebuggerHidden]
 		private IEnumerator<IThreadPoolWorkItem> System.Collections.Generic.IEnumerable<System.Threading.IThreadPoolWorkItem>.GetEnumerator() { }
 
-		[DebuggerHidden]
 		private IThreadPoolWorkItem System.Collections.Generic.IEnumerator<System.Threading.IThreadPoolWorkItem>.get_Current() { }
 
-		[DebuggerHidden]
 		private IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
 
-		[DebuggerHidden]
 		private object System.Collections.IEnumerator.get_Current() { }
 
-		[DebuggerHidden]
 		private void System.Collections.IEnumerator.Reset() { }
 
-		[DebuggerHidden]
 		private void System.IDisposable.Dispose() { }
 
 	}
 
-	private struct TimerComparer : T, T
+	private struct TimerComparer : IConstructor<TContainer[]>, T
 	{
 
 		public int Compare(Timer tx, Timer ty) { }

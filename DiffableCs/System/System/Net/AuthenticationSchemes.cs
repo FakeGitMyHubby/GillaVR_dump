@@ -1,6 +1,5 @@
 namespace System.Net;
 
-[Flags]
 public enum AuthenticationSchemes : int
 {
 	None = null,

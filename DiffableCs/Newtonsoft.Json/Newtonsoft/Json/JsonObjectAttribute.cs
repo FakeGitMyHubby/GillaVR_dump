@@ -1,6 +1,5 @@
 namespace Newtonsoft.Json;
 
-[AttributeUsage(1036, AllowMultiple = False)]
 public sealed class JsonObjectAttribute : JsonContainerAttribute
 {
 	private MemberSerialization _memberSerialization; //Field offset: 0x68
@@ -36,7 +35,6 @@ public sealed class JsonObjectAttribute : JsonContainerAttribute
 
 	public JsonObjectAttribute(MemberSerialization memberSerialization) { }
 
-	[NullableContext(1)]
 	public JsonObjectAttribute(string id) { }
 
 	public NullValueHandling get_ItemNullValueHandling() { }

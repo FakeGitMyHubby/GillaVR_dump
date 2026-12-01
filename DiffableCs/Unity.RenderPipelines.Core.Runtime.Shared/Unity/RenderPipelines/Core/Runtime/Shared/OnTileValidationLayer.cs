@@ -27,25 +27,19 @@ internal sealed class OnTileValidationLayer : RenderGraphValidationLayer
 	private bool m_InputAttachmentsHaveOnTileResource; //Field offset: 0x58
 	private int m_NumberOfPasses; //Field offset: 0x5C
 	private int m_LastNonRasterPassIndex; //Field offset: 0x60
-	[CompilerGenerated]
 	private RenderGraph <renderGraph>k__BackingField; //Field offset: 0x68
 	private DynamicArray<int> m_HandleStates; //Field offset: 0x70
-	[CompilerGenerated]
 	private string <errorMessageHowToResolve>k__BackingField; //Field offset: 0x78
 
 	public string errorMessageHowToResolve
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		 set { } //Length: 8
 	}
 
 	internal RenderGraph renderGraph
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		 set { } //Length: 8
 	}
 
@@ -61,10 +55,8 @@ internal sealed class OnTileValidationLayer : RenderGraphValidationLayer
 
 	private void EnsureHandleStateCapacity(in TextureHandle handle) { }
 
-	[CompilerGenerated]
 	public string get_errorMessageHowToResolve() { }
 
-	[CompilerGenerated]
 	internal RenderGraph get_renderGraph() { }
 
 	private int GetHandleState(in TextureHandle handle) { }
@@ -79,10 +71,8 @@ internal sealed class OnTileValidationLayer : RenderGraphValidationLayer
 
 	public void Remove(in TextureHandle handle) { }
 
-	[CompilerGenerated]
 	public void set_errorMessageHowToResolve(string value) { }
 
-	[CompilerGenerated]
 	internal void set_renderGraph(RenderGraph value) { }
 
 	public override void SetGlobalTextureAfterPass(in TextureHandle input, int propertyId) { }

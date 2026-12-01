@@ -3,19 +3,11 @@ namespace TMPro;
 public class KerningPair
 {
 	internal static KerningPair empty; //Field offset: 0x0
-	[FormerlySerializedAs("AscII_Left")]
-	[SerializeField]
 	private uint m_FirstGlyph; //Field offset: 0x10
-	[SerializeField]
 	private GlyphValueRecord_Legacy m_FirstGlyphAdjustments; //Field offset: 0x14
-	[FormerlySerializedAs("AscII_Right")]
-	[SerializeField]
 	private uint m_SecondGlyph; //Field offset: 0x24
-	[SerializeField]
 	private GlyphValueRecord_Legacy m_SecondGlyphAdjustments; //Field offset: 0x28
-	[FormerlySerializedAs("XadvanceOffset")]
 	public float xOffset; //Field offset: 0x38
-	[SerializeField]
 	private bool m_IgnoreSpacingAdjustments; //Field offset: 0x3C
 
 	public uint firstGlyph

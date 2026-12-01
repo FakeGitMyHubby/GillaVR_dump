@@ -1,6 +1,6 @@
 namespace System.Xml.XPath;
 
-internal class XPathNavigatorKeyComparer : Action<DeleteInventoryItemsResponse>
+internal class XPathNavigatorKeyComparer : T
 {
 
 	public XPathNavigatorKeyComparer() { }

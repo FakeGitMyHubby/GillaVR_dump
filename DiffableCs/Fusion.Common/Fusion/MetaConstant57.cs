@@ -1,7 +1,6 @@
 namespace Fusion;
 
-[IsReadOnly]
-public struct MetaConstant57 : IEnumerable<IDtdDefaultAttributeInfo>
+public struct MetaConstant57 : T
 {
 
 	public int ExpectedSize

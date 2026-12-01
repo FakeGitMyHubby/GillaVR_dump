@@ -1,6 +1,6 @@
 namespace PlayFab;
 
-public class PlayFabDataInstanceAPI : Action<FindLobbiesResult>
+public class PlayFabDataInstanceAPI : T
 {
 	public readonly PlayFabApiSettings apiSettings; //Field offset: 0x10
 	public readonly PlayFabAuthenticationContext authenticationContext; //Field offset: 0x18

@@ -1,8 +1,7 @@
 namespace PlayFab.Internal;
 
-public class PlayFabWebRequest : T, Action<GetPlayerStatisticVersionsResult>
+public class PlayFabWebRequest : IObserver<TResult>, T
 {
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass21_0
 	{
 		public PlayFabWebRequest <>4__this; //Field offset: 0x10
@@ -16,7 +15,6 @@ public class PlayFabWebRequest : T, Action<GetPlayerStatisticVersionsResult>
 
 	}
 
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass22_0
 	{
 		public PlayFabWebRequest <>4__this; //Field offset: 0x10
@@ -31,7 +29,6 @@ public class PlayFabWebRequest : T, Action<GetPlayerStatisticVersionsResult>
 
 	}
 
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass23_0
 	{
 		public PlayFabWebRequest <>4__this; //Field offset: 0x10
@@ -46,7 +43,6 @@ public class PlayFabWebRequest : T, Action<GetPlayerStatisticVersionsResult>
 
 	}
 
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass30_0
 	{
 		public CallRequestContainer reqContainer; //Field offset: 0x10
@@ -57,8 +53,7 @@ public class PlayFabWebRequest : T, Action<GetPlayerStatisticVersionsResult>
 
 	}
 
-	[CompilerGenerated]
-	private sealed class <SimpleCallCoroutine>d__10 : Action<GetObjectsResponse>, T, Action<GetPSNResponse>
+	private sealed class <SimpleCallCoroutine>d__10 : T, IObserver<TValue>, T
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -71,33 +66,26 @@ public class PlayFabWebRequest : T, Action<GetPlayerStatisticVersionsResult>
 
 		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
-			[DebuggerHidden]
 			 get { } //Length: 8
 		}
 
 		private object System.Collections.IEnumerator.Current
 		{
-			[DebuggerHidden]
 			 get { } //Length: 8
 		}
 
-		[DebuggerHidden]
 		public <SimpleCallCoroutine>d__10(int <>1__state) { }
 
 		private void <>m__Finally1() { }
 
 		private bool MoveNext() { }
 
-		[DebuggerHidden]
 		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
-		[DebuggerHidden]
 		private object System.Collections.IEnumerator.get_Current() { }
 
-		[DebuggerHidden]
 		private void System.Collections.IEnumerator.Reset() { }
 
-		[DebuggerHidden]
 		private void System.IDisposable.Dispose() { }
 
 	}

@@ -1,11 +1,7 @@
 namespace UnityEngine.InputSystem.OnScreen;
 
-[AddComponentMenu("Input/On-Screen Button")]
-[HelpURL("https://docs.unity3d.com/Packages/com.unity.inputsystem@1.19/manual/OnScreen.html#on-screen-buttons")]
-public class OnScreenButton : OnScreenControl, T, T12, T
+public class OnScreenButton : OnScreenControl, IEquatable<JsonValue>, T, IEquatable<Brick>
 {
-	[InputControl(layout = "Button")]
-	[SerializeField]
 	private string m_ControlPath; //Field offset: 0x38
 
 	protected override string controlPathInternal

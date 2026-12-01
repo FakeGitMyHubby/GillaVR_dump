@@ -2,10 +2,6 @@
 
 public class BlackHoleField : MonoBehaviour
 {
-	private const float Grow = null; //Field offset: 0x0
-	private const float Pull = null; //Field offset: 0x0
-	private const float Shut = null; //Field offset: 0x0
-	private const float Radius = null; //Field offset: 0x0
 	private float t; //Field offset: 0x20
 	private bool mine; //Field offset: 0x24
 	private bool burst; //Field offset: 0x25

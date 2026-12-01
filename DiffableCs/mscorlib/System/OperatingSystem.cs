@@ -1,6 +1,6 @@
 namespace System;
 
-public sealed class OperatingSystem : T, T
+public sealed class OperatingSystem : T, IComparable<FixedList64Bytes<T>>
 {
 	private readonly Version _version; //Field offset: 0x10
 	private readonly PlatformID _platform; //Field offset: 0x18

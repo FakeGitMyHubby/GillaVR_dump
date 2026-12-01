@@ -2,7 +2,6 @@ namespace UnityEngine.Rendering.Universal;
 
 internal class ScreenSpaceAmbientOcclusionPass : ScriptableRenderPass
 {
-	[CompilerGenerated]
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
@@ -60,7 +59,6 @@ internal class ScreenSpaceAmbientOcclusionPass : ScriptableRenderPass
 
 	}
 
-	[IsReadOnly]
 	private struct SSAOMaterialParams
 	{
 		internal readonly bool orthographicCamera; //Field offset: 0x0

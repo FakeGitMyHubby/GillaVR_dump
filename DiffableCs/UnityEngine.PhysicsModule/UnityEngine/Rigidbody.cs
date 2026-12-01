@@ -1,7 +1,5 @@
 namespace UnityEngine;
 
-[NativeHeader("Modules/Physics/Rigidbody.h")]
-[RequireComponent(typeof(Transform))]
 public class Rigidbody : Component
 {
 
@@ -11,8 +9,6 @@ public class Rigidbody : Component
 		 set { } //Length: 136
 	}
 
-	[EditorBrowsable(1)]
-	[Obsolete("Please use Rigidbody.angularDamping instead. (UnityUpgradable) -> angularDamping")]
 	public float angularDrag
 	{
 		 get { } //Length: 4
@@ -41,8 +37,11 @@ public class Rigidbody : Component
 		 set { } //Length: 128
 	}
 
-	[EditorBrowsable(1)]
-	[Obsolete("Please use Rigidbody.linearDamping instead. (UnityUpgradable) -> linearDamping")]
+	public bool detectCollisions
+	{
+		 set { } //Length: 128
+	}
+
 	public float drag
 	{
 		 get { } //Length: 4
@@ -133,8 +132,6 @@ public class Rigidbody : Component
 		 set { } //Length: 128
 	}
 
-	[EditorBrowsable(1)]
-	[Obsolete("Please use Rigidbody.linearVelocity instead. (UnityUpgradable) -> linearVelocity")]
 	public Vector3 velocity
 	{
 		 get { } //Length: 4
@@ -148,7 +145,6 @@ public class Rigidbody : Component
 
 	public Rigidbody() { }
 
-	[ExcludeFromDocs]
 	public void AddForce(Vector3 force) { }
 
 	public void AddForce(Vector3 force, ForceMode mode) { }
@@ -159,7 +155,6 @@ public class Rigidbody : Component
 
 	private static void AddForceAtPosition_Injected(nint _unity_self, in Vector3 force, in Vector3 position, ForceMode mode) { }
 
-	[ExcludeFromDocs]
 	public void AddTorque(Vector3 torque) { }
 
 	public void AddTorque(Vector3 torque, ForceMode mode) { }
@@ -261,6 +256,10 @@ public class Rigidbody : Component
 	public void set_constraints(RigidbodyConstraints value) { }
 
 	private static void set_constraints_Injected(nint _unity_self, RigidbodyConstraints value) { }
+
+	public void set_detectCollisions(bool value) { }
+
+	private static void set_detectCollisions_Injected(nint _unity_self, bool value) { }
 
 	public void set_drag(float value) { }
 

@@ -1,6 +1,6 @@
 namespace System.Runtime.Serialization;
 
-public sealed class SerializationInfoEnumerator : TValue
+public sealed class SerializationInfoEnumerator : IDictionary<string, ReflectionMember>
 {
 	private readonly string[] _members; //Field offset: 0x10
 	private readonly object[] _data; //Field offset: 0x18

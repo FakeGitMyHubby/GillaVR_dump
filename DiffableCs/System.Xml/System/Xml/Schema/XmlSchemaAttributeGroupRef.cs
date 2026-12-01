@@ -4,7 +4,6 @@ public class XmlSchemaAttributeGroupRef : XmlSchemaAnnotated
 {
 	private XmlQualifiedName refName; //Field offset: 0x50
 
-	[XmlAttribute("ref")]
 	public XmlQualifiedName RefName
 	{
 		 get { } //Length: 8

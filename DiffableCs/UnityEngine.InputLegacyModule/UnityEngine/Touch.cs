@@ -1,6 +1,5 @@
 namespace UnityEngine;
 
-[NativeHeader("Runtime/Input/InputBindings.h")]
 public struct Touch
 {
 	private int m_FingerId; //Field offset: 0x0

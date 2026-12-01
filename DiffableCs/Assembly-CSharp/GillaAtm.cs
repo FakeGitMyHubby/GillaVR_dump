@@ -1,23 +1,18 @@
 //Type is in global namespace
 
-[ExecuteAlways]
 public class GillaAtm : MonoBehaviour
 {
-	[CompilerGenerated]
-	private sealed class <>c
+	private sealed class <>c__DisplayClass165_0
 	{
-		public static readonly <>c <>9; //Field offset: 0x0
-		public static Predicate<byte> <>9__155_0; //Field offset: 0x8
+		public CosmeticTerminal <>4__this; //Field offset: 0x10
+		public bool wear; //Field offset: 0x18
 
-		private static <>c() { }
+		public <>c__DisplayClass165_0() { }
 
-		public <>c() { }
-
-		internal bool <Refill>b__155_0(byte id) { }
+		internal void <Act>b__0(string why) { }
 
 	}
 
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass44_0
 	{
 		public int pack; //Field offset: 0x10
@@ -38,20 +33,12 @@ public class GillaAtm : MonoBehaviour
 	}
 
 	public static readonly Pack[] Packs; //Field offset: 0x0
-	public const int TrackDown = null; //Field offset: 0x0
-	public const int RowTall = null; //Field offset: 0x0
-	public const int RowsTop = null; //Field offset: 0x0
-	public const int H = null; //Field offset: 0x0
-	public const int W = null; //Field offset: 0x0
 	private static readonly int BaseMap; //Field offset: 0x8
 	private static readonly Color32 Line; //Field offset: 0xC
 	private static readonly Color32 Coin; //Field offset: 0x10
 	private static readonly Color32 Black; //Field offset: 0x14
 	private static readonly Color32 Bright; //Field offset: 0x18
-	[Header("Parts (GillaSetup.Atm builds them)")]
-	[Tooltip("The screen: a quad, its front -Z, scaled to the screen's size.")]
 	public Renderer screen; //Field offset: 0x20
-	[Tooltip("Each pack's orb, top to bottom, and where its track starts and ends (in the track frame: the screen's, unscaled).")]
 	public Transform[] orbs; //Field offset: 0x28
 	public Transform trackFrame; //Field offset: 0x30
 	public Vector3[] trackFrom; //Field offset: 0x38
@@ -80,7 +67,7 @@ public class GillaAtm : MonoBehaviour
 	private int paying; //Field offset: 0xE0
 	private int balanceWhenPaid; //Field offset: 0xE4
 	private float paidAt; //Field offset: 0xE8
-	private string pricesShown; //Field offset: 0xF0
+	private readonly string[] pricesShown; //Field offset: 0xF0
 
 	private static GillaAtm() { }
 

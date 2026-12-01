@@ -1,7 +1,6 @@
 namespace Fusion;
 
-[NetworkStructWeaved(14)]
-public struct NetworkTRSPData : Action<int>
+public struct NetworkTRSPData : T
 {
 	public const int WORDS = null; //Field offset: 0x0
 	internal const int BYTE_OF_AREA_OF_INTEREST_OVERRIDE = null; //Field offset: 0x0

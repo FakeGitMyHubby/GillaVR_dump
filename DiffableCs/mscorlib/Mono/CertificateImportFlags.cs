@@ -1,6 +1,5 @@
 namespace Mono;
 
-[Flags]
 internal enum CertificateImportFlags : int
 {
 	None = null,

@@ -1,9 +1,8 @@
 namespace Liv.Lck.ErrorHandling;
 
-internal class MainThreadCaptureErrorDispatcher : IComparable<AllocatorHandle>, T
+internal class MainThreadCaptureErrorDispatcher : T, List<XRDisplaySubsystem>
 {
-	[CompilerGenerated]
-	private sealed class <DrainErrors>d__10 : IComparable<uint>, T, IComparable<ulong>, T, IComparable<ValueTuple>
+	private sealed class <DrainErrors>d__10 : T, List<VolumeProfile>, T, List<VolumeStack>, T
 	{
 		private int <>1__state; //Field offset: 0x10
 		private LckCaptureError <>2__current; //Field offset: 0x18
@@ -12,37 +11,28 @@ internal class MainThreadCaptureErrorDispatcher : IComparable<AllocatorHandle>, 
 
 		private LckCaptureError System.Collections.Generic.IEnumerator<Liv.Lck.ErrorHandling.LckCaptureError>.Current
 		{
-			[DebuggerHidden]
 			 get { } //Length: 12
 		}
 
 		private object System.Collections.IEnumerator.Current
 		{
-			[DebuggerHidden]
 			 get { } //Length: 92
 		}
 
-		[DebuggerHidden]
 		public <DrainErrors>d__10(int <>1__state) { }
 
 		private bool MoveNext() { }
 
-		[DebuggerHidden]
 		private IEnumerator<LckCaptureError> System.Collections.Generic.IEnumerable<Liv.Lck.ErrorHandling.LckCaptureError>.GetEnumerator() { }
 
-		[DebuggerHidden]
 		private LckCaptureError System.Collections.Generic.IEnumerator<Liv.Lck.ErrorHandling.LckCaptureError>.get_Current() { }
 
-		[DebuggerHidden]
 		private IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
 
-		[DebuggerHidden]
 		private object System.Collections.IEnumerator.get_Current() { }
 
-		[DebuggerHidden]
 		private void System.Collections.IEnumerator.Reset() { }
 
-		[DebuggerHidden]
 		private void System.IDisposable.Dispose() { }
 
 	}
@@ -62,12 +52,10 @@ internal class MainThreadCaptureErrorDispatcher : IComparable<AllocatorHandle>, 
 
 	private static MainThreadCaptureErrorDispatcher() { }
 
-	[Preserve]
 	public MainThreadCaptureErrorDispatcher(ILckEventBus eventBus) { }
 
 	public void Dispose() { }
 
-	[IteratorStateMachine(typeof(<DrainErrors>d__10))]
 	private IEnumerable<LckCaptureError> DrainErrors() { }
 
 	private void OnEncoderStarted(EncoderStartedEvent encoderStartedEvent) { }
@@ -80,7 +68,6 @@ internal class MainThreadCaptureErrorDispatcher : IComparable<AllocatorHandle>, 
 
 	private void StopMonitoringErrors() { }
 
-	[IteratorStateMachine(typeof(<Update>d__11))]
 	private IEnumerator Update() { }
 
 }

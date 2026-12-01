@@ -1,6 +1,5 @@
 namespace UnityEngine;
 
-[UsedByNativeCode]
 public struct GradientColorKey
 {
 	public Color color; //Field offset: 0x0

@@ -1,8 +1,5 @@
 namespace UnityEngine;
 
-[NativeClass("Unity::HingeJoint")]
-[NativeHeader("Modules/Physics/HingeJoint.h")]
-[RequireComponent(typeof(Rigidbody))]
 public class HingeJoint : Joint
 {
 

@@ -2,7 +2,6 @@ namespace UnityEngine.UIElements;
 
 public class ContextualMenuPopulateEvent
 {
-	[CompilerGenerated]
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
@@ -15,25 +14,19 @@ public class ContextualMenuPopulateEvent
 
 	}
 
-	[CompilerGenerated]
 	private DropdownMenu <menu>k__BackingField; //Field offset: 0xB8
-	[CompilerGenerated]
 	private EventBase <triggerEvent>k__BackingField; //Field offset: 0xC0
 	private ContextualMenuManager m_ContextualMenuManager; //Field offset: 0xC8
 
 	public DropdownMenu menu
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		private set { } //Length: 8
 	}
 
 	public EventBase triggerEvent
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		private set { } //Length: 8
 	}
 
@@ -41,10 +34,8 @@ public class ContextualMenuPopulateEvent
 
 	public ContextualMenuPopulateEvent() { }
 
-	[CompilerGenerated]
 	public DropdownMenu get_menu() { }
 
-	[CompilerGenerated]
 	public EventBase get_triggerEvent() { }
 
 	public static ContextualMenuPopulateEvent GetPooled(EventBase triggerEvent, DropdownMenu menu, IEventHandler target, ContextualMenuManager menuManager) { }
@@ -55,10 +46,8 @@ public class ContextualMenuPopulateEvent
 
 	protected internal override void PostDispatch(IPanel panel) { }
 
-	[CompilerGenerated]
 	private void set_menu(DropdownMenu value) { }
 
-	[CompilerGenerated]
 	private void set_triggerEvent(EventBase value) { }
 
 }

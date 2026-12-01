@@ -1,6 +1,6 @@
 namespace UnityEngine.Rendering;
 
-internal class MeshRendererProcessor : T
+internal class MeshRendererProcessor : List<SlotUsageEntry>
 {
 	public struct GPUComponentUploadSource
 	{

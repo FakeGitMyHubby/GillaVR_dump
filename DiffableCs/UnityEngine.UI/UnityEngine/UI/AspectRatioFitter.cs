@@ -1,14 +1,8 @@
 namespace UnityEngine.UI;
 
-[AddComponentMenu("Layout/Aspect Ratio Fitter", 142)]
-[DisallowMultipleComponent]
-[ExecuteAlways]
-[RequireComponent(typeof(RectTransform))]
-[UGUIHelpURL("AspectRatioFitter")]
-public class AspectRatioFitter : UIBehaviour, IEnumerable<TValue>, T
+public class AspectRatioFitter : UIBehaviour, T, MemoryPressure<T>
 {
-	[CompilerGenerated]
-	private sealed class <MouseDragOutsideRect>d__196 : IEnumerable<TElement>, T, IEnumerable<T>
+	private sealed class <MouseDragOutsideRect>d__196 : T, LowLevelListWithIList<ExceptionDispatchInfo>, T
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -17,38 +11,29 @@ public class AspectRatioFitter : UIBehaviour, IEnumerable<TValue>, T
 
 		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
-			[DebuggerHidden]
 			 get { } //Length: 8
 		}
 
 		private object System.Collections.IEnumerator.Current
 		{
-			[DebuggerHidden]
 			 get { } //Length: 8
 		}
 
-		[DebuggerHidden]
 		public <MouseDragOutsideRect>d__196(int <>1__state) { }
 
 		private bool MoveNext() { }
 
-		[DebuggerHidden]
 		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
-		[DebuggerHidden]
 		private object System.Collections.IEnumerator.get_Current() { }
 
-		[DebuggerHidden]
 		private void System.Collections.IEnumerator.Reset() { }
 
-		[DebuggerHidden]
 		private void System.IDisposable.Dispose() { }
 
 	}
 
-	[SerializeField]
 	private AspectMode m_AspectMode; //Field offset: 0x20
-	[SerializeField]
 	private float m_AspectRatio; //Field offset: 0x24
 	private RectTransform m_Rect; //Field offset: 0x28
 	private bool m_DelayedSetDirty; //Field offset: 0x30

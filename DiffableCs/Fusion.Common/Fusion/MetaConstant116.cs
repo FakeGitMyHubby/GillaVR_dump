@@ -1,7 +1,6 @@
 namespace Fusion;
 
-[IsReadOnly]
-public struct MetaConstant116 : T
+public struct MetaConstant116 : Nullable<DateTime>
 {
 
 	public int ExpectedSize

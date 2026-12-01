@@ -17,7 +17,6 @@ public class PermissionCallbackAsyncAndroid : AndroidJavaProxy
 
 	public PermissionCallbackAsyncAndroid(PermissionCallback callback) { }
 
-	[Preserve]
 	public void OnPermissionResult(int result) { }
 
 }

@@ -1,7 +1,6 @@
 namespace Fusion;
 
-[IsReadOnly]
-public struct MetaConstant53 : IEnumerable<IConnectionCallbacks>
+public struct MetaConstant53 : T
 {
 
 	public int ExpectedSize

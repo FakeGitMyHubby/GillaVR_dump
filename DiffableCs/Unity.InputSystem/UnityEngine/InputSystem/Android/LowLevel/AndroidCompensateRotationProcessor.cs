@@ -1,6 +1,5 @@
 namespace UnityEngine.InputSystem.Android.LowLevel;
 
-[DesignTimeVisible(False)]
 internal class AndroidCompensateRotationProcessor : CompensateRotationProcessor
 {
 

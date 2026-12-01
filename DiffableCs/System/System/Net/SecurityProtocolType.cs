@@ -1,6 +1,5 @@
 namespace System.Net;
 
-[Flags]
 public enum SecurityProtocolType : int
 {
 	SystemDefault = null,

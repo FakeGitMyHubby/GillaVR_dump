@@ -1,6 +1,5 @@
 //Type is in global namespace
 
-[CompilerGenerated]
 internal sealed class <PrivateImplementationDetails>
 {
 	internal struct __StaticArrayInitTypeSize=6
@@ -8,7 +7,6 @@ internal sealed class <PrivateImplementationDetails>
 
 	}
 
-	[CompilerGenerated]
 	private static class <>O
 	{
 		public static Action<SpriteAtlas> <0>__Register; //Field offset: 0x0

@@ -1,11 +1,8 @@
 namespace UnityEngine.InputSystem;
 
-[DebuggerDisplay("Count = {Count}")]
-[DefaultMember("Item")]
-public struct InputControlList`1 : T, T11, T, TRet, T, T11, T
+public struct InputControlList`1 : IEquatable<RSAEncryptionPadding>, T, IEquatable<Rectangle>, T, IEquatable<ShaderTagId>, T, IEquatable<ShadowDrawingSettings>
 {
-	[CompilerGenerated]
-	private sealed class <GetAllButtonPresses>d__43 : T, T11, T, T11, T
+	private sealed class <GetAllButtonPresses>d__43 : IEquatable<NetworkObjectPacketData>, T, IEquatable<Normal>, T, IEquatable<PlayableOutputHandle>
 	{
 		private int <>1__state; //Field offset: 0x10
 		private InputControl <>2__current; //Field offset: 0x18
@@ -20,39 +17,30 @@ public struct InputControlList`1 : T, T11, T, TRet, T, T11, T
 
 		private InputControl System.Collections.Generic.IEnumerator<UnityEngine.InputSystem.InputControl>.Current
 		{
-			[DebuggerHidden]
 			 get { } //Length: 8
 		}
 
 		private object System.Collections.IEnumerator.Current
 		{
-			[DebuggerHidden]
 			 get { } //Length: 8
 		}
 
-		[DebuggerHidden]
 		public <GetAllButtonPresses>d__43(int <>1__state) { }
 
 		private void <>m__Finally1() { }
 
 		private bool MoveNext() { }
 
-		[DebuggerHidden]
 		private IEnumerator<InputControl> System.Collections.Generic.IEnumerable<UnityEngine.InputSystem.InputControl>.GetEnumerator() { }
 
-		[DebuggerHidden]
 		private InputControl System.Collections.Generic.IEnumerator<UnityEngine.InputSystem.InputControl>.get_Current() { }
 
-		[DebuggerHidden]
 		private IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
 
-		[DebuggerHidden]
 		private object System.Collections.IEnumerator.get_Current() { }
 
-		[DebuggerHidden]
 		private void System.Collections.IEnumerator.Reset() { }
 
-		[DebuggerHidden]
 		private void System.IDisposable.Dispose() { }
 
 	}
@@ -78,7 +66,7 @@ public struct InputControlList`1 : T, T11, T, TRet, T, T11, T
 		 get { } //Length: 8
 	}
 
-	public TControl Item
+	public TCompare Item
 	{
 		 get { } //Length: 252
 		 set { } //Length: 244
@@ -86,29 +74,29 @@ public struct InputControlList`1 : T, T11, T, TRet, T, T11, T
 
 	public InputControlList`1(Allocator allocator, int initialCapacity = null) { }
 
-	public InputControlList`1(IEnumerable<TControl> values, Allocator allocator = null) { }
+	public InputControlList`1(IEnumerable<TCompare> values, Allocator allocator = null) { }
 
-	public InputControlList`1(TControl[] values) { }
+	public InputControlList`1(TCompare[] values) { }
 
-	public void Add(TControl item) { }
+	public void Add(TCompare item) { }
 
-	public void AddRange(IEnumerable<TControl> list, int count = null, int destinationIndex = null) { }
+	public void AddRange(IEnumerable<TCompare> list, int count = null, int destinationIndex = null) { }
 
-	public void AddSlice(TList list, int count = null, int destinationIndex = null, int sourceIndex = null) { }
+	public void AddSlice(TProcessor list, int count = null, int destinationIndex = null, int sourceIndex = null) { }
 
-	internal void AppendTo(ref TControl[] array, ref int count) { }
+	internal void AppendTo(ref TCompare[] array, ref int count) { }
 
 	public void Clear() { }
 
-	public bool Contains(TControl item, int startIndex, int count = null) { }
+	public bool Contains(TCompare item, int startIndex, int count = null) { }
 
-	public bool Contains(TControl item) { }
+	public bool Contains(TCompare item) { }
 
-	public void CopyTo(TControl[] array, int arrayIndex) { }
+	public void CopyTo(TCompare[] array, int arrayIndex) { }
 
 	public void Dispose() { }
 
-	private static TControl FromIndex(ulong index) { }
+	private static TCompare FromIndex(ulong index) { }
 
 	public int get_Capacity() { }
 
@@ -116,17 +104,17 @@ public struct InputControlList`1 : T, T11, T, TRet, T, T11, T
 
 	public bool get_IsReadOnly() { }
 
-	public TControl get_Item(int index) { }
+	public TCompare get_Item(int index) { }
 
-	public IEnumerator<TControl> GetEnumerator() { }
+	public IEnumerator<TCompare> GetEnumerator() { }
 
-	public int IndexOf(TControl item) { }
+	public int IndexOf(TCompare item) { }
 
-	public int IndexOf(TControl item, int startIndex, int count = null) { }
+	public int IndexOf(TCompare item, int startIndex, int count = null) { }
 
-	public void Insert(int index, TControl item) { }
+	public void Insert(int index, TCompare item) { }
 
-	public bool Remove(TControl item) { }
+	public bool Remove(TCompare item) { }
 
 	public void RemoveAt(int index) { }
 
@@ -134,17 +122,17 @@ public struct InputControlList`1 : T, T11, T, TRet, T, T11, T
 
 	public void set_Capacity(int value) { }
 
-	public void set_Item(int index, TControl value) { }
+	public void set_Item(int index, TCompare value) { }
 
-	public void Sort(int startIndex, int count, TCompare comparer) { }
+	public void Sort(int startIndex, int count, TValue comparer) { }
 
 	public void SwapElements(int index1, int index2) { }
 
 	private IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
 
-	public TControl[] ToArray(bool dispose = null) { }
+	public TCompare[] ToArray(bool dispose = null) { }
 
-	private static ulong ToIndex(TControl control) { }
+	private static ulong ToIndex(TCompare control) { }
 
 	public override string ToString() { }
 

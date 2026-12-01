@@ -1,7 +1,6 @@
 namespace UnityEngine.InputSystem.Interactions;
 
-[DisplayName("Tap")]
-public class TapInteraction : T
+public class TapInteraction : IList<DelaunayTriangle>
 {
 	public float duration; //Field offset: 0x10
 	public float pressPoint; //Field offset: 0x14

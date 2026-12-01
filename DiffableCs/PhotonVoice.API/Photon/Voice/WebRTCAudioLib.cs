@@ -20,14 +20,12 @@ public class WebRTCAudioLib
 		kBadStreamParameterWarning = null,
 	}
 
-	[DefaultMember("Item")]
 	public struct PlaneSet
 	{
 		private nint plane0; //Field offset: 0x0
 		private nint plane1; //Field offset: 0x8
 		private nint plane2; //Field offset: 0x10
 		private nint plane3; //Field offset: 0x18
-		[CompilerGenerated]
 		private int <Length>k__BackingField; //Field offset: 0x20
 
 		public nint Item
@@ -38,10 +36,7 @@ public class WebRTCAudioLib
 
 		public int Length
 		{
-			[CompilerGenerated]
-			[IsReadOnly]
 			 get { } //Length: 8
-			[CompilerGenerated]
 			private set { } //Length: 8
 		}
 
@@ -49,13 +44,10 @@ public class WebRTCAudioLib
 
 		public nint get_Item(int key) { }
 
-		[CompilerGenerated]
-		[IsReadOnly]
 		public int get_Length() { }
 
 		public void set_Item(int key, nint value) { }
 
-		[CompilerGenerated]
 		private void set_Length(int value) { }
 
 	}

@@ -1,16 +1,12 @@
 namespace UnityEngine.XR;
 
-public struct InputFeatureUsage`1 : IEquatable<T>
+public struct InputFeatureUsage`1 : T
 {
-	[CompilerGenerated]
 	private string <name>k__BackingField; //Field offset: 0x0
 
 	public string name
 	{
-		[CompilerGenerated]
-		[IsReadOnly]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		 set { } //Length: 8
 	}
 
@@ -18,15 +14,12 @@ public struct InputFeatureUsage`1 : IEquatable<T>
 
 	public override bool Equals(object obj) { }
 
-	public bool Equals(InputFeatureUsage<T> other) { }
+	public bool Equals(InputFeatureUsage<TException> other) { }
 
-	[CompilerGenerated]
-	[IsReadOnly]
 	public string get_name() { }
 
 	public override int GetHashCode() { }
 
-	[CompilerGenerated]
 	public void set_name(string value) { }
 
 }

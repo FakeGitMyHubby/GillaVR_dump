@@ -26,13 +26,11 @@ internal struct NetPeerGroupMap
 
 	public ulong Count
 	{
-		[IsReadOnly]
 		 get { } //Length: 12
 	}
 
 	public bool Full
 	{
-		[IsReadOnly]
 		 get { } //Length: 24
 	}
 
@@ -42,10 +40,8 @@ internal struct NetPeerGroupMap
 
 	public short Find(NetAddress address) { }
 
-	[IsReadOnly]
 	public ulong get_Count() { }
 
-	[IsReadOnly]
 	public bool get_Full() { }
 
 	public bool Insert(NetAddress address, short group) { }

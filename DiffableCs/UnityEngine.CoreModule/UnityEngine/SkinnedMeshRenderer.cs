@@ -1,7 +1,5 @@
 namespace UnityEngine;
 
-[NativeHeader("Runtime/Graphics/Mesh/SkinnedMeshRenderer.h")]
-[RequiredByNativeCode]
 public class SkinnedMeshRenderer : Renderer
 {
 
@@ -23,14 +21,12 @@ public class SkinnedMeshRenderer : Renderer
 		 set { } //Length: 180
 	}
 
-	[NativeProperty("Mesh")]
 	public Mesh sharedMesh
 	{
 		 get { } //Length: 148
 		 set { } //Length: 180
 	}
 
-	[NativeProperty("SkinnedMeshMotionVectors")]
 	public bool skinnedMotionVectors
 	{
 		 get { } //Length: 120

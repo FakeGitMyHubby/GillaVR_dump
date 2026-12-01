@@ -1,11 +1,7 @@
 namespace Fusion;
 
-[DebuggerDisplay("Count = {Count}")]
-[DebuggerTypeProxy(typeof(DebuggerProxy))]
-[DefaultMember("Item")]
-public struct NetworkDictionary`2 : Action<ProBuilderMesh>, T, Action<object>
+public struct NetworkDictionary`2 : T, IReadOnlyDictionary<TKey, TValue>, T
 {
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass0_0
 	{
 		public NetworkDictionary<K, V> dict; //Field offset: 0x0
@@ -16,15 +12,14 @@ public struct NetworkDictionary`2 : Action<ProBuilderMesh>, T, Action<object>
 
 	}
 
-	public struct Enumerator : T, Action<PressKey>, T
+	public struct Enumerator : IReadOnlyCollection<Assembly>, T, IReadOnlyDictionary<TKey, TValue>
 	{
 		private int _bucket; //Field offset: 0x0
 		private int _entry; //Field offset: 0x0
-		private NetworkDictionary<K, V> _dict; //Field offset: 0x0
+		private NetworkDictionary<T, T> _dict; //Field offset: 0x0
 
-		public KeyValuePair<K, V> Current
+		public KeyValuePair<T, T> Current
 		{
-			[IsReadOnly]
 			 get { } //Length: 296
 		}
 
@@ -33,12 +28,11 @@ public struct NetworkDictionary`2 : Action<ProBuilderMesh>, T, Action<object>
 			 get { } //Length: 120
 		}
 
-		internal Enumerator(NetworkDictionary<K, V> dict) { }
+		internal Enumerator(NetworkDictionary<T, T> dict) { }
 
 		public void Dispose() { }
 
-		[IsReadOnly]
-		public KeyValuePair<K, V> get_Current() { }
+		public KeyValuePair<T, T> get_Current() { }
 
 		public bool MoveNext() { }
 
@@ -67,34 +61,29 @@ public struct NetworkDictionary`2 : Action<ProBuilderMesh>, T, Action<object>
 
 	private int _free
 	{
-		[IsReadOnly]
 		 get { } //Length: 12
 		 set { } //Length: 12
 	}
 
 	private int _freeCount
 	{
-		[IsReadOnly]
 		 get { } //Length: 12
 		 set { } //Length: 12
 	}
 
 	private int _usedCount
 	{
-		[IsReadOnly]
 		 get { } //Length: 12
 		 set { } //Length: 12
 	}
 
 	public int Capacity
 	{
-		[IsReadOnly]
 		 get { } //Length: 12
 	}
 
 	public int Count
 	{
-		[IsReadOnly]
 		 get { } //Length: 156
 	}
 
@@ -124,19 +113,14 @@ public struct NetworkDictionary`2 : Action<ProBuilderMesh>, T, Action<object>
 
 	public V Get(K key) { }
 
-	[IsReadOnly]
 	private int get__free() { }
 
-	[IsReadOnly]
 	private int get__freeCount() { }
 
-	[IsReadOnly]
 	private int get__usedCount() { }
 
-	[IsReadOnly]
 	public int get_Capacity() { }
 
-	[IsReadOnly]
 	public int get_Count() { }
 
 	public V get_Item(K key) { }

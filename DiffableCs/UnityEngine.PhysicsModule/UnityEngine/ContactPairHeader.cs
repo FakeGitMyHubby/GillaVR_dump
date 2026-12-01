@@ -1,7 +1,5 @@
 namespace UnityEngine;
 
-[IsReadOnly]
-[UsedByNativeCode]
 public struct ContactPairHeader
 {
 	internal readonly EntityId m_BodyID; //Field offset: 0x0

@@ -1,6 +1,6 @@
 namespace System.Configuration;
 
-public sealed class ConfigXmlDocument : XmlDocument, T7
+public sealed class ConfigXmlDocument : XmlDocument, T
 {
 
 	public string Filename

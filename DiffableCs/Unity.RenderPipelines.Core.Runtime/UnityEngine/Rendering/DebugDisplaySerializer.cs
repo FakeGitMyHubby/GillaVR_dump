@@ -10,9 +10,7 @@ public sealed class DebugDisplaySerializer
 	}
 
 	private static Lazy<DebugDisplaySerializer> s_Instance; //Field offset: 0x0
-	[SerializeReference]
 	private List<ISerializedDebugDisplaySettings> m_Settings; //Field offset: 0x10
-	[SerializeField]
 	private SerializedDictionary<string, bool> m_FoldoutStates; //Field offset: 0x18
 
 	public static DebugDisplaySerializer instance
@@ -28,13 +26,13 @@ public sealed class DebugDisplaySerializer
 
 	private ISerializedDebugDisplaySettings Get(Type type) { }
 
-	public static T Get() { }
+	public static TValue Get() { }
 
 	public static DebugDisplaySerializer get_instance() { }
 
 	private ISerializedDebugDisplaySettings GetOrCreate(Type type) { }
 
-	public static T GetOrCreate() { }
+	public static SV GetOrCreate() { }
 
 	public static void LoadFoldoutStates() { }
 

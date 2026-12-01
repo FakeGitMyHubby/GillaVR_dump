@@ -1,16 +1,15 @@
 namespace System.Buffers;
 
-[EventSource(Guid = "0866B2B8-5CEF-5DB9-2612-0C0FFD814A44", Name = "System.Buffers.ArrayPoolEventSource")]
 internal sealed class ArrayPoolEventSource : EventSource
 {
-	private struct Enumerator : T, T, T
+	private struct Enumerator : T, IEnumerable<IThreadPoolWorkItem>, T
 	{
-		private LowLevelListWithIList<T> _list; //Field offset: 0x0
+		private LowLevelListWithIList<V> _list; //Field offset: 0x0
 		private int _index; //Field offset: 0x0
 		private int _version; //Field offset: 0x0
-		private T _current; //Field offset: 0x0
+		private V _current; //Field offset: 0x0
 
-		public T Current
+		public V Current
 		{
 			 get { } //Length: 8
 		}
@@ -20,11 +19,11 @@ internal sealed class ArrayPoolEventSource : EventSource
 			 get { } //Length: 128
 		}
 
-		internal Enumerator(LowLevelListWithIList<T> list) { }
+		internal Enumerator(LowLevelListWithIList<V> list) { }
 
 		public void Dispose() { }
 
-		public T get_Current() { }
+		public V get_Current() { }
 
 		public bool MoveNext() { }
 
@@ -42,19 +41,14 @@ internal sealed class ArrayPoolEventSource : EventSource
 
 	private ArrayPoolEventSource() { }
 
-	[Event(2, Level = 4)]
 	internal void BufferAllocated(int bufferId, int bufferSize, int poolId, int bucketId, BufferAllocatedReason reason) { }
 
-	[Event(1, Level = 5)]
 	internal void BufferRented(int bufferId, int bufferSize, int poolId, int bucketId) { }
 
-	[Event(3, Level = 5)]
 	internal void BufferReturned(int bufferId, int bufferSize, int poolId) { }
 
-	[Event(4, Level = 4)]
 	internal void BufferTrimmed(int bufferId, int bufferSize, int poolId) { }
 
-	[Event(5, Level = 4)]
 	internal void BufferTrimPoll(int milliseconds, int pressure) { }
 
 }

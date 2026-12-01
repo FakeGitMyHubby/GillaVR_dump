@@ -8,7 +8,6 @@ public static class RuntimeHelpers
 		 get { } //Length: 4
 	}
 
-	[ReliabilityContract(3, 2)]
 	public static void EnsureSufficientExecutionStack() { }
 
 	public static int get_OffsetToStringData() { }
@@ -23,7 +22,6 @@ public static class RuntimeHelpers
 
 	public static bool IsReferenceOrContainsReferences() { }
 
-	[ReliabilityContract(3, 1)]
 	public static void PrepareConstrainedRegions() { }
 
 	private static void RunClassConstructor(nint type) { }

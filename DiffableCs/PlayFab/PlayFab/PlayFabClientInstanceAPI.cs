@@ -1,8 +1,7 @@
 namespace PlayFab;
 
-public class PlayFabClientInstanceAPI : Action<Finger>
+public class PlayFabClientInstanceAPI : T
 {
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass22_0`1
 	{
 		public Action<ExecuteCloudScriptResult> resultCallback; //Field offset: 0x0

@@ -1,6 +1,5 @@
 namespace Fusion;
 
-[IsReadOnly]
 public struct HostProfilerMarker
 {
 	private readonly nint _handle; //Field offset: 0x0

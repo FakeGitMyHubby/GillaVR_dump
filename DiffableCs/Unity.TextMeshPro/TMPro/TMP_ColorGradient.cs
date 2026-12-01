@@ -1,7 +1,5 @@
 namespace TMPro;
 
-[ExcludeFromPreset]
-[TMPHelpURL("ColorGradients")]
 public class TMP_ColorGradient : ScriptableObject
 {
 	private const ColorMode k_DefaultColorMode = null; //Field offset: 0x0

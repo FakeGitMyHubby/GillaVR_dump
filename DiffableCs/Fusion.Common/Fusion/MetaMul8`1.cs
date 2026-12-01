@@ -1,7 +1,6 @@
 namespace Fusion;
 
-[IsReadOnly]
-public struct MetaMul8`1 : T
+public struct MetaMul8`1 : ObjectFactory<TType[], int>
 {
 	private readonly T _0; //Field offset: 0x0
 	private readonly T _1; //Field offset: 0x0

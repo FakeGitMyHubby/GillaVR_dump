@@ -1,10 +1,7 @@
 namespace Fusion;
 
-[NetworkStructWeaved(32)]
-public struct _32 : Action<ListQosServersForTitleResponse>, T, Action<ListServerBackfillTicketsForPlayerResult>
+public struct _32 : T, IReadOnlyCollection<V>, T
 {
-	[CompilerGenerated]
-	[UnsafeValueType]
 	public struct <Data>e__FixedBuffer
 	{
 		public uint FixedElementField; //Field offset: 0x0
@@ -12,7 +9,6 @@ public struct _32 : Action<ListQosServersForTitleResponse>, T, Action<ListServer
 	}
 
 	public const int SIZE = null; //Field offset: 0x0
-	[FixedBuffer(typeof(uint), 32)]
 	public <Data>e__FixedBuffer Data; //Field offset: 0x0
 	private uint _data0; //Field offset: 0x0
 	private uint _data1; //Field offset: 0x4

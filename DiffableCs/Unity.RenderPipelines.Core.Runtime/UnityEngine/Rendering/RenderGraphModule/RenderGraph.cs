@@ -1,6 +1,5 @@
 namespace UnityEngine.Rendering.RenderGraphModule;
 
-[MovedFrom(True, "UnityEngine.Experimental.Rendering.RenderGraphModule", "UnityEngine.Rendering.RenderGraphModule", null)]
 public class RenderGraph
 {
 	internal class DebugData
@@ -25,7 +24,6 @@ public class RenderGraph
 
 			}
 
-			[SerializeReference]
 			public NativeRenderPassInfo nativePassInfo; //Field offset: 0x10
 			public List<int> textureFBFetchList; //Field offset: 0x18
 			public List<int> setGlobals; //Field offset: 0x20
@@ -39,7 +37,6 @@ public class RenderGraph
 
 		}
 
-		[DebuggerDisplay("PassDebug: {name}")]
 		public struct PassData
 		{
 			public class NativeRenderPassInfo
@@ -95,13 +92,11 @@ public class RenderGraph
 			public int syncToPassIndex; //Field offset: 0x28
 			public int syncFromPassIndex; //Field offset: 0x2C
 			public bool generateDebugData; //Field offset: 0x30
-			[SerializeReference]
 			public NRPInfo nrpInfo; //Field offset: 0x38
 			public PassScriptInfo scriptInfo; //Field offset: 0x40
 
 		}
 
-		[DebuggerDisplay("ResourceDebug: {name} [{creationPassIndex}:{releasePassIndex}]")]
 		public struct ResourceData
 		{
 			public string name; //Field offset: 0x0
@@ -111,9 +106,7 @@ public class RenderGraph
 			public List<int> consumerList; //Field offset: 0x18
 			public List<int> producerList; //Field offset: 0x20
 			public bool memoryless; //Field offset: 0x28
-			[SerializeReference]
 			public TextureResourceData textureData; //Field offset: 0x30
-			[SerializeReference]
 			public BufferResourceData bufferData; //Field offset: 0x38
 
 		}
@@ -125,17 +118,13 @@ public class RenderGraph
 
 		}
 
-		[DefaultMember("Item")]
 		public class ResourceLists`1
 		{
-			[SerializeField]
-			private List<T> m_Textures; //Field offset: 0x0
-			[SerializeField]
-			private List<T> m_Buffers; //Field offset: 0x0
-			[SerializeField]
-			private List<T> m_AccelerationStructures; //Field offset: 0x0
+			private List<PassData> m_Textures; //Field offset: 0x0
+			private List<PassData> m_Buffers; //Field offset: 0x0
+			private List<PassData> m_AccelerationStructures; //Field offset: 0x0
 
-			public List<T> Item
+			public List<PassData> Item
 			{
 				 get { } //Length: 120
 				 set { } //Length: 276
@@ -145,9 +134,9 @@ public class RenderGraph
 
 			public void Clear() { }
 
-			public List<T> get_Item(int index) { }
+			public List<PassData> get_Item(int index) { }
 
-			public void set_Item(int index, List<T> value) { }
+			public void set_Item(int index, List<PassData> value) { }
 
 		}
 
@@ -202,29 +191,23 @@ public class RenderGraph
 
 	internal class DebugExecutionItem
 	{
-		[CompilerGenerated]
 		private readonly EntityId <id>k__BackingField; //Field offset: 0x10
-		[CompilerGenerated]
 		private readonly string <name>k__BackingField; //Field offset: 0x18
 
 		public EntityId id
 		{
-			[CompilerGenerated]
 			 get { } //Length: 8
 		}
 
 		public string name
 		{
-			[CompilerGenerated]
 			 get { } //Length: 8
 		}
 
 		public DebugExecutionItem(EntityId id, string name) { }
 
-		[CompilerGenerated]
 		public EntityId get_id() { }
 
-		[CompilerGenerated]
 		public string get_name() { }
 
 	}
@@ -343,17 +326,12 @@ public class RenderGraph
 	private const string k_EndProfilingSamplerPassName = null; //Field offset: 0x0
 	internal static Nullable<bool> s_EnableCompilationCachingForTests; //Field offset: 0x4
 	private static Dictionary<RenderGraph, List<DebugExecutionItem>> s_RegisteredExecutions; //Field offset: 0x8
-	[CompilerGenerated]
 	private static bool <enableValidityChecks>k__BackingField; //Field offset: 0x10
-	[CompilerGenerated]
 	private static OnGraphRegisteredDelegate onGraphRegistered; //Field offset: 0x18
-	[CompilerGenerated]
 	private static OnGraphRegisteredDelegate onGraphUnregistered; //Field offset: 0x20
-	[CompilerGenerated]
 	private static OnExecutionRegisteredDelegate onExecutionRegistered; //Field offset: 0x28
 	private static bool s_DebugSessionWasActive; //Field offset: 0x30
 	private NativePassCompiler nativeCompiler; //Field offset: 0x10
-	[CompilerGenerated]
 	private bool <nativeRenderPassesEnabled>k__BackingField; //Field offset: 0x18
 	internal RenderGraphResourceRegistry m_Resources; //Field offset: 0x20
 	internal RenderGraphObjectPool m_RenderGraphPool; //Field offset: 0x28
@@ -375,31 +353,24 @@ public class RenderGraph
 	private bool m_EnableCompilationCaching; //Field offset: 0x95
 	private RenderGraphState m_RenderGraphState; //Field offset: 0x98
 	private RenderTextureUVOriginStrategy m_renderTextureUVOriginStrategy; //Field offset: 0x9C
-	[CompilerGenerated]
 	private string <name>k__BackingField; //Field offset: 0xA0
 	private Dictionary<int, TextureHandle> registeredGlobals; //Field offset: 0xA8
 
 	internal static event OnExecutionRegisteredDelegate onExecutionRegistered
 	{
-		[CompilerGenerated]
 		 add { } //Length: 220
-		[CompilerGenerated]
 		 remove { } //Length: 220
 	}
 
 	internal static event OnGraphRegisteredDelegate onGraphRegistered
 	{
-		[CompilerGenerated]
 		 add { } //Length: 220
-		[CompilerGenerated]
 		 remove { } //Length: 220
 	}
 
 	internal static event OnGraphRegisteredDelegate onGraphUnregistered
 	{
-		[CompilerGenerated]
 		 add { } //Length: 220
-		[CompilerGenerated]
 		 remove { } //Length: 220
 	}
 
@@ -420,9 +391,7 @@ public class RenderGraph
 
 	internal static bool enableValidityChecks
 	{
-		[CompilerGenerated]
 		 get { } //Length: 88
-		[CompilerGenerated]
 		private set { } //Length: 96
 	}
 
@@ -433,18 +402,13 @@ public class RenderGraph
 
 	public string name
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		private set { } //Length: 8
 	}
 
-	[Obsolete("RenderGraph always enables native render pass support. #from(6000.5)")]
 	public bool nativeRenderPassesEnabled
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		 set { } //Length: 8
 	}
 
@@ -469,32 +433,25 @@ public class RenderGraph
 
 	public RenderGraph(string name = null) { }
 
-	[CompilerGenerated]
 	internal static void add_onExecutionRegistered(OnExecutionRegisteredDelegate value) { }
 
-	[CompilerGenerated]
 	internal static void add_onGraphRegistered(OnGraphRegisteredDelegate value) { }
 
-	[CompilerGenerated]
 	internal static void add_onGraphUnregistered(OnGraphRegisteredDelegate value) { }
 
 	public IComputeRenderGraphBuilder AddComputePass(string passName, out PassData passData, ProfilingSampler sampler, string file = null, int line = null) { }
 
 	public IComputeRenderGraphBuilder AddComputePass(string passName, out PassData passData, string file = null, int line = null) { }
 
-	[Conditional("UNITY_EDITOR")]
-	[Conditional("DEVELOPMENT_BUILD")]
 	private void AddPassDebugMetadata(RenderGraphPass renderPass, string file, int line) { }
 
 	public IRasterRenderGraphBuilder AddRasterRenderPass(string passName, out PassData passData, string file = null, int line = null) { }
 
 	public IRasterRenderGraphBuilder AddRasterRenderPass(string passName, out PassData passData, ProfilingSampler sampler, string file = null, int line = null) { }
 
-	[Obsolete("AddRenderPass() is deprecated, use AddRasterRenderPass/AddComputePass/AddUnsafePass() instead.", True)]
-	public RenderGraphBuilder AddRenderPass(string passName, out PassData passData, ProfilingSampler sampler, string file = null, int line = null) { }
+	public RenderGraphBuilder AddRenderPass(string passName, out T passData, ProfilingSampler sampler, string file = null, int line = null) { }
 
-	[Obsolete("AddRenderPass() is deprecated, use AddRasterRenderPass/AddComputePass/AddUnsafePass() instead.", True)]
-	public RenderGraphBuilder AddRenderPass(string passName, out PassData passData, string file = null, int line = null) { }
+	public RenderGraphBuilder AddRenderPass(string passName, out T passData, string file = null, int line = null) { }
 
 	public IUnsafeRenderGraphBuilder AddUnsafePass(string passName, out PassData passData, string file = null, int line = null) { }
 
@@ -506,28 +463,16 @@ public class RenderGraph
 
 	public void BeginRecording(in RenderGraphParameters parameters) { }
 
-	[Conditional("DEVELOPMENT_BUILD")]
-	[Conditional("UNITY_EDITOR")]
 	private void CheckNotUsedWhenActive() { }
 
-	[Conditional("DEVELOPMENT_BUILD")]
-	[Conditional("UNITY_EDITOR")]
 	private void CheckNotUsedWhenExecuting() { }
 
-	[Conditional("DEVELOPMENT_BUILD")]
-	[Conditional("UNITY_EDITOR")]
 	private void CheckNotUsedWhenIdle() { }
 
-	[Conditional("DEVELOPMENT_BUILD")]
-	[Conditional("UNITY_EDITOR")]
 	private void CheckNotUsedWhenRecordingGraph() { }
 
-	[Conditional("DEVELOPMENT_BUILD")]
-	[Conditional("UNITY_EDITOR")]
 	private void CheckNotUsedWhenRecordingPass() { }
 
-	[Conditional("DEVELOPMENT_BUILD")]
-	[Conditional("UNITY_EDITOR")]
 	private void CheckNotUsedWhenRecordPassOrExecute() { }
 
 	public void Cleanup() { }
@@ -560,7 +505,6 @@ public class RenderGraph
 
 	public RendererListHandle CreateShadowRendererList(ref ShadowDrawingSettings shadowDrawingSettings) { }
 
-	[Obsolete("CreateSharedTexture() and shared texture workflow are deprecated, use ImportTexture() workflow instead.", True)]
 	public TextureHandle CreateSharedTexture(in TextureDesc desc, bool explicitRelease = null) { }
 
 	public RendererListHandle CreateSkyboxRendererList(in Camera camera) { }
@@ -601,15 +545,12 @@ public class RenderGraph
 
 	public RenderGraphDefaultResources get_defaultResources() { }
 
-	[CompilerGenerated]
 	internal static bool get_enableValidityChecks() { }
 
 	public static bool get_isRenderGraphViewerActive() { }
 
-	[CompilerGenerated]
 	public string get_name() { }
 
-	[CompilerGenerated]
 	public bool get_nativeRenderPassesEnabled() { }
 
 	internal RenderGraphState get_RenderGraphState() { }
@@ -640,12 +581,10 @@ public class RenderGraph
 
 	public TextureHandle ImportBackbuffer(RenderTargetIdentifier rt, RenderTargetInfo info, ImportResourceParams importParams = null) { }
 
-	[Obsolete("This overload is deprecated, use ImportBackbuffer(RenderTargetIdentifier, RenderTargetInfo, ImportResourceParams) instead.", True)]
 	public TextureHandle ImportBackbuffer(RenderTargetIdentifier rt) { }
 
 	public BufferHandle ImportBuffer(GraphicsBuffer graphicsBuffer) { }
 
-	[Obsolete("ImportBuffer with forceRelease parameter is deprecated. Use ImportBuffer without it instead. #from(6000.3)", True)]
 	public BufferHandle ImportBuffer(GraphicsBuffer graphicsBuffer, bool forceRelease = null) { }
 
 	public RayTracingAccelerationStructureHandle ImportRayTracingAccelerationStructure(in RayTracingAccelerationStructure accelStruct, string name = null) { }
@@ -664,34 +603,26 @@ public class RenderGraph
 
 	internal bool IsGlobal(int globalPropertyId) { }
 
-	[Obsolete("RefreshSharedTextureDesc() and shared texture workflow are deprecated, use ImportTexture() workflow instead.", True)]
 	public void RefreshSharedTextureDesc(TextureHandle handle, in TextureDesc desc) { }
 
 	public void RegisterDebug(Panel panel = null) { }
 
 	private void RegisterGraph() { }
 
-	[Obsolete("ReleaseSharedTexture() and shared texture workflow are deprecated, use ImportTexture() workflow instead.", True)]
 	public void ReleaseSharedTexture(TextureHandle texture) { }
 
-	[CompilerGenerated]
 	internal static void remove_onExecutionRegistered(OnExecutionRegisteredDelegate value) { }
 
-	[CompilerGenerated]
 	internal static void remove_onGraphRegistered(OnGraphRegisteredDelegate value) { }
 
-	[CompilerGenerated]
 	internal static void remove_onGraphUnregistered(OnGraphRegisteredDelegate value) { }
 
 	public bool ResetGraphAndLogException(Exception e) { }
 
-	[CompilerGenerated]
 	private static void set_enableValidityChecks(bool value) { }
 
-	[CompilerGenerated]
 	private void set_name(string value) { }
 
-	[CompilerGenerated]
 	public void set_nativeRenderPassesEnabled(bool value) { }
 
 	internal void set_RenderGraphState(RenderGraphState value) { }

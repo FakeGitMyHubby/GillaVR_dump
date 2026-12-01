@@ -4,7 +4,6 @@ public class MeshGenerationContext
 {
 	private class AreaNode
 	{
-		[CompilerGenerated]
 		private sealed class <>c
 		{
 			public static readonly <>c <>9; //Field offset: 0x0
@@ -38,37 +37,27 @@ public class MeshGenerationContext
 
 	private static readonly ProfilerMarker k_AllocateMarker; //Field offset: 0x0
 	private static readonly ProfilerMarker k_DrawVectorImageMarker; //Field offset: 0x8
-	[CompilerGenerated]
 	private VisualElement <visualElement>k__BackingField; //Field offset: 0x10
-	[CompilerGenerated]
 	private RenderData <renderData>k__BackingField; //Field offset: 0x18
 	private Painter2D m_Painter2D; //Field offset: 0x20
 	private MeshWriteDataPool m_MeshWriteDataPool; //Field offset: 0x28
 	private TempMeshAllocatorImpl m_Allocator; //Field offset: 0x30
 	private MeshGenerationDeferrer m_MeshGenerationDeferrer; //Field offset: 0x38
 	private MeshGenerationNodeManager m_MeshGenerationNodeManager; //Field offset: 0x40
-	[CompilerGenerated]
 	private IMeshGenerator <meshGenerator>k__BackingField; //Field offset: 0x48
-	[CompilerGenerated]
 	private EntryRecorder <entryRecorder>k__BackingField; //Field offset: 0x50
-	[CompilerGenerated]
 	private Entry <parentEntry>k__BackingField; //Field offset: 0x58
-	[CompilerGenerated]
 	private bool <disposed>k__BackingField; //Field offset: 0x60
 
 	internal bool disposed
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		private set { } //Length: 8
 	}
 
 	internal EntryRecorder entryRecorder
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		private set { } //Length: 8
 	}
 
@@ -79,9 +68,7 @@ public class MeshGenerationContext
 
 	internal IMeshGenerator meshGenerator
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		 set { } //Length: 8
 	}
 
@@ -92,25 +79,19 @@ public class MeshGenerationContext
 
 	internal Entry parentEntry
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		private set { } //Length: 8
 	}
 
 	internal RenderData renderData
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		private set { } //Length: 8
 	}
 
 	public VisualElement visualElement
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		private set { } //Length: 8
 	}
 
@@ -132,26 +113,20 @@ public class MeshGenerationContext
 
 	internal void End() { }
 
-	[CompilerGenerated]
 	internal bool get_disposed() { }
 
-	[CompilerGenerated]
 	internal EntryRecorder get_entryRecorder() { }
 
 	internal bool get_hasPainter2D() { }
 
-	[CompilerGenerated]
 	internal IMeshGenerator get_meshGenerator() { }
 
 	public Painter2D get_painter2D() { }
 
-	[CompilerGenerated]
 	internal Entry get_parentEntry() { }
 
-	[CompilerGenerated]
 	internal RenderData get_renderData() { }
 
-	[CompilerGenerated]
 	public VisualElement get_visualElement() { }
 
 	public void GetTempMeshAllocator(out TempMeshAllocator allocator) { }
@@ -160,22 +135,16 @@ public class MeshGenerationContext
 
 	internal void InsertUnsafeMeshGenerationNode(out UnsafeMeshGenerationNode node) { }
 
-	[CompilerGenerated]
 	private void set_disposed(bool value) { }
 
-	[CompilerGenerated]
 	private void set_entryRecorder(EntryRecorder value) { }
 
-	[CompilerGenerated]
 	internal void set_meshGenerator(IMeshGenerator value) { }
 
-	[CompilerGenerated]
 	private void set_parentEntry(Entry value) { }
 
-	[CompilerGenerated]
 	private void set_renderData(RenderData value) { }
 
-	[CompilerGenerated]
 	private void set_visualElement(VisualElement value) { }
 
 }

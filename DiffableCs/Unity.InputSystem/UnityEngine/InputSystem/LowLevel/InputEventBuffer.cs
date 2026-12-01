@@ -1,9 +1,7 @@
 namespace UnityEngine.InputSystem.LowLevel;
 
-public struct InputEventBuffer : T, <>c__3<T1, T2>, T, <>c__4<T>
+public struct InputEventBuffer : IIntrusiveLinkedListPtr<PacketGroup>, T, IJEnumerable<JProperty>, T
 {
-	[CompilerGenerated]
-	[UnsafeValueType]
 	public struct <buffer>e__FixedBuffer
 	{
 		public char FixedElementField; //Field offset: 0x0

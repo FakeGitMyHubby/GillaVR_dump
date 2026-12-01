@@ -1,9 +1,7 @@
 namespace UnityEngine.ProBuilder;
 
-[DefaultMember("Item")]
-public sealed class SharedVertex : IComparable<T>, T, IComparable<T>
+public sealed class SharedVertex : T, List<SelectorMatchRecord>, T
 {
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass19_0
 	{
 		public Vector3[] positions; //Field offset: 0x10
@@ -15,9 +13,6 @@ public sealed class SharedVertex : IComparable<T>, T, IComparable<T>
 
 	}
 
-	[FormerlySerializedAs("array")]
-	[FormerlySerializedAs("m_Vertexes")]
-	[SerializeField]
 	private int[] m_Vertices; //Field offset: 0x10
 
 	internal int[] arrayInternal

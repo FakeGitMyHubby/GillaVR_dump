@@ -1,6 +1,5 @@
 namespace UnityEngine;
 
-[Flags]
 public enum RenderTextureCreationFlags : int
 {
 	MipMap = null,

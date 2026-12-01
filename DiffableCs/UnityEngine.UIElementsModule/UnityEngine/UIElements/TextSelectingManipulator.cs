@@ -1,9 +1,7 @@
 namespace UnityEngine.UIElements;
 
-[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIBuilderModule"})]
 internal class TextSelectingManipulator
 {
-	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIBuilderModule"})]
 	internal TextSelectingUtilities m_SelectingUtilities; //Field offset: 0x10
 	private bool selectAllOnMouseUp; //Field offset: 0x18
 	private TextElement m_TextElement; //Field offset: 0x20

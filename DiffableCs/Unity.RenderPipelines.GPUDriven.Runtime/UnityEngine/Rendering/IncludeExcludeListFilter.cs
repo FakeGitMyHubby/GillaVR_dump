@@ -1,6 +1,5 @@
 namespace UnityEngine.Rendering;
 
-[BurstCompile]
 internal struct IncludeExcludeListFilter
 {
 	public NativeParallelHashSet<EntityId> IncludeInstanceIDs; //Field offset: 0x0

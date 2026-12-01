@@ -1,6 +1,6 @@
 namespace PlayFab;
 
-public class PlayFabMultiplayerInstanceAPI : T
+public class PlayFabMultiplayerInstanceAPI : IObservable<TDevice>
 {
 	public readonly PlayFabApiSettings apiSettings; //Field offset: 0x10
 	public readonly PlayFabAuthenticationContext authenticationContext; //Field offset: 0x18

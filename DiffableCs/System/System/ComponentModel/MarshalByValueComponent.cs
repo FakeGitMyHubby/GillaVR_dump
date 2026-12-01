@@ -1,8 +1,6 @@
 namespace System.ComponentModel;
 
-[DesignerCategory("Component")]
-[TypeConverter(typeof(ComponentConverter))]
-public class MarshalByValueComponent : T, T2, T
+public class MarshalByValueComponent : T, IEquatable<T>, T
 {
 	private static readonly object s_eventDisposed; //Field offset: 0x0
 	private ISite _site; //Field offset: 0x10
@@ -14,15 +12,11 @@ public class MarshalByValueComponent : T, T2, T
 		 remove { } //Length: 136
 	}
 
-	[Browsable(False)]
-	[DesignerSerializationVisibility(0)]
 	public virtual IContainer Container
 	{
 		 get { } //Length: 176
 	}
 
-	[Browsable(False)]
-	[DesignerSerializationVisibility(0)]
 	public virtual bool DesignMode
 	{
 		 get { } //Length: 176
@@ -33,8 +27,6 @@ public class MarshalByValueComponent : T, T2, T
 		 get { } //Length: 112
 	}
 
-	[Browsable(False)]
-	[DesignerSerializationVisibility(0)]
 	public virtual ISite Site
 	{
 		 get { } //Length: 8

@@ -11,7 +11,6 @@ internal abstract class DiagnosticTraceBase
 	protected string TraceSourceName; //Field offset: 0x20
 	private TraceSource traceSource; //Field offset: 0x28
 	private string eventSourceName; //Field offset: 0x30
-	[CompilerGenerated]
 	private DateTime <LastFailure>k__BackingField; //Field offset: 0x38
 
 	protected bool CalledShutdown
@@ -32,9 +31,7 @@ internal abstract class DiagnosticTraceBase
 
 	protected DateTime LastFailure
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		 set { } //Length: 8
 	}
 
@@ -83,7 +80,6 @@ internal abstract class DiagnosticTraceBase
 
 	public bool get_HaveListeners() { }
 
-	[CompilerGenerated]
 	protected DateTime get_LastFailure() { }
 
 	public SourceLevels get_Level() { }
@@ -108,7 +104,6 @@ internal abstract class DiagnosticTraceBase
 
 	protected void set_EventSourceName(string value) { }
 
-	[CompilerGenerated]
 	protected void set_LastFailure(DateTime value) { }
 
 	private void SetLevel(SourceLevels level) { }

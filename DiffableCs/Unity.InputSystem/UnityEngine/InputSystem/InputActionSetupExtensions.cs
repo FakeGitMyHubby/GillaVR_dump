@@ -1,9 +1,7 @@
 namespace UnityEngine.InputSystem;
 
-[Extension]
 public static class InputActionSetupExtensions
 {
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass25_0
 	{
 		public ReadOnlyArray<InputBinding> bindings; //Field offset: 0x10
@@ -150,108 +148,74 @@ public static class InputActionSetupExtensions
 	}
 
 
-	[Extension]
 	public static InputAction AddAction(InputActionMap map, string name, InputActionType type = null, string binding = null, string interactions = null, string processors = null, string groups = null, string expectedControlLayout = null) { }
 
-	[Extension]
 	public static InputActionMap AddActionMap(InputActionAsset asset, string name) { }
 
-	[Extension]
 	public static void AddActionMap(InputActionAsset asset, InputActionMap map) { }
 
-	[Extension]
 	public static BindingSyntax AddBinding(InputAction action, string path, string interactions = null, string processors = null, string groups = null) { }
 
-	[Extension]
 	public static BindingSyntax AddBinding(InputAction action, InputControl control) { }
 
-	[Extension]
 	public static BindingSyntax AddBinding(InputAction action, InputBinding binding = null) { }
 
-	[Extension]
 	public static BindingSyntax AddBinding(InputActionMap actionMap, string path, string interactions = null, string groups = null, string action = null, string processors = null) { }
 
-	[Extension]
 	public static BindingSyntax AddBinding(InputActionMap actionMap, string path, InputAction action, string interactions = null, string groups = null) { }
 
-	[Extension]
 	public static BindingSyntax AddBinding(InputActionMap actionMap, string path, Guid action, string interactions = null, string groups = null) { }
 
-	[Extension]
 	public static BindingSyntax AddBinding(InputActionMap actionMap, InputBinding binding) { }
 
 	private static int AddBindingInternal(InputActionMap map, InputBinding binding, int bindingIndex = null) { }
 
-	[Extension]
 	public static CompositeSyntax AddCompositeBinding(InputAction action, string composite, string interactions = null, string processors = null) { }
 
-	[Extension]
 	public static ControlSchemeSyntax AddControlScheme(InputActionAsset asset, string name) { }
 
-	[Extension]
 	public static void AddControlScheme(InputActionAsset asset, InputControlScheme controlScheme) { }
 
-	[Extension]
 	public static BindingSyntax ChangeBinding(InputAction action, InputBinding match) { }
 
-	[Extension]
 	public static BindingSyntax ChangeBinding(InputActionMap actionMap, int index) { }
 
-	[Extension]
 	public static BindingSyntax ChangeBinding(InputAction action, string name) { }
 
-	[Extension]
 	public static BindingSyntax ChangeBinding(InputAction action, int index) { }
 
-	[Extension]
 	public static BindingSyntax ChangeBindingWithGroup(InputAction action, string group) { }
 
-	[Extension]
 	public static BindingSyntax ChangeBindingWithId(InputAction action, string id) { }
 
-	[Extension]
 	public static BindingSyntax ChangeBindingWithId(InputAction action, Guid id) { }
 
-	[Extension]
 	public static BindingSyntax ChangeBindingWithPath(InputAction action, string path) { }
 
-	[Extension]
 	public static BindingSyntax ChangeCompositeBinding(InputAction action, string compositeName) { }
 
-	[Extension]
 	public static InputControlScheme OrWithOptionalDevice(InputControlScheme scheme, string controlPath) { }
 
-	[Extension]
 	public static InputControlScheme OrWithRequiredDevice(InputControlScheme scheme, string controlPath) { }
 
-	[Extension]
 	public static void RemoveAction(InputActionAsset asset, string nameOrId) { }
 
-	[Extension]
 	public static void RemoveAction(InputAction action) { }
 
-	[Extension]
 	public static void RemoveActionMap(InputActionAsset asset, string nameOrId) { }
 
-	[Extension]
 	public static void RemoveActionMap(InputActionAsset asset, InputActionMap map) { }
 
-	[Extension]
 	public static void RemoveControlScheme(InputActionAsset asset, string name) { }
 
-	[Extension]
 	public static void Rename(InputAction action, string newName) { }
 
-	[Extension]
 	public static InputControlScheme WithBindingGroup(InputControlScheme scheme, string bindingGroup) { }
 
-	[Extension]
 	public static InputControlScheme WithDevice(InputControlScheme scheme, string controlPath, bool required) { }
 
-	[Extension]
 	public static InputControlScheme WithOptionalDevice(InputControlScheme scheme, string controlPath) { }
 
-	[Extension]
 	public static InputControlScheme WithRequiredDevice(InputControlScheme scheme, string controlPath) { }
 
 }

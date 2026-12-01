@@ -1,6 +1,5 @@
 namespace UnityEngine.Internal;
 
-[AttributeUsage(18432)]
 public class DefaultValueAttribute : Attribute
 {
 	private object DefaultValue; //Field offset: 0x10

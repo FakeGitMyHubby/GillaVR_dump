@@ -1,8 +1,7 @@
 namespace PlayFab.Json;
 
-public class SimpleJsonInstance : Action<GetItemReviewSummaryResponse>, T
+public class SimpleJsonInstance : T, IObservable<TSource>
 {
-	[CompilerGenerated]
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
@@ -23,7 +22,7 @@ public class SimpleJsonInstance : Action<GetItemReviewSummaryResponse>, T
 
 	public T DeserializeObject(string json) { }
 
-	public T DeserializeObject(string json, object jsonSerializerStrategy) { }
+	public TResult DeserializeObject(string json, object jsonSerializerStrategy) { }
 
 	public object DeserializeObject(string json) { }
 

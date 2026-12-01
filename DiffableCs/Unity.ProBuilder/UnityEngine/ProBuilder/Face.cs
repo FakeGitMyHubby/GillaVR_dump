@@ -1,28 +1,14 @@
 namespace UnityEngine.ProBuilder;
 
-[DefaultMember("Item")]
 public sealed class Face
 {
-	[FormerlySerializedAs("_indices")]
-	[SerializeField]
 	private int[] m_Indexes; //Field offset: 0x10
-	[FormerlySerializedAs("_smoothingGroup")]
-	[SerializeField]
 	private int m_SmoothingGroup; //Field offset: 0x18
-	[FormerlySerializedAs("_uv")]
-	[SerializeField]
 	private AutoUnwrapSettings m_Uv; //Field offset: 0x1C
-	[FormerlySerializedAs("_mat")]
-	[SerializeField]
 	private Material m_Material; //Field offset: 0x40
-	[SerializeField]
 	private int m_SubmeshIndex; //Field offset: 0x48
-	[FormerlySerializedAs("manualUV")]
-	[SerializeField]
 	private bool m_ManualUV; //Field offset: 0x4C
-	[SerializeField]
 	internal int elementGroup; //Field offset: 0x50
-	[SerializeField]
 	private int m_TextureGroup; //Field offset: 0x54
 	private int[] m_DistinctIndexes; //Field offset: 0x58
 	private Edge[] m_Edges; //Field offset: 0x60
@@ -69,7 +55,6 @@ public sealed class Face
 		 set { } //Length: 8
 	}
 
-	[Obsolete("Face.material is deprecated. Please use submeshIndex instead.")]
 	public Material material
 	{
 		 get { } //Length: 8
@@ -104,7 +89,6 @@ public sealed class Face
 
 	internal Face(IEnumerable<int> triangles, int submeshIndex, AutoUnwrapSettings u, int smoothing, int texture, int element, bool manualUVs) { }
 
-	[Obsolete("Face.material is deprecated. Please use \"submeshIndex\" instead.")]
 	internal Face(int[] triangles, Material m, AutoUnwrapSettings u, int smoothing, int texture, int element, bool manualUVs) { }
 
 	public Face(IEnumerable<int> indices) { }

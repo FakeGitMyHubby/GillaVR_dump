@@ -1,11 +1,7 @@
 namespace Fusion;
 
-[InlineHelp]
-[NetworkStructWeaved(20)]
-public struct NetworkObjectHeader : T, Action<RestoreIOSPurchasesResult>
+public struct NetworkObjectHeader : IStyleValue<T>, T
 {
-	[CompilerGenerated]
-	[UnsafeValueType]
 	public struct <RawGuidValue>e__FixedBuffer
 	{
 		public long FixedElementField; //Field offset: 0x0
@@ -55,34 +51,27 @@ public struct NetworkObjectHeader : T, Action<RestoreIOSPurchasesResult>
 	public PlayerRef StateAuthority; //Field offset: 0x20
 	internal NetworkObjectHeaderPlayerDataFlags PlayerFlags; //Field offset: 0x24
 	internal uint PluginVersion; //Field offset: 0x28
-	[FixedBuffer(typeof(int), 9)]
 	private <_padding>e__FixedBuffer _padding; //Field offset: 0x2C
 
 	public int ByteCount
 	{
-		[IsReadOnly]
 		 get { } //Length: 12
 	}
 
 	public NetworkObjectHeader(NetworkId id, short wordCount, short behaviourCount, NetworkObjectTypeId type, NetworkId nestingRoot = null, NetworkObjectNestingKey nestingKey = null, NetworkObjectHeaderFlags flags = null) { }
 
-	[IsReadOnly]
 	public bool Equals(NetworkObjectHeader other) { }
 
-	[IsReadOnly]
 	public override bool Equals(object obj) { }
 
-	[IsReadOnly]
 	public int get_ByteCount() { }
 
-	[IsReadOnly]
 	public override int GetHashCode() { }
 
 	public static bool op_Equality(NetworkObjectHeader left, NetworkObjectHeader right) { }
 
 	public static bool op_Inequality(NetworkObjectHeader left, NetworkObjectHeader right) { }
 
-	[IsReadOnly]
 	public override string ToString() { }
 
 }

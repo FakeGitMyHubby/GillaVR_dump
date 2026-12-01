@@ -1,7 +1,5 @@
 namespace UnityEngine;
 
-[NativeHeader("Modules/IMGUI/Event.bindings.h")]
-[StaticAccessor("GUIEvent", 2)]
 public sealed class Event
 {
 	internal class TextHandleTuple
@@ -22,7 +20,6 @@ public sealed class Event
 		 get { } //Length: 20
 	}
 
-	[NativeProperty("button", False, 1)]
 	public int button
 	{
 		 get { } //Length: 80
@@ -33,13 +30,11 @@ public sealed class Event
 		 get { } //Length: 20
 	}
 
-	[NativeProperty("character", False, 1)]
 	public char character
 	{
 		 get { } //Length: 80
 	}
 
-	[NativeProperty("clickCount", False, 1)]
 	public int clickCount
 	{
 		 get { } //Length: 80
@@ -52,9 +47,7 @@ public sealed class Event
 
 	public string commandName
 	{
-		[FreeFunction("GUIEvent::GetCommandName", HasExplicitThis = True)]
 		 get { } //Length: 304
-		[FreeFunction("GUIEvent::SetCommandName", HasExplicitThis = True)]
 		 set { } //Length: 504
 	}
 
@@ -69,14 +62,12 @@ public sealed class Event
 		 set { } //Length: 160
 	}
 
-	[NativeProperty("delta", False, 1)]
 	public Vector2 delta
 	{
 		 get { } //Length: 96
 		 set { } //Length: 92
 	}
 
-	[NativeProperty("displayIndex", False, 1)]
 	public int displayIndex
 	{
 		 get { } //Length: 80
@@ -88,7 +79,6 @@ public sealed class Event
 		 get { } //Length: 20
 	}
 
-	[NativeProperty("keycode", False, 1)]
 	private KeyCode Internal_keyCode
 	{
 		 get { } //Length: 80
@@ -96,7 +86,6 @@ public sealed class Event
 
 	internal bool isDirectManipulationDevice
 	{
-		[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEngine.UIElementsModule"})]
 		 get { } //Length: 52
 	}
 
@@ -120,13 +109,11 @@ public sealed class Event
 		 get { } //Length: 164
 	}
 
-	[NativeProperty("modifiers", False, 1)]
 	public EventModifiers modifiers
 	{
 		 get { } //Length: 80
 	}
 
-	[NativeProperty("mousePosition", False, 1)]
 	public Vector2 mousePosition
 	{
 		 get { } //Length: 96
@@ -138,25 +125,21 @@ public sealed class Event
 		 get { } //Length: 20
 	}
 
-	[NativeProperty("penStatus", False, 1)]
 	public PenStatus penStatus
 	{
 		 get { } //Length: 80
 	}
 
-	[NativeProperty("pointerType", False, 1)]
 	public PointerType pointerType
 	{
 		 get { } //Length: 80
 	}
 
-	[NativeProperty("pressure", False, 1)]
 	public float pressure
 	{
 		 get { } //Length: 80
 	}
 
-	[NativeProperty("type", False, 1)]
 	public EventType rawType
 	{
 		 get { } //Length: 80
@@ -167,13 +150,11 @@ public sealed class Event
 		 get { } //Length: 20
 	}
 
-	[NativeProperty("tilt", False, 1)]
 	public Vector2 tilt
 	{
 		 get { } //Length: 96
 	}
 
-	[NativeProperty("twist", False, 1)]
 	public float twist
 	{
 		 get { } //Length: 80
@@ -181,9 +162,7 @@ public sealed class Event
 
 	public EventType type
 	{
-		[FreeFunction("GUIEvent::GetType", HasExplicitThis = True)]
 		 get { } //Length: 80
-		[FreeFunction("GUIEvent::SetType", HasExplicitThis = True)]
 		 set { } //Length: 88
 	}
 
@@ -191,11 +170,8 @@ public sealed class Event
 
 	public Event(int displayIndex) { }
 
-	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEngine.UIElementsModule"})]
 	internal void CopyFrom(Event e) { }
 
-	[FreeFunction("GUIEvent::CopyFromPtr", IsThreadSafe = True, HasExplicitThis = True)]
-	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEngine.UIElementsModule"})]
 	internal void CopyFromPtr(nint ptr) { }
 
 	private static void CopyFromPtr_Injected(nint _unity_self, nint ptr) { }
@@ -222,7 +198,6 @@ public sealed class Event
 
 	public bool get_command() { }
 
-	[FreeFunction("GUIEvent::GetCommandName", HasExplicitThis = True)]
 	public string get_commandName() { }
 
 	private static void get_commandName_Injected(nint _unity_self, out ManagedSpanWrapper ret) { }
@@ -245,7 +220,6 @@ public sealed class Event
 
 	private static KeyCode get_Internal_keyCode_Injected(nint _unity_self) { }
 
-	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEngine.UIElementsModule"})]
 	internal bool get_isDirectManipulationDevice() { }
 
 	public bool get_isKey() { }
@@ -292,15 +266,12 @@ public sealed class Event
 
 	private static float get_twist_Injected(nint _unity_self) { }
 
-	[FreeFunction("GUIEvent::GetType", HasExplicitThis = True)]
 	public EventType get_type() { }
 
 	private static EventType get_type_Injected(nint _unity_self) { }
 
-	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEngine.UIElementsModule", "UnityEngine.InputForUIModule"})]
 	internal static int GetDoubleClickTime() { }
 
-	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEngine.InputForUIModule"})]
 	internal static void GetEventAtIndex(int index, Event outEvent) { }
 
 	private static void GetEventAtIndex_Injected(int index, nint outEvent) { }
@@ -309,23 +280,18 @@ public sealed class Event
 
 	public override int GetHashCode() { }
 
-	[FreeFunction("GUIEvent::GetTypeForControl", HasExplicitThis = True)]
 	public EventType GetTypeForControl(int controlID) { }
 
 	private static EventType GetTypeForControl_Injected(nint _unity_self, int controlID) { }
 
-	[FreeFunction("GUIEvent::Internal_Create", IsThreadSafe = True)]
 	private static nint Internal_Create(int displayIndex) { }
 
-	[FreeFunction("GUIEvent::Internal_Destroy", IsThreadSafe = True)]
 	private static void Internal_Destroy(nint ptr) { }
 
-	[RequiredByNativeCode]
 	internal static void Internal_MakeMasterEventCurrent(int displayIndex) { }
 
 	private static void Internal_SetNativeEvent(nint ptr) { }
 
-	[NativeMethod("Use")]
 	private void Internal_Use() { }
 
 	private static void Internal_Use_Injected(nint _unity_self) { }
@@ -334,7 +300,6 @@ public sealed class Event
 
 	private static bool PopEvent_Injected(nint outEvent) { }
 
-	[FreeFunction("GUIEvent::SetCommandName", HasExplicitThis = True)]
 	public void set_commandName(string value) { }
 
 	private static void set_commandName_Injected(nint _unity_self, ref ManagedSpanWrapper value) { }
@@ -353,7 +318,6 @@ public sealed class Event
 
 	private static void set_mousePosition_Injected(nint _unity_self, in Vector2 value) { }
 
-	[FreeFunction("GUIEvent::SetType", HasExplicitThis = True)]
 	public void set_type(EventType value) { }
 
 	private static void set_type_Injected(nint _unity_self, EventType value) { }

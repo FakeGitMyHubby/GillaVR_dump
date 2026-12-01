@@ -1,6 +1,6 @@
 namespace SouthPointe.Serialization.MessagePack;
 
-public class DynamicDictionaryHandler : IEquatable<T>
+public class DynamicDictionaryHandler : T
 {
 	private readonly Type type; //Field offset: 0x10
 	private readonly ITypeHandler keyHandler; //Field offset: 0x18

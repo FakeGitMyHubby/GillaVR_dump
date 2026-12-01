@@ -1,6 +1,6 @@
 namespace System.Runtime.Remoting.Activation;
 
-internal class AppDomainLevelActivator : T1
+internal class AppDomainLevelActivator : IDictionary<TKey, TValue>
 {
 	private string _activationUrl; //Field offset: 0x10
 	private IActivator _next; //Field offset: 0x18

@@ -1,7 +1,6 @@
 namespace Fusion;
 
-[IsReadOnly]
-public struct MetaConstant90 : T
+public struct MetaConstant90 : NativeList<LODGroupUpdateBatch>
 {
 
 	public int ExpectedSize

@@ -2,7 +2,6 @@ namespace System.Diagnostics;
 
 internal static class TraceInternal
 {
-	[ThreadStatic]
 	private static int indentLevel; //Field offset: 0x80000000
 	private static string appName; //Field offset: 0x0
 	private static TraceListenerCollection listeners; //Field offset: 0x8

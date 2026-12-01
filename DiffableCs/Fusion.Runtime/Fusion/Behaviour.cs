@@ -1,7 +1,6 @@
 namespace Fusion;
 
-[ScriptHelp]
-public abstract class Behaviour : MonoBehaviour, Action<JoinLobbyResult>, T
+public abstract class Behaviour : MonoBehaviour, T, IPropertyBag<BoundsInt>
 {
 	private const string NameUnavailable = null; //Field offset: 0x0
 	private const string NameDestroyed = null; //Field offset: 0x0

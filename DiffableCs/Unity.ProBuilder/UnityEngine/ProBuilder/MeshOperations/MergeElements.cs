@@ -2,7 +2,6 @@ namespace UnityEngine.ProBuilder.MeshOperations;
 
 public static class MergeElements
 {
-	[CompilerGenerated]
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
@@ -34,7 +33,6 @@ public static class MergeElements
 
 	}
 
-	[CompilerGenerated]
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0

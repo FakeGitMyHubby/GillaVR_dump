@@ -1,10 +1,8 @@
 namespace System.Security.Policy;
 
-[ComVisible(True)]
-[MonoTODO("Serialization format not compatible with .NET")]
-public sealed class Evidence : T, T
+public sealed class Evidence : IConstructor<TextAutoSize>, T
 {
-	internal class StreamTokenReader : T
+	internal class StreamTokenReader : IConstructor<StylePropertyName>
 	{
 		internal StreamReader _in; //Field offset: 0x10
 		internal int _numCharRead; //Field offset: 0x18
@@ -26,7 +24,6 @@ public sealed class Evidence : T, T
 	private ArrayList hostEvidenceList; //Field offset: 0x18
 	private ArrayList assemblyEvidenceList; //Field offset: 0x20
 
-	[Obsolete]
 	public int Count
 	{
 		 get { } //Length: 92
@@ -44,7 +41,6 @@ public sealed class Evidence : T, T
 
 	public Evidence() { }
 
-	[Obsolete]
 	public void CopyTo(Array array, int index) { }
 
 	public int get_Count() { }
@@ -53,7 +49,6 @@ public sealed class Evidence : T, T
 
 	public object get_SyncRoot() { }
 
-	[Obsolete]
 	public IEnumerator GetEnumerator() { }
 
 }

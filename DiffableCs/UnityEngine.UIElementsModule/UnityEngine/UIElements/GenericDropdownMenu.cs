@@ -45,19 +45,14 @@ public class GenericDropdownMenu : AbstractGenericMenu
 	private float m_ContentWidth; //Field offset: 0x60
 	private bool m_FitContentWidth; //Field offset: 0x64
 	private bool m_ShownAboveTarget; //Field offset: 0x65
-	[CompilerGenerated]
 	private bool <isSingleSelectionDropdown>k__BackingField; //Field offset: 0x66
-	[CompilerGenerated]
 	private bool <closeOnParentResize>k__BackingField; //Field offset: 0x67
-	[CompilerGenerated]
 	private Action onClose; //Field offset: 0x68
 	private Vector2 m_MousePosition; //Field offset: 0x70
 
 	internal bool closeOnParentResize
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		 set { } //Length: 8
 	}
 
@@ -68,9 +63,7 @@ public class GenericDropdownMenu : AbstractGenericMenu
 
 	internal bool isSingleSelectionDropdown
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		 set { } //Length: 8
 	}
 
@@ -78,10 +71,8 @@ public class GenericDropdownMenu : AbstractGenericMenu
 
 	public GenericDropdownMenu() { }
 
-	[CompilerGenerated]
 	private void <Apply>g__UpdateSelectionDown|56_0(int newIndex, ref <>c__DisplayClass56_0 unnamed_param_1) { }
 
-	[CompilerGenerated]
 	private void <Apply>g__UpdateSelectionUp|56_1(int newIndex, ref <>c__DisplayClass56_0 unnamed_param_1) { }
 
 	private bool Apply(KeyboardNavigationOperation op) { }
@@ -92,12 +83,10 @@ public class GenericDropdownMenu : AbstractGenericMenu
 
 	private void EnsureVisibilityInParent() { }
 
-	[CompilerGenerated]
 	internal bool get_closeOnParentResize() { }
 
 	public VisualElement get_contentContainer() { }
 
-	[CompilerGenerated]
 	internal bool get_isSingleSelectionDropdown() { }
 
 	private float GetLargestItemWidth() { }
@@ -126,10 +115,8 @@ public class GenericDropdownMenu : AbstractGenericMenu
 
 	private void OnTargetElementDetachFromPanel(DetachFromPanelEvent evt) { }
 
-	[CompilerGenerated]
 	internal void set_closeOnParentResize(bool value) { }
 
-	[CompilerGenerated]
 	internal void set_isSingleSelectionDropdown(bool value) { }
 
 	private void UpdateSelection(VisualElement target) { }

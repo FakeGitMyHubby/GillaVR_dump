@@ -2,14 +2,11 @@ namespace UnityEngine.Events;
 
 internal class InvokableCall : BaseInvokableCall
 {
-	[CompilerGenerated]
 	private UnityAction Delegate; //Field offset: 0x10
 
 	private event UnityAction Delegate
 	{
-		[CompilerGenerated]
 		 add { } //Length: 156
-		[CompilerGenerated]
 		 remove { } //Length: 156
 	}
 
@@ -17,7 +14,6 @@ internal class InvokableCall : BaseInvokableCall
 
 	public InvokableCall(UnityAction action) { }
 
-	[CompilerGenerated]
 	private void add_Delegate(UnityAction value) { }
 
 	public override bool Find(object targetObj, MethodInfo method) { }
@@ -26,7 +22,6 @@ internal class InvokableCall : BaseInvokableCall
 
 	public void Invoke() { }
 
-	[CompilerGenerated]
 	private void remove_Delegate(UnityAction value) { }
 
 }

@@ -1,6 +1,6 @@
 namespace System.Collections;
 
-public abstract class ReadOnlyCollectionBase : T, MessageType
+public abstract class ReadOnlyCollectionBase : T, IEnumerable<T>
 {
 	private ArrayList _list; //Field offset: 0x10
 

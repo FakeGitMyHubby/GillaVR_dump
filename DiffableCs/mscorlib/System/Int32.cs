@@ -1,7 +1,6 @@
 namespace System;
 
-[IsReadOnly]
-public struct int : T, K, T, PassData, T, TValue
+public struct int : T, HashMapHelper<T>, T, HashMapHelper<T>, T, HashMapHelper<T>
 {
 	private readonly int m_value; //Field offset: 0x0
 
@@ -11,7 +10,6 @@ public struct int : T, K, T, PassData, T, TValue
 
 	public override bool Equals(object obj) { }
 
-	[NonVersionable]
 	public bool Equals(int obj) { }
 
 	public override int GetHashCode() { }

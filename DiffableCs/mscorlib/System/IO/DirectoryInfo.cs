@@ -3,6 +3,8 @@ namespace System.IO;
 public sealed class DirectoryInfo : FileSystemInfo
 {
 
+	public DirectoryInfo(string path) { }
+
 	internal DirectoryInfo(string originalPath, string fullPath = null, string fileName = null, bool isNormalized = null) { }
 
 	private DirectoryInfo(SerializationInfo info, StreamingContext context) { }

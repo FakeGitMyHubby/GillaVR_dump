@@ -1,7 +1,6 @@
 namespace UnityEngine.Rendering;
 
-[UsedByNativeCode]
-public struct ShadowSplitData : T
+public struct ShadowSplitData : KeyValuePair<ValueTuple<__Canon, int, int>, __Canon>
 {
 	private struct CullShadowCastersContext
 	{
@@ -15,7 +14,6 @@ public struct ShadowSplitData : T
 
 	public static readonly int maximumCullingPlaneCount; //Field offset: 0x0
 	private int m_CullingPlaneCount; //Field offset: 0x0
-	[FixedBuffer(typeof(byte), 160)]
 	internal <m_CullingPlanes>e__FixedBuffer m_CullingPlanes; //Field offset: 0x4
 	private Vector4 m_CullingSphere; //Field offset: 0xA4
 	private float m_ShadowCascadeBlendCullingFactor; //Field offset: 0xB4

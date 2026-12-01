@@ -1,6 +1,5 @@
 namespace System.Runtime.InteropServices;
 
-[ComVisible(True)]
 public enum UnmanagedType : int
 {
 	Bool = null,

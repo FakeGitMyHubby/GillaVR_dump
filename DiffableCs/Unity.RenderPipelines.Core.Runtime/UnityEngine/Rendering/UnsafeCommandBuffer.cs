@@ -1,6 +1,6 @@
 namespace UnityEngine.Rendering;
 
-public class UnsafeCommandBuffer : BaseCommandBuffer, T, T7, T, T7
+public class UnsafeCommandBuffer : BaseCommandBuffer, IEquatable<TValue>, T, IEquatable<TKey>, T
 {
 
 	internal UnsafeCommandBuffer(CommandBuffer wrapped, RenderGraphPass executingPass, bool isAsync) { }

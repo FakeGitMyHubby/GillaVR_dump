@@ -2,7 +2,7 @@ namespace System.Reflection;
 
 public abstract class EventInfo : MemberInfo
 {
-	internal sealed class ResourceEnumerator : TKey, T
+	internal sealed class ResourceEnumerator : IElementReaderWriter<T>, T
 	{
 		private ResourceReader _reader; //Field offset: 0x10
 		private bool _currentIsValid; //Field offset: 0x18

@@ -1,6 +1,6 @@
 namespace UnityEngine.ProBuilder.KdTree;
 
-internal interface IKdTree`2 : IEquatable<InputControlScheme>, T
+internal interface IKdTree`2 : T, PlayFabRequestEvent<RegisterEventHubFunctionRequest>
 {
 
 	public int Count
@@ -8,25 +8,25 @@ internal interface IKdTree`2 : IEquatable<InputControlScheme>, T
 		 get { } //Length: 0
 	}
 
-	public bool Add(TKey[] point, TValue value) { }
+	public bool Add(T[] point, T value) { }
 
 	public void Clear() { }
 
-	public TKey[] FindValue(TValue value) { }
+	public T[] FindValue(T value) { }
 
-	public TValue FindValueAt(TKey[] point) { }
+	public T FindValueAt(T[] point) { }
 
 	public int get_Count() { }
 
-	public KdTreeNode<TKey, TValue>[] GetNearestNeighbours(TKey[] point, int count = null) { }
+	public KdTreeNode<T, T>[] GetNearestNeighbours(T[] point, int count = null) { }
 
-	public KdTreeNode<TKey, TValue>[] RadialSearch(TKey[] center, TKey radius, int count) { }
+	public KdTreeNode<T, T>[] RadialSearch(T[] center, T radius, int count) { }
 
-	public void RemoveAt(TKey[] point) { }
+	public void RemoveAt(T[] point) { }
 
-	public bool TryFindValue(TValue value, out TKey[] point) { }
+	public bool TryFindValue(T value, out T[] point) { }
 
-	public bool TryFindValueAt(TKey[] point, out TValue value) { }
+	public bool TryFindValueAt(T[] point, out T value) { }
 
 }
 

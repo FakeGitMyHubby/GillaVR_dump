@@ -1,11 +1,10 @@
 namespace Photon.Client;
 
-public class SocketTcp : PhotonSocket, IEnumerable<KeyValue<TKey, TValue>>
+public class SocketTcp : PhotonSocket, T
 {
 	private Socket sock; //Field offset: 0x60
 	private readonly object syncer; //Field offset: 0x68
 
-	[Preserve]
 	public SocketTcp(PeerBase npeer) { }
 
 	public override bool Connect() { }

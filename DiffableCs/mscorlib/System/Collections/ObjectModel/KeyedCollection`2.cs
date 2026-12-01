@@ -1,61 +1,58 @@
 namespace System.Collections.ObjectModel;
 
-[DebuggerDisplay("Count = {Count}")]
-[DebuggerTypeProxy(typeof(CollectionDebugView`1))]
-[DefaultMember("Item")]
 public abstract class KeyedCollection`2
 {
-	private readonly IEqualityComparer<TKey> comparer; //Field offset: 0x0
-	private Dictionary<TKey, TItem> dict; //Field offset: 0x0
+	private readonly IEqualityComparer<T> comparer; //Field offset: 0x0
+	private Dictionary<T, T> dict; //Field offset: 0x0
 	private int keyCount; //Field offset: 0x0
 	private readonly int threshold; //Field offset: 0x0
 
-	protected IDictionary<TKey, TItem> Dictionary
+	protected IDictionary<T, T> Dictionary
 	{
 		 get { } //Length: 8
 	}
 
-	public TItem Item
+	public T Item
 	{
 		 get { } //Length: 168
 	}
 
-	private List<TItem> Items
+	private List<T> Items
 	{
 		 get { } //Length: 116
 	}
 
 	protected KeyedCollection`2() { }
 
-	protected KeyedCollection`2(IEqualityComparer<TKey> comparer) { }
+	protected KeyedCollection`2(IEqualityComparer<T> comparer) { }
 
-	protected KeyedCollection`2(IEqualityComparer<TKey> comparer, int dictionaryCreationThreshold) { }
+	protected KeyedCollection`2(IEqualityComparer<T> comparer, int dictionaryCreationThreshold) { }
 
-	private void AddKey(TKey key, TItem item) { }
+	private void AddKey(T key, T item) { }
 
 	protected override void ClearItems() { }
 
-	public bool Contains(TKey key) { }
+	public bool Contains(T key) { }
 
 	private void CreateDictionary() { }
 
-	protected IDictionary<TKey, TItem> get_Dictionary() { }
+	protected IDictionary<T, T> get_Dictionary() { }
 
-	public TItem get_Item(TKey key) { }
+	public T get_Item(T key) { }
 
-	private List<TItem> get_Items() { }
+	private List<T> get_Items() { }
 
-	protected abstract TKey GetKeyForItem(TItem item) { }
+	protected abstract T GetKeyForItem(T item) { }
 
-	protected override void InsertItem(int index, TItem item) { }
+	protected override void InsertItem(int index, T item) { }
 
 	protected override void RemoveItem(int index) { }
 
-	private void RemoveKey(TKey key) { }
+	private void RemoveKey(T key) { }
 
-	protected override void SetItem(int index, TItem item) { }
+	protected override void SetItem(int index, T item) { }
 
-	public bool TryGetValue(TKey key, out TItem item) { }
+	public bool TryGetValue(T key, out T item) { }
 
 }
 

@@ -1,6 +1,6 @@
 namespace SouthPointe.Serialization.MessagePack;
 
-public class CamelCaseNamingStrategy : IEquatable<T>
+public class CamelCaseNamingStrategy : T
 {
 
 	public CamelCaseNamingStrategy() { }

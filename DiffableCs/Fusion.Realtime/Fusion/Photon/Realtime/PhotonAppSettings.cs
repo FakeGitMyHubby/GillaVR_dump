@@ -1,10 +1,7 @@
 namespace Fusion.Photon.Realtime;
 
-[CreateAssetMenu(menuName = "Fusion/Photon Application Settings", fileName = "PhotonAppSettings")]
-[FusionGlobalScriptableObject("Assets/Photon/Fusion/Resources/PhotonAppSettings.asset")]
 public class PhotonAppSettings
 {
-	[InlineHelp]
 	public FusionAppSettings AppSettings; //Field offset: 0x20
 
 	public static PhotonAppSettings Global

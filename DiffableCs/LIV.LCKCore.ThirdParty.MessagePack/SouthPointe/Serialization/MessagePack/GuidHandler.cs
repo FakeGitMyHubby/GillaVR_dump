@@ -1,6 +1,6 @@
 namespace SouthPointe.Serialization.MessagePack;
 
-public class GuidHandler : IEquatable<T>
+public class GuidHandler : T
 {
 	private readonly SerializationContext context; //Field offset: 0x10
 	private ITypeHandler binaryHandler; //Field offset: 0x18

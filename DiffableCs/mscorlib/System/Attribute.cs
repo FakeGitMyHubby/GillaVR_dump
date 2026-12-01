@@ -1,6 +1,5 @@
 namespace System;
 
-[AttributeUsage(32767, Inherited = True, AllowMultiple = False)]
 public abstract class Attribute
 {
 

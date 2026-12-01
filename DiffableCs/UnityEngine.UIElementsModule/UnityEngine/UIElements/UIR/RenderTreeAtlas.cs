@@ -2,7 +2,6 @@ namespace UnityEngine.UIElements.UIR;
 
 internal static class RenderTreeAtlas
 {
-	[Flags]
 	internal enum AllowedClasses : int
 	{
 		Clipping = null,

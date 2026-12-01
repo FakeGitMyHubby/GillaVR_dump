@@ -1,6 +1,6 @@
 namespace UnityEngine.UIElements;
 
-public struct StyleTextAutoSize : T2, T
+public struct StyleTextAutoSize : IEnumerator<TResult2>, T
 {
 	private StyleKeyword m_Keyword; //Field offset: 0x0
 	private TextAutoSize m_Value; //Field offset: 0x4

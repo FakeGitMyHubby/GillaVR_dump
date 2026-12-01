@@ -1,22 +1,11 @@
 namespace UnityEngine.TextCore;
 
-[UsedByNativeCode]
-public struct GlyphMetrics : T
+public struct GlyphMetrics : PlayFabRequestEvent<RedeemCouponRequest>
 {
-	[NativeName("width")]
-	[SerializeField]
 	private float m_Width; //Field offset: 0x0
-	[NativeName("height")]
-	[SerializeField]
 	private float m_Height; //Field offset: 0x4
-	[NativeName("horizontalBearingX")]
-	[SerializeField]
 	private float m_HorizontalBearingX; //Field offset: 0x8
-	[NativeName("horizontalBearingY")]
-	[SerializeField]
 	private float m_HorizontalBearingY; //Field offset: 0xC
-	[NativeName("horizontalAdvance")]
-	[SerializeField]
 	private float m_HorizontalAdvance; //Field offset: 0x10
 
 	public float height

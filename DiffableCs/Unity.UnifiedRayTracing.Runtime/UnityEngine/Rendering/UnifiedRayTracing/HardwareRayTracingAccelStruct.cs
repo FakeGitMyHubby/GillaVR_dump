@@ -1,8 +1,7 @@
 namespace UnityEngine.Rendering.UnifiedRayTracing;
 
-internal sealed class HardwareRayTracingAccelStruct : IEnumerator<VisualTreeAsset>, T
+internal sealed class HardwareRayTracingAccelStruct : T, PlayFabRequestEvent<DeleteInventoryCollectionRequest>
 {
-	[CompilerGenerated]
 	private readonly RayTracingAccelerationStructure <accelStruct>k__BackingField; //Field offset: 0x10
 	private readonly RayTracingAccelerationStructureBuildFlags m_BuildFlags; //Field offset: 0x18
 	private readonly Dictionary<int, Mesh> m_Meshes; //Field offset: 0x20
@@ -10,7 +9,6 @@ internal sealed class HardwareRayTracingAccelStruct : IEnumerator<VisualTreeAsse
 
 	public RayTracingAccelerationStructure accelStruct
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
 	}
 
@@ -20,14 +18,12 @@ internal sealed class HardwareRayTracingAccelStruct : IEnumerator<VisualTreeAsse
 
 	public void Build(CommandBuffer cmd, GraphicsBuffer scratchBuffer) { }
 
-	[Conditional("UNITY_ASSERTIONS")]
 	private void CheckInstanceHandleIsValid(int instanceHandle) { }
 
 	public void ClearInstances() { }
 
 	public void Dispose() { }
 
-	[CompilerGenerated]
 	public RayTracingAccelerationStructure get_accelStruct() { }
 
 	public ulong GetBuildScratchBufferRequiredSizeInBytes() { }

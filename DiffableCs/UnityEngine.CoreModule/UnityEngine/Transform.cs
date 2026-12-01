@@ -1,10 +1,6 @@
 namespace UnityEngine;
 
-[NativeHeader("Configuration/UnityConfigure.h")]
-[NativeHeader("Runtime/Transform/ScriptBindings/TransformScriptBindings.h")]
-[NativeHeader("Runtime/Transform/Transform.h")]
-[RequiredByNativeCode]
-public class Transform : Component, AlignOfHelper<UnsafeList<EmbeddedLODBuffer>>
+public class Transform : Component, T
 {
 	public delegate ReapplyDrivenProperties
 	{
@@ -18,7 +14,6 @@ public class Transform : Component, AlignOfHelper<UnsafeList<EmbeddedLODBuffer>>
 
 	public int childCount
 	{
-		[NativeMethod("GetChildrenCount")]
 		 get { } //Length: 112
 	}
 
@@ -33,7 +28,6 @@ public class Transform : Component, AlignOfHelper<UnsafeList<EmbeddedLODBuffer>>
 		 get { } //Length: 124
 	}
 
-	[NativeProperty("HasChangedDeprecated")]
 	public bool hasChanged
 	{
 		 get { } //Length: 112
@@ -71,7 +65,6 @@ public class Transform : Component, AlignOfHelper<UnsafeList<EmbeddedLODBuffer>>
 
 	public Vector3 lossyScale
 	{
-		[NativeMethod("GetWorldScaleLossy")]
 		 get { } //Length: 144
 	}
 
@@ -123,12 +116,10 @@ public class Transform : Component, AlignOfHelper<UnsafeList<EmbeddedLODBuffer>>
 
 	public Transform Find(string n) { }
 
-	[FreeFunction(HasExplicitThis = True)]
 	private Transform FindRelativeTransformWithPath(string path, bool isActiveOnly) { }
 
 	private static nint FindRelativeTransformWithPath_Injected(nint _unity_self, ref ManagedSpanWrapper path, bool isActiveOnly) { }
 
-	[NativeMethod("GetChildrenCount")]
 	public int get_childCount() { }
 
 	private static int get_childCount_Injected(nint _unity_self) { }
@@ -159,7 +150,6 @@ public class Transform : Component, AlignOfHelper<UnsafeList<EmbeddedLODBuffer>>
 
 	private static void get_localToWorldMatrix_Injected(nint _unity_self, out Matrix4x4 ret) { }
 
-	[NativeMethod("GetWorldScaleLossy")]
 	public Vector3 get_lossyScale() { }
 
 	private static void get_lossyScale_Injected(nint _unity_self, out Vector3 ret) { }
@@ -186,7 +176,6 @@ public class Transform : Component, AlignOfHelper<UnsafeList<EmbeddedLODBuffer>>
 
 	private static void get_worldToLocalMatrix_Injected(nint _unity_self, out Matrix4x4 ret) { }
 
-	[FreeFunction("GetChild", HasExplicitThis = True, ThrowsException = True)]
 	public Transform GetChild(int index) { }
 
 	private static nint GetChild_Injected(nint _unity_self, int index) { }
@@ -209,7 +198,6 @@ public class Transform : Component, AlignOfHelper<UnsafeList<EmbeddedLODBuffer>>
 
 	private static int GetSiblingIndex_Injected(nint _unity_self) { }
 
-	[FreeFunction("Internal_LookAt", HasExplicitThis = True)]
 	private void Internal_LookAt(Vector3 worldPosition, Vector3 worldUp) { }
 
 	private static void Internal_LookAt_Injected(nint _unity_self, in Vector3 worldPosition, in Vector3 worldUp) { }
@@ -226,20 +214,20 @@ public class Transform : Component, AlignOfHelper<UnsafeList<EmbeddedLODBuffer>>
 
 	private static void InverseTransformVector_Injected(nint _unity_self, in Vector3 vector, out Vector3 ret) { }
 
-	[FreeFunction("Internal_IsChildOrSameAsOtherTransform", HasExplicitThis = True)]
 	public bool IsChildOf(Transform parent) { }
 
 	private static bool IsChildOf_Injected(nint _unity_self, nint parent) { }
 
 	public void LookAt(Vector3 worldPosition) { }
 
-	public void Rotate(float xAngle, float yAngle, float zAngle, Space relativeTo) { }
-
 	public void Rotate(Vector3 eulers, Space relativeTo) { }
+
+	public void Rotate(Vector3 axis, float angle, Space relativeTo) { }
+
+	public void Rotate(float xAngle, float yAngle, float zAngle, Space relativeTo) { }
 
 	public void RotateAround(Vector3 point, Vector3 axis, float angle) { }
 
-	[NativeMethod("RotateAround")]
 	internal void RotateAroundInternal(Vector3 axis, float angle) { }
 
 	private static void RotateAroundInternal_Injected(nint _unity_self, in Vector3 axis, float angle) { }
@@ -288,7 +276,6 @@ public class Transform : Component, AlignOfHelper<UnsafeList<EmbeddedLODBuffer>>
 
 	private static void SetLocalPositionAndRotation_Injected(nint _unity_self, in Vector3 localPosition, in Quaternion localRotation) { }
 
-	[FreeFunction("SetParent", HasExplicitThis = True)]
 	public void SetParent(Transform parent, bool worldPositionStays) { }
 
 	public void SetParent(Transform p) { }

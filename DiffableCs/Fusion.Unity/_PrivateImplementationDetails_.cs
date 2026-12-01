@@ -1,6 +1,5 @@
 //Type is in global namespace
 
-[CompilerGenerated]
 internal sealed class <PrivateImplementationDetails>
 {
 	internal struct __StaticArrayInitTypeSize=16
@@ -13,7 +12,6 @@ internal sealed class <PrivateImplementationDetails>
 
 	}
 
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass4_2`1
 	{
 		public T option; //Field offset: 0x0

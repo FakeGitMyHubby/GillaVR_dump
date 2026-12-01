@@ -7,29 +7,21 @@ public class XmlSchemaRedefine : XmlSchemaExternal
 	private XmlSchemaObjectTable types; //Field offset: 0x78
 	private XmlSchemaObjectTable groups; //Field offset: 0x80
 
-	[XmlIgnore]
 	public XmlSchemaObjectTable AttributeGroups
 	{
 		 get { } //Length: 8
 	}
 
-	[XmlIgnore]
 	public XmlSchemaObjectTable Groups
 	{
 		 get { } //Length: 8
 	}
 
-	[XmlElement("annotation", typeof(XmlSchemaAnnotation))]
-	[XmlElement("complexType", typeof(XmlSchemaComplexType))]
-	[XmlElement("group", typeof(XmlSchemaGroup))]
-	[XmlElement("simpleType", typeof(XmlSchemaSimpleType))]
-	[XmlElement("attributeGroup", typeof(XmlSchemaAttributeGroup))]
 	public XmlSchemaObjectCollection Items
 	{
 		 get { } //Length: 8
 	}
 
-	[XmlIgnore]
 	public XmlSchemaObjectTable SchemaTypes
 	{
 		 get { } //Length: 8

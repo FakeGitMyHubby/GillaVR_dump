@@ -2,8 +2,7 @@ namespace UnityEngine.InputSystem;
 
 public abstract class InputProcessor
 {
-	[CompilerGenerated]
-	private sealed class <Parse>d__34 : T11, T, T11, T, T12
+	private sealed class <Parse>d__34 : T, IEquatable<ShadowSplitData>, T, IEquatable<float>, T
 	{
 		private int <>1__state; //Field offset: 0x10
 		private ParsedPathComponent <>2__current; //Field offset: 0x18
@@ -14,37 +13,28 @@ public abstract class InputProcessor
 
 		private ParsedPathComponent System.Collections.Generic.IEnumerator<UnityEngine.InputSystem.InputControlPath.ParsedPathComponent>.Current
 		{
-			[DebuggerHidden]
 			 get { } //Length: 16
 		}
 
 		private object System.Collections.IEnumerator.Current
 		{
-			[DebuggerHidden]
 			 get { } //Length: 100
 		}
 
-		[DebuggerHidden]
 		public <Parse>d__34(int <>1__state) { }
 
 		private bool MoveNext() { }
 
-		[DebuggerHidden]
 		private IEnumerator<ParsedPathComponent> System.Collections.Generic.IEnumerable<UnityEngine.InputSystem.InputControlPath.ParsedPathComponent>.GetEnumerator() { }
 
-		[DebuggerHidden]
 		private ParsedPathComponent System.Collections.Generic.IEnumerator<UnityEngine.InputSystem.InputControlPath.ParsedPathComponent>.get_Current() { }
 
-		[DebuggerHidden]
 		private IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
 
-		[DebuggerHidden]
 		private object System.Collections.IEnumerator.get_Current() { }
 
-		[DebuggerHidden]
 		private void System.Collections.IEnumerator.Reset() { }
 
-		[DebuggerHidden]
 		private void System.IDisposable.Dispose() { }
 
 	}

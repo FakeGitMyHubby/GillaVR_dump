@@ -1,8 +1,6 @@
 namespace System.Drawing;
 
-[DebuggerDisplay("{NameAndARGBValue}")]
-[IsReadOnly]
-public struct Color : IEquatable<T>
+public struct Color : T
 {
 	private readonly string name; //Field offset: 0x0
 	private readonly long value; //Field offset: 0x8

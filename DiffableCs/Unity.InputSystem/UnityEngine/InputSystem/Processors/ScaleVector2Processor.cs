@@ -2,9 +2,7 @@ namespace UnityEngine.InputSystem.Processors;
 
 public class ScaleVector2Processor
 {
-	[Tooltip("Scale factor to multiply the incoming Vector2's X component by.")]
 	public float x; //Field offset: 0x10
-	[Tooltip("Scale factor to multiply the incoming Vector2's Y component by.")]
 	public float y; //Field offset: 0x14
 
 	public ScaleVector2Processor() { }

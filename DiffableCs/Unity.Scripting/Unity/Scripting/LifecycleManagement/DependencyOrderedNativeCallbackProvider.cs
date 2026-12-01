@@ -1,8 +1,6 @@
 namespace Unity.Scripting.LifecycleManagement;
 
-[Nullable(0)]
-[NullableContext(1)]
-internal class DependencyOrderedNativeCallbackProvider : T
+internal class DependencyOrderedNativeCallbackProvider : PlayFabRequestEvent<LinkAppleRequest>
 {
 	private readonly Dictionary<string, SortedSubsystemGroup<DelegateWithContext<LifecycleNativeDelegate>, DelegateWithContext<LifecycleNativeDelegate>>> _nativeLifecycleEventHandlers; //Field offset: 0x10
 

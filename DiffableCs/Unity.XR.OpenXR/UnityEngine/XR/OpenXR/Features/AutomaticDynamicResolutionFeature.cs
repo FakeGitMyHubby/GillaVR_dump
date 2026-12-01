@@ -9,14 +9,9 @@ public class AutomaticDynamicResolutionFeature : OpenXRFeature
 	internal const string k_DynamicResolutionFeatureId = null; //Field offset: 0x0
 	internal const float k_InitialMinResolutionScalar = null; //Field offset: 0x0
 	internal const float k_InitialMaxResolutionScalar = null; //Field offset: 0x0
-	[CompilerGenerated]
 	private static bool <usingSuggestedResolutionScale>k__BackingField; //Field offset: 0x0
 	private const string k_Library = null; //Field offset: 0x0
-	[SerializeField]
-	[Tooltip("Select the minimum resolution scalar.")]
 	internal float m_MinResolutionScalar; //Field offset: 0x6C
-	[SerializeField]
-	[Tooltip("Select the maximum resolution scalar.")]
 	internal float m_MaxResolutionScalar; //Field offset: 0x70
 
 	public float maxResolutionScalar
@@ -33,9 +28,7 @@ public class AutomaticDynamicResolutionFeature : OpenXRFeature
 
 	public static bool usingSuggestedResolutionScale
 	{
-		[CompilerGenerated]
 		 get { } //Length: 88
-		[CompilerGenerated]
 		private set { } //Length: 96
 	}
 
@@ -47,7 +40,6 @@ public class AutomaticDynamicResolutionFeature : OpenXRFeature
 
 	public float get_minResolutionScalar() { }
 
-	[CompilerGenerated]
 	public static bool get_usingSuggestedResolutionScale() { }
 
 	private static bool Internal_IsAutomaticDynamicResolutionScalingSupported() { }
@@ -64,7 +56,6 @@ public class AutomaticDynamicResolutionFeature : OpenXRFeature
 
 	private void set_minResolutionScalar(float value) { }
 
-	[CompilerGenerated]
 	private static void set_usingSuggestedResolutionScale(bool value) { }
 
 	public static void SetUsingSuggestedResolutionScale(bool usingSuggestedScale) { }

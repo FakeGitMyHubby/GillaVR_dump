@@ -1,7 +1,5 @@
 namespace UnityEngine.TextCore.LowLevel;
 
-[Flags]
-[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEngine.TextCoreTextEngineModule"})]
 internal enum GlyphRasterModes : int
 {
 	RASTER_MODE_8BIT = null,

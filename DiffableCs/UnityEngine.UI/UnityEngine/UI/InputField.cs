@@ -1,11 +1,8 @@
 namespace UnityEngine.UI;
 
-[AddComponentMenu("UI (Canvas)/Legacy/Input Field", 103)]
-[UGUIHelpURL("InputField")]
-public class InputField : Selectable, T, IEnumerable<T>, T, IEnumerable<TKey>, T, IEnumerable<TProfileId>, T, IEnumerable<TValue>, T
+public class InputField : Selectable, LowLevelListWithIList<Task>, T, LowLevelList<T>, T, ManagedObjectStore<GCHandle>, T, ManagedObjectStore<LayoutBaselineFunction>, T, ManagedObjectStore<LayoutMeasureFunction>
 {
-	[CompilerGenerated]
-	private sealed class <CaretBlink>d__172 : T, IEnumerable<T>, T
+	private sealed class <CaretBlink>d__172 : LowLevelListWithIList<V>, T, LowLevelListWithIList<V>
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -13,31 +10,24 @@ public class InputField : Selectable, T, IEnumerable<T>, T, IEnumerable<TKey>, T
 
 		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
-			[DebuggerHidden]
 			 get { } //Length: 8
 		}
 
 		private object System.Collections.IEnumerator.Current
 		{
-			[DebuggerHidden]
 			 get { } //Length: 8
 		}
 
-		[DebuggerHidden]
 		public <CaretBlink>d__172(int <>1__state) { }
 
 		private bool MoveNext() { }
 
-		[DebuggerHidden]
 		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
-		[DebuggerHidden]
 		private object System.Collections.IEnumerator.get_Current() { }
 
-		[DebuggerHidden]
 		private void System.Collections.IEnumerator.Reset() { }
 
-		[DebuggerHidden]
 		private void System.IDisposable.Dispose() { }
 
 	}
@@ -137,68 +127,27 @@ public class InputField : Selectable, T, IEnumerable<T>, T, IEnumerable<TKey>, T
 	private static bool s_IsQuestDeviceEvaluated; //Field offset: 0x8
 	private static bool s_IsQuestDevice; //Field offset: 0x9
 	protected TouchScreenKeyboard m_Keyboard; //Field offset: 0x100
-	[FormerlySerializedAs("text")]
-	[SerializeField]
 	protected Text m_TextComponent; //Field offset: 0x108
-	[SerializeField]
 	protected Graphic m_Placeholder; //Field offset: 0x110
-	[SerializeField]
 	private ContentType m_ContentType; //Field offset: 0x118
-	[FormerlySerializedAs("inputType")]
-	[SerializeField]
 	private InputType m_InputType; //Field offset: 0x11C
-	[FormerlySerializedAs("asteriskChar")]
-	[SerializeField]
 	private char m_AsteriskChar; //Field offset: 0x120
-	[FormerlySerializedAs("keyboardType")]
-	[SerializeField]
 	private TouchScreenKeyboardType m_KeyboardType; //Field offset: 0x124
-	[SerializeField]
 	private LineType m_LineType; //Field offset: 0x128
-	[FormerlySerializedAs("hideMobileInput")]
-	[SerializeField]
 	private bool m_HideMobileInput; //Field offset: 0x12C
-	[FormerlySerializedAs("validation")]
-	[SerializeField]
 	private CharacterValidation m_CharacterValidation; //Field offset: 0x130
-	[FormerlySerializedAs("characterLimit")]
-	[SerializeField]
 	private int m_CharacterLimit; //Field offset: 0x134
-	[FormerlySerializedAs("onSubmit")]
-	[FormerlySerializedAs("m_OnSubmit")]
-	[FormerlySerializedAs("m_EndEdit")]
-	[FormerlySerializedAs("m_OnEndEdit")]
-	[SerializeField]
 	private SubmitEvent m_OnSubmit; //Field offset: 0x138
-	[SerializeField]
 	private EndEditEvent m_OnDidEndEdit; //Field offset: 0x140
-	[FormerlySerializedAs("onValueChange")]
-	[FormerlySerializedAs("m_OnValueChange")]
-	[SerializeField]
 	private OnChangeEvent m_OnValueChanged; //Field offset: 0x148
-	[FormerlySerializedAs("onValidateInput")]
-	[SerializeField]
 	private OnValidateInput m_OnValidateInput; //Field offset: 0x150
-	[FormerlySerializedAs("selectionColor")]
-	[SerializeField]
 	private Color m_CaretColor; //Field offset: 0x158
-	[SerializeField]
 	private bool m_CustomCaretColor; //Field offset: 0x168
-	[SerializeField]
 	private Color m_SelectionColor; //Field offset: 0x16C
-	[FormerlySerializedAs("mValue")]
-	[Multiline]
-	[SerializeField]
 	protected string m_Text; //Field offset: 0x180
-	[Range(0, 4)]
-	[SerializeField]
 	private float m_CaretBlinkRate; //Field offset: 0x188
-	[Range(1, 5)]
-	[SerializeField]
 	private int m_CaretWidth; //Field offset: 0x18C
-	[SerializeField]
 	private bool m_ReadOnly; //Field offset: 0x190
-	[SerializeField]
 	private bool m_ShouldActivateOnSelect; //Field offset: 0x191
 	protected int m_CaretPosition; //Field offset: 0x194
 	protected int m_CaretSelectPosition; //Field offset: 0x198
@@ -394,7 +343,6 @@ public class InputField : Selectable, T, IEnumerable<T>, T, IEnumerable<TKey>, T
 		 set { } //Length: 88
 	}
 
-	[Obsolete("onValueChange has been renamed to onValueChanged")]
 	public OnChangeEvent onValueChange
 	{
 		 get { } //Length: 8
@@ -503,7 +451,6 @@ public class InputField : Selectable, T, IEnumerable<T>, T, IEnumerable<TKey>, T
 
 	public virtual void CalculateLayoutInputVertical() { }
 
-	[IteratorStateMachine(typeof(<CaretBlink>d__172))]
 	private IEnumerator CaretBlink() { }
 
 	protected void ClampPos(ref int pos) { }
@@ -662,7 +609,6 @@ public class InputField : Selectable, T, IEnumerable<T>, T, IEnumerable<TKey>, T
 
 	private bool MayDrag(PointerEventData eventData) { }
 
-	[IteratorStateMachine(typeof(<MouseDragOutsideRect>d__196))]
 	private IEnumerator MouseDragOutsideRect(PointerEventData eventData) { }
 
 	private void MoveDown(bool shift) { }
@@ -713,7 +659,6 @@ public class InputField : Selectable, T, IEnumerable<T>, T, IEnumerable<TKey>, T
 
 	public virtual void Rebuild(CanvasUpdate update) { }
 
-	[Obsolete("This function is no longer used. Please use RectTransformUtility.ScreenPointToLocalPointInRectangle() instead.")]
 	public Vector2 ScreenToLocal(Vector2 screen) { }
 
 	protected void SelectAll() { }

@@ -2,7 +2,6 @@ namespace Photon.Realtime;
 
 public class RegionHandler
 {
-	[CompilerGenerated]
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
@@ -19,7 +18,6 @@ public class RegionHandler
 
 	}
 
-	[CompilerGenerated]
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
@@ -35,9 +33,7 @@ public class RegionHandler
 
 	public static Type PingImplementation; //Field offset: 0x0
 	protected internal static ushort UdpPortToPing; //Field offset: 0x8
-	[CompilerGenerated]
 	private List<Region> <EnabledRegions>k__BackingField; //Field offset: 0x10
-	[CompilerGenerated]
 	private string <AvailableRegionCodes>k__BackingField; //Field offset: 0x18
 	private Region bestRegionCache; //Field offset: 0x20
 	private readonly List<RegionPinger> pingerList; //Field offset: 0x28
@@ -47,25 +43,19 @@ public class RegionHandler
 	private float rePingFactor; //Field offset: 0x48
 	private float pingSimilarityFactor; //Field offset: 0x4C
 	public int BestRegionSummaryPingLimit; //Field offset: 0x50
-	[CompilerGenerated]
 	private bool <IsPinging>k__BackingField; //Field offset: 0x54
-	[CompilerGenerated]
 	private bool <Aborted>k__BackingField; //Field offset: 0x55
 	private MonoBehaviourEmpty emptyMonoBehavior; //Field offset: 0x58
 
 	public bool Aborted
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		private set { } //Length: 8
 	}
 
 	public string AvailableRegionCodes
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		private set { } //Length: 8
 	}
 
@@ -76,17 +66,13 @@ public class RegionHandler
 
 	public List<Region> EnabledRegions
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		protected internal set { } //Length: 8
 	}
 
 	public bool IsPinging
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		private set { } //Length: 8
 	}
 
@@ -99,25 +85,20 @@ public class RegionHandler
 
 	public void Abort() { }
 
-	[CompilerGenerated]
 	public bool get_Aborted() { }
 
-	[CompilerGenerated]
 	public string get_AvailableRegionCodes() { }
 
 	public Region get_BestRegion() { }
 
-	[CompilerGenerated]
 	public List<Region> get_EnabledRegions() { }
 
-	[CompilerGenerated]
 	public bool get_IsPinging() { }
 
 	public string get_SummaryToCache() { }
 
 	public string GetResults() { }
 
-	[RuntimeInitializeOnLoadMethod]
 	private static void Init() { }
 
 	private void OnPreferredRegionPinged(Region preferredRegion) { }
@@ -130,16 +111,12 @@ public class RegionHandler
 
 	public bool PingMinimumOfRegions(Action<RegionHandler> onCompleteCallback, string previousSummary) { }
 
-	[CompilerGenerated]
 	private void set_Aborted(bool value) { }
 
-	[CompilerGenerated]
 	private void set_AvailableRegionCodes(string value) { }
 
-	[CompilerGenerated]
 	protected internal void set_EnabledRegions(List<Region> value) { }
 
-	[CompilerGenerated]
 	private void set_IsPinging(bool value) { }
 
 	public void SetRegions(OperationResponse opGetRegions, RealtimeClient client = null) { }

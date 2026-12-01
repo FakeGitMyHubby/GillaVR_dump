@@ -5,11 +5,8 @@ internal class CodeTypeReference
 	private string baseType; //Field offset: 0x10
 	private int arrayRank; //Field offset: 0x18
 	private CodeTypeReference arrayElementType; //Field offset: 0x20
-	[OptionalField]
 	private List<CodeTypeReference> typeArguments; //Field offset: 0x28
-	[OptionalField]
 	private CodeTypeReferenceOptions referenceOptions; //Field offset: 0x30
-	[OptionalField]
 	private bool needsFixup; //Field offset: 0x34
 
 	public string BaseType
@@ -17,14 +14,12 @@ internal class CodeTypeReference
 		 get { } //Length: 304
 	}
 
-	[ComVisible(False)]
 	public CodeTypeReferenceOptions Options
 	{
 		 get { } //Length: 8
 		 set { } //Length: 8
 	}
 
-	[ComVisible(False)]
 	public List<CodeTypeReference> TypeArguments
 	{
 		 get { } //Length: 156

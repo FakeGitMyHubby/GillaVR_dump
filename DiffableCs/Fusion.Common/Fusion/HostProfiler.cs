@@ -1,9 +1,7 @@
 namespace Fusion;
 
-[Il2CppEagerStaticClassConstruction]
 public sealed class HostProfiler
 {
-	[CompilerGenerated]
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
@@ -185,7 +183,6 @@ public sealed class HostProfiler
 
 	public HostProfiler() { }
 
-	[Obsolete("No longer supported")]
 	public static HostProfilerMarkerScope Begin(string name) { }
 
 	public static HostProfilerCategory CreateCategory(string name) { }
@@ -194,7 +191,6 @@ public sealed class HostProfiler
 
 	public static HostProfilerMarker CreateMarker(string name, in Nullable<HostProfilerCategory> category = null) { }
 
-	[Obsolete("No longer supported")]
 	public static void End() { }
 
 	private static ProfilerMarkerDataType GetMarkerDataType() { }
@@ -211,7 +207,6 @@ public sealed class HostProfiler
 
 	private static HostProfilerCategory InternalGetDefaultCategory() { }
 
-	[Obsolete("No longer supported")]
 	public static HostProfilerMarkerScope Start(string name) { }
 
 }

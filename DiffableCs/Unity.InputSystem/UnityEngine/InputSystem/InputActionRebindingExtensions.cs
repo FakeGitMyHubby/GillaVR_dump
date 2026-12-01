@@ -1,9 +1,7 @@
 namespace UnityEngine.InputSystem;
 
-[Extension]
 public static class InputActionRebindingExtensions
 {
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass32_0
 	{
 		public string group; //Field offset: 0x10
@@ -14,7 +12,7 @@ public static class InputActionRebindingExtensions
 
 	}
 
-	internal class DeferBindingResolutionWrapper : T
+	internal class DeferBindingResolutionWrapper : IEquatable<GlyphValueRecord>
 	{
 
 		public DeferBindingResolutionWrapper() { }
@@ -33,7 +31,7 @@ public static class InputActionRebindingExtensions
 
 	}
 
-	private struct ParameterEnumerable : T, T10
+	private struct ParameterEnumerable : IEquatable<FloatCompressed>, T
 	{
 		private InputActionState m_State; //Field offset: 0x0
 		private ParameterOverride m_Parameter; //Field offset: 0x8
@@ -49,7 +47,7 @@ public static class InputActionRebindingExtensions
 
 	}
 
-	private struct ParameterEnumerator : T, T10, T
+	private struct ParameterEnumerator : IEquatable<FontDefinition>, T, IEquatable<GlyphRect>
 	{
 		private InputActionState m_State; //Field offset: 0x0
 		private int m_MapIndex; //Field offset: 0x8
@@ -127,9 +125,8 @@ public static class InputActionRebindingExtensions
 
 	}
 
-	public sealed class RebindingOperation : T10
+	public sealed class RebindingOperation : T
 	{
-		[Flags]
 		private enum Flags : int
 		{
 			Started = null,
@@ -369,136 +366,94 @@ public static class InputActionRebindingExtensions
 
 	private static DeferBindingResolutionWrapper s_DeferBindingResolutionWrapper; //Field offset: 0x0
 
-	[Extension]
 	private static void AddBindingOverrideJsonTo(IInputActionCollection2 actions, InputBinding binding, List<BindingOverrideJson> list, InputAction action = null) { }
 
-	[Extension]
 	public static void ApplyBindingOverride(InputAction action, string newPath, string group = null, string path = null) { }
 
-	[Extension]
 	public static void ApplyBindingOverride(InputAction action, int bindingIndex, string path) { }
 
-	[Extension]
 	public static int ApplyBindingOverride(InputActionMap actionMap, InputBinding bindingOverride) { }
 
-	[Extension]
 	public static void ApplyBindingOverride(InputActionMap actionMap, int bindingIndex, InputBinding bindingOverride) { }
 
-	[Extension]
 	public static void ApplyBindingOverride(InputAction action, int bindingIndex, InputBinding bindingOverride) { }
 
-	[Extension]
 	public static void ApplyBindingOverride(InputAction action, InputBinding bindingOverride) { }
 
-	[Extension]
 	public static void ApplyBindingOverrides(InputActionMap actionMap, IEnumerable<InputBinding> overrides) { }
 
-	[Extension]
 	public static int ApplyBindingOverridesOnMatchingControls(InputAction action, InputControl control) { }
 
-	[Extension]
 	public static int ApplyBindingOverridesOnMatchingControls(InputActionMap actionMap, InputControl control) { }
 
-	[Extension]
 	public static void ApplyParameterOverride(InputActionMap actionMap, Expression<Func<TObject, TValue>> expr, TValue value, InputBinding bindingMask = null) { }
 
-	[Extension]
 	public static void ApplyParameterOverride(InputActionAsset asset, string name, PrimitiveValue value, InputBinding bindingMask = null) { }
 
-	[Extension]
 	public static void ApplyParameterOverride(InputAction action, string name, PrimitiveValue value, InputBinding bindingMask = null) { }
 
-	[Extension]
 	public static void ApplyParameterOverride(InputAction action, string name, PrimitiveValue value, int bindingIndex) { }
 
 	private static void ApplyParameterOverride(InputActionState state, int mapIndex, ref ParameterOverride[] parameterOverrides, ref int parameterOverridesCount, ParameterOverride parameterOverride) { }
 
-	[Extension]
 	public static void ApplyParameterOverride(InputAction action, Expression<Func<TObject, TValue>> expr, TValue value, InputBinding bindingMask = null) { }
 
-	[Extension]
 	public static void ApplyParameterOverride(InputActionAsset asset, Expression<Func<TObject, TValue>> expr, TValue value, InputBinding bindingMask = null) { }
 
-	[Extension]
 	public static void ApplyParameterOverride(InputActionMap actionMap, string name, PrimitiveValue value, InputBinding bindingMask = null) { }
 
 	internal static DeferBindingResolutionWrapper DeferBindingResolution() { }
 
 	private static ParameterOverride ExtractParameterOverride(Expression<Func<TObject, TValue>> expr, InputBinding bindingMask = null, PrimitiveValue value = null) { }
 
-	[Extension]
 	public static string GetBindingDisplayString(InputAction action, InputBinding bindingMask, DisplayStringOptions options = null) { }
 
-	[Extension]
 	public static string GetBindingDisplayString(InputAction action, int bindingIndex, DisplayStringOptions options = null) { }
 
-	[Extension]
 	public static string GetBindingDisplayString(InputAction action, int bindingIndex, out string deviceLayoutName, out string controlPath, DisplayStringOptions options = null) { }
 
-	[Extension]
 	public static string GetBindingDisplayString(InputAction action, DisplayStringOptions options = null, string group = null) { }
 
-	[Extension]
 	public static Nullable<InputBinding> GetBindingForControl(InputAction action, InputControl control) { }
 
-	[Extension]
 	public static int GetBindingIndex(InputAction action, string group = null, string path = null) { }
 
-	[Extension]
 	public static int GetBindingIndex(InputActionMap actionMap, InputBinding bindingMask) { }
 
-	[Extension]
 	public static int GetBindingIndex(InputAction action, InputBinding bindingMask) { }
 
-	[Extension]
 	public static int GetBindingIndexForControl(InputAction action, InputControl control) { }
 
-	[Extension]
 	private static Nullable<PrimitiveValue> GetParameterValue(InputAction action, ParameterOverride parameterOverride) { }
 
-	[Extension]
 	public static Nullable<PrimitiveValue> GetParameterValue(InputAction action, string name, int bindingIndex) { }
 
-	[Extension]
-	public static Nullable<TValue> GetParameterValue(InputAction action, Expression<Func<TObject, TValue>> expr, InputBinding bindingMask = null) { }
+	public static Nullable<TValue> GetParameterValue(InputAction action, Expression<Func<TValue, TValue>> expr, InputBinding bindingMask = null) { }
 
-	[Extension]
 	public static Nullable<PrimitiveValue> GetParameterValue(InputAction action, string name, InputBinding bindingMask = null) { }
 
-	[Extension]
 	public static void LoadBindingOverridesFromJson(IInputActionCollection2 actions, string json, bool removeExisting = null) { }
 
-	[Extension]
 	public static void LoadBindingOverridesFromJson(InputAction action, string json, bool removeExisting = null) { }
 
-	[Extension]
 	private static void LoadBindingOverridesFromJsonInternal(IInputActionCollection2 actions, string json) { }
 
-	[Extension]
 	public static RebindingOperation PerformInteractiveRebinding(InputAction action, int bindingIndex = null) { }
 
-	[Extension]
 	public static void RemoveAllBindingOverrides(InputAction action) { }
 
-	[Extension]
 	public static void RemoveAllBindingOverrides(IInputActionCollection2 actions) { }
 
-	[Extension]
 	private static void RemoveBindingOverride(InputActionMap actionMap, InputBinding bindingMask) { }
 
-	[Extension]
 	public static void RemoveBindingOverride(InputAction action, InputBinding bindingMask) { }
 
-	[Extension]
 	public static void RemoveBindingOverride(InputAction action, int bindingIndex) { }
 
-	[Extension]
 	public static void RemoveBindingOverrides(InputActionMap actionMap, IEnumerable<InputBinding> overrides) { }
 
-	[Extension]
 	public static string SaveBindingOverridesAsJson(IInputActionCollection2 actions) { }
 
-	[Extension]
 	public static string SaveBindingOverridesAsJson(InputAction action) { }
 
 }

@@ -1,6 +1,6 @@
 namespace Liv.Lck;
 
-internal interface ILckStorageWatcher : IComparable<ValueTuple<T1, T2, T3, T4>>
+internal interface ILckStorageWatcher : T
 {
 
 	public void ClearRecordingContext() { }

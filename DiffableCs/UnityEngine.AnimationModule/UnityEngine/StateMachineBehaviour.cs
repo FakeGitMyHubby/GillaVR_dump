@@ -1,6 +1,5 @@
 namespace UnityEngine;
 
-[RequiredByNativeCode]
 public abstract class StateMachineBehaviour : ScriptableObject
 {
 

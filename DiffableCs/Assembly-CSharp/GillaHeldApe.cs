@@ -1,20 +1,7 @@
 //Type is in global namespace
 
-[DefaultExecutionOrder(85)]
 public class GillaHeldApe : MonoBehaviour
 {
-	private const int Free = null; //Field offset: 0x0
-	private const int Held = null; //Field offset: 0x0
-	private const int Dropped = null; //Field offset: 0x0
-	private const int Down = null; //Field offset: 0x0
-	private const float SeamRate = null; //Field offset: 0x0
-	private const float LongestSeam = null; //Field offset: 0x0
-	private const float EyesOverFloor = null; //Field offset: 0x0
-	private const float HeadRadius = null; //Field offset: 0x0
-	private const float MostGoing = null; //Field offset: 0x0
-	private const float LongestFall = null; //Field offset: 0x0
-	private const float DrawnBehindWord = null; //Field offset: 0x0
-	private const int Solid = null; //Field offset: 0x0
 	private NetworkApe who; //Field offset: 0x20
 	private Transform yourHand; //Field offset: 0x28
 	private float yourHandTill; //Field offset: 0x30

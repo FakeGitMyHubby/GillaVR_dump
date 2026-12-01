@@ -1,6 +1,5 @@
 namespace System.Runtime.InteropServices;
 
-[IsReadOnly]
 public struct HandleRef
 {
 	private readonly object _wrapper; //Field offset: 0x0

@@ -1,6 +1,5 @@
 namespace Fusion.Sockets.V2;
 
-[Flags]
 internal enum PacketTypeV2 : byte
 {
 	NotifyData = null,

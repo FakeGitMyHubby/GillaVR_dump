@@ -1,7 +1,5 @@
 namespace Unity.Scripting.LifecycleManagement;
 
-[Nullable(0)]
-[NullableContext(1)]
 internal sealed class ManagedObjectsAwokenScope : LifecycleScope
 {
 	public static readonly string ScopeName; //Field offset: 0x0

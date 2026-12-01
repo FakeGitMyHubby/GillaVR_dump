@@ -1,12 +1,7 @@
 namespace Unity.Collections;
 
-[BurstCompile]
-[GenerateTestsForBurstCompatibility]
-[GenerateTestsForBurstCompatibility]
-[GenerateTestsForBurstCompatibility]
 public static class xxHash3
 {
-	[UnmanagedFunctionPointer(2)]
 	internal delegate Hash128Long_00000ADA$PostfixBurstDelegate
 	{
 
@@ -26,14 +21,12 @@ public static class xxHash3
 
 		private static nint GetFunctionPointer() { }
 
-		[BurstDiscard]
 		private static void GetFunctionPointerDiscard(ref nint unnamed_param_0) { }
 
 		public static ulong Invoke(byte* input, byte* dest, long length, byte* secret) { }
 
 	}
 
-	[UnmanagedFunctionPointer(2)]
 	internal delegate Hash64Long_00000AD3$PostfixBurstDelegate
 	{
 
@@ -47,16 +40,12 @@ public static class xxHash3
 
 	}
 
-	[GenerateTestsForBurstCompatibility]
 	public struct StreamingState
 	{
-		[GenerateTestsForBurstCompatibility(GenericTypeArguments = new IL2CPP_TYPE_IL2CPP_TYPE_INDEX[] {typeof(int)})]
 		public struct ParallelWriter
 		{
-			[NativeDisableUnsafePtrRestriction]
 			internal UnsafeQueueData* m_Buffer; //Field offset: 0x0
 			internal AllocatorHandle m_AllocatorLabel; //Field offset: 0x0
-			[NativeSetThreadIndex]
 			internal int m_ThreadIndex; //Field offset: 0x0
 
 			public void Enqueue(T value) { }
@@ -73,19 +62,16 @@ public static class xxHash3
 
 		private ulong* Acc
 		{
-			[DebuggerStepThrough]
 			 get { } //Length: 4
 		}
 
 		private byte* Buffer
 		{
-			[DebuggerStepThrough]
 			 get { } //Length: 8
 		}
 
 		private byte* SecretKey
 		{
-			[DebuggerStepThrough]
 			 get { } //Length: 8
 		}
 
@@ -93,8 +79,6 @@ public static class xxHash3
 
 		public StreamingState(bool isHash64, ulong seed = null) { }
 
-		[Conditional("ENABLE_UNITY_COLLECTIONS_CHECKS")]
-		[Conditional("UNITY_DOTS_DEBUG")]
 		private void CheckKeySize(int isHash64) { }
 
 		private void ConsumeStripes(ulong* acc, ref int nbStripesSoFar, byte* input, long totalStripes, byte* secret, int isHash64) { }
@@ -105,20 +89,16 @@ public static class xxHash3
 
 		private void DigestLong(ulong* acc, byte* secret, int isHash64) { }
 
-		[DebuggerStepThrough]
 		private ulong* get_Acc() { }
 
-		[DebuggerStepThrough]
 		private byte* get_Buffer() { }
 
-		[DebuggerStepThrough]
 		private byte* get_SecretKey() { }
 
 		public void Reset(bool isHash64, ulong seed = null) { }
 
 		public void Update(void* input, int length) { }
 
-		[GenerateTestsForBurstCompatibility(GenericTypeArguments = new IL2CPP_TYPE_IL2CPP_TYPE_INDEX[] {typeof(int)})]
 		public void Update(in T input) { }
 
 	}
@@ -190,7 +170,6 @@ public static class xxHash3
 
 	internal static void EncodeSecretKey(byte* dst, byte* secret, ulong seed) { }
 
-	[GenerateTestsForBurstCompatibility(GenericTypeArguments = new IL2CPP_TYPE_IL2CPP_TYPE_INDEX[] {typeof(int)})]
 	public static uint4 Hash128(in T input) { }
 
 	public static uint4 Hash128(void* input, long length, ulong seed) { }
@@ -215,16 +194,12 @@ public static class xxHash3
 
 	private static void Hash128Len9To16(byte* input, long len, byte* secret, ulong seed, out uint4 result) { }
 
-	[BurstCompile]
-	[MonoPInvokeCallback(typeof(Hash128Long_00000ADA$PostfixBurstDelegate))]
 	private static void Hash128Long(byte* input, byte* dest, long length, byte* secret, out uint4 result) { }
 
-	[BurstCompile]
 	internal static void Hash128Long$BurstManaged(byte* input, byte* dest, long length, byte* secret, out uint4 result) { }
 
 	public static uint2 Hash64(void* input, long length) { }
 
-	[GenerateTestsForBurstCompatibility(GenericTypeArguments = new IL2CPP_TYPE_IL2CPP_TYPE_INDEX[] {typeof(int)})]
 	public static uint2 Hash64(in T input) { }
 
 	public static uint2 Hash64(void* input, long length, ulong seed) { }
@@ -243,11 +218,8 @@ public static class xxHash3
 
 	private static ulong Hash64Len9To16(byte* input, long length, byte* secret, ulong seed) { }
 
-	[BurstCompile]
-	[MonoPInvokeCallback(typeof(Hash64Long_00000AD3$PostfixBurstDelegate))]
 	private static ulong Hash64Long(byte* input, byte* dest, long length, byte* secret) { }
 
-	[BurstCompile]
 	internal static ulong Hash64Long$BurstManaged(byte* input, byte* dest, long length, byte* secret) { }
 
 	internal static ulong MergeAcc(ulong* acc, byte* secret, ulong start) { }

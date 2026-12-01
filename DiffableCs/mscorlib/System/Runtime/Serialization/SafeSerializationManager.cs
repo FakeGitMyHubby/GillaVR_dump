@@ -1,12 +1,11 @@
 namespace System.Runtime.Serialization;
 
-internal sealed class SafeSerializationManager : T, TValue
+internal sealed class SafeSerializationManager : T, IDictionary<string, StyleComplexSelector>
 {
 	private IList<object> m_serializedStates; //Field offset: 0x10
 	private SerializationInfo m_savedSerializationInfo; //Field offset: 0x18
 	private object m_realObject; //Field offset: 0x20
 	private RuntimeType m_realType; //Field offset: 0x28
-	[CompilerGenerated]
 	private EventHandler<SafeSerializationEventArgs> SerializeObjectState; //Field offset: 0x30
 
 	internal bool IsActive
@@ -24,7 +23,6 @@ internal sealed class SafeSerializationManager : T, TValue
 
 	internal bool get_IsActive() { }
 
-	[OnDeserialized]
 	private void OnDeserialized(StreamingContext context) { }
 
 	private object System.Runtime.Serialization.IObjectReference.GetRealObject(StreamingContext context) { }

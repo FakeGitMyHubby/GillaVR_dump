@@ -1,6 +1,6 @@
 namespace Photon.Realtime;
 
-internal class InRoomCallbacksContainer : T
+internal class InRoomCallbacksContainer : PlayFabRequestEvent<CreateBuildAliasRequest>
 {
 	private readonly RealtimeClient client; //Field offset: 0x28
 

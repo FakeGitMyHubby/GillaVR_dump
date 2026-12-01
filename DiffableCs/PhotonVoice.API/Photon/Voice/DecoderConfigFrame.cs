@@ -1,6 +1,6 @@
 namespace Photon.Voice;
 
-public class DecoderConfigFrame : IEnumerator<BVHNodeDrawInfo>
+public class DecoderConfigFrame : T
 {
 	private ILogger logger; //Field offset: 0x10
 	private IDecoder decoder; //Field offset: 0x18

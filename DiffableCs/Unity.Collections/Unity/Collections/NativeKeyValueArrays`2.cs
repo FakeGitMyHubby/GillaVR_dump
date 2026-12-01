@@ -1,10 +1,9 @@
 namespace Unity.Collections;
 
-[GenerateTestsForBurstCompatibility(GenericTypeArguments = new IL2CPP_TYPE_IL2CPP_TYPE_INDEX[] {typeof(int), typeof(int)})]
-public struct NativeKeyValueArrays`2 : T, Func<TSource, string>
+public struct NativeKeyValueArrays`2 : List<ValueTuple<Vector2, Vector2>>, T
 {
-	public NativeArray<TKey> Keys; //Field offset: 0x0
-	public NativeArray<TValue> Values; //Field offset: 0x0
+	public NativeArray<T> Keys; //Field offset: 0x0
+	public NativeArray<T> Values; //Field offset: 0x0
 
 	public int Length
 	{

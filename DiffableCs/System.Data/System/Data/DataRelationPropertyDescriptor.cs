@@ -2,7 +2,6 @@ namespace System.Data;
 
 internal sealed class DataRelationPropertyDescriptor : PropertyDescriptor
 {
-	[CompilerGenerated]
 	private readonly DataRelation <Relation>k__BackingField; //Field offset: 0x88
 
 	public override Type ComponentType
@@ -22,7 +21,6 @@ internal sealed class DataRelationPropertyDescriptor : PropertyDescriptor
 
 	internal DataRelation Relation
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
 	}
 
@@ -38,7 +36,6 @@ internal sealed class DataRelationPropertyDescriptor : PropertyDescriptor
 
 	public override Type get_PropertyType() { }
 
-	[CompilerGenerated]
 	internal DataRelation get_Relation() { }
 
 	public override int GetHashCode() { }

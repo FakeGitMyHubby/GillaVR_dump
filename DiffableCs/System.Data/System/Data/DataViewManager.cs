@@ -1,6 +1,6 @@
 namespace System.Data;
 
-public class DataViewManager : MarshalByValueComponent, T, FindTransform<TResult>, T, FindTransform<string>, T
+public class DataViewManager : MarshalByValueComponent, LifecycleScopeWithContext<TContext>, T, LifecycleScopeWithContext<TScope>, T, LifecycleScopeWithContext<T>
 {
 	private static NotSupportedException s_notSupported; //Field offset: 0x0
 	private DataViewSettingCollection _dataViewSettingsCollection; //Field offset: 0x20
@@ -8,24 +8,19 @@ public class DataViewManager : MarshalByValueComponent, T, FindTransform<TResult
 	private DataViewManagerListItemTypeDescriptor _item; //Field offset: 0x30
 	private bool _locked; //Field offset: 0x38
 	internal int _nViews; //Field offset: 0x3C
-	[CompilerGenerated]
 	private ListChangedEventHandler ListChanged; //Field offset: 0x40
 
 	public event ListChangedEventHandler ListChanged
 	{
-		[CompilerGenerated]
 		 add { } //Length: 156
-		[CompilerGenerated]
 		 remove { } //Length: 156
 	}
 
-	[DefaultValue(null)]
 	public DataSet DataSet
 	{
 		 get { } //Length: 8
 	}
 
-	[DesignerSerializationVisibility(2)]
 	public DataViewSettingCollection DataViewSettings
 	{
 		 get { } //Length: 8
@@ -111,7 +106,6 @@ public class DataViewManager : MarshalByValueComponent, T, FindTransform<TResult
 
 	internal DataViewManager(DataSet dataSet, bool locked) { }
 
-	[CompilerGenerated]
 	public void add_ListChanged(ListChangedEventHandler value) { }
 
 	public DataView CreateDataView(DataTable table) { }
@@ -124,7 +118,6 @@ public class DataViewManager : MarshalByValueComponent, T, FindTransform<TResult
 
 	protected virtual void RelationCollectionChanged(object sender, CollectionChangeEventArgs e) { }
 
-	[CompilerGenerated]
 	public void remove_ListChanged(ListChangedEventHandler value) { }
 
 	private void System.Collections.ICollection.CopyTo(Array array, int index) { }

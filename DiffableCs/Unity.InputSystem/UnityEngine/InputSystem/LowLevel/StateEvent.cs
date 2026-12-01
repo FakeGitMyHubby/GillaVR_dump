@@ -1,18 +1,13 @@
 namespace UnityEngine.InputSystem.LowLevel;
 
-public struct StateEvent : T
+public struct StateEvent : IListPropertyBagAccept<TContainer[]>
 {
 	public struct DeviceInfo
 	{
-		[SerializeField]
 		internal int m_DeviceId; //Field offset: 0x0
-		[SerializeField]
 		internal string m_Layout; //Field offset: 0x8
-		[SerializeField]
 		internal FourCC m_StateFormat; //Field offset: 0x10
-		[SerializeField]
 		internal int m_StateSizeInBytes; //Field offset: 0x14
-		[SerializeField]
 		internal string m_FullLayoutJson; //Field offset: 0x18
 
 		public int deviceId
@@ -61,7 +56,6 @@ public struct StateEvent : T
 	internal const int kStateDataSizeToSubtract = null; //Field offset: 0x0
 	public InputEvent baseEvent; //Field offset: 0x0
 	public FourCC stateFormat; //Field offset: 0x14
-	[FixedBuffer(typeof(byte), 1)]
 	internal <stateData>e__FixedBuffer stateData; //Field offset: 0x18
 
 	public void* state
@@ -97,9 +91,9 @@ public struct StateEvent : T
 
 	public static int GetEventSizeWithPayload() { }
 
-	public TState GetState() { }
+	public TValue GetState() { }
 
-	public static TState GetState(InputEventPtr ptr) { }
+	public static TOtherEvent GetState(InputEventPtr ptr) { }
 
 	public InputEventPtr ToEventPtr() { }
 

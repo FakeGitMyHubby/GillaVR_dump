@@ -1,7 +1,6 @@
 namespace System.Globalization;
 
-[ComVisible(True)]
-public sealed class NumberFormatInfo : T, T
+public sealed class NumberFormatInfo : T, IEnumerable<T>
 {
 	private static NumberFormatInfo invariantInfo; //Field offset: 0x0
 	private const NumberStyles InvalidNumberStyles = null; //Field offset: 0x0
@@ -23,9 +22,7 @@ public sealed class NumberFormatInfo : T, T
 	internal string percentGroupSeparator; //Field offset: 0x88
 	internal string percentSymbol; //Field offset: 0x90
 	internal string perMilleSymbol; //Field offset: 0x98
-	[OptionalField(VersionAdded = 2)]
 	internal string[] nativeDigits; //Field offset: 0xA0
-	[OptionalField(VersionAdded = 1)]
 	internal int m_dataItem; //Field offset: 0xA8
 	internal int numberDecimalDigits; //Field offset: 0xAC
 	internal int currencyDecimalDigits; //Field offset: 0xB0
@@ -35,16 +32,11 @@ public sealed class NumberFormatInfo : T, T
 	internal int percentPositivePattern; //Field offset: 0xC0
 	internal int percentNegativePattern; //Field offset: 0xC4
 	internal int percentDecimalDigits; //Field offset: 0xC8
-	[OptionalField(VersionAdded = 2)]
 	internal int digitSubstitution; //Field offset: 0xCC
 	internal bool isReadOnly; //Field offset: 0xD0
-	[OptionalField(VersionAdded = 1)]
 	internal bool m_useUserOverride; //Field offset: 0xD1
-	[OptionalField(VersionAdded = 2)]
 	internal bool m_isInvariant; //Field offset: 0xD2
-	[OptionalField(VersionAdded = 1)]
 	internal bool validForParseAsNumber; //Field offset: 0xD3
-	[OptionalField(VersionAdded = 1)]
 	internal bool validForParseAsCurrency; //Field offset: 0xD4
 
 	public int CurrencyDecimalDigits
@@ -254,13 +246,10 @@ public sealed class NumberFormatInfo : T, T
 
 	public static NumberFormatInfo GetInstance(IFormatProvider formatProvider) { }
 
-	[OnDeserialized]
 	private void OnDeserialized(StreamingContext ctx) { }
 
-	[OnDeserializing]
 	private void OnDeserializing(StreamingContext ctx) { }
 
-	[OnSerializing]
 	private void OnSerializing(StreamingContext ctx) { }
 
 	public static NumberFormatInfo ReadOnly(NumberFormatInfo nfi) { }

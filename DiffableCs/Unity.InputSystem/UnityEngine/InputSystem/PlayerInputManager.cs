@@ -1,7 +1,5 @@
 namespace UnityEngine.InputSystem;
 
-[AddComponentMenu("Input/Player Input Manager")]
-[HelpURL("https://docs.unity3d.com/Packages/com.unity.inputsystem@1.19/manual/PlayerInputManager.html")]
 public class PlayerInputManager : MonoBehaviour
 {
 	public class ControlsChangedEvent
@@ -20,33 +18,18 @@ public class PlayerInputManager : MonoBehaviour
 
 	public const string PlayerJoinedMessage = null; //Field offset: 0x0
 	public const string PlayerLeftMessage = null; //Field offset: 0x0
-	[CompilerGenerated]
 	private static PlayerInputManager <instance>k__BackingField; //Field offset: 0x0
-	[SerializeField]
 	internal PlayerNotifications m_NotificationBehavior; //Field offset: 0x20
-	[SerializeField]
-	[Tooltip("Set a limit for the maximum number of players who are able to join.")]
 	internal int m_MaxPlayerCount; //Field offset: 0x24
-	[SerializeField]
 	internal bool m_AllowJoining; //Field offset: 0x28
-	[SerializeField]
 	internal PlayerJoinBehavior m_JoinBehavior; //Field offset: 0x2C
-	[SerializeField]
 	internal PlayerJoinedEvent m_PlayerJoinedEvent; //Field offset: 0x30
-	[SerializeField]
 	internal PlayerLeftEvent m_PlayerLeftEvent; //Field offset: 0x38
-	[SerializeField]
 	internal InputActionProperty m_JoinAction; //Field offset: 0x40
-	[SerializeField]
 	internal GameObject m_PlayerPrefab; //Field offset: 0x58
-	[SerializeField]
 	internal bool m_SplitScreen; //Field offset: 0x60
-	[SerializeField]
 	internal bool m_MaintainAspectRatioInSplitScreen; //Field offset: 0x61
-	[SerializeField]
-	[Tooltip("Explicitly set a fixed number of screens or otherwise allow the screen to be divided automatically to best fit the number of players.")]
 	internal int m_FixedNumberOfSplitScreens; //Field offset: 0x64
-	[SerializeField]
 	internal Rect m_SplitScreenRect; //Field offset: 0x68
 	private bool m_JoinActionDelegateHooked; //Field offset: 0x78
 	private bool m_UnpairedDeviceUsedDelegateHooked; //Field offset: 0x79
@@ -74,9 +57,7 @@ public class PlayerInputManager : MonoBehaviour
 
 	public static PlayerInputManager instance
 	{
-		[CompilerGenerated]
 		 get { } //Length: 72
-		[CompilerGenerated]
 		private set { } //Length: 88
 	}
 
@@ -164,7 +145,6 @@ public class PlayerInputManager : MonoBehaviour
 
 	public int get_fixedNumberOfSplitScreens() { }
 
-	[CompilerGenerated]
 	public static PlayerInputManager get_instance() { }
 
 	public InputActionProperty get_joinAction() { }
@@ -219,7 +199,6 @@ public class PlayerInputManager : MonoBehaviour
 
 	public void remove_onPlayerLeft(Action<PlayerInput> value) { }
 
-	[CompilerGenerated]
 	private static void set_instance(PlayerInputManager value) { }
 
 	public void set_joinAction(InputActionProperty value) { }

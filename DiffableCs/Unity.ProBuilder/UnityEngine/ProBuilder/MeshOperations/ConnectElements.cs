@@ -1,9 +1,7 @@
 namespace UnityEngine.ProBuilder.MeshOperations;
 
-[Extension]
 public static class ConnectElements
 {
-	[CompilerGenerated]
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
@@ -17,7 +15,6 @@ public static class ConnectElements
 
 	}
 
-	[CompilerGenerated]
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
@@ -70,7 +67,6 @@ public static class ConnectElements
 
 	}
 
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass2_0
 	{
 		public Dictionary<int, int> lookup; //Field offset: 0x10
@@ -85,16 +81,12 @@ public static class ConnectElements
 	}
 
 
-	[Extension]
 	public static Face[] Connect(ProBuilderMesh mesh, IEnumerable<Face> faces) { }
 
-	[Extension]
 	public static SimpleTuple<Face[], Edge[]> Connect(ProBuilderMesh mesh, IEnumerable<Edge> edges) { }
 
-	[Extension]
 	public static int[] Connect(ProBuilderMesh mesh, IList<int> indexes) { }
 
-	[Extension]
 	internal static ActionResult Connect(ProBuilderMesh mesh, IEnumerable<Edge> edges, out Face[] addedFaces, out Edge[] connections, bool returnFaces = null, bool returnEdges = null, HashSet<Face> faceMask = null) { }
 
 	private static List<ConnectFaceRebuildData> ConnectEdgesInFace(Face face, WingedEdge a, WingedEdge b, List<Vertex> vertices) { }

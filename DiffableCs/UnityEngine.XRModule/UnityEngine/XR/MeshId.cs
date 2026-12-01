@@ -1,8 +1,6 @@
 namespace UnityEngine.XR;
 
-[NativeHeader("Modules/XR/Subsystems/Meshing/XRMeshBindings.h")]
-[UsedByNativeCode]
-public struct MeshId : T
+public struct MeshId : PlayFabRequestEvent<ListMatchmakingTicketsForPlayerRequest>
 {
 	private ulong m_SubId1; //Field offset: 0x0
 	private ulong m_SubId2; //Field offset: 0x8

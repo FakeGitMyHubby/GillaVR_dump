@@ -2,8 +2,7 @@ namespace System.Net;
 
 internal abstract class WebReadStream : Stream
 {
-	[CompilerGenerated]
-	private struct <Run>d__58 : T5
+	private struct <Run>d__58 : T
 	{
 		public int <>1__state; //Field offset: 0x0
 		public AsyncVoidMethodBuilder <>t__builder; //Field offset: 0x8
@@ -15,14 +14,11 @@ internal abstract class WebReadStream : Stream
 
 		private void MoveNext() { }
 
-		[DebuggerHidden]
 		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
-	[CompilerGenerated]
 	private readonly WebOperation <Operation>k__BackingField; //Field offset: 0x28
-	[CompilerGenerated]
 	private readonly Stream <InnerStream>k__BackingField; //Field offset: 0x30
 	private bool disposed; //Field offset: 0x38
 
@@ -43,7 +39,6 @@ internal abstract class WebReadStream : Stream
 
 	protected Stream InnerStream
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
 	}
 
@@ -59,7 +54,6 @@ internal abstract class WebReadStream : Stream
 
 	public WebOperation Operation
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
 	}
 
@@ -87,14 +81,12 @@ internal abstract class WebReadStream : Stream
 
 	public override bool get_CanWrite() { }
 
-	[CompilerGenerated]
 	protected Stream get_InnerStream() { }
 
 	public override long get_Length() { }
 
 	internal string get_ME() { }
 
-	[CompilerGenerated]
 	public WebOperation get_Operation() { }
 
 	public override long get_Position() { }
@@ -105,7 +97,6 @@ internal abstract class WebReadStream : Stream
 
 	public override int Read(byte[] buffer, int offset, int size) { }
 
-	[AsyncStateMachine(typeof(<ReadAsync>d__28))]
 	public sealed override Task<int> ReadAsync(byte[] buffer, int offset, int size, CancellationToken cancellationToken) { }
 
 	public override long Seek(long offset, SeekOrigin origin) { }

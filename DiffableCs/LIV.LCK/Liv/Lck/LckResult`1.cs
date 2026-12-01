@@ -1,6 +1,6 @@
 namespace Liv.Lck;
 
-public class LckResult`1 : T
+public class LckResult`1 : List<VectorImageManager>
 {
 	private readonly bool _success; //Field offset: 0x0
 	private readonly string _message; //Field offset: 0x0

@@ -1,6 +1,6 @@
 namespace System.Resources;
 
-public interface IResourceReader : T, T
+public interface IResourceReader : IElementReaderWriter<T>, T
 {
 
 	public void Close() { }

@@ -2,23 +2,16 @@ namespace UnityEngine.UIElements;
 
 public struct FilterParameterDeclaration
 {
-	[DontCreateProperty]
-	[SerializeField]
 	private string m_Name; //Field offset: 0x0
-	[DontCreateProperty]
-	[SerializeField]
 	private FilterParameter m_InterpolationDefaultValue; //Field offset: 0x8
-	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIBuilderModule", "UnityEditor.UIToolkitAuthoringModule"})]
 	internal FilterParameter defaultValue; //Field offset: 0x20
 
-	[CreateProperty]
 	public FilterParameter interpolationDefaultValue
 	{
 		 get { } //Length: 20
 		 set { } //Length: 20
 	}
 
-	[CreateProperty]
 	public string name
 	{
 		 get { } //Length: 8

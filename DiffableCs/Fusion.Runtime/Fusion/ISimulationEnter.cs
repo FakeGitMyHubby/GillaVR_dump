@@ -1,6 +1,6 @@
 namespace Fusion;
 
-public interface ISimulationEnter : T
+public interface ISimulationEnter : IPropertyAccept<StylePropertyName>
 {
 
 	public void SimulationEnter() { }

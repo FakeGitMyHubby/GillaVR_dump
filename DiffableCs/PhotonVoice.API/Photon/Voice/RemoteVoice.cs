@@ -1,8 +1,7 @@
 namespace Photon.Voice;
 
-internal class RemoteVoice : IEnumerator<BsonProperty>
+internal class RemoteVoice : T
 {
-	[CompilerGenerated]
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
@@ -20,20 +19,16 @@ internal class RemoteVoice : IEnumerator<BsonProperty>
 	private const int FEC_EVENT_TIMEOUT_INF = null; //Field offset: 0x0
 	private static FrameBuffer nullFrame; //Field offset: 0x0
 	private int EV_BUF_SIZE; //Field offset: 0x10
-	[CompilerGenerated]
 	private VoiceInfo <Info>k__BackingField; //Field offset: 0x18
 	internal RemoteVoiceOptions options; //Field offset: 0x48
 	internal int channelId; //Field offset: 0x98
-	[CompilerGenerated]
 	private int <DelayFrames>k__BackingField; //Field offset: 0x9C
 	protected bool threadingEnabled; //Field offset: 0xA0
 	private bool disposed; //Field offset: 0xA1
 	private object disposeLock; //Field offset: 0xA8
 	private int receiving; //Field offset: 0xB0
 	private bool decoding; //Field offset: 0xB4
-	[CompilerGenerated]
 	private readonly string <shortName>k__BackingField; //Field offset: 0xB8
-	[CompilerGenerated]
 	private readonly string <LogPrefix>k__BackingField; //Field offset: 0xC0
 	private SpacingProfile receiveSpacingProfile; //Field offset: 0xC8
 	private VoiceClient voiceClient; //Field offset: 0xD0
@@ -60,23 +55,18 @@ internal class RemoteVoice : IEnumerator<BsonProperty>
 
 	internal int DelayFrames
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		 set { } //Length: 8
 	}
 
 	internal VoiceInfo Info
 	{
-		[CompilerGenerated]
 		 get { } //Length: 24
-		[CompilerGenerated]
 		private set { } //Length: 40
 	}
 
 	public string LogPrefix
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
 	}
 
@@ -92,7 +82,6 @@ internal class RemoteVoice : IEnumerator<BsonProperty>
 
 	private string shortName
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
 	}
 
@@ -112,20 +101,16 @@ internal class RemoteVoice : IEnumerator<BsonProperty>
 
 	private byte[] fragmentedPoolGetSlot(FragmentedPoolSlot[] pool, int size, out IDisposable disposer) { }
 
-	[CompilerGenerated]
 	internal int get_DelayFrames() { }
 
-	[CompilerGenerated]
 	internal VoiceInfo get_Info() { }
 
-	[CompilerGenerated]
 	public string get_LogPrefix() { }
 
 	public string get_ReceiveSpacingProfileDump() { }
 
 	public int get_ReceiveSpacingProfileMax() { }
 
-	[CompilerGenerated]
 	private string get_shortName() { }
 
 	private ushort processFrame(ushort begEvNum, byte maxFrameReadPos) { }
@@ -140,10 +125,8 @@ internal class RemoteVoice : IEnumerator<BsonProperty>
 
 	internal void removeAndDispose() { }
 
-	[CompilerGenerated]
 	internal void set_DelayFrames(int value) { }
 
-	[CompilerGenerated]
 	private void set_Info(VoiceInfo value) { }
 
 }

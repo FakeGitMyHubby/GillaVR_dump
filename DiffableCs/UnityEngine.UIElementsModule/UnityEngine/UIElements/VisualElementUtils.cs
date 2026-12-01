@@ -1,6 +1,5 @@
 namespace UnityEngine.UIElements;
 
-[Extension]
 internal static class VisualElementUtils
 {
 	private static readonly HashSet<string> s_usedNames; //Field offset: 0x0

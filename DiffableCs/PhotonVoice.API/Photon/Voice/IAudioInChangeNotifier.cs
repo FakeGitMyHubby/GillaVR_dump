@@ -1,6 +1,6 @@
 namespace Photon.Voice;
 
-public interface IAudioInChangeNotifier : IEnumerator<KVPair<TKey, TValue>>
+public interface IAudioInChangeNotifier : T
 {
 
 	public string Error

@@ -1,7 +1,6 @@
 namespace Fusion;
 
-[IsReadOnly]
-public struct MetaConstant129 : IEnumerable<Touch>
+public struct MetaConstant129 : T
 {
 
 	public int ExpectedSize

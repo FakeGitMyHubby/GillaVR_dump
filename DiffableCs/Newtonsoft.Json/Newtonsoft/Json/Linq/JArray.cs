@@ -1,67 +1,46 @@
 namespace Newtonsoft.Json.Linq;
 
-[DefaultMember("Item")]
-[Nullable(0)]
-[NullableContext(1)]
-public class JArray : JContainer, T, ChangeEvent<float>, T, CircularRangeBuffer<GfxUpdateBufferRange>
+public class JArray : JContainer, KeyValuePair<__Canon, float>, T, KeyValuePair<__Canon, TextureId>, T
 {
-	[CompilerGenerated]
-	private struct <LoadAsync>d__2 : T
+	private struct <LoadAsync>d__2 : KeyValuePair<__Canon, SimulationBehaviourMeta>
 	{
 		public int <>1__state; //Field offset: 0x0
-		[Nullable(0)]
 		public AsyncTaskMethodBuilder<JArray> <>t__builder; //Field offset: 0x8
-		[Nullable(0)]
 		public JsonReader reader; //Field offset: 0x20
 		public CancellationToken cancellationToken; //Field offset: 0x28
-		[Nullable(0)]
 		public JsonLoadSettings settings; //Field offset: 0x30
-		[Nullable(0)]
 		private JArray <a>5__2; //Field offset: 0x38
-		[Nullable(0)]
 		private ConfiguredTaskAwaiter<bool> <>u__1; //Field offset: 0x40
 		private ConfiguredTaskAwaiter <>u__2; //Field offset: 0x50
 
 		private void MoveNext() { }
 
-		[DebuggerHidden]
 		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
-	[CompilerGenerated]
-	private sealed class <Values>d__11`2 : CallbackArray<Action<PlayerInput>>, T, CallbackArray<Action<CallbackContext>>, T, CallbackArray<Action<CallbackContext>>
+	private sealed class <Values>d__11`2 : T, KeyValuePair<__Canon, NetworkPropertyMeta>, T, KeyValuePair<__Canon, NetworkStructMeta>, T
 	{
 		private int <>1__state; //Field offset: 0x0
-		[Nullable(2)]
 		private U <>2__current; //Field offset: 0x0
 		private int <>l__initialThreadId; //Field offset: 0x0
-		[Nullable(new IL2CPP_TYPE_U1[] {0, 1})]
 		private IEnumerable<T> source; //Field offset: 0x0
-		[Nullable(new IL2CPP_TYPE_U1[] {0, 1})]
 		public IEnumerable<T> <>3__source; //Field offset: 0x0
-		[Nullable(0)]
 		private object key; //Field offset: 0x0
-		[Nullable(0)]
 		public object <>3__key; //Field offset: 0x0
-		[Nullable(new IL2CPP_TYPE_U1[] {0, 1})]
 		private IEnumerator<T> <>7__wrap1; //Field offset: 0x0
-		[Nullable(new IL2CPP_TYPE_U1[] {0, 1})]
 		private IEnumerator<JToken> <>7__wrap2; //Field offset: 0x0
 
 		private U System.Collections.Generic.IEnumerator<U>.Current
 		{
-			[DebuggerHidden]
 			 get { } //Length: 8
 		}
 
 		private object System.Collections.IEnumerator.Current
 		{
-			[DebuggerHidden]
 			 get { } //Length: 8
 		}
 
-		[DebuggerHidden]
 		public <Values>d__11`2(int <>1__state) { }
 
 		private void <>m__Finally1() { }
@@ -72,22 +51,16 @@ public class JArray : JContainer, T, ChangeEvent<float>, T, CircularRangeBuffer<
 
 		private bool MoveNext() { }
 
-		[DebuggerHidden]
 		private IEnumerator<U> System.Collections.Generic.IEnumerable<U>.GetEnumerator() { }
 
-		[DebuggerHidden]
 		private U System.Collections.Generic.IEnumerator<U>.get_Current() { }
 
-		[DebuggerHidden]
 		private IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
 
-		[DebuggerHidden]
 		private object System.Collections.IEnumerator.get_Current() { }
 
-		[DebuggerHidden]
 		private void System.Collections.IEnumerator.Reset() { }
 
-		[DebuggerHidden]
 		private void System.IDisposable.Dispose() { }
 
 	}
@@ -104,7 +77,6 @@ public class JArray : JContainer, T, ChangeEvent<float>, T, CircularRangeBuffer<
 		 get { } //Length: 8
 	}
 
-	[Nullable(2)]
 	public override JToken Item
 	{
 		 get { } //Length: 272
@@ -164,7 +136,6 @@ public class JArray : JContainer, T, ChangeEvent<float>, T, CircularRangeBuffer<
 
 	public int IndexOf(JToken item) { }
 
-	[NullableContext(2)]
 	internal override int IndexOfItem(JToken item) { }
 
 	public void Insert(int index, JToken item) { }
@@ -175,7 +146,6 @@ public class JArray : JContainer, T, ChangeEvent<float>, T, CircularRangeBuffer<
 
 	public static Task<JArray> LoadAsync(JsonReader reader, CancellationToken cancellationToken = null) { }
 
-	[AsyncStateMachine(typeof(<LoadAsync>d__2))]
 	public static Task<JArray> LoadAsync(JsonReader reader, JsonLoadSettings settings, CancellationToken cancellationToken = null) { }
 
 	internal override void MergeItem(object content, JsonMergeSettings settings) { }
@@ -194,7 +164,6 @@ public class JArray : JContainer, T, ChangeEvent<float>, T, CircularRangeBuffer<
 
 	public override void WriteTo(JsonWriter writer, JsonConverter[] converters) { }
 
-	[AsyncStateMachine(typeof(<WriteToAsync>d__0))]
 	public override Task WriteToAsync(JsonWriter writer, CancellationToken cancellationToken, JsonConverter[] converters) { }
 
 }

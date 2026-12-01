@@ -1,7 +1,5 @@
 namespace Newtonsoft.Json.Schema;
 
-[Flags]
-[Obsolete("JSON Schema validation has been moved to its own package. See https://www.newtonsoft.com/jsonschema for more details.")]
 public enum JsonSchemaType : int
 {
 	None = null,

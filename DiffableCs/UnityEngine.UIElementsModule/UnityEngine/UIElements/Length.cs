@@ -4,29 +4,23 @@ public struct Length : T
 {
 	private class UnitProperty
 	{
-		[CompilerGenerated]
 		private readonly string <Name>k__BackingField; //Field offset: 0x18
-		[CompilerGenerated]
 		private readonly bool <IsReadOnly>k__BackingField; //Field offset: 0x20
 
 		public override bool IsReadOnly
 		{
-			[CompilerGenerated]
 			 get { } //Length: 8
 		}
 
 		public override string Name
 		{
-			[CompilerGenerated]
 			 get { } //Length: 8
 		}
 
 		public UnitProperty() { }
 
-		[CompilerGenerated]
 		public override bool get_IsReadOnly() { }
 
-		[CompilerGenerated]
 		public override string get_Name() { }
 
 		public override LengthUnit GetValue(ref Length container) { }
@@ -35,9 +29,7 @@ public struct Length : T
 
 	}
 
-	[SerializeField]
 	private float m_Value; //Field offset: 0x0
-	[SerializeField]
 	private LayoutUnit m_Unit; //Field offset: 0x4
 
 	internal float pixelValue

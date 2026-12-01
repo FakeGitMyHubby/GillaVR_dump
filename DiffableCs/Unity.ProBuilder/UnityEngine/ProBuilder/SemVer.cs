@@ -1,21 +1,14 @@
 namespace UnityEngine.ProBuilder;
 
-internal sealed class SemVer : T, IComparable<TValue>, T
+internal sealed class SemVer : List<Selectable>, T, List<SelectorMatchRecord>
 {
 	public const string DefaultStringFormat = null; //Field offset: 0x0
-	[SerializeField]
 	private int m_Major; //Field offset: 0x10
-	[SerializeField]
 	private int m_Minor; //Field offset: 0x14
-	[SerializeField]
 	private int m_Patch; //Field offset: 0x18
-	[SerializeField]
 	private int m_Build; //Field offset: 0x1C
-	[SerializeField]
 	private string m_Type; //Field offset: 0x20
-	[SerializeField]
 	private string m_Metadata; //Field offset: 0x28
-	[SerializeField]
 	private string m_Date; //Field offset: 0x30
 
 	public int build

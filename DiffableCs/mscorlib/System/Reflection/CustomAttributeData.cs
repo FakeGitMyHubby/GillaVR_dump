@@ -1,10 +1,8 @@
 namespace System.Reflection;
 
-[ComVisible(True)]
 public class CustomAttributeData
 {
-	[CompilerGenerated]
-	private sealed class <get_DefinedTypes>d__120 : TSource, T, TSource, T, TSource
+	private sealed class <get_DefinedTypes>d__120 : IElementReaderWriter<T>, T, IElementReaderWriter<V>, T, IElementReaderWriter<V>
 	{
 		private int <>1__state; //Field offset: 0x10
 		private TypeInfo <>2__current; //Field offset: 0x18
@@ -15,37 +13,28 @@ public class CustomAttributeData
 
 		private TypeInfo System.Collections.Generic.IEnumerator<System.Reflection.TypeInfo>.Current
 		{
-			[DebuggerHidden]
 			 get { } //Length: 8
 		}
 
 		private object System.Collections.IEnumerator.Current
 		{
-			[DebuggerHidden]
 			 get { } //Length: 8
 		}
 
-		[DebuggerHidden]
 		public <get_DefinedTypes>d__120(int <>1__state) { }
 
 		private bool MoveNext() { }
 
-		[DebuggerHidden]
 		private IEnumerator<TypeInfo> System.Collections.Generic.IEnumerable<System.Reflection.TypeInfo>.GetEnumerator() { }
 
-		[DebuggerHidden]
 		private TypeInfo System.Collections.Generic.IEnumerator<System.Reflection.TypeInfo>.get_Current() { }
 
-		[DebuggerHidden]
 		private IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
 
-		[DebuggerHidden]
 		private object System.Collections.IEnumerator.get_Current() { }
 
-		[DebuggerHidden]
 		private void System.Collections.IEnumerator.Reset() { }
 
-		[DebuggerHidden]
 		private void System.IDisposable.Dispose() { }
 
 	}
@@ -60,13 +49,11 @@ public class CustomAttributeData
 		 get { } //Length: 28
 	}
 
-	[ComVisible(True)]
 	public virtual ConstructorInfo Constructor
 	{
 		 get { } //Length: 8
 	}
 
-	[ComVisible(True)]
 	public virtual IList<CustomAttributeTypedArgument> ConstructorArguments
 	{
 		 get { } //Length: 24

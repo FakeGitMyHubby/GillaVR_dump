@@ -1,7 +1,6 @@
 namespace System;
 
-[IsReadOnly]
-public struct TimeSpan : T, T, T, T, T
+public struct TimeSpan : HashSet<string>, T, HashSet<string>, T, HashSet<Type>
 {
 	public static readonly TimeSpan Zero; //Field offset: 0x0
 	public static readonly TimeSpan MaxValue; //Field offset: 0x8

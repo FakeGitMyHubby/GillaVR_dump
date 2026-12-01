@@ -1,7 +1,6 @@
 namespace UnityEngine.Rendering.Universal;
 
-[ExcludeFromPreset]
-public abstract class ScriptableRendererFeature : ScriptableObject, T
+public abstract class ScriptableRendererFeature : ScriptableObject, KeyValuePair<PlayerRef, Vector2>
 {
 	public enum MaskSize : int
 	{
@@ -11,10 +10,7 @@ public abstract class ScriptableRendererFeature : ScriptableObject, T
 		Bits32 = null,
 	}
 
-	[HideInInspector]
-	[SerializeField]
 	private bool m_Active; //Field offset: 0x18
-	[CompilerGenerated]
 	private RenderingFeatures <supportedRenderingFeatures>k__BackingField; //Field offset: 0x20
 
 	public bool isActive
@@ -24,13 +20,10 @@ public abstract class ScriptableRendererFeature : ScriptableObject, T
 
 	internal RenderingFeatures supportedRenderingFeatures
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		 set { } //Length: 8
 	}
 
-	[Obsolete("This property is not used. #from(6000.3)", False)]
 	protected virtual IntermediateTextureUsage useIntermediateTextures
 	{
 		 get { } //Length: 8
@@ -48,7 +41,6 @@ public abstract class ScriptableRendererFeature : ScriptableObject, T
 
 	public bool get_isActive() { }
 
-	[CompilerGenerated]
 	internal RenderingFeatures get_supportedRenderingFeatures() { }
 
 	protected virtual IntermediateTextureUsage get_useIntermediateTextures() { }
@@ -61,7 +53,6 @@ public abstract class ScriptableRendererFeature : ScriptableObject, T
 
 	internal virtual bool RequireRenderingLayers(bool isDeferred, bool needsGBufferAccurateNormals, out Event atEvent, out MaskSize maskSize) { }
 
-	[CompilerGenerated]
 	internal void set_supportedRenderingFeatures(RenderingFeatures value) { }
 
 	public void SetActive(bool active) { }

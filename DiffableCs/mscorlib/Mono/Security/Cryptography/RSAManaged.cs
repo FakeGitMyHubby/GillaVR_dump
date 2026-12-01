@@ -23,14 +23,11 @@ internal class RSAManaged : RSA
 	private BigInteger qInv; //Field offset: 0x50
 	private BigInteger n; //Field offset: 0x58
 	private BigInteger e; //Field offset: 0x60
-	[CompilerGenerated]
 	private KeyGeneratedEventHandler KeyGenerated; //Field offset: 0x68
 
 	public event KeyGeneratedEventHandler KeyGenerated
 	{
-		[CompilerGenerated]
 		 add { } //Length: 156
-		[CompilerGenerated]
 		 remove { } //Length: 156
 	}
 
@@ -61,7 +58,6 @@ internal class RSAManaged : RSA
 
 	public RSAManaged(int keySize) { }
 
-	[CompilerGenerated]
 	public void add_KeyGenerated(KeyGeneratedEventHandler value) { }
 
 	public override byte[] DecryptValue(byte[] rgb) { }
@@ -90,7 +86,6 @@ internal class RSAManaged : RSA
 
 	public override void ImportParameters(RSAParameters parameters) { }
 
-	[CompilerGenerated]
 	public void remove_KeyGenerated(KeyGeneratedEventHandler value) { }
 
 	public override string ToXmlString(bool includePrivateParameters) { }

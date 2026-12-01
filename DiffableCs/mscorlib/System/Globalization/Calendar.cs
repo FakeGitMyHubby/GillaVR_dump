@@ -1,10 +1,8 @@
 namespace System.Globalization;
 
-[ComVisible(True)]
-public abstract class Calendar : T
+public abstract class Calendar : IEnumerable<TValue>
 {
 	internal int m_currentEraValue; //Field offset: 0x10
-	[OptionalField(VersionAdded = 2)]
 	private bool m_isReadOnly; //Field offset: 0x14
 	internal int twoDigitYearMax; //Field offset: 0x18
 
@@ -28,19 +26,16 @@ public abstract class Calendar : T
 		 get { } //Length: 8
 	}
 
-	[ComVisible(False)]
 	public bool IsReadOnly
 	{
 		 get { } //Length: 8
 	}
 
-	[ComVisible(False)]
 	public virtual DateTime MaxSupportedDateTime
 	{
 		 get { } //Length: 88
 	}
 
-	[ComVisible(False)]
 	public virtual DateTime MinSupportedDateTime
 	{
 		 get { } //Length: 88
@@ -54,7 +49,6 @@ public abstract class Calendar : T
 
 	protected Calendar() { }
 
-	[ComVisible(False)]
 	public virtual object Clone() { }
 
 	internal virtual int get_BaseCalendarID() { }
@@ -101,7 +95,6 @@ public abstract class Calendar : T
 
 	internal virtual bool IsValidYear(int year, int era) { }
 
-	[ComVisible(False)]
 	public static Calendar ReadOnly(Calendar calendar) { }
 
 	public virtual void set_TwoDigitYearMax(int value) { }

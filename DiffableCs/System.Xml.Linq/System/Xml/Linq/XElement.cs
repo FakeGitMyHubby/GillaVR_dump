@@ -1,11 +1,8 @@
 namespace System.Xml.Linq;
 
-[XmlSchemaProvider(null, IsAny = True)]
-[XmlTypeConvertor("ConvertForAssignment")]
-public class XElement : XContainer, IEquatable<TKey>
+public class XElement : XContainer, T
 {
-	[CompilerGenerated]
-	private sealed class <Nodes>d__18 : IEquatable<TKey>, T, IEquatable<T>, T, IEquatable<T>
+	private sealed class <Nodes>d__18 : T, PlayFabRequestEvent<LoginWithFacebookInstantGamesIdRequest>, T, PlayFabRequestEvent<LoginWithFacebookInstantGamesIdRequest>, T
 	{
 		private int <>1__state; //Field offset: 0x10
 		private XNode <>2__current; //Field offset: 0x18
@@ -15,37 +12,28 @@ public class XElement : XContainer, IEquatable<TKey>
 
 		private XNode System.Collections.Generic.IEnumerator<System.Xml.Linq.XNode>.Current
 		{
-			[DebuggerHidden]
 			 get { } //Length: 8
 		}
 
 		private object System.Collections.IEnumerator.Current
 		{
-			[DebuggerHidden]
 			 get { } //Length: 8
 		}
 
-		[DebuggerHidden]
 		public <Nodes>d__18(int <>1__state) { }
 
 		private bool MoveNext() { }
 
-		[DebuggerHidden]
 		private IEnumerator<XNode> System.Collections.Generic.IEnumerable<System.Xml.Linq.XNode>.GetEnumerator() { }
 
-		[DebuggerHidden]
 		private XNode System.Collections.Generic.IEnumerator<System.Xml.Linq.XNode>.get_Current() { }
 
-		[DebuggerHidden]
 		private IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
 
-		[DebuggerHidden]
 		private object System.Collections.IEnumerator.get_Current() { }
 
-		[DebuggerHidden]
 		private void System.Collections.IEnumerator.Reset() { }
 
-		[DebuggerHidden]
 		private void System.IDisposable.Dispose() { }
 
 	}
@@ -109,7 +97,6 @@ public class XElement : XContainer, IEquatable<TKey>
 
 	public string get_Value() { }
 
-	[IteratorStateMachine(typeof(<GetAttributes>d__116))]
 	private IEnumerable<XAttribute> GetAttributes(XName name) { }
 
 	private string GetNamespaceOfPrefixInScope(string prefix, XElement outOfScope) { }

@@ -7,7 +7,6 @@ internal class StackBuilderSink : T
 
 	public StackBuilderSink(MarshalByRefObject obj, bool forceInternalExecute) { }
 
-	[CompilerGenerated]
 	private void <AsyncProcessMessage>b__4_0(object data) { }
 
 	public IMessageCtrl AsyncProcessMessage(IMessage msg, IMessageSink replySink) { }

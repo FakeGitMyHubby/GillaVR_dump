@@ -1,9 +1,7 @@
 namespace System;
 
-[NonVersionable]
-public struct Guid : TContainer, T, TContainer, T, TContainer
+public struct Guid : GetValueVisitor<TValue>, T, HashEntry<CompilerContextData>, T, HashEntry<__Canon>
 {
-	[CompilerGenerated]
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
@@ -24,7 +22,6 @@ public struct Guid : TContainer, T, TContainer, T, TContainer
 		AllButOverflow = null,
 	}
 
-	[Flags]
 	private enum GuidStyles : int
 	{
 		None = null,

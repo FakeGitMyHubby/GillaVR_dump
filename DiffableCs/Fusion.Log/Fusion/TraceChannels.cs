@@ -1,6 +1,5 @@
 namespace Fusion;
 
-[Flags]
 public enum TraceChannels : int
 {
 	Global = null,

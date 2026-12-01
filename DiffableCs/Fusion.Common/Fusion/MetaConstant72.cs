@@ -1,7 +1,6 @@
 namespace Fusion;
 
-[IsReadOnly]
-public struct MetaConstant72 : T
+public struct MetaConstant72 : NativeList<GPUArchetypeHandle>
 {
 
 	public int ExpectedSize

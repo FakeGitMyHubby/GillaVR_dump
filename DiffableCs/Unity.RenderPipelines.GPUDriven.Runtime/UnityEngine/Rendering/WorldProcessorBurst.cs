@@ -1,6 +1,5 @@
 namespace UnityEngine.Rendering;
 
-[BurstCompile]
 internal static class WorldProcessorBurst
 {
 	public enum BlendProbesUsage : int
@@ -16,14 +15,12 @@ internal static class WorldProcessorBurst
 
 		private static nint GetFunctionPointer() { }
 
-		[BurstDiscard]
 		private static void GetFunctionPointerDiscard(ref nint unnamed_param_0) { }
 
 		public static void Invoke(in NativeParallelHashMap<EntityId, GPUDrivenMaterial> materialMap, in NativeArray<EntityId> allChangedMaterials, in NativeArray<EntityId> allDestroyedMaterials, out NativeList<EntityId> supportedChangedMaterials, out NativeList<EntityId> unsupportedChangedMaterials, out NativeList<EntityId> destroyedMaterials, out NativeList<GPUDrivenMaterialData> supportedChangedMaterialDatas, Allocator allocator) { }
 
 	}
 
-	[UnmanagedFunctionPointer(2)]
 	internal delegate ClassifyMaterials_0000036D$PostfixBurstDelegate
 	{
 
@@ -43,14 +40,12 @@ internal static class WorldProcessorBurst
 
 		private static nint GetFunctionPointer() { }
 
-		[BurstDiscard]
 		private static void GetFunctionPointerDiscard(ref nint unnamed_param_0) { }
 
 		public static void Invoke(in NativeParallelHashMap<EntityId, MeshInfo> meshMap, in NativeArray<EntityId> changedMeshes, Allocator allocator, out NativeList<EntityId> usedMeshes) { }
 
 	}
 
-	[UnmanagedFunctionPointer(2)]
 	internal delegate FindOnlyUsedMeshes_0000036E$PostfixBurstDelegate
 	{
 
@@ -64,7 +59,6 @@ internal static class WorldProcessorBurst
 
 	}
 
-	[UnmanagedFunctionPointer(2)]
 	internal delegate FindUnsupportedRenderers_0000036F$PostfixBurstDelegate
 	{
 
@@ -79,25 +73,16 @@ internal static class WorldProcessorBurst
 	}
 
 
-	[BurstCompile(DisableSafetyChecks = True, OptimizeFor = 1)]
-	[MonoPInvokeCallback(typeof(ClassifyMaterials_0000036D$PostfixBurstDelegate))]
 	public static void ClassifyMaterials(in NativeParallelHashMap<EntityId, GPUDrivenMaterial> materialMap, in NativeArray<EntityId> allChangedMaterials, in NativeArray<EntityId> allDestroyedMaterials, out NativeList<EntityId> supportedChangedMaterials, out NativeList<EntityId> unsupportedChangedMaterials, out NativeList<EntityId> destroyedMaterials, out NativeList<GPUDrivenMaterialData> supportedChangedMaterialDatas, Allocator allocator) { }
 
-	[BurstCompile(DisableSafetyChecks = True, OptimizeFor = 1)]
 	internal static void ClassifyMaterials$BurstManaged(in NativeParallelHashMap<EntityId, GPUDrivenMaterial> materialMap, in NativeArray<EntityId> allChangedMaterials, in NativeArray<EntityId> allDestroyedMaterials, out NativeList<EntityId> supportedChangedMaterials, out NativeList<EntityId> unsupportedChangedMaterials, out NativeList<EntityId> destroyedMaterials, out NativeList<GPUDrivenMaterialData> supportedChangedMaterialDatas, Allocator allocator) { }
 
-	[BurstCompile(DisableSafetyChecks = True, OptimizeFor = 1)]
-	[MonoPInvokeCallback(typeof(FindOnlyUsedMeshes_0000036E$PostfixBurstDelegate))]
 	public static void FindOnlyUsedMeshes(in NativeParallelHashMap<EntityId, MeshInfo> meshMap, in NativeArray<EntityId> changedMeshes, Allocator allocator, out NativeList<EntityId> usedMeshes) { }
 
-	[BurstCompile(DisableSafetyChecks = True, OptimizeFor = 1)]
 	internal static void FindOnlyUsedMeshes$BurstManaged(in NativeParallelHashMap<EntityId, MeshInfo> meshMap, in NativeArray<EntityId> changedMeshes, Allocator allocator, out NativeList<EntityId> usedMeshes) { }
 
-	[BurstCompile(DisableSafetyChecks = True, OptimizeFor = 1)]
-	[MonoPInvokeCallback(typeof(FindUnsupportedRenderers_0000036F$PostfixBurstDelegate))]
 	public static void FindUnsupportedRenderers(in NativeArray<EntityId> unsupportedMaterials, in NativeArray<EmbeddedArray32<EntityId>> materialArrays, in NativeArray<EntityId> renderers, ref NativeList<EntityId> unsupportedRenderers) { }
 
-	[BurstCompile(DisableSafetyChecks = True, OptimizeFor = 1)]
 	internal static void FindUnsupportedRenderers$BurstManaged(in NativeArray<EntityId> unsupportedMaterials, in NativeArray<EmbeddedArray32<EntityId>> materialArrays, in NativeArray<EntityId> renderers, ref NativeList<EntityId> unsupportedRenderers) { }
 
 }

@@ -1,8 +1,7 @@
 namespace UnityEngine.Rendering.UnifiedRayTracing;
 
-internal sealed class AccelStructInstances : T
+internal sealed class AccelStructInstances : PlayFabRequestEvent<DeleteFilesRequest>
 {
-	[CompilerGenerated]
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0

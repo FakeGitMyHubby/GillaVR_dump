@@ -53,21 +53,13 @@ public static class CommonUsages
 	public static InputFeatureUsage<Quaternion> colorCameraRotation; //Field offset: 0x180
 	public static InputFeatureUsage<Hand> handData; //Field offset: 0x188
 	public static InputFeatureUsage<Eyes> eyesData; //Field offset: 0x190
-	[Obsolete("CommonUsages.dPad is not used by any XR platform and will be removed.")]
 	public static InputFeatureUsage<Vector2> dPad; //Field offset: 0x198
-	[Obsolete("CommonUsages.indexFinger is not used by any XR platform and will be removed.")]
 	public static InputFeatureUsage<float> indexFinger; //Field offset: 0x1A0
-	[Obsolete("CommonUsages.MiddleFinger is not used by any XR platform and will be removed.")]
 	public static InputFeatureUsage<float> middleFinger; //Field offset: 0x1A8
-	[Obsolete("CommonUsages.RingFinger is not used by any XR platform and will be removed.")]
 	public static InputFeatureUsage<float> ringFinger; //Field offset: 0x1B0
-	[Obsolete("CommonUsages.PinkyFinger is not used by any XR platform and will be removed.")]
 	public static InputFeatureUsage<float> pinkyFinger; //Field offset: 0x1B8
-	[Obsolete("CommonUsages.thumbrest is Oculus only, and is being moved to their package. Please use OculusUsages.thumbrest. These will still function until removed.")]
 	public static InputFeatureUsage<bool> thumbrest; //Field offset: 0x1C0
-	[Obsolete("CommonUsages.indexTouch is Oculus only, and is being moved to their package.  Please use OculusUsages.indexTouch. These will still function until removed.")]
 	public static InputFeatureUsage<float> indexTouch; //Field offset: 0x1C8
-	[Obsolete("CommonUsages.thumbTouch is Oculus only, and is being moved to their package.  Please use OculusUsages.thumbTouch. These will still function until removed.")]
 	public static InputFeatureUsage<float> thumbTouch; //Field offset: 0x1D0
 
 	private static CommonUsages() { }

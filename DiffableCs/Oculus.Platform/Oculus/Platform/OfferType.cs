@@ -1,6 +1,5 @@
 namespace Oculus.Platform;
 
-[Preserve]
 public enum OfferType : int
 {
 	Unknown = null,

@@ -1,9 +1,8 @@
 namespace Liv.Lck.NativeMicrophone;
 
-public class LckNativeMicrophone : IElementReaderWriter<V>, T
+public class LckNativeMicrophone : T, List<Going>
 {
-	[CompilerGenerated]
-	private struct <DeleteMatchingFilesAsync>d__6 : IElementReaderWriter<V>
+	private struct <DeleteMatchingFilesAsync>d__8 : T
 	{
 		public int <>1__state; //Field offset: 0x0
 		public AsyncTaskMethodBuilder <>t__builder; //Field offset: 0x8
@@ -12,12 +11,10 @@ public class LckNativeMicrophone : IElementReaderWriter<V>, T
 
 		private void MoveNext() { }
 
-		[DebuggerHidden]
 		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
-	[UnmanagedFunctionPointer(2)]
 	private delegate AudioDataCallbackDelegate
 	{
 
@@ -58,13 +55,10 @@ public class LckNativeMicrophone : IElementReaderWriter<V>, T
 
 	public LckNativeMicrophone(int sampleRate) { }
 
-	[CompilerGenerated]
 	private Task <DisableCapture>b__25_0() { }
 
-	[CompilerGenerated]
 	private Task <EnableCapture>b__24_0() { }
 
-	[MonoPInvokeCallback(typeof(AudioDataCallbackDelegate))]
 	private static void AudioDataCallback(nint dataPtr, int length, ulong audioCaptureKey) { }
 
 	public void DisableCapture() { }
@@ -75,7 +69,6 @@ public class LckNativeMicrophone : IElementReaderWriter<V>, T
 
 	public void GetAudioData(AudioDataCallbackDelegate callback) { }
 
-	[RuntimeInitializeOnLoadMethod(2)]
 	public static void InitMicrophone() { }
 
 	public bool IsCapturing() { }
@@ -94,7 +87,6 @@ public class LckNativeMicrophone : IElementReaderWriter<V>, T
 
 	public static void SetMaxLogLevel(LogLevel logLevel) { }
 
-	[AsyncStateMachine(typeof(<SetMicrophoneCaptureActive>d__26))]
 	private Task SetMicrophoneCaptureActive(bool active) { }
 
 }

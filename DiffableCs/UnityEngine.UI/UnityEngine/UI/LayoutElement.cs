@@ -1,26 +1,14 @@
 namespace UnityEngine.UI;
 
-[AddComponentMenu("Layout/Layout Element", 140)]
-[ExecuteAlways]
-[RequireComponent(typeof(RectTransform))]
-[UGUIHelpURL("LayoutElement")]
-public class LayoutElement : UIBehaviour, IEnumerable<TResult>, T
+public class LayoutElement : UIBehaviour, T, Memory<T>
 {
-	[SerializeField]
 	private bool m_IgnoreLayout; //Field offset: 0x20
-	[SerializeField]
 	private float m_MinWidth; //Field offset: 0x24
-	[SerializeField]
 	private float m_MinHeight; //Field offset: 0x28
-	[SerializeField]
 	private float m_PreferredWidth; //Field offset: 0x2C
-	[SerializeField]
 	private float m_PreferredHeight; //Field offset: 0x30
-	[SerializeField]
 	private float m_FlexibleWidth; //Field offset: 0x34
-	[SerializeField]
 	private float m_FlexibleHeight; //Field offset: 0x38
-	[SerializeField]
 	private int m_LayoutPriority; //Field offset: 0x3C
 
 	public virtual float flexibleHeight

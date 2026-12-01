@@ -1,6 +1,5 @@
 namespace System.ComponentModel;
 
-[AttributeUsage(32767)]
 public sealed class ParenthesizePropertyNameAttribute : Attribute
 {
 	public static readonly ParenthesizePropertyNameAttribute Default; //Field offset: 0x0

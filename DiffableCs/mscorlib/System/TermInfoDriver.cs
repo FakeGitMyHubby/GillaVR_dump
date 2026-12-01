@@ -1,6 +1,6 @@
 namespace System;
 
-internal class TermInfoDriver : TResult
+internal class TermInfoDriver : IComparer<T>
 {
 	private static int* native_terminal_size; //Field offset: 0x0
 	private static int terminal_size; //Field offset: 0x8

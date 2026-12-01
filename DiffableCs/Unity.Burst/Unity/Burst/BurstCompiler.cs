@@ -2,7 +2,6 @@ namespace Unity.Burst;
 
 public static class BurstCompiler
 {
-	[CompilerGenerated]
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
@@ -19,10 +18,8 @@ public static class BurstCompiler
 
 	}
 
-	[BurstCompile]
 	internal static class BurstCompilerHelper
 	{
-		[UnmanagedFunctionPointer(2)]
 		internal delegate IsBurstEnabled_00000145$PostfixBurstDelegate
 		{
 
@@ -36,7 +33,6 @@ public static class BurstCompiler
 
 		}
 
-		[UnmanagedFunctionPointer(2)]
 		private delegate IsBurstEnabledDelegate
 		{
 
@@ -65,15 +61,10 @@ public static class BurstCompiler
 
 		private static BurstCompilerHelper() { }
 
-		[BurstDiscard]
 		private static void DiscardedMethod(ref bool value) { }
 
-		[BurstCompile]
-		[MonoPInvokeCallback(typeof(IsBurstEnabledDelegate))]
 		private static bool IsBurstEnabled() { }
 
-		[BurstCompile]
-		[MonoPInvokeCallback(typeof(IsBurstEnabledDelegate))]
 		internal static bool IsBurstEnabled$BurstManaged() { }
 
 		private static bool IsCompiledByBurst(Delegate del) { }
@@ -101,19 +92,15 @@ public static class BurstCompiler
 
 	private class FakeDelegate
 	{
-		[CompilerGenerated]
 		private readonly MethodInfo <Method>k__BackingField; //Field offset: 0x10
 
-		[Preserve]
 		public MethodInfo Method
 		{
-			[CompilerGenerated]
 			 get { } //Length: 8
 		}
 
 		public FakeDelegate(MethodInfo method) { }
 
-		[CompilerGenerated]
 		public MethodInfo get_Method() { }
 
 	}
@@ -124,14 +111,12 @@ public static class BurstCompiler
 
 		private static nint GetFunctionPointer() { }
 
-		[BurstDiscard]
 		private static void GetFunctionPointerDiscard(ref nint unnamed_param_0) { }
 
 		public static bool Invoke() { }
 
 	}
 
-	[AttributeUsage(1, AllowMultiple = True)]
 	internal class StaticTypeReinitAttribute : Attribute
 	{
 		public readonly Type reinitType; //Field offset: 0x10
@@ -140,7 +125,6 @@ public static class BurstCompiler
 
 	}
 
-	[ThreadStatic]
 	private static CommandBuilder _cmdBuilder; //Field offset: 0x80000000
 	internal static bool _IsEnabled; //Field offset: 0x0
 	public static readonly BurstCompilerOptions Options; //Field offset: 0x8
@@ -154,7 +138,6 @@ public static class BurstCompiler
 
 	private static BurstCompiler() { }
 
-	[CompilerGenerated]
 	internal static void <GetILPPMethodFunctionPointer2>g__GetManagedFallbackDelegate|17_0(out Delegate managedFallbackDelegate, out GCHandle gcHandle, ref <>c__DisplayClass17_0 unnamed_param_2) { }
 
 	internal static string AotCompilation(string[] assemblyFolders, string[] assemblyRoots, string options) { }
@@ -171,12 +154,10 @@ public static class BurstCompiler
 
 	public static FunctionPointer<T> CompileFunctionPointer(T delegateMethod) { }
 
-	[Obsolete("This method will be removed in a future version of Burst")]
 	public static nint CompileILPPMethod(RuntimeMethodHandle burstMethodHandle, RuntimeMethodHandle managedMethodHandle, RuntimeTypeHandle delegateTypeHandle) { }
 
 	public static nint CompileILPPMethod2(RuntimeMethodHandle burstMethodHandle) { }
 
-	[Obsolete("This method will be removed in a future version of Burst")]
 	public static void* CompileUnsafeStaticMethod(RuntimeMethodHandle handle) { }
 
 	internal static void Disable() { }
@@ -189,7 +170,6 @@ public static class BurstCompiler
 
 	public static BurstExecutionEnvironment GetExecutionMode() { }
 
-	[Obsolete("This method will be removed in a future version of Burst")]
 	public static void* GetILPPMethodFunctionPointer(nint ilppMethod) { }
 
 	public static void* GetILPPMethodFunctionPointer2(nint ilppMethod, RuntimeMethodHandle managedMethodHandle, RuntimeTypeHandle delegateTypeHandle) { }
@@ -230,10 +210,8 @@ public static class BurstCompiler
 
 	internal static void UnloadAdditionalLibraries() { }
 
-	[Conditional("ENABLE_UNITY_COLLECTIONS_CHECKS")]
 	private static void VerifyDelegateHasCorrectUnmanagedFunctionPointerAttribute(T delegateMethod) { }
 
-	[Conditional("ENABLE_UNITY_COLLECTIONS_CHECKS")]
 	private static void VerifyDelegateIsNotMulticast(T delegateMethod) { }
 
 }

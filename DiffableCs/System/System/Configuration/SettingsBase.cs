@@ -1,6 +1,5 @@
 namespace System.Configuration;
 
-[DefaultMember("Item")]
 public abstract class SettingsBase
 {
 

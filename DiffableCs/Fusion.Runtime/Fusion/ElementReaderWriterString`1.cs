@@ -1,6 +1,6 @@
 namespace Fusion;
 
-public struct ElementReaderWriterString`1 : T
+public struct ElementReaderWriterString`1 : IProperty<Vector2>
 {
 	private static IElementReaderWriter<string> Instance; //Field offset: 0x0
 

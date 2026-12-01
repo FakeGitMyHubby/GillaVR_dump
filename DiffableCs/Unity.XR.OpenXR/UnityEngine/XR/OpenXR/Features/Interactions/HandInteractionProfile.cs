@@ -2,7 +2,6 @@ namespace UnityEngine.XR.OpenXR.Features.Interactions;
 
 public class HandInteractionProfile : OpenXRInteractionFeature
 {
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass17_0
 	{
 		public ActionConfig additiveAction; //Field offset: 0x10

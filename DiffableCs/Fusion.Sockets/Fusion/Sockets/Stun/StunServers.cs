@@ -2,7 +2,6 @@ namespace Fusion.Sockets.Stun;
 
 internal static class StunServers
 {
-	[CompilerGenerated]
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
@@ -16,8 +15,7 @@ internal static class StunServers
 
 	}
 
-	[CompilerGenerated]
-	private sealed class <ResolveStunServerInfo>d__7 : T
+	private sealed class <ResolveStunServerInfo>d__7 : NativeArray<MeshChunk>
 	{
 		public int <>1__state; //Field offset: 0x10
 		public AsyncTaskMethodBuilder<StunServer> <>t__builder; //Field offset: 0x18
@@ -39,12 +37,11 @@ internal static class StunServers
 
 		private void MoveNext() { }
 
-		[DebuggerHidden]
 		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
-	private sealed class Pv4AddrEqualityComparer : IEnumerable<Assembly>
+	private sealed class Pv4AddrEqualityComparer : T
 	{
 
 		public Pv4AddrEqualityComparer() { }
@@ -63,8 +60,6 @@ internal static class StunServers
 			IPv6 = null,
 		}
 
-		[CompilerGenerated]
-		[DebuggerBrowsable(0)]
 		private static readonly IEqualityComparer<StunServer> <StunServerEqualityComparer>k__BackingField; //Field offset: 0x0
 		public NetAddress IPv4Addr; //Field offset: 0x10
 		public NetAddress IPv6Addr; //Field offset: 0x28
@@ -81,7 +76,6 @@ internal static class StunServers
 
 		public static IEqualityComparer<StunServer> StunServerEqualityComparer
 		{
-			[CompilerGenerated]
 			 get { } //Length: 88
 		}
 
@@ -93,7 +87,6 @@ internal static class StunServers
 
 		public bool get_HasIPv6Support() { }
 
-		[CompilerGenerated]
 		public static IEqualityComparer<StunServer> get_StunServerEqualityComparer() { }
 
 		public override string ToString() { }
@@ -108,12 +101,8 @@ internal static class StunServers
 
 	public static List<StunServer> GetStunServer(bool IPv6Support) { }
 
-	[AsyncStateMachine(typeof(<ResolveStunServerInfo>d__7))]
-	[DebuggerStepThrough]
 	private static Task<StunServer> ResolveStunServerInfo(string stunServerAddress) { }
 
-	[AsyncStateMachine(typeof(<SetupStunServers>d__6))]
-	[DebuggerStepThrough]
 	public static Task SetupStunServers(string customStunServer = null) { }
 
 }

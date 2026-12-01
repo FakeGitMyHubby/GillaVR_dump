@@ -1,6 +1,5 @@
 namespace Unity.Collections.LowLevel.Unsafe;
 
-[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEngine.AudioModule"})]
 internal static class BurstRuntime
 {
 	internal static class SharedStatic

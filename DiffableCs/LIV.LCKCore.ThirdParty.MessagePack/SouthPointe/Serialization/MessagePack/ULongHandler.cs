@@ -1,6 +1,6 @@
 namespace SouthPointe.Serialization.MessagePack;
 
-public class ULongHandler : T
+public class ULongHandler : PlayFabRequestEvent<ListAssetSummariesRequest>
 {
 
 	public ULongHandler() { }

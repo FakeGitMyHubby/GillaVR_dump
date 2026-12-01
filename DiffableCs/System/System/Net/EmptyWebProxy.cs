@@ -1,6 +1,6 @@
 namespace System.Net;
 
-internal sealed class EmptyWebProxy : T, T4
+internal sealed class EmptyWebProxy : IEquatable<T>, T
 {
 	private ICredentials m_credentials; //Field offset: 0x10
 

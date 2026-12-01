@@ -1,7 +1,6 @@
 namespace Fusion;
 
-[IsReadOnly]
-public struct MetaConstant200 : T
+public struct MetaConstant200 : Nullable<RenderStateBlock>
 {
 
 	public int ExpectedSize

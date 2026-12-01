@@ -2,11 +2,9 @@ namespace System;
 
 internal static class DateTimeParse
 {
-	[CompilerGenerated]
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		[TupleElementNames(new IL2CPP_TYPE_STRING[] {"value", "startIndex", "length"})]
 		public static SpanAction<char, ValueTuple<byte[], int, int>> <>9__38_0; //Field offset: 0x8
 
 		private static <>c() { }

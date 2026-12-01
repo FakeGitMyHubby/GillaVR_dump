@@ -1,6 +1,5 @@
 namespace UnityEngine.UIElements.UIR;
 
-[Flags]
 internal enum GpuBufferFlags : int
 {
 	BufferFlags_Target_Vertex = null,

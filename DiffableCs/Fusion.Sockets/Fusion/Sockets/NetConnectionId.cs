@@ -1,6 +1,6 @@
 namespace Fusion.Sockets;
 
-public struct NetConnectionId : IEnumerable<ValueTuple<NetworkPrefabId, INetworkPrefabSource>>
+public struct NetConnectionId : T
 {
 	internal struct StateDisconnectedData
 	{
@@ -15,20 +15,16 @@ public struct NetConnectionId : IEnumerable<ValueTuple<NetworkPrefabId, INetwork
 	public short GroupIndex; //Field offset: 0x2
 	internal uint Generation; //Field offset: 0x4
 
-	[IsReadOnly]
 	public bool Equals(NetConnectionId other) { }
 
-	[IsReadOnly]
 	public override bool Equals(object obj) { }
 
-	[IsReadOnly]
 	public override int GetHashCode() { }
 
 	public static bool op_Equality(NetConnectionId a, NetConnectionId b) { }
 
 	public static bool op_Inequality(NetConnectionId a, NetConnectionId b) { }
 
-	[IsReadOnly]
 	public override string ToString() { }
 
 }

@@ -49,7 +49,7 @@ internal class XmlObjectSerializerReadContext : XmlObjectSerializerContext
 
 	private object DeserializeFromExtensionData(IDataNode dataNode, Type type, string name, string ns) { }
 
-	public static T[] EnsureArraySize(T[] array, int index) { }
+	public static V[] EnsureArraySize(V[] array, int index) { }
 
 	private HybridObjectCache get_DeserializedObjects() { }
 

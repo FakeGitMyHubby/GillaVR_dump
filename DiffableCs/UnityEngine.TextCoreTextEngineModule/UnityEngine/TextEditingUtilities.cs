@@ -1,22 +1,15 @@
 namespace UnityEngine;
 
-[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEngine.UIElementsModule", "UnityEngine.IMGUIModule"})]
 internal class TextEditingUtilities
 {
-	[TupleElementNames(new IL2CPP_TYPE_STRING[] {"keyEvent", "operation"})]
 	internal static readonly List<ValueTuple<KeyEvent, TextEditOp>> s_GlobalKeyMappings; //Field offset: 0x0
-	[TupleElementNames(new IL2CPP_TYPE_STRING[] {"keyEvent", "operation"})]
 	internal static readonly List<ValueTuple<KeyEvent, TextEditOp>> s_MacKeyMappings; //Field offset: 0x8
-	[TupleElementNames(new IL2CPP_TYPE_STRING[] {"keyEvent", "operation"})]
 	internal static readonly List<ValueTuple<KeyEvent, TextEditOp>> s_WindowsLinuxKeyMappings; //Field offset: 0x10
 	private TextSelectingUtilities m_TextSelectingUtility; //Field offset: 0x10
-	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEngine.IMGUIModule"})]
 	internal TextHandle textHandle; //Field offset: 0x18
 	private int m_CursorIndexSavedState; //Field offset: 0x20
-	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEngine.UIElementsModule"})]
 	internal bool isCompositionActive; //Field offset: 0x24
 	private bool m_UpdateImeWindowPosition; //Field offset: 0x25
-	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEngine.IMGUIModule"})]
 	internal Action OnTextChanged; //Field offset: 0x28
 	public bool multiline; //Field offset: 0x30
 	private string m_Text; //Field offset: 0x38
@@ -55,13 +48,11 @@ internal class TextEditingUtilities
 		 set { } //Length: 60
 	}
 
-	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEngine.IMGUIModule"})]
 	internal int stringCursorIndex
 	{
 		 get { } //Length: 52
 	}
 
-	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEngine.IMGUIModule"})]
 	internal int stringSelectIndex
 	{
 		 get { } //Length: 52
@@ -115,14 +106,12 @@ internal class TextEditingUtilities
 
 	public bool Insert(char c) { }
 
-	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEngine.UIElementsModule"})]
 	internal void OnBlur() { }
 
 	public bool Paste() { }
 
 	private void PerformOperation(TextEditOp operation) { }
 
-	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEngine.UIElementsModule"})]
 	internal bool PhysicalKeyboardCanBeUsed() { }
 
 	private static string ReplaceNewlinesWithSpaces(string value) { }
@@ -145,14 +134,12 @@ internal class TextEditingUtilities
 
 	public void SetImeWindowPosition(Vector2 worldPosition) { }
 
-	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEngine.IMGUIModule"})]
 	internal void SetTextWithoutNotify(string value) { }
 
 	public bool ShouldUpdateImeWindowPosition() { }
 
 	internal static Nullable<TextEditOp> TextEditOpFromEnum(KeyCode key, EventModifiers modifiers, bool IsMacOsFamily) { }
 
-	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEngine.UIElementsModule"})]
 	internal bool TouchScreenKeyboardCanBeUsed() { }
 
 	public bool UpdateImeState() { }

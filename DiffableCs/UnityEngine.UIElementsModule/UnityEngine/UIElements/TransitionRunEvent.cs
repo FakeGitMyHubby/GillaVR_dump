@@ -2,7 +2,7 @@ namespace UnityEngine.UIElements;
 
 public sealed class TransitionRunEvent
 {
-	public struct Enumerator : T2, T, T2
+	public struct Enumerator : IEnumerator<T>, T, IEnumerator<T>
 	{
 		private Enumerator<StylePropertyName> m_Enumerator; //Field offset: 0x0
 

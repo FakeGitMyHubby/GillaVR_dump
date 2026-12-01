@@ -1,6 +1,5 @@
 namespace System.Data;
 
-[EventSource(Name = "System.Data.DataCommonEventSource")]
 internal class DataCommonEventSource : EventSource
 {
 	internal static readonly DataCommonEventSource Log; //Field offset: 0x0
@@ -10,44 +9,31 @@ internal class DataCommonEventSource : EventSource
 
 	public DataCommonEventSource() { }
 
-	[Event(2, Level = 5)]
 	internal long EnterScope(string message) { }
 
-	[NonEvent]
-	internal long EnterScope(string format, T1 arg1) { }
+	internal long EnterScope(string format, T5 arg1) { }
 
-	[NonEvent]
-	internal long EnterScope(string format, T1 arg1, T2 arg2) { }
+	internal long EnterScope(string format, T6 arg1, T1 arg2) { }
 
-	[NonEvent]
-	internal long EnterScope(string format, T1 arg1, T2 arg2, T3 arg3) { }
+	internal long EnterScope(string format, T1 arg1, T2 arg2, T1 arg3) { }
 
-	[NonEvent]
-	internal long EnterScope(string format, T1 arg1, T2 arg2, T3 arg3, T4 arg4) { }
+	internal long EnterScope(string format, T2 arg1, T3 arg2, T1 arg3, T2 arg4) { }
 
-	[Event(3, Level = 5)]
 	internal void ExitScope(long scopeId) { }
 
-	[Event(1, Level = 4)]
 	internal void Trace(string message) { }
 
-	[NonEvent]
-	internal void Trace(string format, T0 arg0) { }
+	internal void Trace(string format, T arg0) { }
 
-	[NonEvent]
-	internal void Trace(string format, T0 arg0, T1 arg1) { }
+	internal void Trace(string format, T arg0, T0 arg1) { }
 
-	[NonEvent]
-	internal void Trace(string format, T0 arg0, T1 arg1, T2 arg2) { }
+	internal void Trace(string format, T0 arg0, T1 arg1, T0 arg2) { }
 
-	[NonEvent]
-	internal void Trace(string format, T0 arg0, T1 arg1, T2 arg2, T3 arg3) { }
+	internal void Trace(string format, T1 arg0, T2 arg1, T0 arg2, T1 arg3) { }
 
-	[NonEvent]
-	internal void Trace(string format, T0 arg0, T1 arg1, T2 arg2, T3 arg3, T4 arg4) { }
+	internal void Trace(string format, T2 arg0, T3 arg1, T0 arg2, T1 arg3, T2 arg4) { }
 
-	[NonEvent]
-	internal void Trace(string format, T0 arg0, T1 arg1, T2 arg2, T3 arg3, T4 arg4, T5 arg5, T6 arg6) { }
+	internal void Trace(string format, T3 arg0, T4 arg1, T0 arg2, T1 arg3, T2 arg4, T3 arg5, T4 arg6) { }
 
 }
 

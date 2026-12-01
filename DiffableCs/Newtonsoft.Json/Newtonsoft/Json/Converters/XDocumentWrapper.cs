@@ -1,8 +1,6 @@
 namespace Newtonsoft.Json.Converters;
 
-[Nullable(0)]
-[NullableContext(1)]
-internal class XDocumentWrapper : XContainerWrapper, DeferredArray<SerializedCommand>, T
+internal class XDocumentWrapper : XContainerWrapper, T, LckResult<RecordingData>
 {
 
 	public override List<IXmlNode> ChildNodes
@@ -15,10 +13,8 @@ internal class XDocumentWrapper : XContainerWrapper, DeferredArray<SerializedCom
 		 get { } //Length: 120
 	}
 
-	[Nullable(2)]
 	public IXmlElement DocumentElement
 	{
-		[NullableContext(2)]
 		 get { } //Length: 168
 	}
 
@@ -53,14 +49,12 @@ internal class XDocumentWrapper : XContainerWrapper, DeferredArray<SerializedCom
 
 	public IXmlNode CreateXmlDeclaration(string version, string encoding, string standalone) { }
 
-	[NullableContext(2)]
 	public IXmlNode CreateXmlDocumentType(string name, string publicId, string systemId, string internalSubset) { }
 
 	public override List<IXmlNode> get_ChildNodes() { }
 
 	private XDocument get_Document() { }
 
-	[NullableContext(2)]
 	public IXmlElement get_DocumentElement() { }
 
 	protected override bool get_HasChildNodes() { }

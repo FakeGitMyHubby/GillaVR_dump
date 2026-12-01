@@ -1,7 +1,6 @@
 namespace Unity.Collections;
 
-[GenerateTestsForBurstCompatibility(GenericTypeArguments = new IL2CPP_TYPE_IL2CPP_TYPE_INDEX[] {typeof(AllocatorHandle)})]
-public struct AllocatorHelper`1 : FixedList512Bytes<T>
+public struct AllocatorHelper`1 : T
 {
 	private readonly T* m_allocator; //Field offset: 0x0
 	private AllocatorHandle m_backingAllocator; //Field offset: 0x0
@@ -11,10 +10,8 @@ public struct AllocatorHelper`1 : FixedList512Bytes<T>
 		 get { } //Length: 44
 	}
 
-	[ExcludeFromBurstCompatTesting("CreateAllocator is unburstable")]
 	public AllocatorHelper`1(AllocatorHandle backingAllocator, bool isGlobal = null, int globalIndex = null) { }
 
-	[ExcludeFromBurstCompatTesting("DestroyAllocator is unburstable")]
 	public void Dispose() { }
 
 	public T get_Allocator() { }

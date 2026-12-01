@@ -1,7 +1,6 @@
 namespace Fusion;
 
-[IsReadOnly]
-public struct MetaConstant102 : T
+public struct MetaConstant102 : NativeList<SubPassDescriptor>
 {
 
 	public int ExpectedSize

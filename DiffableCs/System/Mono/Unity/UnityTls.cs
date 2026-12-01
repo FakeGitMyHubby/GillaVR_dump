@@ -87,7 +87,6 @@ internal static class UnityTls
 
 	}
 
-	[UnmanagedFunctionPointer(2)]
 	public delegate unitytls_tlsctx_certificate_callback
 	{
 
@@ -104,7 +103,6 @@ internal static class UnityTls
 
 	}
 
-	[UnmanagedFunctionPointer(2)]
 	public delegate unitytls_tlsctx_read_callback
 	{
 
@@ -114,7 +112,6 @@ internal static class UnityTls
 
 	}
 
-	[UnmanagedFunctionPointer(2)]
 	public delegate unitytls_tlsctx_set_trace_level_t
 	{
 
@@ -124,7 +121,6 @@ internal static class UnityTls
 
 	}
 
-	[UnmanagedFunctionPointer(2)]
 	public delegate unitytls_tlsctx_trace_callback
 	{
 
@@ -134,7 +130,6 @@ internal static class UnityTls
 
 	}
 
-	[UnmanagedFunctionPointer(2)]
 	public delegate unitytls_tlsctx_write_callback
 	{
 
@@ -144,7 +139,6 @@ internal static class UnityTls
 
 	}
 
-	[UnmanagedFunctionPointer(2)]
 	public delegate unitytls_tlsctx_x509verify_callback
 	{
 
@@ -176,7 +170,6 @@ internal static class UnityTls
 
 	}
 
-	[UnmanagedFunctionPointer(2)]
 	public delegate unitytls_x509verify_callback
 	{
 
@@ -186,7 +179,6 @@ internal static class UnityTls
 
 	}
 
-	[Flags]
 	public enum unitytls_x509verify_result : uint
 	{
 		UNITYTLS_X509VERIFY_SUCCESS = null,

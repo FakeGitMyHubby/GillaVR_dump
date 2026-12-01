@@ -1,13 +1,8 @@
 namespace UnityEngine.Rendering.Universal;
 
-[DisallowMultipleRendererFeature("Decal")]
-[SupportedOnRenderer(typeof(UniversalRendererData))]
-[Tooltip("With this Renderer Feature, Unity can project specific Materials (decals) onto other objects in the Scene.")]
 public class DecalRendererFeature : ScriptableRendererFeature
 {
-	[CompilerGenerated]
 	private static readonly SharedDecalEntityManager <sharedDecalEntityManager>k__BackingField; //Field offset: 0x0
-	[SerializeField]
 	private DecalSettings m_Settings; //Field offset: 0x28
 	private DecalTechnique m_Technique; //Field offset: 0x30
 	private DBufferSettings m_DBufferSettings; //Field offset: 0x38
@@ -55,7 +50,6 @@ public class DecalRendererFeature : ScriptableRendererFeature
 
 	private static SharedDecalEntityManager sharedDecalEntityManager
 	{
-		[CompilerGenerated]
 		 get { } //Length: 88
 	}
 
@@ -65,7 +59,6 @@ public class DecalRendererFeature : ScriptableRendererFeature
 
 	public override void AddRenderPasses(ScriptableRenderer renderer, ref RenderingData renderingData) { }
 
-	[Conditional("ENABLE_ADAPTIVE_PERFORMANCE")]
 	private void ChangeAdaptivePerformanceDrawDistances() { }
 
 	public override void Create() { }
@@ -80,7 +73,6 @@ public class DecalRendererFeature : ScriptableRendererFeature
 
 	internal DecalSettings get_settings() { }
 
-	[CompilerGenerated]
 	private static SharedDecalEntityManager get_sharedDecalEntityManager() { }
 
 	internal DBufferSettings GetDBufferSettings() { }

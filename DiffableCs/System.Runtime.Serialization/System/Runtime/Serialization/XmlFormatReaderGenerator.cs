@@ -2,7 +2,6 @@ namespace System.Runtime.Serialization;
 
 internal sealed class XmlFormatReaderGenerator
 {
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass2_0
 	{
 		public CollectionDataContract collectionContract; //Field offset: 0x10

@@ -6,7 +6,6 @@ public static class GillaOneArm
 
 	private static GillaOneArm() { }
 
-	[RuntimeInitializeOnLoadMethod(4)]
 	private static void Forget() { }
 
 	public static void Rest(int hand) { }

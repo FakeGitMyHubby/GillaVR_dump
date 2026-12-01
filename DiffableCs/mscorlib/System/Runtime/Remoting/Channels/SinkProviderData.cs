@@ -1,6 +1,5 @@
 namespace System.Runtime.Remoting.Channels;
 
-[ComVisible(True)]
 public class SinkProviderData
 {
 	private string sinkName; //Field offset: 0x10

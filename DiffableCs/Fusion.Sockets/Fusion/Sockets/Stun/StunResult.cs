@@ -4,11 +4,7 @@ internal class StunResult
 {
 	public static readonly StunResult Invalid; //Field offset: 0x0
 	public NATType NatType; //Field offset: 0x10
-	[CompilerGenerated]
-	[DebuggerBrowsable(0)]
 	private NetAddress <PublicEndPoint>k__BackingField; //Field offset: 0x18
-	[CompilerGenerated]
-	[DebuggerBrowsable(0)]
 	private NetAddress <PrivateEndPoint>k__BackingField; //Field offset: 0x30
 
 	public bool IsValid
@@ -18,17 +14,13 @@ internal class StunResult
 
 	public NetAddress PrivateEndPoint
 	{
-		[CompilerGenerated]
 		 get { } //Length: 20
-		[CompilerGenerated]
 		private set { } //Length: 20
 	}
 
 	public NetAddress PublicEndPoint
 	{
-		[CompilerGenerated]
 		 get { } //Length: 20
-		[CompilerGenerated]
 		private set { } //Length: 20
 	}
 
@@ -40,16 +32,12 @@ internal class StunResult
 
 	public bool get_IsValid() { }
 
-	[CompilerGenerated]
 	public NetAddress get_PrivateEndPoint() { }
 
-	[CompilerGenerated]
 	public NetAddress get_PublicEndPoint() { }
 
-	[CompilerGenerated]
 	private void set_PrivateEndPoint(NetAddress value) { }
 
-	[CompilerGenerated]
 	private void set_PublicEndPoint(NetAddress value) { }
 
 	public override string ToString() { }

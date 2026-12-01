@@ -1,7 +1,6 @@
 namespace Fusion;
 
-[IsReadOnly]
-public struct MetaConstant103 : IEnumerable<LinkedAccount>
+public struct MetaConstant103 : T
 {
 
 	public int ExpectedSize

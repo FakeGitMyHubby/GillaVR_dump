@@ -1,6 +1,6 @@
 namespace Fusion;
 
-internal class ClientTimeProvider : T
+internal class ClientTimeProvider : InputFeatureUsage<bool>
 {
 	private const double Kd = null; //Field offset: 0x0
 	private const float FeedbackSmoothingFactor = null; //Field offset: 0x0

@@ -15,7 +15,6 @@ internal sealed class GUIScrollGroup : GUILayoutGroup
 	public GUIStyle horizontalScrollbar; //Field offset: 0xB0
 	public GUIStyle verticalScrollbar; //Field offset: 0xB8
 
-	[RequiredByNativeCode]
 	public GUIScrollGroup() { }
 
 	public override void CalcHeight() { }

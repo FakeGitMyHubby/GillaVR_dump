@@ -1,6 +1,5 @@
 namespace UnityEngine.VFX;
 
-[RequiredByNativeCode]
 public abstract class VFXSpawnerCallbacks : ScriptableObject
 {
 

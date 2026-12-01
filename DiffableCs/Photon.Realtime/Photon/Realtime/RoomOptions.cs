@@ -11,13 +11,9 @@ public class RoomOptions
 	public PhotonHashtable CustomRoomProperties; //Field offset: 0x28
 	public object[] CustomRoomPropertiesForLobby; //Field offset: 0x30
 	public string[] Plugins; //Field offset: 0x38
-	[CompilerGenerated]
 	private bool <SuppressRoomEvents>k__BackingField; //Field offset: 0x40
-	[CompilerGenerated]
 	private bool <SuppressPlayerInfo>k__BackingField; //Field offset: 0x41
-	[CompilerGenerated]
 	private bool <PublishUserId>k__BackingField; //Field offset: 0x42
-	[CompilerGenerated]
 	private bool <DeleteNullProperties>k__BackingField; //Field offset: 0x43
 	private bool broadcastPropsChangeToAll; //Field offset: 0x44
 
@@ -35,9 +31,7 @@ public class RoomOptions
 
 	public bool DeleteNullProperties
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		 set { } //Length: 8
 	}
 
@@ -55,25 +49,19 @@ public class RoomOptions
 
 	public bool PublishUserId
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		 set { } //Length: 8
 	}
 
 	public bool SuppressPlayerInfo
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		 set { } //Length: 8
 	}
 
 	public bool SuppressRoomEvents
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		 set { } //Length: 8
 	}
 
@@ -83,40 +71,32 @@ public class RoomOptions
 
 	public bool get_CleanupCacheOnLeave() { }
 
-	[CompilerGenerated]
 	public bool get_DeleteNullProperties() { }
 
 	public bool get_IsOpen() { }
 
 	public bool get_IsVisible() { }
 
-	[CompilerGenerated]
 	public bool get_PublishUserId() { }
 
-	[CompilerGenerated]
 	public bool get_SuppressPlayerInfo() { }
 
-	[CompilerGenerated]
 	public bool get_SuppressRoomEvents() { }
 
 	public void set_BroadcastPropsChangeToAll(bool value) { }
 
 	public void set_CleanupCacheOnLeave(bool value) { }
 
-	[CompilerGenerated]
 	public void set_DeleteNullProperties(bool value) { }
 
 	public void set_IsOpen(bool value) { }
 
 	public void set_IsVisible(bool value) { }
 
-	[CompilerGenerated]
 	public void set_PublishUserId(bool value) { }
 
-	[CompilerGenerated]
 	public void set_SuppressPlayerInfo(bool value) { }
 
-	[CompilerGenerated]
 	public void set_SuppressRoomEvents(bool value) { }
 
 }

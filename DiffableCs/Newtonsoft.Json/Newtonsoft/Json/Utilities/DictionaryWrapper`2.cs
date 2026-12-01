@@ -1,29 +1,20 @@
 namespace Newtonsoft.Json.Utilities;
 
-[DefaultMember("Item")]
-[Nullable(0)]
-[NullableContext(1)]
-internal class DictionaryWrapper`2 : AsyncTaskMethodBuilder<Nullable<int>>, T, BaseRenderFunc<PassData, RasterGraphContext>, T, BaseRenderFunc<PassData, RasterGraphContext>, T, BaseRenderFunc<SetupLightPassData, UnsafeGraphContext>
+internal class DictionaryWrapper`2 : T, KeyValuePair<__Canon, ValueTuple<long, __Canon>>, T, KeyValuePair<__Canon, ValueTuple<float, bool>>, T, KeyValuePair<__Canon, ValueTuple<Vector3, float>>, T
 {
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass8_0
 	{
-		[Nullable(new IL2CPP_TYPE_U1[] {0, 2, 2})]
 		public MethodCall<object, object> call; //Field offset: 0x10
 
 		public <>c__DisplayClass8_0() { }
 
-		[NullableContext(2)]
 		internal object <CreateCastConverter>b__0(object o) { }
 
 	}
 
-	[IsReadOnly]
-	[Nullable(0)]
-	private struct DictionaryEnumerator`2 : AsyncTaskMethodBuilder<Nullable<DateTimeOffset>>, T
+	private struct DictionaryEnumerator`2 : T, KeyValuePair<__Canon, ValueTuple<int, __Canon>>
 	{
-		[Nullable(new IL2CPP_TYPE_U1[] {1, 0, 1, 1})]
-		private readonly IEnumerator<KeyValuePair<TEnumeratorKey, TEnumeratorValue>> _e; //Field offset: 0x0
+		private readonly IEnumerator<KeyValuePair<TKey, TValue>> _e; //Field offset: 0x0
 
 		public object Current
 		{
@@ -40,14 +31,12 @@ internal class DictionaryWrapper`2 : AsyncTaskMethodBuilder<Nullable<int>>, T, B
 			 get { } //Length: 120
 		}
 
-		[Nullable(2)]
 		public object Value
 		{
-			[NullableContext(2)]
 			 get { } //Length: 120
 		}
 
-		public DictionaryEnumerator`2(IEnumerator<KeyValuePair<TEnumeratorKey, TEnumeratorValue>> e) { }
+		public DictionaryEnumerator`2(IEnumerator<KeyValuePair<TKey, TValue>> e) { }
 
 		public object get_Current() { }
 
@@ -55,7 +44,6 @@ internal class DictionaryWrapper`2 : AsyncTaskMethodBuilder<Nullable<int>>, T, B
 
 		public object get_Key() { }
 
-		[NullableContext(2)]
 		public object get_Value() { }
 
 		public bool MoveNext() { }
@@ -64,13 +52,9 @@ internal class DictionaryWrapper`2 : AsyncTaskMethodBuilder<Nullable<int>>, T, B
 
 	}
 
-	[Nullable(2)]
 	private readonly IDictionary _dictionary; //Field offset: 0x0
-	[Nullable(new IL2CPP_TYPE_U1[] {2, 1, 1})]
 	private readonly IDictionary<TKey, TValue> _genericDictionary; //Field offset: 0x0
-	[Nullable(new IL2CPP_TYPE_U1[] {2, 1, 1})]
 	private readonly IReadOnlyDictionary<TKey, TValue> _readOnlyDictionary; //Field offset: 0x0
-	[Nullable(2)]
 	private object _syncRoot; //Field offset: 0x0
 
 	public int Count
@@ -114,7 +98,6 @@ internal class DictionaryWrapper`2 : AsyncTaskMethodBuilder<Nullable<int>>, T, B
 		 get { } //Length: 204
 	}
 
-	[Nullable(2)]
 	private object System.Collections.IDictionary.Item
 	{
 		 get { } //Length: 800

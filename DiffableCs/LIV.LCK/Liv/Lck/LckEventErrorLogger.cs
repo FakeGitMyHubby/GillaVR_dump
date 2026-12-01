@@ -1,6 +1,6 @@
 namespace Liv.Lck;
 
-internal class LckEventErrorLogger : T
+internal class LckEventErrorLogger : List<TitleNewsItem>
 {
 	public enum AudioClip : int
 	{

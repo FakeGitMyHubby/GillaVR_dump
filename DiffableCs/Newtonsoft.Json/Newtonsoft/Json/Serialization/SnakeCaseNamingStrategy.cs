@@ -9,7 +9,6 @@ public class SnakeCaseNamingStrategy : NamingStrategy
 
 	public SnakeCaseNamingStrategy() { }
 
-	[NullableContext(1)]
 	protected override string ResolvePropertyName(string name) { }
 
 }

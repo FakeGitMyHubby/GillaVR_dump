@@ -1,7 +1,6 @@
 namespace Fusion;
 
-[IsReadOnly]
-public struct MetaConstant35 : IEnumerable<EdgeLookup>
+public struct MetaConstant35 : T
 {
 
 	public int ExpectedSize

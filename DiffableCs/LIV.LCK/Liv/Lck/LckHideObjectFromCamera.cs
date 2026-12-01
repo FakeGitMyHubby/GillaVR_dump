@@ -2,9 +2,7 @@ namespace Liv.Lck;
 
 public class LckHideObjectFromCamera : MonoBehaviour
 {
-	[SerializeField]
 	private Camera _targetCamera; //Field offset: 0x20
-	[SerializeField]
 	private string _hiddenLayerName; //Field offset: 0x28
 	private int _hiddenLayer; //Field offset: 0x30
 	private int _originalLayer; //Field offset: 0x34

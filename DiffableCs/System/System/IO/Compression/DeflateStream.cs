@@ -59,9 +59,15 @@ public class DeflateStream : Stream
 
 	public DeflateStream(Stream stream, CompressionMode mode) { }
 
+	public DeflateStream(Stream stream, CompressionMode mode, bool leaveOpen) { }
+
 	internal DeflateStream(Stream stream, CompressionMode mode, bool leaveOpen, int windowsBits) { }
 
 	internal DeflateStream(Stream compressedStream, CompressionMode mode, bool leaveOpen, bool gzip) { }
+
+	public DeflateStream(Stream stream, CompressionLevel compressionLevel, bool leaveOpen) { }
+
+	internal DeflateStream(Stream stream, CompressionLevel compressionLevel, bool leaveOpen, bool gzip) { }
 
 	public override IAsyncResult BeginRead(byte[] array, int offset, int count, AsyncCallback asyncCallback, object asyncState) { }
 

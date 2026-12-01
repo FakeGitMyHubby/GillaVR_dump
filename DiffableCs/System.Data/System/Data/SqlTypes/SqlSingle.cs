@@ -1,7 +1,6 @@
 namespace System.Data.SqlTypes;
 
-[XmlSchemaProvider("GetXsdType")]
-public struct SqlSingle : T, FixedList512Bytes<T>, T
+public struct SqlSingle : LinkedList<ValueTuple<ConnectionGroup, WebOperation>>, T, LinkedList<ValueTuple<ConnectionGroup, WebConnection, Task>>
 {
 	public static readonly SqlSingle Null; //Field offset: 0x0
 	public static readonly SqlSingle Zero; //Field offset: 0x8

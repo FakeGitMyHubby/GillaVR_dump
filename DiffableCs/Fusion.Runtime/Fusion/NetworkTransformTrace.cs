@@ -43,20 +43,18 @@ public class NetworkTransformTrace
 	public struct BufferedDataReader`1
 	{
 		private int _readIndex; //Field offset: 0x0
-		private BufferedData<T> _bufferedData; //Field offset: 0x0
+		private BufferedData<V> _bufferedData; //Field offset: 0x0
 
-		public T Recent
+		public V Recent
 		{
-			[IsReadOnly]
 			 get { } //Length: 372
 		}
 
-		public BufferedDataReader`1(BufferedData<T> bufferedData) { }
+		public BufferedDataReader`1(BufferedData<V> bufferedData) { }
 
-		[IsReadOnly]
-		public T get_Recent() { }
+		public V get_Recent() { }
 
-		public bool Read(out T value) { }
+		public bool Read(out V value) { }
 
 	}
 
@@ -69,7 +67,6 @@ public class NetworkTransformTrace
 
 	}
 
-	[IsReadOnly]
 	public struct NormalizedStallHeuristic
 	{
 		private readonly float _minimumLinearError; //Field offset: 0x0

@@ -1,6 +1,5 @@
 namespace UnityEngine.Analytics;
 
-[RequiredByNativeCode(GenerateProxy = True)]
 internal class UaaLApplicationLaunchAnalytic : AnalyticsEventBase
 {
 	public int launch_type; //Field offset: 0x2C
@@ -8,7 +7,6 @@ internal class UaaLApplicationLaunchAnalytic : AnalyticsEventBase
 
 	public UaaLApplicationLaunchAnalytic() { }
 
-	[RequiredByNativeCode]
 	public static UaaLApplicationLaunchAnalytic CreateUaaLApplicationLaunchAnalytic() { }
 
 }

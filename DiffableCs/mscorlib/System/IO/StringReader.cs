@@ -1,6 +1,5 @@
 namespace System.IO;
 
-[ComVisible(True)]
 public class StringReader : TextReader
 {
 	private string _s; //Field offset: 0x18
@@ -19,7 +18,6 @@ public class StringReader : TextReader
 
 	public override int Read(out char[] buffer, int index, int count) { }
 
-	[ComVisible(False)]
 	public override Task<int> ReadAsync(char[] buffer, int index, int count) { }
 
 	public override string ReadLine() { }

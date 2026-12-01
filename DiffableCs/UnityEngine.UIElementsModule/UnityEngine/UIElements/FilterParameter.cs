@@ -2,11 +2,8 @@ namespace UnityEngine.UIElements;
 
 public struct FilterParameter : T
 {
-	[SerializeField]
 	private FilterParameterType m_Type; //Field offset: 0x0
-	[SerializeField]
 	private float m_FloatValue; //Field offset: 0x4
-	[SerializeField]
 	private Color m_ColorValue; //Field offset: 0x8
 
 	public Color colorValue

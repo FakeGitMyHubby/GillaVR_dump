@@ -1,35 +1,28 @@
 namespace UnityEngine.UIElements;
 
-[Extension]
 internal static class ComputedTransitionUtils
 {
 	internal class PropertyBag
 	{
 		private class RenderTextureProperty
 		{
-			[CompilerGenerated]
 			private readonly string <Name>k__BackingField; //Field offset: 0x18
-			[CompilerGenerated]
 			private readonly bool <IsReadOnly>k__BackingField; //Field offset: 0x20
 
 			public override bool IsReadOnly
 			{
-				[CompilerGenerated]
 				 get { } //Length: 8
 			}
 
 			public override string Name
 			{
-				[CompilerGenerated]
 				 get { } //Length: 8
 			}
 
 			public RenderTextureProperty() { }
 
-			[CompilerGenerated]
 			public override bool get_IsReadOnly() { }
 
-			[CompilerGenerated]
 			public override string get_Name() { }
 
 			public override RenderTexture GetValue(ref Background container) { }
@@ -40,29 +33,23 @@ internal static class ComputedTransitionUtils
 
 		private class SpriteProperty
 		{
-			[CompilerGenerated]
 			private readonly string <Name>k__BackingField; //Field offset: 0x18
-			[CompilerGenerated]
 			private readonly bool <IsReadOnly>k__BackingField; //Field offset: 0x20
 
 			public override bool IsReadOnly
 			{
-				[CompilerGenerated]
 				 get { } //Length: 8
 			}
 
 			public override string Name
 			{
-				[CompilerGenerated]
 				 get { } //Length: 8
 			}
 
 			public SpriteProperty() { }
 
-			[CompilerGenerated]
 			public override bool get_IsReadOnly() { }
 
-			[CompilerGenerated]
 			public override string get_Name() { }
 
 			public override Sprite GetValue(ref Background container) { }
@@ -73,29 +60,23 @@ internal static class ComputedTransitionUtils
 
 		private class TextureProperty
 		{
-			[CompilerGenerated]
 			private readonly string <Name>k__BackingField; //Field offset: 0x18
-			[CompilerGenerated]
 			private readonly bool <IsReadOnly>k__BackingField; //Field offset: 0x20
 
 			public override bool IsReadOnly
 			{
-				[CompilerGenerated]
 				 get { } //Length: 8
 			}
 
 			public override string Name
 			{
-				[CompilerGenerated]
 				 get { } //Length: 8
 			}
 
 			public TextureProperty() { }
 
-			[CompilerGenerated]
 			public override bool get_IsReadOnly() { }
 
-			[CompilerGenerated]
 			public override string get_Name() { }
 
 			public override Texture2D GetValue(ref Background container) { }
@@ -133,12 +114,10 @@ internal static class ComputedTransitionUtils
 
 	private static int GetTransitionHashCode(ref ComputedStyle cs) { }
 
-	[Extension]
 	internal static bool GetTransitionProperty(ComputedTransitionProperty[] computedTransitions, StylePropertyId id, out ComputedTransitionProperty result) { }
 
 	private static T GetWrappingTransitionData(ReadOnlySpan<T> list, int i, T defaultValue) { }
 
-	[Extension]
 	internal static bool HasTransitionProperty(ComputedTransitionProperty[] computedTransitions, StylePropertyId id) { }
 
 	internal static bool SameTransitionProperty(ref ComputedStyle x, ref ComputedStyle y) { }

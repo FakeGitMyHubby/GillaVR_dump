@@ -1,6 +1,6 @@
 namespace System.Text;
 
-public sealed class EncoderReplacementFallback : EncoderFallback, T
+public sealed class EncoderReplacementFallback : EncoderFallback, IConstructor<Length>
 {
 	private string _strDefault; //Field offset: 0x10
 

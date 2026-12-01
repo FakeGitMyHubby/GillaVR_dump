@@ -1,9 +1,7 @@
 namespace UnityEngine.Rendering.Universal;
 
-[MovedFrom(null)]
-public class FullScreenPassRendererFeature : ScriptableRendererFeature, AlignOfHelper<PassFragmentData>
+public class FullScreenPassRendererFeature : ScriptableRendererFeature, T
 {
-	[CompilerGenerated]
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
@@ -78,8 +76,6 @@ public class FullScreenPassRendererFeature : ScriptableRendererFeature, AlignOfH
 	public int passIndex; //Field offset: 0x40
 	public bool bindDepthStencilAttachment; //Field offset: 0x44
 	private FullScreenRenderPass m_FullScreenPass; //Field offset: 0x48
-	[HideInInspector]
-	[SerializeField]
 	private Version m_Version; //Field offset: 0x50
 
 	public FullScreenPassRendererFeature() { }

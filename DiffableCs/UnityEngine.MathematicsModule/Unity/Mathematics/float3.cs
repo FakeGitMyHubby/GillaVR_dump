@@ -1,9 +1,6 @@
 namespace Unity.Mathematics;
 
-[DebuggerTypeProxy(typeof(DebuggerProxy))]
-[DefaultMember("Item")]
-[Il2CppEagerStaticClassConstruction]
-public struct float3 : IEquatable<U>, T
+public struct float3 : T, PlayFabRequestEvent<LoginWithKongregateRequest>
 {
 	internal sealed class DebuggerProxy
 	{
@@ -15,67 +12,56 @@ public struct float3 : IEquatable<U>, T
 	public float y; //Field offset: 0x4
 	public float z; //Field offset: 0x8
 
-	[EditorBrowsable(1)]
 	public float4 xxxx
 	{
 		 get { } //Length: 20
 	}
 
-	[EditorBrowsable(1)]
 	public float2 xy
 	{
 		 get { } //Length: 8
 	}
 
-	[EditorBrowsable(1)]
 	public float3 xyz
 	{
 		 get { } //Length: 12
 	}
 
-	[EditorBrowsable(1)]
 	public float2 xz
 	{
 		 get { } //Length: 12
 	}
 
-	[EditorBrowsable(1)]
 	public float4 yxxy
 	{
 		 get { } //Length: 16
 	}
 
-	[EditorBrowsable(1)]
 	public float4 yyyy
 	{
 		 get { } //Length: 20
 	}
 
-	[EditorBrowsable(1)]
 	public float2 yz
 	{
 		 get { } //Length: 8
 	}
 
-	[EditorBrowsable(1)]
 	public float3 yzx
 	{
 		 get { } //Length: 12
 	}
 
-	[EditorBrowsable(1)]
 	public float3 zxy
 	{
 		 get { } //Length: 12
 	}
 
-	[EditorBrowsable(1)]
 	public float4 zzyz
 	{
 		 get { } //Length: 16
 	}
 
-	[EditorBrowsable(1)]
 	public float4 zzzz
 	{
 		 get { } //Length: 20

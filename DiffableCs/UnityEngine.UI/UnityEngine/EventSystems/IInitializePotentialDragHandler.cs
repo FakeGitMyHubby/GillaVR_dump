@@ -1,6 +1,6 @@
 namespace UnityEngine.EventSystems;
 
-public interface IInitializePotentialDragHandler : T
+public interface IInitializePotentialDragHandler : NativeArray<T>
 {
 
 	public void OnInitializePotentialDrag(PointerEventData eventData) { }

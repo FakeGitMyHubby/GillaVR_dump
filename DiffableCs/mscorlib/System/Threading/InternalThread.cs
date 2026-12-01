@@ -45,7 +45,6 @@ internal sealed class InternalThread : CriticalFinalizerObject
 
 	public InternalThread() { }
 
-	[ReliabilityContract(3, 2)]
 	protected override void Finalize() { }
 
 	private void Thread_free_internal() { }

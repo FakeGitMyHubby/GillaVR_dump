@@ -1,12 +1,8 @@
 namespace UnityEngine.UI;
 
-[AddComponentMenu("Event/Graphic Raycaster")]
-[RequireComponent(typeof(Canvas))]
-[UGUIHelpURL("GraphicRaycaster")]
 public class GraphicRaycaster : BaseRaycaster
 {
-	[CompilerGenerated]
-	private sealed class <DelayedDestroyDropdownList>d__75 : T, IEnumerable<TResult>, T
+	private sealed class <DelayedDestroyDropdownList>d__75 : LocalVoiceAudio<float>, T, LocalVoiceAudio<float>
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -15,31 +11,24 @@ public class GraphicRaycaster : BaseRaycaster
 
 		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
-			[DebuggerHidden]
 			 get { } //Length: 8
 		}
 
 		private object System.Collections.IEnumerator.Current
 		{
-			[DebuggerHidden]
 			 get { } //Length: 8
 		}
 
-		[DebuggerHidden]
 		public <DelayedDestroyDropdownList>d__75(int <>1__state) { }
 
 		private bool MoveNext() { }
 
-		[DebuggerHidden]
 		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
-		[DebuggerHidden]
 		private object System.Collections.IEnumerator.get_Current() { }
 
-		[DebuggerHidden]
 		private void System.Collections.IEnumerator.Reset() { }
 
-		[DebuggerHidden]
 		private void System.IDisposable.Dispose() { }
 
 	}
@@ -54,13 +43,8 @@ public class GraphicRaycaster : BaseRaycaster
 
 	protected const int kNoEventMaskSet = null; //Field offset: 0x0
 	private static readonly List<Graphic> s_SortedGraphics; //Field offset: 0x0
-	[FormerlySerializedAs("ignoreReversedGraphics")]
-	[SerializeField]
 	private bool m_IgnoreReversedGraphics; //Field offset: 0x28
-	[FormerlySerializedAs("blockingObjects")]
-	[SerializeField]
 	private BlockingObjects m_BlockingObjects; //Field offset: 0x2C
-	[SerializeField]
 	protected LayerMask m_BlockingMask; //Field offset: 0x30
 	private Canvas m_Canvas; //Field offset: 0x38
 	private List<Graphic> m_RaycastResults; //Field offset: 0x40

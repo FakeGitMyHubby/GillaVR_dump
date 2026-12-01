@@ -4,7 +4,6 @@ internal class TriangulationPoint
 {
 	public const int INSERTED_INDEX = null; //Field offset: 0x0
 	public const int INVALID_INDEX = null; //Field offset: 0x0
-	[CompilerGenerated]
 	private List<DTSweepConstraint> <Edges>k__BackingField; //Field offset: 0x10
 	public double X; //Field offset: 0x18
 	public double Y; //Field offset: 0x20
@@ -12,9 +11,7 @@ internal class TriangulationPoint
 
 	public List<DTSweepConstraint> Edges
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		private set { } //Length: 8
 	}
 
@@ -39,7 +36,6 @@ internal class TriangulationPoint
 
 	public void AddEdge(DTSweepConstraint e) { }
 
-	[CompilerGenerated]
 	public List<DTSweepConstraint> get_Edges() { }
 
 	public bool get_HasEdges() { }
@@ -48,7 +44,6 @@ internal class TriangulationPoint
 
 	public float get_Yf() { }
 
-	[CompilerGenerated]
 	private void set_Edges(List<DTSweepConstraint> value) { }
 
 	public void set_Xf(float value) { }

@@ -1,6 +1,5 @@
 namespace Fusion;
 
-[Obsolete("No longer used. Use FusionUnsafe instead.")]
 public static class Native
 {
 	public const int ALIGNMENT = null; //Field offset: 0x0
@@ -62,7 +61,6 @@ public static class Native
 
 	public static int GetMaxAlignment(int a, int b, int c, int d, int e) { }
 
-	[Conditional("ENABLE_NATIVE_ALLOC_SENTINELS")]
 	private static void InitBlockSentinels(nint memory, int size) { }
 
 	public static bool IsAligned(int stride, int alignment) { }
@@ -135,7 +133,6 @@ public static class Native
 
 	public static int SizeOf(Type t) { }
 
-	[Conditional("ENABLE_NATIVE_ALLOC_SENTINELS")]
 	public static void ValidateBlockSentinels(nint memory, int size) { }
 
 	public static int WordCount(int stride, int wordSize) { }

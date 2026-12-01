@@ -1,6 +1,5 @@
 namespace UnityEngine.Rendering;
 
-[Extension]
 internal static class LODRenderingUtils
 {
 
@@ -16,13 +15,10 @@ internal static class LODRenderingUtils
 
 	public static float CalculateSqrPerspectiveDistance(Vector3 objPosition, Vector3 camPosition, float sqrScreenRelativeMetric) { }
 
-	[Extension]
 	public static Vector3 GetWorldReferencePoint(LODGroup lodGroup) { }
 
-	[Extension]
 	public static float GetWorldSpaceScale(LODGroup lodGroup) { }
 
-	[Extension]
 	public static float GetWorldSpaceSize(LODGroup lodGroup) { }
 
 }

@@ -2,18 +2,17 @@ namespace Unity.Properties;
 
 public static class PropertyContainer
 {
-	[CompilerGenerated]
 	private sealed class <>c
 	{
-		public static readonly <>c<TSrcValue> <>9; //Field offset: 0x0
+		public static readonly <>c<TContainer> <>9; //Field offset: 0x0
 
 		private static <>c() { }
 
 		public <>c() { }
 
-		internal GetValueVisitor<TSrcValue> <.cctor>b__5_0() { }
+		internal GetValueVisitor<TContainer> <.cctor>b__5_0() { }
 
-		internal void <.cctor>b__5_1(GetValueVisitor<TSrcValue> v) { }
+		internal void <.cctor>b__5_1(GetValueVisitor<TContainer> v) { }
 
 	}
 
@@ -33,9 +32,9 @@ public static class PropertyContainer
 	}
 
 
-	public static void Accept(IPropertyBagVisitor visitor, ref TContainer container, VisitParameters parameters = null) { }
+	public static void Accept(IPropertyBagVisitor visitor, ref ReturnType container, VisitParameters parameters = null) { }
 
-	public static bool TryAccept(IPropertyBagVisitor visitor, ref TContainer container, VisitParameters parameters = null) { }
+	public static bool TryAccept(IPropertyBagVisitor visitor, ref ReturnType container, VisitParameters parameters = null) { }
 
 	public static bool TryAccept(IPropertyBagVisitor visitor, ref TContainer container, out VisitReturnCode returnCode, VisitParameters parameters = null) { }
 
@@ -43,7 +42,7 @@ public static class PropertyContainer
 
 	public static bool TryGetProperty(ref TContainer container, in PropertyPath path, out IProperty property, out VisitReturnCode returnCode) { }
 
-	public static bool TryGetValue(ref TContainer container, string name, out TValue value) { }
+	public static bool TryGetValue(ref TContainer container, string name, out TContainer value) { }
 
 	public static bool TryGetValue(ref TContainer container, in PropertyPath path, out TValue value, out VisitReturnCode returnCode) { }
 

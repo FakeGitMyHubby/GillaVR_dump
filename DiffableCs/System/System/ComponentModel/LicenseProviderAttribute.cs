@@ -1,6 +1,5 @@
 namespace System.ComponentModel;
 
-[AttributeUsage(4, AllowMultiple = False, Inherited = False)]
 public sealed class LicenseProviderAttribute : Attribute
 {
 	public static readonly LicenseProviderAttribute Default; //Field offset: 0x0

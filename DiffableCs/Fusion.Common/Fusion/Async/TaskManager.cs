@@ -2,7 +2,7 @@ namespace Fusion.Async;
 
 public static class TaskManager
 {
-	private sealed class <<Run>b__0>d : T
+	private sealed class <<Run>b__0>d : ObservableList<Widget>
 	{
 		public int <>1__state; //Field offset: 0x10
 		public AsyncTaskMethodBuilder <>t__builder; //Field offset: 0x18
@@ -14,15 +14,12 @@ public static class TaskManager
 
 		private void MoveNext() { }
 
-		[DebuggerHidden]
 		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass10_0
 	{
-		[IsReadOnly]
 		public struct ConversionResult
 		{
 			public readonly int CharacterCount; //Field offset: 0x0
@@ -37,13 +34,10 @@ public static class TaskManager
 
 		public <>c__DisplayClass10_0() { }
 
-		[AsyncStateMachine(typeof(<<ContinueWhenAll>b__0>d))]
-		[DebuggerStepThrough]
 		internal Task <ContinueWhenAll>b__0(Task[] tasks) { }
 
 	}
 
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass7_0
 	{
 		public Action recurringAction; //Field offset: 0x10
@@ -54,10 +48,9 @@ public static class TaskManager
 
 	}
 
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass8_0
 	{
-		private sealed class <<ContinueWhenAll>b__0>d : T
+		private sealed class <<ContinueWhenAll>b__0>d : ObservableList<Volume>
 		{
 			public int <>1__state; //Field offset: 0x10
 			public AsyncTaskMethodBuilder <>t__builder; //Field offset: 0x18
@@ -70,7 +63,6 @@ public static class TaskManager
 
 			private void MoveNext() { }
 
-			[DebuggerHidden]
 			private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 		}
@@ -82,16 +74,13 @@ public static class TaskManager
 
 		public <>c__DisplayClass8_0() { }
 
-		[AsyncStateMachine(typeof(<<Service>b__0>d))]
-		[DebuggerStepThrough]
 		internal Task <Service>b__0() { }
 
 	}
 
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass9_0
 	{
-		private sealed class <<Service>b__0>d : IEnumerator<TValue>
+		private sealed class <<Service>b__0>d : T
 		{
 			public int <>1__state; //Field offset: 0x10
 			public AsyncTaskMethodBuilder <>t__builder; //Field offset: 0x18
@@ -105,7 +94,6 @@ public static class TaskManager
 
 			private void MoveNext() { }
 
-			[DebuggerHidden]
 			private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 		}
@@ -115,23 +103,17 @@ public static class TaskManager
 
 		public <>c__DisplayClass9_0() { }
 
-		[AsyncStateMachine(typeof(<<Run>b__0>d))]
-		[DebuggerStepThrough]
 		internal Task <Run>b__0() { }
 
 	}
 
-	[CompilerGenerated]
-	[DebuggerBrowsable(0)]
 	private static TaskFactory <TaskFactory>k__BackingField; //Field offset: 0x0
 	public static readonly Task<bool> True; //Field offset: 0x8
 	public static readonly Task<bool> False; //Field offset: 0x10
 
 	private static TaskFactory TaskFactory
 	{
-		[CompilerGenerated]
 		 get { } //Length: 88
-		[CompilerGenerated]
 		 set { } //Length: 104
 	}
 
@@ -139,11 +121,8 @@ public static class TaskManager
 
 	public static Task ContinueWhenAll(Task[] precedingTasks, Func<CancellationToken, Task> action, CancellationToken cancellationToken) { }
 
-	[AsyncStateMachine(typeof(<Delay>d__11))]
-	[DebuggerStepThrough]
 	public static Task Delay(int delay, CancellationToken token = null) { }
 
-	[CompilerGenerated]
 	private static TaskFactory get_TaskFactory() { }
 
 	public static Task Run(Func<CancellationToken, Task> action, CancellationToken cancellationToken, TaskCreationOptions options = null) { }
@@ -152,10 +131,8 @@ public static class TaskManager
 
 	public static Task Service(Func<Task<bool>> recurringAction, CancellationToken cancellationToken, int interval, string serviceName = null) { }
 
-	[CompilerGenerated]
 	private static void set_TaskFactory(TaskFactory value) { }
 
-	[Conditional("FUSION_UNITY")]
 	public static void Setup() { }
 
 }

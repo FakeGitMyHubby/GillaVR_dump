@@ -1,12 +1,7 @@
 namespace UnityEngine.UIElements;
 
-[AddComponentMenu("UI Toolkit/Panel Renderer (UI Toolkit)")]
-[ExtensionOfNativeClass]
-[HelpURL("ui-systems/panel-renderer-component")]
-[NativeHeader("Modules/UIElements/Core/Native/Renderer/PanelRenderer.h")]
 public sealed class PanelRenderer : Renderer, T
 {
-	[CompilerGenerated]
 	private struct <>c__DisplayClass4_0
 	{
 		public KeyDownEvent evt; //Field offset: 0x0
@@ -41,16 +36,11 @@ public sealed class PanelRenderer : Renderer, T
 	private bool m_UIReloadCallbackPending; //Field offset: 0x3C
 	private bool m_RequiresReinsertion; //Field offset: 0x3D
 	private bool m_IsAssetDirty; //Field offset: 0x3E
-	[CompilerGenerated]
 	private PanelSettings <previousPanelSettings>k__BackingField; //Field offset: 0x40
-	[CompilerGenerated]
 	private VisualTreeAsset <previousVisualTreeAsset>k__BackingField; //Field offset: 0x48
-	[CompilerGenerated]
 	private bool <previousEnabled>k__BackingField; //Field offset: 0x50
-	[CompilerGenerated]
 	private int <previousSortingOrder>k__BackingField; //Field offset: 0x54
 	private int m_SoftPointerCaptures; //Field offset: 0x58
-	[CompilerGenerated]
 	private VisualElementFocusRing <UnityEngine.UIElements.IPanelComponent.focusRing>k__BackingField; //Field offset: 0x60
 	private int m_FirstChildInsertIndex; //Field offset: 0x68
 	private int m_PanelRendererCreationIndex; //Field offset: 0x6C
@@ -161,37 +151,28 @@ public sealed class PanelRenderer : Renderer, T
 
 	internal bool previousEnabled
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		 set { } //Length: 8
 	}
 
 	internal PanelSettings previousPanelSettings
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		 set { } //Length: 8
 	}
 
 	internal int previousSortingOrder
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		 set { } //Length: 8
 	}
 
 	internal VisualTreeAsset previousVisualTreeAsset
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		 set { } //Length: 8
 	}
 
-	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIToolkitAuthoringModule"})]
 	internal VisualElementReferenceProvider referenceProvider
 	{
 		 get { } //Length: 112
@@ -216,9 +197,7 @@ public sealed class PanelRenderer : Renderer, T
 
 	private VisualElementFocusRing UnityEngine.UIElements.IPanelComponent.focusRing
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		 set { } //Length: 8
 	}
 
@@ -268,7 +247,6 @@ public sealed class PanelRenderer : Renderer, T
 
 	private void ClearTransform() { }
 
-	[RequiredByNativeCode(Optional = True)]
 	internal void ConnectToAnimationBinder() { }
 
 	private PanelRenderer FindParentPanelRenderer() { }
@@ -327,16 +305,12 @@ public sealed class PanelRenderer : Renderer, T
 
 	public Position get_position() { }
 
-	[CompilerGenerated]
 	internal bool get_previousEnabled() { }
 
-	[CompilerGenerated]
 	internal PanelSettings get_previousPanelSettings() { }
 
-	[CompilerGenerated]
 	internal int get_previousSortingOrder() { }
 
-	[CompilerGenerated]
 	internal VisualTreeAsset get_previousVisualTreeAsset() { }
 
 	internal VisualElementReferenceProvider get_referenceProvider() { }
@@ -361,16 +335,12 @@ public sealed class PanelRenderer : Renderer, T
 
 	private bool IsActiveAndEnabled() { }
 
-	[RequiredByNativeCode(Optional = True)]
 	private void OnPanelRendererAwake() { }
 
-	[RequiredByNativeCode(Optional = True)]
 	private void OnPanelRendererCheckConsistency() { }
 
-	[RequiredByNativeCode(Optional = True)]
 	private void OnPanelRendererCleanup() { }
 
-	[RequiredByNativeCode(Optional = True)]
 	private void OnPanelRendererDeactivated() { }
 
 	internal Vector2 PivotOffset() { }
@@ -411,16 +381,12 @@ public sealed class PanelRenderer : Renderer, T
 
 	private void set_parentUI(PanelRenderer value) { }
 
-	[CompilerGenerated]
 	internal void set_previousEnabled(bool value) { }
 
-	[CompilerGenerated]
 	internal void set_previousPanelSettings(PanelSettings value) { }
 
-	[CompilerGenerated]
 	internal void set_previousSortingOrder(int value) { }
 
-	[CompilerGenerated]
 	internal void set_previousVisualTreeAsset(VisualTreeAsset value) { }
 
 	internal void set_requiresReinsertion(bool value) { }
@@ -441,7 +407,6 @@ public sealed class PanelRenderer : Renderer, T
 
 	private int UnityEngine.UIElements.IPanelComponent.get_creationIndex() { }
 
-	[CompilerGenerated]
 	private VisualElementFocusRing UnityEngine.UIElements.IPanelComponent.get_focusRing() { }
 
 	private GameObject UnityEngine.UIElements.IPanelComponent.get_gameObject() { }
@@ -464,7 +429,6 @@ public sealed class PanelRenderer : Renderer, T
 
 	private void UnityEngine.UIElements.IPanelComponent.PerformValidation(bool forced) { }
 
-	[CompilerGenerated]
 	private void UnityEngine.UIElements.IPanelComponent.set_focusRing(VisualElementFocusRing value) { }
 
 	private void UnityEngine.UIElements.IPanelComponent.set_softPointerCaptures(int value) { }

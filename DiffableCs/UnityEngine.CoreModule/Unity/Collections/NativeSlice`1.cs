@@ -1,25 +1,14 @@
 namespace Unity.Collections;
 
-[DebuggerDisplay("Length = {Length}")]
-[DebuggerTypeProxy(typeof(NativeSliceDebugView`1))]
-[DefaultMember("Item")]
-[NativeContainer]
-[NativeContainerSupportsMinMaxWriteRestriction]
-public struct NativeSlice`1 : Action<ScriptableRenderContext, List<Camera>>, T, Action<Vector3, float>
+public struct NativeSlice`1 : T, JaggedSpan<InternalMeshLodRendererSettings>, T
 {
-	[DebuggerDisplay("Length = {Length}")]
-	[DebuggerTypeProxy(typeof(NativeArrayReadOnlyDebugView`1))]
-	[DefaultMember("Item")]
-	[NativeContainer]
-	[NativeContainerIsReadOnly]
-	public struct ReadOnly : Action<LckResult, EchoDisableReason>, T
+	public struct ReadOnly : T, Iterator<TSource>
 	{
 		internal static class BindingsMarshaller
 		{
 
 		}
 
-		[NativeDisableUnsafePtrRestriction]
 		internal void* m_Buffer; //Field offset: 0x0
 		internal int m_Length; //Field offset: 0x0
 
@@ -35,7 +24,6 @@ public struct NativeSlice`1 : Action<ScriptableRenderContext, List<Camera>>, T, 
 
 		internal ReadOnly(void* buffer, int length) { }
 
-		[IsReadOnly]
 		public ReadOnlySpan<T> AsReadOnlySpan() { }
 
 		public T get_Item(int index) { }
@@ -50,7 +38,6 @@ public struct NativeSlice`1 : Action<ScriptableRenderContext, List<Camera>>, T, 
 
 	}
 
-	[NativeDisableUnsafePtrRestriction]
 	internal byte* m_Buffer; //Field offset: 0x0
 	internal int m_Stride; //Field offset: 0x0
 	internal int m_Length; //Field offset: 0x0
@@ -58,7 +45,6 @@ public struct NativeSlice`1 : Action<ScriptableRenderContext, List<Camera>>, T, 
 	public T Item
 	{
 		 get { } //Length: 88
-		[WriteAccessRequired]
 		 set { } //Length: 96
 	}
 
@@ -78,7 +64,6 @@ public struct NativeSlice`1 : Action<ScriptableRenderContext, List<Camera>>, T, 
 
 	public NativeSlice`1(NativeArray<T> array, int start, int length) { }
 
-	[WriteAccessRequired]
 	public void CopyFrom(NativeSlice<T> slice) { }
 
 	public bool Equals(NativeSlice<T> other) { }
@@ -97,7 +82,6 @@ public struct NativeSlice`1 : Action<ScriptableRenderContext, List<Camera>>, T, 
 
 	public static NativeSlice<T> op_Implicit(NativeArray<T> array) { }
 
-	[WriteAccessRequired]
 	public void set_Item(int index, T value) { }
 
 	private IEnumerator<T> System.Collections.Generic.IEnumerable<T>.GetEnumerator() { }

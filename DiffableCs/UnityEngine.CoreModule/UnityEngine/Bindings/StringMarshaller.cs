@@ -1,6 +1,5 @@
 namespace UnityEngine.Bindings;
 
-[VisibleToOtherModules]
 internal static class StringMarshaller
 {
 

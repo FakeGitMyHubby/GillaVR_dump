@@ -1,7 +1,6 @@
 namespace System.Configuration;
 
-[DefaultMember("Item")]
-public abstract class ApplicationSettingsBase : SettingsBase, T
+public abstract class ApplicationSettingsBase : SettingsBase, IEquatable<K>
 {
 
 	public event PropertyChangedEventHandler PropertyChanged

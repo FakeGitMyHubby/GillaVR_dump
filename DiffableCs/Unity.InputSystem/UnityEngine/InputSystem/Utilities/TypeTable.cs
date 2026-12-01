@@ -2,8 +2,7 @@ namespace UnityEngine.InputSystem.Utilities;
 
 internal struct TypeTable
 {
-	[CompilerGenerated]
-	private sealed class <Tokenize>d__8 : T, Action<LckResult<ILckCamera>>, T, Action<LckResult<RecordingData>>, T
+	private sealed class <Tokenize>d__8 : IList<PlayerRef>, T, IList<Polygon>, T, IList<PolygonPoint>
 	{
 		private int <>1__state; //Field offset: 0x10
 		private Substring <>2__current; //Field offset: 0x18
@@ -15,37 +14,28 @@ internal struct TypeTable
 
 		private Substring System.Collections.Generic.IEnumerator<UnityEngine.InputSystem.Utilities.Substring>.Current
 		{
-			[DebuggerHidden]
 			 get { } //Length: 12
 		}
 
 		private object System.Collections.IEnumerator.Current
 		{
-			[DebuggerHidden]
 			 get { } //Length: 92
 		}
 
-		[DebuggerHidden]
 		public <Tokenize>d__8(int <>1__state) { }
 
 		private bool MoveNext() { }
 
-		[DebuggerHidden]
 		private IEnumerator<Substring> System.Collections.Generic.IEnumerable<UnityEngine.InputSystem.Utilities.Substring>.GetEnumerator() { }
 
-		[DebuggerHidden]
 		private Substring System.Collections.Generic.IEnumerator<UnityEngine.InputSystem.Utilities.Substring>.get_Current() { }
 
-		[DebuggerHidden]
 		private IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
 
-		[DebuggerHidden]
 		private object System.Collections.IEnumerator.get_Current() { }
 
-		[DebuggerHidden]
 		private void System.Collections.IEnumerator.Reset() { }
 
-		[DebuggerHidden]
 		private void System.IDisposable.Dispose() { }
 
 	}

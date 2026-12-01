@@ -1,10 +1,7 @@
 namespace UnityEngine.Rendering.Universal;
 
-[AddComponentMenu("Rendering/URP Decal Projector")]
-[ExecuteAlways]
-public class DecalProjector : MonoBehaviour, AlignOfHelper<GPUArchetypeHandle>
+public class DecalProjector : MonoBehaviour, T
 {
-	[CompilerGenerated]
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
@@ -31,47 +28,24 @@ public class DecalProjector : MonoBehaviour, AlignOfHelper<GPUArchetypeHandle>
 
 	}
 
-	[CompilerGenerated]
 	private static DecalProjectorAction onDecalAdd; //Field offset: 0x0
-	[CompilerGenerated]
 	private static DecalProjectorAction onDecalRemove; //Field offset: 0x8
-	[CompilerGenerated]
 	private static DecalProjectorAction onDecalPropertyChange; //Field offset: 0x10
-	[CompilerGenerated]
 	private static Action onAllDecalPropertyChange; //Field offset: 0x18
-	[CompilerGenerated]
 	private static DecalProjectorAction onDecalMaterialChange; //Field offset: 0x20
-	[CompilerGenerated]
 	private static Material <defaultMaterial>k__BackingField; //Field offset: 0x28
-	[CompilerGenerated]
 	private DecalEntity <decalEntity>k__BackingField; //Field offset: 0x20
-	[SerializeField]
 	private Material m_Material; //Field offset: 0x28
-	[SerializeField]
 	private float m_DrawDistance; //Field offset: 0x30
-	[Range(0, 1)]
-	[SerializeField]
 	private float m_FadeScale; //Field offset: 0x34
-	[Range(0, 180)]
-	[SerializeField]
 	private float m_StartAngleFade; //Field offset: 0x38
-	[Range(0, 180)]
-	[SerializeField]
 	private float m_EndAngleFade; //Field offset: 0x3C
-	[SerializeField]
 	private Vector2 m_UVScale; //Field offset: 0x40
-	[SerializeField]
 	private Vector2 m_UVBias; //Field offset: 0x48
-	[SerializeField]
 	private RenderingLayerMask m_RenderingLayerMask; //Field offset: 0x50
-	[SerializeField]
 	private DecalScaleMode m_ScaleMode; //Field offset: 0x54
-	[SerializeField]
 	internal Vector3 m_Offset; //Field offset: 0x58
-	[SerializeField]
 	internal Vector3 m_Size; //Field offset: 0x64
-	[Range(0, 1)]
-	[SerializeField]
 	private float m_FadeFactor; //Field offset: 0x70
 	private Material m_OldMaterial; //Field offset: 0x78
 	private float m_OldDrawDistance; //Field offset: 0x80
@@ -84,57 +58,42 @@ public class DecalProjector : MonoBehaviour, AlignOfHelper<GPUArchetypeHandle>
 	private Vector3 m_OldOffset; //Field offset: 0xA4
 	private Vector3 m_OldSize; //Field offset: 0xB0
 	private float m_OldFadeFactor; //Field offset: 0xBC
-	[SerializeField]
 	private Version version; //Field offset: 0xC0
-	[Obsolete("This field is only kept for migration purpose. Use m_RenderingLayersMask instead. #from(6000.2)")]
-	[SerializeField]
 	private uint m_DecalLayerMask; //Field offset: 0xC4
 
 	internal static event Action onAllDecalPropertyChange
 	{
-		[CompilerGenerated]
 		 add { } //Length: 188
-		[CompilerGenerated]
 		 remove { } //Length: 188
 	}
 
 	internal static event DecalProjectorAction onDecalAdd
 	{
-		[CompilerGenerated]
 		 add { } //Length: 184
-		[CompilerGenerated]
 		 remove { } //Length: 184
 	}
 
 	internal static event DecalProjectorAction onDecalMaterialChange
 	{
-		[CompilerGenerated]
 		 add { } //Length: 188
-		[CompilerGenerated]
 		 remove { } //Length: 188
 	}
 
 	internal static event DecalProjectorAction onDecalPropertyChange
 	{
-		[CompilerGenerated]
 		 add { } //Length: 188
-		[CompilerGenerated]
 		 remove { } //Length: 188
 	}
 
 	internal static event DecalProjectorAction onDecalRemove
 	{
-		[CompilerGenerated]
 		 add { } //Length: 188
-		[CompilerGenerated]
 		 remove { } //Length: 188
 	}
 
 	internal DecalEntity decalEntity
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		 set { } //Length: 8
 	}
 
@@ -150,9 +109,7 @@ public class DecalProjector : MonoBehaviour, AlignOfHelper<GPUArchetypeHandle>
 
 	internal static Material defaultMaterial
 	{
-		[CompilerGenerated]
 		 get { } //Length: 72
-		[CompilerGenerated]
 		 set { } //Length: 80
 	}
 
@@ -245,29 +202,22 @@ public class DecalProjector : MonoBehaviour, AlignOfHelper<GPUArchetypeHandle>
 
 	public DecalProjector() { }
 
-	[CompilerGenerated]
 	internal static void add_onAllDecalPropertyChange(Action value) { }
 
-	[CompilerGenerated]
 	internal static void add_onDecalAdd(DecalProjectorAction value) { }
 
-	[CompilerGenerated]
 	internal static void add_onDecalMaterialChange(DecalProjectorAction value) { }
 
-	[CompilerGenerated]
 	internal static void add_onDecalPropertyChange(DecalProjectorAction value) { }
 
-	[CompilerGenerated]
 	internal static void add_onDecalRemove(DecalProjectorAction value) { }
 
-	[CompilerGenerated]
 	internal DecalEntity get_decalEntity() { }
 
 	internal Vector3 get_decalOffset() { }
 
 	internal Vector3 get_decalSize() { }
 
-	[CompilerGenerated]
 	internal static Material get_defaultMaterial() { }
 
 	public float get_drawDistance() { }
@@ -312,25 +262,18 @@ public class DecalProjector : MonoBehaviour, AlignOfHelper<GPUArchetypeHandle>
 
 	internal void OnValidate() { }
 
-	[CompilerGenerated]
 	internal static void remove_onAllDecalPropertyChange(Action value) { }
 
-	[CompilerGenerated]
 	internal static void remove_onDecalAdd(DecalProjectorAction value) { }
 
-	[CompilerGenerated]
 	internal static void remove_onDecalMaterialChange(DecalProjectorAction value) { }
 
-	[CompilerGenerated]
 	internal static void remove_onDecalPropertyChange(DecalProjectorAction value) { }
 
-	[CompilerGenerated]
 	internal static void remove_onDecalRemove(DecalProjectorAction value) { }
 
-	[CompilerGenerated]
 	internal void set_decalEntity(DecalEntity value) { }
 
-	[CompilerGenerated]
 	internal static void set_defaultMaterial(Material value) { }
 
 	public void set_drawDistance(float value) { }

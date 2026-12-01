@@ -1,18 +1,11 @@
 namespace Newtonsoft.Json.Converters;
 
-[Nullable(0)]
-[NullableContext(2)]
-internal class XDeclarationWrapper : XObjectWrapper, DeferredArray<T>, T
+internal class XDeclarationWrapper : XObjectWrapper, T, LckResult<LckDescriptor>
 {
-	[CompilerGenerated]
-	[Nullable(1)]
 	private readonly XDeclaration <Declaration>k__BackingField; //Field offset: 0x18
 
-	[Nullable(1)]
 	internal XDeclaration Declaration
 	{
-		[CompilerGenerated]
-		[NullableContext(1)]
 		 get { } //Length: 8
 	}
 
@@ -38,11 +31,8 @@ internal class XDeclarationWrapper : XObjectWrapper, DeferredArray<T>, T
 		 get { } //Length: 24
 	}
 
-	[NullableContext(1)]
 	public XDeclarationWrapper(XDeclaration declaration) { }
 
-	[CompilerGenerated]
-	[NullableContext(1)]
 	internal XDeclaration get_Declaration() { }
 
 	public string get_Encoding() { }

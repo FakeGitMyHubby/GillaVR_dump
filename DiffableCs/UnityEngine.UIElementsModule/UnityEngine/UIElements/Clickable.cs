@@ -2,15 +2,11 @@ namespace UnityEngine.UIElements;
 
 public class Clickable : PointerManipulator
 {
-	[CompilerGenerated]
 	private Action<EventBase> clickedWithEventInfo; //Field offset: 0x28
-	[CompilerGenerated]
 	private Action clicked; //Field offset: 0x30
 	private readonly long m_Delay; //Field offset: 0x38
 	private readonly long m_Interval; //Field offset: 0x40
-	[CompilerGenerated]
 	private bool <active>k__BackingField; //Field offset: 0x48
-	[CompilerGenerated]
 	private Vector2 <lastMousePosition>k__BackingField; //Field offset: 0x4C
 	private int m_ActivePointerId; //Field offset: 0x54
 	private bool m_AcceptClicksIfDisabled; //Field offset: 0x58
@@ -19,13 +15,10 @@ public class Clickable : PointerManipulator
 
 	public event Action clicked
 	{
-		[CompilerGenerated]
 		 add { } //Length: 156
-		[CompilerGenerated]
 		 remove { } //Length: 156
 	}
 
-	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIToolkitAuthoringModule"})]
 	internal bool acceptClicksIfDisabled
 	{
 		 get { } //Length: 8
@@ -34,9 +27,7 @@ public class Clickable : PointerManipulator
 
 	protected bool active
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		 set { } //Length: 8
 	}
 
@@ -47,9 +38,7 @@ public class Clickable : PointerManipulator
 
 	public Vector2 lastMousePosition
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		private set { } //Length: 8
 	}
 
@@ -57,19 +46,16 @@ public class Clickable : PointerManipulator
 
 	public Clickable(Action handler) { }
 
-	[CompilerGenerated]
 	public void add_clicked(Action value) { }
 
 	private bool ContainsPointer(int pointerId) { }
 
 	internal bool get_acceptClicksIfDisabled() { }
 
-	[CompilerGenerated]
 	protected bool get_active() { }
 
 	private CallbackOptions get_CallbackOptions() { }
 
-	[CompilerGenerated]
 	public Vector2 get_lastMousePosition() { }
 
 	protected void Invoke(EventBase evt) { }
@@ -98,17 +84,14 @@ public class Clickable : PointerManipulator
 
 	protected override void RegisterCallbacksOnTarget() { }
 
-	[CompilerGenerated]
 	public void remove_clicked(Action value) { }
 
 	private void ResetActivePseudoState() { }
 
 	internal void set_acceptClicksIfDisabled(bool value) { }
 
-	[CompilerGenerated]
 	protected void set_active(bool value) { }
 
-	[CompilerGenerated]
 	private void set_lastMousePosition(Vector2 value) { }
 
 	protected override void UnregisterCallbacksFromTarget() { }

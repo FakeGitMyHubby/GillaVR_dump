@@ -2,10 +2,9 @@ namespace System.Threading;
 
 public static class ThreadPool
 {
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass17_0`1
 	{
-		public Action<TState> callBack; //Field offset: 0x0
+		public Action<T> callBack; //Field offset: 0x0
 
 		public <>c__DisplayClass17_0`1() { }
 
@@ -19,7 +18,6 @@ public static class ThreadPool
 		private int indexes; //Field offset: 0x18
 		public QueueSegment Next; //Field offset: 0x20
 
-		[ReliabilityContract(3, 1)]
 		public QueueSegment() { }
 
 		private bool CompareExchangeIndexes(ref int prevUpper, int newUpper, ref int prevLower, int newLower) { }
@@ -42,7 +40,6 @@ public static class ThreadPool
 
 	private static void EnsureVMInitialized() { }
 
-	[IteratorStateMachine(typeof(<EnumerateQueuedWorkItems>d__23))]
 	internal static IEnumerable<IThreadPoolWorkItem> EnumerateQueuedWorkItems(WorkStealingQueue[] wsQueues, QueueSegment globalQueueTail) { }
 
 	internal static bool get_IsThreadPoolThread() { }
@@ -67,7 +64,7 @@ public static class ThreadPool
 
 	public static bool QueueUserWorkItem(WaitCallback callBack) { }
 
-	public static bool QueueUserWorkItem(Action<TState> callBack, TState state, bool preferLocal) { }
+	public static bool QueueUserWorkItem(Action<T> callBack, T state, bool preferLocal) { }
 
 	private static bool QueueUserWorkItemHelper(WaitCallback callBack, object state, ref StackCrawlMark stackMark, bool compressStack, bool forceGlobal = null) { }
 

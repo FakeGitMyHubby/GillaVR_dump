@@ -2,7 +2,6 @@ namespace Photon.Realtime;
 
 public class SystemConnectionSummary
 {
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass9_1
 	{
 		public AsyncOperationHandler handler; //Field offset: 0x10

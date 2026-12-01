@@ -2,7 +2,7 @@ namespace UnityEngine.InputForUI;
 
 internal struct EventSanitizer
 {
-	private class Time : IEquatable<TKey>
+	private class Time : T
 	{
 
 		public RationalTime timeAsRational

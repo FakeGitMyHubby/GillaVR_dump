@@ -1,6 +1,5 @@
 namespace System.Xml;
 
-[EditorBrowsable(1)]
 public class XmlTextWriter : XmlWriter
 {
 	private struct Namespace

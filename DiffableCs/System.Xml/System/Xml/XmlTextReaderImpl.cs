@@ -1,8 +1,8 @@
 namespace System.Xml;
 
-internal class XmlTextReaderImpl : XmlReader, Action<CreateOrUpdateSteamResponse>, T
+internal class XmlTextReaderImpl : XmlReader, T, IList<Type>
 {
-	private class DtdDefaultAttributeInfoToNodeDataComparer : T
+	private class DtdDefaultAttributeInfoToNodeDataComparer : IList<Type>
 	{
 		private static IComparer<object> s_instance; //Field offset: 0x0
 
@@ -21,7 +21,7 @@ internal class XmlTextReaderImpl : XmlReader, Action<CreateOrUpdateSteamResponse
 
 	}
 
-	internal class DtdParserProxy : T, Action<CreateExperimentResult>, T
+	internal class DtdParserProxy : IList<TriangulationPoint>, T, IList<TriangulationPoint>
 	{
 		private XmlTextReaderImpl reader; //Field offset: 0x10
 
@@ -233,7 +233,7 @@ internal class XmlTextReaderImpl : XmlReader, Action<CreateOrUpdateSteamResponse
 
 	}
 
-	private class NodeData : Action<CreateOrUpdateKongregateResponse>
+	private class NodeData : T
 	{
 		private static NodeData s_None; //Field offset: 0x0
 		internal XmlNodeType type; //Field offset: 0x10

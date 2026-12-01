@@ -1,6 +1,6 @@
 namespace SouthPointe.Serialization.MessagePack;
 
-public class FloatHandler : T
+public class FloatHandler : PlayFabRequestEvent<LinkPSNAccountRequest>
 {
 
 	public FloatHandler() { }

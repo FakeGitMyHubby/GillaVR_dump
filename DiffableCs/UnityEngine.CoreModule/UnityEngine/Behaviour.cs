@@ -1,22 +1,16 @@
 namespace UnityEngine;
 
-[NativeHeader("Runtime/Mono/MonoBehaviour.h")]
-[UsedByNativeCode]
 public class Behaviour : Component
 {
 
-	[NativeProperty]
-	[RequiredByNativeCode]
 	public bool enabled
 	{
 		 get { } //Length: 112
 		 set { } //Length: 120
 	}
 
-	[NativeProperty]
 	public bool isActiveAndEnabled
 	{
-		[NativeMethod("IsAddedToManager")]
 		 get { } //Length: 112
 	}
 
@@ -26,7 +20,6 @@ public class Behaviour : Component
 
 	private static bool get_enabled_Injected(nint _unity_self) { }
 
-	[NativeMethod("IsAddedToManager")]
 	public bool get_isActiveAndEnabled() { }
 
 	private static bool get_isActiveAndEnabled_Injected(nint _unity_self) { }

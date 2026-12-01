@@ -1,6 +1,6 @@
 namespace UnityEngine.Rendering;
 
-public struct RenderTargetIdentifier : T
+public struct RenderTargetIdentifier : KdTreeNode<TKey, TValue>
 {
 	public static readonly RenderTargetIdentifier Invalid; //Field offset: 0x0
 	private BuiltinRenderTextureType m_Type; //Field offset: 0x0

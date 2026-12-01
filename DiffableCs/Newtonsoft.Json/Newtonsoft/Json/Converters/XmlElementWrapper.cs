@@ -1,8 +1,6 @@
 namespace Newtonsoft.Json.Converters;
 
-[Nullable(0)]
-[NullableContext(1)]
-internal class XmlElementWrapper : XmlNodeWrapper, T, DefaultComparer<uint>
+internal class XmlElementWrapper : XmlNodeWrapper, LckResult<CameraResolutionDescriptor>, T
 {
 	private readonly XmlElement _element; //Field offset: 0x28
 

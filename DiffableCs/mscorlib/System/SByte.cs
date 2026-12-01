@@ -1,8 +1,6 @@
 namespace System;
 
-[CLSCompliant(False)]
-[IsReadOnly]
-public struct sbyte : T, T, T, TContainer, T, TContainer
+public struct sbyte : T, HashSet<Action<RenderTargetIdentifier, CommandBuffer>>, T, HashSet<Binding>, T, HashSet<BindingRestrictions>
 {
 	private readonly sbyte m_value; //Field offset: 0x0
 
@@ -12,17 +10,14 @@ public struct sbyte : T, T, T, TContainer, T, TContainer
 
 	public override bool Equals(object obj) { }
 
-	[NonVersionable]
 	public bool Equals(sbyte obj) { }
 
 	public override int GetHashCode() { }
 
 	public TypeCode GetTypeCode() { }
 
-	[CLSCompliant(False)]
 	public static sbyte Parse(string s, IFormatProvider provider) { }
 
-	[CLSCompliant(False)]
 	public static sbyte Parse(string s, NumberStyles style, IFormatProvider provider) { }
 
 	private static sbyte Parse(ReadOnlySpan<char> s, NumberStyles style, NumberFormatInfo info) { }
@@ -67,10 +62,8 @@ public struct sbyte : T, T, T, TContainer, T, TContainer
 
 	private static bool TryParse(ReadOnlySpan<char> s, NumberStyles style, NumberFormatInfo info, out sbyte result) { }
 
-	[CLSCompliant(False)]
 	public static bool TryParse(string s, NumberStyles style, IFormatProvider provider, out sbyte result) { }
 
-	[CLSCompliant(False)]
 	public static bool TryParse(string s, out sbyte result) { }
 
 }

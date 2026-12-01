@@ -1,6 +1,5 @@
 namespace Oculus.Platform;
 
-[Preserve]
 public enum ConsentStatus : int
 {
 	DefaultNotSeen = null,

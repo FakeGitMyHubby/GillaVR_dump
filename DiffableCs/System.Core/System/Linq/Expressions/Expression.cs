@@ -2,8 +2,7 @@ namespace System.Linq.Expressions;
 
 public abstract class Expression
 {
-	[CompilerGenerated]
-	private sealed class <GetEnumerator>d__1 : T, ICollection<T>, T
+	private sealed class <GetEnumerator>d__1 : List<PathFilter>, T, List<PaymentOption>
 	{
 		private int <>1__state; //Field offset: 0x0
 		private TElement <>2__current; //Field offset: 0x0
@@ -14,31 +13,24 @@ public abstract class Expression
 
 		private TElement System.Collections.Generic.IEnumerator<TElement>.Current
 		{
-			[DebuggerHidden]
 			 get { } //Length: 12
 		}
 
 		private object System.Collections.IEnumerator.Current
 		{
-			[DebuggerHidden]
 			 get { } //Length: 48
 		}
 
-		[DebuggerHidden]
 		public <GetEnumerator>d__1(int <>1__state) { }
 
 		private bool MoveNext() { }
 
-		[DebuggerHidden]
 		private TElement System.Collections.Generic.IEnumerator<TElement>.get_Current() { }
 
-		[DebuggerHidden]
 		private object System.Collections.IEnumerator.get_Current() { }
 
-		[DebuggerHidden]
 		private void System.Collections.IEnumerator.Reset() { }
 
-		[DebuggerHidden]
 		private void System.IDisposable.Dispose() { }
 
 	}
@@ -420,9 +412,9 @@ public abstract class Expression
 
 	public static LabelExpression Label(LabelTarget target, Expression defaultValue) { }
 
-	public static Expression<TDelegate> Lambda(Expression body, IEnumerable<ParameterExpression> parameters) { }
+	public static Expression<TElement> Lambda(Expression body, IEnumerable<ParameterExpression> parameters) { }
 
-	public static Expression<TDelegate> Lambda(Expression body, ParameterExpression[] parameters) { }
+	public static Expression<TKey> Lambda(Expression body, ParameterExpression[] parameters) { }
 
 	public static LambdaExpression Lambda(Type delegateType, Expression body, string name, bool tailCall, IEnumerable<ParameterExpression> parameters) { }
 

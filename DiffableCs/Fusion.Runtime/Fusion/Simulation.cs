@@ -1,8 +1,7 @@
 namespace Fusion;
 
-public abstract class Simulation : T, Action<Expression>
+public abstract class Simulation : InputControl<TValue>, T
 {
-	[CompilerGenerated]
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
@@ -19,8 +18,7 @@ public abstract class Simulation : T, Action<Expression>
 
 	}
 
-	[CompilerGenerated]
-	private sealed class <get_ActivePlayers>d__149 : T, Action<Panel>, T, Action<Panel>, T
+	private sealed class <get_ActivePlayers>d__149 : InlineStyleEnumProperty<TextGeneratorType>, T, InlineStyleEnumProperty<Wrap>, T, InlineStyleProperty<StyleCursor>
 	{
 		private int <>1__state; //Field offset: 0x10
 		private PlayerRef <>2__current; //Field offset: 0x14
@@ -31,48 +29,36 @@ public abstract class Simulation : T, Action<Expression>
 
 		private PlayerRef System.Collections.Generic.IEnumerator<Fusion.PlayerRef>.Current
 		{
-			[DebuggerHidden]
 			 get { } //Length: 8
 		}
 
 		private object System.Collections.IEnumerator.Current
 		{
-			[DebuggerHidden]
 			 get { } //Length: 92
 		}
 
-		[DebuggerHidden]
 		public <get_ActivePlayers>d__149(int <>1__state) { }
 
 		private void <>m__Finally1() { }
 
 		private bool MoveNext() { }
 
-		[DebuggerHidden]
 		private IEnumerator<PlayerRef> System.Collections.Generic.IEnumerable<Fusion.PlayerRef>.GetEnumerator() { }
 
-		[DebuggerHidden]
 		private PlayerRef System.Collections.Generic.IEnumerator<Fusion.PlayerRef>.get_Current() { }
 
-		[DebuggerHidden]
 		private IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
 
-		[DebuggerHidden]
 		private object System.Collections.IEnumerator.get_Current() { }
 
-		[DebuggerHidden]
 		private void System.Collections.IEnumerator.Reset() { }
 
-		[DebuggerHidden]
 		private void System.IDisposable.Dispose() { }
 
 	}
 
-	[Obsolete("Use NetworkRunner.AreaOfInterest instead")]
 	public struct AreaOfInterest
 	{
-		[CompilerGenerated]
-		[UnsafeValueType]
 		public struct <_sceneRef>e__FixedBuffer
 		{
 			public uint FixedElementField; //Field offset: 0x0
@@ -80,41 +66,31 @@ public abstract class Simulation : T, Action<Expression>
 		}
 
 
-		[Obsolete("Use NetworkRunner.SetAreaOfInterestCellSize or NetworkRunner.AreaOfInterest.GetCellSize instead.")]
 		public static int CELL_SIZE
 		{
 			 get { } //Length: 44
 		}
 
-		[Obsolete("Use NetworkRunner.AreaOfInterest.ClampCellCoords instead.")]
 		public static ValueTuple<int, int, int> ClampCellCoords(int x, int y, int z) { }
 
 		public static int get_CELL_SIZE() { }
 
-		[Obsolete("Use NetworkRunner.AreaOfInterest.GetCellSize instead.")]
 		public static int GetCellSize() { }
 
 		private static NetworkRunner GetFirstRunningRunner() { }
 
-		[Obsolete("Use NetworkRunner.AreaOfInterest.GetGridSize instead.")]
 		public static ValueTuple<int, int, int> GetGridSize() { }
 
-		[Obsolete("Use NetworkRunner.AreaOfInterest.SphereToCells instead.")]
 		public static void SphereToCells(Vector3 position, float radius, HashSet<int> cells) { }
 
-		[Obsolete("Use NetworkRunner.AreaOfInterest.ToCell instead.")]
 		public static int ToCell(Vector3 position) { }
 
-		[Obsolete("Use NetworkRunner.AreaOfInterest.ToCell instead.")]
 		public static int ToCell(int x, int y, int z) { }
 
-		[Obsolete("Use NetworkRunner.AreaOfInterest.ToCellCenter instead.")]
 		public static Vector3 ToCellCenter(int index) { }
 
-		[Obsolete("Use NetworkRunner.AreaOfInterest.ToCellCoords instead.")]
 		public static ValueTuple<int, int, int> ToCellCoords(Vector3 position) { }
 
-		[Obsolete("Use NetworkRunner.AreaOfInterest.ToCellCoords instead.")]
 		public static ValueTuple<int, int, int> ToCellCoords(int index) { }
 
 	}
@@ -140,7 +116,6 @@ public abstract class Simulation : T, Action<Expression>
 
 	}
 
-	[IsReadOnly]
 	public struct AreaOfInterestState
 	{
 		private const int MAX_SHARED_RADIUS_PER_CELL_SIZE = null; //Field offset: 0x0
@@ -160,7 +135,6 @@ public abstract class Simulation : T, Action<Expression>
 
 		public AreaOfInterestState(InterestManagementConfig config) { }
 
-		[CompilerGenerated]
 		internal static int <ClampCellCoords>g__Clamp|20_0(int v, int max) { }
 
 		public ValueTuple<int, int, int> ClampCellCoords(int x, int y, int z) { }
@@ -187,7 +161,6 @@ public abstract class Simulation : T, Action<Expression>
 
 	internal class Client : Simulation
 	{
-		[CompilerGenerated]
 		private sealed class <>c
 		{
 			public static readonly <>c <>9; //Field offset: 0x0
@@ -215,7 +188,6 @@ public abstract class Simulation : T, Action<Expression>
 
 		public override IEnumerable<PlayerRef> ActivePlayers
 		{
-			[IteratorStateMachine(typeof(<get_ActivePlayers>d__22))]
 			 get { } //Length: 128
 		}
 
@@ -265,7 +237,6 @@ public abstract class Simulation : T, Action<Expression>
 
 		internal override PlayerRef Connection2Player(NetConnection* c) { }
 
-		[IteratorStateMachine(typeof(<get_ActivePlayers>d__22))]
 		public override IEnumerable<PlayerRef> get_ActivePlayers() { }
 
 		public bool get_IsConnectedToServer() { }
@@ -490,8 +461,6 @@ public abstract class Simulation : T, Action<Expression>
 		Error = null,
 	}
 
-	[IsByRefLike]
-	[Obsolete("Types with embedded references are not supported in this version of your compiler.", True)]
 	internal struct RecvContext
 	{
 		public Simulation Simulation; //Field offset: 0x0
@@ -507,14 +476,11 @@ public abstract class Simulation : T, Action<Expression>
 
 		public void Init(SimulationConnection connection, ReadBuffer read) { }
 
-		[IsReadOnly]
 		public bool IsValidSenderForStateAuthority(PlayerRef stateAuthority) { }
 
 	}
 
-	[IsByRefLike]
-	[Obsolete("Types with embedded references are not supported in this version of your compiler.", True)]
-	internal struct SendContext : Action<Block>
+	internal struct SendContext : T
 	{
 		public readonly Simulation Simulation; //Field offset: 0x0
 		public readonly WriteBuffer Write; //Field offset: 0x8
@@ -544,8 +510,6 @@ public abstract class Simulation : T, Action<Expression>
 		private const int HostMigrationMaxTransferBufferSize = null; //Field offset: 0x0
 		private Buffer _inputBuffer; //Field offset: 0x250
 		private SimulationInput _inputReadTarget; //Field offset: 0x258
-		[CompilerGenerated]
-		[DebuggerBrowsable(0)]
 		private readonly Dictionary<NetworkId, NetworkObjectHeaderSnapshot> <NetworkObjectMap>k__BackingField; //Field offset: 0x260
 		private NetBitBuffer* _hostMigrationWriteBuffer; //Field offset: 0x268
 
@@ -561,7 +525,6 @@ public abstract class Simulation : T, Action<Expression>
 
 		private Dictionary<NetworkId, NetworkObjectHeaderSnapshot> NetworkObjectMap
 		{
-			[CompilerGenerated]
 			 get { } //Length: 8
 		}
 
@@ -589,7 +552,6 @@ public abstract class Simulation : T, Action<Expression>
 
 		public override PlayerRef get_LocalPlayer() { }
 
-		[CompilerGenerated]
 		private Dictionary<NetworkId, NetworkObjectHeaderSnapshot> get_NetworkObjectMap() { }
 
 		internal override SimulationInput GetBufferedInput(Tick tick, PlayerRef player) { }
@@ -626,7 +588,7 @@ public abstract class Simulation : T, Action<Expression>
 
 	}
 
-	private struct SimulationMessageResult : Action<WriteEventsResponse>, T
+	private struct SimulationMessageResult : T, InlineStyleEnumProperty<Align>
 	{
 		public PooledList<SimulationConnection> TargetConnections; //Field offset: 0x0
 		private readonly SimulationMessageResultCode _resultCode; //Field offset: 0x20
@@ -646,32 +608,22 @@ public abstract class Simulation : T, Action<Expression>
 
 		public void Dispose() { }
 
-		[CompilerGenerated]
-		[IsReadOnly]
 		public override bool Equals(object obj) { }
 
-		[CompilerGenerated]
-		[IsReadOnly]
 		public bool Equals(SimulationMessageResult other) { }
 
 		public bool get_IsForward() { }
 
 		public bool get_IsRetry() { }
 
-		[CompilerGenerated]
-		[IsReadOnly]
 		public override int GetHashCode() { }
 
-		[CompilerGenerated]
 		public static bool op_Equality(SimulationMessageResult left, SimulationMessageResult right) { }
 
-		[CompilerGenerated]
 		public static bool op_Inequality(SimulationMessageResult left, SimulationMessageResult right) { }
 
-		[CompilerGenerated]
 		private bool PrintMembers(StringBuilder builder) { }
 
-		[CompilerGenerated]
 		public override string ToString() { }
 
 	}
@@ -695,8 +647,7 @@ public abstract class Simulation : T, Action<Expression>
 
 	internal class StateReplicator
 	{
-		[CompilerGenerated]
-		private sealed class <get_ActivePlayers>d__22 : T, Action<ValidateEntityTokenResponse>, T, Action<ValidateWindowsReceiptResult>, T
+		private sealed class <get_ActivePlayers>d__22 : IndexedCollectionPropertyBagEnumerator<TContainer>, T, IndexedCollectionPropertyBag<List<TKey>, TKey>, T, IndexedCollectionPropertyBag<TContainer[], TContainer>
 		{
 			private int <>1__state; //Field offset: 0x10
 			private PlayerRef <>2__current; //Field offset: 0x14
@@ -707,39 +658,30 @@ public abstract class Simulation : T, Action<Expression>
 
 			private PlayerRef System.Collections.Generic.IEnumerator<Fusion.PlayerRef>.Current
 			{
-				[DebuggerHidden]
 				 get { } //Length: 8
 			}
 
 			private object System.Collections.IEnumerator.Current
 			{
-				[DebuggerHidden]
 				 get { } //Length: 92
 			}
 
-			[DebuggerHidden]
 			public <get_ActivePlayers>d__22(int <>1__state) { }
 
 			private void <>m__Finally1() { }
 
 			private bool MoveNext() { }
 
-			[DebuggerHidden]
 			private IEnumerator<PlayerRef> System.Collections.Generic.IEnumerable<Fusion.PlayerRef>.GetEnumerator() { }
 
-			[DebuggerHidden]
 			private PlayerRef System.Collections.Generic.IEnumerator<Fusion.PlayerRef>.get_Current() { }
 
-			[DebuggerHidden]
 			private IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
 
-			[DebuggerHidden]
 			private object System.Collections.IEnumerator.get_Current() { }
 
-			[DebuggerHidden]
 			private void System.Collections.IEnumerator.Reset() { }
 
-			[DebuggerHidden]
 			private void System.IDisposable.Dispose() { }
 
 		}
@@ -890,7 +832,6 @@ public abstract class Simulation : T, Action<Expression>
 	private Dictionary<ulong, PlayerRefMapping> _uniqueIdPlayerRefMapping; //Field offset: 0x108
 	private WriteBuffer _writer; //Field offset: 0x110
 	internal readonly ExceptionLimits ExceptionLimitTrackers; //Field offset: 0x118
-	[NativeInteger]
 	private readonly Dictionary<nuint, SimulationPacketEnvelope> _simulationPacketDictionary; //Field offset: 0x120
 	private uint _nextSimulationPacketId; //Field offset: 0x128
 	internal INetSocket _netSocket; //Field offset: 0x130
@@ -933,7 +874,6 @@ public abstract class Simulation : T, Action<Expression>
 
 	public virtual IEnumerable<PlayerRef> ActivePlayers
 	{
-		[IteratorStateMachine(typeof(<get_ActivePlayers>d__149))]
 		 get { } //Length: 116
 	}
 
@@ -949,7 +889,6 @@ public abstract class Simulation : T, Action<Expression>
 
 	internal IEnumerable<SimulationConnection> Connections
 	{
-		[IteratorStateMachine(typeof(<get_Connections>d__165))]
 		 get { } //Length: 116
 	}
 
@@ -1241,22 +1180,16 @@ public abstract class Simulation : T, Action<Expression>
 
 	internal Simulation(SimulationArgs args) { }
 
-	[CompilerGenerated]
 	private SimulationMessageResult <HandleMessage>g__Error|397_3(SimulationMessageResultCode value) { }
 
-	[CompilerGenerated]
 	private SimulationMessageResult <HandleMessage>g__Forward|397_2(NetworkObjectMeta obj, int forwardAuthorityMask) { }
 
-	[CompilerGenerated]
 	private SimulationMessageResult <HandleMessage>g__ForwardToTarget|397_1(SimulationConnection connection) { }
 
-	[CompilerGenerated]
 	internal static SimulationMessageResult <HandleMessage>g__Handled|397_0() { }
 
-	[CompilerGenerated]
 	private SimulationMessageResult <HandleMessage>g__Retry|397_4() { }
 
-	[CompilerGenerated]
 	private Nullable<Vector3> <UpdateAreaOfInterest>g__ResolveCellPosition|245_0(NetworkObjectMeta m) { }
 
 	private AreaOfInterestCell AcquireAreaOfInterestCell(int cellKey) { }
@@ -1345,14 +1278,12 @@ public abstract class Simulation : T, Action<Expression>
 
 	private void DrainPendingMessages() { }
 
-	[Conditional("DEBUG")]
 	internal void DumpObject(NetworkId id, StringBuilder sb) { }
 
 	internal string DumpObject(NetworkObjectMeta meta) { }
 
 	internal string DumpObject(NetworkId id) { }
 
-	[Conditional("DEBUG")]
 	internal void DumpObject(NetworkObjectMeta meta, StringBuilder sb) { }
 
 	internal void EnterAreaOfInterest(SimulationConnection connection, NetworkId id) { }
@@ -1395,14 +1326,12 @@ public abstract class Simulation : T, Action<Expression>
 
 	private void Fusion.Sockets.INetPeerGroupCallbacks.OnUnreliableData(NetConnection* connection, NetBitBuffer* buffer) { }
 
-	[IteratorStateMachine(typeof(<get_ActivePlayers>d__149))]
 	public virtual IEnumerable<PlayerRef> get_ActivePlayers() { }
 
 	internal ICallbacks get_Callbacks() { }
 
 	public SimulationConfig get_Config() { }
 
-	[IteratorStateMachine(typeof(<get_Connections>d__165))]
 	internal IEnumerable<SimulationConnection> get_Connections() { }
 
 	public float get_DeltaTime() { }
@@ -1639,7 +1568,6 @@ public abstract class Simulation : T, Action<Expression>
 
 	protected virtual void NetworkDisconnected(NetConnection* connection, NetDisconnectReason reason) { }
 
-	[ContractAnnotation("=> false, buffer:null; => true, buffer:notnull")]
 	private bool NetworkGetBuffer(NetConnection* connection, out NetBitBuffer* buffer) { }
 
 	private void NetworkInit(INetSocket socket, NetAddress address) { }
@@ -1740,20 +1668,16 @@ public abstract class Simulation : T, Action<Expression>
 
 	internal bool TryGetInstance(NetworkId id, out NetworkObject instance) { }
 
-	[ContractAnnotation("=> true, meta: notnull; => false, meta: null")]
 	internal bool TryGetMeta(NetworkId id, out NetworkObjectMeta meta) { }
 
 	private bool TryGetPlayerSimulationData(PlayerRef player, bool create, out NetworkObjectMeta resultMeta) { }
 
 	internal bool TryGetSceneInstance(NetworkObjectTypeId sceneObjectTypeId, out NetworkObject instance) { }
 
-	[ContractAnnotation("=> true, result: notnull; => false, result: null")]
 	private bool TryGetSimulationConnection(NetConnection* c, out SimulationConnection result, bool logError = null) { }
 
-	[ContractAnnotation("=> true, result: notnull; => false, result: null")]
 	internal bool TryGetSimulationConnectionByIndex(int index, out SimulationConnection result) { }
 
-	[ContractAnnotation("=> true, result: notnull; => false, result: null")]
 	internal bool TryGetSimulationConnectionForPlayer(PlayerRef player, out SimulationConnection result) { }
 
 	internal bool TryGetStruct(NetworkId id, out NetworkObjectMeta meta) { }

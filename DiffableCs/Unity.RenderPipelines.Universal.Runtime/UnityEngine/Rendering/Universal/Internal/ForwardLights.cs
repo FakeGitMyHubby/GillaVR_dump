@@ -2,7 +2,6 @@ namespace UnityEngine.Rendering.Universal.Internal;
 
 public class ForwardLights
 {
-	[CompilerGenerated]
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
@@ -96,7 +95,6 @@ public class ForwardLights
 
 	public ForwardLights() { }
 
-	[CompilerGenerated]
 	internal static bool <ScheduleClusteringJobs>g__IsProbeGreater|40_0(VisibleReflectionProbe probe, VisibleReflectionProbe otherProbe) { }
 
 	private static int AlignByteCount(int count, int align) { }

@@ -1,6 +1,6 @@
 namespace System.Linq.Expressions.Interpreter;
 
-internal sealed class StoreLocalInstruction : LocalAccessInstruction, IComparable<T>
+internal sealed class StoreLocalInstruction : LocalAccessInstruction, T
 {
 
 	public override int ConsumedStack

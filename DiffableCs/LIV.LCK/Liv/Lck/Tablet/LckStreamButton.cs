@@ -1,9 +1,8 @@
 namespace Liv.Lck.Tablet;
 
-public class LckStreamButton : MonoBehaviour, T, IDictionaryPropertyBag<TDictionary, TKey, TValue>, T, IDictionaryPropertyBag<Dictionary<TKey, TValue>, TKey, TValue>, T
+public class LckStreamButton : MonoBehaviour, List<Touch>, T, List<Touch>, T, List<Part>
 {
-	[CompilerGenerated]
-	private struct <ResetAfterError>d__16 : T
+	private struct <ResetAfterError>d__16 : List<ForeignPiece>
 	{
 		public int <>1__state; //Field offset: 0x0
 		public AsyncTaskMethodBuilder <>t__builder; //Field offset: 0x8
@@ -13,13 +12,11 @@ public class LckStreamButton : MonoBehaviour, T, IDictionaryPropertyBag<TDiction
 
 		private void MoveNext() { }
 
-		[DebuggerHidden]
 		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
-	[CompilerGenerated]
-	private struct <ResetAfterError>d__17 : IDataReader<T>
+	private struct <ResetAfterError>d__17 : T
 	{
 		public int <>1__state; //Field offset: 0x0
 		public AsyncTaskMethodBuilder <>t__builder; //Field offset: 0x8
@@ -28,13 +25,11 @@ public class LckStreamButton : MonoBehaviour, T, IDictionaryPropertyBag<TDiction
 
 		private void MoveNext() { }
 
-		[DebuggerHidden]
 		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
-	[CompilerGenerated]
-	private sealed class <StoppingAnimationVisual>d__34 : T, IDataReader<T>, T
+	private sealed class <StoppingAnimationVisual>d__34 : List<ForeignPiece>, T, List<PartyLine>
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -45,31 +40,24 @@ public class LckStreamButton : MonoBehaviour, T, IDictionaryPropertyBag<TDiction
 
 		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
-			[DebuggerHidden]
 			 get { } //Length: 8
 		}
 
 		private object System.Collections.IEnumerator.Current
 		{
-			[DebuggerHidden]
 			 get { } //Length: 8
 		}
 
-		[DebuggerHidden]
 		public <StoppingAnimationVisual>d__34(int <>1__state) { }
 
 		private bool MoveNext() { }
 
-		[DebuggerHidden]
 		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
-		[DebuggerHidden]
 		private object System.Collections.IEnumerator.get_Current() { }
 
-		[DebuggerHidden]
 		private void System.Collections.IEnumerator.Reset() { }
 
-		[DebuggerHidden]
 		private void System.IDisposable.Dispose() { }
 
 	}
@@ -85,25 +73,14 @@ public class LckStreamButton : MonoBehaviour, T, IDictionaryPropertyBag<TDiction
 		Error = null,
 	}
 
-	[InjectLck]
 	private ILckService _lckService; //Field offset: 0x20
-	[Header("References")]
-	[SerializeField]
 	private LckStreamingController _streamingController; //Field offset: 0x28
-	[SerializeField]
 	private LckDiscreetAudioController _audioController; //Field offset: 0x30
-	[SerializeField]
 	private TMP_Text _streamButtonText; //Field offset: 0x38
-	[SerializeField]
 	private Renderer _renderer; //Field offset: 0x40
-	[SerializeField]
 	private RectTransform _visuals; //Field offset: 0x48
-	[Header("Settings")]
-	[SerializeField]
 	private LckButtonColors _defaultColors; //Field offset: 0x50
-	[SerializeField]
 	private LckButtonColors _streamingColors; //Field offset: 0x58
-	[SerializeField]
 	private Vector3 _buttonPressedPosition; //Field offset: 0x60
 	private bool _collided; //Field offset: 0x6C
 	private GameObject _clickedObject; //Field offset: 0x70
@@ -117,7 +94,6 @@ public class LckStreamButton : MonoBehaviour, T, IDictionaryPropertyBag<TDiction
 
 	private void OnDestroy() { }
 
-	[ContextMenu("test error")]
 	public void OnError() { }
 
 	public void OnPointerDown(PointerEventData eventData) { }
@@ -136,7 +112,6 @@ public class LckStreamButton : MonoBehaviour, T, IDictionaryPropertyBag<TDiction
 
 	private void OnTriggerExit(Collider other) { }
 
-	[AsyncStateMachine(typeof(<ResetAfterError>d__17))]
 	private Task ResetAfterError() { }
 
 	private void SetDefaultColor(Color color) { }
@@ -147,7 +122,6 @@ public class LckStreamButton : MonoBehaviour, T, IDictionaryPropertyBag<TDiction
 
 	private void Start() { }
 
-	[IteratorStateMachine(typeof(<StoppingAnimationVisual>d__34))]
 	private IEnumerator StoppingAnimationVisual() { }
 
 	private void Update() { }
@@ -156,7 +130,6 @@ public class LckStreamButton : MonoBehaviour, T, IDictionaryPropertyBag<TDiction
 
 	private void ValidateMeshColors(bool isPressed = null, bool isHovering = null) { }
 
-	[AsyncStateMachine(typeof(<WaitForTriggerExitOrDelay>d__20))]
 	private Task WaitForTriggerExitOrDelay() { }
 
 }

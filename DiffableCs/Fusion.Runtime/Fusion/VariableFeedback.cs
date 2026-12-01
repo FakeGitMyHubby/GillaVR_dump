@@ -1,6 +1,6 @@
 namespace Fusion;
 
-internal class VariableFeedback : Action<CallbackContext>
+internal class VariableFeedback : T
 {
 	private readonly double _Kp; //Field offset: 0x10
 	private readonly double _Ki; //Field offset: 0x18

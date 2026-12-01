@@ -1,62 +1,62 @@
 namespace UnityEngine.ProBuilder.KdTree.Math;
 
-internal abstract class TypeMath`1 : IEquatable<long>
+internal abstract class TypeMath`1 : T
 {
 
-	public abstract T MaxValue
+	public abstract TItem MaxValue
 	{
 		 get { } //Length: 0
 	}
 
-	public abstract T MinValue
+	public abstract TItem MinValue
 	{
 		 get { } //Length: 0
 	}
 
-	public abstract T NegativeInfinity
+	public abstract TItem NegativeInfinity
 	{
 		 get { } //Length: 0
 	}
 
-	public abstract T PositiveInfinity
+	public abstract TItem PositiveInfinity
 	{
 		 get { } //Length: 0
 	}
 
-	public abstract T Zero
+	public abstract TItem Zero
 	{
 		 get { } //Length: 0
 	}
 
 	protected TypeMath`1() { }
 
-	public abstract T Add(T a, T b) { }
+	public abstract TItem Add(TItem a, TItem b) { }
 
-	public abstract bool AreEqual(T a, T b) { }
+	public abstract bool AreEqual(TItem a, TItem b) { }
 
-	public virtual bool AreEqual(T[] a, T[] b) { }
+	public virtual bool AreEqual(TItem[] a, TItem[] b) { }
 
-	public abstract int Compare(T a, T b) { }
+	public abstract int Compare(TItem a, TItem b) { }
 
-	public abstract T DistanceSquaredBetweenPoints(T[] a, T[] b) { }
+	public abstract TItem DistanceSquaredBetweenPoints(TItem[] a, TItem[] b) { }
 
-	public abstract T get_MaxValue() { }
+	public abstract TItem get_MaxValue() { }
 
-	public abstract T get_MinValue() { }
+	public abstract TItem get_MinValue() { }
 
-	public abstract T get_NegativeInfinity() { }
+	public abstract TItem get_NegativeInfinity() { }
 
-	public abstract T get_PositiveInfinity() { }
+	public abstract TItem get_PositiveInfinity() { }
 
-	public abstract T get_Zero() { }
+	public abstract TItem get_Zero() { }
 
-	public T Max(T a, T b) { }
+	public TItem Max(TItem a, TItem b) { }
 
-	public T Min(T a, T b) { }
+	public TItem Min(TItem a, TItem b) { }
 
-	public abstract T Multiply(T a, T b) { }
+	public abstract TItem Multiply(TItem a, TItem b) { }
 
-	public abstract T Subtract(T a, T b) { }
+	public abstract TItem Subtract(TItem a, TItem b) { }
 
 }
 

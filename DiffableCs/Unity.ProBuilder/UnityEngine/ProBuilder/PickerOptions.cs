@@ -3,9 +3,7 @@ namespace UnityEngine.ProBuilder;
 public struct PickerOptions
 {
 	private static readonly PickerOptions k_Default; //Field offset: 0x0
-	[CompilerGenerated]
 	private bool <depthTest>k__BackingField; //Field offset: 0x0
-	[CompilerGenerated]
 	private RectSelectMode <rectSelectMode>k__BackingField; //Field offset: 0x4
 
 	public static PickerOptions Default
@@ -15,19 +13,13 @@ public struct PickerOptions
 
 	public bool depthTest
 	{
-		[CompilerGenerated]
-		[IsReadOnly]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		 set { } //Length: 8
 	}
 
 	public RectSelectMode rectSelectMode
 	{
-		[CompilerGenerated]
-		[IsReadOnly]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		 set { } //Length: 8
 	}
 
@@ -39,12 +31,8 @@ public struct PickerOptions
 
 	public static PickerOptions get_Default() { }
 
-	[CompilerGenerated]
-	[IsReadOnly]
 	public bool get_depthTest() { }
 
-	[CompilerGenerated]
-	[IsReadOnly]
 	public RectSelectMode get_rectSelectMode() { }
 
 	public override int GetHashCode() { }
@@ -53,10 +41,8 @@ public struct PickerOptions
 
 	public static bool op_Inequality(PickerOptions a, PickerOptions b) { }
 
-	[CompilerGenerated]
 	public void set_depthTest(bool value) { }
 
-	[CompilerGenerated]
 	public void set_rectSelectMode(RectSelectMode value) { }
 
 }

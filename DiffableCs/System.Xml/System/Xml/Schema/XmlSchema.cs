@@ -1,6 +1,5 @@
 namespace System.Xml.Schema;
 
-[XmlRoot("schema", Namespace = "http://www.w3.org/2001/XMLSchema")]
 public class XmlSchema : XmlSchemaObject
 {
 	private static int globalIdCounter; //Field offset: 0x0
@@ -34,103 +33,84 @@ public class XmlSchema : XmlSchemaObject
 	private Hashtable ids; //Field offset: 0xE0
 	private XmlDocument document; //Field offset: 0xE8
 
-	[DefaultValue(0)]
-	[XmlAttribute("attributeFormDefault")]
 	public XmlSchemaForm AttributeFormDefault
 	{
 		 get { } //Length: 8
 		 set { } //Length: 8
 	}
 
-	[XmlIgnore]
 	public XmlSchemaObjectTable AttributeGroups
 	{
 		 get { } //Length: 112
 	}
 
-	[XmlIgnore]
 	public XmlSchemaObjectTable Attributes
 	{
 		 get { } //Length: 112
 	}
 
-	[XmlIgnore]
 	internal Uri BaseUri
 	{
 		 get { } //Length: 8
 		 set { } //Length: 8
 	}
 
-	[DefaultValue(256)]
-	[XmlAttribute("blockDefault")]
 	public XmlSchemaDerivationMethod BlockDefault
 	{
 		 get { } //Length: 8
 		 set { } //Length: 8
 	}
 
-	[XmlIgnore]
 	internal XmlDocument Document
 	{
 		 get { } //Length: 112
 	}
 
-	[DefaultValue(0)]
-	[XmlAttribute("elementFormDefault")]
 	public XmlSchemaForm ElementFormDefault
 	{
 		 get { } //Length: 8
 		 set { } //Length: 8
 	}
 
-	[XmlIgnore]
 	public XmlSchemaObjectTable Elements
 	{
 		 get { } //Length: 112
 	}
 
-	[XmlIgnore]
 	internal int ErrorCount
 	{
 		 get { } //Length: 8
 		 set { } //Length: 8
 	}
 
-	[DefaultValue(256)]
-	[XmlAttribute("finalDefault")]
 	public XmlSchemaDerivationMethod FinalDefault
 	{
 		 get { } //Length: 8
 		 set { } //Length: 8
 	}
 
-	[XmlIgnore]
 	public XmlSchemaObjectTable Groups
 	{
 		 get { } //Length: 8
 	}
 
-	[XmlAttribute("id", DataType = "ID")]
 	public string Id
 	{
 		 get { } //Length: 8
 		 set { } //Length: 8
 	}
 
-	[XmlIgnore]
 	internal override string IdAttribute
 	{
 		 get { } //Length: 8
 		 set { } //Length: 8
 	}
 
-	[XmlIgnore]
 	internal XmlSchemaObjectTable IdentityConstraints
 	{
 		 get { } //Length: 8
 	}
 
-	[XmlIgnore]
 	internal Hashtable Ids
 	{
 		 get { } //Length: 8
@@ -146,81 +126,61 @@ public class XmlSchema : XmlSchemaObject
 		 get { } //Length: 112
 	}
 
-	[XmlElement("import", typeof(XmlSchemaImport))]
-	[XmlElement("include", typeof(XmlSchemaInclude))]
-	[XmlElement("redefine", typeof(XmlSchemaRedefine))]
 	public XmlSchemaObjectCollection Includes
 	{
 		 get { } //Length: 8
 	}
 
-	[XmlIgnore]
 	internal bool IsChameleon
 	{
 		 get { } //Length: 8
 		 set { } //Length: 8
 	}
 
-	[XmlIgnore]
 	internal bool IsCompiledBySet
 	{
 		 get { } //Length: 8
 		 set { } //Length: 8
 	}
 
-	[XmlIgnore]
 	internal bool IsPreprocessed
 	{
 		 get { } //Length: 8
 		 set { } //Length: 8
 	}
 
-	[XmlIgnore]
 	internal bool IsRedefined
 	{
 		 get { } //Length: 8
 		 set { } //Length: 8
 	}
 
-	[XmlElement("attributeGroup", typeof(XmlSchemaAttributeGroup))]
-	[XmlElement("annotation", typeof(XmlSchemaAnnotation))]
-	[XmlElement("notation", typeof(XmlSchemaNotation))]
-	[XmlElement("attribute", typeof(XmlSchemaAttribute))]
-	[XmlElement("group", typeof(XmlSchemaGroup))]
-	[XmlElement("element", typeof(XmlSchemaElement))]
-	[XmlElement("complexType", typeof(XmlSchemaComplexType))]
-	[XmlElement("simpleType", typeof(XmlSchemaSimpleType))]
 	public XmlSchemaObjectCollection Items
 	{
 		 get { } //Length: 8
 	}
 
-	[XmlIgnore]
 	public XmlSchemaObjectTable Notations
 	{
 		 get { } //Length: 8
 	}
 
-	[XmlIgnore]
 	internal int SchemaId
 	{
 		 get { } //Length: 112
 	}
 
-	[XmlIgnore]
 	public XmlSchemaObjectTable SchemaTypes
 	{
 		 get { } //Length: 112
 	}
 
-	[XmlAttribute("targetNamespace", DataType = "anyURI")]
 	public string TargetNamespace
 	{
 		 get { } //Length: 8
 		 set { } //Length: 8
 	}
 
-	[XmlAttribute("version", DataType = "token")]
 	public string Version
 	{
 		 get { } //Length: 8

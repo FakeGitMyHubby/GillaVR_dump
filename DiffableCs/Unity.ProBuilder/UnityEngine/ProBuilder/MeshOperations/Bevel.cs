@@ -2,7 +2,6 @@ namespace UnityEngine.ProBuilder.MeshOperations;
 
 public static class Bevel
 {
-	[CompilerGenerated]
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
@@ -28,7 +27,6 @@ public static class Bevel
 
 	}
 
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass0_0
 	{
 		public Dictionary<Face, List<int>> ignore; //Field offset: 0x10
@@ -44,7 +42,6 @@ public static class Bevel
 
 	}
 
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass0_1
 	{
 		public EdgeLookup lup; //Field offset: 0x10
@@ -55,7 +52,6 @@ public static class Bevel
 
 	}
 
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass17_0
 	{
 		public int delCount; //Field offset: 0x10

@@ -1,6 +1,5 @@
 namespace PlayFab.Json;
 
-[AttributeUsage(384)]
 public class JsonProperty : Attribute
 {
 	public string PropertyName; //Field offset: 0x10

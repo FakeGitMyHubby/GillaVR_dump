@@ -1,7 +1,6 @@
 namespace Mono.Security.X509;
 
-[DefaultMember("Item")]
-public class X509CertificateCollection : CollectionBase, T
+public class X509CertificateCollection : CollectionBase, PlayFabRequestEvent<ConsumePS5EntitlementsRequest>
 {
 	public class X509CrlEntry
 	{

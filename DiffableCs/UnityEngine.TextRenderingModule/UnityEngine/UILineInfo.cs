@@ -1,6 +1,5 @@
 namespace UnityEngine;
 
-[UsedByNativeCode]
 public struct UILineInfo
 {
 	public int startCharIdx; //Field offset: 0x0

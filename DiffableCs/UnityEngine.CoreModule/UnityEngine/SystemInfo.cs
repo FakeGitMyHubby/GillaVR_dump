@@ -1,14 +1,5 @@
 namespace UnityEngine;
 
-[NativeHeader("Runtime/Misc/SystemInfoAudio.h")]
-[NativeHeader("NativeKernel/Misc/SystemInfoMemory.h")]
-[NativeHeader("Runtime/Misc/SystemInfo.h")]
-[NativeHeader("Runtime/Graphics/GraphicsFormatUtility.bindings.h")]
-[NativeHeader("Runtime/Input/GetInput.h")]
-[NativeHeader("Runtime/Graphics/Mesh/MeshScriptBindings.h")]
-[NativeHeader("Runtime/Camera/RenderLoops/MotionVectorRenderLoop.h")]
-[NativeHeader("Runtime/Shaders/GraphicsCapsScriptBindings.h")]
-[NativeHeader("Runtime/Misc/SystemInfoRendering.h")]
 public sealed class SystemInfo
 {
 
@@ -104,7 +95,6 @@ public sealed class SystemInfo
 
 	internal static int maxRenderTextureSize
 	{
-		[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEngine.UIElementsModule"})]
 		 get { } //Length: 40
 	}
 
@@ -299,7 +289,6 @@ public sealed class SystemInfo
 
 	public static long get_maxGraphicsBufferSize() { }
 
-	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEngine.UIElementsModule"})]
 	internal static int get_maxRenderTextureSize() { }
 
 	public static int get_maxTextureSize() { }
@@ -364,197 +353,140 @@ public sealed class SystemInfo
 
 	public static bool get_usesReversedZBuffer() { }
 
-	[FreeFunction("ScriptingGraphicsCaps::GetCompatibleFormat")]
 	public static GraphicsFormat GetCompatibleFormat(GraphicsFormat format, GraphicsFormatUsage usage) { }
 
-	[FreeFunction("ScriptingGraphicsCaps::GetCopyTextureSupport")]
 	private static CopyTextureSupport GetCopyTextureSupport() { }
 
-	[FreeFunction("systeminfo::GetDeviceModel")]
 	private static string GetDeviceModel() { }
 
 	private static void GetDeviceModel_Injected(out ManagedSpanWrapper ret) { }
 
-	[FreeFunction("systeminfo::GetDeviceName")]
 	private static string GetDeviceName() { }
 
 	private static void GetDeviceName_Injected(out ManagedSpanWrapper ret) { }
 
-	[FreeFunction("systeminfo::GetDeviceType")]
 	private static DeviceType GetDeviceType() { }
 
-	[FreeFunction("systeminfo::GetDeviceUniqueIdentifier")]
 	private static string GetDeviceUniqueIdentifier() { }
 
 	private static void GetDeviceUniqueIdentifier_Injected(out ManagedSpanWrapper ret) { }
 
-	[FreeFunction("ScriptingGraphicsCaps::GetFoveatedRenderingCaps")]
 	private static FoveatedRenderingCaps GetFoveatedRenderingCaps() { }
 
-	[FreeFunction("ScriptingGraphicsCaps::GetGraphicsDeviceID")]
 	private static int GetGraphicsDeviceID() { }
 
-	[FreeFunction("ScriptingGraphicsCaps::GetGraphicsDeviceName")]
 	private static string GetGraphicsDeviceName() { }
 
 	private static void GetGraphicsDeviceName_Injected(out ManagedSpanWrapper ret) { }
 
-	[FreeFunction("ScriptingGraphicsCaps::GetGraphicsDeviceType")]
 	private static GraphicsDeviceType GetGraphicsDeviceType() { }
 
-	[FreeFunction("ScriptingGraphicsCaps::GetGraphicsDeviceVendor")]
 	private static string GetGraphicsDeviceVendor() { }
 
 	private static void GetGraphicsDeviceVendor_Injected(out ManagedSpanWrapper ret) { }
 
-	[FreeFunction("ScriptingGraphicsCaps::GetGraphicsDeviceVendorID")]
 	private static int GetGraphicsDeviceVendorID() { }
 
-	[FreeFunction("ScriptingGraphicsCaps::GetGraphicsFormat")]
 	public static GraphicsFormat GetGraphicsFormat(DefaultFormat format) { }
 
-	[FreeFunction("ScriptingGraphicsCaps::GetGraphicsMemorySize")]
 	private static int GetGraphicsMemorySize() { }
 
-	[FreeFunction("ScriptingGraphicsCaps::GetGraphicsMultiThreaded")]
 	private static bool GetGraphicsMultiThreaded() { }
 
-	[FreeFunction("ScriptingGraphicsCaps::GetGraphicsShaderLevel")]
 	private static int GetGraphicsShaderLevel() { }
 
-	[FreeFunction("ScriptingGraphicsCaps::GetGraphicsUVStartsAtTop")]
 	private static bool GetGraphicsUVStartsAtTop() { }
 
-	[FreeFunction("ScriptingGraphicsCaps::GetHDRDisplaySupportFlags")]
 	private static HDRDisplaySupportFlags GetHDRDisplaySupportFlags() { }
 
-	[FreeFunction("ScriptingGraphicsCaps::GetMaxRenderTextureSize")]
 	private static int GetMaxRenderTextureSize() { }
 
-	[FreeFunction("ScriptingGraphicsCaps::GetMaxTextureSize")]
 	private static int GetMaxTextureSize() { }
 
-	[FreeFunction("systeminfo::GetOperatingSystem")]
 	private static string GetOperatingSystem() { }
 
 	private static void GetOperatingSystem_Injected(out ManagedSpanWrapper ret) { }
 
-	[FreeFunction("systeminfo::GetOperatingSystemFamily")]
 	private static OperatingSystemFamily GetOperatingSystemFamily() { }
 
-	[FreeFunction("systeminfo::GetPhysicalMemoryMB")]
 	private static int GetPhysicalMemoryMB() { }
 
-	[FreeFunction("systeminfo::GetProcessorCount")]
 	private static int GetProcessorCount() { }
 
-	[FreeFunction("systeminfo::GetProcessorFrequencyMHz")]
 	private static int GetProcessorFrequencyMHz() { }
 
-	[FreeFunction("systeminfo::GetProcessorType")]
 	private static string GetProcessorType() { }
 
 	private static void GetProcessorType_Injected(out ManagedSpanWrapper ret) { }
 
-	[FreeFunction("ScriptingGraphicsCaps::GetRenderTextureSupportedMSAASampleCount")]
 	public static int GetRenderTextureSupportedMSAASampleCount(RenderTextureDescriptor desc) { }
 
 	private static int GetRenderTextureSupportedMSAASampleCount_Injected(in RenderTextureDescriptor desc) { }
 
-	[FreeFunction("ScriptingGraphicsCaps::GetTiledRenderTargetStorageSize")]
 	public static int GetTiledRenderTargetStorageSize(GraphicsFormat format, int sampleCount) { }
 
-	[FreeFunction("ScriptingGraphicsCaps::HasHiddenSurfaceRemovalOnGPU")]
 	private static bool HasHiddenSurfaceRemovalOnGPU() { }
 
-	[FreeFunction("ScriptingGraphicsCaps::HasRenderTexture")]
 	private static bool HasRenderTextureNative(RenderTextureFormat format) { }
 
-	[FreeFunction("ScriptingGraphicsCaps::IsFormatSupported")]
 	public static bool IsFormatSupported(GraphicsFormat format, GraphicsFormatUsage usage) { }
 
-	[FreeFunction]
 	private static bool IsGyroAvailable() { }
 
 	private static bool IsValidEnumValue(Enum value) { }
 
-	[FreeFunction("ScriptingGraphicsCaps::MaxGraphicsBufferSize")]
 	private static long MaxGraphicsBufferSize() { }
 
-	[FreeFunction("ScriptingGraphicsCaps::MaxTiledPixelStorageSize")]
 	private static int MaxTiledPixelStorageSize() { }
 
-	[FreeFunction("ScriptingGraphicsCaps::SupportedRenderTargetCount")]
 	private static int SupportedRenderTargetCount() { }
 
-	[FreeFunction("ScriptingGraphicsCaps::Supports2DArrayTextures")]
 	private static bool Supports2DArrayTextures() { }
 
-	[FreeFunction("systeminfo::SupportsAccelerometer")]
 	private static bool SupportsAccelerometer() { }
 
-	[FreeFunction("ScriptingGraphicsCaps::SupportsBackbufferInMultipleRenderTargets")]
 	private static bool SupportsBackbufferInMultipleRenderTargets() { }
 
-	[FreeFunction("ScriptingGraphicsCaps::SupportsComputeShaders")]
 	private static bool SupportsComputeShaders() { }
 
-	[FreeFunction("ScriptingGraphicsCaps::SupportsGPUFence")]
 	private static bool SupportsGPUFence() { }
 
-	[FreeFunction("ScriptingGraphicsCaps::SupportsIndirectArgumentsBuffer")]
 	private static bool SupportsIndirectArgumentsBuffer() { }
 
-	[FreeFunction("ScriptingGraphicsCaps::SupportsInstancing")]
 	private static bool SupportsInstancing() { }
 
-	[FreeFunction("systeminfo::SupportsLocationService")]
 	private static bool SupportsLocationService() { }
 
-	[FreeFunction("ScriptingGraphicsCaps::SupportsMemorylessTextures")]
 	private static bool SupportsMemorylessTextures() { }
 
-	[FreeFunction("ScriptingGraphicsCaps::SupportsMultisampleAutoResolve")]
 	private static bool SupportsMultisampleAutoResolve() { }
 
-	[FreeFunction("ScriptingGraphicsCaps::SupportsMultisampledBackBuffer")]
 	private static bool SupportsMultisampledBackBuffer() { }
 
-	[FreeFunction("ScriptingGraphicsCaps::SupportsMultisampledShaderResolve")]
 	private static bool SupportsMultisampledShaderResolve() { }
 
-	[FreeFunction("ScriptingGraphicsCaps::SupportsMultisampledTextures")]
 	private static int SupportsMultisampledTextures() { }
 
-	[FreeFunction("ScriptingGraphicsCaps::SupportsMultisampleResolveDepth")]
 	private static bool SupportsMultisampleResolveDepth() { }
 
-	[FreeFunction("ScriptingGraphicsCaps::SupportsMultisampleResolveStencil")]
 	private static bool SupportsMultisampleResolveStencil() { }
 
-	[FreeFunction("ScriptingGraphicsCaps::SupportsMultiview")]
 	private static bool SupportsMultiview() { }
 
-	[FreeFunction("ScriptingGraphicsCaps::SupportsRayTracing")]
 	private static bool SupportsRayTracing() { }
 
-	[FreeFunction("ScriptingGraphicsCaps::SupportsRenderTargetArrayIndexFromVertexShader")]
 	private static bool SupportsRenderTargetArrayIndexFromVertexShader() { }
 
 	public static bool SupportsRenderTextureFormat(RenderTextureFormat format) { }
 
-	[FreeFunction("ScriptingGraphicsCaps::SupportsShadows")]
 	private static bool SupportsShadows() { }
 
-	[FreeFunction("ScriptingGraphicsCaps::SupportsStoreAndResolveAction")]
 	private static bool SupportsStoreAndResolveAction() { }
 
 	public static bool SupportsTextureFormat(TextureFormat format) { }
 
-	[FreeFunction("ScriptingGraphicsCaps::SupportsTextureFormat")]
 	private static bool SupportsTextureFormatNative(TextureFormat format) { }
 
-	[FreeFunction("ScriptingGraphicsCaps::UsesReversedZBuffer")]
 	private static bool UsesReversedZBuffer() { }
 
 }

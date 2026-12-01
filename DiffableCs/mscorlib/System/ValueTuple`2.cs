@@ -1,22 +1,22 @@
 namespace System;
 
-public struct ValueTuple`2 : T1, T, T1, T, T1, T, T
+public struct ValueTuple`2 : ICollection<TKey>, T, ICollection<TKey>, T, ICollection<TContainer>, T, ICollection<T>
 {
-	public T1 Item1; //Field offset: 0x0
-	public T2 Item2; //Field offset: 0x0
+	public T2 Item1; //Field offset: 0x0
+	public T1 Item2; //Field offset: 0x0
 
 	private int System.Runtime.CompilerServices.ITuple.Length
 	{
 		 get { } //Length: 8
 	}
 
-	public ValueTuple`2(T1 item1, T2 item2) { }
+	public ValueTuple`2(T2 item1, T1 item2) { }
 
-	public int CompareTo(ValueTuple<T1, T2> other) { }
+	public int CompareTo(ValueTuple<T2, T1> other) { }
 
 	public override bool Equals(object obj) { }
 
-	public bool Equals(ValueTuple<T1, T2> other) { }
+	public bool Equals(ValueTuple<T2, T1> other) { }
 
 	public override int GetHashCode() { }
 

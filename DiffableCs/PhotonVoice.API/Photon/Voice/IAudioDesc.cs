@@ -1,6 +1,6 @@
 namespace Photon.Voice;
 
-public interface IAudioDesc : T
+public interface IAudioDesc : PlayFabRequestEvent<AddUserVirtualCurrencyRequest>
 {
 
 	public int Channels

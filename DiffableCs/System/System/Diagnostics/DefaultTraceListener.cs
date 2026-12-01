@@ -7,7 +7,6 @@ public class DefaultTraceListener : TraceListener
 	private static readonly string MonoTraceFile; //Field offset: 0x10
 	private string logFileName; //Field offset: 0x38
 
-	[MonoTODO]
 	public string LogFileName
 	{
 		 get { } //Length: 8

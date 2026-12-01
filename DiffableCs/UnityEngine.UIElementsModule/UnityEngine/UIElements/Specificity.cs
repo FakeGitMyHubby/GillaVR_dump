@@ -1,9 +1,7 @@
 namespace UnityEngine.UIElements;
 
-[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIToolkitAuthoringModule"})]
-internal struct Specificity : T, T2
+internal struct Specificity : T, IEnumerator<TResult2>
 {
-	[SerializeField]
 	private int m_Score; //Field offset: 0x0
 
 	public byte classScore

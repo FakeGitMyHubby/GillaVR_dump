@@ -7,16 +7,12 @@ internal class UniversalRenderPipelineDebugDisplayStats
 
 	public UniversalRenderPipelineDebugDisplayStats() { }
 
-	[CompilerGenerated]
 	private bool <RegisterDebugUI>b__4_0() { }
 
-	[CompilerGenerated]
 	private void <RegisterDebugUI>b__4_1(bool value) { }
 
-	[CompilerGenerated]
 	private bool <RegisterDebugUI>b__4_2() { }
 
-	[CompilerGenerated]
 	private void <RegisterDebugUI>b__4_3(bool value) { }
 
 	public override void DisableProfilingRecorders() { }

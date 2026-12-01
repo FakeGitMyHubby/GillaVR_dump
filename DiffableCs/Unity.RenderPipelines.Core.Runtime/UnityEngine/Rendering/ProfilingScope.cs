@@ -1,6 +1,6 @@
 namespace UnityEngine.Rendering;
 
-public struct ProfilingScope : T
+public struct ProfilingScope : IEquatable<U>
 {
 
 	public ProfilingScope(ProfilingSampler sampler) { }

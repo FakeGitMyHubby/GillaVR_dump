@@ -1,7 +1,6 @@
 namespace System.Runtime.Remoting.Messaging;
 
-[ComVisible(True)]
-public interface IMethodMessage : T
+public interface IMethodMessage : IDictionary<TValue, TDictionary>
 {
 
 	public int ArgCount

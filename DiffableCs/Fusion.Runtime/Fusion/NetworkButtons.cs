@@ -1,7 +1,6 @@
 namespace Fusion;
 
-[NetworkStructWeaved(1)]
-public struct NetworkButtons : T, Action<PlayFabError>
+public struct NetworkButtons : IReadOnlyCollection<KeyValuePair<object, object>>, T
 {
 	public const int SIZE = null; //Field offset: 0x0
 	public const int WORD_COUNT = null; //Field offset: 0x0
@@ -12,22 +11,17 @@ public struct NetworkButtons : T, Action<PlayFabError>
 
 	public int Bits
 	{
-		[IsReadOnly]
 		 get { } //Length: 8
 	}
 
 	public NetworkButtons(int buttons) { }
 
-	[IsReadOnly]
 	public bool Equals(NetworkButtons other) { }
 
-	[IsReadOnly]
 	public override bool Equals(object obj) { }
 
-	[IsReadOnly]
 	public int get_Bits() { }
 
-	[IsReadOnly]
 	public override int GetHashCode() { }
 
 	public NetworkButtons GetPressed(NetworkButtons previous) { }

@@ -1,7 +1,5 @@
 namespace UnityEngine;
 
-[NativeHeader("Runtime/Mono/AssemblyFullName.h")]
-[RequiredByNativeCode(GenerateProxy = True)]
 internal struct AssemblyVersion
 {
 	public ushort major; //Field offset: 0x0

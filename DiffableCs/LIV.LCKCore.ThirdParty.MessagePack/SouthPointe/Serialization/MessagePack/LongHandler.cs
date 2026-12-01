@@ -1,6 +1,6 @@
 namespace SouthPointe.Serialization.MessagePack;
 
-public class LongHandler : T
+public class LongHandler : PlayFabRequestEvent<LinkTwitchAccountRequest>
 {
 
 	public LongHandler() { }

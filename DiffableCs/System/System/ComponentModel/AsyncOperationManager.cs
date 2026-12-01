@@ -3,7 +3,6 @@ namespace System.ComponentModel;
 public static class AsyncOperationManager
 {
 
-	[EditorBrowsable(2)]
 	public static SynchronizationContext SynchronizationContext
 	{
 		 get { } //Length: 100

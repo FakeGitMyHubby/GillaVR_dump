@@ -1,6 +1,6 @@
 namespace UnityEngine.Rendering;
 
-public struct RasterState : AlignOfHelper<UnsafeList<LODGroupData>>
+public struct RasterState : T
 {
 	public static readonly RasterState defaultValue; //Field offset: 0x0
 	private CullMode m_CullingMode; //Field offset: 0x0

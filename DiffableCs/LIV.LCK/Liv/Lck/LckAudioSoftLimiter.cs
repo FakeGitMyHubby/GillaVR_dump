@@ -1,6 +1,6 @@
 namespace Liv.Lck;
 
-internal class LckAudioSoftLimiter : T
+internal class LckAudioSoftLimiter : List<TextElement>
 {
 	private readonly float _threshold; //Field offset: 0x10
 	private readonly float _kneeWidth; //Field offset: 0x14

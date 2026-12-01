@@ -1,6 +1,6 @@
 namespace Fusion;
 
-public interface IAfterUpdate : Action<ILckResult>
+public interface IAfterUpdate : T
 {
 
 	public void AfterUpdate() { }

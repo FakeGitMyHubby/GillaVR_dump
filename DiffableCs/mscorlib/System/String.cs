@@ -1,7 +1,6 @@
 namespace System;
 
-[DefaultMember("Chars")]
-public sealed class string : T, T, T, T, T, T, K
+public sealed class string : Func<BackgroundSize, BackgroundSize, bool>, T, Func<BackgroundSize, BackgroundSize, bool>, T, Func<BackgroundSize, BackgroundSize, bool>, T, Func<byte, int, LocalVoice>
 {
 	private sealed class Kernel
 	{
@@ -57,7 +56,6 @@ public sealed class string : T, T, T, T, T, T, K
 
 	public char Chars
 	{
-		[Intrinsic]
 		 get { } //Length: 60
 	}
 
@@ -72,13 +70,10 @@ public sealed class string : T, T, T, T, T, T, K
 
 	public string(char[] value, int startIndex, int length) { }
 
-	[CLSCompliant(False)]
 	public string(char* value, int startIndex, int length) { }
 
-	[CLSCompliant(False)]
 	public string(sbyte* value, int startIndex, int length) { }
 
-	[CLSCompliant(False)]
 	public string(sbyte* value, int startIndex, int length, Encoding enc) { }
 
 	public string(char c, int count) { }
@@ -151,7 +146,7 @@ public sealed class string : T, T, T, T, T, T, K
 
 	public void CopyTo(int sourceIndex, char[] destination, int destinationIndex, int count) { }
 
-	public static string Create(int length, TState state, SpanAction<char, TState> action) { }
+	public static string Create(int length, T5 state, SpanAction<char, T5> action) { }
 
 	internal static string CreateFromChar(char c) { }
 
@@ -229,7 +224,6 @@ public sealed class string : T, T, T, T, T, T, K
 
 	private static string FormatHelper(IFormatProvider provider, string format, ParamsArray args) { }
 
-	[Intrinsic]
 	public char get_Chars(int index) { }
 
 	public int get_Length() { }
@@ -288,7 +282,6 @@ public sealed class string : T, T, T, T, T, T, K
 
 	private static bool IsCharBitSet(uint* charMap, byte value) { }
 
-	[NonVersionable]
 	public static bool IsNullOrEmpty(string value) { }
 
 	public static bool IsNullOrWhiteSpace(string value) { }
@@ -297,7 +290,7 @@ public sealed class string : T, T, T, T, T, T, K
 
 	public static string Join(string separator, IEnumerable<string> values) { }
 
-	public static string Join(string separator, IEnumerable<T> values) { }
+	public static string Join(string separator, IEnumerable<TState> values) { }
 
 	public static string Join(string separator, string[] value) { }
 

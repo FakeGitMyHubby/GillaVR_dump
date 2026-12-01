@@ -14,7 +14,6 @@ public class RoomInfo
 	protected string name; //Field offset: 0x40
 	protected int masterClientId; //Field offset: 0x48
 	protected object[] propertiesListedInLobby; //Field offset: 0x50
-	[CompilerGenerated]
 	private int <PlayerCount>k__BackingField; //Field offset: 0x58
 
 	public PhotonHashtable CustomProperties
@@ -44,9 +43,7 @@ public class RoomInfo
 
 	public int PlayerCount
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		private set { } //Length: 8
 	}
 
@@ -64,14 +61,12 @@ public class RoomInfo
 
 	public string get_Name() { }
 
-	[CompilerGenerated]
 	public int get_PlayerCount() { }
 
 	public override int GetHashCode() { }
 
 	protected internal void InternalCachePropertiesRoomInfo(PhotonHashtable propertiesToCache) { }
 
-	[CompilerGenerated]
 	private void set_PlayerCount(int value) { }
 
 	public override string ToString() { }

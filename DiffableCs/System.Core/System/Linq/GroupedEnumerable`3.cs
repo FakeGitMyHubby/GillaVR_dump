@@ -1,15 +1,15 @@
 namespace System.Linq;
 
-internal class GroupedEnumerable`3 : T, ICollection<T>
+internal class GroupedEnumerable`3 : List<PathFilter>, T
 {
-	private IEnumerable<TSource> source; //Field offset: 0x0
-	private Func<TSource, TKey> keySelector; //Field offset: 0x0
-	private Func<TSource, TElement> elementSelector; //Field offset: 0x0
-	private IEqualityComparer<TKey> comparer; //Field offset: 0x0
+	private IEnumerable<TElement> source; //Field offset: 0x0
+	private Func<TElement, TElement> keySelector; //Field offset: 0x0
+	private Func<TElement, TSource> elementSelector; //Field offset: 0x0
+	private IEqualityComparer<TElement> comparer; //Field offset: 0x0
 
-	public GroupedEnumerable`3(IEnumerable<TSource> source, Func<TSource, TKey> keySelector, Func<TSource, TElement> elementSelector, IEqualityComparer<TKey> comparer) { }
+	public GroupedEnumerable`3(IEnumerable<TElement> source, Func<TElement, TElement> keySelector, Func<TElement, TSource> elementSelector, IEqualityComparer<TElement> comparer) { }
 
-	public IEnumerator<IGrouping<TKey, TElement>> GetEnumerator() { }
+	public IEnumerator<IGrouping<TElement, TSource>> GetEnumerator() { }
 
 	private IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
 

@@ -1,6 +1,5 @@
 namespace System.Security.Cryptography;
 
-[ComVisible(True)]
 public abstract class SymmetricAlgorithm : T
 {
 	protected int BlockSizeValue; //Field offset: 0x10

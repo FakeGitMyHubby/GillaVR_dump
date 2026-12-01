@@ -18,7 +18,6 @@ public struct GPUSort
 		public BufferHandle sortBufferKeys; //Field offset: 0x0
 		public BufferHandle sortBufferValues; //Field offset: 0xC
 
-		[Obsolete("This Create signature is deprecated and will be removed in the future. Please use Create(IBaseRenderGraphBuilder) instead. #from(6000.3)")]
 		public static RenderGraphResources Create(int count, RenderGraph renderGraph, RenderGraphBuilder builder) { }
 
 		public static RenderGraphResources Create(int count, RenderGraph renderGraph, IBaseRenderGraphBuilder builder) { }

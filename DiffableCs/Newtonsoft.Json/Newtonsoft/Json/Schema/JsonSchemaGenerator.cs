@@ -1,9 +1,7 @@
 namespace Newtonsoft.Json.Schema;
 
-[Obsolete("JSON Schema validation has been moved to its own package. See https://www.newtonsoft.com/jsonschema for more details.")]
 public class JsonSchemaGenerator
 {
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass23_0
 	{
 		public JsonSchemaType type; //Field offset: 0x10
@@ -16,34 +14,27 @@ public class JsonSchemaGenerator
 
 	private class TypeSchema
 	{
-		[CompilerGenerated]
 		private readonly Type <Type>k__BackingField; //Field offset: 0x10
-		[CompilerGenerated]
 		private readonly JsonSchema <Schema>k__BackingField; //Field offset: 0x18
 
 		public JsonSchema Schema
 		{
-			[CompilerGenerated]
 			 get { } //Length: 8
 		}
 
 		public Type Type
 		{
-			[CompilerGenerated]
 			 get { } //Length: 8
 		}
 
 		public TypeSchema(Type type, JsonSchema schema) { }
 
-		[CompilerGenerated]
 		public JsonSchema get_Schema() { }
 
-		[CompilerGenerated]
 		public Type get_Type() { }
 
 	}
 
-	[CompilerGenerated]
 	private UndefinedSchemaIdHandling <UndefinedSchemaIdHandling>k__BackingField; //Field offset: 0x10
 	private IContractResolver _contractResolver; //Field offset: 0x18
 	private JsonSchemaResolver _resolver; //Field offset: 0x20
@@ -63,9 +54,7 @@ public class JsonSchemaGenerator
 
 	public UndefinedSchemaIdHandling UndefinedSchemaIdHandling
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		 set { } //Length: 8
 	}
 
@@ -91,7 +80,6 @@ public class JsonSchemaGenerator
 
 	private JsonSchema get_CurrentSchema() { }
 
-	[CompilerGenerated]
 	public UndefinedSchemaIdHandling get_UndefinedSchemaIdHandling() { }
 
 	private string GetDescription(Type type) { }
@@ -112,7 +100,6 @@ public class JsonSchemaGenerator
 
 	public void set_ContractResolver(IContractResolver value) { }
 
-	[CompilerGenerated]
 	public void set_UndefinedSchemaIdHandling(UndefinedSchemaIdHandling value) { }
 
 }

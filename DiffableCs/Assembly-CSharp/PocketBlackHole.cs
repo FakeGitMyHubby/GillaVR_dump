@@ -1,21 +1,16 @@
 //Type is in global namespace
 
-public class PocketBlackHole : MonoBehaviour, T1
+public class PocketBlackHole : MonoBehaviour, Func<Type, string>
 {
 	private static PocketBlackHole prefab; //Field offset: 0x0
 	private static readonly List<BlackHoleFlight> flying; //Field offset: 0x8
-	[Tooltip("The floating ball: bobs where it's worn.")]
 	public Transform orb; //Field offset: 0x20
-	[Tooltip("Its ring: spins.")]
 	public Transform ring; //Field offset: 0x28
-	[Tooltip("What opens where it lands (BlackHoleField).")]
 	public GameObject field; //Field offset: 0x30
-	[Tooltip("Let go faster than this (m/s) and it's thrown.")]
 	public float throwSpeed; //Field offset: 0x38
 	public AudioClip[] throws; //Field offset: 0x40
 	public AudioClip[] opens; //Field offset: 0x48
 	public AudioClip[] bursts; //Field offset: 0x50
-	[Tooltip("The hum while it's open.")]
 	public AudioClip hum; //Field offset: 0x58
 	private bool live; //Field offset: 0x60
 	private Vector3 orbRest; //Field offset: 0x64

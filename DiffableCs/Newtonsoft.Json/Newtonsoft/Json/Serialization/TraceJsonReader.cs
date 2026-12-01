@@ -1,8 +1,6 @@
 namespace Newtonsoft.Json.Serialization;
 
-[Nullable(0)]
-[NullableContext(1)]
-internal class TraceJsonReader : JsonReader, BaseRenderFunc<SMAAPassData, RasterGraphContext>
+internal class TraceJsonReader : JsonReader, T
 {
 	private readonly JsonReader _innerReader; //Field offset: 0x78
 	private readonly JsonTextWriter _textWriter; //Field offset: 0x80
@@ -39,17 +37,13 @@ internal class TraceJsonReader : JsonReader, BaseRenderFunc<SMAAPassData, Raster
 		 get { } //Length: 32
 	}
 
-	[Nullable(2)]
 	public override object Value
 	{
-		[NullableContext(2)]
 		 get { } //Length: 32
 	}
 
-	[Nullable(2)]
 	public override Type ValueType
 	{
-		[NullableContext(2)]
 		 get { } //Length: 32
 	}
 
@@ -65,10 +59,8 @@ internal class TraceJsonReader : JsonReader, BaseRenderFunc<SMAAPassData, Raster
 
 	public override JsonToken get_TokenType() { }
 
-	[NullableContext(2)]
 	public override object get_Value() { }
 
-	[NullableContext(2)]
 	public override Type get_ValueType() { }
 
 	public string GetDeserializedJsonMessage() { }
@@ -83,7 +75,6 @@ internal class TraceJsonReader : JsonReader, BaseRenderFunc<SMAAPassData, Raster
 
 	public override Nullable<bool> ReadAsBoolean() { }
 
-	[NullableContext(2)]
 	public override byte[] ReadAsBytes() { }
 
 	public override Nullable<DateTime> ReadAsDateTime() { }
@@ -96,7 +87,6 @@ internal class TraceJsonReader : JsonReader, BaseRenderFunc<SMAAPassData, Raster
 
 	public override Nullable<int> ReadAsInt32() { }
 
-	[NullableContext(2)]
 	public override string ReadAsString() { }
 
 	protected internal override void set_QuoteChar(char value) { }

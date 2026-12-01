@@ -1,10 +1,10 @@
 namespace System.Globalization;
 
-public sealed class DateTimeFormatInfo : T1, T
+public sealed class DateTimeFormatInfo : IEncoderDirect<ImageBufferNative>, T
 {
 	private struct VectorSizeHelper
 	{
-		internal Vector<T> _placeholder; //Field offset: 0x0
+		internal Vector<R> _placeholder; //Field offset: 0x0
 		internal byte _byte; //Field offset: 0x0
 
 	}

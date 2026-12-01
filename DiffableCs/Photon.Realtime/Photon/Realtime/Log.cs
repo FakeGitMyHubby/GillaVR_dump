@@ -2,7 +2,6 @@ namespace Photon.Realtime;
 
 public static class Log
 {
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass3_0`1
 	{
 		public Action<MessageType> handler; //Field offset: 0x0
@@ -42,27 +41,20 @@ public static class Log
 
 	private static string ApplyPrefixes(string msg, LogLevel lvl = null, string prefix = null) { }
 
-	[Conditional("DEBUG")]
-	[Conditional("PHOTON_LOG_DEBUG")]
 	public static void Debug(string msg, LogLevel lvl = null, string prefix = null) { }
 
 	public static void Error(string msg, LogLevel lvl = null, string prefix = null) { }
 
 	public static void Exception(Exception ex, LogLevel lvl = null, string prefix = null) { }
 
-	[Conditional("DEBUG")]
-	[Conditional("PHOTON_LOG_INFO")]
 	public static void Info(string msg, LogLevel lvl = null, string prefix = null) { }
 
-	[RuntimeInitializeOnLoadMethod]
 	private static void Init() { }
 
 	public static void Init(LogOutputOption logOutput) { }
 
 	public static void Init(Action<string> error, Action<string> warn, Action<string> info, Action<string> debug, Action<Exception, string> exception) { }
 
-	[Conditional("DEBUG")]
-	[Conditional("PHOTON_LOG_WARNING")]
 	public static void Warn(string msg, LogLevel lvl = null, string prefix = null) { }
 
 }

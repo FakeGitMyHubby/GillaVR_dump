@@ -1,6 +1,6 @@
 namespace UnityEngine.Rendering;
 
-internal class SpeedTreeWindGPUDataUpdater : IEnumerable<T>
+internal class SpeedTreeWindGPUDataUpdater : T
 {
 	private InstanceDataSystem m_InstanceDataSystem; //Field offset: 0x10
 	private InstanceCuller m_Culler; //Field offset: 0x18

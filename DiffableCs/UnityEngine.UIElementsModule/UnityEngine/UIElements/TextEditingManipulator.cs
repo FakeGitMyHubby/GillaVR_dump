@@ -37,7 +37,6 @@ internal class TextEditingManipulator
 
 	public TextEditingManipulator(TextElement textElement) { }
 
-	[CompilerGenerated]
 	private void <OnFocusInEvent>b__21_0() { }
 
 	private bool get_keyboardCanBeUsed() { }

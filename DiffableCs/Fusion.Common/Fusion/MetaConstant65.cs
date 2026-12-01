@@ -1,7 +1,6 @@
 namespace Fusion;
 
-[IsReadOnly]
-public struct MetaConstant65 : IEnumerable<ILckMonitor>
+public struct MetaConstant65 : T
 {
 
 	public int ExpectedSize

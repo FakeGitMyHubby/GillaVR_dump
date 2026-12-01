@@ -75,7 +75,6 @@ public static class RTHandles
 
 	public static void Initialize(int width, int height) { }
 
-	[Obsolete("useLegacyDynamicResControl is deprecated. Please use SetHardwareDynamicResolutionState() instead. #from(2023.3)")]
 	public static void Initialize(int width, int height, bool useLegacyDynamicResControl = null) { }
 
 	public static void Release(RTHandle rth) { }

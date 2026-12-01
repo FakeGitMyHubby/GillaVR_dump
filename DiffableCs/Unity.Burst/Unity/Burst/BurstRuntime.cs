@@ -2,7 +2,6 @@ namespace Unity.Burst;
 
 public static class BurstRuntime
 {
-	[CompilerGenerated]
 	private struct <>c__DisplayClass17_0
 	{
 		public RuntimeMethodHandle managedMethodHandle; //Field offset: 0x0
@@ -47,13 +46,10 @@ public static class BurstRuntime
 
 	internal static bool LoadAdditionalLibraryInternal(string pathToLibBurstGenerated) { }
 
-	[Preserve]
 	internal static void Log(byte* message, int logType, byte* fileName, int lineNumber) { }
 
-	[Preserve]
 	internal static void PreventRequiredAttributeStrip() { }
 
-	[Preserve]
 	internal static void RuntimeLog(byte* message, int logType, byte* fileName, int lineNumber) { }
 
 }

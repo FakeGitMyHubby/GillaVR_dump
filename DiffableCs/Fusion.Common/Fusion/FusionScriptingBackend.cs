@@ -1,6 +1,5 @@
 namespace Fusion;
 
-[Flags]
 public enum FusionScriptingBackend : int
 {
 	DotNet = null,

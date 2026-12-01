@@ -1,7 +1,6 @@
 namespace Unity.U2D.Physics;
 
-[IsReadOnly]
-public struct PhysicsHandle : IEquatable<T>
+public struct PhysicsHandle : T
 {
 	private readonly int m_Index1; //Field offset: 0x0
 	private readonly ushort m_World0; //Field offset: 0x4

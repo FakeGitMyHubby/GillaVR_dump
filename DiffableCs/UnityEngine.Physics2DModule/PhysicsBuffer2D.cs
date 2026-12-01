@@ -1,6 +1,6 @@
 //Type is in global namespace
 
-internal struct PhysicsBuffer2D : T
+internal struct PhysicsBuffer2D : PlayFabRequestEvent<RedeemAppleAppStoreInventoryItemsRequest>
 {
 	private nint m_Buffer; //Field offset: 0x0
 	private int m_Size; //Field offset: 0x8
@@ -10,10 +10,8 @@ internal struct PhysicsBuffer2D : T
 
 	public void Dispose() { }
 
-	[IsReadOnly]
-	public NativeArray<T> ToNativeArray() { }
+	public NativeArray<TValue> ToNativeArray() { }
 
-	[IsReadOnly]
 	public override string ToString() { }
 
 }

@@ -1,6 +1,6 @@
 namespace UnityEngine.Rendering;
 
-internal struct InstanceOcclusionEventDebugArray : IEnumerable<T>
+internal struct InstanceOcclusionEventDebugArray : T
 {
 	internal struct Info
 	{

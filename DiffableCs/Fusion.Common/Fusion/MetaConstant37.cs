@@ -1,7 +1,6 @@
 namespace Fusion;
 
-[IsReadOnly]
-public struct MetaConstant37 : IEnumerable<ExceptionDispatchInfo>
+public struct MetaConstant37 : T
 {
 
 	public int ExpectedSize

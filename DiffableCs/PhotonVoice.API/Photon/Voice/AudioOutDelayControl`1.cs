@@ -1,6 +1,6 @@
 namespace Photon.Voice;
 
-public abstract class AudioOutDelayControl`1 : AudioOutDelayControl, T
+public abstract class AudioOutDelayControl`1 : AudioOutDelayControl, ParallelForJobStruct<DrawCommandOutputPerBatch>
 {
 	private const int TEMPO_UP_SKIP_GROUP = null; //Field offset: 0x0
 	public const int FRAME_POOL_CAPACITY = null; //Field offset: 0x0

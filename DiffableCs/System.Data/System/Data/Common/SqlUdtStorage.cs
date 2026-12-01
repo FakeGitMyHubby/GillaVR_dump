@@ -2,7 +2,7 @@ namespace System.Data.Common;
 
 internal sealed class SqlUdtStorage : DataStorage
 {
-	private class TempAssemblyComparer : T
+	private class TempAssemblyComparer : LinkedList<SimulationItem>
 	{
 		internal static readonly IEqualityComparer<KeyValuePair<Type, XmlRootAttribute>> s_default; //Field offset: 0x0
 

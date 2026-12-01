@@ -1,7 +1,6 @@
 namespace System.Data.SqlTypes;
 
-[XmlSchemaProvider("GetXsdType")]
-public sealed class SqlXml : T, FixedList64Bytes<T>
+public sealed class SqlXml : LinkedList<SimulationItem>, T
 {
 	private static readonly Func<Stream, XmlReaderSettings, XmlParserContext, XmlReader> s_sqlReaderDelegate; //Field offset: 0x0
 	private static readonly XmlReaderSettings s_defaultXmlReaderSettings; //Field offset: 0x8

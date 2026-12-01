@@ -1,7 +1,6 @@
 namespace Fusion;
 
-[IsReadOnly]
-public struct MetaConstant45 : IEnumerable<FilterFunction>
+public struct MetaConstant45 : T
 {
 
 	public int ExpectedSize

@@ -1,13 +1,7 @@
 namespace System.Data;
 
-[DefaultEvent("RowChanging")]
-[DefaultProperty("TableName")]
-[DesignTimeVisible(False)]
-[ToolboxItem(False)]
-[XmlSchemaProvider("GetDataTableSchema")]
-public class DataTable : MarshalByValueComponent, Entry<ValueTuple<Type, ScopeTransitionType>, List<ClassAutoCleanup>>, T, Entry<ValueTuple<__Canon, float>, __Canon>, T, Entry<ValueTuple<__Canon, __Canon>, __Canon>
+public class DataTable : MarshalByValueComponent, T, LckResult<uint>, T, LevelMeter<short>, T
 {
-	[CompilerGenerated]
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
@@ -121,14 +115,11 @@ public class DataTable : MarshalByValueComponent, Entry<ValueTuple<Type, ScopeTr
 		 set { } //Length: 160
 	}
 
-	[Browsable(False)]
-	[DesignerSerializationVisibility(0)]
 	public DataRelationCollection ChildRelations
 	{
 		 get { } //Length: 124
 	}
 
-	[DesignerSerializationVisibility(2)]
 	public DataColumnCollection Columns
 	{
 		 get { } //Length: 8
@@ -139,20 +130,16 @@ public class DataTable : MarshalByValueComponent, Entry<ValueTuple<Type, ScopeTr
 		 get { } //Length: 80
 	}
 
-	[DesignerSerializationVisibility(2)]
 	public ConstraintCollection Constraints
 	{
 		 get { } //Length: 8
 	}
 
-	[Browsable(False)]
-	[DesignerSerializationVisibility(0)]
 	public DataSet DataSet
 	{
 		 get { } //Length: 8
 	}
 
-	[Browsable(False)]
 	public DataView DefaultView
 	{
 		 get { } //Length: 224
@@ -180,7 +167,6 @@ public class DataTable : MarshalByValueComponent, Entry<ValueTuple<Type, ScopeTr
 		 set { } //Length: 68
 	}
 
-	[Browsable(False)]
 	public PropertyCollection ExtendedProperties
 	{
 		 get { } //Length: 112
@@ -191,7 +177,6 @@ public class DataTable : MarshalByValueComponent, Entry<ValueTuple<Type, ScopeTr
 		 get { } //Length: 160
 	}
 
-	[Browsable(False)]
 	public bool IsInitialized
 	{
 		 get { } //Length: 16
@@ -202,7 +187,6 @@ public class DataTable : MarshalByValueComponent, Entry<ValueTuple<Type, ScopeTr
 		 get { } //Length: 176
 	}
 
-	[DebuggerBrowsable(0)]
 	internal List<Index> LiveIndexes
 	{
 		 get { } //Length: 172
@@ -226,7 +210,6 @@ public class DataTable : MarshalByValueComponent, Entry<ValueTuple<Type, ScopeTr
 		 set { } //Length: 8
 	}
 
-	[DefaultValue(50)]
 	public int MinimumCapacity
 	{
 		 get { } //Length: 24
@@ -265,21 +248,17 @@ public class DataTable : MarshalByValueComponent, Entry<ValueTuple<Type, ScopeTr
 		 get { } //Length: 8
 	}
 
-	[Browsable(False)]
-	[DesignerSerializationVisibility(0)]
 	public DataRelationCollection ParentRelations
 	{
 		 get { } //Length: 124
 	}
 
-	[DefaultValue(null)]
 	public string Prefix
 	{
 		 get { } //Length: 8
 		 set { } //Length: 348
 	}
 
-	[TypeConverter(typeof(PrimaryKeyTypeConverter))]
 	public DataColumn[] PrimaryKey
 	{
 		 get { } //Length: 156
@@ -291,7 +270,6 @@ public class DataTable : MarshalByValueComponent, Entry<ValueTuple<Type, ScopeTr
 		 get { } //Length: 24
 	}
 
-	[DefaultValue(0)]
 	public SerializationFormat RemotingFormat
 	{
 		 get { } //Length: 8
@@ -303,7 +281,6 @@ public class DataTable : MarshalByValueComponent, Entry<ValueTuple<Type, ScopeTr
 		 get { } //Length: 116
 	}
 
-	[Browsable(False)]
 	public DataRowCollection Rows
 	{
 		 get { } //Length: 8
@@ -319,8 +296,6 @@ public class DataTable : MarshalByValueComponent, Entry<ValueTuple<Type, ScopeTr
 		 get { } //Length: 772
 	}
 
-	[Browsable(False)]
-	[DesignerSerializationVisibility(0)]
 	public override ISite Site
 	{
 		 get { } //Length: 8
@@ -338,8 +313,6 @@ public class DataTable : MarshalByValueComponent, Entry<ValueTuple<Type, ScopeTr
 		 get { } //Length: 8
 	}
 
-	[DefaultValue(null)]
-	[RefreshProperties(1)]
 	public string TableName
 	{
 		 get { } //Length: 8

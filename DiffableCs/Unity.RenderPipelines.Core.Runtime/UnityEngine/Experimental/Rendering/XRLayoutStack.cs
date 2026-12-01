@@ -1,6 +1,6 @@
 namespace UnityEngine.Experimental.Rendering;
 
-internal class XRLayoutStack : T
+internal class XRLayoutStack : IEquatable<T>
 {
 	private readonly Stack<XRLayout> m_Stack; //Field offset: 0x10
 

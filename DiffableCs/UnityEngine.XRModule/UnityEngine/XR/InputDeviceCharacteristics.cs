@@ -1,6 +1,5 @@
 namespace UnityEngine.XR;
 
-[Flags]
 public enum InputDeviceCharacteristics : uint
 {
 	None = null,

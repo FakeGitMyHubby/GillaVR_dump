@@ -1,6 +1,6 @@
 namespace Fusion;
 
-public class NetworkObjectSortKeyComparer : T
+public class NetworkObjectSortKeyComparer : IStyleValue<Color>
 {
 	public static readonly NetworkObjectSortKeyComparer Instance; //Field offset: 0x0
 

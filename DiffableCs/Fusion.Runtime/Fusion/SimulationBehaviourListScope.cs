@@ -1,6 +1,6 @@
 namespace Fusion;
 
-public struct SimulationBehaviourListScope : Action<InputUpdateType>
+public struct SimulationBehaviourListScope : T
 {
 	private BehaviourList _list; //Field offset: 0x0
 

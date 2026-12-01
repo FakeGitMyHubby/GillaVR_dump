@@ -8,7 +8,6 @@ public interface IProbeVolumeEnabledRenderPipeline
 		 get { } //Length: 0
 	}
 
-	[Obsolete("This field is no longer necessary. #from(2023.3)")]
 	public ProbeVolumeSceneData probeVolumeSceneData
 	{
 		 get { } //Length: 0

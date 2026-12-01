@@ -1,7 +1,5 @@
 namespace UnityEngine;
 
-[NativeHeader("Modules/Audio/Public/AudioReverbZone.h")]
-[RequireComponent(typeof(Transform))]
 public sealed class AudioReverbZone : Behaviour
 {
 

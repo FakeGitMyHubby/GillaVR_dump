@@ -15,9 +15,7 @@ public struct FrameBuffer
 	private GCHandle gcHandle; //Field offset: 0x20
 	private nint ptr; //Field offset: 0x28
 	private bool pinned; //Field offset: 0x30
-	[CompilerGenerated]
 	private readonly FrameFlags <Flags>k__BackingField; //Field offset: 0x31
-	[CompilerGenerated]
 	private readonly byte <FrameNum>k__BackingField; //Field offset: 0x32
 
 	public byte[] Array
@@ -27,15 +25,11 @@ public struct FrameBuffer
 
 	public FrameFlags Flags
 	{
-		[CompilerGenerated]
-		[IsReadOnly]
 		 get { } //Length: 8
 	}
 
 	public byte FrameNum
 	{
-		[CompilerGenerated]
-		[IsReadOnly]
 		 get { } //Length: 8
 	}
 
@@ -81,12 +75,8 @@ public struct FrameBuffer
 
 	public byte[] get_Array() { }
 
-	[CompilerGenerated]
-	[IsReadOnly]
 	public FrameFlags get_Flags() { }
 
-	[CompilerGenerated]
-	[IsReadOnly]
 	public byte get_FrameNum() { }
 
 	public bool get_IsConfig() { }

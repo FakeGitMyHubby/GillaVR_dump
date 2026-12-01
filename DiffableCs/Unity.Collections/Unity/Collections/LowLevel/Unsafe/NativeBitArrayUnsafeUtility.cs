@@ -1,6 +1,5 @@
 namespace Unity.Collections.LowLevel.Unsafe;
 
-[GenerateTestsForBurstCompatibility]
 public static class NativeBitArrayUnsafeUtility
 {
 

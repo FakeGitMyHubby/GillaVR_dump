@@ -2,7 +2,6 @@ namespace TMPro;
 
 public static class TMP_MaterialManager
 {
-	[CompilerGenerated]
 	private sealed class <>c
 	{
 		public static readonly <>c<T> <>9; //Field offset: 0x0
@@ -15,7 +14,6 @@ public static class TMP_MaterialManager
 
 	}
 
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass11_0
 	{
 		public Material stencilMaterial; //Field offset: 0x10
@@ -26,7 +24,6 @@ public static class TMP_MaterialManager
 
 	}
 
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass12_0
 	{
 		public Material stencilMaterial; //Field offset: 0x10
@@ -37,7 +34,6 @@ public static class TMP_MaterialManager
 
 	}
 
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass13_0
 	{
 		public Material baseMaterial; //Field offset: 0x10

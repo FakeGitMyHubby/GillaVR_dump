@@ -2,7 +2,7 @@ namespace Oculus.Platform;
 
 public sealed class Core
 {
-	private struct <<AsyncInitialize>b__0>d : T
+	private struct <<AsyncInitialize>b__0>d : NativeArray<T>
 	{
 		public int <>1__state; //Field offset: 0x0
 		public AsyncTaskMethodBuilder <>t__builder; //Field offset: 0x8
@@ -12,12 +12,10 @@ public sealed class Core
 
 		private void MoveNext() { }
 
-		[DebuggerHidden]
 		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
-	[CompilerGenerated]
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
@@ -34,7 +32,6 @@ public sealed class Core
 
 	}
 
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass4_0
 	{
 		private sealed class RequestCallback`1 : RequestCallback
@@ -55,12 +52,10 @@ public sealed class Core
 
 		public <>c__DisplayClass4_0() { }
 
-		[AsyncStateMachine(typeof(<<AsyncInitialize>b__0>d))]
 		internal Task <AsyncInitialize>b__0() { }
 
 	}
 
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass4_1
 	{
 		public Message<PlatformInitialize> message; //Field offset: 0x10
@@ -72,10 +67,9 @@ public sealed class Core
 
 	}
 
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass5_0
 	{
-		private struct <<AsyncInitialize>b__0>d : IEnumerable<KeyValuePair<TKey, TValue>>
+		private struct <<AsyncInitialize>b__0>d : T
 		{
 			public int <>1__state; //Field offset: 0x0
 			public AsyncTaskMethodBuilder <>t__builder; //Field offset: 0x8
@@ -85,7 +79,6 @@ public sealed class Core
 
 			private void MoveNext() { }
 
-			[DebuggerHidden]
 			private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 		}
@@ -98,7 +91,6 @@ public sealed class Core
 
 		public <>c__DisplayClass5_0() { }
 
-		[AsyncStateMachine(typeof(<<AsyncInitialize>b__0>d))]
 		internal Task <AsyncInitialize>b__0() { }
 
 	}

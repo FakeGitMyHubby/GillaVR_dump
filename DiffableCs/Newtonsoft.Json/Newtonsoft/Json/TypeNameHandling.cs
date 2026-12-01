@@ -1,6 +1,5 @@
 namespace Newtonsoft.Json;
 
-[Flags]
 public enum TypeNameHandling : int
 {
 	None = null,

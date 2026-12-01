@@ -13,12 +13,9 @@ public class RTHandle
 	internal string m_Name; //Field offset: 0x58
 	internal bool m_UseCustomHandleScales; //Field offset: 0x60
 	internal RTHandleProperties m_CustomHandleProperties; //Field offset: 0x64
-	[CompilerGenerated]
 	private Vector2 <scaleFactor>k__BackingField; //Field offset: 0x94
 	internal ScaleFunc scaleFunc; //Field offset: 0xA0
-	[CompilerGenerated]
 	private bool <useScaling>k__BackingField; //Field offset: 0xA8
-	[CompilerGenerated]
 	private Vector2Int <referenceSize>k__BackingField; //Field offset: 0xAC
 
 	public Texture externalTexture
@@ -43,9 +40,7 @@ public class RTHandle
 
 	public Vector2Int referenceSize
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		internal set { } //Length: 8
 	}
 
@@ -61,17 +56,13 @@ public class RTHandle
 
 	public Vector2 scaleFactor
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		internal set { } //Length: 8
 	}
 
 	public bool useScaling
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		internal set { } //Length: 8
 	}
 
@@ -89,20 +80,16 @@ public class RTHandle
 
 	public RenderTargetIdentifier get_nameID() { }
 
-	[CompilerGenerated]
 	public Vector2Int get_referenceSize() { }
 
 	public RenderTexture get_rt() { }
 
 	public RTHandleProperties get_rtHandleProperties() { }
 
-	[CompilerGenerated]
 	public Vector2 get_scaleFactor() { }
 
-	[CompilerGenerated]
 	public bool get_useScaling() { }
 
-	[Obsolete("GetInstanceID() is obsolete, use GetUniqueID() instead.", True)]
 	public int GetInstanceID() { }
 
 	public Vector2Int GetScaledSize() { }
@@ -119,13 +106,10 @@ public class RTHandle
 
 	public void Release() { }
 
-	[CompilerGenerated]
 	internal void set_referenceSize(Vector2Int value) { }
 
-	[CompilerGenerated]
 	internal void set_scaleFactor(Vector2 value) { }
 
-	[CompilerGenerated]
 	internal void set_useScaling(bool value) { }
 
 	public void SetCustomHandleProperties(in RTHandleProperties properties) { }

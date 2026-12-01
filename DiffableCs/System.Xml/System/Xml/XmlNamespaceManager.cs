@@ -1,9 +1,8 @@
 namespace System.Xml;
 
-public class XmlNamespaceManager : T, Action<DeleteGoogleResponse>
+public class XmlNamespaceManager : INamedProperties<Color>, T
 {
-	[CompilerGenerated]
-	private struct <GetNonFileStreamAsync>d__5 : Action<DeleteFilesResponse>
+	private struct <GetNonFileStreamAsync>d__5 : T
 	{
 		public int <>1__state; //Field offset: 0x0
 		public AsyncTaskMethodBuilder<Stream> <>t__builder; //Field offset: 0x8
@@ -17,7 +16,6 @@ public class XmlNamespaceManager : T, Action<DeleteGoogleResponse>
 
 		private void MoveNext() { }
 
-		[DebuggerHidden]
 		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}

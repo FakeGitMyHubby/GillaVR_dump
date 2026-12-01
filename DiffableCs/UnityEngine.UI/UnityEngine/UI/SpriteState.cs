@@ -1,15 +1,10 @@
 namespace UnityEngine.UI;
 
-public struct SpriteState : T
+public struct SpriteState : Message<ProductList>
 {
-	[SerializeField]
 	private Sprite m_HighlightedSprite; //Field offset: 0x0
-	[SerializeField]
 	private Sprite m_PressedSprite; //Field offset: 0x8
-	[FormerlySerializedAs("m_HighlightedSprite")]
-	[SerializeField]
 	private Sprite m_SelectedSprite; //Field offset: 0x10
-	[SerializeField]
 	private Sprite m_DisabledSprite; //Field offset: 0x18
 
 	public Sprite disabledSprite

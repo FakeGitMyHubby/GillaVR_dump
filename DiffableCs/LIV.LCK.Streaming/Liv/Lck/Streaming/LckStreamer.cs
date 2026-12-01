@@ -1,8 +1,7 @@
 namespace Liv.Lck.Streaming;
 
-internal class LckStreamer : T, IEquatable<ManipulatorActivationFilter>, T
+internal class LckStreamer : PlayFabRequestEvent<RemoveContactEmailRequest>, T, PlayFabRequestEvent<RemoveFriendRequest>
 {
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass26_0
 	{
 		public LckStreamer <>4__this; //Field offset: 0x10
@@ -15,8 +14,7 @@ internal class LckStreamer : T, IEquatable<ManipulatorActivationFilter>, T
 
 	}
 
-	[CompilerGenerated]
-	private struct <StartNativeStreamerAsync>d__26 : T
+	private struct <StartNativeStreamerAsync>d__26 : PlayFabRequestEvent<RegisterPlayFabUserRequest>
 	{
 		public int <>1__state; //Field offset: 0x0
 		public AsyncTaskMethodBuilder<LckResult> <>t__builder; //Field offset: 0x8
@@ -27,13 +25,11 @@ internal class LckStreamer : T, IEquatable<ManipulatorActivationFilter>, T
 
 		private void MoveNext() { }
 
-		[DebuggerHidden]
 		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
-	[CompilerGenerated]
-	private struct <StartStreamingAsync>d__27 : IEquatable<IntVec4>
+	private struct <StartStreamingAsync>d__27 : T
 	{
 		public int <>1__state; //Field offset: 0x0
 		public AsyncTaskMethodBuilder <>t__builder; //Field offset: 0x8
@@ -44,13 +40,11 @@ internal class LckStreamer : T, IEquatable<ManipulatorActivationFilter>, T
 
 		private void MoveNext() { }
 
-		[DebuggerHidden]
 		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
-	[CompilerGenerated]
-	private struct <StopNativeStreamerAsync>d__28 : T
+	private struct <StopNativeStreamerAsync>d__28 : PlayFabRequestEvent<RegisterQueuedFunctionRequest>
 	{
 		public int <>1__state; //Field offset: 0x0
 		public AsyncTaskMethodBuilder<LckResult> <>t__builder; //Field offset: 0x8
@@ -59,7 +53,6 @@ internal class LckStreamer : T, IEquatable<ManipulatorActivationFilter>, T
 
 		private void MoveNext() { }
 
-		[DebuggerHidden]
 		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
@@ -86,14 +79,11 @@ internal class LckStreamer : T, IEquatable<ManipulatorActivationFilter>, T
 	private CameraTrackDescriptor _currentStreamDescriptor; //Field offset: 0x48
 	private LckEncodedPacketHandler _streamingPacketHandler; //Field offset: 0x60
 	private Dictionary<string, object> _streamingTelemetryContext; //Field offset: 0x78
-	[CompilerGenerated]
 	private LckCaptureState <CurrentCaptureState>k__BackingField; //Field offset: 0x80
 
 	public LckCaptureState CurrentCaptureState
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		private set { } //Length: 8
 	}
 
@@ -109,12 +99,10 @@ internal class LckStreamer : T, IEquatable<ManipulatorActivationFilter>, T
 
 	public LckStreamer(ILckNativeStreamingService nativeStreamingService, ILckEncoder encoder, ILckOutputConfigurer outputConfigurer, ILckEventBus eventBus, ILckTelemetryClient telemetryClient, ILckTelemetryContextProvider telemetryContextProvider) { }
 
-	[CompilerGenerated]
 	private LckResult <StopNativeStreamerAsync>b__28_0() { }
 
 	public void Dispose() { }
 
-	[CompilerGenerated]
 	public LckCaptureState get_CurrentCaptureState() { }
 
 	private float get_CurrentStreamDurationSeconds() { }
@@ -129,27 +117,22 @@ internal class LckStreamer : T, IEquatable<ManipulatorActivationFilter>, T
 
 	private void OnEncoderStopped(EncoderStoppedEvent encoderStoppedEvent) { }
 
-	[CompilerGenerated]
 	private void set_CurrentCaptureState(LckCaptureState value) { }
 
 	public void SetLogLevel(LogLevel logLevel) { }
 
 	private LckResult SetUpNativeStreamer() { }
 
-	[AsyncStateMachine(typeof(<StartNativeStreamerAsync>d__26))]
 	private Task<LckResult> StartNativeStreamerAsync(int width, int height) { }
 
 	public LckResult StartStreaming() { }
 
-	[AsyncStateMachine(typeof(<StartStreamingAsync>d__27))]
 	private Task StartStreamingAsync() { }
 
-	[AsyncStateMachine(typeof(<StopNativeStreamerAsync>d__28))]
 	private Task<LckResult> StopNativeStreamerAsync() { }
 
 	public LckResult StopStreaming(StopReason stopReason) { }
 
-	[AsyncStateMachine(typeof(<StopStreamingAsync>d__29))]
 	private Task StopStreamingAsync(StopReason stopReason) { }
 
 	private void TriggerStreamingStartedEvent(LckResult result) { }

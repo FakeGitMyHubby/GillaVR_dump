@@ -2,7 +2,6 @@ namespace UnityEngine.Rendering;
 
 public static class HashSetPool`1
 {
-	[CompilerGenerated]
 	private sealed class <>c
 	{
 		public static readonly <>c<T> <>9; //Field offset: 0x0

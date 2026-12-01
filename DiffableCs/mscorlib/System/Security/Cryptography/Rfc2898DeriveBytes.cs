@@ -12,12 +12,10 @@ public class Rfc2898DeriveBytes : DeriveBytes
 	private uint _block; //Field offset: 0x40
 	private int _startIndex; //Field offset: 0x44
 	private int _endIndex; //Field offset: 0x48
-	[CompilerGenerated]
 	private readonly HashAlgorithmName <HashAlgorithm>k__BackingField; //Field offset: 0x50
 
 	public HashAlgorithmName HashAlgorithm
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
 	}
 
@@ -55,7 +53,6 @@ public class Rfc2898DeriveBytes : DeriveBytes
 
 	private byte[] Func() { }
 
-	[CompilerGenerated]
 	public HashAlgorithmName get_HashAlgorithm() { }
 
 	public int get_IterationCount() { }

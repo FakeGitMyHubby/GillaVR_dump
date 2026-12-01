@@ -2,7 +2,6 @@ namespace System.IO;
 
 public class StreamReader : TextReader
 {
-	[CompilerGenerated]
 	private struct <ReadAsyncInternal>d__66 : T
 	{
 		public int <>1__state; //Field offset: 0x0
@@ -21,7 +20,6 @@ public class StreamReader : TextReader
 
 		private void MoveNext() { }
 
-		[DebuggerHidden]
 		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
@@ -165,14 +163,12 @@ public class StreamReader : TextReader
 
 	public override Task<int> ReadAsync(char[] buffer, int index, int count) { }
 
-	[AsyncStateMachine(typeof(<ReadAsyncInternal>d__66))]
 	internal override ValueTask<int> ReadAsyncInternal(Memory<char> buffer, CancellationToken cancellationToken) { }
 
 	internal virtual int ReadBuffer() { }
 
 	private int ReadBuffer(Span<char> userBuffer, out bool readToUserBuffer) { }
 
-	[AsyncStateMachine(typeof(<ReadBufferAsync>d__69))]
 	private Task<int> ReadBufferAsync() { }
 
 	public override string ReadLine() { }

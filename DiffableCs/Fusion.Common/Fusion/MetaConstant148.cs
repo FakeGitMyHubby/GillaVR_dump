@@ -1,7 +1,6 @@
 namespace Fusion;
 
-[IsReadOnly]
-public struct MetaConstant148 : T
+public struct MetaConstant148 : Nullable<MonoSslPolicyErrors>
 {
 
 	public int ExpectedSize

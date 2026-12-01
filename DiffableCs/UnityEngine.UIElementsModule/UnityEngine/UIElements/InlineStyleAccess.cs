@@ -1,34 +1,28 @@
 namespace UnityEngine.UIElements;
 
-internal class InlineStyleAccess : StyleValueCollection, T2
+internal class InlineStyleAccess : StyleValueCollection, IEnumerator<TResult>
 {
 	internal class PropertyBag
 	{
 		private class FontProperty
 		{
-			[CompilerGenerated]
 			private readonly string <Name>k__BackingField; //Field offset: 0x18
-			[CompilerGenerated]
 			private readonly bool <IsReadOnly>k__BackingField; //Field offset: 0x20
 
 			public override bool IsReadOnly
 			{
-				[CompilerGenerated]
 				 get { } //Length: 8
 			}
 
 			public override string Name
 			{
-				[CompilerGenerated]
 				 get { } //Length: 8
 			}
 
 			public FontProperty() { }
 
-			[CompilerGenerated]
 			public override bool get_IsReadOnly() { }
 
-			[CompilerGenerated]
 			public override string get_Name() { }
 
 			public override Font GetValue(ref FontDefinition container) { }
@@ -39,7 +33,6 @@ internal class InlineStyleAccess : StyleValueCollection, T2
 
 		internal class PropertyBag
 		{
-			[CompilerGenerated]
 			private sealed class <>c
 			{
 				public static readonly <>c <>9; //Field offset: 0x0
@@ -131,7 +124,6 @@ internal class InlineStyleAccess : StyleValueCollection, T2
 
 	private static StylePropertyReader s_StylePropertyReader; //Field offset: 0x0
 	private List<StyleValueManaged> m_ValuesManaged; //Field offset: 0x18
-	[CompilerGenerated]
 	private VisualElement <ve>k__BackingField; //Field offset: 0x20
 	private bool m_HasInlineCursor; //Field offset: 0x28
 	private StyleCursor m_InlineCursor; //Field offset: 0x30
@@ -686,9 +678,7 @@ internal class InlineStyleAccess : StyleValueCollection, T2
 
 	private VisualElement ve
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		 set { } //Length: 8
 	}
 
@@ -722,7 +712,6 @@ internal class InlineStyleAccess : StyleValueCollection, T2
 
 	public InlineRule get_inlineRule() { }
 
-	[CompilerGenerated]
 	private VisualElement get_ve() { }
 
 	private StyleBackground GetStyleBackground(StylePropertyId id) { }
@@ -739,7 +728,6 @@ internal class InlineStyleAccess : StyleValueCollection, T2
 
 	private bool RemoveInlineStyle(StylePropertyId id) { }
 
-	[CompilerGenerated]
 	private void set_ve(VisualElement value) { }
 
 	private bool SetInlineBackgroundSize(StyleBackgroundSize inlineValue) { }

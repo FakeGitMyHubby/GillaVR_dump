@@ -1,7 +1,5 @@
 namespace UnityEngine.UI;
 
-[AddComponentMenu("Layout/Vertical Layout Group", 151)]
-[UGUIHelpURL("VerticalLayoutGroup")]
 public class VerticalLayoutGroup : HorizontalOrVerticalLayoutGroup
 {
 

@@ -1,6 +1,5 @@
 namespace UnityEngine;
 
-[NativeHeader("Runtime/Scripting/TextAsset.h")]
 public class TextAsset : Object
 {
 	internal enum CreateOptions : int

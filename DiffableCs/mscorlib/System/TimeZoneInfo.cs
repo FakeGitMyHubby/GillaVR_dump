@@ -1,9 +1,7 @@
 namespace System;
 
-[TypeForwardedFrom("System.Core, Version=2.0.5.0, Culture=Neutral, PublicKeyToken=7cec85d7bea7798e")]
-public sealed class TimeZoneInfo : T, TSize, T
+public sealed class TimeZoneInfo : T, Func<InputControl, InputEventPtr, float>, T
 {
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass16_0
 	{
 		public string localtimeFilePath; //Field offset: 0x10
@@ -19,7 +17,7 @@ public sealed class TimeZoneInfo : T, TSize, T
 
 	}
 
-	public sealed class AdjustmentRule : T, T, T
+	public sealed class AdjustmentRule : T, Func<CallSite, object, object>, T
 	{
 		private readonly DateTime _dateStart; //Field offset: 0x10
 		private readonly DateTime _dateEnd; //Field offset: 0x18
@@ -135,8 +133,7 @@ public sealed class TimeZoneInfo : T, TSize, T
 
 	}
 
-	[IsReadOnly]
-	public struct TransitionTime : T, T, TSize
+	public struct TransitionTime : Func<Color, Color, bool>, T, Func<Color, Color, bool>
 	{
 		private readonly DateTime _timeOfDay; //Field offset: 0x0
 		private readonly byte _month; //Field offset: 0x8

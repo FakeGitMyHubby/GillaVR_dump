@@ -1,6 +1,6 @@
 namespace UnityEngine.Rendering;
 
-internal struct DrawKey : IEnumerable<T>
+internal struct DrawKey : T
 {
 	public EntityId transparentInstanceID; //Field offset: 0x0
 	public BatchMeshID meshID; //Field offset: 0x8

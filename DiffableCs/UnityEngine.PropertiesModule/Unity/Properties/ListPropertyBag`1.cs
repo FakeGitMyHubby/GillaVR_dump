@@ -12,9 +12,9 @@ public class ListPropertyBag`1
 
 	protected override InstantiationKind get_InstantiationKind() { }
 
-	protected override List<TElement> Instantiate() { }
+	protected override List<TKey> Instantiate() { }
 
-	protected override List<TElement> InstantiateWithCount(int count) { }
+	protected override List<TKey> InstantiateWithCount(int count) { }
 
 }
 

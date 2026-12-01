@@ -2,7 +2,6 @@ namespace PlayFab.Internal;
 
 public class PlayFabHttp
 {
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass23_0`1
 	{
 		public CallRequestContainer reqContainer; //Field offset: 0x0
@@ -17,8 +16,7 @@ public class PlayFabHttp
 
 	}
 
-	[CompilerGenerated]
-	private sealed class <RegisterLogger>d__23 : Action<GetLeaderboardAroundPlayerResult>, T, Action<GetLeaderboardDefinitionResponse>
+	private sealed class <RegisterLogger>d__23 : T, IObservable<TValue>, T
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -26,31 +24,24 @@ public class PlayFabHttp
 
 		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
-			[DebuggerHidden]
 			 get { } //Length: 8
 		}
 
 		private object System.Collections.IEnumerator.Current
 		{
-			[DebuggerHidden]
 			 get { } //Length: 8
 		}
 
-		[DebuggerHidden]
 		public <RegisterLogger>d__23(int <>1__state) { }
 
 		private bool MoveNext() { }
 
-		[DebuggerHidden]
 		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
-		[DebuggerHidden]
 		private object System.Collections.IEnumerator.get_Current() { }
 
-		[DebuggerHidden]
 		private void System.Collections.IEnumerator.Reset() { }
 
-		[DebuggerHidden]
 		private void System.IDisposable.Dispose() { }
 
 	}
@@ -73,19 +64,17 @@ public class PlayFabHttp
 
 		public ApiProcessingEvent`1(object object, nint method) { }
 
-		public virtual IAsyncResult BeginInvoke(TEventArgs e, AsyncCallback callback, object object) { }
+		public virtual IAsyncResult BeginInvoke(TResult e, AsyncCallback callback, object object) { }
 
 		public virtual void EndInvoke(IAsyncResult result) { }
 
-		public virtual void Invoke(TEventArgs e) { }
+		public virtual void Invoke(TResult e) { }
 
 	}
 
 	private static List<CallRequestContainer> _apiCallQueue; //Field offset: 0x0
 	private const float delayBetweenBatches = null; //Field offset: 0x0
-	[CompilerGenerated]
 	private static ApiProcessingEvent<ApiProcessingEventArgs> ApiProcessingEventHandler; //Field offset: 0x8
-	[CompilerGenerated]
 	private static ApiProcessErrorEvent ApiProcessingErrorEventHandler; //Field offset: 0x10
 	public static readonly Dictionary<string, string> GlobalHeaderInjection; //Field offset: 0x18
 	private static IPlayFabLogger _logger; //Field offset: 0x20
@@ -95,17 +84,13 @@ public class PlayFabHttp
 
 	public static event ApiProcessErrorEvent ApiProcessingErrorEventHandler
 	{
-		[CompilerGenerated]
 		 add { } //Length: 220
-		[CompilerGenerated]
 		 remove { } //Length: 220
 	}
 
 	public static event ApiProcessingEvent<ApiProcessingEventArgs> ApiProcessingEventHandler
 	{
-		[CompilerGenerated]
 		 add { } //Length: 244
-		[CompilerGenerated]
 		 remove { } //Length: 244
 	}
 
@@ -115,10 +100,8 @@ public class PlayFabHttp
 
 	public PlayFabHttp() { }
 
-	[CompilerGenerated]
 	public static void add_ApiProcessingErrorEventHandler(ApiProcessErrorEvent value) { }
 
-	[CompilerGenerated]
 	public static void add_ApiProcessingEventHandler(ApiProcessingEvent<ApiProcessingEventArgs> value) { }
 
 	public static void ClearAllEvents() { }
@@ -137,9 +120,9 @@ public class PlayFabHttp
 
 	public void InjectInUnityThread(IEnumerator x) { }
 
-	protected internal static void MakeApiCall(string apiEndpoint, PlayFabRequestCommon request, AuthType authType, Action<TResult> resultCallback, Action<PlayFabError> errorCallback, object customData = null, Dictionary<string, string> extraHeaders = null, PlayFabAuthenticationContext authenticationContext = null, PlayFabApiSettings apiSettings = null, IPlayFabInstanceApi instanceApi = null) { }
+	protected internal static void MakeApiCall(string apiEndpoint, PlayFabRequestCommon request, AuthType authType, Action<TKey> resultCallback, Action<PlayFabError> errorCallback, object customData = null, Dictionary<string, string> extraHeaders = null, PlayFabAuthenticationContext authenticationContext = null, PlayFabApiSettings apiSettings = null, IPlayFabInstanceApi instanceApi = null) { }
 
-	protected internal static void MakeApiCallWithFullUri(string fullUri, PlayFabRequestCommon request, AuthType authType, Action<TResult> resultCallback, Action<PlayFabError> errorCallback, object customData = null, Dictionary<string, string> extraHeaders = null, PlayFabAuthenticationContext authenticationContext = null, PlayFabApiSettings apiSettings = null, IPlayFabInstanceApi instanceApi = null) { }
+	protected internal static void MakeApiCallWithFullUri(string fullUri, PlayFabRequestCommon request, AuthType authType, Action<TValue> resultCallback, Action<PlayFabError> errorCallback, object customData = null, Dictionary<string, string> extraHeaders = null, PlayFabAuthenticationContext authenticationContext = null, PlayFabApiSettings apiSettings = null, IPlayFabInstanceApi instanceApi = null) { }
 
 	public void OnApplicationFocus(bool isFocused) { }
 
@@ -153,17 +136,14 @@ public class PlayFabHttp
 
 	internal void OnPlayFabApiResult(CallRequestContainer reqContainer) { }
 
-	[CompilerGenerated]
 	public static void remove_ApiProcessingErrorEventHandler(ApiProcessErrorEvent value) { }
 
-	[CompilerGenerated]
 	public static void remove_ApiProcessingEventHandler(ApiProcessingEvent<ApiProcessingEventArgs> value) { }
 
 	protected internal static void SendErrorEvent(PlayFabRequestCommon request, PlayFabError error) { }
 
 	protected internal static void SendEvent(string apiEndpoint, PlayFabRequestCommon request, PlayFabResultCommon result, ApiProcessingEventType eventType) { }
 
-	[IteratorStateMachine(typeof(<SendScreenTimeEvents>d__17))]
 	private static IEnumerator SendScreenTimeEvents(float secondsBetweenBatches) { }
 
 	public static void SimpleGetCall(string fullUrl, Action<byte[]> successCallback, Action<string> errorCallback) { }

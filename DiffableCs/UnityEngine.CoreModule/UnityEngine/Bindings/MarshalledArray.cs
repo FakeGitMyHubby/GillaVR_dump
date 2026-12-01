@@ -1,7 +1,5 @@
 namespace UnityEngine.Bindings;
 
-[Il2CppEagerStaticClassConstruction]
-[VisibleToOtherModules]
 internal struct MarshalledArray
 {
 	internal struct TransformParallelForLoopStruct`1
@@ -35,7 +33,6 @@ internal struct MarshalledArray
 
 		public static void Execute(ref T jobData, nint jobData2, nint bufferRangePatchData, ref JobRanges ranges, int jobIndex) { }
 
-		[BurstDiscard]
 		internal static void Initialize() { }
 
 	}
@@ -53,10 +50,9 @@ internal struct MarshalledArray
 
 	private static string GetUnimplementedDataOwnerCaseMessage() { }
 
-	[DoesNotReturn]
 	public static void ThrowUnimplementedDataOwnerCase(DataOwner dataOwner) { }
 
-	internal void UnmarshalBlittable(ref TCollectionAccessor collectionAccessor) { }
+	internal void UnmarshalBlittable(ref T collectionAccessor) { }
 
 }
 

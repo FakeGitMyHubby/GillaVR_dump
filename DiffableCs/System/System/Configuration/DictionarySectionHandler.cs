@@ -1,6 +1,6 @@
 namespace System.Configuration;
 
-public class DictionarySectionHandler : T
+public class DictionarySectionHandler : IEquatable<T>
 {
 
 	protected virtual string KeyAttributeName

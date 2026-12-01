@@ -1,7 +1,6 @@
 namespace System.Data.SqlTypes;
 
-[XmlSchemaProvider("GetXsdType")]
-public struct SqlDouble : T, FixedList32Bytes<T>, T
+public struct SqlDouble : LinkedListNode<Action>, T, LinkedListNode<TextCacheEntry>
 {
 	public static readonly SqlDouble Null; //Field offset: 0x0
 	public static readonly SqlDouble Zero; //Field offset: 0x10

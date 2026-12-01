@@ -1,6 +1,6 @@
 namespace Fusion;
 
-public interface IBeforeCopyPreviousState : Action<IPanel>
+public interface IBeforeCopyPreviousState : T
 {
 
 	public void BeforeCopyPreviousState() { }

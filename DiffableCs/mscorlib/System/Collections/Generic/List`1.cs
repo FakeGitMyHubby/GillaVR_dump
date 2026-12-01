@@ -1,15 +1,10 @@
 namespace System.Collections.Generic;
 
-[DebuggerDisplay("Count = {Count}")]
-[DebuggerTypeProxy(typeof(ICollectionDebugView`1))]
-[DefaultMember("Item")]
-public class List`1 : K, T, K, T, T, T, T, T
+public class List`1 : IEnumerable<BillingPlan>, T, IEnumerable<BlockedUser>, T, IEnumerable<Edge>, T, IEnumerable<Exception>, T
 {
-	[DebuggerDisplay("Count = {Count}")]
-	[DebuggerTypeProxy(typeof(DictionaryValueCollectionDebugView`2))]
-	public sealed class ValueCollection : T, T, T, T, T
+	public sealed class ValueCollection : T, IEnumerable<Camera>, T, IEnumerable<CatchBlock>, T
 	{
-		public struct Enumerator : TValue, T, TValue
+		public struct Enumerator : IEnumerable<Assembly>, T, IEnumerable<AssetDetails>
 		{
 			private Dictionary<TKey, TValue> _dictionary; //Field offset: 0x0
 			private int _index; //Field offset: 0x0
@@ -92,8 +87,8 @@ public class List`1 : K, T, K, T, T, T, T, T
 
 	}
 
-	private static readonly T[] s_emptyArray; //Field offset: 0x0
-	private T[] _items; //Field offset: 0x0
+	private static readonly TOutput[] s_emptyArray; //Field offset: 0x0
+	private TOutput[] _items; //Field offset: 0x0
 	private int _size; //Field offset: 0x0
 	private int _version; //Field offset: 0x0
 	private object _syncRoot; //Field offset: 0x0
@@ -109,7 +104,7 @@ public class List`1 : K, T, K, T, T, T, T, T
 		 get { } //Length: 8
 	}
 
-	public T Item
+	public TOutput Item
 	{
 		 get { } //Length: 96
 		 set { } //Length: 120
@@ -148,75 +143,75 @@ public class List`1 : K, T, K, T, T, T, T, T
 
 	private static List`1() { }
 
-	public List`1(IEnumerable<T> collection) { }
+	public List`1(IEnumerable<TOutput> collection) { }
 
 	public List`1() { }
 
 	public List`1(int capacity) { }
 
-	public void Add(T item) { }
+	public void Add(TOutput item) { }
 
-	private void AddEnumerable(IEnumerable<T> enumerable) { }
+	private void AddEnumerable(IEnumerable<TOutput> enumerable) { }
 
-	public void AddRange(IEnumerable<T> collection) { }
+	public void AddRange(IEnumerable<TOutput> collection) { }
 
-	private void AddWithResize(T item) { }
+	private void AddWithResize(TOutput item) { }
 
-	public ReadOnlyCollection<T> AsReadOnly() { }
+	public ReadOnlyCollection<TOutput> AsReadOnly() { }
 
-	public int BinarySearch(T item, IComparer<T> comparer) { }
+	public int BinarySearch(TOutput item, IComparer<TOutput> comparer) { }
 
-	public int BinarySearch(T item) { }
+	public int BinarySearch(TOutput item) { }
 
-	public int BinarySearch(int index, int count, T item, IComparer<T> comparer) { }
+	public int BinarySearch(int index, int count, TOutput item, IComparer<TOutput> comparer) { }
 
 	public void Clear() { }
 
-	public bool Contains(T item) { }
+	public bool Contains(TOutput item) { }
 
-	public List<TOutput> ConvertAll(Converter<T, TOutput> converter) { }
+	public List<TKey> ConvertAll(Converter<TOutput, TKey> converter) { }
 
-	public void CopyTo(T[] array, int arrayIndex) { }
+	public void CopyTo(TOutput[] array, int arrayIndex) { }
 
-	public void CopyTo(T[] array) { }
+	public void CopyTo(TOutput[] array) { }
 
 	private void EnsureCapacity(int min) { }
 
-	public bool Exists(Predicate<T> match) { }
+	public bool Exists(Predicate<TOutput> match) { }
 
-	public T Find(Predicate<T> match) { }
+	public TOutput Find(Predicate<TOutput> match) { }
 
-	public List<T> FindAll(Predicate<T> match) { }
+	public List<TOutput> FindAll(Predicate<TOutput> match) { }
 
-	public int FindIndex(Predicate<T> match) { }
+	public int FindIndex(Predicate<TOutput> match) { }
 
-	public int FindIndex(int startIndex, int count, Predicate<T> match) { }
+	public int FindIndex(int startIndex, int count, Predicate<TOutput> match) { }
 
-	public int FindIndex(int startIndex, Predicate<T> match) { }
+	public int FindIndex(int startIndex, Predicate<TOutput> match) { }
 
-	public void ForEach(Action<T> action) { }
+	public void ForEach(Action<TOutput> action) { }
 
 	public int get_Capacity() { }
 
 	public int get_Count() { }
 
-	public T get_Item(int index) { }
+	public TOutput get_Item(int index) { }
 
-	public Enumerator<T> GetEnumerator() { }
+	public Enumerator<TOutput> GetEnumerator() { }
 
-	public List<T> GetRange(int index, int count) { }
+	public List<TOutput> GetRange(int index, int count) { }
 
-	public int IndexOf(T item) { }
+	public int IndexOf(TOutput item) { }
 
-	public void Insert(int index, T item) { }
+	public void Insert(int index, TOutput item) { }
 
-	public void InsertRange(int index, IEnumerable<T> collection) { }
+	public void InsertRange(int index, IEnumerable<TOutput> collection) { }
 
 	private static bool IsCompatibleObject(object value) { }
 
-	public bool Remove(T item) { }
+	public bool Remove(TOutput item) { }
 
-	public int RemoveAll(Predicate<T> match) { }
+	public int RemoveAll(Predicate<TOutput> match) { }
 
 	public void RemoveAt(int index) { }
 
@@ -228,19 +223,19 @@ public class List`1 : K, T, K, T, T, T, T, T
 
 	public void set_Capacity(int value) { }
 
-	public void set_Item(int index, T value) { }
+	public void set_Item(int index, TOutput value) { }
 
-	public void Sort(Comparison<T> comparison) { }
+	public void Sort(Comparison<TOutput> comparison) { }
 
 	public void Sort() { }
 
-	public void Sort(IComparer<T> comparer) { }
+	public void Sort(IComparer<TOutput> comparer) { }
 
-	public void Sort(int index, int count, IComparer<T> comparer) { }
+	public void Sort(int index, int count, IComparer<TOutput> comparer) { }
 
 	private bool System.Collections.Generic.ICollection<T>.get_IsReadOnly() { }
 
-	private IEnumerator<T> System.Collections.Generic.IEnumerable<T>.GetEnumerator() { }
+	private IEnumerator<TOutput> System.Collections.Generic.IEnumerable<T>.GetEnumerator() { }
 
 	private void System.Collections.ICollection.CopyTo(Array array, int arrayIndex) { }
 
@@ -268,11 +263,11 @@ public class List`1 : K, T, K, T, T, T, T, T
 
 	private void System.Collections.IList.set_Item(int index, object value) { }
 
-	public T[] ToArray() { }
+	public TOutput[] ToArray() { }
 
 	public void TrimExcess() { }
 
-	public bool TrueForAll(Predicate<T> match) { }
+	public bool TrueForAll(Predicate<TOutput> match) { }
 
 }
 

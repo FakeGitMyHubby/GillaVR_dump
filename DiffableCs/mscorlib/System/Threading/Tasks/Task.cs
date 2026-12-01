@@ -1,20 +1,17 @@
 namespace System.Threading.Tasks;
 
-[DebuggerDisplay("Id = {Id}, Status = {Status}, Method = {DebuggerDisplayMethodDescription}")]
-[DebuggerTypeProxy(typeof(SystemThreadingTasks_TaskDebugView))]
-public class Task : T0, T, T
+public class Task : IConstructor<Bounds>, T, IConstructor<BoundsInt>
 {
-	[CompilerGenerated]
 	private sealed class <>c
 	{
-		public static readonly <>c<TResult> <>9; //Field offset: 0x0
-		public static Func<Task<Task[]>, object, TResult> <>9__58_0; //Field offset: 0x0
+		public static readonly <>c<TArg1> <>9; //Field offset: 0x0
+		public static Func<Task<Task[]>, object, TArg1> <>9__58_0; //Field offset: 0x0
 
 		private static <>c() { }
 
 		public <>c() { }
 
-		internal TResult <ContinueWhenAllImpl>b__58_0(Task<Task[]> completedTasks, object state) { }
+		internal TArg1 <ContinueWhenAllImpl>b__58_0(Task<Task[]> completedTasks, object state) { }
 
 	}
 
@@ -49,7 +46,7 @@ public class Task : T0, T, T
 
 	}
 
-	private sealed class SetOnInvokeMres : ManualResetEventSlim, T0
+	private sealed class SetOnInvokeMres : ManualResetEventSlim, IConstructor<BackgroundSize>
 	{
 
 		public bool InvokeMayRunArbitraryCode
@@ -90,18 +87,14 @@ public class Task : T0, T, T
 
 	}
 
-	[ThreadStatic]
 	internal static Task t_currentTask; //Field offset: 0x80000000
-	[ThreadStatic]
 	private static StackGuard t_stackGuard; //Field offset: 0x80000008
 	internal static int s_taskIdCounter; //Field offset: 0x0
 	private static readonly object s_taskCompletionSentinel; //Field offset: 0x8
 	internal static bool s_asyncDebuggingEnabled; //Field offset: 0x10
 	private static readonly Action<object> s_taskCancelCallback; //Field offset: 0x18
 	private static readonly Func<ContingentProperties> s_createContingentProperties; //Field offset: 0x20
-	[CompilerGenerated]
 	private static readonly TaskFactory <Factory>k__BackingField; //Field offset: 0x28
-	[CompilerGenerated]
 	private static readonly Task <CompletedTask>k__BackingField; //Field offset: 0x30
 	private static readonly Predicate<Task> s_IsExceptionObservedByParentPredicate; //Field offset: 0x38
 	private static ContextCallback s_ecCallback; //Field offset: 0x40
@@ -140,7 +133,6 @@ public class Task : T0, T, T
 
 	public static Task CompletedTask
 	{
-		[CompilerGenerated]
 		 get { } //Length: 88
 	}
 
@@ -171,7 +163,6 @@ public class Task : T0, T, T
 
 	public static TaskFactory Factory
 	{
-		[CompilerGenerated]
 		 get { } //Length: 88
 	}
 
@@ -288,7 +279,6 @@ public class Task : T0, T, T
 
 	private bool AddTaskContinuationComplex(object tc, bool addBeforeOthers) { }
 
-	[FriendAccessAllowed]
 	internal static bool AddToActiveTasks(Task task) { }
 
 	internal static bool AnyTaskRequiresNotifyDebuggerOfWaitCompletion(Task[] tasks) { }
@@ -379,7 +369,6 @@ public class Task : T0, T, T
 
 	internal ManualResetEventSlim get_CompletedEvent() { }
 
-	[CompilerGenerated]
 	public static Task get_CompletedTask() { }
 
 	public TaskCreationOptions get_CreationOptions() { }
@@ -392,7 +381,6 @@ public class Task : T0, T, T
 
 	internal TaskScheduler get_ExecutingTaskScheduler() { }
 
-	[CompilerGenerated]
 	public static TaskFactory get_Factory() { }
 
 	public int get_Id() { }
@@ -471,7 +459,6 @@ public class Task : T0, T, T
 
 	internal void RemoveContinuation(object continuationObject) { }
 
-	[FriendAccessAllowed]
 	internal static void RemoveFromActiveTasks(int taskId) { }
 
 	public static Task<TResult> Run(Func<TResult> function) { }

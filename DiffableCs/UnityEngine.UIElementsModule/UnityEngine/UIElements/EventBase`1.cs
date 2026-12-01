@@ -1,9 +1,7 @@
 namespace UnityEngine.UIElements;
 
-[EventCategory(0)]
 public abstract class EventBase`1 : EventBase
 {
-	[Flags]
 	private enum LifeCycleStatus : int
 	{
 		None = null,

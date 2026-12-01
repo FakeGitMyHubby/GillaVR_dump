@@ -1,9 +1,7 @@
 namespace UnityEngine.Rendering;
 
-public struct DrawingSettings : T
+public struct DrawingSettings : KeyValuePair<ValueTuple<__Canon, AuthoringIdPath>, GCHandle>
 {
-	[CompilerGenerated]
-	[UnsafeValueType]
 	public struct <m_LayerFarCullDistances>e__FixedBuffer
 	{
 		public float FixedElementField; //Field offset: 0x0
@@ -12,7 +10,6 @@ public struct DrawingSettings : T
 
 	public static readonly int maxShaderPasses; //Field offset: 0x0
 	private SortingSettings m_SortingSettings; //Field offset: 0x0
-	[FixedBuffer(typeof(int), 16)]
 	internal <shaderPassNames>e__FixedBuffer shaderPassNames; //Field offset: 0x60
 	private PerObjectData m_PerObjectData; //Field offset: 0xA0
 	private DrawRendererFlags m_Flags; //Field offset: 0xA4
@@ -25,7 +22,6 @@ public struct DrawingSettings : T
 	private int m_UseSrpBatcher; //Field offset: 0xD4
 	private int m_LodCrossFadeStencilMask; //Field offset: 0xD8
 
-	[Obsolete("enableDynamicBatching is deprecated and will be removed in a future release. #from(6000.5)", False)]
 	public bool enableDynamicBatching
 	{
 		 set { } //Length: 16

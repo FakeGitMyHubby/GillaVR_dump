@@ -1,12 +1,8 @@
 namespace Fusion;
 
-[AddComponentMenu("Fusion/Network Object")]
-[DisallowMultipleComponent]
-[HelpURL("https://doc.photonengine.com/fusion/v2/manual/network-object")]
-[ScriptHelp(Url = "https://doc.photonengine.com/fusion/current/manual/network-object", BackColor = 5)]
 public class NetworkObject : Behaviour
 {
-	public sealed class EqualityComparer : Action<RemoveMatchmakingQueueResult>
+	public sealed class EqualityComparer : T
 	{
 
 		public EqualityComparer() { }
@@ -34,23 +30,14 @@ public class NetworkObject : Behaviour
 	public bool IsResume; //Field offset: 0x28
 	private NetworkRunner _runner; //Field offset: 0x30
 	internal NetworkObjectMeta Meta; //Field offset: 0x38
-	[HideInInspector]
-	[SerializeField]
 	public uint SortKey; //Field offset: 0x40
-	[FormerlySerializedAs("Priority")]
-	[Obsolete("NetworkObject.SendPriority has been removed. Set per-player send priority on the Server with NetworkObject.SetPriority(player, priority) and clear it with NetworkObject.ClearPriority(player).", True)]
 	public int SendPriority; //Field offset: 0x44
-	[Obsolete("NetworkObject.SendPriorityCallback has been removed. Set per-player send priority on the Server with NetworkObject.SetPriority(player, priority) and clear it with NetworkObject.ClearPriority(player).", True)]
 	public PriorityLevelDelegate SendPriorityCallback; //Field offset: 0x48
-	[InlineHelp]
 	public bool EnableInterpolation; //Field offset: 0x50
-	[InlineHelp]
 	public NetworkObjectFlags Flags; //Field offset: 0x54
 	internal NetworkObjectRuntimeFlags RuntimeFlags; //Field offset: 0x58
 	public NetworkObjectTypeId NetworkTypeId; //Field offset: 0x5C
-	[InlineHelp]
 	public NetworkObject[] NestedObjects; //Field offset: 0x68
-	[InlineHelp]
 	public NetworkBehaviour[] NetworkedBehaviours; //Field offset: 0x70
 	private RenderSource _renderSource; //Field offset: 0x78
 	public bool ForceRemoteRenderTimeframe; //Field offset: 0x7C
@@ -258,13 +245,10 @@ public class NetworkObject : Behaviour
 
 	internal void MakeUnowned() { }
 
-	[NetworkDeserializeMethod]
 	public static void NetworkUnwrap(NetworkRunner runner, NetworkId wrapper, ref NetworkObject result) { }
 
-	[NetworkSerializeMethod]
 	public static NetworkId NetworkWrap(NetworkObject obj) { }
 
-	[Obsolete("Use NetworkWrap(NetworkObject) instead")]
 	public static NetworkId NetworkWrap(NetworkRunner runner, NetworkObject obj) { }
 
 	protected virtual void OnDestroy() { }

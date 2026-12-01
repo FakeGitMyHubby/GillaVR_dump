@@ -2,8 +2,7 @@ namespace Fusion.Sockets.Stun;
 
 internal class StunMessage
 {
-	[CompilerGenerated]
-	private sealed class <QueryReflexiveInfo>d__3 : T
+	private sealed class <QueryReflexiveInfo>d__3 : NativeArray<XrUuid>
 	{
 		public int <>1__state; //Field offset: 0x10
 		public AsyncTaskMethodBuilder<StunResult> <>t__builder; //Field offset: 0x18
@@ -31,7 +30,6 @@ internal class StunMessage
 
 		private void MoveNext() { }
 
-		[DebuggerHidden]
 		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
@@ -70,36 +68,22 @@ internal class StunMessage
 	}
 
 	private static HashSet<int> _stunMessageTypeValues; //Field offset: 0x0
-	[CompilerGenerated]
-	[DebuggerBrowsable(0)]
 	private StunMessageType <Type>k__BackingField; //Field offset: 0x10
-	[CompilerGenerated]
-	[DebuggerBrowsable(0)]
 	private byte[] <TransactionID>k__BackingField; //Field offset: 0x18
-	[CompilerGenerated]
-	[DebuggerBrowsable(0)]
 	private string <UserName>k__BackingField; //Field offset: 0x20
-	[CompilerGenerated]
-	[DebuggerBrowsable(0)]
 	private StunErrorAttribute <ErrorCode>k__BackingField; //Field offset: 0x28
-	[CompilerGenerated]
-	[DebuggerBrowsable(0)]
 	private Dictionary<AttributeType, object> <Attributes>k__BackingField; //Field offset: 0x30
 	private Guid _id; //Field offset: 0x38
 
 	private Dictionary<AttributeType, object> Attributes
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		 set { } //Length: 8
 	}
 
 	public StunErrorAttribute ErrorCode
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		 set { } //Length: 8
 	}
 
@@ -121,34 +105,26 @@ internal class StunMessage
 
 	private byte[] TransactionID
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		 set { } //Length: 8
 	}
 
 	public StunMessageType Type
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		private set { } //Length: 8
 	}
 
 	public string UserName
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		 set { } //Length: 8
 	}
 
 	public StunMessage(Guid msgID, StunMessageType messageType = null) { }
 
-	[CompilerGenerated]
 	private Dictionary<AttributeType, object> get_Attributes() { }
 
-	[CompilerGenerated]
 	public StunErrorAttribute get_ErrorCode() { }
 
 	public Guid get_ID() { }
@@ -157,13 +133,10 @@ internal class StunMessage
 
 	private static HashSet<int> get_StunMessageTypeValues() { }
 
-	[CompilerGenerated]
 	private byte[] get_TransactionID() { }
 
-	[CompilerGenerated]
 	public StunMessageType get_Type() { }
 
-	[CompilerGenerated]
 	public string get_UserName() { }
 
 	public static bool IsStunMessage(byte* data, int length) { }
@@ -176,21 +149,16 @@ internal class StunMessage
 
 	public byte[] Serialize() { }
 
-	[CompilerGenerated]
 	private void set_Attributes(Dictionary<AttributeType, object> value) { }
 
-	[CompilerGenerated]
 	public void set_ErrorCode(StunErrorAttribute value) { }
 
 	public void set_MappedAddress(IPEndPoint value) { }
 
-	[CompilerGenerated]
 	private void set_TransactionID(byte[] value) { }
 
-	[CompilerGenerated]
 	private void set_Type(StunMessageType value) { }
 
-	[CompilerGenerated]
 	public void set_UserName(string value) { }
 
 	private void StoreEndPoint(AttributeType type, IPEndPoint endPoint, byte[] message, ref int offset) { }

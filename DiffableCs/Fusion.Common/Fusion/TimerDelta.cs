@@ -7,13 +7,11 @@ internal struct TimerDelta
 
 	public bool IsRunning
 	{
-		[IsReadOnly]
 		 get { } //Length: 16
 	}
 
 	public double Consume() { }
 
-	[IsReadOnly]
 	public bool get_IsRunning() { }
 
 	public double Peek() { }

@@ -1,6 +1,5 @@
 namespace System.Runtime.Serialization.Formatters.Binary;
 
-[ComVisible(True)]
 public sealed class BinaryFormatter : T
 {
 	private static Dictionary<Type, TypeInformation> typeNameCache; //Field offset: 0x0

@@ -1,6 +1,6 @@
 namespace System;
 
-internal class IOSelectorJob : V
+internal class IOSelectorJob : IEnumerator<Match>
 {
 	private IOOperation operation; //Field offset: 0x10
 	private IOAsyncCallback callback; //Field offset: 0x18

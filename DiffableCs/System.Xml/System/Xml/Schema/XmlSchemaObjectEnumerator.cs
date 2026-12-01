@@ -1,6 +1,6 @@
 namespace System.Xml.Schema;
 
-public class XmlSchemaObjectEnumerator : T
+public class XmlSchemaObjectEnumerator : INativeList<T>
 {
 	private IEnumerator enumerator; //Field offset: 0x10
 

@@ -61,26 +61,27 @@ public static class Volatile
 
 	}
 
+	private struct VolatileUInt32
+	{
+		public uint Value; //Field offset: 0x0
 
-	[Intrinsic]
+	}
+
+
 	public static bool Read(ref bool location) { }
 
-	[Intrinsic]
 	public static int Read(ref int location) { }
 
-	[Intrinsic]
 	public static nint Read(ref nint location) { }
 
-	[Intrinsic]
 	public static T Read(ref T location) { }
 
-	[Intrinsic]
 	public static void Write(ref bool location, bool value) { }
 
-	[Intrinsic]
 	public static void Write(ref int location, int value) { }
 
-	[Intrinsic]
+	public static void Write(ref uint location, uint value) { }
+
 	public static void Write(ref T location, T value) { }
 
 }

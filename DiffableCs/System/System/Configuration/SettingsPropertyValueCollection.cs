@@ -1,7 +1,6 @@
 namespace System.Configuration;
 
-[DefaultMember("Item")]
-public class SettingsPropertyValueCollection : T6, T, T6
+public class SettingsPropertyValueCollection : T, IEquatable<TKey>, T
 {
 
 	public int Count

@@ -1,6 +1,6 @@
 namespace UnityEngine.Rendering;
 
-public struct StencilState : AlignOfHelper<UnsafeList<PlanePacket4>>
+public struct StencilState : T
 {
 	private byte m_Enabled; //Field offset: 0x0
 	private byte m_ReadMask; //Field offset: 0x1

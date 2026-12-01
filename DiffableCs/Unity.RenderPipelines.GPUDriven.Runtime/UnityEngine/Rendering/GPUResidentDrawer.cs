@@ -1,9 +1,7 @@
 namespace UnityEngine.Rendering;
 
-[BurstCompile]
 public class GPUResidentDrawer
 {
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass41_0
 	{
 		public int index; //Field offset: 0x10
@@ -22,9 +20,7 @@ public class GPUResidentDrawer
 
 	internal const bool EnableValidation = null; //Field offset: 0x0
 	internal const bool EnableDeepValidation = null; //Field offset: 0x0
-	[CompilerGenerated]
 	private static bool <MaintainContext>k__BackingField; //Field offset: 0x0
-	[CompilerGenerated]
 	private static bool <ForceOcclusion>k__BackingField; //Field offset: 0x1
 	private static GPUResidentDrawer s_Instance; //Field offset: 0x8
 	private static uint s_InstanceVersion; //Field offset: 0x10
@@ -51,17 +47,13 @@ public class GPUResidentDrawer
 
 	internal static bool ForceOcclusion
 	{
-		[CompilerGenerated]
 		 get { } //Length: 72
-		[CompilerGenerated]
 		 set { } //Length: 80
 	}
 
 	internal static bool MaintainContext
 	{
-		[CompilerGenerated]
 		 get { } //Length: 72
-		[CompilerGenerated]
 		 set { } //Length: 80
 	}
 
@@ -82,10 +74,8 @@ public class GPUResidentDrawer
 
 	internal static DebugDisplayGPUResidentDrawer get_debugDisplaySettings() { }
 
-	[CompilerGenerated]
 	internal static bool get_ForceOcclusion() { }
 
-	[CompilerGenerated]
 	internal static bool get_MaintainContext() { }
 
 	internal GPUResidentDrawerSettings get_settings() { }
@@ -168,10 +158,8 @@ public class GPUResidentDrawer
 
 	public static void RenderDebugOcclusionTestOverlay(RenderGraph renderGraph, DebugDisplayGPUResidentDrawer debugSettings, EntityId viewID, TextureHandle colorBuffer) { }
 
-	[CompilerGenerated]
 	internal static void set_ForceOcclusion(bool value) { }
 
-	[CompilerGenerated]
 	internal static void set_MaintainContext(bool value) { }
 
 	private void UpdateAmbientProbeAndGPUBuffer(bool forceUpdate) { }

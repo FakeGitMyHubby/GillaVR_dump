@@ -1,7 +1,5 @@
 namespace UnityEngine.Rendering;
 
-[NativeHeader("Runtime/Camera/BatchRendererGroup.h")]
-[UsedByNativeCode]
 public struct CullingSplit
 {
 	public Vector3 sphereCenter; //Field offset: 0x0

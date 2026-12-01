@@ -1,6 +1,5 @@
 namespace Fusion;
 
-[Flags]
 public enum RpcSendMessageResult : int
 {
 	Sent = null,

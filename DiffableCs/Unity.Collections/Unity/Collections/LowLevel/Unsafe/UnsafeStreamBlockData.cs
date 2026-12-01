@@ -1,6 +1,5 @@
 namespace Unity.Collections.LowLevel.Unsafe;
 
-[GenerateTestsForBurstCompatibility]
 internal struct UnsafeStreamBlockData
 {
 	internal const int AllocationSize = null; //Field offset: 0x0

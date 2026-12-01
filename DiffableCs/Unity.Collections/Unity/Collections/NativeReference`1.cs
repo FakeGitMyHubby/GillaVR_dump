@@ -1,12 +1,7 @@
 namespace Unity.Collections;
 
-[GenerateTestsForBurstCompatibility(GenericTypeArguments = new IL2CPP_TYPE_IL2CPP_TYPE_INDEX[] {typeof(int)})]
-[NativeContainer]
-public struct NativeReference`1 : T, Func<TSource, TResult>, T
+public struct NativeReference`1 : List<ValueTuple<Rigidbody, Vector3, Vector3>>, T, List<ValueTuple<Rigidbody, Vector3, Vector3>>
 {
-	[GenerateTestsForBurstCompatibility(GenericTypeArguments = new IL2CPP_TYPE_IL2CPP_TYPE_INDEX[] {typeof(int)})]
-	[NativeContainer]
-	[NativeContainerIsAtomicWriteOnly]
 	public struct ParallelWriter
 	{
 		internal ParallelWriter<T> unsafeWriter; //Field offset: 0x0
@@ -17,13 +12,11 @@ public struct NativeReference`1 : T, Func<TSource, TResult>, T
 
 	}
 
-	[NativeDisableUnsafePtrRestriction]
 	internal void* m_Data; //Field offset: 0x0
 	internal AllocatorHandle m_AllocatorLabel; //Field offset: 0x0
 
 	public bool IsCreated
 	{
-		[IsReadOnly]
 		 get { } //Length: 16
 	}
 
@@ -51,13 +44,10 @@ public struct NativeReference`1 : T, Func<TSource, TResult>, T
 
 	public JobHandle Dispose(JobHandle inputDeps) { }
 
-	[ExcludeFromBurstCompatTesting("Equals boxes because Value does not implement IEquatable<T>")]
 	public bool Equals(NativeReference<T> other) { }
 
-	[ExcludeFromBurstCompatTesting("Takes managed object")]
 	public override bool Equals(object obj) { }
 
-	[IsReadOnly]
 	public bool get_IsCreated() { }
 
 	public T get_Value() { }

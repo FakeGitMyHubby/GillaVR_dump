@@ -1,12 +1,8 @@
 namespace Unity.Collections.LowLevel.Unsafe;
 
-[DebuggerDisplay("Length = {Length}, Capacity = {Capacity}, IsCreated = {IsCreated}, IsEmpty = {IsEmpty}")]
-[DebuggerTypeProxy(typeof(UnsafePtrListDebugView`1))]
-[DefaultMember("Item")]
-[GenerateTestsForBurstCompatibility(GenericTypeArguments = new IL2CPP_TYPE_IL2CPP_TYPE_INDEX[] {typeof(int)})]
-public struct UnsafePtrList`1 : Func<EnumMemberAttribute, string>, T, Func<Codec, bool>, T
+public struct UnsafePtrList`1 : T, List<EventHubFunctionModel>, T, List<EventSystem>
 {
-	public struct Enumerator : T, Func<bool, IEnumerator>, T
+	public struct Enumerator : List<EntityProfileBody>, T, List<EntityStatistics>
 	{
 		internal T* m_Ptr; //Field offset: 0x0
 		internal int m_Length; //Field offset: 0x0
@@ -34,10 +30,8 @@ public struct UnsafePtrList`1 : Func<EnumMemberAttribute, string>, T, Func<Codec
 
 	}
 
-	[GenerateTestsForBurstCompatibility(GenericTypeArguments = new IL2CPP_TYPE_IL2CPP_TYPE_INDEX[] {typeof(int)})]
 	public struct ParallelReader
 	{
-		[NativeDisableUnsafePtrRestriction]
 		public readonly T** Ptr; //Field offset: 0x0
 		public readonly int Length; //Field offset: 0x0
 
@@ -49,22 +43,18 @@ public struct UnsafePtrList`1 : Func<EnumMemberAttribute, string>, T, Func<Codec
 
 	}
 
-	[GenerateTestsForBurstCompatibility(GenericTypeArguments = new IL2CPP_TYPE_IL2CPP_TYPE_INDEX[] {typeof(int)})]
 	public struct ReadOnly
 	{
-		[NativeDisableUnsafePtrRestriction]
 		public readonly T** Ptr; //Field offset: 0x0
 		public readonly int Length; //Field offset: 0x0
 
 		public bool IsCreated
 		{
-			[IsReadOnly]
 			 get { } //Length: 16
 		}
 
 		public bool IsEmpty
 		{
-			[IsReadOnly]
 			 get { } //Length: 140
 		}
 
@@ -72,17 +62,14 @@ public struct UnsafePtrList`1 : Func<EnumMemberAttribute, string>, T, Func<Codec
 
 		public bool Contains(void* ptr) { }
 
-		[IsReadOnly]
 		public bool get_IsCreated() { }
 
-		[IsReadOnly]
 		public bool get_IsEmpty() { }
 
 		public int IndexOf(void* ptr) { }
 
 	}
 
-	[NativeDisableUnsafePtrRestriction]
 	public readonly T** Ptr; //Field offset: 0x0
 	public readonly int m_length; //Field offset: 0x0
 	public readonly int m_capacity; //Field offset: 0x0
@@ -91,20 +78,17 @@ public struct UnsafePtrList`1 : Func<EnumMemberAttribute, string>, T, Func<Codec
 
 	public int Capacity
 	{
-		[IsReadOnly]
 		 get { } //Length: 196
 		 set { } //Length: 176
 	}
 
 	public bool IsCreated
 	{
-		[IsReadOnly]
 		 get { } //Length: 16
 	}
 
 	public bool IsEmpty
 	{
-		[IsReadOnly]
 		 get { } //Length: 224
 	}
 
@@ -116,7 +100,6 @@ public struct UnsafePtrList`1 : Func<EnumMemberAttribute, string>, T, Func<Codec
 
 	public int Length
 	{
-		[IsReadOnly]
 		 get { } //Length: 196
 		 set { } //Length: 176
 	}
@@ -161,18 +144,14 @@ public struct UnsafePtrList`1 : Func<EnumMemberAttribute, string>, T, Func<Codec
 
 	public T* ElementAt(int index) { }
 
-	[IsReadOnly]
 	public int get_Capacity() { }
 
-	[IsReadOnly]
 	public bool get_IsCreated() { }
 
-	[IsReadOnly]
 	public bool get_IsEmpty() { }
 
 	public T* get_Item(int index) { }
 
-	[IsReadOnly]
 	public int get_Length() { }
 
 	public int IndexOf(void* ptr) { }

@@ -1,7 +1,6 @@
 namespace Fusion;
 
-[IsReadOnly]
-public struct MetaConstant55 : IEnumerable<IDebugDisplaySettingsPanelDisposable>
+public struct MetaConstant55 : T
 {
 
 	public int ExpectedSize

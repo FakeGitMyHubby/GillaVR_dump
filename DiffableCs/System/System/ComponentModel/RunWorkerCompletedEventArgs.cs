@@ -9,8 +9,6 @@ public class RunWorkerCompletedEventArgs : AsyncCompletedEventArgs
 		 get { } //Length: 28
 	}
 
-	[Browsable(False)]
-	[EditorBrowsable(1)]
 	public object UserState
 	{
 		 get { } //Length: 8

@@ -6,7 +6,6 @@ public static class HeadHider
 
 	private static HeadHider() { }
 
-	[CompilerGenerated]
 	internal static long <BuildCapped>g__Key|1_0(int a, int b) { }
 
 	public static Mesh BuildCapped(Mesh src, Transform[] bones, string[] cut, float threshold) { }

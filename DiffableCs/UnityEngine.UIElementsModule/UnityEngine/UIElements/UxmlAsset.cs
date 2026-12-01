@@ -1,7 +1,5 @@
 namespace UnityEngine.UIElements;
 
-[DefaultMember("Item")]
-[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIBuilderModule", "UnityEditor.UIToolkitAuthoringModule"})]
 internal abstract class UxmlAsset : T
 {
 	public enum Use : int
@@ -12,24 +10,14 @@ internal abstract class UxmlAsset : T
 		Required = null,
 	}
 
-	[SerializeField]
 	private string m_FullTypeName; //Field offset: 0x10
-	[SerializeField]
 	private UxmlNamespaceDefinition m_XmlNamespace; //Field offset: 0x18
-	[SerializeField]
 	private int m_Id; //Field offset: 0x28
-	[SerializeField]
 	private Flags m_Flags; //Field offset: 0x2C
-	[HideInInspector]
-	[SerializeReference]
 	private UxmlAsset m_Parent; //Field offset: 0x30
-	[SerializeReference]
 	private List<UxmlAsset> m_Children; //Field offset: 0x38
-	[SerializeField]
 	private VisualTreeAsset m_VisualTreeAsset; //Field offset: 0x40
-	[SerializeField]
 	private List<UxmlNamespaceDefinition> m_NamespaceDefinitions; //Field offset: 0x48
-	[SerializeField]
 	protected List<UxmlProperty> m_Properties; //Field offset: 0x50
 
 	public int childCount
@@ -76,7 +64,6 @@ internal abstract class UxmlAsset : T
 
 	internal VisualTreeAsset visualTreeAsset
 	{
-		[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIBuilderModule", "UnityEditor.UIToolkitAuthoringModule"})]
 		 get { } //Length: 8
 	}
 
@@ -102,7 +89,6 @@ internal abstract class UxmlAsset : T
 
 	public UxmlAsset get_parentAsset() { }
 
-	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIBuilderModule", "UnityEditor.UIToolkitAuthoringModule"})]
 	internal VisualTreeAsset get_visualTreeAsset() { }
 
 	public UxmlObjectAsset GetField(string fieldName) { }

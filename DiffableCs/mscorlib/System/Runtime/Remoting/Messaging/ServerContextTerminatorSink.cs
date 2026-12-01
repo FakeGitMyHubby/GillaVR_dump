@@ -1,6 +1,6 @@
 namespace System.Runtime.Remoting.Messaging;
 
-internal class ServerContextTerminatorSink : TValue
+internal class ServerContextTerminatorSink : IDictionary<string, object>
 {
 
 	public ServerContextTerminatorSink() { }

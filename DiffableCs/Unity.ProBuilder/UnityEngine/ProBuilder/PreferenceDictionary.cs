@@ -1,6 +1,6 @@
 namespace UnityEngine.ProBuilder;
 
-internal sealed class PreferenceDictionary : ScriptableObject, IComparable<T>, T
+internal sealed class PreferenceDictionary : ScriptableObject, T, List<ScriptableRendererFeature>
 {
 	private Dictionary<string, bool> m_Bool; //Field offset: 0x18
 	private Dictionary<string, int> m_Int; //Field offset: 0x20
@@ -8,29 +8,17 @@ internal sealed class PreferenceDictionary : ScriptableObject, IComparable<T>, T
 	private Dictionary<string, string> m_String; //Field offset: 0x30
 	private Dictionary<string, Color> m_Color; //Field offset: 0x38
 	private Dictionary<string, Material> m_Material; //Field offset: 0x40
-	[SerializeField]
 	private List<string> m_Bool_keys; //Field offset: 0x48
-	[SerializeField]
 	private List<string> m_Int_keys; //Field offset: 0x50
-	[SerializeField]
 	private List<string> m_Float_keys; //Field offset: 0x58
-	[SerializeField]
 	private List<string> m_String_keys; //Field offset: 0x60
-	[SerializeField]
 	private List<string> m_Color_keys; //Field offset: 0x68
-	[SerializeField]
 	private List<string> m_Material_keys; //Field offset: 0x70
-	[SerializeField]
 	private List<bool> m_Bool_values; //Field offset: 0x78
-	[SerializeField]
 	private List<int> m_Int_values; //Field offset: 0x80
-	[SerializeField]
 	private List<float> m_Float_values; //Field offset: 0x88
-	[SerializeField]
 	private List<string> m_String_values; //Field offset: 0x90
-	[SerializeField]
 	private List<Color> m_Color_values; //Field offset: 0x98
-	[SerializeField]
 	private List<Material> m_Material_values; //Field offset: 0xA0
 
 	public PreferenceDictionary() { }

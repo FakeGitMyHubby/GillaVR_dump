@@ -1,103 +1,70 @@
 namespace Fusion;
 
-[Extension]
 internal static class BitOperationsExtensions
 {
 
-	[Extension]
 	public static bool FindHighestOne(int value, out int index) { }
 
-	[Extension]
 	public static bool FindHighestOne(long value, out int index) { }
 
-	[Extension]
 	public static bool FindHighestOne(nint value, out int index) { }
 
-	[Extension]
 	public static bool FindHighestOne(uint value, out int index) { }
 
-	[Extension]
 	public static bool FindHighestOne(ulong value, out int index) { }
 
-	[Extension]
 	public static bool FindHighestOne(nuint value, out int index) { }
 
-	[Extension]
 	public static bool FindLowestOne(int value, out int index) { }
 
-	[Extension]
 	public static bool FindLowestOne(long value, out int index) { }
 
-	[Extension]
 	public static bool FindLowestOne(nint value, out int index) { }
 
-	[Extension]
 	public static bool FindLowestOne(uint value, out int index) { }
 
-	[Extension]
 	public static bool FindLowestOne(ulong value, out int index) { }
 
-	[Extension]
 	public static bool FindLowestOne(nuint value, out int index) { }
 
-	[Extension]
 	public static nuint IsolateHighestOne(nuint value) { }
 
-	[Extension]
 	public static ulong IsolateHighestOne(ulong value) { }
 
-	[Extension]
 	public static uint IsolateHighestOne(uint value) { }
 
-	[Extension]
 	public static byte IsolateHighestOne(byte value) { }
 
-	[Extension]
 	public static ushort IsolateHighestOne(ushort value) { }
 
-	[Extension]
 	public static long IsolateHighestOne(long value) { }
 
-	[Extension]
 	public static int IsolateHighestOne(int value) { }
 
-	[Extension]
 	public static short IsolateHighestOne(short value) { }
 
-	[Extension]
 	public static sbyte IsolateHighestOne(sbyte value) { }
 
-	[Extension]
 	public static nint IsolateHighestOne(nint value) { }
 
-	[Extension]
 	public static nuint IsolateLowestOne(nuint value) { }
 
-	[Extension]
 	public static ulong IsolateLowestOne(ulong value) { }
 
-	[Extension]
 	public static uint IsolateLowestOne(uint value) { }
 
-	[Extension]
 	public static ushort IsolateLowestOne(ushort value) { }
 
-	[Extension]
 	public static byte IsolateLowestOne(byte value) { }
 
-	[Extension]
 	public static long IsolateLowestOne(long value) { }
 
-	[Extension]
 	public static int IsolateLowestOne(int value) { }
 
-	[Extension]
 	public static short IsolateLowestOne(short value) { }
 
-	[Extension]
 	public static sbyte IsolateLowestOne(sbyte value) { }
 
-	[Extension]
 	public static nint IsolateLowestOne(nint value) { }
 
 	public static bool IsPow2(int value) { }

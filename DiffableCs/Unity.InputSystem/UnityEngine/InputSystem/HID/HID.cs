@@ -2,7 +2,6 @@ namespace UnityEngine.InputSystem.HID;
 
 public class HID : InputDevice
 {
-	[CompilerGenerated]
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
@@ -291,7 +290,6 @@ public class HID : InputDevice
 
 	}
 
-	[Flags]
 	public enum HIDElementFlags : int
 	{
 		Constant = null,

@@ -1,15 +1,7 @@
 namespace UnityEngine.ProBuilder;
 
-[AddComponentMenu("//ProBuilder MeshFilter")]
-[DisallowMultipleComponent]
-[ExcludeFromObjectFactory]
-[ExcludeFromPreset]
-[ExecuteInEditMode]
-[HelpURL("https://docs.unity3d.com/Packages/com.unity.probuilder@latest")]
-[RequireComponent(typeof(MeshRenderer))]
 public sealed class ProBuilderMesh : MonoBehaviour
 {
-	[CompilerGenerated]
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
@@ -35,7 +27,6 @@ public sealed class ProBuilderMesh : MonoBehaviour
 
 	}
 
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass176_0
 	{
 		public int i; //Field offset: 0x10
@@ -46,14 +37,13 @@ public sealed class ProBuilderMesh : MonoBehaviour
 
 	}
 
-	[Flags]
 	private enum CacheValidState : byte
 	{
 		SharedVertex = null,
 		SharedTexture = null,
 	}
 
-	internal struct NonVersionedEditScope : IComparable<TKey>
+	internal struct NonVersionedEditScope : T
 	{
 		private readonly ProBuilderMesh m_Mesh; //Field offset: 0x0
 		private readonly ushort m_VersionIndex; //Field offset: 0x8
@@ -73,7 +63,6 @@ public sealed class ProBuilderMesh : MonoBehaviour
 	}
 
 	internal const HideFlags k_MeshFilterHideFlags = null; //Field offset: 0x0
-	[CompilerGenerated]
 	private static Action<ProBuilderMesh> meshWillBeDestroyed; //Field offset: 0x0
 	public const uint maxVertexCount = null; //Field offset: 0x0
 	internal const int k_MeshFormatVersionAutoUVScaleOffset = null; //Field offset: 0x0
@@ -83,73 +72,37 @@ public sealed class ProBuilderMesh : MonoBehaviour
 	private const string k_IconPath = null; //Field offset: 0x0
 	private const string k_HelpUrl = null; //Field offset: 0x0
 	internal const int k_MeshFormatVersion = null; //Field offset: 0x0
-	[CompilerGenerated]
 	private static Action<ProBuilderMesh> meshWasInitialized; //Field offset: 0x8
-	[CompilerGenerated]
 	private static Action<ProBuilderMesh> componentWillBeDestroyed; //Field offset: 0x10
-	[CompilerGenerated]
 	private static Action<ProBuilderMesh> componentHasBeenReset; //Field offset: 0x18
-	[CompilerGenerated]
 	private static Action<ProBuilderMesh> elementSelectionChanged; //Field offset: 0x20
 	private static HashSet<int> s_CachedHashSet; //Field offset: 0x28
-	[SerializeField]
 	private int m_MeshFormatVersion; //Field offset: 0x20
-	[FormerlySerializedAs("_quads")]
-	[SerializeField]
 	private Face[] m_Faces; //Field offset: 0x28
-	[FormerlySerializedAs("_sharedIndices")]
-	[FormerlySerializedAs("m_SharedVertexes")]
-	[SerializeField]
 	private SharedVertex[] m_SharedVertices; //Field offset: 0x30
 	private CacheValidState m_CacheValid; //Field offset: 0x38
 	private Dictionary<int, int> m_SharedVertexLookup; //Field offset: 0x40
-	[FormerlySerializedAs("_sharedIndicesUV")]
-	[SerializeField]
 	private SharedVertex[] m_SharedTextures; //Field offset: 0x48
 	private Dictionary<int, int> m_SharedTextureLookup; //Field offset: 0x50
-	[FormerlySerializedAs("_vertices")]
-	[SerializeField]
 	private Vector3[] m_Positions; //Field offset: 0x58
-	[FormerlySerializedAs("_uv")]
-	[SerializeField]
 	private Vector2[] m_Textures0; //Field offset: 0x60
-	[FormerlySerializedAs("_uv3")]
-	[SerializeField]
 	private List<Vector4> m_Textures2; //Field offset: 0x68
-	[FormerlySerializedAs("_uv4")]
-	[SerializeField]
 	private List<Vector4> m_Textures3; //Field offset: 0x70
-	[FormerlySerializedAs("_tangents")]
-	[SerializeField]
 	private Vector4[] m_Tangents; //Field offset: 0x78
 	private Vector3[] m_Normals; //Field offset: 0x80
-	[FormerlySerializedAs("_colors")]
-	[SerializeField]
 	private Color[] m_Colors; //Field offset: 0x88
-	[CompilerGenerated]
 	private bool <userCollisions>k__BackingField; //Field offset: 0x90
-	[FormerlySerializedAs("unwrapParameters")]
-	[SerializeField]
 	private UnwrapParameters m_UnwrapParameters; //Field offset: 0x98
-	[FormerlySerializedAs("dontDestroyMeshOnDelete")]
-	[SerializeField]
 	private bool m_PreserveMeshAssetOnDestroy; //Field offset: 0xA0
-	[SerializeField]
 	internal string assetGuid; //Field offset: 0xA8
-	[SerializeField]
 	private Mesh m_Mesh; //Field offset: 0xB0
 	private MeshRenderer m_MeshRenderer; //Field offset: 0xB8
 	private MeshFilter m_MeshFilter; //Field offset: 0xC0
-	[SerializeField]
 	private ushort m_VersionIndex; //Field offset: 0xC8
 	private ushort m_InstanceVersionIndex; //Field offset: 0xCA
-	[SerializeField]
 	private bool m_IsSelectable; //Field offset: 0xCC
-	[SerializeField]
 	private int[] m_SelectedFaces; //Field offset: 0xD0
-	[SerializeField]
 	private Edge[] m_SelectedEdges; //Field offset: 0xD8
-	[SerializeField]
 	private int[] m_SelectedVertices; //Field offset: 0xE0
 	private bool m_SelectedCacheDirty; //Field offset: 0xE8
 	private int m_SelectedSharedVerticesCount; //Field offset: 0xEC
@@ -159,41 +112,31 @@ public sealed class ProBuilderMesh : MonoBehaviour
 
 	internal static event Action<ProBuilderMesh> componentHasBeenReset
 	{
-		[CompilerGenerated]
 		 add { } //Length: 244
-		[CompilerGenerated]
 		 remove { } //Length: 244
 	}
 
 	internal static event Action<ProBuilderMesh> componentWillBeDestroyed
 	{
-		[CompilerGenerated]
 		 add { } //Length: 244
-		[CompilerGenerated]
 		 remove { } //Length: 244
 	}
 
 	public static event Action<ProBuilderMesh> elementSelectionChanged
 	{
-		[CompilerGenerated]
 		 add { } //Length: 244
-		[CompilerGenerated]
 		 remove { } //Length: 244
 	}
 
 	internal static event Action<ProBuilderMesh> meshWasInitialized
 	{
-		[CompilerGenerated]
 		 add { } //Length: 244
-		[CompilerGenerated]
 		 remove { } //Length: 244
 	}
 
 	public static event Action<ProBuilderMesh> meshWillBeDestroyed
 	{
-		[CompilerGenerated]
 		 add { } //Length: 240
-		[CompilerGenerated]
 		 remove { } //Length: 240
 	}
 
@@ -236,7 +179,6 @@ public sealed class ProBuilderMesh : MonoBehaviour
 		 get { } //Length: 176
 	}
 
-	[Obsolete("InstanceID is not used to track mesh references as of 2023/04/12")]
 	internal int id
 	{
 		 get { } //Length: 32
@@ -459,9 +401,7 @@ public sealed class ProBuilderMesh : MonoBehaviour
 
 	public bool userCollisions
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		 set { } //Length: 8
 	}
 
@@ -479,31 +419,22 @@ public sealed class ProBuilderMesh : MonoBehaviour
 
 	public ProBuilderMesh() { }
 
-	[CompilerGenerated]
 	private int <set_selectedFacesInternal>b__233_0(Face x) { }
 
-	[CompilerGenerated]
 	private int <SetSelectedFaces>b__247_0(Face x) { }
 
-	[CompilerGenerated]
 	private IEnumerable<int> <SetSelectedFaces>b__248_0(int x) { }
 
-	[CompilerGenerated]
 	private IEnumerable<Edge> <SetSelectedFaces>b__248_1(int x) { }
 
-	[CompilerGenerated]
 	internal static void add_componentHasBeenReset(Action<ProBuilderMesh> value) { }
 
-	[CompilerGenerated]
 	internal static void add_componentWillBeDestroyed(Action<ProBuilderMesh> value) { }
 
-	[CompilerGenerated]
 	public static void add_elementSelectionChanged(Action<ProBuilderMesh> value) { }
 
-	[CompilerGenerated]
 	internal static void add_meshWasInitialized(Action<ProBuilderMesh> value) { }
 
-	[CompilerGenerated]
 	public static void add_meshWillBeDestroyed(Action<ProBuilderMesh> value) { }
 
 	internal void AddSharedVertex(SharedVertex vertex) { }
@@ -634,7 +565,6 @@ public sealed class ProBuilderMesh : MonoBehaviour
 
 	public UnwrapParameters get_unwrapParameters() { }
 
-	[CompilerGenerated]
 	public bool get_userCollisions() { }
 
 	internal ushort get_versionIndex() { }
@@ -711,19 +641,14 @@ public sealed class ProBuilderMesh : MonoBehaviour
 
 	public void RefreshUV(IEnumerable<Face> facesToRefresh) { }
 
-	[CompilerGenerated]
 	internal static void remove_componentHasBeenReset(Action<ProBuilderMesh> value) { }
 
-	[CompilerGenerated]
 	internal static void remove_componentWillBeDestroyed(Action<ProBuilderMesh> value) { }
 
-	[CompilerGenerated]
 	public static void remove_elementSelectionChanged(Action<ProBuilderMesh> value) { }
 
-	[CompilerGenerated]
 	internal static void remove_meshWasInitialized(Action<ProBuilderMesh> value) { }
 
-	[CompilerGenerated]
 	public static void remove_meshWillBeDestroyed(Action<ProBuilderMesh> value) { }
 
 	internal void RemoveFromFaceSelectionAtIndex(int index) { }
@@ -778,7 +703,6 @@ public sealed class ProBuilderMesh : MonoBehaviour
 
 	public void set_unwrapParameters(UnwrapParameters value) { }
 
-	[CompilerGenerated]
 	public void set_userCollisions(bool value) { }
 
 	public void SetFaceColor(Face face, Color color) { }

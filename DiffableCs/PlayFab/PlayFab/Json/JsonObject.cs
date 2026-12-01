@@ -1,9 +1,6 @@
 namespace PlayFab.Json;
 
-[DefaultMember("Item")]
-[EditorBrowsable(1)]
-[GeneratedCode("simple-json", "1.0.0")]
-public class JsonObject : Action<GetItemsResponse>, T, Action<GetKongregateResponse>, T
+public class JsonObject : T, IObservable<TSource>, T, IObservable<TResult>
 {
 	private const int DICTIONARY_DEFAULT_SIZE = null; //Field offset: 0x0
 	private readonly Dictionary<string, object> _members; //Field offset: 0x10

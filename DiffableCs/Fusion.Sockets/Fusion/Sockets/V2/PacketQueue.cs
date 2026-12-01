@@ -1,8 +1,6 @@
 namespace Fusion.Sockets.V2;
 
-[IsByRefLike]
-[Obsolete("Types with embedded references are not supported in this version of your compiler.", True)]
-internal struct PacketQueue : IEnumerable<ApplicationInvite>
+internal struct PacketQueue : T
 {
 	private readonly Connection* connection; //Field offset: 0x0
 	private readonly Channel* channel; //Field offset: 0x8

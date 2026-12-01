@@ -1,9 +1,7 @@
 namespace Fusion;
 
-[Extension]
 public static class NetworkRunnerVisibilityExtensions
 {
-	[CompilerGenerated]
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
@@ -30,30 +28,22 @@ public static class NetworkRunnerVisibilityExtensions
 
 	private static void AddNodeToCommonLookup(RunnerVisibilityLink link) { }
 
-	[Extension]
 	public static void AddVisibilityNodes(NetworkRunner runner, GameObject go) { }
 
 	private static void CollectBehavioursAndAddNodes(GameObject go, NetworkRunner runner, List<RunnerVisibilityLink> existingNodes) { }
 
-	[Extension]
 	public static void DisableVisibilityExtension(NetworkRunner runner) { }
 
-	[Extension]
 	public static void EnableVisibilityExtension(NetworkRunner runner) { }
 
-	[Extension]
 	private static RunnerVisibility GetVisibilityInfo(NetworkRunner runner) { }
 
-	[Extension]
 	private static LinkedList<RunnerVisibilityLink> GetVisibilityNodes(NetworkRunner runner) { }
 
-	[Extension]
 	public static bool GetVisible(NetworkRunner runner) { }
 
-	[Extension]
 	public static bool HasVisibilityEnabled(NetworkRunner runner) { }
 
-	[Extension]
 	internal static bool IsRecognizedByRunnerVisibility(Type type) { }
 
 	internal static void RefreshCommonObjectVisibilities() { }
@@ -62,20 +52,16 @@ public static class NetworkRunnerVisibilityExtensions
 
 	private static void RegisterNode(RunnerVisibilityLink link, NetworkRunner runner, Component comp) { }
 
-	[RuntimeInitializeOnLoadMethod(4)]
 	private static void ResetAllSimulationStatics() { }
 
-	[RuntimeInitializeOnLoadMethod(4)]
 	private static void ResetStaticFields() { }
 
 	internal static void ResetStatics() { }
 
 	public static void RetryRefreshCommonLinks() { }
 
-	[Extension]
 	public static void SetVisible(NetworkRunner runner, bool isVisibile) { }
 
-	[Extension]
 	public static void UnregisterNode(RunnerVisibilityLink link) { }
 
 }

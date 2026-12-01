@@ -1,12 +1,11 @@
 namespace Unity.Burst;
 
-[IsReadOnly]
 public struct SharedStatic`1
 {
 	private const uint DefaultAlignment = null; //Field offset: 0x0
 	private readonly void* _buffer; //Field offset: 0x0
 
-	public T Data
+	public TSubContext Data
 	{
 		 get { } //Length: 44
 	}
@@ -18,26 +17,25 @@ public struct SharedStatic`1
 
 	private SharedStatic`1(void* buffer) { }
 
-	[Conditional("ENABLE_UNITY_COLLECTIONS_CHECKS")]
 	private static void CheckIf_T_IsUnmanagedOrThrow() { }
 
-	public T get_Data() { }
+	public TSubContext get_Data() { }
 
 	public void* get_UnsafeDataPointer() { }
 
-	public static SharedStatic<T> GetOrCreate(uint alignment = null) { }
+	public static SharedStatic<TSubContext> GetOrCreate(uint alignment = null) { }
 
-	public static SharedStatic<T> GetOrCreate(uint alignment = null) { }
+	public static SharedStatic<TSubContext> GetOrCreate(uint alignment = null) { }
 
-	public static SharedStatic<T> GetOrCreate(Type contextType, uint alignment = null) { }
+	public static SharedStatic<TSubContext> GetOrCreate(Type contextType, uint alignment = null) { }
 
-	public static SharedStatic<T> GetOrCreate(Type contextType, Type subContextType, uint alignment = null) { }
+	public static SharedStatic<TSubContext> GetOrCreate(Type contextType, Type subContextType, uint alignment = null) { }
 
-	public static SharedStatic<T> GetOrCreatePartiallyUnsafeWithHashCode(uint alignment, long hashCode) { }
+	public static SharedStatic<TSubContext> GetOrCreatePartiallyUnsafeWithHashCode(uint alignment, long hashCode) { }
 
-	public static SharedStatic<T> GetOrCreatePartiallyUnsafeWithSubHashCode(uint alignment, long subHashCode) { }
+	public static SharedStatic<TSubContext> GetOrCreatePartiallyUnsafeWithSubHashCode(uint alignment, long subHashCode) { }
 
-	public static SharedStatic<T> GetOrCreateUnsafe(uint alignment, long hashCode, long subHashCode) { }
+	public static SharedStatic<TSubContext> GetOrCreateUnsafe(uint alignment, long hashCode, long subHashCode) { }
 
 }
 

@@ -1,6 +1,5 @@
 namespace System.Net;
 
-[EditorBrowsable(1)]
 public delegate WriteStreamClosedEventHandler
 {
 

@@ -1,28 +1,17 @@
 //Type is in global namespace
 
-[DefaultExecutionOrder(90)]
 public class NameTag : MonoBehaviour
 {
-	private const int W = null; //Field offset: 0x0
-	private const int H = null; //Field offset: 0x0
-	private const int Line = null; //Field offset: 0x0
-	private const float TitleEvery = null; //Field offset: 0x0
 	private static readonly int BaseMap; //Field offset: 0x0
-	private const float OverWorn = null; //Field offset: 0x0
 	private static readonly int TagColour; //Field offset: 0x4
 	private static readonly int TagLight; //Field offset: 0x8
 	private static readonly List<NameTag> live; //Field offset: 0x10
 	private static bool nameChanged; //Field offset: 0x18
-	[CompilerGenerated]
 	private static NameTag <Yours>k__BackingField; //Field offset: 0x20
 	private static NetworkBootstrap yoursFor; //Field offset: 0x28
-	[Tooltip("The head it floats over.")]
 	public Transform head; //Field offset: 0x20
-	[Tooltip("How far over the head's middle (m).")]
 	public float above; //Field offset: 0x28
-	[Tooltip("How wide the tag is (m); its height follows.")]
 	public float width; //Field offset: 0x2C
-	[Tooltip("What they're wearing: the tag floats over anything on their head that's taller than where it would be (a chef's hat).")]
 	public CosmeticWearer wearer; //Field offset: 0x30
 	private Texture2D tex; //Field offset: 0x38
 	private Color32[] px; //Field offset: 0x40
@@ -60,9 +49,7 @@ public class NameTag : MonoBehaviour
 
 	public static NameTag Yours
 	{
-		[CompilerGenerated]
 		 get { } //Length: 88
-		[CompilerGenerated]
 		private set { } //Length: 96
 	}
 
@@ -84,7 +71,6 @@ public class NameTag : MonoBehaviour
 
 	private void Flip(bool reversed) { }
 
-	[RuntimeInitializeOnLoadMethod(4)]
 	private static void Forget() { }
 
 	public Color32[] get_Pixels() { }
@@ -95,7 +81,6 @@ public class NameTag : MonoBehaviour
 
 	public int get_TitleId() { }
 
-	[CompilerGenerated]
 	public static NameTag get_Yours() { }
 
 	private static CosmeticWearer HatsOn(NetworkBootstrap rig) { }
@@ -114,7 +99,6 @@ public class NameTag : MonoBehaviour
 
 	private void OnEnable() { }
 
-	[CompilerGenerated]
 	private static void set_Yours(NameTag value) { }
 
 	public void SetName(string name) { }

@@ -2,7 +2,6 @@ namespace System.Xml;
 
 internal class XmlDownloadManager
 {
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass4_0
 	{
 		public Uri uri; //Field offset: 0x10
@@ -28,7 +27,6 @@ internal class XmlDownloadManager
 
 	private Stream GetNonFileStream(Uri uri, ICredentials credentials, IWebProxy proxy, RequestCachePolicy cachePolicy) { }
 
-	[AsyncStateMachine(typeof(<GetNonFileStreamAsync>d__5))]
 	private Task<Stream> GetNonFileStreamAsync(Uri uri, ICredentials credentials, IWebProxy proxy, RequestCachePolicy cachePolicy) { }
 
 	internal Stream GetStream(Uri uri, ICredentials credentials, IWebProxy proxy, RequestCachePolicy cachePolicy) { }

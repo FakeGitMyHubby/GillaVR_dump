@@ -1,6 +1,6 @@
 namespace System;
 
-public sealed class Version : T1, T, T, T, T
+public sealed class Version : IComparable<FixedList512Bytes<T>>, T, IComparable<FixedList512Bytes<T>>, T, IComparable<FixedList512Bytes<T>>
 {
 	private readonly int _Major; //Field offset: 0x10
 	private readonly int _Minor; //Field offset: 0x14

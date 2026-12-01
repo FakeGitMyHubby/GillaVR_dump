@@ -1,6 +1,5 @@
 namespace Mono;
 
-[DefaultMember("Item")]
 internal struct RuntimeGPtrArrayHandle
 {
 	private GPtrArray* value; //Field offset: 0x0

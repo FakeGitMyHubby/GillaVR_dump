@@ -1,7 +1,5 @@
 namespace System.Runtime.Remoting.Metadata;
 
-[AttributeUsage(1052)]
-[ComVisible(True)]
 public sealed class SoapTypeAttribute : SoapAttribute
 {
 	private bool _useAttribute; //Field offset: 0x28

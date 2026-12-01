@@ -1,6 +1,5 @@
 namespace UnityEngine.InputSystem;
 
-[DebuggerDisplay("Value = {Get()}")]
 public class InputValue
 {
 	internal Nullable<CallbackContext> m_Context; //Field offset: 0x10
@@ -14,7 +13,7 @@ public class InputValue
 
 	public object Get() { }
 
-	public TValue Get() { }
+	public TDevice Get() { }
 
 	public bool get_isPressed() { }
 

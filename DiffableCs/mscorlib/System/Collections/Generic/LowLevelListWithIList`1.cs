@@ -1,8 +1,8 @@
 namespace System.Collections.Generic;
 
-internal sealed class LowLevelListWithIList`1 : TValue, T, TSet, T
+internal sealed class LowLevelListWithIList`1 : IEnumerable<InputBinding>, T, IEnumerable<InputControl>, T
 {
-	public struct Enumerator : T, T, TValue
+	public struct Enumerator : IEnumerable<IInRoomCallbacks>, T, IEnumerable<ILckMonitor>
 	{
 		private readonly Stack<T> _stack; //Field offset: 0x0
 		private readonly int _version; //Field offset: 0x0

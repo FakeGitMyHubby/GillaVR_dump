@@ -1,30 +1,20 @@
 namespace Photon.Voice;
 
-public class LocalVoice : IEnumerator<bool>
+public class LocalVoice : T
 {
 	public const int DATA_POOL_CAPACITY = null; //Field offset: 0x0
 	private const int FRAME_PART_SIZE = null; //Field offset: 0x0
 	private const int NO_TRANSMIT_TIMEOUT_MS = null; //Field offset: 0x0
 	private bool transmitEnabled; //Field offset: 0x10
-	[CompilerGenerated]
 	private int <FramesSent>k__BackingField; //Field offset: 0x14
-	[CompilerGenerated]
 	private int <FramesSentFragmented>k__BackingField; //Field offset: 0x18
-	[CompilerGenerated]
 	private int <FramesSentFragments>k__BackingField; //Field offset: 0x1C
-	[CompilerGenerated]
 	private int <FramesSentBytes>k__BackingField; //Field offset: 0x20
-	[CompilerGenerated]
 	private bool <Reliable>k__BackingField; //Field offset: 0x24
-	[CompilerGenerated]
 	private bool <Encrypt>k__BackingField; //Field offset: 0x25
-	[CompilerGenerated]
 	private bool <Fragment>k__BackingField; //Field offset: 0x26
-	[CompilerGenerated]
 	private int <FEC>k__BackingField; //Field offset: 0x28
-	[CompilerGenerated]
 	private IServiceable <LocalUserServiceable>k__BackingField; //Field offset: 0x30
-	[CompilerGenerated]
 	private byte <InterestGroup>k__BackingField; //Field offset: 0x38
 	private bool debugEchoMode; //Field offset: 0x39
 	protected int[] targetPlayers_; //Field offset: 0x40
@@ -39,11 +29,8 @@ public class LocalVoice : IEnumerator<bool>
 	protected ArraySegment<byte> configFrame; //Field offset: 0xA0
 	protected bool disposed; //Field offset: 0xB0
 	protected object disposeLock; //Field offset: 0xB8
-	[CompilerGenerated]
 	private readonly string <shortName>k__BackingField; //Field offset: 0xC0
-	[CompilerGenerated]
 	private readonly string <Name>k__BackingField; //Field offset: 0xC8
-	[CompilerGenerated]
 	private readonly string <LogPrefix>k__BackingField; //Field offset: 0xD0
 	private int lastTransmitTime; //Field offset: 0xD8
 	private byte[] fecBuffer; //Field offset: 0xE0
@@ -62,9 +49,7 @@ public class LocalVoice : IEnumerator<bool>
 
 	public bool Encrypt
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		 set { } //Length: 8
 	}
 
@@ -75,53 +60,40 @@ public class LocalVoice : IEnumerator<bool>
 
 	public int FEC
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		 set { } //Length: 8
 	}
 
 	public bool Fragment
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		 set { } //Length: 8
 	}
 
 	public int FramesSent
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		private set { } //Length: 8
 	}
 
 	public int FramesSentBytes
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		private set { } //Length: 8
 	}
 
 	public int FramesSentFragmented
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		private set { } //Length: 8
 	}
 
 	public int FramesSentFragments
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		private set { } //Length: 8
 	}
 
-	[Obsolete("Use InterestGroup.")]
 	public byte Group
 	{
 		 get { } //Length: 8
@@ -140,9 +112,7 @@ public class LocalVoice : IEnumerator<bool>
 
 	public byte InterestGroup
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		 set { } //Length: 8
 	}
 
@@ -158,29 +128,23 @@ public class LocalVoice : IEnumerator<bool>
 
 	public IServiceable LocalUserServiceable
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		 set { } //Length: 8
 	}
 
 	public string LogPrefix
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
 	}
 
 	public string Name
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
 	}
 
 	public bool Reliable
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		 set { } //Length: 8
 	}
 
@@ -196,7 +160,6 @@ public class LocalVoice : IEnumerator<bool>
 
 	protected string shortName
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
 	}
 
@@ -222,27 +185,20 @@ public class LocalVoice : IEnumerator<bool>
 
 	public bool get_DebugEchoMode() { }
 
-	[CompilerGenerated]
 	public bool get_Encrypt() { }
 
 	public int get_EventBufferSize() { }
 
-	[CompilerGenerated]
 	public int get_FEC() { }
 
-	[CompilerGenerated]
 	public bool get_Fragment() { }
 
-	[CompilerGenerated]
 	public int get_FramesSent() { }
 
-	[CompilerGenerated]
 	public int get_FramesSentBytes() { }
 
-	[CompilerGenerated]
 	public int get_FramesSentFragmented() { }
 
-	[CompilerGenerated]
 	public int get_FramesSentFragments() { }
 
 	public byte get_Group() { }
@@ -251,30 +207,24 @@ public class LocalVoice : IEnumerator<bool>
 
 	public VoiceInfo get_Info() { }
 
-	[CompilerGenerated]
 	public byte get_InterestGroup() { }
 
 	public bool get_IsCurrentlyTransmitting() { }
 
 	protected bool get_isJoined() { }
 
-	[CompilerGenerated]
 	public IServiceable get_LocalUserServiceable() { }
 
-	[CompilerGenerated]
 	public string get_LogPrefix() { }
 
-	[CompilerGenerated]
 	public string get_Name() { }
 
-	[CompilerGenerated]
 	public bool get_Reliable() { }
 
 	public string get_SendSpacingProfileDump() { }
 
 	public int get_SendSpacingProfileMax() { }
 
-	[CompilerGenerated]
 	protected string get_shortName() { }
 
 	public int[] get_TargetPlayers() { }
@@ -313,36 +263,26 @@ public class LocalVoice : IEnumerator<bool>
 
 	public void set_DebugEchoMode(bool value) { }
 
-	[CompilerGenerated]
 	public void set_Encrypt(bool value) { }
 
-	[CompilerGenerated]
 	public void set_FEC(int value) { }
 
-	[CompilerGenerated]
 	public void set_Fragment(bool value) { }
 
-	[CompilerGenerated]
 	private void set_FramesSent(int value) { }
 
-	[CompilerGenerated]
 	private void set_FramesSentBytes(int value) { }
 
-	[CompilerGenerated]
 	private void set_FramesSentFragmented(int value) { }
 
-	[CompilerGenerated]
 	private void set_FramesSentFragments(int value) { }
 
 	public void set_Group(byte value) { }
 
-	[CompilerGenerated]
 	public void set_InterestGroup(byte value) { }
 
-	[CompilerGenerated]
 	public void set_LocalUserServiceable(IServiceable value) { }
 
-	[CompilerGenerated]
 	public void set_Reliable(bool value) { }
 
 	public void set_TargetPlayers(int[] value) { }

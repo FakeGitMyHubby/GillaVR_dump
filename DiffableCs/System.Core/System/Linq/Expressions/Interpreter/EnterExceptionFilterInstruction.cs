@@ -22,7 +22,6 @@ internal sealed class EnterExceptionFilterInstruction : Instruction
 
 	public override int get_ProducedStack() { }
 
-	[ExcludeFromCodeCoverage]
 	public override int Run(InterpretedFrame frame) { }
 
 }

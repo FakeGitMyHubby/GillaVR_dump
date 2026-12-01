@@ -1,28 +1,21 @@
 namespace UnityEngine.Rendering;
 
-[DefaultMember("Item")]
-public class ObservableList`1 : T7, T, T7, T
+public class ObservableList`1 : T, IEquatable<TKey>, T, IEquatable<TKey>
 {
 	private List<T> m_List; //Field offset: 0x0
 	private readonly Comparison<T> m_Comparison; //Field offset: 0x0
-	[CompilerGenerated]
 	private ListChangedEventHandler<T> ItemAdded; //Field offset: 0x0
-	[CompilerGenerated]
 	private ListChangedEventHandler<T> ItemRemoved; //Field offset: 0x0
 
 	public event ListChangedEventHandler<T> ItemAdded
 	{
-		[CompilerGenerated]
 		 add { } //Length: 176
-		[CompilerGenerated]
 		 remove { } //Length: 176
 	}
 
 	public event ListChangedEventHandler<T> ItemRemoved
 	{
-		[CompilerGenerated]
 		 add { } //Length: 176
-		[CompilerGenerated]
 		 remove { } //Length: 176
 	}
 
@@ -52,10 +45,8 @@ public class ObservableList`1 : T7, T, T7, T
 
 	public void Add(T item) { }
 
-	[CompilerGenerated]
 	public void add_ItemAdded(ListChangedEventHandler<T> value) { }
 
-	[CompilerGenerated]
 	public void add_ItemRemoved(ListChangedEventHandler<T> value) { }
 
 	public void Clear() { }
@@ -82,10 +73,8 @@ public class ObservableList`1 : T7, T, T7, T
 
 	public int Remove(T[] items) { }
 
-	[CompilerGenerated]
 	public void remove_ItemAdded(ListChangedEventHandler<T> value) { }
 
-	[CompilerGenerated]
 	public void remove_ItemRemoved(ListChangedEventHandler<T> value) { }
 
 	public void RemoveAt(int index) { }

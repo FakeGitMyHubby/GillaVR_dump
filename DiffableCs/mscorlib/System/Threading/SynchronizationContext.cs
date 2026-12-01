@@ -16,7 +16,6 @@ public class SynchronizationContext
 
 	internal static SynchronizationContext CurrentNoFlow
 	{
-		[FriendAccessAllowed]
 		 get { } //Length: 60
 	}
 
@@ -28,7 +27,6 @@ public class SynchronizationContext
 
 	internal static SynchronizationContext get_CurrentExplicit() { }
 
-	[FriendAccessAllowed]
 	internal static SynchronizationContext get_CurrentNoFlow() { }
 
 	private static SynchronizationContext GetThreadLocalContext() { }
@@ -45,13 +43,8 @@ public class SynchronizationContext
 
 	public static void SetSynchronizationContext(SynchronizationContext syncContext) { }
 
-	[CLSCompliant(False)]
-	[PrePrepareMethod]
 	public virtual int Wait(nint[] waitHandles, bool waitAll, int millisecondsTimeout) { }
 
-	[CLSCompliant(False)]
-	[PrePrepareMethod]
-	[ReliabilityContract(3, 1)]
 	protected static int WaitHelper(nint[] waitHandles, bool waitAll, int millisecondsTimeout) { }
 
 }

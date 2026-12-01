@@ -1,6 +1,6 @@
 namespace Fusion;
 
-internal class FixedFeedback : Action<CallbackContext>
+internal class FixedFeedback : T
 {
 	private readonly double _outputMin; //Field offset: 0x10
 	private readonly double _outputMax; //Field offset: 0x18

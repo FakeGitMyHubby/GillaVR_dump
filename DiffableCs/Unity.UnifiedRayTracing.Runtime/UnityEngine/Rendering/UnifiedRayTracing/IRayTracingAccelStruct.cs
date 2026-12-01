@@ -1,6 +1,6 @@
 namespace UnityEngine.Rendering.UnifiedRayTracing;
 
-public interface IRayTracingAccelStruct : IEnumerator<Parameter>
+public interface IRayTracingAccelStruct : T
 {
 
 	public int AddInstance(MeshInstanceDesc meshInstance) { }

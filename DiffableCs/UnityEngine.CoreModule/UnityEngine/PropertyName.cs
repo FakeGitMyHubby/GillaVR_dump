@@ -1,7 +1,6 @@
 namespace UnityEngine;
 
-[UsedByNativeCode]
-public struct PropertyName : T
+public struct PropertyName : JobWrapper<T>
 {
 	internal int id; //Field offset: 0x0
 

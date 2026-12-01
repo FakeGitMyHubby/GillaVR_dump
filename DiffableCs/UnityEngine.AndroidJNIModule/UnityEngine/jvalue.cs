@@ -1,6 +1,5 @@
 namespace UnityEngine;
 
-[NativeType(1, "ScriptingJvalue")]
 public struct jvalue
 {
 	public bool z; //Field offset: 0x0

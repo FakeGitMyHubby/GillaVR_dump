@@ -1,6 +1,5 @@
 namespace System.Threading.Tasks;
 
-[Flags]
 public enum TaskCreationOptions : int
 {
 	None = null,

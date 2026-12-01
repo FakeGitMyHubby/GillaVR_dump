@@ -1,6 +1,6 @@
 namespace UnityEngine.Rendering;
 
-internal class InstanceCullingBatcher : IEnumerable<TSource>
+internal class InstanceCullingBatcher : T
 {
 	private GPUResidentContext m_GRDContext; //Field offset: 0x10
 	private InstanceDataSystem m_InstanceDataSystem; //Field offset: 0x18

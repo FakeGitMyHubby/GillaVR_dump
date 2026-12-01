@@ -1,7 +1,6 @@
 namespace UnityEngine.UIElements;
 
-[UxmlObject]
-public class Column : T2
+public class Column : IEnumerable<X509Extension>
 {
 	protected internal abstract class TextInputBase : VisualElement
 	{
@@ -14,7 +13,6 @@ public class Column : T2
 		public static readonly string innerScrollviewUssClassName; //Field offset: 0x0
 		public static readonly string innerViewportUssClassName; //Field offset: 0x0
 		public static readonly string innerContentContainerUssClassName; //Field offset: 0x0
-		[CompilerGenerated]
 		private TextElement <textElement>k__BackingField; //Field offset: 0x0
 		internal ScrollView scrollView; //Field offset: 0x0
 		internal VisualElement multilineContainer; //Field offset: 0x0
@@ -36,9 +34,7 @@ public class Column : T2
 
 		internal TextElement textElement
 		{
-			[CompilerGenerated]
 			 get { } //Length: 8
-			[CompilerGenerated]
 			private set { } //Length: 16
 		}
 
@@ -57,7 +53,6 @@ public class Column : T2
 
 		public ITextEdition get_textEdition() { }
 
-		[CompilerGenerated]
 		internal TextElement get_textElement() { }
 
 		public ITextSelection get_textSelection() { }
@@ -80,7 +75,6 @@ public class Column : T2
 
 		public void set_text(string value) { }
 
-		[CompilerGenerated]
 		private void set_textElement(TextElement value) { }
 
 		internal void SetMultiline() { }
@@ -105,7 +99,6 @@ public class Column : T2
 
 	}
 
-	[Obsolete("UxmlObjectFactory<T> is deprecated and will be removed. Use UxmlElementAttribute instead.", False)]
 	internal class UxmlObjectFactory
 	{
 
@@ -113,7 +106,6 @@ public class Column : T2
 
 	}
 
-	[Obsolete("UxmlObjectFactory<T> is deprecated and will be removed. Use UxmlElementAttribute instead.", False)]
 	internal class UxmlObjectFactory`1
 	{
 
@@ -148,40 +140,29 @@ public class Column : T2
 	private bool m_Resizable; //Field offset: 0x63
 	private VisualTreeAsset m_HeaderTemplate; //Field offset: 0x68
 	private VisualTreeAsset m_CellTemplate; //Field offset: 0x70
-	[CompilerGenerated]
 	private EventHandler<BindablePropertyChangedEventArgs> propertyChanged; //Field offset: 0x78
-	[CompilerGenerated]
 	private Columns <collection>k__BackingField; //Field offset: 0x80
-	[CompilerGenerated]
 	private Action<Column, ColumnDataType> changed; //Field offset: 0x88
-	[CompilerGenerated]
 	private Action<Column> resized; //Field offset: 0x90
 
 	internal event Action<Column, ColumnDataType> changed
 	{
-		[CompilerGenerated]
 		 add { } //Length: 176
-		[CompilerGenerated]
 		 remove { } //Length: 176
 	}
 
 	public event EventHandler<BindablePropertyChangedEventArgs> propertyChanged
 	{
-		[CompilerGenerated]
 		 add { } //Length: 176
-		[CompilerGenerated]
 		 remove { } //Length: 176
 	}
 
 	internal event Action<Column> resized
 	{
-		[CompilerGenerated]
 		 add { } //Length: 176
-		[CompilerGenerated]
 		 remove { } //Length: 176
 	}
 
-	[CreateProperty]
 	public VisualTreeAsset cellTemplate
 	{
 		 get { } //Length: 8
@@ -190,9 +171,7 @@ public class Column : T2
 
 	public Columns collection
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		internal set { } //Length: 8
 	}
 
@@ -201,84 +180,72 @@ public class Column : T2
 		 set { } //Length: 48
 	}
 
-	[CreateProperty]
 	public VisualTreeAsset headerTemplate
 	{
 		 get { } //Length: 8
 		 set { } //Length: 236
 	}
 
-	[CreateProperty]
 	public Background icon
 	{
 		 get { } //Length: 12
 		 set { } //Length: 200
 	}
 
-	[CreateProperty]
 	public Length maxWidth
 	{
 		 get { } //Length: 8
 		 set { } //Length: 168
 	}
 
-	[CreateProperty]
 	public Length minWidth
 	{
 		 get { } //Length: 8
 		 set { } //Length: 168
 	}
 
-	[CreateProperty]
 	public string name
 	{
 		 get { } //Length: 8
 		 set { } //Length: 192
 	}
 
-	[CreateProperty]
 	public bool optional
 	{
 		 get { } //Length: 8
 		 set { } //Length: 160
 	}
 
-	[CreateProperty]
 	public bool resizable
 	{
 		 get { } //Length: 8
 		 set { } //Length: 160
 	}
 
-	[CreateProperty]
 	public bool sortable
 	{
 		 get { } //Length: 8
 		 set { } //Length: 160
 	}
 
-	[CreateProperty]
 	public bool stretchable
 	{
 		 get { } //Length: 8
 		 set { } //Length: 160
 	}
 
-	[CreateProperty]
 	public string title
 	{
 		 get { } //Length: 8
 		 set { } //Length: 196
 	}
 
-	[CreateProperty]
 	public bool visible
 	{
 		 get { } //Length: 8
 		 set { } //Length: 160
 	}
 
-	[CreateProperty]
 	public Length width
 	{
 		 get { } //Length: 8
@@ -289,18 +256,14 @@ public class Column : T2
 
 	public Column() { }
 
-	[CompilerGenerated]
 	internal void add_changed(Action<Column, ColumnDataType> value) { }
 
-	[CompilerGenerated]
 	public void add_propertyChanged(EventHandler<BindablePropertyChangedEventArgs> value) { }
 
-	[CompilerGenerated]
 	internal void add_resized(Action<Column> value) { }
 
 	public VisualTreeAsset get_cellTemplate() { }
 
-	[CompilerGenerated]
 	public Columns get_collection() { }
 
 	public VisualTreeAsset get_headerTemplate() { }
@@ -331,18 +294,14 @@ public class Column : T2
 
 	private void NotifyPropertyChanged(in BindingId property) { }
 
-	[CompilerGenerated]
 	internal void remove_changed(Action<Column, ColumnDataType> value) { }
 
-	[CompilerGenerated]
 	public void remove_propertyChanged(EventHandler<BindablePropertyChangedEventArgs> value) { }
 
-	[CompilerGenerated]
 	internal void remove_resized(Action<Column> value) { }
 
 	public void set_cellTemplate(VisualTreeAsset value) { }
 
-	[CompilerGenerated]
 	internal void set_collection(Columns value) { }
 
 	internal void set_desiredWidth(float value) { }

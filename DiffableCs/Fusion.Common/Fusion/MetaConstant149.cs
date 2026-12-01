@@ -1,7 +1,6 @@
 namespace Fusion;
 
-[IsReadOnly]
-public struct MetaConstant149 : IEnumerable<VisualTreeAsset>
+public struct MetaConstant149 : T
 {
 
 	public int ExpectedSize

@@ -1,35 +1,33 @@
 namespace Unity.Collections;
 
-[DebuggerDisplay("Key = {Key}, Value = {Value}")]
-[GenerateTestsForBurstCompatibility(GenericTypeArguments = new IL2CPP_TYPE_IL2CPP_TYPE_INDEX[] {typeof(int), typeof(int)})]
 public struct KVPair`2
 {
-	internal HashMapHelper<TKey>* m_Data; //Field offset: 0x0
+	internal HashMapHelper<T>* m_Data; //Field offset: 0x0
 	internal int m_Index; //Field offset: 0x0
 	internal int m_Next; //Field offset: 0x0
 
-	public TKey Key
+	public T Key
 	{
 		 get { } //Length: 48
 	}
 
-	public static KVPair<TKey, TValue> Null
+	public static KVPair<T, T> Null
 	{
 		 get { } //Length: 12
 	}
 
-	public TValue Value
+	public T Value
 	{
 		 get { } //Length: 72
 	}
 
-	public TKey get_Key() { }
+	public T get_Key() { }
 
-	public static KVPair<TKey, TValue> get_Null() { }
+	public static KVPair<T, T> get_Null() { }
 
-	public TValue get_Value() { }
+	public T get_Value() { }
 
-	public bool GetKeyValue(out TKey key, out TValue value) { }
+	public bool GetKeyValue(out T key, out T value) { }
 
 }
 

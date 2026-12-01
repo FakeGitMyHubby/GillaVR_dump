@@ -1,9 +1,8 @@
 namespace Photon.Realtime;
 
-[Extension]
 public static class AsyncExtensions
 {
-	private struct <<CreateServiceTask>b__0>d : IEnumerator<NetworkObject>
+	private struct <<CreateServiceTask>b__0>d : T
 	{
 		public int <>1__state; //Field offset: 0x0
 		public AsyncTaskMethodBuilder <>t__builder; //Field offset: 0x8
@@ -14,12 +13,10 @@ public static class AsyncExtensions
 
 		private void MoveNext() { }
 
-		[DebuggerHidden]
 		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass1_0
 	{
 		public RealtimeClient client; //Field offset: 0x10
@@ -32,7 +29,6 @@ public static class AsyncExtensions
 
 	}
 
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass1_1
 	{
 		public AsyncOperationHandler handler; //Field offset: 0x10
@@ -47,7 +43,6 @@ public static class AsyncExtensions
 
 	}
 
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass10_0
 	{
 		public RealtimeClient client; //Field offset: 0x10
@@ -61,7 +56,6 @@ public static class AsyncExtensions
 
 	}
 
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass10_1
 	{
 		public AsyncOperationHandler handler; //Field offset: 0x10
@@ -79,7 +73,6 @@ public static class AsyncExtensions
 
 	}
 
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass11_0
 	{
 		public RealtimeClient client; //Field offset: 0x10
@@ -94,7 +87,6 @@ public static class AsyncExtensions
 
 	}
 
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass11_1
 	{
 		public AsyncOperationHandler handler; //Field offset: 0x10
@@ -114,7 +106,6 @@ public static class AsyncExtensions
 
 	}
 
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass12_0
 	{
 		public RealtimeClient client; //Field offset: 0x10
@@ -128,7 +119,6 @@ public static class AsyncExtensions
 
 	}
 
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass12_1
 	{
 		public AsyncOperationHandler handler; //Field offset: 0x10
@@ -144,7 +134,6 @@ public static class AsyncExtensions
 
 	}
 
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass13_0
 	{
 		public RealtimeClient client; //Field offset: 0x10
@@ -158,7 +147,6 @@ public static class AsyncExtensions
 
 	}
 
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass13_1
 	{
 		public AsyncOperationHandler handler; //Field offset: 0x10
@@ -171,7 +159,6 @@ public static class AsyncExtensions
 
 	}
 
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass14_0
 	{
 		public RealtimeClient client; //Field offset: 0x10
@@ -185,7 +172,6 @@ public static class AsyncExtensions
 
 	}
 
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass14_1
 	{
 		public AsyncOperationHandler handler; //Field offset: 0x10
@@ -198,7 +184,6 @@ public static class AsyncExtensions
 
 	}
 
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass15_0
 	{
 		public RealtimeClient client; //Field offset: 0x10
@@ -211,7 +196,6 @@ public static class AsyncExtensions
 
 	}
 
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass15_1
 	{
 		public AsyncOperationHandler handler; //Field offset: 0x10
@@ -224,7 +208,6 @@ public static class AsyncExtensions
 
 	}
 
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass17_0
 	{
 		private struct MonoScriptData
@@ -245,12 +228,10 @@ public static class AsyncExtensions
 
 		public <>c__DisplayClass17_0() { }
 
-		[AsyncStateMachine(typeof(<<CreateServiceTask>b__0>d))]
 		internal Task <CreateServiceTask>b__0() { }
 
 	}
 
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass18_0
 	{
 		public RealtimeClient client; //Field offset: 0x10
@@ -261,7 +242,6 @@ public static class AsyncExtensions
 
 	}
 
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass18_1
 	{
 		public AsyncOperationHandler handler; //Field offset: 0x10
@@ -272,7 +252,6 @@ public static class AsyncExtensions
 
 	}
 
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass2_0
 	{
 		public RealtimeClient client; //Field offset: 0x10
@@ -286,7 +265,6 @@ public static class AsyncExtensions
 
 	}
 
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass2_1
 	{
 		public AsyncOperationHandler handler; //Field offset: 0x10
@@ -304,7 +282,6 @@ public static class AsyncExtensions
 
 	}
 
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass4_0
 	{
 		public RealtimeClient client; //Field offset: 0x10
@@ -316,7 +293,6 @@ public static class AsyncExtensions
 
 	}
 
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass4_1
 	{
 		public AsyncOperationHandler handler; //Field offset: 0x10
@@ -329,7 +305,6 @@ public static class AsyncExtensions
 
 	}
 
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass5_0
 	{
 		public RealtimeClient client; //Field offset: 0x10
@@ -341,7 +316,6 @@ public static class AsyncExtensions
 
 	}
 
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass5_1
 	{
 		public AsyncOperationHandler handler; //Field offset: 0x10
@@ -352,7 +326,6 @@ public static class AsyncExtensions
 
 	}
 
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass6_0
 	{
 		public RealtimeClient client; //Field offset: 0x10
@@ -372,7 +345,6 @@ public static class AsyncExtensions
 
 	}
 
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass6_1
 	{
 		public bool regionListReceived; //Field offset: 0x10
@@ -390,7 +362,6 @@ public static class AsyncExtensions
 
 	}
 
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass7_0
 	{
 		public RealtimeClient client; //Field offset: 0x10
@@ -404,7 +375,6 @@ public static class AsyncExtensions
 
 	}
 
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass7_1
 	{
 		public AsyncOperationHandler handler; //Field offset: 0x10
@@ -422,7 +392,6 @@ public static class AsyncExtensions
 
 	}
 
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass8_0
 	{
 		public RealtimeClient client; //Field offset: 0x10
@@ -436,7 +405,6 @@ public static class AsyncExtensions
 
 	}
 
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass8_1
 	{
 		public AsyncOperationHandler handler; //Field offset: 0x10
@@ -452,7 +420,6 @@ public static class AsyncExtensions
 
 	}
 
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass9_0
 	{
 		public RealtimeClient client; //Field offset: 0x10
@@ -468,62 +435,42 @@ public static class AsyncExtensions
 	}
 
 
-	[Extension]
 	public static Task<RegionHandler> ConnectToNameserverAndWaitForRegionsAsync(RealtimeClient client, AppSettings appSettings, bool pingRegions = null, AsyncConfig config = null) { }
 
-	[Extension]
 	public static Task ConnectUsingSettingsAsync(RealtimeClient client, AppSettings appSettings, AsyncConfig config = null) { }
 
-	[Extension]
 	public static Task<short> CreateAndJoinRoomAsync(RealtimeClient client, EnterRoomArgs enterRoomArgs, bool throwOnError = null, AsyncConfig config = null) { }
 
-	[Extension]
 	public static AsyncOperationHandler CreateConnectionHandler(RealtimeClient client, bool throwOnErrors = null, AsyncConfig config = null) { }
 
-	[Extension]
 	public static void CreateServiceTask(RealtimeClient client, CancellationToken token, TaskCompletionSource<short> completionSource = null, IDisposable disposable = null, AsyncConfig config = null) { }
 
-	[Extension]
 	public static Task DisconnectAsync(RealtimeClient client, AsyncConfig config = null) { }
 
-	[Extension]
 	public static Task<short> JoinLobbyAsync(RealtimeClient client, TypedLobby lobby = null, bool throwOnError = null, AsyncConfig config = null) { }
 
-	[Extension]
 	public static Task<short> JoinOrCreateRoomAsync(RealtimeClient client, EnterRoomArgs enterRoomArgs, bool throwOnError = null, AsyncConfig config = null) { }
 
-	[Extension]
 	public static Task<short> JoinRandomOrCreateRoomAsync(RealtimeClient client, JoinRandomRoomArgs joinRandomRoomParams = null, EnterRoomArgs enterRoomArgs = null, bool throwOnError = null, AsyncConfig config = null) { }
 
-	[Extension]
 	public static Task<short> JoinRandomRoomAsync(RealtimeClient client, JoinRandomRoomArgs joinRandomRoomParams = null, bool throwOnError = null, AsyncConfig config = null) { }
 
-	[Extension]
 	public static Task<short> JoinRoomAsync(RealtimeClient client, EnterRoomArgs enterRoomArgs, bool throwOnError = null, AsyncConfig config = null) { }
 
-	[Extension]
 	public static Task<short> LeaveLobbyAsync(RealtimeClient client, bool throwOnError = null, AsyncConfig config = null) { }
 
-	[Extension]
 	public static Task LeaveRoomAsync(RealtimeClient client, bool becomeInactive = null, bool throwOnError = null, AsyncConfig config = null) { }
 
-	[Extension]
-	[Obsolete("Use ReconnectAndRejoinAsync(this RealtimeClient client, object ticket, bool throwOnError, AsyncConfig config) instead")]
 	public static Task<short> ReconnectAndRejoinAsync(RealtimeClient client, bool throwOnError = null, AsyncConfig config = null) { }
 
-	[Extension]
 	public static Task<short> ReconnectAndRejoinAsync(RealtimeClient client, object ticket = null, bool throwOnError = null, AsyncConfig config = null) { }
 
-	[Extension]
 	public static Task ReconnectToMasterAsync(RealtimeClient client, AsyncConfig config = null) { }
 
-	[Extension]
 	public static Task<short> RejoinRoomAsync(RealtimeClient client, string roomName, object ticket = null, bool throwOnError = null, AsyncConfig config = null) { }
 
-	[Extension]
 	internal static AsyncConfig Resolve(AsyncConfig config) { }
 
-	[Extension]
 	public static Task WaitForDisconnect(RealtimeClient client, AsyncConfig config = null) { }
 
 }

@@ -58,7 +58,6 @@ public abstract class OpenXRInteractionFeature : OpenXRFeature
 
 	}
 
-	[Flags]
 	protected internal enum StatFlags : int
 	{
 		StatOptionNone = null,

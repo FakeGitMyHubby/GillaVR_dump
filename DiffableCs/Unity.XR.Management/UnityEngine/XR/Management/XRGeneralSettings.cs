@@ -4,10 +4,7 @@ public class XRGeneralSettings : ScriptableObject
 {
 	public static string k_SettingsKey; //Field offset: 0x0
 	internal static XRGeneralSettings s_RuntimeSettingsInstance; //Field offset: 0x8
-	[SerializeField]
 	internal XRManagerSettings m_LoaderManagerInstance; //Field offset: 0x18
-	[SerializeField]
-	[Tooltip("Toggling this on/off will enable/disable the automatic startup of XR at run time.")]
 	internal bool m_InitManagerOnStart; //Field offset: 0x20
 	private XRManagerSettings m_XRManager; //Field offset: 0x28
 	private bool m_ProviderIntialized; //Field offset: 0x30
@@ -38,10 +35,8 @@ public class XRGeneralSettings : ScriptableObject
 
 	public XRGeneralSettings() { }
 
-	[RuntimeInitializeOnLoadMethod(2)]
 	internal static void AttemptInitializeXRSDKOnLoad() { }
 
-	[RuntimeInitializeOnLoadMethod(3)]
 	internal static void AttemptStartXRSDKOnBeforeSplashScreen() { }
 
 	private void Awake() { }

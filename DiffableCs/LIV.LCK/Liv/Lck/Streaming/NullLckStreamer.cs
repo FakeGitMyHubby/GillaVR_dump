@@ -1,6 +1,6 @@
 namespace Liv.Lck.Streaming;
 
-internal class NullLckStreamer : IComparable<TimeSpan>, T, IComparable<ushort>
+internal class NullLckStreamer : T, List<VolumeComponent>, T
 {
 
 	public LckCaptureState CurrentCaptureState
@@ -13,7 +13,6 @@ internal class NullLckStreamer : IComparable<TimeSpan>, T, IComparable<ushort>
 		 get { } //Length: 8
 	}
 
-	[Preserve]
 	public NullLckStreamer() { }
 
 	public void Dispose() { }

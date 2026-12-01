@@ -1,6 +1,5 @@
 namespace UnityEngine.Networking;
 
-[NativeHeader("Modules/UnityWebRequest/Public/DownloadHandler/DownloadHandlerScript.h")]
 public class DownloadHandlerScript : DownloadHandler
 {
 

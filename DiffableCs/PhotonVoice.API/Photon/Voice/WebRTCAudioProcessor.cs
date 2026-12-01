@@ -1,6 +1,6 @@
 namespace Photon.Voice;
 
-public class WebRTCAudioProcessor : WebRTCAudioLib, T, IEnumerator<InputAction>
+public class WebRTCAudioProcessor : WebRTCAudioLib, PlayFabRequestEvent<CancelTradeRequest>, T
 {
 	private const int REVERSE_BUFFER_POOL_CAPACITY = null; //Field offset: 0x0
 	public static readonly int[] SupportedSamplingRates; //Field offset: 0x0

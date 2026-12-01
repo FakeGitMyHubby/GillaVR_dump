@@ -1,6 +1,5 @@
 namespace System.Security.Cryptography;
 
-[ComVisible(True)]
 public class CryptographicException : SystemException
 {
 	private const int FORMAT_MESSAGE_IGNORE_INSERTS = null; //Field offset: 0x0

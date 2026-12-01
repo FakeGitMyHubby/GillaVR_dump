@@ -1,9 +1,6 @@
 namespace UnityEngine.UI;
 
-[AddComponentMenu("UI (Canvas)/Toggle", 30)]
-[RequireComponent(typeof(RectTransform))]
-[UGUIHelpURL("Toggle")]
-public class Toggle : Selectable, T, IEnumerable<TSource>, T, IEnumerable<TSource>
+public class Toggle : Selectable, Message<Purchase>, T, Message<PushNotificationResult>, T
 {
 	private class MatEntry
 	{
@@ -30,11 +27,8 @@ public class Toggle : Selectable, T, IEnumerable<TSource>, T, IEnumerable<TSourc
 
 	public ToggleTransition toggleTransition; //Field offset: 0x100
 	public Graphic graphic; //Field offset: 0x108
-	[SerializeField]
 	private ToggleGroup m_Group; //Field offset: 0x110
 	public ToggleEvent onValueChanged; //Field offset: 0x118
-	[SerializeField]
-	[Tooltip("Is the toggle currently on or off?")]
 	private bool m_IsOn; //Field offset: 0x120
 
 	public ToggleGroup group

@@ -1,6 +1,6 @@
 namespace UnityEngine.ProBuilder.KdTree;
 
-internal class PriorityQueue`2 : T
+internal class PriorityQueue`2 : PlayFabRequestEvent<RegisterHttpFunctionRequest>
 {
 	private ITypeMath<TPriority> priorityMath; //Field offset: 0x0
 	private ItemPriority<TItem, TPriority>[] queue; //Field offset: 0x0

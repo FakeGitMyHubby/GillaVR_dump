@@ -21,7 +21,7 @@ internal class KeyboardTextEditorEventHandler : TextEditorEventHandler
 
 	private void OnKeyDown(KeyDownEvent evt) { }
 
-	private void OnNavigationEvent(NavigationEventBase<TEvent> evt) { }
+	private void OnNavigationEvent(NavigationEventBase<T> evt) { }
 
 	private void OnValidateCommandEvent(ValidateCommandEvent evt) { }
 

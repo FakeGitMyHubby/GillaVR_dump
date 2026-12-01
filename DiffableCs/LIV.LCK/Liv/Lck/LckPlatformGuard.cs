@@ -12,7 +12,6 @@ public static class LckPlatformGuard
 
 	public static bool get_IsLckSupportedOnCurrentPlatform() { }
 
-	[RuntimeInitializeOnLoadMethod(1)]
 	private static void RegisterDisabledServiceBeforeSceneLoad() { }
 
 }

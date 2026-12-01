@@ -1,19 +1,17 @@
 namespace UnityEngine.ProBuilder.KdTree;
 
-[DataContract]
-internal class KdTree`2 : T, IEquatable<InstanceGPUHandle>, T
+internal class KdTree`2 : PlayFabRequestEvent<RegisterForIOSPushNotificationRequest>, T, PlayFabRequestEvent<RegisterHttpFunctionRequest>
 {
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass33_0
 	{
-		public Stack<KdTreeNode<TKey, TValue>> left; //Field offset: 0x0
-		public Stack<KdTreeNode<TKey, TValue>> right; //Field offset: 0x0
+		public Stack<KdTreeNode<TItem, TPriority>> left; //Field offset: 0x0
+		public Stack<KdTreeNode<TItem, TPriority>> right; //Field offset: 0x0
 
 		public <>c__DisplayClass33_0() { }
 
-		internal void <GetEnumerator>b__0(KdTreeNode<TKey, TValue> node) { }
+		internal void <GetEnumerator>b__0(KdTreeNode<TItem, TPriority> node) { }
 
-		internal void <GetEnumerator>b__1(KdTreeNode<TKey, TValue> node) { }
+		internal void <GetEnumerator>b__1(KdTreeNode<TItem, TPriority> node) { }
 
 	}
 
@@ -27,32 +25,21 @@ internal class KdTree`2 : T, IEquatable<InstanceGPUHandle>, T
 
 	}
 
-	[DataMember]
 	private int dimensions; //Field offset: 0x0
-	[DataMember]
 	private ITypeMath<TKey> typeMath; //Field offset: 0x0
-	[DataMember]
 	private KdTreeNode<TKey, TValue> root; //Field offset: 0x0
-	[CompilerGenerated]
 	private AddDuplicateBehavior <AddDuplicateBehavior>k__BackingField; //Field offset: 0x0
-	[CompilerGenerated]
 	private int <Count>k__BackingField; //Field offset: 0x0
 
-	[DataMember]
 	public AddDuplicateBehavior AddDuplicateBehavior
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		private set { } //Length: 8
 	}
 
-	[DataMember]
 	public int Count
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		private set { } //Length: 8
 	}
 
@@ -78,13 +65,10 @@ internal class KdTree`2 : T, IEquatable<InstanceGPUHandle>, T
 
 	public TValue FindValueAt(TKey[] point) { }
 
-	[CompilerGenerated]
 	public AddDuplicateBehavior get_AddDuplicateBehavior() { }
 
-	[CompilerGenerated]
 	public int get_Count() { }
 
-	[IteratorStateMachine(typeof(<GetEnumerator>d__33))]
 	public IEnumerator<KdTreeNode<TKey, TValue>> GetEnumerator() { }
 
 	public KdTreeNode<TKey, TValue>[] GetNearestNeighbours(TKey[] point, int count) { }
@@ -101,10 +85,8 @@ internal class KdTree`2 : T, IEquatable<InstanceGPUHandle>, T
 
 	public void SaveToFile(string filename) { }
 
-	[CompilerGenerated]
 	private void set_AddDuplicateBehavior(AddDuplicateBehavior value) { }
 
-	[CompilerGenerated]
 	private void set_Count(int value) { }
 
 	private void SortNodesArray(KdTreeNode<TKey, TValue>[] nodes, int byDimension, int fromIndex, int toIndex) { }

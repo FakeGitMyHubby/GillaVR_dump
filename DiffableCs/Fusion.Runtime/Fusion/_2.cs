@@ -1,10 +1,7 @@
 namespace Fusion;
 
-[NetworkStructWeaved(2)]
-public struct _2 : Action<ListLeaderboardDefinitionsResponse>, T, Action<ListMembershipOpportunitiesResponse>
+public struct _2 : T, IProperty<Vector3>, T
 {
-	[CompilerGenerated]
-	[UnsafeValueType]
 	public struct <Bits>e__FixedBuffer
 	{
 		public ulong FixedElementField; //Field offset: 0x0
@@ -12,7 +9,6 @@ public struct _2 : Action<ListLeaderboardDefinitionsResponse>, T, Action<ListMem
 	}
 
 	public const int SIZE = null; //Field offset: 0x0
-	[FixedBuffer(typeof(uint), 2)]
 	public <Data>e__FixedBuffer Data; //Field offset: 0x0
 	private uint _data0; //Field offset: 0x0
 	private uint _data1; //Field offset: 0x4

@@ -1,9 +1,6 @@
 namespace UnityEngine;
 
-[MovedFrom(True, "UnityEditor", "UnityEditor", null)]
-[NativeHeader("Runtime/Utilities/GUID.h")]
-[RequiredByNativeCode]
-public struct GUID : T, AlignOfHelper<EmbeddedArray32<EntityId>>, T
+public struct GUID : JobWrapper<T>, T, JobWrapper<T>
 {
 	private uint m_Value0; //Field offset: 0x0
 	private uint m_Value1; //Field offset: 0x4
@@ -20,7 +17,6 @@ public struct GUID : T, AlignOfHelper<EmbeddedArray32<EntityId>>, T
 
 	public override int GetHashCode() { }
 
-	[NativeMethod(Name = "GUIDToString", IsFreeFunction = True, IsThreadSafe = True)]
 	private static string GUIDToHexInternal(ref GUID value) { }
 
 	private static void GUIDToHexInternal_Injected(ref GUID value, out ManagedSpanWrapper ret) { }

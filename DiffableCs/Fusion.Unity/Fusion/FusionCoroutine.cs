@@ -1,14 +1,11 @@
 namespace Fusion;
 
-public sealed class FusionCoroutine : Func<FusionGlobalScriptableObjectSourceAttribute, int>, T, Func<FusionStatisticsRoot, string>, T
+public sealed class FusionCoroutine : T, List<GillaStrands>, T, List<GillaWaterBalloon>
 {
 	private readonly IEnumerator _inner; //Field offset: 0x10
 	private Action<IAsyncOperation> _completed; //Field offset: 0x18
-	[CompilerGenerated]
 	private bool <IsDone>k__BackingField; //Field offset: 0x20
-	[CompilerGenerated]
 	private float <Progress>k__BackingField; //Field offset: 0x24
-	[CompilerGenerated]
 	private ExceptionDispatchInfo <Error>k__BackingField; //Field offset: 0x28
 
 	public event Action<IAsyncOperation> Completed
@@ -19,25 +16,19 @@ public sealed class FusionCoroutine : Func<FusionGlobalScriptableObjectSourceAtt
 
 	public ExceptionDispatchInfo Error
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		private set { } //Length: 8
 	}
 
 	public bool IsDone
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		private set { } //Length: 8
 	}
 
 	public float Progress
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		private set { } //Length: 8
 	}
 
@@ -52,24 +43,18 @@ public sealed class FusionCoroutine : Func<FusionGlobalScriptableObjectSourceAtt
 
 	public void Dispose() { }
 
-	[CompilerGenerated]
 	public ExceptionDispatchInfo get_Error() { }
 
-	[CompilerGenerated]
 	public bool get_IsDone() { }
 
-	[CompilerGenerated]
 	public float get_Progress() { }
 
 	public void remove_Completed(Action<IAsyncOperation> value) { }
 
-	[CompilerGenerated]
 	private void set_Error(ExceptionDispatchInfo value) { }
 
-	[CompilerGenerated]
 	private void set_IsDone(bool value) { }
 
-	[CompilerGenerated]
 	private void set_Progress(float value) { }
 
 	private object System.Collections.IEnumerator.get_Current() { }

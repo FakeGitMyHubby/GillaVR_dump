@@ -1,6 +1,5 @@
 namespace UnityEngine;
 
-[StaticAccessor("GetUncheckedRealGfxDevice().GetFrameTimingManager()", 0)]
 public static class FrameTimingManager
 {
 

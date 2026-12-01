@@ -6,14 +6,11 @@ internal abstract class BaseShaderInfoStorage : T
 	internal static ProfilerMarker s_MarkerCopyTexture; //Field offset: 0x8
 	internal static ProfilerMarker s_MarkerGetTextureData; //Field offset: 0x10
 	internal static ProfilerMarker s_MarkerUpdateTexture; //Field offset: 0x18
-	[CompilerGenerated]
 	private bool <disposed>k__BackingField; //Field offset: 0x10
 
 	protected bool disposed
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		private set { } //Length: 8
 	}
 
@@ -32,12 +29,10 @@ internal abstract class BaseShaderInfoStorage : T
 
 	protected virtual void Dispose(bool disposing) { }
 
-	[CompilerGenerated]
 	protected bool get_disposed() { }
 
 	public abstract Texture2D get_texture() { }
 
-	[CompilerGenerated]
 	private void set_disposed(bool value) { }
 
 	public abstract void SetTexel(int x, int y, Color color) { }

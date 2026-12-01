@@ -1,10 +1,7 @@
 namespace UnityEngine;
 
-[NativeHeader("Modules/IMGUI/GUIStyle.h")]
-[UsedByNativeCode]
-public class RectOffset : Action<MessageType, IPayload>
+public class RectOffset : T
 {
-	[CompilerGenerated]
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
@@ -18,11 +15,9 @@ public class RectOffset : Action<MessageType, IPayload>
 
 	}
 
-	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEngine.IMGUIModule"})]
 	internal nint m_Ptr; //Field offset: 0x10
 	private readonly object m_SourceStyle; //Field offset: 0x18
 
-	[NativeProperty("bottom", False, 1)]
 	public int bottom
 	{
 		 get { } //Length: 80
@@ -34,21 +29,18 @@ public class RectOffset : Action<MessageType, IPayload>
 		 get { } //Length: 80
 	}
 
-	[NativeProperty("left", False, 1)]
 	public int left
 	{
 		 get { } //Length: 80
 		 set { } //Length: 88
 	}
 
-	[NativeProperty("right", False, 1)]
 	public int right
 	{
 		 get { } //Length: 80
 		 set { } //Length: 88
 	}
 
-	[NativeProperty("top", False, 1)]
 	public int top
 	{
 		 get { } //Length: 80
@@ -62,7 +54,6 @@ public class RectOffset : Action<MessageType, IPayload>
 
 	public RectOffset() { }
 
-	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEngine.IMGUIModule"})]
 	internal RectOffset(object sourceStyle, nint source) { }
 
 	public RectOffset(int left, int right, int top, int bottom) { }
@@ -95,10 +86,8 @@ public class RectOffset : Action<MessageType, IPayload>
 
 	private static int get_vertical_Injected(nint _unity_self) { }
 
-	[NativeMethod(IsThreadSafe = True)]
 	private static nint InternalCreate() { }
 
-	[NativeMethod(IsThreadSafe = True)]
 	private static void InternalDestroy(nint ptr) { }
 
 	public Rect Remove(Rect rect) { }

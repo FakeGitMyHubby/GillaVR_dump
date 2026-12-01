@@ -1,6 +1,5 @@
 namespace System.IO;
 
-[ComVisible(True)]
 public class BinaryReader : T
 {
 	private Stream m_stream; //Field offset: 0x10
@@ -65,20 +64,16 @@ public class BinaryReader : T
 
 	public virtual long ReadInt64() { }
 
-	[CLSCompliant(False)]
 	public virtual sbyte ReadSByte() { }
 
 	public virtual float ReadSingle() { }
 
 	public virtual string ReadString() { }
 
-	[CLSCompliant(False)]
 	public virtual ushort ReadUInt16() { }
 
-	[CLSCompliant(False)]
 	public virtual uint ReadUInt32() { }
 
-	[CLSCompliant(False)]
 	public virtual ulong ReadUInt64() { }
 
 }

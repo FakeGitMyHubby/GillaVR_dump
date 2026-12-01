@@ -1,6 +1,6 @@
 namespace System.Linq.Expressions;
 
-internal sealed class MethodCallExpression1 : MethodCallExpression, T
+internal sealed class MethodCallExpression1 : MethodCallExpression, List<PropertyPathPart>
 {
 	private object _arg0; //Field offset: 0x18
 

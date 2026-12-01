@@ -1,6 +1,5 @@
 namespace Unity.Properties;
 
-[Flags]
 public enum TypeGenerationOptions : int
 {
 	None = null,

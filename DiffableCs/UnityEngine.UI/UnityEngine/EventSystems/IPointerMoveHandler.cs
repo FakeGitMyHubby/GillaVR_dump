@@ -1,6 +1,6 @@
 namespace UnityEngine.EventSystems;
 
-public interface IPointerMoveHandler : IEnumerable<TValue>
+public interface IPointerMoveHandler : T
 {
 
 	public void OnPointerMove(PointerEventData eventData) { }

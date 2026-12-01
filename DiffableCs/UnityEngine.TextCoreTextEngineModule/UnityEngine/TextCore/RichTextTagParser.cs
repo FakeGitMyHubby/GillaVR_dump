@@ -1,11 +1,7 @@
 namespace UnityEngine.TextCore;
 
-[Nullable(0)]
-[NullableContext(1)]
-[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEngine.UIElementsModule", "UnityEngine.IMGUIModule"})]
 internal static class RichTextTagParser
 {
-	[CompilerGenerated]
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
@@ -19,18 +15,14 @@ internal static class RichTextTagParser
 
 	}
 
-	[NullableContext(0)]
 	public struct Segment
 	{
-		[Nullable(2)]
 		public List<Tag> tags; //Field offset: 0x0
 		public int start; //Field offset: 0x8
 		public int end; //Field offset: 0xC
 
 	}
 
-	[Nullable(0)]
-	[NullableContext(2)]
 	internal struct Tag
 	{
 		public TagType tagType; //Field offset: 0x0
@@ -46,7 +38,6 @@ internal static class RichTextTagParser
 
 	}
 
-	[NullableContext(0)]
 	public enum TagType : int
 	{
 		Hyperlink = null,
@@ -98,46 +89,34 @@ internal static class RichTextTagParser
 		Unknown = null,
 	}
 
-	[Nullable(0)]
-	internal class TagTypeInfo : T
+	internal class TagTypeInfo : List<Cut>
 	{
 		public TagType TagType; //Field offset: 0x10
 		public string name; //Field offset: 0x18
 		public TagValueType valueType; //Field offset: 0x20
 		public TagUnitType unitType; //Field offset: 0x24
 
-		[CompilerGenerated]
 		protected virtual Type EqualityContract
 		{
-			[CompilerGenerated]
 			 get { } //Length: 96
 		}
 
 		internal TagTypeInfo(TagType tagType, string name, TagValueType valueType = null, TagUnitType unitType = null) { }
 
-		[CompilerGenerated]
-		[NullableContext(2)]
 		public override bool Equals(object obj) { }
 
-		[CompilerGenerated]
-		[NullableContext(2)]
 		public virtual bool Equals(TagTypeInfo other) { }
 
-		[CompilerGenerated]
 		protected virtual Type get_EqualityContract() { }
 
-		[CompilerGenerated]
 		public override int GetHashCode() { }
 
-		[CompilerGenerated]
 		protected virtual bool PrintMembers(StringBuilder builder) { }
 
-		[CompilerGenerated]
 		public override string ToString() { }
 
 	}
 
-	[NullableContext(0)]
 	internal enum TagUnitType : int
 	{
 		Unknown = null,
@@ -146,9 +125,7 @@ internal static class RichTextTagParser
 		Percentage = null,
 	}
 
-	[Nullable(0)]
-	[NullableContext(2)]
-	internal class TagValue : IElementReaderWriter<string>
+	internal class TagValue : T
 	{
 		internal TagValueType type; //Field offset: 0x10
 		internal TagUnitType unit; //Field offset: 0x14
@@ -176,12 +153,8 @@ internal static class RichTextTagParser
 			 get { } //Length: 96
 		}
 
-		[CompilerGenerated]
-		[Nullable(1)]
 		protected virtual Type EqualityContract
 		{
-			[CompilerGenerated]
-			[NullableContext(1)]
 			 get { } //Length: 96
 		}
 
@@ -214,7 +187,6 @@ internal static class RichTextTagParser
 
 		internal TagValue(Color value, Nullable<ValueID> id = null) { }
 
-		[NullableContext(1)]
 		internal TagValue(string value, Nullable<ValueID> id = null) { }
 
 		internal TagValue(Vector4 value, Nullable<ValueID> id = null) { }
@@ -225,10 +197,8 @@ internal static class RichTextTagParser
 
 		internal TagValue(EntityId value, TagUnitType tagUnitType = null, Nullable<ValueID> id = null) { }
 
-		[CompilerGenerated]
 		public virtual bool Equals(TagValue other) { }
 
-		[CompilerGenerated]
 		public override bool Equals(object obj) { }
 
 		internal bool get_BoolValue() { }
@@ -237,8 +207,6 @@ internal static class RichTextTagParser
 
 		internal EntityId get_EntityIdValue() { }
 
-		[CompilerGenerated]
-		[NullableContext(1)]
 		protected virtual Type get_EqualityContract() { }
 
 		internal GlyphMetrics get_GlyphMetricsValue() { }
@@ -251,23 +219,16 @@ internal static class RichTextTagParser
 
 		internal Vector4 get_Vector4Value() { }
 
-		[CompilerGenerated]
 		public override int GetHashCode() { }
 
-		[CompilerGenerated]
 		public static bool op_Equality(TagValue left, TagValue right) { }
 
-		[CompilerGenerated]
-		[NullableContext(1)]
 		protected virtual bool PrintMembers(StringBuilder builder) { }
 
-		[CompilerGenerated]
-		[NullableContext(1)]
 		public override string ToString() { }
 
 	}
 
-	[NullableContext(0)]
 	internal enum TagValueType : int
 	{
 		None = null,
@@ -280,7 +241,6 @@ internal static class RichTextTagParser
 		EntityIdValue = null,
 	}
 
-	[NullableContext(0)]
 	public enum ValueID : int
 	{
 		Color = null,
@@ -293,18 +253,15 @@ internal static class RichTextTagParser
 		Gradient = null,
 	}
 
-	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEngine.UIElementsModule", "UnityEngine.IMGUIModule"})]
 	internal static readonly int k_UnderlineAllLinksFlag; //Field offset: 0x0
 	internal static readonly Color32 k_HighlightColor; //Field offset: 0x4
 	internal static readonly char k_PrivateArea; //Field offset: 0x8
 	internal static Color s_AtgHyperlinkColor; //Field offset: 0xC
-	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEngine.UIElementsModule"})]
 	internal static readonly Dictionary<string, nint> s_FontAssetCache; //Field offset: 0x20
 	internal static readonly Dictionary<string, SpriteAsset> s_SpriteAssetCache; //Field offset: 0x28
 	internal static readonly Dictionary<string, nint> s_GradientAssetCache; //Field offset: 0x30
 	private static readonly ConcurrentDictionary<TagType, byte> s_LoggedUnsupportedTagWarnings; //Field offset: 0x38
 	internal static readonly TagTypeInfo[] TagsInfo; //Field offset: 0x40
-	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEngine.UIElementsModule", "UnityEngine.IMGUIModule"})]
 	private static readonly List<string> s_EmptyTagNameList; //Field offset: 0x48
 
 	private static RichTextTagParser() { }
@@ -317,15 +274,12 @@ internal static class RichTextTagParser
 
 	internal static bool ContainsGradientTag(string text) { }
 
-	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEngine.UIElementsModule"})]
 	internal static bool ContainsNobrTags(string text) { }
 
-	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEngine.UIElementsModule"})]
 	internal static bool ContainsSpriteTag(string text) { }
 
 	internal static bool ContainsStyleTags(string text) { }
 
-	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEngine.UIElementsModule", "UnityEngine.IMGUIModule"})]
 	internal static void CreateTextGenerationSettingsArray(ref NativeTextGenerationSettings tgs, List<ValueTuple<int, TagType, string>> links, float pixelsPerPoint, TextSettings textSettings, int hoveredTag = null) { }
 
 	private static TextSpan CreateTextSpan(Segment segment, ref NativeTextGenerationSettings tgs, List<ValueTuple<int, TagType, string>> links, float pixelsPerPoint, int hoveredTag) { }
@@ -334,57 +288,42 @@ internal static class RichTextTagParser
 
 	internal static Segment[] GenerateSegments(string input, List<Tag> tags) { }
 
-	[NullableContext(0)]
 	private static ReadOnlySpan<char> GetAttributeSpan(ReadOnlySpan<char> attributeSection) { }
 
 	internal static bool HasFontTags(string text, TextSettings textSettings, out List<string> fontAssetNames) { }
 
 	internal static bool HasGradientTags(string text, TextSettings textSettings, out List<string> gradientAssetNames) { }
 
-	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEngine.UIElementsModule", "UnityEngine.IMGUIModule"})]
 	internal static bool HasSpriteTags(string text, TextSettings textSettings, out List<string> spriteAssetNames) { }
 
 	private static int HexCharToInt(char hex) { }
 
-	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEngine.UIElementsModule", "UnityEngine.IMGUIModule"})]
 	internal static bool MayNeedParsing(string text) { }
 
-	[NullableContext(0)]
 	private static TagValue ParseAlphaAttribute(ReadOnlySpan<char> attributeSection) { }
 
-	[NullableContext(0)]
 	private static TagValue ParseColorAttribute(ReadOnlySpan<char> attributeSection) { }
 
-	[NullableContext(0)]
 	private static TagValue ParseHref(ReadOnlySpan<char> attributeSection) { }
 
-	[NullableContext(0)]
 	private static TagValue ParsePaddingAttribute(ReadOnlySpan<char> value) { }
 
-	[NullableContext(2)]
 	private static bool ParseSpriteAttributes(ReadOnlySpan<char> attributeSection, TextSettings textSettings, out char unicode, out TagValue spriteAssetValue, out TagValue glyphMetricsValue, out TagValue tintValue, out TagValue scaleValue, out TagValue colorValue, out string spriteAssetNameOut) { }
 
-	[NullableContext(0)]
 	private static TagUnitType ParseTagUnitType(ref ReadOnlySpan<char> attributeSection) { }
 
 	internal static List<Tag> PickResultingTags(List<Tag> allTags, string input, int atPosition, List<Tag> applicableTags = null) { }
 
-	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEngine.UIElementsModule"})]
 	internal static void PreloadFontAssetsFromTags(string text, TextSettings textSettings) { }
 
-	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEngine.UIElementsModule"})]
 	internal static void PreloadGradientAssetsFromTags(string text, TextSettings textSettings) { }
 
-	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEngine.UIElementsModule"})]
 	internal static void PreloadSpriteAssetsFromTags(string text, TextSettings textSettings) { }
 
-	[NullableContext(0)]
 	private static bool SpanToEnum(ReadOnlySpan<char> tagCandidate, out TagType tagType, out string error, out ReadOnlySpan<char> attribute) { }
 
-	[NullableContext(0)]
 	private static bool tagMatch(ReadOnlySpan<char> tagCandidate, string tagName) { }
 
-	[NullableContext(0)]
 	private static bool TryGetSimpleHref(ReadOnlySpan<char> attributeSection, out string hrefValue) { }
 
 }

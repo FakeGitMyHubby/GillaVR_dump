@@ -1,16 +1,8 @@
 namespace UnityEngine.Rendering.Universal;
 
-[CategoryInfo(Name = "R: SSAO Shader", Order = 1000)]
-[ElementInfo(Order = 0)]
-[HideInInspector]
-[SupportedOnRenderPipeline(typeof(UniversalRenderPipelineAsset))]
-internal class ScreenSpaceAmbientOcclusionPersistentResources : T, AlignOfHelper<PassOutputData>
+internal class ScreenSpaceAmbientOcclusionPersistentResources : KeyValuePair<PlayerRef, NetworkId>, T
 {
-	[ResourcePath("Shaders/Utils/ScreenSpaceAmbientOcclusion.shader", 0)]
-	[SerializeField]
 	private Shader m_Shader; //Field offset: 0x10
-	[HideInInspector]
-	[SerializeField]
 	private int m_Version; //Field offset: 0x18
 
 	public bool isAvailableInPlayerBuild

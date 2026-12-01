@@ -108,7 +108,6 @@ public class TypeDelegator : TypeInfo
 
 	protected override ConstructorInfo GetConstructorImpl(BindingFlags bindingAttr, Binder binder, CallingConventions callConvention, Type[] types, ParameterModifier[] modifiers) { }
 
-	[ComVisible(True)]
 	public override ConstructorInfo[] GetConstructors(BindingFlags bindingAttr) { }
 
 	public override object[] GetCustomAttributes(bool inherit) { }
@@ -127,7 +126,6 @@ public class TypeDelegator : TypeInfo
 
 	public override Type GetInterface(string name, bool ignoreCase) { }
 
-	[ComVisible(True)]
 	public override InterfaceMapping GetInterfaceMap(Type interfaceType) { }
 
 	public override Type[] GetInterfaces() { }

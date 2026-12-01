@@ -1,6 +1,5 @@
 namespace System.ComponentModel;
 
-[AttributeUsage(32767)]
 public class DefaultValueAttribute : Attribute
 {
 	private static object s_convertFromInvariantString; //Field offset: 0x0
@@ -13,16 +12,12 @@ public class DefaultValueAttribute : Attribute
 
 	public DefaultValueAttribute(Type type, string value) { }
 
-	[CLSCompliant(False)]
 	public DefaultValueAttribute(ulong value) { }
 
-	[CLSCompliant(False)]
 	public DefaultValueAttribute(uint value) { }
 
-	[CLSCompliant(False)]
 	public DefaultValueAttribute(ushort value) { }
 
-	[CLSCompliant(False)]
 	public DefaultValueAttribute(sbyte value) { }
 
 	public DefaultValueAttribute(object value) { }
@@ -45,7 +40,6 @@ public class DefaultValueAttribute : Attribute
 
 	public DefaultValueAttribute(double value) { }
 
-	[CompilerGenerated]
 	internal static bool <.ctor>g__TryConvertFromInvariantString|2_0(Type typeToConvert, string stringValue, out object conversionResult) { }
 
 	public override bool Equals(object obj) { }

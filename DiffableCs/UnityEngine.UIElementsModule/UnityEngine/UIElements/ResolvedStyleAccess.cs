@@ -2,7 +2,6 @@ namespace UnityEngine.UIElements;
 
 internal class ResolvedStyleAccess : T
 {
-	[CompilerGenerated]
 	private readonly VisualElement <ve>k__BackingField; //Field offset: 0x10
 
 	public Align alignContent
@@ -402,7 +401,6 @@ internal class ResolvedStyleAccess : T
 
 	private VisualElement ve
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
 	}
 
@@ -586,7 +584,6 @@ internal class ResolvedStyleAccess : T
 
 	public TextOverflowPosition get_unityTextOverflowPosition() { }
 
-	[CompilerGenerated]
 	private VisualElement get_ve() { }
 
 	public Visibility get_visibility() { }

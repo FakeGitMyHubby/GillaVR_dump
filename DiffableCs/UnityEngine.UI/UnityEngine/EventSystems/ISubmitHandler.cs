@@ -1,6 +1,6 @@
 namespace UnityEngine.EventSystems;
 
-public interface ISubmitHandler : IEnumerable<IProperty<TSet>>
+public interface ISubmitHandler : T
 {
 
 	public void OnSubmit(BaseEventData eventData) { }

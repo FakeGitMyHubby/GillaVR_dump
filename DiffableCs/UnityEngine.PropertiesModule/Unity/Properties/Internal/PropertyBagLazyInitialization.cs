@@ -1,6 +1,5 @@
 namespace Unity.Properties.Internal;
 
-[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEngine.UIElementsModule"})]
 internal static class PropertyBagLazyInitialization
 {
 	private static readonly Dictionary<Type, Func<IPropertyBag>> s_LazyPropertyBagRegistrations; //Field offset: 0x0

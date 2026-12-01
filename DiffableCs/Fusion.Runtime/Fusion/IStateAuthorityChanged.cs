@@ -1,6 +1,6 @@
 namespace Fusion;
 
-public interface IStateAuthorityChanged : Action<InputUpdateType>
+public interface IStateAuthorityChanged : T
 {
 
 	public void StateAuthorityChanged() { }

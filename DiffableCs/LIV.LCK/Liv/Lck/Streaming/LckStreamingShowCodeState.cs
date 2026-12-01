@@ -2,8 +2,7 @@ namespace Liv.Lck.Streaming;
 
 public class LckStreamingShowCodeState : LckStreamingBaseState
 {
-	[CompilerGenerated]
-	private struct <GetCodeFromCore>d__1 : IComparable<string>
+	private struct <GetCodeFromCore>d__1 : T
 	{
 		public int <>1__state; //Field offset: 0x0
 		public AsyncTaskMethodBuilder <>t__builder; //Field offset: 0x8
@@ -15,13 +14,11 @@ public class LckStreamingShowCodeState : LckStreamingBaseState
 
 		private void MoveNext() { }
 
-		[DebuggerHidden]
 		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
-	[CompilerGenerated]
-	private struct <GetCurrentState>d__1 : T
+	private struct <GetCurrentState>d__1 : List<VisualElement>
 	{
 		public int <>1__state; //Field offset: 0x0
 		public AsyncTaskMethodBuilder <>t__builder; //Field offset: 0x8
@@ -32,7 +29,6 @@ public class LckStreamingShowCodeState : LckStreamingBaseState
 
 		private void MoveNext() { }
 
-		[DebuggerHidden]
 		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
@@ -42,12 +38,10 @@ public class LckStreamingShowCodeState : LckStreamingBaseState
 
 	public override void EnterState(LckStreamingController controller) { }
 
-	[AsyncStateMachine(typeof(<GetCodeFromCore>d__1))]
 	private Task GetCodeFromCore(LckStreamingController controller, CancellationToken cancellationToken) { }
 
 	private void LoginAttemptExpired(LckStreamingController controller) { }
 
-	[AsyncStateMachine(typeof(<WaitForUserToPairTablet>d__2))]
 	private Task WaitForUserToPairTablet(LckStreamingController controller, CancellationToken cancellationToken) { }
 
 }

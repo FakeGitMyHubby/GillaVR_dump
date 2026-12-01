@@ -1,8 +1,6 @@
 namespace UnityEngine.UIElements;
 
-[DefaultMember("Item")]
-[UxmlObject]
-public class Columns : T, T2, T, T2
+public class Columns : T, IEnumerable<XNode>, T, IEnumerable<VisualTreeAsset>
 {
 	public enum StretchMode : int
 	{
@@ -10,7 +8,6 @@ public class Columns : T, T2, T, T2
 		GrowAndFill = null,
 	}
 
-	[Obsolete("UxmlObjectFactory is deprecated and will be removed. Use UxmlElementAttribute instead.", False)]
 	internal class UxmlObjectFactory
 	{
 
@@ -18,7 +15,6 @@ public class Columns : T, T2, T, T2
 
 	}
 
-	[Obsolete("UxmlObjectFactory<T> is deprecated and will be removed. Use UxmlElementAttribute instead.", False)]
 	internal class UxmlObjectFactory`1
 	{
 
@@ -26,7 +22,6 @@ public class Columns : T, T2, T, T2
 
 	}
 
-	[Obsolete("UxmlObjectTraits<T> is deprecated and will be removed. Use UxmlElementAttribute instead.", False)]
 	internal class UxmlObjectTraits`1
 	{
 
@@ -49,28 +44,19 @@ public class Columns : T, T2, T, T2
 	private bool m_Resizable; //Field offset: 0x31
 	private bool m_ResizePreview; //Field offset: 0x32
 	private string m_PrimaryColumnName; //Field offset: 0x38
-	[CompilerGenerated]
 	private EventHandler<BindablePropertyChangedEventArgs> propertyChanged; //Field offset: 0x40
-	[CompilerGenerated]
 	private Action<ColumnsDataType> changed; //Field offset: 0x48
-	[CompilerGenerated]
 	private Action<Column, int> columnAdded; //Field offset: 0x50
-	[CompilerGenerated]
 	private Action<Column> columnRemoved; //Field offset: 0x58
-	[CompilerGenerated]
 	private Action<Column, ColumnDataType> columnChanged; //Field offset: 0x60
-	[CompilerGenerated]
 	private Action<Column> columnResized; //Field offset: 0x68
 
 	public event EventHandler<BindablePropertyChangedEventArgs> propertyChanged
 	{
-		[CompilerGenerated]
 		 add { } //Length: 176
-		[CompilerGenerated]
 		 remove { } //Length: 176
 	}
 
-	[CreateProperty]
 	internal IList<Column> columns
 	{
 		 get { } //Length: 8
@@ -86,35 +72,30 @@ public class Columns : T, T2, T, T2
 		 get { } //Length: 164
 	}
 
-	[CreateProperty]
 	public string primaryColumnName
 	{
 		 get { } //Length: 8
 		 set { } //Length: 188
 	}
 
-	[CreateProperty]
 	public bool reorderable
 	{
 		 get { } //Length: 8
 		 set { } //Length: 156
 	}
 
-	[CreateProperty]
 	public bool resizable
 	{
 		 get { } //Length: 8
 		 set { } //Length: 156
 	}
 
-	[CreateProperty]
 	public bool resizePreview
 	{
 		 get { } //Length: 8
 		 set { } //Length: 156
 	}
 
-	[CreateProperty]
 	public StretchMode stretchMode
 	{
 		 get { } //Length: 8
@@ -127,7 +108,6 @@ public class Columns : T, T2, T, T2
 
 	public void Add(Column item) { }
 
-	[CompilerGenerated]
 	public void add_propertyChanged(EventHandler<BindablePropertyChangedEventArgs> value) { }
 
 	public void Clear() { }
@@ -170,7 +150,6 @@ public class Columns : T, T2, T, T2
 
 	public bool Remove(Column column) { }
 
-	[CompilerGenerated]
 	public void remove_propertyChanged(EventHandler<BindablePropertyChangedEventArgs> value) { }
 
 	public void set_primaryColumnName(string value) { }

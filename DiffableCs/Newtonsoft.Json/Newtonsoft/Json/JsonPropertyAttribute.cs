@@ -1,8 +1,5 @@
 namespace Newtonsoft.Json;
 
-[AttributeUsage(2432, AllowMultiple = False)]
-[Nullable(0)]
-[NullableContext(2)]
 public sealed class JsonPropertyAttribute : Attribute
 {
 	internal Nullable<NullValueHandling> _nullValueHandling; //Field offset: 0x10
@@ -16,17 +13,10 @@ public sealed class JsonPropertyAttribute : Attribute
 	internal Nullable<bool> _itemIsReference; //Field offset: 0x4C
 	internal Nullable<ReferenceLoopHandling> _itemReferenceLoopHandling; //Field offset: 0x50
 	internal Nullable<TypeNameHandling> _itemTypeNameHandling; //Field offset: 0x58
-	[CompilerGenerated]
 	private Type <ItemConverterType>k__BackingField; //Field offset: 0x60
-	[CompilerGenerated]
-	[Nullable(new IL2CPP_TYPE_U1[] {2, 1})]
 	private object[] <ItemConverterParameters>k__BackingField; //Field offset: 0x68
-	[CompilerGenerated]
 	private Type <NamingStrategyType>k__BackingField; //Field offset: 0x70
-	[CompilerGenerated]
-	[Nullable(new IL2CPP_TYPE_U1[] {2, 1})]
 	private object[] <NamingStrategyParameters>k__BackingField; //Field offset: 0x78
-	[CompilerGenerated]
 	private string <PropertyName>k__BackingField; //Field offset: 0x80
 
 	public DefaultValueHandling DefaultValueHandling
@@ -41,20 +31,15 @@ public sealed class JsonPropertyAttribute : Attribute
 		 set { } //Length: 104
 	}
 
-	[Nullable(new IL2CPP_TYPE_U1[] {2, 1})]
 	public object[] ItemConverterParameters
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		 set { } //Length: 8
 	}
 
 	public Type ItemConverterType
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		 set { } //Length: 8
 	}
 
@@ -76,20 +61,15 @@ public sealed class JsonPropertyAttribute : Attribute
 		 set { } //Length: 104
 	}
 
-	[Nullable(new IL2CPP_TYPE_U1[] {2, 1})]
 	public object[] NamingStrategyParameters
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		 set { } //Length: 8
 	}
 
 	public Type NamingStrategyType
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		 set { } //Length: 8
 	}
 
@@ -113,9 +93,7 @@ public sealed class JsonPropertyAttribute : Attribute
 
 	public string PropertyName
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		 set { } //Length: 8
 	}
 
@@ -137,7 +115,6 @@ public sealed class JsonPropertyAttribute : Attribute
 		 set { } //Length: 104
 	}
 
-	[NullableContext(1)]
 	public JsonPropertyAttribute(string propertyName) { }
 
 	public JsonPropertyAttribute() { }
@@ -146,10 +123,8 @@ public sealed class JsonPropertyAttribute : Attribute
 
 	public bool get_IsReference() { }
 
-	[CompilerGenerated]
 	public object[] get_ItemConverterParameters() { }
 
-	[CompilerGenerated]
 	public Type get_ItemConverterType() { }
 
 	public bool get_ItemIsReference() { }
@@ -158,10 +133,8 @@ public sealed class JsonPropertyAttribute : Attribute
 
 	public TypeNameHandling get_ItemTypeNameHandling() { }
 
-	[CompilerGenerated]
 	public object[] get_NamingStrategyParameters() { }
 
-	[CompilerGenerated]
 	public Type get_NamingStrategyType() { }
 
 	public NullValueHandling get_NullValueHandling() { }
@@ -170,7 +143,6 @@ public sealed class JsonPropertyAttribute : Attribute
 
 	public int get_Order() { }
 
-	[CompilerGenerated]
 	public string get_PropertyName() { }
 
 	public ReferenceLoopHandling get_ReferenceLoopHandling() { }
@@ -183,10 +155,8 @@ public sealed class JsonPropertyAttribute : Attribute
 
 	public void set_IsReference(bool value) { }
 
-	[CompilerGenerated]
 	public void set_ItemConverterParameters(object[] value) { }
 
-	[CompilerGenerated]
 	public void set_ItemConverterType(Type value) { }
 
 	public void set_ItemIsReference(bool value) { }
@@ -195,10 +165,8 @@ public sealed class JsonPropertyAttribute : Attribute
 
 	public void set_ItemTypeNameHandling(TypeNameHandling value) { }
 
-	[CompilerGenerated]
 	public void set_NamingStrategyParameters(object[] value) { }
 
-	[CompilerGenerated]
 	public void set_NamingStrategyType(Type value) { }
 
 	public void set_NullValueHandling(NullValueHandling value) { }
@@ -207,7 +175,6 @@ public sealed class JsonPropertyAttribute : Attribute
 
 	public void set_Order(int value) { }
 
-	[CompilerGenerated]
 	public void set_PropertyName(string value) { }
 
 	public void set_ReferenceLoopHandling(ReferenceLoopHandling value) { }

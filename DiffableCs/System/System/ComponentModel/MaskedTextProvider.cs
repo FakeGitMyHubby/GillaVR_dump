@@ -1,7 +1,6 @@
 namespace System.ComponentModel;
 
-[DefaultMember("Item")]
-public class MaskedTextProvider : T2
+public class MaskedTextProvider : IEquatable<TKey>
 {
 	private enum CaseConversion : int
 	{
@@ -10,7 +9,6 @@ public class MaskedTextProvider : T2
 		ToUpper = null,
 	}
 
-	[Flags]
 	private enum CharType : int
 	{
 		EditOptional = null,
@@ -23,12 +21,10 @@ public class MaskedTextProvider : T2
 	private class LicFileLicense : License
 	{
 		private LicFileLicenseProvider _owner; //Field offset: 0x10
-		[CompilerGenerated]
 		private readonly string <LicenseKey>k__BackingField; //Field offset: 0x18
 
 		public override string LicenseKey
 		{
-			[CompilerGenerated]
 			 get { } //Length: 8
 		}
 
@@ -36,7 +32,6 @@ public class MaskedTextProvider : T2
 
 		public override void Dispose() { }
 
-		[CompilerGenerated]
 		public override string get_LicenseKey() { }
 
 	}
@@ -67,11 +62,8 @@ public class MaskedTextProvider : T2
 	private char _passwordChar; //Field offset: 0x2C
 	private char _promptChar; //Field offset: 0x2E
 	private List<CharDescriptor> _stringDescriptor; //Field offset: 0x30
-	[CompilerGenerated]
 	private int <AssignedEditPositionCount>k__BackingField; //Field offset: 0x38
-	[CompilerGenerated]
 	private readonly CultureInfo <Culture>k__BackingField; //Field offset: 0x40
-	[CompilerGenerated]
 	private readonly string <Mask>k__BackingField; //Field offset: 0x48
 
 	public bool AllowPromptAsInput
@@ -86,9 +78,7 @@ public class MaskedTextProvider : T2
 
 	public int AssignedEditPositionCount
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		private set { } //Length: 8
 	}
 
@@ -99,7 +89,6 @@ public class MaskedTextProvider : T2
 
 	public CultureInfo Culture
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
 	}
 
@@ -158,7 +147,6 @@ public class MaskedTextProvider : T2
 
 	public string Mask
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
 	}
 
@@ -256,12 +244,10 @@ public class MaskedTextProvider : T2
 
 	public bool get_AsciiOnly() { }
 
-	[CompilerGenerated]
 	public int get_AssignedEditPositionCount() { }
 
 	public int get_AvailableEditPositionCount() { }
 
-	[CompilerGenerated]
 	public CultureInfo get_Culture() { }
 
 	public static char get_DefaultPasswordChar() { }
@@ -284,7 +270,6 @@ public class MaskedTextProvider : T2
 
 	public int get_Length() { }
 
-	[CompilerGenerated]
 	public string get_Mask() { }
 
 	public bool get_MaskCompleted() { }
@@ -371,7 +356,6 @@ public class MaskedTextProvider : T2
 
 	public bool Set(string input) { }
 
-	[CompilerGenerated]
 	private void set_AssignedEditPositionCount(int value) { }
 
 	public void set_IncludeLiterals(bool value) { }

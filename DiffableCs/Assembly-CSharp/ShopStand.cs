@@ -1,11 +1,8 @@
 //Type is in global namespace
 
-[ExecuteAlways]
 public class ShopStand : MonoBehaviour
 {
 	private static readonly int BaseMap; //Field offset: 0x0
-	private const int H = null; //Field offset: 0x0
-	private const int W = null; //Field offset: 0x0
 	private static readonly Color32 Black; //Field offset: 0x4
 	private static readonly Color32 Line; //Field offset: 0x8
 	private static readonly Color32 Dim; //Field offset: 0xC
@@ -16,27 +13,17 @@ public class ShopStand : MonoBehaviour
 	private static readonly Color32[] Picked; //Field offset: 0x28
 	private static readonly Color32[] Warning; //Field offset: 0x30
 	private static readonly DateTime StockFrom; //Field offset: 0x38
-	[Tooltip("Which stand this is (each its own stock).")]
 	public int index; //Field offset: 0x20
-	[Tooltip("The big main stand: it shows the pricier pick, bigger.")]
 	public bool featured; //Field offset: 0x24
-	[Tooltip("What it sells, by its catalog name: the season's pack (the LIMITED stands). Empty: the fortnight's stock.")]
 	public string sells; //Field offset: 0x28
-	[Tooltip("Or a whole bundle, by its name (the OG pack's, the VIP's, a tube's): its price, every piece of it worn when it's bought. One for real money shows what comes with it and COMING SOON, and has no orb, till that's set up.")]
 	public string bundle; //Field offset: 0x30
-	[Header("Parts (GillaSetup.Shop builds them)")]
-	[Tooltip("The screen: a quad, its front -Z, scaled to the screen's size.")]
 	public Renderer screen; //Field offset: 0x38
-	[Tooltip("The orb you drag, and where its track starts and ends (in the screen's frame, unscaled: TrackFrame).")]
 	public Transform orb; //Field offset: 0x40
-	[Tooltip("The orb you drag, and where its track starts and ends (in the screen's frame, unscaled: TrackFrame).")]
 	public Transform trackFrame; //Field offset: 0x48
 	public Vector3 trackFrom; //Field offset: 0x50
 	public Vector3 trackTo; //Field offset: 0x5C
-	[Tooltip("Where the hologram stands, and how big it is (m).")]
 	public Transform display; //Field offset: 0x68
 	public float displaySize; //Field offset: 0x70
-	[Tooltip("How far it floats up and down (m).")]
 	public float bob; //Field offset: 0x74
 	public Material hologram; //Field offset: 0x78
 	public TextAsset titleFont; //Field offset: 0x80
@@ -47,7 +34,6 @@ public class ShopStand : MonoBehaviour
 	public AudioClip coinSound; //Field offset: 0xA8
 	public AudioClip sparkleSound; //Field offset: 0xB0
 	public AudioClip grabSound; //Field offset: 0xB8
-	[Tooltip("A glow ring that spreads out when it's bought.")]
 	public Renderer burst; //Field offset: 0xC0
 	private byte id; //Field offset: 0xC8
 	private GameObject item; //Field offset: 0xD0
@@ -70,7 +56,7 @@ public class ShopStand : MonoBehaviour
 
 	private Bundle Bundle
 	{
-		 get { } //Length: 52
+		 get { } //Length: 124
 	}
 
 	private static int Fortnight

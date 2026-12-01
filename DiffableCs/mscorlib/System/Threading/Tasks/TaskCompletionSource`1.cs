@@ -2,9 +2,9 @@ namespace System.Threading.Tasks;
 
 public class TaskCompletionSource`1
 {
-	private readonly Task<TResult> _task; //Field offset: 0x0
+	private readonly Task<T> _task; //Field offset: 0x0
 
-	public Task<TResult> Task
+	public Task<T> Task
 	{
 		 get { } //Length: 8
 	}
@@ -17,11 +17,11 @@ public class TaskCompletionSource`1
 
 	public TaskCompletionSource`1(object state, TaskCreationOptions creationOptions) { }
 
-	public Task<TResult> get_Task() { }
+	public Task<T> get_Task() { }
 
 	public void SetException(Exception exception) { }
 
-	public void SetResult(TResult result) { }
+	public void SetResult(T result) { }
 
 	private void SpinUntilCompleted() { }
 
@@ -31,7 +31,7 @@ public class TaskCompletionSource`1
 
 	public bool TrySetException(Exception exception) { }
 
-	public bool TrySetResult(TResult result) { }
+	public bool TrySetResult(T result) { }
 
 }
 

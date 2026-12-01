@@ -2,7 +2,6 @@ namespace UnityEngine.Rendering;
 
 public sealed class VolumeManager
 {
-	[CompilerGenerated]
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
@@ -24,7 +23,6 @@ public sealed class VolumeManager
 
 	}
 
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass22_0
 	{
 		public Type value; //Field offset: 0x0
@@ -35,7 +33,6 @@ public sealed class VolumeManager
 
 	}
 
-	[CompilerGenerated]
 	private struct <>c__DisplayClass63_0
 	{
 		public List<VolumeComponent> componentsDefaultStateList; //Field offset: 0x0
@@ -49,21 +46,16 @@ public sealed class VolumeManager
 	private static readonly ProfilerMarker k_ProfilerMarkerEvaluateVolumeDefaultState; //Field offset: 0x20
 	private static readonly Lazy<VolumeManager> s_Instance; //Field offset: 0x28
 	private static readonly Dictionary<Type, List<ValueTuple<string, Type>>> s_SupportedVolumeComponentsForRenderPipeline; //Field offset: 0x30
-	[CompilerGenerated]
 	private VolumeStack <stack>k__BackingField; //Field offset: 0x10
 	private Type[] m_BaseComponentTypeArray; //Field offset: 0x18
-	[CompilerGenerated]
 	private VolumeProfile <globalDefaultProfile>k__BackingField; //Field offset: 0x20
-	[CompilerGenerated]
 	private VolumeProfile <qualityDefaultProfile>k__BackingField; //Field offset: 0x28
-	[CompilerGenerated]
 	private ReadOnlyCollection<VolumeProfile> <customDefaultProfiles>k__BackingField; //Field offset: 0x30
 	private readonly VolumeCollection m_VolumeCollection; //Field offset: 0x38
 	private VolumeComponent[] m_ComponentsDefaultState; //Field offset: 0x40
 	internal VolumeParameter[] m_ParametersDefaultState; //Field offset: 0x48
 	private VolumeStack m_DefaultStack; //Field offset: 0x50
 	private readonly List<VolumeStack> m_CreatedVolumeStacks; //Field offset: 0x58
-	[CompilerGenerated]
 	private bool <isInitialized>k__BackingField; //Field offset: 0x60
 
 	public Type[] baseComponentTypeArray
@@ -72,7 +64,6 @@ public sealed class VolumeManager
 		internal set { } //Length: 8
 	}
 
-	[Obsolete("Please use baseComponentTypeArray instead. #from(2021.2)")]
 	public IEnumerable<Type> baseComponentTypes
 	{
 		 get { } //Length: 4
@@ -80,17 +71,13 @@ public sealed class VolumeManager
 
 	public ReadOnlyCollection<VolumeProfile> customDefaultProfiles
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		private set { } //Length: 8
 	}
 
 	public VolumeProfile globalDefaultProfile
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		private set { } //Length: 8
 	}
 
@@ -101,25 +88,19 @@ public sealed class VolumeManager
 
 	public bool isInitialized
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		private set { } //Length: 8
 	}
 
 	public VolumeProfile qualityDefaultProfile
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		private set { } //Length: 8
 	}
 
 	public VolumeStack stack
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		 set { } //Length: 8
 	}
 
@@ -127,15 +108,12 @@ public sealed class VolumeManager
 
 	internal VolumeManager() { }
 
-	[CompilerGenerated]
 	internal static void <EvaluateVolumeDefaultState>g__ApplyDefaultProfile|63_0(VolumeProfile profile, ref <>c__DisplayClass63_0 unnamed_param_1) { }
 
 	private List<ValueTuple<string, Type>> BuildVolumeComponentDisplayList(Type[] types) { }
 
-	[Conditional("UNITY_EDITOR")]
 	public void CheckDefaultVolumeState() { }
 
-	[Conditional("UNITY_EDITOR")]
 	public void CheckStack(VolumeStack stack) { }
 
 	private bool CheckUpdateRequired(VolumeStack stack) { }
@@ -154,21 +132,16 @@ public sealed class VolumeManager
 
 	public IEnumerable<Type> get_baseComponentTypes() { }
 
-	[CompilerGenerated]
 	public ReadOnlyCollection<VolumeProfile> get_customDefaultProfiles() { }
 
-	[CompilerGenerated]
 	public VolumeProfile get_globalDefaultProfile() { }
 
 	public static VolumeManager get_instance() { }
 
-	[CompilerGenerated]
 	public bool get_isInitialized() { }
 
-	[CompilerGenerated]
 	public VolumeProfile get_qualityDefaultProfile() { }
 
-	[CompilerGenerated]
 	public VolumeStack get_stack() { }
 
 	public VolumeComponent GetVolumeComponentDefaultState(Type volumeComponentType) { }
@@ -203,7 +176,6 @@ public sealed class VolumeManager
 
 	public void Register(Volume volume) { }
 
-	[Obsolete("Please use the Register without a given layer index. #from(6000.0)")]
 	public void Register(Volume volume, int layer) { }
 
 	internal void ReplaceData(VolumeStack stack) { }
@@ -212,19 +184,14 @@ public sealed class VolumeManager
 
 	internal void set_baseComponentTypeArray(Type[] value) { }
 
-	[CompilerGenerated]
 	private void set_customDefaultProfiles(ReadOnlyCollection<VolumeProfile> value) { }
 
-	[CompilerGenerated]
 	private void set_globalDefaultProfile(VolumeProfile value) { }
 
-	[CompilerGenerated]
 	private void set_isInitialized(bool value) { }
 
-	[CompilerGenerated]
 	private void set_qualityDefaultProfile(VolumeProfile value) { }
 
-	[CompilerGenerated]
 	public void set_stack(VolumeStack value) { }
 
 	public void SetCustomDefaultProfiles(List<VolumeProfile> profiles) { }
@@ -239,7 +206,6 @@ public sealed class VolumeManager
 
 	public void Unregister(Volume volume) { }
 
-	[Obsolete("Please use the Register without a given layer index. #from(6000.0)")]
 	public void Unregister(Volume volume, int layer) { }
 
 	public void Update(Transform trigger, LayerMask layerMask) { }

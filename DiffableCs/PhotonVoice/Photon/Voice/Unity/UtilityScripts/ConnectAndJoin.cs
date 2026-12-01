@@ -1,13 +1,10 @@
 namespace Photon.Voice.Unity.UtilityScripts;
 
-[RequireComponent(typeof(VoiceConnection))]
-public class ConnectAndJoin : MonoBehaviour, IEquatable<T>, T
+public class ConnectAndJoin : MonoBehaviour, T, PlayFabRequestEvent<GrantCharacterToUserRequest>
 {
 	private VoiceConnection voiceConnection; //Field offset: 0x20
 	public bool RandomRoom; //Field offset: 0x28
-	[SerializeField]
 	private bool autoConnect; //Field offset: 0x29
-	[SerializeField]
 	private bool publishUserId; //Field offset: 0x2A
 	public string RoomName; //Field offset: 0x30
 	private readonly EnterRoomArgs enterRoomParams; //Field offset: 0x38

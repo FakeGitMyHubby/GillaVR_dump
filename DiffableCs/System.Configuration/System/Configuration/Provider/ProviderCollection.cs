@@ -1,6 +1,5 @@
 namespace System.Configuration.Provider;
 
-[DefaultMember("Item")]
 public class ProviderCollection
 {
 

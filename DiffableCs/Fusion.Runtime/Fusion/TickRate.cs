@@ -1,9 +1,8 @@
 namespace Fusion;
 
-[DefaultMember("Item")]
 public struct TickRate
 {
-	public sealed class EqualityComparer : T
+	public sealed class EqualityComparer : IReadOnlyList<ParameterExpression>
 	{
 
 		public EqualityComparer() { }
@@ -35,93 +34,62 @@ public struct TickRate
 
 		public double ClientSendDelta
 		{
-			[IsReadOnly]
 			 get { } //Length: 32
 		}
 
 		public double ClientTickDelta
 		{
-			[IsReadOnly]
 			 get { } //Length: 32
 		}
 
 		public int ClientTickStride
 		{
-			[IsReadOnly]
 			 get { } //Length: 8
 		}
 
 		public double ServerSendDelta
 		{
-			[IsReadOnly]
 			 get { } //Length: 32
 		}
 
 		public double ServerTickDelta
 		{
-			[IsReadOnly]
 			 get { } //Length: 32
 		}
 
 		public int ServerTickStride
 		{
-			[IsReadOnly]
 			 get { } //Length: 16
 		}
 
 		internal Resolved(int client, int clientSend, int server, int serverSend) { }
 
-		[IsReadOnly]
 		public double get_ClientSendDelta() { }
 
-		[IsReadOnly]
 		public double get_ClientTickDelta() { }
 
-		[IsReadOnly]
 		public int get_ClientTickStride() { }
 
-		[IsReadOnly]
 		public double get_ServerSendDelta() { }
 
-		[IsReadOnly]
 		public double get_ServerTickDelta() { }
 
-		[IsReadOnly]
 		public int get_ServerTickStride() { }
 
 		private static double Inverse(int rate) { }
 
-		[IsReadOnly]
 		public override string ToString() { }
 
 	}
 
 	public struct Selection
 	{
-		[DisplayName("Client & Server Tick Rate")]
-		[InlineHelp]
-		[RangeEx(8, 256)]
 		public int Client; //Field offset: 0x0
-		[DisplayName("Server Tick Rate")]
-		[InlineHelp]
-		[TickRateDivisor("Client", "ServerIndex", True)]
 		public int ServerTickInterval; //Field offset: 0x4
-		[LastSupportedVersion("2.0")]
-		[Obsolete("Use ServerTickInterval instead.")]
 		public int ServerIndex; //Field offset: 0x4
-		[DisplayName("Client Send Rate")]
-		[InlineHelp]
-		[TickRateDivisor("Client", "ClientSendIndex", False)]
 		public int ClientSendInterval; //Field offset: 0x8
-		[LastSupportedVersion("2.0")]
-		[Obsolete("Use ClientSendInterval instead.")]
 		public int ClientSendIndex; //Field offset: 0x8
-		[DisplayName("Server Send Rate")]
-		[InlineHelp]
-		[TickRateDivisor("Client", "ServerSendIndex", False)]
 		public int ServerSendInterval; //Field offset: 0xC
-		[LastSupportedVersion("2.0")]
-		[Obsolete("Use ServerSendInterval instead.")]
 		public int ServerSendIndex; //Field offset: 0xC
 
 		internal void Clamp() { }
@@ -149,19 +117,13 @@ public struct TickRate
 	internal const int MinInterval = null; //Field offset: 0x0
 	internal const int MaxInterval = null; //Field offset: 0x0
 
-	[LastSupportedVersion("2.0")]
-	[Obsolete("Use TickRate.Selection.Client or TickRate.Resolved.Client instead.", True)]
 	public int Client
 	{
-		[IsReadOnly]
 		 get { } //Length: 8
 	}
 
-	[LastSupportedVersion("2.0")]
-	[Obsolete("TickRate no longer stores rate values, use TickRate.Selection instead.", True)]
 	public int Count
 	{
-		[IsReadOnly]
 		 get { } //Length: 8
 	}
 
@@ -170,8 +132,6 @@ public struct TickRate
 		 get { } //Length: 16
 	}
 
-	[LastSupportedVersion("2.0")]
-	[Obsolete("TickRate no longer stores rate values, use TickRate.Selection instead.", True)]
 	public int Item
 	{
 		 get { } //Length: 8
@@ -189,14 +149,10 @@ public struct TickRate
 
 	public Selection ClampSelection(Selection selection) { }
 
-	[LastSupportedVersion("2.0")]
-	[Obsolete("TickRate no longer stores rate values, use TickRate.Selection instead.", True)]
 	public static TickRate Get(int rate) { }
 
-	[IsReadOnly]
 	public int get_Client() { }
 
-	[IsReadOnly]
 	public int get_Count() { }
 
 	internal static Selection get_Default() { }
@@ -209,28 +165,18 @@ public struct TickRate
 
 	internal static Selection GetDefault(GameMode forMode) { }
 
-	[LastSupportedVersion("2.0")]
-	[Obsolete("TickRate no longer stores rate values, use TickRate.Selection instead.", True)]
 	public int GetDivisor(int index) { }
 
-	[LastSupportedVersion("2.0")]
-	[Obsolete("TickRate no longer stores rate values, use TickRate.Selection instead.", True)]
 	public int GetTickRate(int index) { }
 
-	[LastSupportedVersion("2.0")]
-	[Obsolete("TickRate no longer stores rate values.", True)]
 	public static bool IsValid(TickRate rate) { }
 
 	public static bool IsValid(int rate) { }
 
 	public static Resolved Resolve(Selection selection) { }
 
-	[LastSupportedVersion("2.0")]
-	[Obsolete("TickRate no longer stores rate values, use TickRate.Selection instead.", True)]
 	public int[] ToArray() { }
 
-	[LastSupportedVersion("2.0")]
-	[Obsolete("Use TickRate.Selection.Validate instead.")]
 	public ValidateResult ValidateSelection(Selection selected) { }
 
 }

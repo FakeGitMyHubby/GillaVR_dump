@@ -1,7 +1,6 @@
 namespace UnityEngine.UI;
 
-[ExecuteAlways]
-public abstract class BaseMeshEffect : UIBehaviour, IEnumerable<TSource>
+public abstract class BaseMeshEffect : UIBehaviour, T
 {
 	private Graphic m_Graphic; //Field offset: 0x20
 

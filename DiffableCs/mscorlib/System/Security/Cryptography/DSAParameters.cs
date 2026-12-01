@@ -1,6 +1,5 @@
 namespace System.Security.Cryptography;
 
-[ComVisible(True)]
 public struct DSAParameters
 {
 	public byte[] P; //Field offset: 0x0

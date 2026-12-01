@@ -1,8 +1,6 @@
 namespace Fusion;
 
-[DisallowMultipleComponent]
-[ScriptHelp(BackColor = 8)]
-public class RunnerEnableVisibility : Behaviour, Func<PlayerRef, bool>, T
+public class RunnerEnableVisibility : Behaviour, T, List<GroupWithRoles>
 {
 
 	public RunnerEnableVisibility() { }

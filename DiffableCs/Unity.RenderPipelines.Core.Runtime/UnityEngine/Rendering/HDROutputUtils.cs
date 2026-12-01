@@ -13,7 +13,6 @@ public static class HDROutputUtils
 
 	}
 
-	[Flags]
 	public enum Operation : int
 	{
 		None = null,

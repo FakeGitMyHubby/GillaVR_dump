@@ -3,7 +3,6 @@ namespace Photon.Realtime;
 public interface IConnectionCallbacks
 {
 
-	[Obsolete("Use OnConnectedToMaster or check the debug logging if you need to know if the client ever connected.")]
 	public void OnConnected() { }
 
 	public void OnConnectedToMaster() { }

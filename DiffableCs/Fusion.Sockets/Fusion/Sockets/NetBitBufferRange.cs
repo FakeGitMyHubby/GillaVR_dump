@@ -1,6 +1,5 @@
 namespace Fusion.Sockets;
 
-[IsReadOnly]
 internal struct NetBitBufferRange
 {
 	public readonly int Offset; //Field offset: 0x0

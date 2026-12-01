@@ -31,7 +31,6 @@ internal sealed class EnterExceptionHandlerInstruction : Instruction
 
 	public override int get_ProducedStack() { }
 
-	[ExcludeFromCodeCoverage]
 	public override int Run(InterpretedFrame frame) { }
 
 }

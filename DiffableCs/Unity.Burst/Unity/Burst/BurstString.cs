@@ -2,8 +2,6 @@ namespace Unity.Burst;
 
 internal static class BurstString
 {
-	[CompilerGenerated]
-	[UnsafeValueType]
 	public struct <m_blocks>e__FixedBuffer
 	{
 		public uint FixedElementField; //Field offset: 0x0
@@ -69,7 +67,6 @@ internal static class BurstString
 
 		private const int c_BigInt_MaxBlocks = null; //Field offset: 0x0
 		public int m_length; //Field offset: 0x0
-		[FixedBuffer(typeof(uint), 35)]
 		public <m_blocks>e__FixedBuffer m_blocks; //Field offset: 0x4
 
 		public uint GetBlock(int idx) { }
@@ -168,48 +165,34 @@ internal static class BurstString
 
 	private static void ConvertUnsignedIntegerToString(byte* dest, ref int destIndex, int destLength, ulong value, FormatOptions options) { }
 
-	[Preserve]
 	public static void CopyFixedString(byte* dest, int destLength, byte* src, int srcLength) { }
 
 	private static uint Dragon4(ulong mantissa, int exponent, uint mantissaHighBitIdx, bool hasUnequalMargins, CutoffMode cutoffMode, uint cutoffNumber, byte* pOutBuffer, uint bufferSize, out int pOutExponent) { }
 
-	[Preserve]
 	public static void Format(byte* dest, ref int destIndex, int destLength, ulong value, int formatOptionsRaw) { }
 
-	[Preserve]
 	public static void Format(byte* dest, ref int destIndex, int destLength, long value, int formatOptionsRaw) { }
 
-	[Preserve]
 	public static void Format(byte* dest, ref int destIndex, int destLength, int value, int formatOptionsRaw) { }
 
-	[Preserve]
 	public static void Format(byte* dest, ref int destIndex, int destLength, short value, int formatOptionsRaw) { }
 
-	[Preserve]
 	public static void Format(byte* dest, ref int destIndex, int destLength, sbyte value, int formatOptionsRaw) { }
 
-	[Preserve]
 	public static void Format(byte* dest, ref int destIndex, int destLength, uint value, int formatOptionsRaw) { }
 
-	[Preserve]
 	public static void Format(byte* dest, ref int destIndex, int destLength, double value, int formatOptionsRaw) { }
 
-	[Preserve]
 	public static void Format(byte* dest, ref int destIndex, int destLength, byte value, int formatOptionsRaw) { }
 
-	[Preserve]
 	public static void Format(byte* dest, ref int destIndex, int destLength, char value, int formatOptionsRaw) { }
 
-	[Preserve]
 	public static void Format(byte* dest, ref int destIndex, int destLength, bool value, int formatOptionsRaw) { }
 
-	[Preserve]
 	public static void Format(byte* dest, ref int destIndex, int destLength, ushort value, int formatOptionsRaw) { }
 
-	[Preserve]
 	public static void Format(byte* dest, ref int destIndex, int destLength, float value, int formatOptionsRaw) { }
 
-	[Preserve]
 	public static void Format(byte* dest, ref int destIndex, int destLength, byte* src, int srcLength, int formatOptionsRaw) { }
 
 	private static void FormatDecimalOrHexadecimal(byte* dest, ref int destIndex, int destLength, ref NumberBuffer number, int zeroPadding, bool outputPositiveSign) { }

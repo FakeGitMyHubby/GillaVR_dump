@@ -9,22 +9,17 @@ internal class UIRRepaintUpdater : BaseVisualTreeUpdater, T
 	private bool m_ForceGammaRendering; //Field offset: 0x38
 	private uint m_VertexBudget; //Field offset: 0x3C
 	private TextureSlotCount m_TextureSlotCount; //Field offset: 0x40
-	[CompilerGenerated]
 	private bool <breakBatches>k__BackingField; //Field offset: 0x44
-	[CompilerGenerated]
 	private bool <disposed>k__BackingField; //Field offset: 0x45
 
 	public bool breakBatches
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
 	}
 
 	protected bool disposed
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		private set { } //Length: 8
 	}
 
@@ -65,10 +60,8 @@ internal class UIRRepaintUpdater : BaseVisualTreeUpdater, T
 
 	protected override void Dispose(bool disposing) { }
 
-	[CompilerGenerated]
 	public bool get_breakBatches() { }
 
-	[CompilerGenerated]
 	protected bool get_disposed() { }
 
 	public bool get_forceGammaRendering() { }
@@ -101,7 +94,6 @@ internal class UIRRepaintUpdater : BaseVisualTreeUpdater, T
 
 	private void ResetAllElementsDataRecursive(VisualElement ve) { }
 
-	[CompilerGenerated]
 	private void set_disposed(bool value) { }
 
 	public void set_forceGammaRendering(bool value) { }

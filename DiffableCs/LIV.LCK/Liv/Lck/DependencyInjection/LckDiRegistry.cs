@@ -18,7 +18,7 @@ public class LckDiRegistry
 
 	public void AddSingleton(TService instance) { }
 
-	public void AddSingletonFactory(Func<LckServiceProvider, TService> factory) { }
+	public void AddSingletonFactory(Func<LckServiceProvider, TImplementation> factory) { }
 
 	public void AddSingletonForward() { }
 
@@ -34,7 +34,7 @@ public class LckDiRegistry
 
 	public Dictionary<Type, LckDiServiceRegistration> GetRegistrations() { }
 
-	public T GetService() { }
+	public TService GetService() { }
 
 	public bool HasService() { }
 

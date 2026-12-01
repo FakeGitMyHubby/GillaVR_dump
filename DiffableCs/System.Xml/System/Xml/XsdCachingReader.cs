@@ -1,7 +1,6 @@
 namespace System.Xml;
 
-[DefaultMember("Item")]
-internal class XsdCachingReader : XmlReader, T
+internal class XsdCachingReader : XmlReader, IList<UILineInfo>
 {
 	private class AttributeValueCache
 	{
@@ -29,7 +28,7 @@ internal class XsdCachingReader : XmlReader, T
 			ValueString = null,
 		}
 
-		internal class ValidationEventHandling : Action<CreateOrUpdateToxModResponse>
+		internal class ValidationEventHandling : T
 		{
 			private XmlValidatingReaderImpl reader; //Field offset: 0x10
 			private ValidationEventHandler eventHandler; //Field offset: 0x18

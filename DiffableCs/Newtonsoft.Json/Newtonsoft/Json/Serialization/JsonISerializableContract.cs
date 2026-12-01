@@ -2,26 +2,18 @@ namespace Newtonsoft.Json.Serialization;
 
 public class JsonISerializableContract : JsonContainerContract
 {
-	[CompilerGenerated]
-	[Nullable(new IL2CPP_TYPE_U1[] {2, 1})]
 	private ObjectConstructor<object> <ISerializableCreator>k__BackingField; //Field offset: 0xC0
 
-	[Nullable(new IL2CPP_TYPE_U1[] {2, 1})]
 	public ObjectConstructor<object> ISerializableCreator
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		 set { } //Length: 8
 	}
 
-	[NullableContext(1)]
 	public JsonISerializableContract(Type underlyingType) { }
 
-	[CompilerGenerated]
 	public ObjectConstructor<object> get_ISerializableCreator() { }
 
-	[CompilerGenerated]
 	public void set_ISerializableCreator(ObjectConstructor<object> value) { }
 
 }

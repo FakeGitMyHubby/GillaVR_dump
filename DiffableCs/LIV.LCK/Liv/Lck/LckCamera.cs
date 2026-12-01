@@ -1,11 +1,8 @@
 namespace Liv.Lck;
 
-[RequireComponent(typeof(Camera))]
-public class LckCamera : MonoBehaviour, IComparable<DateTime>
+public class LckCamera : MonoBehaviour, T
 {
-	[SerializeField]
 	private Camera _camera; //Field offset: 0x20
-	[SerializeField]
 	private string _cameraId; //Field offset: 0x28
 
 	public string CameraId

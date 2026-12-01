@@ -6,11 +6,9 @@ public struct AudioFormat
 
 	internal AudioConfiguration audioConfiguration
 	{
-		[IsReadOnly]
 		 get { } //Length: 20
 	}
 
-	[IsReadOnly]
 	internal AudioConfiguration get_audioConfiguration() { }
 
 }

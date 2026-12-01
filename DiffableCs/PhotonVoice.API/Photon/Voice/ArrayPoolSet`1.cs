@@ -1,8 +1,8 @@
 namespace Photon.Voice;
 
-public class ArrayPoolSet`1 : IEnumerator<ValueTuple<NetworkObject, NetworkObjectHeaderPtr>>, T
+public class ArrayPoolSet`1 : T, ParallelForJobStruct<Painter2DJob>
 {
-	private Dictionary<int, ArrayPool<T>> pools; //Field offset: 0x0
+	private Dictionary<int, ArrayPool<TInfo>> pools; //Field offset: 0x0
 	private int capacity; //Field offset: 0x0
 	private string name; //Field offset: 0x0
 	private int defaultInfo; //Field offset: 0x0
@@ -12,13 +12,13 @@ public class ArrayPoolSet`1 : IEnumerator<ValueTuple<NetworkObject, NetworkObjec
 
 	public void Dispose() { }
 
-	public bool Free(T[] obj) { }
+	public bool Free(TInfo[] obj) { }
 
-	public bool Free(T[] obj, int info) { }
+	public bool Free(TInfo[] obj, int info) { }
 
-	public T[] New() { }
+	public TInfo[] New() { }
 
-	public T[] New(int info) { }
+	public TInfo[] New(int info) { }
 
 }
 

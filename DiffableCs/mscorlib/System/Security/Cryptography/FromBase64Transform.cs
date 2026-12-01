@@ -1,7 +1,6 @@
 namespace System.Security.Cryptography;
 
-[ComVisible(True)]
-public class FromBase64Transform : T, TKey
+public class FromBase64Transform : T, IConstructor<Vector3Int>
 {
 	private byte[] _inputBuffer; //Field offset: 0x10
 	private int _inputIndex; //Field offset: 0x18

@@ -1,11 +1,7 @@
 namespace TMPro;
 
-[AddComponentMenu("UI (Canvas)/Dropdown - TextMeshPro", 35)]
-[RequireComponent(typeof(RectTransform))]
-[TMPHelpURL("index")]
-public class TMP_Dropdown : Selectable, T, Func<Type, bool>, T, Func<UploadFileCompletedEventArgs, byte[]>
+public class TMP_Dropdown : Selectable, List<InputEventPtr>, T, List<InsightsGetOperationStatusResponse>, T
 {
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass76_0
 	{
 		public Toggle nothingToggle; //Field offset: 0x10
@@ -20,7 +16,6 @@ public class TMP_Dropdown : Selectable, T, Func<Type, bool>, T, Func<UploadFileC
 
 	}
 
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass76_1
 	{
 		public DropdownItem item; //Field offset: 0x10
@@ -39,15 +34,11 @@ public class TMP_Dropdown : Selectable, T, Func<Type, bool>, T, Func<UploadFileC
 
 	}
 
-	protected internal class DropdownItem : MonoBehaviour, T, Func<TMP_SpriteCharacter, uint>, T
+	protected internal class DropdownItem : MonoBehaviour, List<ISerializedDebugDisplaySettings>, T, List<IXmlNode>
 	{
-		[SerializeField]
 		private TMP_Text m_Text; //Field offset: 0x20
-		[SerializeField]
 		private Image m_Image; //Field offset: 0x28
-		[SerializeField]
 		private RectTransform m_RectTransform; //Field offset: 0x30
-		[SerializeField]
 		private Toggle m_Toggle; //Field offset: 0x38
 
 		public Image image
@@ -100,11 +91,8 @@ public class TMP_Dropdown : Selectable, T, Func<Type, bool>, T, Func<UploadFileC
 
 	public class OptionData
 	{
-		[SerializeField]
 		private string m_Text; //Field offset: 0x10
-		[SerializeField]
 		private Sprite m_Image; //Field offset: 0x18
-		[SerializeField]
 		private Color m_Color; //Field offset: 0x20
 
 		public Color color
@@ -149,7 +137,6 @@ public class TMP_Dropdown : Selectable, T, Func<Type, bool>, T, Func<UploadFileC
 
 	public class OptionDataList
 	{
-		[SerializeField]
 		private List<OptionData> m_Options; //Field offset: 0x10
 
 		public List<OptionData> options
@@ -182,31 +169,16 @@ public class TMP_Dropdown : Selectable, T, Func<Type, bool>, T, Func<UploadFileC
 	private static readonly OptionData k_EverythingOption; //Field offset: 0x8
 	private static readonly OptionData k_MixedOption; //Field offset: 0x10
 	private static OptionData s_NoOptionData; //Field offset: 0x18
-	[SerializeField]
 	private RectTransform m_Template; //Field offset: 0x100
-	[SerializeField]
 	private TMP_Text m_CaptionText; //Field offset: 0x108
-	[SerializeField]
 	private Image m_CaptionImage; //Field offset: 0x110
-	[SerializeField]
 	private Graphic m_Placeholder; //Field offset: 0x118
-	[SerializeField]
-	[Space]
 	private TMP_Text m_ItemText; //Field offset: 0x120
-	[SerializeField]
 	private Image m_ItemImage; //Field offset: 0x128
-	[SerializeField]
-	[Space]
 	private int m_Value; //Field offset: 0x130
-	[SerializeField]
 	private bool m_MultiSelect; //Field offset: 0x134
-	[SerializeField]
-	[Space]
 	private OptionDataList m_Options; //Field offset: 0x138
-	[SerializeField]
-	[Space]
 	private DropdownEvent m_OnValueChanged; //Field offset: 0x140
-	[SerializeField]
 	private float m_AlphaFadeSpeed; //Field offset: 0x148
 	private GameObject m_Dropdown; //Field offset: 0x150
 	private GameObject m_Blocker; //Field offset: 0x158
@@ -312,7 +284,6 @@ public class TMP_Dropdown : Selectable, T, Func<Type, bool>, T, Func<UploadFileC
 
 	protected virtual DropdownItem CreateItem(DropdownItem itemTemplate) { }
 
-	[IteratorStateMachine(typeof(<DelayedDestroyDropdownList>d__90))]
 	private IEnumerator DelayedDestroyDropdownList(float delay) { }
 
 	protected virtual void DestroyBlocker(GameObject blocker) { }

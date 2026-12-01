@@ -1,6 +1,5 @@
 namespace System.Reflection;
 
-[Flags]
 public enum MethodAttributes : int
 {
 	MemberAccessMask = null,

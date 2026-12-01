@@ -1,6 +1,6 @@
 namespace System.Linq.Expressions.Interpreter;
 
-internal sealed class LoadLocalInstruction : LocalAccessInstruction, IComparable<TKey>
+internal sealed class LoadLocalInstruction : LocalAccessInstruction, T
 {
 
 	public override string InstructionName

@@ -1,6 +1,5 @@
 namespace Oculus.Platform;
 
-[Preserve]
 public enum LaunchType : int
 {
 	Unknown = null,

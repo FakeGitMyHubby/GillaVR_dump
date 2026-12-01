@@ -1,10 +1,5 @@
 namespace UnityEngine;
 
-[NativeHeader("Modules/UI/Canvas.h")]
-[NativeHeader("Modules/UI/RectTransformUtil.h")]
-[NativeHeader("Runtime/Transform/RectTransform.h")]
-[NativeHeader("Runtime/Camera/Camera.h")]
-[StaticAccessor("UI", 2)]
 public sealed class RectTransformUtility
 {
 	private static readonly Vector3[] s_Corners; //Field offset: 0x0

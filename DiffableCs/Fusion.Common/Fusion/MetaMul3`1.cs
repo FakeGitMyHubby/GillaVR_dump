@@ -1,7 +1,6 @@
 namespace Fusion;
 
-[IsReadOnly]
-public struct MetaMul3`1 : IEnumerator<T>
+public struct MetaMul3`1 : T
 {
 	private readonly T _0; //Field offset: 0x0
 	private readonly T _1; //Field offset: 0x0

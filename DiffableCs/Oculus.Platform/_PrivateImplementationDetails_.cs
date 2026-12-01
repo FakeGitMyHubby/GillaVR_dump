@@ -1,6 +1,5 @@
 //Type is in global namespace
 
-[CompilerGenerated]
 internal sealed class <PrivateImplementationDetails>
 {
 	internal struct __StaticArrayInitTypeSize=11905
@@ -8,8 +7,7 @@ internal sealed class <PrivateImplementationDetails>
 
 	}
 
-	[CompilerGenerated]
-	private struct <AsyncInitialize>d__11 : T
+	private struct <AsyncInitialize>d__11 : NativeArray<T>
 	{
 		public int <>1__state; //Field offset: 0x0
 		public AsyncTaskMethodBuilder<HorizonStatus> <>t__builder; //Field offset: 0x8
@@ -21,7 +19,6 @@ internal sealed class <PrivateImplementationDetails>
 
 		private void MoveNext() { }
 
-		[DebuggerHidden]
 		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}

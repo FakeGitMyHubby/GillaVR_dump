@@ -1,16 +1,10 @@
 namespace Newtonsoft.Json.Utilities;
 
-[Extension]
-[Nullable(0)]
-[NullableContext(1)]
 internal static class AsyncUtils
 {
-	[CompilerGenerated]
 	private sealed class <>c
 	{
-		[Nullable(0)]
 		public static readonly <>c <>9; //Field offset: 0x0
-		[Nullable(0)]
 		public static Action <>9__5_0; //Field offset: 0x8
 
 		private static <>c() { }
@@ -21,12 +15,9 @@ internal static class AsyncUtils
 
 	}
 
-	[CompilerGenerated]
 	private sealed class <>c__3`2
 	{
-		[Nullable(0)]
-		public static readonly <>c__3<TKey, TValue> <>9; //Field offset: 0x0
-		[Nullable(0)]
+		public static readonly <>c__3<T, T> <>9; //Field offset: 0x0
 		public static Action <>9__3_0; //Field offset: 0x0
 
 		private static <>c__3`2() { }
@@ -43,36 +34,24 @@ internal static class AsyncUtils
 
 	private static AsyncUtils() { }
 
-	[Extension]
-	[NullableContext(2)]
 	public static Task CancelIfRequestedAsync(CancellationToken cancellationToken) { }
 
-	[Extension]
-	[NullableContext(2)]
-	public static Task<T> CancelIfRequestedAsync(CancellationToken cancellationToken) { }
+	public static Task<TKey> CancelIfRequestedAsync(CancellationToken cancellationToken) { }
 
-	[Extension]
 	public static Task FromCanceled(CancellationToken cancellationToken) { }
 
-	[Extension]
-	public static Task<T> FromCanceled(CancellationToken cancellationToken) { }
+	public static Task<TValue> FromCanceled(CancellationToken cancellationToken) { }
 
-	[Extension]
 	public static bool IsCompletedSuccessfully(Task task) { }
 
-	[Extension]
 	public static Task<int> ReadAsync(TextReader reader, char[] buffer, int index, int count, CancellationToken cancellationToken) { }
 
-	[Extension]
 	internal static Task<bool> ToAsync(bool value) { }
 
-	[Extension]
 	public static Task WriteAsync(TextWriter writer, char value, CancellationToken cancellationToken) { }
 
-	[Extension]
 	public static Task WriteAsync(TextWriter writer, string value, CancellationToken cancellationToken) { }
 
-	[Extension]
 	public static Task WriteAsync(TextWriter writer, char[] value, int start, int count, CancellationToken cancellationToken) { }
 
 }

@@ -1,30 +1,22 @@
 //Type is in global namespace
 
-public class SoulScythe : MonoBehaviour, T2
+public class SoulScythe : MonoBehaviour, T
 {
-	[CompilerGenerated]
-	private struct <>c__DisplayClass37_0
+	private struct <>c__DisplayClass62_0
 	{
-		public float radius; //Field offset: 0x0
+		public StandShow <>4__this; //Field offset: 0x0
+		public Vector3 chest; //Field offset: 0x8
 
 	}
 
 	private static SoulScythe prefab; //Field offset: 0x0
-	[Tooltip("The blade, from where it meets the handle to its point.")]
 	public Transform bladeBase; //Field offset: 0x20
-	[Tooltip("The blade, from where it meets the handle to its point.")]
 	public Transform tip; //Field offset: 0x28
-	[Tooltip("The arc it leaves when swung.")]
 	public TrailRenderer arc; //Field offset: 0x30
-	[Tooltip("How fast (m/s) the point must move for the arc to show.")]
 	public float arcSpeed; //Field offset: 0x38
-	[Tooltip("How near (m) the blade must pass a player's head or body to yank their soul.")]
 	public float hitRadius; //Field offset: 0x3C
-	[Tooltip("Seconds between yanks, and before the same player can be yanked again.")]
 	public float cooldown; //Field offset: 0x40
-	[Tooltip("Seconds between yanks, and before the same player can be yanked again.")]
 	public float perPlayer; //Field offset: 0x44
-	[Tooltip("The soul's look (Gilla/SoulGhost).")]
 	public Material ghost; //Field offset: 0x48
 	public AudioClip[] swishes; //Field offset: 0x50
 	public AudioClip[] yanks; //Field offset: 0x58

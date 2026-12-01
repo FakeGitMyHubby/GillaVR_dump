@@ -1,19 +1,14 @@
 namespace UnityEngine.Rendering.Universal;
 
-[SupportedOnRenderPipeline(typeof(UniversalRenderPipelineAsset))]
-[VolumeComponentMenu("Post-processing/Color Lookup")]
-public sealed class ColorLookup : VolumeComponent, T
+public sealed class ColorLookup : VolumeComponent, KeyValuePair<InternedString, PrecompiledLayout>
 {
-	[Tooltip("A 2D Lookup Texture (LUT) to use for color grading.")]
 	public TextureParameter texture; //Field offset: 0x38
-	[Tooltip("How much of the lookup texture will contribute to the color grading effect.")]
 	public ClampedFloatParameter contribution; //Field offset: 0x40
 
 	public ColorLookup() { }
 
 	public bool IsActive() { }
 
-	[Obsolete("Unused. #from(2023.1)")]
 	public bool IsTileCompatible() { }
 
 	public bool ValidateLUT() { }

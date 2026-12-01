@@ -1,6 +1,5 @@
 namespace System.ComponentModel;
 
-[AttributeUsage(32767)]
 public class ToolboxItemAttribute : Attribute
 {
 	public static readonly ToolboxItemAttribute Default; //Field offset: 0x0

@@ -1,6 +1,6 @@
 namespace System;
 
-public sealed class WeakReference`1 : T
+public sealed class WeakReference`1 : IComparer<TElement>
 {
 	private GCHandle handle; //Field offset: 0x0
 	private bool trackResurrection; //Field offset: 0x0

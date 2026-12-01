@@ -1,7 +1,5 @@
 namespace System.Text.RegularExpressions;
 
-[IsByRefLike]
-[Obsolete("Types with embedded references are not supported in this version of your compiler.", True)]
 internal struct RegexWriter
 {
 	private ValueListBuilder<int> _emitted; //Field offset: 0x0

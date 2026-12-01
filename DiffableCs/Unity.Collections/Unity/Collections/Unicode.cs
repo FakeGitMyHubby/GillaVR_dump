@@ -1,6 +1,5 @@
 namespace Unity.Collections;
 
-[GenerateTestsForBurstCompatibility]
 public struct Unicode
 {
 	internal struct Comparison

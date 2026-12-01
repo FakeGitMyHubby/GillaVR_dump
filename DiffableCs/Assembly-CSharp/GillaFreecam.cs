@@ -2,7 +2,6 @@
 
 public class GillaFreecam : MonoBehaviour
 {
-	[CompilerGenerated]
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
@@ -16,7 +15,13 @@ public class GillaFreecam : MonoBehaviour
 
 	}
 
-	[CompilerGenerated]
+	private struct <>c__DisplayClass26_0
+	{
+		public float[] aspect; //Field offset: 0x0
+		public float areaW; //Field offset: 0x8
+
+	}
+
 	private sealed class <>c__DisplayClass36_0
 	{
 		public GillaGlass glass; //Field offset: 0x10
@@ -26,7 +31,6 @@ public class GillaFreecam : MonoBehaviour
 
 	}
 
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass36_1
 	{
 		public Vector3 at; //Field offset: 0x10
@@ -48,20 +52,7 @@ public class GillaFreecam : MonoBehaviour
 
 	}
 
-	public struct Print
-	{
-		public Rect paper; //Field offset: 0x0
-		public Rect art; //Field offset: 0x10
-
-	}
-
-	[CompilerGenerated]
 	private static bool <On>k__BackingField; //Field offset: 0x0
-	private const int PlayerRig = null; //Field offset: 0x0
-	private const int FirstPerson = null; //Field offset: 0x0
-	private const int Sees = null; //Field offset: 0x0
-	private const float LookSpeed = null; //Field offset: 0x0
-	private const float Shove = null; //Field offset: 0x0
 	public static bool GIsTaken; //Field offset: 0x1
 	private Camera cam; //Field offset: 0x20
 	private Camera player; //Field offset: 0x28
@@ -81,9 +72,7 @@ public class GillaFreecam : MonoBehaviour
 
 	public static bool On
 	{
-		[CompilerGenerated]
 		 get { } //Length: 72
-		[CompilerGenerated]
 		private set { } //Length: 80
 	}
 
@@ -100,7 +89,6 @@ public class GillaFreecam : MonoBehaviour
 
 	private void Enter() { }
 
-	[CompilerGenerated]
 	public static bool get_On() { }
 
 	public Camera get_View() { }
@@ -121,7 +109,6 @@ public class GillaFreecam : MonoBehaviour
 
 	private Action Resolve(Ray ray, out string label) { }
 
-	[CompilerGenerated]
 	private static void set_On(bool value) { }
 
 	private void Start() { }

@@ -1,6 +1,6 @@
 namespace Mono.Security.Cryptography;
 
-internal abstract class SymmetricTransform : T, T
+internal abstract class SymmetricTransform : Func<AsyncCallback, object, IAsyncResult>, T
 {
 	protected SymmetricAlgorithm algo; //Field offset: 0x10
 	protected bool encrypt; //Field offset: 0x18

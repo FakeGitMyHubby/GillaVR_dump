@@ -1,6 +1,6 @@
 namespace UnityEngine.Rendering;
 
-public interface IRenderPipelineResources : AlignOfHelper<UnsafeList<GeometryPoolHandle>>
+public interface IRenderPipelineResources : T
 {
 
 }

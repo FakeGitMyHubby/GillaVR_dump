@@ -1,18 +1,9 @@
 namespace UnityEngine.Rendering.Universal;
 
-[CategoryInfo(Name = "R: Debug Shaders", Order = 1000)]
-[HideInInspector]
-[SupportedOnRenderPipeline(typeof(UniversalRenderPipelineAsset))]
-public class UniversalRenderPipelineDebugShaders : T, AlignOfHelper<JaggedJobRange>
+public class UniversalRenderPipelineDebugShaders : KeyValuePair<NotificationType, LckBaseNotification>, T
 {
-	[ResourcePath("Shaders/Debug/DebugReplacement.shader", 0)]
-	[SerializeField]
 	private Shader m_DebugReplacementPS; //Field offset: 0x10
-	[ResourcePath("Shaders/Debug/HDRDebugView.shader", 0)]
-	[SerializeField]
 	private Shader m_HdrDebugViewPS; //Field offset: 0x18
-	[ResourcePath("Shaders/Debug/ProbeVolumeSamplingDebugPositionNormal.compute", 0)]
-	[SerializeField]
 	private ComputeShader m_ProbeVolumeSamplingDebugComputeShader; //Field offset: 0x20
 
 	public Shader debugReplacementPS

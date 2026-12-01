@@ -1,24 +1,16 @@
 namespace UnityEngine.ProBuilder.Shapes;
 
-[AddComponentMenu(null)]
-[DisallowMultipleComponent]
-[HelpURL("https://docs.unity3d.com/Packages/com.unity.probuilder@latest")]
 internal sealed class ProBuilderShape : MonoBehaviour
 {
 	private const string k_HelpUrl = null; //Field offset: 0x0
 	private const string k_IconPath = null; //Field offset: 0x0
 	private const float k_MinHeight = null; //Field offset: 0x0
-	[SerializeReference]
 	private Shape m_Shape; //Field offset: 0x20
-	[SerializeField]
 	private Quaternion m_ShapeRotation; //Field offset: 0x28
 	private ProBuilderMesh m_Mesh; //Field offset: 0x38
-	[SerializeField]
 	internal ushort m_UnmodifiedMeshVersion; //Field offset: 0x40
-	[SerializeField]
 	private Vector3 m_Size; //Field offset: 0x44
 	private Bounds m_EditionBounds; //Field offset: 0x50
-	[SerializeField]
 	private Vector3 m_LocalCenter; //Field offset: 0x68
 
 	public Bounds editionBounds

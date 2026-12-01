@@ -2,8 +2,6 @@ namespace Mono.Xml;
 
 internal class SmallXmlParser
 {
-	[CompilerGenerated]
-	[UnsafeValueType]
 	public struct <public_key_token>e__FixedBuffer
 	{
 		public byte FixedElementField; //Field offset: 0x0

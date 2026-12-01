@@ -1,6 +1,5 @@
 namespace Fusion;
 
-[GenerateIntrusiveLinkedList("_node", GenerateAsClass = True)]
 public class SimulationInput
 {
 	public class Buffer
@@ -57,7 +56,6 @@ public class SimulationInput
 
 	private class DebuggerProxy
 	{
-		[DebuggerBrowsable(3)]
 		public readonly SimulationInput[] Items; //Field offset: 0x10
 
 		public DebuggerProxy(List list) { }

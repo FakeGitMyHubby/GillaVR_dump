@@ -1,8 +1,7 @@
 namespace System.Threading.Tasks;
 
-internal class RendezvousAwaitable`1 : T0, T
+internal class RendezvousAwaitable`1 : IConstructor<BackgroundRepeat>, T
 {
-	[CompilerGenerated]
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
@@ -19,7 +18,6 @@ internal class RendezvousAwaitable`1 : T0, T
 	private Action _continuation; //Field offset: 0x0
 	private ExceptionDispatchInfo _error; //Field offset: 0x0
 	private TResult _result; //Field offset: 0x0
-	[CompilerGenerated]
 	private bool <RunContinuationsAsynchronously>k__BackingField; //Field offset: 0x0
 
 	public bool IsCompleted
@@ -29,9 +27,7 @@ internal class RendezvousAwaitable`1 : T0, T
 
 	public bool RunContinuationsAsynchronously
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		 set { } //Length: 8
 	}
 
@@ -41,7 +37,6 @@ internal class RendezvousAwaitable`1 : T0, T
 
 	public bool get_IsCompleted() { }
 
-	[CompilerGenerated]
 	public bool get_RunContinuationsAsynchronously() { }
 
 	public RendezvousAwaitable<TResult> GetAwaiter() { }
@@ -52,7 +47,6 @@ internal class RendezvousAwaitable`1 : T0, T
 
 	public void OnCompleted(Action continuation) { }
 
-	[CompilerGenerated]
 	public void set_RunContinuationsAsynchronously(bool value) { }
 
 	public void SetResult(TResult result) { }

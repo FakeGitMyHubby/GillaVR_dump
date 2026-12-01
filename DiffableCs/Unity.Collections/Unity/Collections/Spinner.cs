@@ -1,6 +1,5 @@
 namespace Unity.Collections;
 
-[GenerateTestsForBurstCompatibility]
 internal struct Spinner
 {
 	private int m_Lock; //Field offset: 0x0

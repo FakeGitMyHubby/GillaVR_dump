@@ -1,6 +1,6 @@
 namespace System;
 
-public sealed class CharEnumerator : T, T, T, TResult
+public sealed class CharEnumerator : T, Func<Scale, Scale, bool>, T, Func<InputControl, double, InputEventPtr, bool>
 {
 	private string _str; //Field offset: 0x10
 	private int _index; //Field offset: 0x18

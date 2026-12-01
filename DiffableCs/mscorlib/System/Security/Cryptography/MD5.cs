@@ -1,6 +1,5 @@
 namespace System.Security.Cryptography;
 
-[ComVisible(True)]
 public abstract class MD5 : HashAlgorithm
 {
 

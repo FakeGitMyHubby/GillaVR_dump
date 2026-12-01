@@ -116,7 +116,6 @@ internal static class Interop
 
 	}
 
-	[Flags]
 	internal enum Permissions : int
 	{
 		Mask = null,

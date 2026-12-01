@@ -1,6 +1,5 @@
 namespace UnityEngine.Analytics;
 
-[RequiredByNativeCode(GenerateProxy = True)]
 public class AnalyticsEventBase
 {
 	private string eventName; //Field offset: 0x10

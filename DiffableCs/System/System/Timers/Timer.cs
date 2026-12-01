@@ -1,7 +1,5 @@
 namespace System.Timers;
 
-[DefaultEvent("Elapsed")]
-[DefaultProperty("Interval")]
 public class Timer : Component, T
 {
 	private double interval; //Field offset: 0x28
@@ -16,17 +14,12 @@ public class Timer : Component, T
 	private TimerCallback callback; //Field offset: 0x60
 	private object cookie; //Field offset: 0x68
 
-	[Category("Behavior")]
-	[TimersDescription("Occurs when the Interval has elapsed.")]
 	public event ElapsedEventHandler Elapsed
 	{
 		 add { } //Length: 144
 		 remove { } //Length: 144
 	}
 
-	[Category("Behavior")]
-	[DefaultValue(False)]
-	[TimersDescription("Indicates whether the timer is enabled to fire events at a defined interval.")]
 	public bool Enabled
 	{
 		 set { } //Length: 520
@@ -38,9 +31,6 @@ public class Timer : Component, T
 		 set { } //Length: 48
 	}
 
-	[Browsable(False)]
-	[DefaultValue(null)]
-	[TimersDescription("The object used to marshal the event handler calls issued when an interval has elapsed.")]
 	public ISynchronizeInvoke SynchronizingObject
 	{
 		 get { } //Length: 424

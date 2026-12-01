@@ -3,17 +3,11 @@ namespace TMPro;
 public class TMP_Style
 {
 	internal static TMP_Style k_NormalStyle; //Field offset: 0x0
-	[SerializeField]
 	private string m_Name; //Field offset: 0x10
-	[SerializeField]
 	private int m_HashCode; //Field offset: 0x18
-	[SerializeField]
 	private string m_OpeningDefinition; //Field offset: 0x20
-	[SerializeField]
 	private string m_ClosingDefinition; //Field offset: 0x28
-	[SerializeField]
 	private uint[] m_OpeningTagArray; //Field offset: 0x30
-	[SerializeField]
 	private uint[] m_ClosingTagArray; //Field offset: 0x38
 
 	public int hashCode

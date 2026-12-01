@@ -2,9 +2,8 @@ namespace Fusion;
 
 public static class NetworkRunnerCallbackArgs
 {
-	public struct Awaiter : T
+	public struct Awaiter : IValueTaskSource<TResult>
 	{
-		[CompilerGenerated]
 		private sealed class <>c__DisplayClass5_0
 		{
 			public Action continuation; //Field offset: 0x10
@@ -27,13 +26,11 @@ public static class NetworkRunnerCallbackArgs
 
 		public bool IsCompleted
 		{
-			[IsReadOnly]
 			 get { } //Length: 160
 		}
 
 		public Awaiter(in NetworkSpawnOp op) { }
 
-		[IsReadOnly]
 		public bool get_IsCompleted() { }
 
 		public NetworkObject GetResult() { }

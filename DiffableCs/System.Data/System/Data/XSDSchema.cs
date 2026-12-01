@@ -2,7 +2,7 @@ namespace System.Data;
 
 internal sealed class XSDSchema : XMLSchema
 {
-	private sealed class NameType : FixedBuffer2<Length>
+	private sealed class NameType : T
 	{
 		public string name; //Field offset: 0x10
 		public Type type; //Field offset: 0x18

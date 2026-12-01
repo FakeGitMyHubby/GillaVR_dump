@@ -2,12 +2,10 @@ namespace System.Buffers;
 
 public abstract class ArrayPool`1
 {
-	[CompilerGenerated]
 	private static readonly ArrayPool<T> <Shared>k__BackingField; //Field offset: 0x0
 
 	public static ArrayPool<T> Shared
 	{
-		[CompilerGenerated]
 		 get { } //Length: 92
 	}
 
@@ -17,7 +15,6 @@ public abstract class ArrayPool`1
 
 	public static ArrayPool<T> Create() { }
 
-	[CompilerGenerated]
 	public static ArrayPool<T> get_Shared() { }
 
 	public abstract T[] Rent(int minimumLength) { }

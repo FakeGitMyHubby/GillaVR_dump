@@ -1,6 +1,5 @@
 namespace System.Globalization;
 
-[Flags]
 public enum NumberStyles : int
 {
 	None = null,

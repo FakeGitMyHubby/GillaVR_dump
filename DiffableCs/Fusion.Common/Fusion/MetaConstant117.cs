@@ -1,7 +1,6 @@
 namespace Fusion;
 
-[IsReadOnly]
-public struct MetaConstant117 : IEnumerable<SortColumnDescription>
+public struct MetaConstant117 : T
 {
 
 	public int ExpectedSize

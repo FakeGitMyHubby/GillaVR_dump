@@ -1,7 +1,6 @@
 namespace Fusion;
 
-[IsReadOnly]
-public struct MetaConstant252 : T
+public struct MetaConstant252 : ObjectConstructor<object>
 {
 
 	public int ExpectedSize

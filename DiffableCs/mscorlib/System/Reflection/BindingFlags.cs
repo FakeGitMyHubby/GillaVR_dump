@@ -1,6 +1,5 @@
 namespace System.Reflection;
 
-[Flags]
 public enum BindingFlags : int
 {
 	Default = null,

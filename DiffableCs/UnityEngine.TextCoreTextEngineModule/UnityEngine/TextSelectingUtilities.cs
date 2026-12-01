@@ -1,6 +1,5 @@
 namespace UnityEngine;
 
-[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEngine.UIElementsModule", "UnityEngine.IMGUIModule"})]
 internal class TextSelectingUtilities
 {
 	private enum CharacterType : int
@@ -18,67 +17,43 @@ internal class TextSelectingUtilities
 		PARAGRAPHS = null,
 	}
 
-	internal struct KeyEvent : IElementReaderWriter<NetworkObject>
+	internal struct KeyEvent : T
 	{
-		[CompilerGenerated]
 		private KeyCode <key>k__BackingField; //Field offset: 0x0
-		[CompilerGenerated]
 		private EventModifiers <modifiers>k__BackingField; //Field offset: 0x4
 
 		public KeyCode key
 		{
-			[CompilerGenerated]
-			[IsReadOnly]
 			 get { } //Length: 8
 		}
 
 		public EventModifiers modifiers
 		{
-			[CompilerGenerated]
-			[IsReadOnly]
 			 get { } //Length: 8
 		}
 
 		public KeyEvent(KeyCode key, EventModifiers modifiers) { }
 
-		[CompilerGenerated]
-		[IsReadOnly]
 		public override bool Equals(object obj) { }
 
-		[CompilerGenerated]
-		[IsReadOnly]
 		public bool Equals(KeyEvent other) { }
 
-		[CompilerGenerated]
-		[IsReadOnly]
 		public KeyCode get_key() { }
 
-		[CompilerGenerated]
-		[IsReadOnly]
 		public EventModifiers get_modifiers() { }
 
-		[CompilerGenerated]
-		[IsReadOnly]
 		public override int GetHashCode() { }
 
-		[CompilerGenerated]
 		public static bool op_Equality(KeyEvent left, KeyEvent right) { }
 
-		[CompilerGenerated]
-		[IsReadOnly]
 		private bool PrintMembers(StringBuilder builder) { }
 
-		[CompilerGenerated]
-		[IsReadOnly]
 		public override string ToString() { }
 
 	}
 
-	[TupleElementNames(new IL2CPP_TYPE_STRING[] {"keyEvent", "operation"})]
 	internal static readonly List<ValueTuple<KeyEvent, TextSelectOp>> s_GlobalKeyMappings; //Field offset: 0x0
-	[TupleElementNames(new IL2CPP_TYPE_STRING[] {"keyEvent", "operation"})]
 	internal static readonly List<ValueTuple<KeyEvent, TextSelectOp>> s_MacKeyMappings; //Field offset: 0x8
-	[TupleElementNames(new IL2CPP_TYPE_STRING[] {"keyEvent", "operation"})]
 	internal static readonly List<ValueTuple<KeyEvent, TextSelectOp>> s_WindowsLinuxKeyMappings; //Field offset: 0x10
 	public DblClickSnapping dblClickSnap; //Field offset: 0x10
 	public int iAltCursorPos; //Field offset: 0x14
@@ -93,7 +68,6 @@ internal class TextSelectingUtilities
 	internal int m_SelectIndex; //Field offset: 0x38
 	public Action OnCursorIndexChange; //Field offset: 0x40
 	public Action OnSelectIndexChange; //Field offset: 0x48
-	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEngine.UIElementsModule"})]
 	internal Action OnRevealCursorChange; //Field offset: 0x50
 
 	private int characterCount
@@ -107,7 +81,6 @@ internal class TextSelectingUtilities
 		 set { } //Length: 44
 	}
 
-	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEngine.IMGUIModule"})]
 	internal int cursorIndexNoValidation
 	{
 		 get { } //Length: 8

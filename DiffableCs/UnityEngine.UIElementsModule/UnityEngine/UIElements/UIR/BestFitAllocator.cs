@@ -2,7 +2,6 @@ namespace UnityEngine.UIElements.UIR;
 
 internal class BestFitAllocator
 {
-	[CompilerGenerated]
 	private static class <>O
 	{
 		public static Func<Block> <0>__CreateBlock; //Field offset: 0x0
@@ -37,7 +36,6 @@ internal class BestFitAllocator
 
 	}
 
-	[CompilerGenerated]
 	private readonly uint <totalSize>k__BackingField; //Field offset: 0x10
 	private Block m_FirstBlock; //Field offset: 0x18
 	private Block m_FirstAvailableBlock; //Field offset: 0x20
@@ -51,7 +49,6 @@ internal class BestFitAllocator
 
 	public uint totalSize
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
 	}
 
@@ -67,7 +64,6 @@ internal class BestFitAllocator
 
 	public uint get_highWatermark() { }
 
-	[CompilerGenerated]
 	public uint get_totalSize() { }
 
 	private void SplitBlock(Block block, uint size) { }

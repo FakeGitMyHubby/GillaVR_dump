@@ -2,7 +2,6 @@ namespace Oculus.Platform;
 
 public class PlatformClient
 {
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass2_0`1
 	{
 		public string methodName; //Field offset: 0x0
@@ -25,7 +24,6 @@ public class PlatformClient
 
 	public static ulong GlobalSession() { }
 
-	[AsyncStateMachine(typeof(<InitAsync>d__1))]
 	public static Task<HorizonStatus> InitAsync(string AppID, string runtimeMode = null, string accessToken = null) { }
 
 	public static HorizonStatus Initialize(string AppID, string runtimeMode = null, string accessToken = null) { }

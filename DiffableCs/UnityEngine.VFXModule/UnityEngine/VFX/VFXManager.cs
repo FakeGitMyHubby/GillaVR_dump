@@ -1,9 +1,5 @@
 namespace UnityEngine.VFX;
 
-[NativeHeader("Modules/VFX/Public/VFXManager.h")]
-[NativeHeader("Modules/VFX/Public/ScriptBindings/VFXManagerBindings.h")]
-[RequiredByNativeCode]
-[StaticAccessor("GetVFXManager()", 0)]
 public static class VFXManager
 {
 	private static readonly VFXCameraXRSettings kDefaultCameraXRSettings; //Field offset: 0x0

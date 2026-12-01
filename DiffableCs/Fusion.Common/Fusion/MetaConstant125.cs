@@ -1,7 +1,6 @@
 namespace Fusion;
 
-[IsReadOnly]
-public struct MetaConstant125 : IEnumerable<TimeValue>
+public struct MetaConstant125 : T
 {
 
 	public int ExpectedSize

@@ -2,7 +2,6 @@ namespace UnityEngine.UIElements;
 
 internal static class WorldSpaceInput
 {
-	[CompilerGenerated]
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
@@ -21,7 +20,6 @@ internal static class WorldSpaceInput
 
 	internal static Bounds GetPicking3DWorldBounds(VisualElement ve) { }
 
-	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"Assembly-CSharp-testable"})]
 	internal static VisualElement PerformPick(VisualElement root, Ray ray, List<VisualElement> outResults) { }
 
 	private static VisualElement PerformPick2D(VisualElement root, Ray ray, List<VisualElement> outResults) { }

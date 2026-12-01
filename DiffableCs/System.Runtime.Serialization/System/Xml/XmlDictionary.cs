@@ -1,6 +1,6 @@
 namespace System.Xml;
 
-public class XmlDictionary : Func<Rotate, Rotate, bool>
+public class XmlDictionary : T
 {
 	private Dictionary<string, XmlDictionaryString> lookup; //Field offset: 0x10
 	private XmlDictionaryString[] strings; //Field offset: 0x18

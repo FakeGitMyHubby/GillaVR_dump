@@ -1,10 +1,6 @@
 namespace UnityEngine;
 
-[DefaultMember("Item")]
-[NativeClass("ColorRGBAf")]
-[NativeHeader("Runtime/Math/Color.h")]
-[RequiredByNativeCode(Optional = True, GenerateProxy = True)]
-public struct Color : Action<string, Action<string, string, string>, Action<string>>, T
+public struct Color : T, JobParallelForBatchProducer<QuerySortedMeshInstancesJob>
 {
 	public float r; //Field offset: 0x0
 	public float g; //Field offset: 0x4
@@ -33,7 +29,6 @@ public struct Color : Action<string, Action<string, string, string>, Action<stri
 
 	public Color gamma
 	{
-		[IsReadOnly]
 		 get { } //Length: 176
 	}
 
@@ -59,13 +54,11 @@ public struct Color : Action<string, Action<string, string, string>, Action<stri
 
 	public float Item
 	{
-		[IsReadOnly]
 		 get { } //Length: 208
 	}
 
 	public Color linear
 	{
-		[IsReadOnly]
 		 get { } //Length: 176
 	}
 
@@ -76,7 +69,6 @@ public struct Color : Action<string, Action<string, string, string>, Action<stri
 
 	public float maxColorComponent
 	{
-		[IsReadOnly]
 		 get { } //Length: 28
 	}
 
@@ -99,13 +91,10 @@ public struct Color : Action<string, Action<string, string, string>, Action<stri
 
 	public Color(float r, float g, float b) { }
 
-	[IsReadOnly]
 	public override bool Equals(object other) { }
 
-	[IsReadOnly]
 	public bool Equals(Color other) { }
 
-	[IsReadOnly]
 	public bool Equals(in Color other) { }
 
 	public static Color get_black() { }
@@ -116,7 +105,6 @@ public struct Color : Action<string, Action<string, string, string>, Action<stri
 
 	public static Color get_cyan() { }
 
-	[IsReadOnly]
 	public Color get_gamma() { }
 
 	public static Color get_gray() { }
@@ -127,15 +115,12 @@ public struct Color : Action<string, Action<string, string, string>, Action<stri
 
 	public static Color get_grey() { }
 
-	[IsReadOnly]
 	public float get_Item(int index) { }
 
-	[IsReadOnly]
 	public Color get_linear() { }
 
 	public static Color get_magenta() { }
 
-	[IsReadOnly]
 	public float get_maxColorComponent() { }
 
 	public static Color get_red() { }
@@ -144,7 +129,6 @@ public struct Color : Action<string, Action<string, string, string>, Action<stri
 
 	public static Color get_yellow() { }
 
-	[IsReadOnly]
 	public override int GetHashCode() { }
 
 	public static Color Lerp(Color a, Color b, float t) { }
@@ -169,17 +153,12 @@ public struct Color : Action<string, Action<string, string, string>, Action<stri
 
 	public static Color op_Subtraction(Color a, Color b) { }
 
-	[IsReadOnly]
-	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEngine.UIElementsModule"})]
 	internal Color RGBMultiplied(float multiplier) { }
 
-	[IsReadOnly]
 	public string ToString(string format, IFormatProvider formatProvider) { }
 
-	[IsReadOnly]
 	public string ToString(string format) { }
 
-	[IsReadOnly]
 	public override string ToString() { }
 
 }

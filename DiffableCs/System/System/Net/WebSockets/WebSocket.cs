@@ -1,6 +1,6 @@
 namespace System.Net.WebSockets;
 
-public abstract class WebSocket : T6
+public abstract class WebSocket : T
 {
 
 	public abstract Nullable<WebSocketCloseStatus> CloseStatus
@@ -31,7 +31,6 @@ public abstract class WebSocket : T6
 
 	public abstract Task CloseOutputAsync(WebSocketCloseStatus closeStatus, string statusDescription, CancellationToken cancellationToken) { }
 
-	[EditorBrowsable(1)]
 	public static WebSocket CreateClientWebSocket(Stream innerStream, string subProtocol, int receiveBufferSize, int sendBufferSize, TimeSpan keepAliveInterval, bool useZeroMaskingKey, ArraySegment<byte> internalBuffer) { }
 
 	public abstract void Dispose() { }

@@ -1,6 +1,6 @@
 namespace System.Security.Cryptography;
 
-public sealed class RSAEncryptionPadding : TKey
+public sealed class RSAEncryptionPadding : IConstructor<Vector2>
 {
 	private static readonly RSAEncryptionPadding s_pkcs1; //Field offset: 0x0
 	private static readonly RSAEncryptionPadding s_oaepSHA1; //Field offset: 0x8

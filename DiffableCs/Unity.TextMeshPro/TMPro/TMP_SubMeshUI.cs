@@ -1,30 +1,19 @@
 namespace TMPro;
 
-[ExecuteAlways]
-[RequireComponent(typeof(CanvasRenderer))]
-[TMPHelpURL("index")]
 public class TMP_SubMeshUI : MaskableGraphic
 {
-	[SerializeField]
 	private TMP_FontAsset m_fontAsset; //Field offset: 0xD8
-	[SerializeField]
 	private TMP_SpriteAsset m_spriteAsset; //Field offset: 0xE0
-	[SerializeField]
 	private Material m_material; //Field offset: 0xE8
-	[SerializeField]
 	private Material m_sharedMaterial; //Field offset: 0xF0
 	private Material m_fallbackMaterial; //Field offset: 0xF8
 	private Material m_fallbackSourceMaterial; //Field offset: 0x100
-	[SerializeField]
 	private bool m_isDefaultMaterial; //Field offset: 0x108
-	[SerializeField]
 	private float m_padding; //Field offset: 0x10C
 	private Mesh m_mesh; //Field offset: 0x110
-	[SerializeField]
 	private TextMeshProUGUI m_TextComponent; //Field offset: 0x118
 	private bool m_isRegisteredForEvents; //Field offset: 0x120
 	private bool m_materialDirty; //Field offset: 0x121
-	[SerializeField]
 	private int m_materialReferenceIndex; //Field offset: 0x124
 	private Transform m_RootCanvasTransform; //Field offset: 0x128
 

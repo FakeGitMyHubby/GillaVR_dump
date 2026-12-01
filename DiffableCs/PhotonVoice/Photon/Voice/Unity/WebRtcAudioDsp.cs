@@ -1,31 +1,17 @@
 namespace Photon.Voice.Unity;
 
-[AddComponentMenu("Photon Voice/WebRTC Audio DSP")]
-[DisallowMultipleComponent]
-[RequireComponent(typeof(Recorder))]
 public class WebRtcAudioDsp : VoiceComponent
 {
 	private static readonly Dictionary<AudioSpeakerMode, int> channelsMap; //Field offset: 0x0
-	[SerializeField]
 	private bool aec; //Field offset: 0x28
-	[SerializeField]
 	private bool aecHighPass; //Field offset: 0x29
-	[SerializeField]
 	private bool agc; //Field offset: 0x2A
-	[Range(0, 90)]
-	[SerializeField]
 	private int agcCompressionGain; //Field offset: 0x2C
-	[Range(0, 31)]
-	[SerializeField]
 	private int agcTargetLevel; //Field offset: 0x30
-	[SerializeField]
 	private bool vad; //Field offset: 0x34
-	[SerializeField]
 	private bool highPass; //Field offset: 0x35
 	private bool bypass; //Field offset: 0x36
-	[SerializeField]
 	private bool noiseSuppression; //Field offset: 0x37
-	[SerializeField]
 	private int reverseStreamDelayMs; //Field offset: 0x38
 	private int reverseChannels; //Field offset: 0x3C
 	private WebRTCAudioProcessor proc; //Field offset: 0x40

@@ -2,8 +2,7 @@ namespace Fusion.LagCompensation;
 
 internal class HitboxBuffer
 {
-	[CompilerGenerated]
-	private sealed class <GetEnumerator>d__4 : T, Action<TValue1, TValue2>, T
+	private sealed class <GetEnumerator>d__4 : IntrusiveLinkedListNode<T>, T, IntrusiveLinkedListNode<NetworkObjectConnectionData>
 	{
 		private int <>1__state; //Field offset: 0x10
 		private BVHNodeDrawInfo <>2__current; //Field offset: 0x18
@@ -12,31 +11,24 @@ internal class HitboxBuffer
 
 		private BVHNodeDrawInfo System.Collections.Generic.IEnumerator<Fusion.LagCompensation.BVHNodeDrawInfo>.Current
 		{
-			[DebuggerHidden]
 			 get { } //Length: 8
 		}
 
 		private object System.Collections.IEnumerator.Current
 		{
-			[DebuggerHidden]
 			 get { } //Length: 8
 		}
 
-		[DebuggerHidden]
 		public <GetEnumerator>d__4(int <>1__state) { }
 
 		private bool MoveNext() { }
 
-		[DebuggerHidden]
 		private BVHNodeDrawInfo System.Collections.Generic.IEnumerator<Fusion.LagCompensation.BVHNodeDrawInfo>.get_Current() { }
 
-		[DebuggerHidden]
 		private object System.Collections.IEnumerator.get_Current() { }
 
-		[DebuggerHidden]
 		private void System.Collections.IEnumerator.Reset() { }
 
-		[DebuggerHidden]
 		private void System.IDisposable.Dispose() { }
 
 	}

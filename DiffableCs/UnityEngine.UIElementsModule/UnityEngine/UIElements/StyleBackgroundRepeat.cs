@@ -1,10 +1,8 @@
 namespace UnityEngine.UIElements;
 
-public struct StyleBackgroundRepeat : T, TImplementation
+public struct StyleBackgroundRepeat : T, IEnumerator<TList>
 {
-	[SerializeField]
 	private BackgroundRepeat m_Value; //Field offset: 0x0
-	[SerializeField]
 	private StyleKeyword m_Keyword; //Field offset: 0x8
 
 	public StyleKeyword keyword

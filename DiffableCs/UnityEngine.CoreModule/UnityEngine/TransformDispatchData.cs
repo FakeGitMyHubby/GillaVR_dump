@@ -1,6 +1,6 @@
 namespace UnityEngine;
 
-internal struct TransformDispatchData : Action<string, string, int, string, string, Action<bool, string>>
+internal struct TransformDispatchData : T
 {
 	public NativeArray<EntityId> transformedID; //Field offset: 0x0
 	public NativeArray<EntityId> parentID; //Field offset: 0x10

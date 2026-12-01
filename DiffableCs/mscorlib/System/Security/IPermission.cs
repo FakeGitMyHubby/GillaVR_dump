@@ -1,6 +1,6 @@
 namespace System.Security;
 
-public interface IPermission : T
+public interface IPermission : IConstructor<RectInt>
 {
 
 	public void Demand() { }

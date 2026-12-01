@@ -1,6 +1,5 @@
 namespace System;
 
-[ComVisible(True)]
 public struct RuntimeTypeHandle : T
 {
 	private nint value; //Field offset: 0x0
@@ -18,10 +17,8 @@ public struct RuntimeTypeHandle : T
 
 	internal static bool CanCastTo(RuntimeType type, RuntimeType target) { }
 
-	[ReliabilityContract(3, 2)]
 	public override bool Equals(object obj) { }
 
-	[ReliabilityContract(3, 2)]
 	public bool Equals(RuntimeTypeHandle handle) { }
 
 	public nint get_Value() { }

@@ -1,7 +1,6 @@
 namespace System;
 
-[ComVisible(True)]
-public struct RuntimeMethodHandle : TResult
+public struct RuntimeMethodHandle : IComparer<T>
 {
 	private nint value; //Field offset: 0x0
 
@@ -16,7 +15,6 @@ public struct RuntimeMethodHandle : TResult
 
 	internal static string ConstructInstantiation(RuntimeMethodInfo method, TypeNameFormatFlags format) { }
 
-	[ReliabilityContract(3, 2)]
 	public override bool Equals(object obj) { }
 
 	public nint get_Value() { }

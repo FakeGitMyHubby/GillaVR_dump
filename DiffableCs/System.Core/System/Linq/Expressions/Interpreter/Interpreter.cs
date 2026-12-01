@@ -7,11 +7,8 @@ internal sealed class Interpreter
 	internal readonly object[] _objects; //Field offset: 0x38
 	internal readonly RuntimeLabel[] _labels; //Field offset: 0x40
 	internal readonly DebugInfo[] _debugInfos; //Field offset: 0x48
-	[CompilerGenerated]
 	private readonly string <Name>k__BackingField; //Field offset: 0x50
-	[CompilerGenerated]
 	private readonly int <LocalCount>k__BackingField; //Field offset: 0x58
-	[CompilerGenerated]
 	private readonly Dictionary<ParameterExpression, LocalVariable> <ClosureVariables>k__BackingField; //Field offset: 0x60
 
 	internal int ClosureSize
@@ -21,7 +18,6 @@ internal sealed class Interpreter
 
 	internal Dictionary<ParameterExpression, LocalVariable> ClosureVariables
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
 	}
 
@@ -32,13 +28,11 @@ internal sealed class Interpreter
 
 	internal int LocalCount
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
 	}
 
 	internal string Name
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
 	}
 
@@ -48,15 +42,12 @@ internal sealed class Interpreter
 
 	internal int get_ClosureSize() { }
 
-	[CompilerGenerated]
 	internal Dictionary<ParameterExpression, LocalVariable> get_ClosureVariables() { }
 
 	internal InstructionArray get_Instructions() { }
 
-	[CompilerGenerated]
 	internal int get_LocalCount() { }
 
-	[CompilerGenerated]
 	internal string get_Name() { }
 
 	public void Run(InterpretedFrame frame) { }

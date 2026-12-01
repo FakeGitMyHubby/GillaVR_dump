@@ -2,9 +2,6 @@
 
 public class SoulGhost : MonoBehaviour
 {
-	private const float Out = null; //Field offset: 0x0
-	private const float Hang = null; //Field offset: 0x0
-	private const float Back = null; //Field offset: 0x0
 	private static readonly int Alpha; //Field offset: 0x0
 	private Vector3 from; //Field offset: 0x20
 	private Vector3 to; //Field offset: 0x2C

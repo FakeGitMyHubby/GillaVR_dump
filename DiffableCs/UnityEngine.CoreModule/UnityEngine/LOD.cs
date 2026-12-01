@@ -1,6 +1,5 @@
 namespace UnityEngine;
 
-[UsedByNativeCode]
 public struct LOD
 {
 	public float screenRelativeTransitionHeight; //Field offset: 0x0

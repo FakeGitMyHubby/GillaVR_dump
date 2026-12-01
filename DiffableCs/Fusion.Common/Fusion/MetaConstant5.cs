@@ -1,7 +1,6 @@
 namespace Fusion;
 
-[IsReadOnly]
-public struct MetaConstant5 : IEnumerable<BsonProperty>
+public struct MetaConstant5 : T
 {
 
 	public int ExpectedSize

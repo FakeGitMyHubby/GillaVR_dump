@@ -1,6 +1,5 @@
 namespace UnityEngine.Rendering.Universal;
 
-[Flags]
 public enum RenderPathCompatibility : int
 {
 	Forward = null,

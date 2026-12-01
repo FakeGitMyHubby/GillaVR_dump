@@ -1,6 +1,5 @@
 namespace System;
 
-[ComVisible(True)]
 public abstract class MulticastDelegate : Delegate
 {
 	private Delegate[] delegates; //Field offset: 0x78

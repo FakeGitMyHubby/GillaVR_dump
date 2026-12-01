@@ -1,6 +1,5 @@
 namespace Fusion;
 
-[IsReadOnly]
 internal struct RpcMeta
 {
 	public readonly uint Key; //Field offset: 0x0

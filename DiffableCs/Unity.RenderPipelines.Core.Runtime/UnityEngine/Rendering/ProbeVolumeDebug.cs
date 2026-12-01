@@ -1,6 +1,6 @@
 namespace UnityEngine.Rendering;
 
-internal class ProbeVolumeDebug : T8, T
+internal class ProbeVolumeDebug : T, IEquatable<FixedList32Bytes<T>>
 {
 	public static Vector3 currentOffset; //Field offset: 0x0
 	internal static int s_ActiveAdjustmentVolumes; //Field offset: 0xC
@@ -35,7 +35,6 @@ internal class ProbeVolumeDebug : T8, T
 
 	public ProbeVolumeDebug() { }
 
-	[CompilerGenerated]
 	private void <GetReset>b__32_0() { }
 
 	public Action GetReset() { }

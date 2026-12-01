@@ -1,11 +1,10 @@
 namespace UnityEngine.Rendering;
 
-internal class InstanceDataSystem : T
+internal class InstanceDataSystem : List<DebugExecutionItem>
 {
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass5_0
 	{
-		public NativeArray<TData> localData; //Field offset: 0x0
+		public NativeArray<T> localData; //Field offset: 0x0
 		public int errorCount; //Field offset: 0x0
 
 		public <>c__DisplayClass5_0() { }
@@ -14,51 +13,29 @@ internal class InstanceDataSystem : T
 
 	}
 
-	[BurstCompile(DisableSafetyChecks = True, OptimizeFor = 1)]
-	private struct CalculateInterpolatedLightAndOcclusionProbesBatchJob : T
+	private struct CalculateInterpolatedLightAndOcclusionProbesBatchJob : List<BrickChunkAlloc>
 	{
 		public const int k_CalculatedProbesPerBatch = null; //Field offset: 0x0
-		[ReadOnly]
 		public int probesCount; //Field offset: 0x0
-		[ReadOnly]
 		public LightProbesQuery lightProbesQuery; //Field offset: 0x8
-		[NativeDisableParallelForRestriction]
-		[ReadOnly]
 		public NativeArray<Vector3> queryPostitions; //Field offset: 0x18
-		[NativeDisableParallelForRestriction]
 		public NativeArray<int> compactTetrahedronCache; //Field offset: 0x28
-		[NativeDisableParallelForRestriction]
-		[WriteOnly]
 		public NativeArray<SphericalHarmonicsL2> probesSphericalHarmonics; //Field offset: 0x38
-		[NativeDisableParallelForRestriction]
-		[WriteOnly]
 		public NativeArray<Vector4> probesOcclusion; //Field offset: 0x48
 
 		public void Execute(int index) { }
 
 	}
 
-	[BurstCompile(DisableSafetyChecks = True, OptimizeFor = 1)]
-	private struct GetVisibleNonProcessedTreeInstancesJob : T
+	private struct GetVisibleNonProcessedTreeInstancesJob : List<DebugExecutionItem>
 	{
 		public const int MaxBatchSize = null; //Field offset: 0x0
-		[ReadOnly]
 		public RenderWorld renderWorld; //Field offset: 0x0
-		[NativeDisableContainerSafetyRestriction]
-		[NoAlias]
-		[ReadOnly]
 		public ParallelBitArray compactedVisibilityMasks; //Field offset: 0x1D0
-		[ReadOnly]
 		public bool becomeVisible; //Field offset: 0x1F0
-		[NativeDisableParallelForRestriction]
 		public ParallelBitArray processedBits; //Field offset: 0x1F8
-		[NativeDisableParallelForRestriction]
-		[WriteOnly]
 		public NativeArray<EntityId> renderers; //Field offset: 0x218
-		[NativeDisableParallelForRestriction]
-		[WriteOnly]
 		public NativeArray<InstanceHandle> instances; //Field offset: 0x228
-		[NativeDisableUnsafePtrRestriction]
 		public UnsafeAtomicCounter32 atomicTreeInstancesCount; //Field offset: 0x238
 
 		public void Execute(int startIndex, int count) { }
@@ -100,161 +77,99 @@ internal class InstanceDataSystem : T
 
 	}
 
-	[BurstCompile(DisableSafetyChecks = True, OptimizeFor = 1)]
-	private struct MotionUpdateJob : T
+	private struct MotionUpdateJob : List<CellStreamingRequest>
 	{
-		[ReadOnly]
 		public int queueWriteBase; //Field offset: 0x0
-		[NativeDisableParallelForRestriction]
 		public RenderWorld renderWorld; //Field offset: 0x8
-		[NativeDisableUnsafePtrRestriction]
 		public UnsafeAtomicCounter32 atomicUpdateQueueCount; //Field offset: 0x1D8
-		[NativeDisableParallelForRestriction]
-		[WriteOnly]
 		public NativeArray<InstanceHandle> transformUpdateInstanceQueue; //Field offset: 0x1E0
 
 		public void Execute(int chunk_index) { }
 
 	}
 
-	[BurstCompile(DisableSafetyChecks = True, OptimizeFor = 1)]
-	private struct ProbesUpdateJob : IEnumerable<T>
+	private struct ProbesUpdateJob : T
 	{
 		public const int MaxBatchSize = null; //Field offset: 0x0
-		[NativeDisableContainerSafetyRestriction]
-		[NoAlias]
-		[ReadOnly]
 		public NativeArray<InstanceHandle> instances; //Field offset: 0x0
-		[NativeDisableContainerSafetyRestriction]
-		[NoAlias]
-		[ReadOnly]
 		public RenderWorld renderWorld; //Field offset: 0x10
-		[NativeDisableUnsafePtrRestriction]
 		public UnsafeAtomicCounter32 atomicProbesQueueCount; //Field offset: 0x1E0
-		[NativeDisableParallelForRestriction]
 		public NativeArray<InstanceHandle> probeInstanceQueue; //Field offset: 0x1E8
-		[NativeDisableParallelForRestriction]
 		public NativeArray<int> compactTetrahedronCache; //Field offset: 0x1F8
-		[NativeDisableParallelForRestriction]
 		public NativeArray<Vector3> probeQueryPosition; //Field offset: 0x208
 
 		public void Execute(int startIndex, int count) { }
 
 	}
 
-	[BurstCompile(DisableSafetyChecks = True, OptimizeFor = 1)]
-	private struct QueryRendererInstancesJob : T
+	private struct QueryRendererInstancesJob : List<ActionMapConfig>
 	{
-		[ReadOnly]
 		public NativeArray<JaggedJobRange> jobRanges; //Field offset: 0x0
-		[ReadOnly]
 		public NativeParallelHashMap<EntityId, InstanceHandle> rendererToInstanceMap; //Field offset: 0x10
-		[NativeDisableContainerSafetyRestriction]
-		[NoAlias]
-		[ReadOnly]
 		public JaggedSpan<EntityId> jaggedRenderers; //Field offset: 0x20
-		[NativeDisableContainerSafetyRestriction]
-		[NoAlias]
-		[WriteOnly]
 		public NativeArray<InstanceHandle> instances; //Field offset: 0x40
-		[NativeDisableUnsafePtrRestriction]
 		public UnsafeAtomicCounter32 atomicNonFoundInstancesCount; //Field offset: 0x50
 
 		public void Execute(int jobIndex) { }
 
 	}
 
-	[BurstCompile(DisableSafetyChecks = True, OptimizeFor = 1)]
-	private struct QuerySortedMeshInstancesJob : IEnumerable<TSource>
+	private struct QuerySortedMeshInstancesJob : T
 	{
 		public const int MaxBatchSize = null; //Field offset: 0x0
-		[ReadOnly]
 		public RenderWorld renderWorld; //Field offset: 0x0
-		[ReadOnly]
 		public NativeArray<EntityId> sortedMeshes; //Field offset: 0x1D0
-		[NativeDisableParallelForRestriction]
-		[WriteOnly]
 		public NativeList<InstanceHandle> instances; //Field offset: 0x1E0
 
 		public void Execute(int startIndex, int count) { }
 
 	}
 
-	[BurstCompile(DisableSafetyChecks = True, OptimizeFor = 1)]
-	private struct ScatterTetrahedronCacheIndicesJob : IEnumerable<TSource>
+	private struct ScatterTetrahedronCacheIndicesJob : T
 	{
-		[ReadOnly]
 		public NativeArray<InstanceHandle> probeInstances; //Field offset: 0x0
-		[ReadOnly]
 		public NativeArray<int> compactTetrahedronCache; //Field offset: 0x10
-		[NativeDisableContainerSafetyRestriction]
-		[NativeDisableParallelForRestriction]
-		[NoAlias]
 		public RenderWorld renderWorld; //Field offset: 0x20
 
 		public void Execute(int index) { }
 
 	}
 
-	[BurstCompile(DisableSafetyChecks = True, OptimizeFor = 1)]
-	private struct TransformUpdateJob : T
+	private struct TransformUpdateJob : List<BrickChunkAlloc>
 	{
 		public const int MaxBatchSize = null; //Field offset: 0x0
-		[ReadOnly]
 		public NativeArray<JaggedJobRange> jobRanges; //Field offset: 0x0
-		[ReadOnly]
 		public NativeArray<InstanceHandle> instances; //Field offset: 0x10
-		[ReadOnly]
 		public JaggedSpan<float4x4> jaggedLocalToWorldMatrices; //Field offset: 0x20
-		[ReadOnly]
 		public JaggedSpan<float4x4> jaggedPrevLocalToWorldMatrices; //Field offset: 0x40
-		[ReadOnly]
 		public bool initialize; //Field offset: 0x60
-		[ReadOnly]
 		public bool enableBoundingSpheres; //Field offset: 0x61
-		[NativeDisableUnsafePtrRestriction]
 		public UnsafeAtomicCounter32 atomicTransformQueueCount; //Field offset: 0x68
-		[NativeDisableParallelForRestriction]
 		public RenderWorld renderWorld; //Field offset: 0x70
-		[NativeDisableParallelForRestriction]
 		public NativeArray<InstanceHandle> transformUpdateInstanceQueue; //Field offset: 0x240
-		[NativeDisableParallelForRestriction]
 		public NativeArray<TransformUpdatePacket> transformUpdateDataQueue; //Field offset: 0x250
-		[NativeDisableParallelForRestriction]
 		public NativeArray<float4> boundingSpheresDataQueue; //Field offset: 0x260
 
 		public void Execute(int jobIndex) { }
 
 	}
 
-	[BurstCompile(DisableSafetyChecks = True, OptimizeFor = 1)]
-	private struct UpdateCompactedInstanceVisibilityJob : IEnumerable<T>
+	private struct UpdateCompactedInstanceVisibilityJob : T
 	{
 		public const int MaxBatchSize = null; //Field offset: 0x0
-		[ReadOnly]
 		public ParallelBitArray compactedVisibilityMasks; //Field offset: 0x0
-		[NativeDisableContainerSafetyRestriction]
-		[NativeDisableParallelForRestriction]
-		[NoAlias]
 		public RenderWorld renderWorld; //Field offset: 0x20
 
 		public void Execute(int startIndex, int count) { }
 
 	}
 
-	[BurstCompile(DisableSafetyChecks = True, OptimizeFor = 1)]
-	private struct UpdateRendererInstancesJob : IEnumerable<T>
+	private struct UpdateRendererInstancesJob : T
 	{
-		[ReadOnly]
 		public NativeArray<JaggedJobRange> jobRanges; //Field offset: 0x0
-		[ReadOnly]
 		public MeshRendererUpdateBatch updateBatch; //Field offset: 0x10
-		[ReadOnly]
 		public NativeArray<InstanceHandle> instances; //Field offset: 0x240
-		[ReadOnly]
 		public NativeParallelHashMap<EntityId, GPUInstanceIndex> lodGroupDataMap; //Field offset: 0x250
-		[NativeDisableContainerSafetyRestriction]
-		[NativeDisableParallelForRestriction]
 		public RenderWorld renderWorld; //Field offset: 0x260
 
 		public void Execute(int jobIndex) { }
@@ -284,14 +199,11 @@ internal class InstanceDataSystem : T
 	private ComputeBuffer m_BoundingSpheresUpdateDataQueueBuffer; //Field offset: 0x318
 	private bool m_EnableBoundingSpheres; //Field offset: 0x320
 	private readonly int[] m_ScratchWindParamAddressArray; //Field offset: 0x328
-	[CompilerGenerated]
 	private Action onGPUBufferLayoutChanged; //Field offset: 0x330
 
 	public event Action onGPUBufferLayoutChanged
 	{
-		[CompilerGenerated]
 		 add { } //Length: 156
-		[CompilerGenerated]
 		 remove { } //Length: 156
 	}
 
@@ -351,7 +263,6 @@ internal class InstanceDataSystem : T
 
 	public static AABB AABBTransform(float4x4 transform, AABB localBounds) { }
 
-	[CompilerGenerated]
 	public void add_onGPUBufferLayoutChanged(Action value) { }
 
 	public void AddCameras(NativeArray<EntityId> cameraIDs) { }
@@ -362,7 +273,7 @@ internal class InstanceDataSystem : T
 
 	public bool AreAllAllocatedInstancesValid() { }
 
-	private static int AtomicAddLengthNoResize(in NativeList<T> list, int count) { }
+	private static int AtomicAddLengthNoResize(in NativeList<TData> list, int count) { }
 
 	public GPUInstanceUploadData CreateInstanceUploadData(GPUComponentHandle component, int capacity, Allocator allocator) { }
 
@@ -428,11 +339,10 @@ internal class InstanceDataSystem : T
 
 	public void QueryRendererInstances(NativeArray<EntityId> renderers, NativeArray<InstanceHandle> instances, UnsafeAtomicCounter32 notFoundInstancesCount = null) { }
 
-	public GPUInstanceDataBufferReadback<T> ReadbackInstanceDataBuffer() { }
+	public GPUInstanceDataBufferReadback<TData> ReadbackInstanceDataBuffer() { }
 
 	public void ReallocateExistingGPUInstances(NativeArray<InstanceHandle> instances, NativeArray<GPUArchetypeHandle> archetypes) { }
 
-	[CompilerGenerated]
 	public void remove_onGPUBufferLayoutChanged(Action value) { }
 
 	public void RemoveCameras(NativeArray<EntityId> cameraIDs) { }

@@ -10,16 +10,13 @@ public abstract class Focusable : CallbackEventHandler
 	private int m_TabIndex; //Field offset: 0x24
 	private bool m_DelegatesFocus; //Field offset: 0x28
 	private bool m_ExcludeFromFocusRing; //Field offset: 0x29
-	[CompilerGenerated]
 	private bool <isEligibleToReceiveFocusFromDisabledChild>k__BackingField; //Field offset: 0x2A
 
-	[CreateProperty(ReadOnly = True)]
 	public virtual bool canGrabFocus
 	{
 		 get { } //Length: 16
 	}
 
-	[CreateProperty]
 	public bool delegatesFocus
 	{
 		 get { } //Length: 8
@@ -32,7 +29,6 @@ public abstract class Focusable : CallbackEventHandler
 		 set { } //Length: 224
 	}
 
-	[CreateProperty]
 	public virtual bool focusable
 	{
 		 get { } //Length: 8
@@ -46,11 +42,9 @@ public abstract class Focusable : CallbackEventHandler
 
 	internal bool isEligibleToReceiveFocusFromDisabledChild
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
 	}
 
-	[CreateProperty]
 	public int tabIndex
 	{
 		 get { } //Length: 8
@@ -63,7 +57,6 @@ public abstract class Focusable : CallbackEventHandler
 
 	public virtual void Blur() { }
 
-	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIBuilderModule"})]
 	internal void BlurImmediately() { }
 
 	public virtual void Focus() { }
@@ -78,7 +71,6 @@ public abstract class Focusable : CallbackEventHandler
 
 	public abstract FocusController get_focusController() { }
 
-	[CompilerGenerated]
 	internal bool get_isEligibleToReceiveFocusFromDisabledChild() { }
 
 	public int get_tabIndex() { }

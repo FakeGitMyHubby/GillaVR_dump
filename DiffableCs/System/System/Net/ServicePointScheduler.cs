@@ -2,7 +2,6 @@ namespace System.Net;
 
 internal class ServicePointScheduler
 {
-	[CompilerGenerated]
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
@@ -16,8 +15,7 @@ internal class ServicePointScheduler
 
 	}
 
-	[CompilerGenerated]
-	private struct <RunScheduler>d__32 : T
+	private struct <RunScheduler>d__32 : IEquatable<U>
 	{
 		public int <>1__state; //Field offset: 0x0
 		public AsyncTaskMethodBuilder <>t__builder; //Field offset: 0x8
@@ -31,7 +29,6 @@ internal class ServicePointScheduler
 
 		private void MoveNext() { }
 
-		[DebuggerHidden]
 		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
@@ -92,9 +89,7 @@ internal class ServicePointScheduler
 	private class ConnectionGroup
 	{
 		private static int nextId; //Field offset: 0x0
-		[CompilerGenerated]
 		private readonly ServicePointScheduler <Scheduler>k__BackingField; //Field offset: 0x10
-		[CompilerGenerated]
 		private readonly string <Name>k__BackingField; //Field offset: 0x18
 		public readonly int ID; //Field offset: 0x20
 		private LinkedList<WebConnection> connections; //Field offset: 0x28
@@ -107,13 +102,11 @@ internal class ServicePointScheduler
 
 		public string Name
 		{
-			[CompilerGenerated]
 			 get { } //Length: 8
 		}
 
 		public ServicePointScheduler Scheduler
 		{
-			[CompilerGenerated]
 			 get { } //Length: 8
 		}
 
@@ -131,10 +124,8 @@ internal class ServicePointScheduler
 
 		public bool get_IsDefault() { }
 
-		[CompilerGenerated]
 		public string get_Name() { }
 
-		[CompilerGenerated]
 		public ServicePointScheduler get_Scheduler() { }
 
 		public WebOperation GetNextOperation() { }
@@ -146,7 +137,6 @@ internal class ServicePointScheduler
 	}
 
 	private static int nextId; //Field offset: 0x0
-	[CompilerGenerated]
 	private ServicePoint <ServicePoint>k__BackingField; //Field offset: 0x10
 	private int running; //Field offset: 0x18
 	private int maxIdleTime; //Field offset: 0x1C
@@ -159,7 +149,6 @@ internal class ServicePointScheduler
 	private int connectionLimit; //Field offset: 0x4C
 	private DateTime idleSince; //Field offset: 0x50
 	public readonly int ID; //Field offset: 0x58
-	[CompilerGenerated]
 	private readonly string <ME>k__BackingField; //Field offset: 0x60
 
 	public int ConnectionLimit
@@ -186,21 +175,17 @@ internal class ServicePointScheduler
 
 	internal string ME
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
 	}
 
 	private ServicePoint ServicePoint
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		 set { } //Length: 8
 	}
 
 	public ServicePointScheduler(ServicePoint servicePoint, int connectionLimit, int maxIdleTime) { }
 
-	[CompilerGenerated]
 	private Task <Run>b__31_0() { }
 
 	private void Cleanup() { }
@@ -209,7 +194,6 @@ internal class ServicePointScheduler
 
 	private void CloseIdleConnection(ConnectionGroup group, WebConnection connection) { }
 
-	[Conditional("MONO_WEB_DEBUG")]
 	private void Debug(string message) { }
 
 	private void FinalCleanup() { }
@@ -222,10 +206,8 @@ internal class ServicePointScheduler
 
 	public int get_MaxIdleTime() { }
 
-	[CompilerGenerated]
 	internal string get_ME() { }
 
-	[CompilerGenerated]
 	private ServicePoint get_ServicePoint() { }
 
 	private ConnectionGroup GetConnectionGroup(string name) { }
@@ -242,7 +224,6 @@ internal class ServicePointScheduler
 
 	public void Run() { }
 
-	[AsyncStateMachine(typeof(<RunScheduler>d__32))]
 	private Task RunScheduler() { }
 
 	private void RunSchedulerIteration() { }
@@ -255,10 +236,8 @@ internal class ServicePointScheduler
 
 	public void set_MaxIdleTime(int value) { }
 
-	[CompilerGenerated]
 	private void set_ServicePoint(ServicePoint value) { }
 
-	[AsyncStateMachine(typeof(<WaitAsync>d__46))]
 	public static Task<bool> WaitAsync(Task workerTask, int millisecondTimeout) { }
 
 }

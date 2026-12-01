@@ -1,14 +1,14 @@
 namespace System.Collections.Generic;
 
-public interface IEnumerator`1 : K, T
+public interface IEnumerator`1 : IEnumerable<ConstructorInfo>, T
 {
 
-	public T Current
+	public TValue Current
 	{
 		 get { } //Length: 0
 	}
 
-	public T get_Current() { }
+	public TValue get_Current() { }
 
 }
 

@@ -1,6 +1,5 @@
 namespace UnityEngine.UIElements;
 
-[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEngine.VectorGraphicsModule", "UnityEditor.VectorGraphicsModule"})]
 internal struct GradientSettings
 {
 	public GradientType gradientType; //Field offset: 0x0

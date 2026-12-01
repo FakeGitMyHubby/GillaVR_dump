@@ -1,9 +1,7 @@
 namespace Unity.Properties;
 
-[Extension]
 public static class TypeUtility
 {
-	[CompilerGenerated]
 	private static class <>O
 	{
 		public static Func<T> <0>__CreateValueTypeInstance; //Field offset: 0x0
@@ -32,16 +30,16 @@ public static class TypeUtility
 
 	}
 
-	private interface ITypeConstructor`1 : T
+	private interface ITypeConstructor`1 : PlayFabRequestEvent<GetPlayFabIDsFromKongregateIDsRequest>
 	{
 
-		public T Instantiate() { }
+		public TArray Instantiate() { }
 
-		public void SetExplicitConstructor(Func<T> constructor) { }
+		public void SetExplicitConstructor(Func<TArray> constructor) { }
 
 	}
 
-	private class NonConstructable : IEquatable<T>
+	private class NonConstructable : T
 	{
 
 		private bool Unity.Properties.TypeUtility.ITypeConstructor.CanBeInstantiated
@@ -57,13 +55,12 @@ public static class TypeUtility
 
 	}
 
-	private class TypeConstructor`1 : IEquatable<T>, T
+	private class TypeConstructor`1 : T, PlayFabRequestEvent<GetPlayerCustomPropertyRequest>
 	{
-		[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEngine.UIElementsModule"})]
 		internal static class PrimitivesConverters
 		{
 
-			private static TDestination DoConvert(ref bool source) { }
+			private static TSource DoConvert(ref bool source) { }
 
 			private static TDestination DoConvert(ref byte source) { }
 
@@ -122,7 +119,7 @@ public static class TypeUtility
 
 	}
 
-	private class TypeConstructorVisitor : T
+	private class TypeConstructorVisitor : PlayFabRequestEvent<GetPlayerStatisticVersionsRequest>
 	{
 		public ITypeConstructor TypeConstructor; //Field offset: 0x10
 
@@ -144,7 +141,7 @@ public static class TypeUtility
 
 	public static bool CanBeInstantiated(Type type) { }
 
-	private static void CheckCanBeInstantiated(ITypeConstructor<T> constructor) { }
+	private static void CheckCanBeInstantiated(ITypeConstructor<TArray> constructor) { }
 
 	private static void CheckCanBeInstantiated(ITypeConstructor constructor, Type type) { }
 
@@ -154,7 +151,6 @@ public static class TypeUtility
 
 	private static ITypeConstructor CreateTypeConstructor(Type type) { }
 
-	[Extension]
 	public static Type GetRootType(Type type) { }
 
 	private static ITypeConstructor GetTypeConstructor(Type type) { }
@@ -169,7 +165,7 @@ public static class TypeUtility
 
 	public static T Instantiate(Type derivedType) { }
 
-	public static TArray InstantiateArray(int count = null) { }
+	public static T InstantiateArray(int count = null) { }
 
 	public static TArray InstantiateArray(Type derivedType, int count = null) { }
 
@@ -179,7 +175,7 @@ public static class TypeUtility
 
 	public static bool TryInstantiate(Type derivedType, out T value) { }
 
-	public static bool TryInstantiateArray(int count, out TArray instance) { }
+	public static bool TryInstantiateArray(int count, out T instance) { }
 
 }
 

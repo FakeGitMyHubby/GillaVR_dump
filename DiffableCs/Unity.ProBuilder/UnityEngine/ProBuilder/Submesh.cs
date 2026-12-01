@@ -2,11 +2,8 @@ namespace UnityEngine.ProBuilder;
 
 public sealed class Submesh
 {
-	[SerializeField]
 	internal int[] m_Indexes; //Field offset: 0x10
-	[SerializeField]
 	internal MeshTopology m_Topology; //Field offset: 0x18
-	[SerializeField]
 	internal int m_SubmeshIndex; //Field offset: 0x1C
 
 	public IEnumerable<int> indexes

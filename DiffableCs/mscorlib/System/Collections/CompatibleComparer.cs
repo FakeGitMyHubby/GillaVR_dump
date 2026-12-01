@@ -1,6 +1,6 @@
 namespace System.Collections;
 
-internal sealed class CompatibleComparer : TSource
+internal sealed class CompatibleComparer : IEnumerable<TElement>
 {
 	private readonly IHashCodeProvider _hcp; //Field offset: 0x10
 	private readonly IComparer _comparer; //Field offset: 0x18

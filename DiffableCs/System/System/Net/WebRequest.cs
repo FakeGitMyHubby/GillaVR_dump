@@ -1,8 +1,7 @@
 namespace System.Net;
 
-public abstract class WebRequest : MarshalByRefObject, T
+public abstract class WebRequest : MarshalByRefObject, IEquatable<T>
 {
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass78_0
 	{
 		public WindowsIdentity currentUser; //Field offset: 0x10
@@ -14,7 +13,7 @@ public abstract class WebRequest : MarshalByRefObject, T
 
 	}
 
-	internal class DesignerWebRequestCreate : T4
+	internal class DesignerWebRequestCreate : T
 	{
 
 		public DesignerWebRequestCreate() { }
@@ -49,7 +48,7 @@ public abstract class WebRequest : MarshalByRefObject, T
 
 	}
 
-	internal class WebProxyWrapperOpaque : T, T4
+	internal class WebProxyWrapperOpaque : IEquatable<T>, T
 	{
 		protected readonly WebProxy webProxy; //Field offset: 0x10
 
@@ -122,8 +121,6 @@ public abstract class WebRequest : MarshalByRefObject, T
 		 set { } //Length: 36
 	}
 
-	[EditorBrowsable(1)]
-	[Obsolete("This API supports the .NET Framework infrastructure and is not intended to be used directly from your code.", True)]
 	public virtual IWebRequestCreate CreatorInstance
 	{
 		 get { } //Length: 88
@@ -222,10 +219,8 @@ public abstract class WebRequest : MarshalByRefObject, T
 
 	protected WebRequest() { }
 
-	[CompilerGenerated]
 	private Task<Stream> <GetRequestStreamAsync>b__78_0() { }
 
-	[CompilerGenerated]
 	private Task<WebResponse> <GetResponseAsync>b__79_0() { }
 
 	public virtual void Abort() { }
@@ -312,8 +307,6 @@ public abstract class WebRequest : MarshalByRefObject, T
 
 	private static ArrayList PopulatePrefixList() { }
 
-	[EditorBrowsable(1)]
-	[Obsolete("This API supports the .NET Framework infrastructure and is not intended to be used directly from your code.", True)]
 	public static void RegisterPortableWebRequestCreator(IWebRequestCreate creator) { }
 
 	public static bool RegisterPrefix(string prefix, IWebRequestCreate creator) { }

@@ -1,6 +1,5 @@
 namespace Fusion;
 
-[IsReadOnly]
 public struct NetworkObjectAcquireContext
 {
 	public readonly NetworkObjectTypeId TypeId; //Field offset: 0x0

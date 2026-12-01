@@ -1,6 +1,5 @@
 namespace UnityEngine.UIElements;
 
-[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIBuilderModule"})]
 internal class VisualTreeLayoutUpdater : BaseVisualTreeUpdater
 {
 	private static readonly string s_Description; //Field offset: 0x0

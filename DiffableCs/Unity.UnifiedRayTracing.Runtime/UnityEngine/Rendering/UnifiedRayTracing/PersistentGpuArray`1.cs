@@ -1,10 +1,10 @@
 namespace UnityEngine.Rendering.UnifiedRayTracing;
 
-internal sealed class PersistentGpuArray`1 : IEnumerator<UxmlAsset>
+internal sealed class PersistentGpuArray`1 : T
 {
 	private BlockAllocator m_SlotAllocator; //Field offset: 0x0
 	private ComputeBuffer m_GpuBuffer; //Field offset: 0x0
-	private NativeArray<Tstruct> m_CpuList; //Field offset: 0x0
+	private NativeArray<T> m_CpuList; //Field offset: 0x0
 	private BitArray m_Updates; //Field offset: 0x0
 	private bool m_gpuBufferDirty; //Field offset: 0x0
 	private int m_ElementCount; //Field offset: 0x0
@@ -16,7 +16,7 @@ internal sealed class PersistentGpuArray`1 : IEnumerator<UxmlAsset>
 
 	public PersistentGpuArray`1(int initialSize) { }
 
-	public Allocation Add(Tstruct element) { }
+	public Allocation Add(T element) { }
 
 	public Allocation[] Add(int elementCount) { }
 
@@ -24,7 +24,7 @@ internal sealed class PersistentGpuArray`1 : IEnumerator<UxmlAsset>
 
 	public void Dispose() { }
 
-	public Tstruct Get(Allocation allocation) { }
+	public T Get(Allocation allocation) { }
 
 	public int get_elementCount() { }
 
@@ -32,11 +32,11 @@ internal sealed class PersistentGpuArray`1 : IEnumerator<UxmlAsset>
 
 	private void Grow() { }
 
-	public void ModifyForEach(Func<Tstruct, Tstruct> lambda) { }
+	public void ModifyForEach(Func<T, T> lambda) { }
 
 	public void Remove(Allocation allocation) { }
 
-	public void Set(Allocation allocation, Tstruct element) { }
+	public void Set(Allocation allocation, T element) { }
 
 }
 

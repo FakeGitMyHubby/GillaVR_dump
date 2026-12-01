@@ -1,6 +1,5 @@
 namespace System;
 
-[Flags]
 public enum GenericUriParserOptions : int
 {
 	Default = null,

@@ -1,6 +1,6 @@
 namespace System.Net;
 
-public sealed class SocketPermission : CodeAccessPermission, T
+public sealed class SocketPermission : CodeAccessPermission, IEquatable<T>
 {
 	public const int AllPorts = null; //Field offset: 0x0
 	private ArrayList m_acceptList; //Field offset: 0x10

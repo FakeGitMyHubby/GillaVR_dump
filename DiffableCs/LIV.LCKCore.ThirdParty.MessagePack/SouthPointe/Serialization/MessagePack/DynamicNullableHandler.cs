@@ -1,6 +1,6 @@
 namespace SouthPointe.Serialization.MessagePack;
 
-public class DynamicNullableHandler : IEquatable<T>
+public class DynamicNullableHandler : T
 {
 	private readonly ITypeHandler underlyingTypeHandler; //Field offset: 0x10
 

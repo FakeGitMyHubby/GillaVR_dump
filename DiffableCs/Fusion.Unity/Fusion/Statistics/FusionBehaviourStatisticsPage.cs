@@ -2,7 +2,6 @@ namespace Fusion.Statistics;
 
 public class FusionBehaviourStatisticsPage : FusionStatisticsPage
 {
-	[CompilerGenerated]
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
@@ -26,12 +25,8 @@ public class FusionBehaviourStatisticsPage : FusionStatisticsPage
 		Behaviour = null,
 	}
 
-	[Header("References")]
-	[SerializeField]
 	private RectTransform _content; //Field offset: 0x38
-	[SerializeField]
 	private FusionBehaviourStats _behaviourStatsPrefab; //Field offset: 0x40
-	[SerializeField]
 	private MultipleOptionsPanel _addBehaviourPanelPrefab; //Field offset: 0x48
 	private MultipleOptionsPanel _addBehaviourPanelInstance; //Field offset: 0x50
 	private Type[] _allBehaviours; //Field offset: 0x58

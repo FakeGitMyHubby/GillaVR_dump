@@ -1,6 +1,5 @@
 namespace UnityEngine.UIElements;
 
-[EventCategory(3)]
 public sealed class PointerDownEvent
 {
 	public class TrackedPointerState : RuntimePointerState

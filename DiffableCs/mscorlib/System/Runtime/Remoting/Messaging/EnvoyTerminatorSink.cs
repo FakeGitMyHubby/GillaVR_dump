@@ -1,6 +1,6 @@
 namespace System.Runtime.Remoting.Messaging;
 
-internal class EnvoyTerminatorSink : TTraversal
+internal class EnvoyTerminatorSink : IDictionary<T, T>
 {
 	public static EnvoyTerminatorSink Instance; //Field offset: 0x0
 

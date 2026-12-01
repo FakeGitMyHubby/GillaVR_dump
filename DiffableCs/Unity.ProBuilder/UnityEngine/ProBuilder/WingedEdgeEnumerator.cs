@@ -1,6 +1,6 @@
 namespace UnityEngine.ProBuilder;
 
-public sealed class WingedEdgeEnumerator : T, IComparable<TKey>, T
+public sealed class WingedEdgeEnumerator : List<SerializationErrorCallback>, T, List<SetIntersectionRule>
 {
 	private WingedEdge m_Start; //Field offset: 0x10
 	private WingedEdge m_Current; //Field offset: 0x18

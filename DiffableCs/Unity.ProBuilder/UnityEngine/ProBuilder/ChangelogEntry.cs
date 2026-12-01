@@ -2,9 +2,7 @@ namespace UnityEngine.ProBuilder;
 
 internal class ChangelogEntry
 {
-	[SerializeField]
 	private SemVer m_VersionInfo; //Field offset: 0x10
-	[SerializeField]
 	private string m_ReleaseNotes; //Field offset: 0x18
 
 	public string releaseNotes

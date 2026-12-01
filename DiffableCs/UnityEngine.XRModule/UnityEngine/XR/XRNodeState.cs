@@ -1,6 +1,5 @@
 namespace UnityEngine.XR;
 
-[UsedByNativeCode]
 public struct XRNodeState
 {
 	private XRNode m_Type; //Field offset: 0x0

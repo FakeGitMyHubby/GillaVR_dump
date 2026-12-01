@@ -1,10 +1,8 @@
 namespace UnityEngine.UIElements;
 
-public struct StyleFont : T1, T
+public struct StyleFont : IEnumerator<T>, T
 {
-	[SerializeField]
 	private Font m_Value; //Field offset: 0x0
-	[SerializeField]
 	private StyleKeyword m_Keyword; //Field offset: 0x8
 
 	public StyleKeyword keyword

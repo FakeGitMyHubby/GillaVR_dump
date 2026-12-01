@@ -5,7 +5,7 @@ public delegate Func`5
 
 	public Func`5(object object, nint method) { }
 
-	public virtual TResult Invoke(T1 arg1, T2 arg2, T3 arg3, T4 arg4) { }
+	public virtual T3 Invoke(T3 arg1, TResult arg2, T1 arg3, T2 arg4) { }
 
 }
 

@@ -1,16 +1,10 @@
 namespace UnityEngine;
 
-[ExcludeFromPreset]
-[NativeHeader("Runtime/2D/Common/SpriteDataAccess.h")]
-[NativeHeader("Runtime/2D/Common/ScriptBindings/SpritesMarshalling.h")]
-[NativeHeader("Runtime/Graphics/SpriteUtility.h")]
-[NativeHeader("Runtime/Graphics/SpriteFrame.h")]
 public sealed class Sprite : Object
 {
 
 	public Texture2D associatedAlphaSplitTexture
 	{
-		[NativeMethod("GetAlphaTexture")]
 		 get { } //Length: 148
 	}
 
@@ -36,13 +30,11 @@ public sealed class Sprite : Object
 
 	public Vector2 pivot
 	{
-		[NativeMethod("GetPivotInPixels")]
 		 get { } //Length: 136
 	}
 
 	public float pixelsPerUnit
 	{
-		[NativeMethod("GetPixelsToUnits")]
 		 get { } //Length: 120
 	}
 
@@ -58,23 +50,19 @@ public sealed class Sprite : Object
 
 	public ushort[] triangles
 	{
-		[FreeFunction("SpriteAccessLegacy::GetSpriteIndices", HasExplicitThis = True)]
 		 get { } //Length: 120
 	}
 
 	public Vector2[] uv
 	{
-		[FreeFunction("SpriteAccessLegacy::GetSpriteUVs", HasExplicitThis = True)]
 		 get { } //Length: 120
 	}
 
 	public Vector2[] vertices
 	{
-		[FreeFunction("SpriteAccessLegacy::GetSpriteVertices", HasExplicitThis = True)]
 		 get { } //Length: 120
 	}
 
-	[RequiredByNativeCode]
 	private Sprite() { }
 
 	public static Sprite Create(Texture2D texture, Rect rect, Vector2 pivot, float pixelsPerUnit, uint extrude, SpriteMeshType meshType, Vector4 border, bool generateFallbackPhysicsShape, SecondarySpriteTexture[] secondaryTextures) { }
@@ -87,12 +75,10 @@ public sealed class Sprite : Object
 
 	internal static Sprite CreateSprite(Texture2D texture, Rect rect, Vector2 pivot, float pixelsPerUnit, uint extrude, SpriteMeshType meshType, Vector4 border, bool generateFallbackPhysicsShape, SecondarySpriteTexture[] secondaryTexture) { }
 
-	[FreeFunction("SpritesBindings::CreateSprite")]
 	private static Sprite CreateSpriteInternal(Texture2D texture, Rect rect, Vector2 pivot, float pixelsPerUnit, uint extrude, SpriteMeshType meshType, Vector4 border, bool generateFallbackPhysicsShape, SecondarySpriteTexture[] secondaryTexture) { }
 
 	private static nint CreateSpriteInternal_Injected(nint texture, in Rect rect, in Vector2 pivot, float pixelsPerUnit, uint extrude, SpriteMeshType meshType, in Vector4 border, bool generateFallbackPhysicsShape, SecondarySpriteTexture[] secondaryTexture) { }
 
-	[NativeMethod("GetAlphaTexture")]
 	public Texture2D get_associatedAlphaSplitTexture() { }
 
 	private static nint get_associatedAlphaSplitTexture_Injected(nint _unity_self) { }
@@ -109,12 +95,10 @@ public sealed class Sprite : Object
 
 	public SpritePackingRotation get_packingRotation() { }
 
-	[NativeMethod("GetPivotInPixels")]
 	public Vector2 get_pivot() { }
 
 	private static void get_pivot_Injected(nint _unity_self, out Vector2 ret) { }
 
-	[NativeMethod("GetPixelsToUnits")]
 	public float get_pixelsPerUnit() { }
 
 	private static float get_pixelsPerUnit_Injected(nint _unity_self) { }
@@ -127,17 +111,14 @@ public sealed class Sprite : Object
 
 	private static nint get_texture_Injected(nint _unity_self) { }
 
-	[FreeFunction("SpriteAccessLegacy::GetSpriteIndices", HasExplicitThis = True)]
 	public ushort[] get_triangles() { }
 
 	private static ushort[] get_triangles_Injected(nint _unity_self) { }
 
-	[FreeFunction("SpriteAccessLegacy::GetSpriteUVs", HasExplicitThis = True)]
 	public Vector2[] get_uv() { }
 
 	private static Vector2[] get_uv_Injected(nint _unity_self) { }
 
-	[FreeFunction("SpriteAccessLegacy::GetSpriteVertices", HasExplicitThis = True)]
 	public Vector2[] get_vertices() { }
 
 	private static Vector2[] get_vertices_Injected(nint _unity_self) { }
@@ -166,7 +147,6 @@ public sealed class Sprite : Object
 
 	private static int GetSecondaryTextureCount_Injected(nint _unity_self) { }
 
-	[FreeFunction("SpritesBindings::GetSecondaryTextures", HasExplicitThis = True)]
 	public int GetSecondaryTextures(out SecondarySpriteTexture[] secondaryTexture) { }
 
 	private static int GetSecondaryTextures_Injected(nint _unity_self, out SecondarySpriteTexture[] secondaryTexture) { }

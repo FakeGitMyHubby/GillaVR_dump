@@ -2,7 +2,6 @@ namespace UnityEngine.Rendering.Universal;
 
 public static class PostProcessUtils
 {
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass3_0
 	{
 		public PassData passData; //Field offset: 0x10
@@ -22,7 +21,6 @@ public static class PostProcessUtils
 
 	internal static Vector4 CalcShaderSourceSize(RTHandle source) { }
 
-	[Obsolete("This method is obsolete. Use ConfigureDithering override that takes camera pixel width and height instead. #from(2021.1)")]
 	public static int ConfigureDithering(PostProcessData data, int index, Camera camera, Material material) { }
 
 	public static int ConfigureDithering(PostProcessData data, int index, int cameraPixelWidth, int cameraPixelHeight, Material material) { }
@@ -31,7 +29,6 @@ public static class PostProcessUtils
 
 	public static void ConfigureFilmGrain(PostProcessData data, FilmGrain settings, int cameraPixelWidth, int cameraPixelHeight, Material material) { }
 
-	[Obsolete("This method is obsolete. Use ConfigureFilmGrain override that takes camera pixel width and height instead. #from(2021.1)")]
 	public static void ConfigureFilmGrain(PostProcessData data, FilmGrain settings, Camera camera, Material material) { }
 
 	internal static void ConfigureFilmGrainMaterial(Material material, Texture grainTexture, Vector2 grainParams, Vector4 tilingParams) { }

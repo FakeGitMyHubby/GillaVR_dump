@@ -2,7 +2,6 @@ namespace UnityEngine;
 
 internal sealed class UnitySynchronizationContext : SynchronizationContext
 {
-	[VisibleToOtherModules]
 	internal static class MarshalledUnityObject
 	{
 
@@ -32,17 +31,14 @@ internal sealed class UnitySynchronizationContext : SynchronizationContext
 
 	public void Exec() { }
 
-	[RequiredByNativeCode]
 	private static bool ExecutePendingTasks(long millisecondsTimeout) { }
 
-	[RequiredByNativeCode]
 	private static void ExecuteTasks() { }
 
 	internal int get_MainThreadId() { }
 
 	private bool HasPendingTasks() { }
 
-	[RequiredByNativeCode]
 	private static void InitializeSynchronizationContext() { }
 
 	public override void OperationCompleted() { }

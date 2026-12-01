@@ -1,7 +1,5 @@
 namespace Unity.Profiling;
 
-[DebuggerDisplay("Value = {Value}; Count = {Count}")]
-[UsedByNativeCode]
 public struct ProfilerRecorderSample
 {
 	private long value; //Field offset: 0x0

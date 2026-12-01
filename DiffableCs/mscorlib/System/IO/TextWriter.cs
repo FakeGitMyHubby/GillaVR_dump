@@ -2,7 +2,6 @@ namespace System.IO;
 
 public abstract class TextWriter : MarshalByRefObject, T
 {
-	[CompilerGenerated]
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
@@ -40,7 +39,7 @@ public abstract class TextWriter : MarshalByRefObject, T
 
 	}
 
-	internal sealed class SyncTextWriter : TextWriter, TKey
+	internal sealed class SyncTextWriter : TextWriter, IEnumerable<MemberInfo>
 	{
 		private readonly TextWriter _out; //Field offset: 0x30
 

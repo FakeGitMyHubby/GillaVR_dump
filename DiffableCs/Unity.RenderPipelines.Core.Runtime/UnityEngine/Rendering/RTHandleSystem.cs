@@ -1,12 +1,10 @@
 namespace UnityEngine.Rendering;
 
-public class RTHandleSystem : T8
+public class RTHandleSystem : T
 {
-	[CompilerGenerated]
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		[TupleElementNames(new IL2CPP_TYPE_STRING[] {"identifier", "size"})]
 		public static Comparison<ValueTuple<TextureIdentifier, Vector2Int>> <>9__33_0; //Field offset: 0x8
 
 		private static <>c() { }
@@ -17,7 +15,6 @@ public class RTHandleSystem : T8
 
 	}
 
-	[CompilerGenerated]
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
@@ -31,7 +28,6 @@ public class RTHandleSystem : T8
 
 	}
 
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass37_0
 	{
 		public Vector2 scaleFactor; //Field offset: 0x10
@@ -125,7 +121,6 @@ public class RTHandleSystem : T8
 
 	private GraphicsFormat GetStencilFormat(GraphicsFormat depthStencilFormat) { }
 
-	[Obsolete("useLegacyDynamicResControl is deprecated. Please use SetHardwareDynamicResolutionState() instead. #from(2023.3)")]
 	public void Initialize(int width, int height, bool useLegacyDynamicResControl = null) { }
 
 	public void Initialize(int width, int height) { }

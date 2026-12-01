@@ -1,15 +1,11 @@
 namespace Unity.Collections;
 
-[DebuggerTypeProxy(typeof(BitField32DebugView))]
-[GenerateTestsForBurstCompatibility]
 public struct BitField32
 {
 	public uint Value; //Field offset: 0x0
 
 	public BitField32(uint initialValue = null) { }
 
-	[Conditional("ENABLE_UNITY_COLLECTIONS_CHECKS")]
-	[Conditional("UNITY_DOTS_DEBUG")]
 	private static void CheckArgs(int pos, int numBits) { }
 
 	public void Clear() { }

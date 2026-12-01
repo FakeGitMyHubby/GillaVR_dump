@@ -1,7 +1,6 @@
 namespace System.Runtime.Remoting;
 
-[ComVisible(True)]
-public class ObjRef : T, T1
+public class ObjRef : T, IDictionaryPropertyBag<Dictionary<TValue, TContainer>, TValue, TContainer>
 {
 	private static int MarshalledObjectRef; //Field offset: 0x0
 	private static int WellKnowObjectRef; //Field offset: 0x4
@@ -14,7 +13,6 @@ public class ObjRef : T, T1
 
 	public virtual IChannelInfo ChannelInfo
 	{
-		[ReliabilityContract(3, 2)]
 		 get { } //Length: 8
 	}
 
@@ -58,7 +56,6 @@ public class ObjRef : T, T1
 
 	internal ObjRef DeserializeInTheCurrentDomain(int domainId, byte[] tInfo) { }
 
-	[ReliabilityContract(3, 2)]
 	public virtual IChannelInfo get_ChannelInfo() { }
 
 	public virtual IEnvoyInfo get_EnvoyInfo() { }

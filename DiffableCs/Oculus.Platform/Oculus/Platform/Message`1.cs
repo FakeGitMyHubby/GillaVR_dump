@@ -2,7 +2,6 @@ namespace Oculus.Platform;
 
 public class Message`1 : Message
 {
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass5_1
 	{
 		public Message<PlatformInitialize> message; //Field offset: 0x10

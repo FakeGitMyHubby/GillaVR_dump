@@ -1,6 +1,6 @@
 namespace Fusion;
 
-internal class ServerTimeProvider : T
+internal class ServerTimeProvider : InputFeatureUsage<InputTrackingState>
 {
 	private ServerTimeProviderSettings _settings; //Field offset: 0x10
 	private double _time; //Field offset: 0x28

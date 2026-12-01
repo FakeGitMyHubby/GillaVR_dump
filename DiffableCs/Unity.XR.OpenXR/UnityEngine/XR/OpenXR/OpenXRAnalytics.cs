@@ -2,7 +2,6 @@ namespace UnityEngine.XR.OpenXR;
 
 internal static class OpenXRAnalytics
 {
-	[CompilerGenerated]
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
@@ -22,7 +21,7 @@ internal static class OpenXRAnalytics
 
 	}
 
-	private struct InitializeEvent : T
+	private struct InitializeEvent : List<ShaderTagId>
 	{
 		public bool success; //Field offset: 0x0
 		public string runtime; //Field offset: 0x8
@@ -36,8 +35,7 @@ internal static class OpenXRAnalytics
 
 	}
 
-	[AnalyticInfo("openxr_initialize", "unity.openxr", 1, 1000, 1000)]
-	private class XrInitializeAnalytic : IComparable<FixedList128Bytes<T>>
+	private class XrInitializeAnalytic : T
 	{
 		private Nullable<InitializeEvent> data; //Field offset: 0x10
 

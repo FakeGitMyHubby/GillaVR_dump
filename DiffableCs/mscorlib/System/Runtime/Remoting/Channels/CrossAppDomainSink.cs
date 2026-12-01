@@ -1,9 +1,8 @@
 namespace System.Runtime.Remoting.Channels;
 
-[MonoTODO("Handle domain unloading?")]
 internal class CrossAppDomainSink : T
 {
-	private class ContextRestoreSink : T1
+	private class ContextRestoreSink : IDictionary<TKey, TValue>
 	{
 		private IMessageSink _next; //Field offset: 0x10
 		private Context _context; //Field offset: 0x18
@@ -30,7 +29,6 @@ internal class CrossAppDomainSink : T
 
 	internal CrossAppDomainSink(int domainID) { }
 
-	[CompilerGenerated]
 	private void <AsyncProcessMessage>b__10_0(object data) { }
 
 	public virtual IMessageCtrl AsyncProcessMessage(IMessage reqMsg, IMessageSink replySink) { }

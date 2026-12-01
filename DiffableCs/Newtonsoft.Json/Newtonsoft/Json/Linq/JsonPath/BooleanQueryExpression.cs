@@ -1,11 +1,8 @@
 namespace Newtonsoft.Json.Linq.JsonPath;
 
-[Nullable(0)]
-[NullableContext(1)]
 internal class BooleanQueryExpression : QueryExpression
 {
 	public readonly object Left; //Field offset: 0x18
-	[Nullable(2)]
 	public readonly object Right; //Field offset: 0x20
 
 	public BooleanQueryExpression(QueryOperator operator, object left, object right) { }

@@ -1,7 +1,5 @@
 namespace Unity.Collections;
 
-[GenerateTestsForBurstCompatibility]
-[MovedFrom(True, "Unity.Networking.Transport", "Unity.Networking.Transport", null)]
 public struct DataStreamWriter
 {
 	private struct Context
@@ -13,25 +11,21 @@ public struct DataStreamWriter
 
 	}
 
-	[NativeDisableUnsafePtrRestriction]
 	private StreamData m_Data; //Field offset: 0x0
 	public nint m_SendHandleData; //Field offset: 0x20
 
 	public int Capacity
 	{
-		[IsReadOnly]
 		 get { } //Length: 8
 	}
 
 	public bool HasFailedWrites
 	{
-		[IsReadOnly]
 		 get { } //Length: 16
 	}
 
 	public bool IsCreated
 	{
-		[IsReadOnly]
 		 get { } //Length: 16
 	}
 
@@ -62,19 +56,12 @@ public struct DataStreamWriter
 
 	private static int ByteSwap(int val) { }
 
-	[Conditional("ENABLE_UNITY_COLLECTIONS_CHECKS")]
-	[Conditional("UNITY_DOTS_DEBUG")]
 	private static void CheckAllocator(AllocatorHandle allocator) { }
 
-	[Conditional("ENABLE_UNITY_COLLECTIONS_CHECKS")]
-	[Conditional("UNITY_DOTS_DEBUG")]
 	private static void CheckBits(uint value, int numBits) { }
 
-	[Conditional("ENABLE_UNITY_COLLECTIONS_CHECKS")]
-	[IsReadOnly]
 	private void CheckRead() { }
 
-	[Conditional("ENABLE_UNITY_COLLECTIONS_CHECKS")]
 	private void CheckWrite() { }
 
 	public void Clear() { }
@@ -83,13 +70,10 @@ public struct DataStreamWriter
 
 	private void FlushBits() { }
 
-	[IsReadOnly]
 	public int get_Capacity() { }
 
-	[IsReadOnly]
 	public bool get_HasFailedWrites() { }
 
-	[IsReadOnly]
 	public bool get_IsCreated() { }
 
 	public static bool get_IsLittleEndian() { }

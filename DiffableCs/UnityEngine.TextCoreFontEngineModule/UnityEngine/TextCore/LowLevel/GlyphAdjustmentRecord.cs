@@ -1,13 +1,8 @@
 namespace UnityEngine.TextCore.LowLevel;
 
-[UsedByNativeCode]
-public struct GlyphAdjustmentRecord : T
+public struct GlyphAdjustmentRecord : PlayFabRequestEvent<RedeemGooglePlayInventoryItemsRequest>
 {
-	[NativeName("glyphIndex")]
-	[SerializeField]
 	private uint m_GlyphIndex; //Field offset: 0x0
-	[NativeName("glyphValueRecord")]
-	[SerializeField]
 	private GlyphValueRecord m_GlyphValueRecord; //Field offset: 0x4
 
 	public uint glyphIndex
@@ -22,17 +17,14 @@ public struct GlyphAdjustmentRecord : T
 
 	public GlyphAdjustmentRecord(uint glyphIndex, GlyphValueRecord glyphValueRecord) { }
 
-	[ExcludeFromDocs]
 	public override bool Equals(object obj) { }
 
-	[ExcludeFromDocs]
 	public bool Equals(GlyphAdjustmentRecord other) { }
 
 	public uint get_glyphIndex() { }
 
 	public GlyphValueRecord get_glyphValueRecord() { }
 
-	[ExcludeFromDocs]
 	public override int GetHashCode() { }
 
 }

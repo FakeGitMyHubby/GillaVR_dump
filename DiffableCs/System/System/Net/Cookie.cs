@@ -36,7 +36,6 @@ public sealed class Cookie
 	private bool m_port_implicit; //Field offset: 0x60
 	private int[] m_port_list; //Field offset: 0x68
 	private bool m_secure; //Field offset: 0x70
-	[OptionalField]
 	private bool m_httpOnly; //Field offset: 0x71
 	private DateTime m_timeStamp; //Field offset: 0x78
 	private string m_value; //Field offset: 0x80

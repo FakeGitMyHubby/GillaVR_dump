@@ -1,7 +1,5 @@
 namespace UnityEngine.TextCore.Text;
 
-[Extension]
-[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEngine.IMGUIModule", "UnityEngine.UIElementsModule"})]
 internal static class TextGeneratorUtilities
 {
 	public static readonly Vector2 largePositiveVector2; //Field offset: 0x0
@@ -31,7 +29,6 @@ internal static class TextGeneratorUtilities
 
 	public static int GetAttributeParameters(char[] chars, int startIndex, int length, ref float[] parameters) { }
 
-	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEngine.UIElementsModule", "UnityEngine.IMGUIModule"})]
 	internal static HorizontalAlignment GetHorizontalAlignment(TextAnchor anchor) { }
 
 	public static int GetMarkupTagHashCode(uint[] styleDefinition, int readIndex) { }
@@ -52,7 +49,6 @@ internal static class TextGeneratorUtilities
 
 	public static uint GetUTF32(uint[] text, int i) { }
 
-	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEngine.UIElementsModule", "UnityEngine.IMGUIModule"})]
 	internal static VerticalAlignment GetVerticalAlignment(TextAnchor anchor) { }
 
 	public static Color32 HexCharsToColor(char[] hexChars, int startIndex, int tagCount) { }
@@ -89,7 +85,6 @@ internal static class TextGeneratorUtilities
 
 	public static FontStyles LegacyStyleToNewStyle(FontStyle fontStyle) { }
 
-	[Extension]
 	public static Color MinAlpha(Color c1, Color c2) { }
 
 	public static void ReplaceClosingStyleTag(ref TextProcessingElement[] charBuffer, ref int writeIndex, ref int textStyleStackDepth, ref TextProcessingStack<int>[] textStyleStacks, ref TextGenerationSettings generationSettings) { }

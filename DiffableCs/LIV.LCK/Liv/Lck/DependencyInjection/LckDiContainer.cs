@@ -15,7 +15,7 @@ public class LckDiContainer : MonoBehaviour
 
 	public void AddSingleton(TService instance) { }
 
-	public void AddSingletonFactory(Func<LckServiceProvider, TService> factory) { }
+	public void AddSingletonFactory(Func<LckServiceProvider, TImplementation> factory) { }
 
 	public void AddSingletonForward() { }
 
@@ -31,7 +31,7 @@ public class LckDiContainer : MonoBehaviour
 
 	public LckMonoBehaviourDependencyInjector GetInjector() { }
 
-	public T GetService() { }
+	public TService GetService() { }
 
 	public bool HasService() { }
 

@@ -1,9 +1,6 @@
 namespace UnityEngine.Jobs;
 
-[DefaultMember("Item")]
-[NativeHeader("Runtime/Transform/ScriptBindings/TransformAccess.bindings.h")]
-[NativeType(CodegenOptions = 1)]
-public struct TransformAccessArray : T
+public struct TransformAccessArray : KVPair<T, T>
 {
 	private nint m_TransformArray; //Field offset: 0x0
 
@@ -24,7 +21,6 @@ public struct TransformAccessArray : T
 
 	public TransformAccessArray(int capacity, int desiredJobCount = null) { }
 
-	[NativeMethod(Name = "TransformAccessArrayBindings::AddTransform", IsFreeFunction = True)]
 	private static void Add(nint transformArrayIntPtr, Transform transform) { }
 
 	public void Add(Transform transform) { }
@@ -33,10 +29,8 @@ public struct TransformAccessArray : T
 
 	public static void Allocate(int capacity, int desiredJobCount, out TransformAccessArray array) { }
 
-	[NativeMethod(Name = "TransformAccessArrayBindings::Create", IsFreeFunction = True)]
 	private static nint Create(int capacity, int desiredJobCount) { }
 
-	[NativeMethod(Name = "DestroyTransformAccessArray", IsFreeFunction = True)]
 	private static void DestroyTransformAccessArray(nint transformArray) { }
 
 	public void Dispose() { }
@@ -47,16 +41,12 @@ public struct TransformAccessArray : T
 
 	public int get_length() { }
 
-	[NativeMethod(Name = "TransformAccessArrayBindings::GetLength", IsFreeFunction = True)]
 	internal static int GetLength(nint transformArrayIntPtr) { }
 
-	[NativeMethod(Name = "TransformAccessArrayBindings::GetSortedToUserIndex", IsThreadSafe = True, IsFreeFunction = True, ThrowsException = True)]
 	internal static nint GetSortedToUserIndex(nint transformArrayIntPtr) { }
 
-	[NativeMethod(Name = "TransformAccessArrayBindings::GetSortedTransformAccess", IsThreadSafe = True, IsFreeFunction = True, ThrowsException = True)]
 	internal static nint GetSortedTransformAccess(nint transformArrayIntPtr) { }
 
-	[NativeMethod(Name = "TransformAccessArrayBindings::GetTransform", IsFreeFunction = True, ThrowsException = True)]
 	internal static Transform GetTransform(nint transformArrayIntPtr, int index) { }
 
 	private static nint GetTransform_Injected(nint transformArrayIntPtr, int index) { }
@@ -65,7 +55,6 @@ public struct TransformAccessArray : T
 
 	public void RemoveAtSwapBack(int index) { }
 
-	[NativeMethod(Name = "TransformAccessArrayBindings::RemoveAtSwapBack", IsFreeFunction = True, ThrowsException = True)]
 	private static void RemoveAtSwapBack(nint transformArrayIntPtr, int index) { }
 
 }

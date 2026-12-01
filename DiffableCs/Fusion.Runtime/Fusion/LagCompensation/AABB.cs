@@ -1,6 +1,5 @@
 namespace Fusion.LagCompensation;
 
-[IsReadOnly]
 public struct AABB
 {
 	public readonly Vector3 Center; //Field offset: 0x0

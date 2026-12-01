@@ -9,7 +9,6 @@ public class XmlSchemaAll : XmlSchemaGroupBase
 		 get { } //Length: 64
 	}
 
-	[XmlElement("element", typeof(XmlSchemaElement))]
 	public override XmlSchemaObjectCollection Items
 	{
 		 get { } //Length: 8

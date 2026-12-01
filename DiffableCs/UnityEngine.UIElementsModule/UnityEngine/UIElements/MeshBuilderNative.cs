@@ -1,9 +1,7 @@
 namespace UnityEngine.UIElements;
 
-[NativeHeader("Modules/UIElements/Core/Native/Renderer/UIRMeshBuilder.bindings.h")]
 internal static class MeshBuilderNative
 {
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass163_0
 	{
 		public UIAnimationBinder binder; //Field offset: 0x10
@@ -44,27 +42,22 @@ internal static class MeshBuilderNative
 	}
 
 
-	[NativeMethod(IsThreadSafe = True)]
 	public static MeshWriteDataInterface MakeBorder(ref NativeBorderParams borderParams) { }
 
 	private static void MakeBorder_Injected(ref NativeBorderParams borderParams, out MeshWriteDataInterface ret) { }
 
-	[NativeMethod(IsThreadSafe = True)]
 	public static MeshWriteDataInterface MakeSolidRect(ref NativeRectParams rectParams) { }
 
 	private static void MakeSolidRect_Injected(ref NativeRectParams rectParams, out MeshWriteDataInterface ret) { }
 
-	[NativeMethod(IsThreadSafe = True)]
 	public static MeshWriteDataInterface MakeTexturedRect(ref NativeRectParams rectParams) { }
 
 	private static void MakeTexturedRect_Injected(ref NativeRectParams rectParams, out MeshWriteDataInterface ret) { }
 
-	[NativeMethod(IsThreadSafe = True)]
 	public static MeshWriteDataInterface MakeVectorGraphics9SliceBackground(Vertex[] svgVertices, ushort[] svgIndices, float svgWidth, float svgHeight, Rect targetRect, Vector4 sliceLTRB, Color tint, NativeColorPage colorPage) { }
 
 	private static void MakeVectorGraphics9SliceBackground_Injected(ref ManagedSpanWrapper svgVertices, ref ManagedSpanWrapper svgIndices, float svgWidth, float svgHeight, in Rect targetRect, in Vector4 sliceLTRB, in Color tint, in NativeColorPage colorPage, out MeshWriteDataInterface ret) { }
 
-	[NativeMethod(IsThreadSafe = True)]
 	public static MeshWriteDataInterface MakeVectorGraphicsStretchBackground(Vertex[] svgVertices, ushort[] svgIndices, float svgWidth, float svgHeight, Rect targetRect, Rect sourceUV, ScaleMode scaleMode, Color tint, NativeColorPage colorPage) { }
 
 	private static void MakeVectorGraphicsStretchBackground_Injected(ref ManagedSpanWrapper svgVertices, ref ManagedSpanWrapper svgIndices, float svgWidth, float svgHeight, in Rect targetRect, in Rect sourceUV, ScaleMode scaleMode, in Color tint, in NativeColorPage colorPage, out MeshWriteDataInterface ret) { }

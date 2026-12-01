@@ -1,7 +1,5 @@
 namespace Unity.Profiling;
 
-[IsReadOnly]
-[UsedByNativeCode]
 public struct ProfilerCategory
 {
 	private readonly ushort m_CategoryId; //Field offset: 0x0

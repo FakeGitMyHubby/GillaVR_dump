@@ -7,7 +7,7 @@ internal sealed class XDRSchema : XMLSchema
 
 		public Func`2(object object, nint method) { }
 
-		public virtual TResult Invoke(T1 arg1) { }
+		public virtual TElem Invoke(T4 arg1) { }
 
 	}
 

@@ -1,7 +1,6 @@
 namespace UnityEngine.Playables;
 
-[RequiredByNativeCode]
-public abstract class PlayableBehaviour : T, AlignOfHelper<UnsafeList<DrawRange>>
+public abstract class PlayableBehaviour : KVPair<TKey, TValue>, T
 {
 
 	public PlayableBehaviour() { }

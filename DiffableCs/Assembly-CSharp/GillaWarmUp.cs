@@ -2,13 +2,10 @@
 
 public class GillaWarmUp : MonoBehaviour
 {
-	[CompilerGenerated]
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		[TupleElementNames(new IL2CPP_TYPE_STRING[] {"r", "mesh"})]
 		public static Func<Renderer, ValueTuple<Renderer, Mesh>> <>9__42_0; //Field offset: 0x8
-		[TupleElementNames(new IL2CPP_TYPE_STRING[] {"r", "mesh"})]
 		public static Func<ValueTuple<Renderer, Mesh>, int> <>9__42_1; //Field offset: 0x10
 		public static Func<Material, bool> <>9__42_2; //Field offset: 0x18
 		public static Func<NetworkBootstrap, NetworkObject> <>9__45_0; //Field offset: 0x20
@@ -39,15 +36,13 @@ public class GillaWarmUp : MonoBehaviour
 
 	}
 
-	[CompilerGenerated]
 	private struct <>c__DisplayClass55_0
 	{
 		public List<AudioClip> clips; //Field offset: 0x0
 
 	}
 
-	[CompilerGenerated]
-	private sealed class <Others>d__60 : T, T, T, TDictionary, T
+	private sealed class <Others>d__60 : Func<float, float>, T, Func<SkinnedMeshRenderer, Material[]>, T, Func<SkinnedMeshRenderer, bool>
 	{
 		private int <>1__state; //Field offset: 0x10
 		private Material <>2__current; //Field offset: 0x18
@@ -59,70 +54,74 @@ public class GillaWarmUp : MonoBehaviour
 
 		private Material System.Collections.Generic.IEnumerator<UnityEngine.Material>.Current
 		{
-			[DebuggerHidden]
 			 get { } //Length: 8
 		}
 
 		private object System.Collections.IEnumerator.Current
 		{
-			[DebuggerHidden]
 			 get { } //Length: 8
 		}
 
-		[DebuggerHidden]
 		public <Others>d__60(int <>1__state) { }
 
 		private bool MoveNext() { }
 
-		[DebuggerHidden]
 		private IEnumerator<Material> System.Collections.Generic.IEnumerable<UnityEngine.Material>.GetEnumerator() { }
 
-		[DebuggerHidden]
 		private Material System.Collections.Generic.IEnumerator<UnityEngine.Material>.get_Current() { }
 
-		[DebuggerHidden]
 		private IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
 
-		[DebuggerHidden]
 		private object System.Collections.IEnumerator.get_Current() { }
 
-		[DebuggerHidden]
 		private void System.Collections.IEnumerator.Reset() { }
 
-		[DebuggerHidden]
 		private void System.IDisposable.Dispose() { }
 
 	}
 
-	private class Drop`1 : T, T
+	private sealed class <Send>d__19 : T, Func<float, float>, T
 	{
+		private int <>1__state; //Field offset: 0x10
+		private object <>2__current; //Field offset: 0x18
+		public byte[] wav; //Field offset: 0x20
+		public Meta meta; //Field offset: 0x28
+		public Action<bool, string> done; //Field offset: 0x30
+		private UnityWebRequest <req>5__2; //Field offset: 0x38
 
-		public Drop`1() { }
+		private object System.Collections.Generic.IEnumerator<System.Object>.Current
+		{
+			 get { } //Length: 8
+		}
 
-		public void Dispose() { }
+		private object System.Collections.IEnumerator.Current
+		{
+			 get { } //Length: 8
+		}
 
-		public T[] Process(T[] buf) { }
+		public <Send>d__19(int <>1__state) { }
+
+		private void <>m__Finally1() { }
+
+		private bool MoveNext() { }
+
+		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
+
+		private object System.Collections.IEnumerator.get_Current() { }
+
+		private void System.Collections.IEnumerator.Reset() { }
+
+		private void System.IDisposable.Dispose() { }
 
 	}
 
-	private const float Size = null; //Field offset: 0x0
-	private const float Ahead = null; //Field offset: 0x0
-	public const int FramesEach = null; //Field offset: 0x0
 	public static readonly HashSet<string> Warmed; //Field offset: 0x0
-	private const int PracticeBody = null; //Field offset: 0x0
-	[CompilerGenerated]
 	private static int <LensFrames>k__BackingField; //Field offset: 0x8
-	[CompilerGenerated]
 	private static int <LensPostFrames>k__BackingField; //Field offset: 0xC
-	[CompilerGenerated]
 	private static GraphicsFormat <LensColour>k__BackingField; //Field offset: 0x10
-	[CompilerGenerated]
 	private static GraphicsFormat <LensDepth>k__BackingField; //Field offset: 0x14
-	[CompilerGenerated]
 	private static bool <KilledPractice>k__BackingField; //Field offset: 0x18
-	[CompilerGenerated]
 	private int <Specks>k__BackingField; //Field offset: 0x20
-	[CompilerGenerated]
 	private long <PracticeMs>k__BackingField; //Field offset: 0x28
 	private Mesh little; //Field offset: 0x30
 	private Mesh ripSkin; //Field offset: 0x38
@@ -139,57 +138,43 @@ public class GillaWarmUp : MonoBehaviour
 
 	public static bool KilledPractice
 	{
-		[CompilerGenerated]
 		 get { } //Length: 88
-		[CompilerGenerated]
 		private set { } //Length: 96
 	}
 
 	public static GraphicsFormat LensColour
 	{
-		[CompilerGenerated]
 		 get { } //Length: 88
-		[CompilerGenerated]
 		private set { } //Length: 92
 	}
 
 	public static GraphicsFormat LensDepth
 	{
-		[CompilerGenerated]
 		 get { } //Length: 88
-		[CompilerGenerated]
 		private set { } //Length: 92
 	}
 
 	public static int LensFrames
 	{
-		[CompilerGenerated]
 		 get { } //Length: 88
-		[CompilerGenerated]
 		private set { } //Length: 92
 	}
 
 	public static int LensPostFrames
 	{
-		[CompilerGenerated]
 		 get { } //Length: 88
-		[CompilerGenerated]
 		private set { } //Length: 92
 	}
 
 	public long PracticeMs
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		private set { } //Length: 8
 	}
 
 	public int Specks
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		private set { } //Length: 8
 	}
 
@@ -197,32 +182,24 @@ public class GillaWarmUp : MonoBehaviour
 
 	public GillaWarmUp() { }
 
-	[CompilerGenerated]
 	internal static void <Sounds>g__Add|55_0(AudioClip[] these, ref <>c__DisplayClass55_0 unnamed_param_1) { }
 
 	private void Drawn(ScriptableRenderContext context, Camera cam) { }
 
 	private Mesh Four(Mesh from) { }
 
-	[CompilerGenerated]
 	public static bool get_KilledPractice() { }
 
-	[CompilerGenerated]
 	public static GraphicsFormat get_LensColour() { }
 
-	[CompilerGenerated]
 	public static GraphicsFormat get_LensDepth() { }
 
-	[CompilerGenerated]
 	public static int get_LensFrames() { }
 
-	[CompilerGenerated]
 	public static int get_LensPostFrames() { }
 
-	[CompilerGenerated]
 	public long get_PracticeMs() { }
 
-	[CompilerGenerated]
 	public int get_Specks() { }
 
 	private void KillPractice(Transform under, Dismemberment from) { }
@@ -239,7 +216,6 @@ public class GillaWarmUp : MonoBehaviour
 
 	private void OnDestroy() { }
 
-	[IteratorStateMachine(typeof(<Others>d__60))]
 	private static IEnumerable<Material> Others() { }
 
 	private void Piece(SkinnedMeshRenderer skin, Material[] mats) { }
@@ -250,32 +226,24 @@ public class GillaWarmUp : MonoBehaviour
 
 	private void PracticeParticles() { }
 
-	[IteratorStateMachine(typeof(<Prefabs>d__59))]
 	private static IEnumerable<GameObject> Prefabs() { }
 
 	public static GillaWarmUp Run() { }
 
 	private void SawPractice(Transform under) { }
 
-	[CompilerGenerated]
 	private static void set_KilledPractice(bool value) { }
 
-	[CompilerGenerated]
 	private static void set_LensColour(GraphicsFormat value) { }
 
-	[CompilerGenerated]
 	private static void set_LensDepth(GraphicsFormat value) { }
 
-	[CompilerGenerated]
 	private static void set_LensFrames(int value) { }
 
-	[CompilerGenerated]
 	private static void set_LensPostFrames(int value) { }
 
-	[CompilerGenerated]
 	private void set_PracticeMs(long value) { }
 
-	[CompilerGenerated]
 	private void set_Specks(int value) { }
 
 	public static string Signature(Renderer r, Material m) { }

@@ -1,6 +1,5 @@
 namespace Unity.Burst.Intrinsics;
 
-[DebuggerTypeProxy(typeof(V64DebugView))]
 public struct v64
 {
 	public byte Byte0; //Field offset: 0x0

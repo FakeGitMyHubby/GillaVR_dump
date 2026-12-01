@@ -1,7 +1,5 @@
 namespace UnityEngine;
 
-[NativeHeader("Runtime/Graphics/ColorGamut.h")]
-[UsedByNativeCode]
 public enum TransferFunction : int
 {
 	Unknown = null,

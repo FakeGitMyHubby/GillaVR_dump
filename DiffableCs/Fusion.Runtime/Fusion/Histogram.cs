@@ -2,8 +2,6 @@ namespace Fusion;
 
 internal class Histogram
 {
-	[CompilerGenerated]
-	[UnsafeValueType]
 	public struct <Data>e__FixedBuffer
 	{
 		public uint FixedElementField; //Field offset: 0x0
@@ -45,7 +43,6 @@ internal class Histogram
 
 	public Histogram(int capacity) { }
 
-	[CompilerGenerated]
 	internal static double <QuantileWithEstimator>g__Upsample|26_0(double cutCount, ref <>c__DisplayClass26_0 unnamed_param_1) { }
 
 	public double Base() { }

@@ -1,6 +1,6 @@
 namespace UnityEngine.Rendering;
 
-internal class InstanceCuller : T
+internal class InstanceCuller : List<OptionData>
 {
 	private struct AnimatedFadeData
 	{

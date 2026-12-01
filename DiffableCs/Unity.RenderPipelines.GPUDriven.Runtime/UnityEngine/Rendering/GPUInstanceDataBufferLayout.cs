@@ -1,6 +1,6 @@
 namespace UnityEngine.Rendering;
 
-internal struct GPUInstanceDataBufferLayout : T, IEnumerable<TSource>, T
+internal struct GPUInstanceDataBufferLayout : List<TransformPath>, T, List<MultiPeerSceneRoot>
 {
 	internal static class CopyKernelID
 	{
@@ -61,7 +61,6 @@ internal struct GPUInstanceDataBufferLayout : T, IEnumerable<TSource>, T
 
 	public ReadOnly<int> get_instancesCount() { }
 
-	[IteratorStateMachine(typeof(<GetEnumerator>d__10))]
 	public IEnumerator GetEnumerator() { }
 
 }

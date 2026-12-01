@@ -1,10 +1,8 @@
 namespace System;
 
-[TypeConverter(typeof(UriTypeConverter))]
 public class Uri : T
 {
-	[CompilerGenerated]
-	private sealed class <ReadReverseRdns>d__21 : T, TWebSocketReceiveResult, T, U, T
+	private sealed class <ReadReverseRdns>d__21 : T, IEnumerator<Record>, T, IEnumerator<ActionEventPtr>, T
 	{
 		private int <>1__state; //Field offset: 0x10
 		private KeyValuePair<string, string> <>2__current; //Field offset: 0x18
@@ -16,42 +14,32 @@ public class Uri : T
 
 		private KeyValuePair<string, string> System.Collections.Generic.IEnumerator<System.Collections.Generic.KeyValuePair<System.String,System.String>>.Current
 		{
-			[DebuggerHidden]
 			 get { } //Length: 12
 		}
 
 		private object System.Collections.IEnumerator.Current
 		{
-			[DebuggerHidden]
 			 get { } //Length: 92
 		}
 
-		[DebuggerHidden]
 		public <ReadReverseRdns>d__21(int <>1__state) { }
 
 		private bool MoveNext() { }
 
-		[DebuggerHidden]
 		private IEnumerator<KeyValuePair<string, string>> System.Collections.Generic.IEnumerable<System.Collections.Generic.KeyValuePair<System.String,System.String>>.GetEnumerator() { }
 
-		[DebuggerHidden]
 		private KeyValuePair<string, string> System.Collections.Generic.IEnumerator<System.Collections.Generic.KeyValuePair<System.String,System.String>>.get_Current() { }
 
-		[DebuggerHidden]
 		private IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
 
-		[DebuggerHidden]
 		private object System.Collections.IEnumerator.get_Current() { }
 
-		[DebuggerHidden]
 		private void System.Collections.IEnumerator.Reset() { }
 
-		[DebuggerHidden]
 		private void System.IDisposable.Dispose() { }
 
 	}
 
-	[Flags]
 	private enum Flags : ulong
 	{
 		Zero = null,

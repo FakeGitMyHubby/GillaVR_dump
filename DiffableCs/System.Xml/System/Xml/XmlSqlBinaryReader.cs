@@ -1,6 +1,6 @@
 namespace System.Xml;
 
-internal sealed class XmlSqlBinaryReader : XmlReader, Action<AbortFileUploadsResponse>
+internal sealed class XmlSqlBinaryReader : XmlReader, T
 {
 	private struct AttrInfo
 	{

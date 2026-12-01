@@ -2,7 +2,6 @@ namespace System.Data;
 
 internal sealed class DataColumnPropertyDescriptor : PropertyDescriptor
 {
-	[CompilerGenerated]
 	private readonly DataColumn <Column>k__BackingField; //Field offset: 0x88
 
 	public override AttributeCollection Attributes
@@ -12,7 +11,6 @@ internal sealed class DataColumnPropertyDescriptor : PropertyDescriptor
 
 	internal DataColumn Column
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
 	}
 
@@ -44,7 +42,6 @@ internal sealed class DataColumnPropertyDescriptor : PropertyDescriptor
 
 	public override AttributeCollection get_Attributes() { }
 
-	[CompilerGenerated]
 	internal DataColumn get_Column() { }
 
 	public override Type get_ComponentType() { }

@@ -1,14 +1,9 @@
 namespace Newtonsoft.Json.Utilities;
 
-[Nullable(0)]
-[NullableContext(1)]
-internal class CollectionWrapper`1 : T, ArraySegment<T>, T, ArraySegment<byte>, T, ArraySortHelper<T>
+internal class CollectionWrapper`1 : KeyValuePair<ulong, FontReference>, T, KeyValuePair<UnmanagedDataHandle, __Canon>, T, KeyValuePair<XPathNodeRef, XPathNodeRef>, T
 {
-	[Nullable(2)]
 	private readonly IList _list; //Field offset: 0x0
-	[Nullable(new IL2CPP_TYPE_U1[] {2, 1})]
 	private readonly ICollection<T> _genericCollection; //Field offset: 0x0
-	[Nullable(2)]
 	private object _syncRoot; //Field offset: 0x0
 
 	public virtual int Count
@@ -36,12 +31,9 @@ internal class CollectionWrapper`1 : T, ArraySegment<T>, T, ArraySegment<byte>, 
 		 get { } //Length: 280
 	}
 
-	[Nullable(2)]
 	private object System.Collections.IList.Item
 	{
-		[NullableContext(2)]
 		 get { } //Length: 248
-		[NullableContext(2)]
 		 set { } //Length: 476
 	}
 
@@ -70,7 +62,6 @@ internal class CollectionWrapper`1 : T, ArraySegment<T>, T, ArraySegment<byte>, 
 
 	public virtual IEnumerator<T> GetEnumerator() { }
 
-	[NullableContext(2)]
 	private static bool IsCompatibleObject(object value) { }
 
 	public virtual bool Remove(T item) { }
@@ -83,32 +74,24 @@ internal class CollectionWrapper`1 : T, ArraySegment<T>, T, ArraySegment<byte>, 
 
 	private IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
 
-	[NullableContext(2)]
 	private int System.Collections.IList.Add(object value) { }
 
-	[NullableContext(2)]
 	private bool System.Collections.IList.Contains(object value) { }
 
 	private bool System.Collections.IList.get_IsFixedSize() { }
 
-	[NullableContext(2)]
 	private object System.Collections.IList.get_Item(int index) { }
 
-	[NullableContext(2)]
 	private int System.Collections.IList.IndexOf(object value) { }
 
-	[NullableContext(2)]
 	private void System.Collections.IList.Insert(int index, object value) { }
 
-	[NullableContext(2)]
 	private void System.Collections.IList.Remove(object value) { }
 
 	private void System.Collections.IList.RemoveAt(int index) { }
 
-	[NullableContext(2)]
 	private void System.Collections.IList.set_Item(int index, object value) { }
 
-	[NullableContext(2)]
 	private static void VerifyValueType(object value) { }
 
 }

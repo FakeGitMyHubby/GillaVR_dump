@@ -1,7 +1,5 @@
 namespace Unity.Profiling.LowLevel.Unsafe;
 
-[IsReadOnly]
-[UsedByNativeCode]
 public struct ProfilerRecorderDescription
 {
 	private readonly ProfilerCategory category; //Field offset: 0x0

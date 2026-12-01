@@ -1,6 +1,6 @@
 namespace UnityEngine.Rendering;
 
-public struct SHCoefficients : T8
+public struct SHCoefficients : T
 {
 	public Vector4 SHAr; //Field offset: 0x0
 	public Vector4 SHAg; //Field offset: 0x10

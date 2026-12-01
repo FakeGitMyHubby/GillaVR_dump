@@ -1,23 +1,14 @@
 namespace UnityEngine;
 
-[UsedByNativeCode]
-public struct BoneWeight : T
+public struct BoneWeight : JobParallelForBatchProducer<CompactVisibilityMasksJob>
 {
-	[SerializeField]
 	private float m_Weight0; //Field offset: 0x0
-	[SerializeField]
 	private float m_Weight1; //Field offset: 0x4
-	[SerializeField]
 	private float m_Weight2; //Field offset: 0x8
-	[SerializeField]
 	private float m_Weight3; //Field offset: 0xC
-	[SerializeField]
 	private int m_BoneIndex0; //Field offset: 0x10
-	[SerializeField]
 	private int m_BoneIndex1; //Field offset: 0x14
-	[SerializeField]
 	private int m_BoneIndex2; //Field offset: 0x18
-	[SerializeField]
 	private int m_BoneIndex3; //Field offset: 0x1C
 
 	public int boneIndex0

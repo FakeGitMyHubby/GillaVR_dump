@@ -1,7 +1,5 @@
 namespace Newtonsoft.Json.Serialization;
 
-[Nullable(0)]
-[NullableContext(1)]
 internal class TraceJsonWriter : JsonWriter
 {
 	private readonly JsonWriter _innerWriter; //Field offset: 0x60
@@ -16,7 +14,6 @@ internal class TraceJsonWriter : JsonWriter
 
 	public string GetSerializedJsonMessage() { }
 
-	[NullableContext(2)]
 	public override void WriteComment(string text) { }
 
 	public override void WriteEndArray() { }
@@ -31,10 +28,8 @@ internal class TraceJsonWriter : JsonWriter
 
 	public override void WritePropertyName(string name) { }
 
-	[NullableContext(2)]
 	public override void WriteRaw(string json) { }
 
-	[NullableContext(2)]
 	public override void WriteRawValue(string json) { }
 
 	public override void WriteStartArray() { }
@@ -51,7 +46,6 @@ internal class TraceJsonWriter : JsonWriter
 
 	public override void WriteValue(Nullable<TimeSpan> value) { }
 
-	[NullableContext(2)]
 	public override void WriteValue(string value) { }
 
 	public override void WriteValue(uint value) { }
@@ -62,7 +56,6 @@ internal class TraceJsonWriter : JsonWriter
 
 	public override void WriteValue(Nullable<ulong> value) { }
 
-	[NullableContext(2)]
 	public override void WriteValue(Uri value) { }
 
 	public override void WriteValue(Nullable<short> value) { }
@@ -89,7 +82,6 @@ internal class TraceJsonWriter : JsonWriter
 
 	public override void WriteValue(Nullable<char> value) { }
 
-	[NullableContext(2)]
 	public override void WriteValue(byte[] value) { }
 
 	public override void WriteValue(DateTime value) { }
@@ -122,7 +114,6 @@ internal class TraceJsonWriter : JsonWriter
 
 	public override void WriteValue(Nullable<long> value) { }
 
-	[NullableContext(2)]
 	public override void WriteValue(object value) { }
 
 	public override void WriteWhitespace(string ws) { }

@@ -1,7 +1,6 @@
 namespace Fusion;
 
-[IsReadOnly]
-public struct MetaConstant89 : IEnumerable<JToken>
+public struct MetaConstant89 : T
 {
 
 	public int ExpectedSize

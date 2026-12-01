@@ -2,7 +2,6 @@ namespace System.Net;
 
 public static class WebRequestMethods
 {
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass79_0
 	{
 		public WindowsIdentity currentUser; //Field offset: 0x10

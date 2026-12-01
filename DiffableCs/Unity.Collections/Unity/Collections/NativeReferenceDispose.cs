@@ -1,9 +1,7 @@
 namespace Unity.Collections;
 
-[NativeContainer]
 internal struct NativeReferenceDispose
 {
-	[NativeDisableUnsafePtrRestriction]
 	internal void* m_Data; //Field offset: 0x0
 	internal AllocatorHandle m_AllocatorLabel; //Field offset: 0x8
 

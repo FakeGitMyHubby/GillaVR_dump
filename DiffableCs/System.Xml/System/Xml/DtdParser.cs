@@ -1,6 +1,6 @@
 namespace System.Xml;
 
-internal class DtdParser : T
+internal class DtdParser : INamedProperties<BoundsInt>
 {
 	private class Entry
 	{

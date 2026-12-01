@@ -1,6 +1,6 @@
 namespace System.Net;
 
-internal class FtpDataStream : Stream, T4
+internal class FtpDataStream : Stream, T
 {
 	private const int DefaultCloseTimeout = null; //Field offset: 0x0
 	private FtpWebRequest _request; //Field offset: 0x28

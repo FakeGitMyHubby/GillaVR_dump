@@ -16,7 +16,6 @@ public sealed class EventDispatcher
 
 	}
 
-	[Flags]
 	public enum Status : int
 	{
 		None = null,
@@ -29,7 +28,6 @@ public sealed class EventDispatcher
 	private static readonly ObjectPool<Queue<EventRecord>> k_EventQueuePool; //Field offset: 0x0
 	internal ClickDetector m_ClickDetector; //Field offset: 0x10
 	private Queue<EventRecord> m_Queue; //Field offset: 0x18
-	[CompilerGenerated]
 	private readonly PointerDispatchState <pointerState>k__BackingField; //Field offset: 0x20
 	private uint m_GateCount; //Field offset: 0x28
 	private uint m_GateDepth; //Field offset: 0x2C
@@ -37,7 +35,6 @@ public sealed class EventDispatcher
 	private EventBase m_CurrentEvent; //Field offset: 0x38
 	private Stack<DispatchContext> m_DispatchContexts; //Field offset: 0x40
 	private bool m_Immediate; //Field offset: 0x48
-	[CompilerGenerated]
 	private bool <processingEvents>k__BackingField; //Field offset: 0x49
 
 	private bool dispatchImmediately
@@ -47,31 +44,26 @@ public sealed class EventDispatcher
 
 	internal PointerDispatchState pointerState
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
 	}
 
 	private bool processingEvents
 	{
-		[CompilerGenerated]
 		 set { } //Length: 8
 	}
 
 	private static EventDispatcher() { }
 
-	[Obsolete("Please use EventDispatcher.CreateDefault().")]
 	internal EventDispatcher() { }
 
 	internal void CloseGate() { }
 
-	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIToolkitAuthoringModule"})]
 	internal static EventDispatcher CreateDefault() { }
 
 	internal void Dispatch(EventBase evt, BaseVisualElementPanel panel, DispatchMode dispatchMode) { }
 
 	private bool get_dispatchImmediately() { }
 
-	[CompilerGenerated]
 	internal PointerDispatchState get_pointerState() { }
 
 	private bool HandleRecursiveState(EventBase evt) { }
@@ -82,7 +74,6 @@ public sealed class EventDispatcher
 
 	private void ProcessEventQueue() { }
 
-	[CompilerGenerated]
 	private void set_processingEvents(bool value) { }
 
 }

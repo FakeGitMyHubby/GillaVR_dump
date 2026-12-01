@@ -8,7 +8,6 @@ public abstract class SafeHandleMinusOneIsInvalid : SafeHandle
 		 get { } //Length: 56
 	}
 
-	[ReliabilityContract(3, 1)]
 	protected SafeHandleMinusOneIsInvalid(bool ownsHandle) { }
 
 	public override bool get_IsInvalid() { }

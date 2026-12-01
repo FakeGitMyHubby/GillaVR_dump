@@ -1,7 +1,6 @@
 namespace System.Diagnostics;
 
-[DefaultMember("Item")]
-public class TraceListenerCollection : T, TValue, T
+public class TraceListenerCollection : T, IEqualityComparer<KeyValuePair<Type, XmlRootAttribute>>, T
 {
 	private ArrayList list; //Field offset: 0x10
 

@@ -1,15 +1,12 @@
 namespace UnityEngine.Rendering.RenderGraphModule.NativeRenderPassCompiler;
 
-internal class NativePassCompiler : T
+internal class NativePassCompiler : IEquatable<AnimationOffsetPlayable>
 {
-	[IsByRefLike]
-	[Obsolete("Types with embedded references are not supported in this version of your compiler.", True)]
 	public struct NativePassIterator
 	{
 		private readonly CompilerContextData m_Ctx; //Field offset: 0x0
 		private int m_Index; //Field offset: 0x8
 
-		[IsReadOnly]
 		public NativePassData Current
 		{
 			 get { } //Length: 88
@@ -137,16 +134,10 @@ internal class NativePassCompiler : T
 
 	private bool TrySetupRasterFragmentList(ref PassData ctxPass, ref RenderGraphPass inputPass, out string errorMessage) { }
 
-	[Conditional("DEVELOPMENT_BUILD")]
-	[Conditional("UNITY_EDITOR")]
 	private void ValidateAttachment(in RenderTargetInfo attRenderTargetInfo, RenderGraphResourceRegistry resources, int nativePassWidth, int nativePassHeight, int nativePassMSAASamples, bool isVrs, bool isShaderResolve) { }
 
-	[Conditional("DEVELOPMENT_BUILD")]
-	[Conditional("UNITY_EDITOR")]
 	private void ValidateNativePass(in NativePassData nativePass, int width, int height, int depth, int samples, int attachmentCount) { }
 
-	[Conditional("DEVELOPMENT_BUILD")]
-	[Conditional("UNITY_EDITOR")]
 	private void ValidatePasses() { }
 
 }

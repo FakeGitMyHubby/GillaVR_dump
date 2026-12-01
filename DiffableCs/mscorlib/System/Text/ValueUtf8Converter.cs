@@ -1,7 +1,5 @@
 namespace System.Text;
 
-[IsByRefLike]
-[Obsolete("Types with embedded references are not supported in this version of your compiler.", True)]
 internal struct ValueUtf8Converter
 {
 	private byte[] _arrayToReturnToPool; //Field offset: 0x0

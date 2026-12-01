@@ -1,6 +1,6 @@
 namespace Liv.Lck;
 
-internal interface ILckPreviewer : T
+internal interface ILckPreviewer : List<Vector2>
 {
 
 	public bool IsPreviewActive

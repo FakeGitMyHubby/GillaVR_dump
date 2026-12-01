@@ -2,20 +2,16 @@ namespace System.ComponentModel;
 
 public class WarningException : SystemException
 {
-	[CompilerGenerated]
 	private readonly string <HelpUrl>k__BackingField; //Field offset: 0x90
-	[CompilerGenerated]
 	private readonly string <HelpTopic>k__BackingField; //Field offset: 0x98
 
 	public string HelpTopic
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
 	}
 
 	public string HelpUrl
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
 	}
 
@@ -31,10 +27,8 @@ public class WarningException : SystemException
 
 	protected WarningException(SerializationInfo info, StreamingContext context) { }
 
-	[CompilerGenerated]
 	public string get_HelpTopic() { }
 
-	[CompilerGenerated]
 	public string get_HelpUrl() { }
 
 	public override void GetObjectData(SerializationInfo info, StreamingContext context) { }

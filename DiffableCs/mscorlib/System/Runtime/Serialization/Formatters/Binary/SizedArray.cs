@@ -1,7 +1,6 @@
 namespace System.Runtime.Serialization.Formatters.Binary;
 
-[DefaultMember("Item")]
-internal sealed class SizedArray : T
+internal sealed class SizedArray : IDictionary<string, Command>
 {
 	internal object[] objects; //Field offset: 0x10
 	internal object[] negObjects; //Field offset: 0x18

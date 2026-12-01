@@ -7,11 +7,9 @@ public struct NetSocket
 
 	public bool IsCreated
 	{
-		[IsReadOnly]
 		 get { } //Length: 32
 	}
 
-	[IsReadOnly]
 	public bool get_IsCreated() { }
 
 }

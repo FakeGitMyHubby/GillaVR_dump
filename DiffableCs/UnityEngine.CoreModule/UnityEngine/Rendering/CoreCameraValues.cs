@@ -1,7 +1,6 @@
 namespace UnityEngine.Rendering;
 
-[UsedByNativeCode]
-internal struct CoreCameraValues : AlignOfHelper<UnsafeList<nint>>
+internal struct CoreCameraValues : T
 {
 	private int filterMode; //Field offset: 0x0
 	private uint cullingMask; //Field offset: 0x4

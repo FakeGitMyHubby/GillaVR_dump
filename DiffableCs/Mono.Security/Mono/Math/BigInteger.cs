@@ -26,7 +26,6 @@ public class BigInteger
 
 		public BigInteger Pow(BigInteger a, BigInteger k) { }
 
-		[CLSCompliant(False)]
 		public BigInteger Pow(uint b, BigInteger exp) { }
 
 	}
@@ -50,17 +49,14 @@ public class BigInteger
 
 	private static BigInteger() { }
 
-	[CLSCompliant(False)]
 	public BigInteger(uint ui) { }
 
 	public BigInteger(byte[] inData) { }
 
-	[CLSCompliant(False)]
 	public BigInteger(Sign sign, uint len) { }
 
 	public BigInteger(BigInteger bi) { }
 
-	[CLSCompliant(False)]
 	public BigInteger(BigInteger bi, uint len) { }
 
 	public int BitCount() { }
@@ -97,7 +93,6 @@ public class BigInteger
 
 	public static bool op_Equality(BigInteger bi1, BigInteger bi2) { }
 
-	[CLSCompliant(False)]
 	public static bool op_Equality(BigInteger bi1, uint ui) { }
 
 	public static bool op_GreaterThan(BigInteger bi1, BigInteger bi2) { }
@@ -106,10 +101,8 @@ public class BigInteger
 
 	public static BigInteger op_Implicit(int value) { }
 
-	[CLSCompliant(False)]
 	public static BigInteger op_Implicit(uint value) { }
 
-	[CLSCompliant(False)]
 	public static bool op_Inequality(BigInteger bi1, uint ui) { }
 
 	public static bool op_Inequality(BigInteger bi1, BigInteger bi2) { }
@@ -120,7 +113,6 @@ public class BigInteger
 
 	public static bool op_LessThanOrEqual(BigInteger bi1, BigInteger bi2) { }
 
-	[CLSCompliant(False)]
 	public static uint op_Modulus(BigInteger bi, uint ui) { }
 
 	public static BigInteger op_Modulus(BigInteger bi1, BigInteger bi2) { }
@@ -131,20 +123,16 @@ public class BigInteger
 
 	public static BigInteger op_Subtraction(BigInteger bi1, BigInteger bi2) { }
 
-	[CLSCompliant(False)]
 	public void SetBit(uint bitNum) { }
 
-	[CLSCompliant(False)]
 	public void SetBit(uint bitNum, bool value) { }
 
 	public bool TestBit(int bitNum) { }
 
 	public override string ToString() { }
 
-	[CLSCompliant(False)]
 	public string ToString(uint radix) { }
 
-	[CLSCompliant(False)]
 	public string ToString(uint radix, string characterSet) { }
 
 }

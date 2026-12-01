@@ -2,7 +2,6 @@ namespace UnityEngine.ProBuilder.MeshOperations;
 
 public sealed class MeshImporter
 {
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass0_0
 	{
 		public HashSet<Face> remove; //Field offset: 0x10
@@ -25,12 +24,8 @@ public sealed class MeshImporter
 
 	public MeshImporter(Mesh sourceMesh, Material[] sourceMaterials, ProBuilderMesh destination) { }
 
-	[EditorBrowsable(1)]
-	[Obsolete]
 	public MeshImporter(ProBuilderMesh destination) { }
 
-	[EditorBrowsable(1)]
-	[Obsolete]
 	public bool Import(GameObject go, MeshImportSettings importSettings = null) { }
 
 	public void Import(MeshImportSettings importSettings = null) { }

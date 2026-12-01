@@ -1,6 +1,5 @@
 namespace UnityEngine.UIElements.UIR;
 
-[NativeHeader("Modules/UIElements/Core/Native/Renderer/PanelRenderer.h")]
 internal struct SerializedCommand
 {
 	public SerializedCommandType type; //Field offset: 0x0

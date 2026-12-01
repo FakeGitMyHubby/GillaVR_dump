@@ -1,8 +1,7 @@
 namespace UnityEngine.InputSystem;
 
-public struct InputBinding : T
+public struct InputBinding : IEquatable<Hand>
 {
-	[CompilerGenerated]
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
@@ -19,7 +18,6 @@ public struct InputBinding : T
 
 	}
 
-	[Flags]
 	public enum DisplayStringOptions : int
 	{
 		DontUseShortDisplayNames = null,
@@ -28,7 +26,6 @@ public struct InputBinding : T
 		IgnoreBindingOverrides = null,
 	}
 
-	[Flags]
 	internal enum Flags : int
 	{
 		None = null,
@@ -36,7 +33,6 @@ public struct InputBinding : T
 		PartOfComposite = null,
 	}
 
-	[Flags]
 	internal enum MatchOptions : int
 	{
 		EmptyGroupMatchesAny = null,
@@ -44,22 +40,13 @@ public struct InputBinding : T
 
 	public const char Separator = null; //Field offset: 0x0
 	internal const string kSeparatorString = null; //Field offset: 0x0
-	[SerializeField]
 	private string m_Name; //Field offset: 0x0
-	[SerializeField]
 	internal string m_Id; //Field offset: 0x8
-	[SerializeField]
-	[Tooltip("Path of the control to bind to. Matched at runtime to controls from InputDevices present at the time.\n\nCan either be graphically from the control picker dropdown UI or edited manually in text mode by clicking the 'T' button. Internally, both methods result in control path strings that look like, for example, \"<Gamepad>/buttonSouth\".")]
 	private string m_Path; //Field offset: 0x10
-	[SerializeField]
 	private string m_Interactions; //Field offset: 0x18
-	[SerializeField]
 	private string m_Processors; //Field offset: 0x20
-	[SerializeField]
 	internal string m_Groups; //Field offset: 0x28
-	[SerializeField]
 	private string m_Action; //Field offset: 0x30
-	[SerializeField]
 	internal Flags m_Flags; //Field offset: 0x38
 	private string m_OverridePath; //Field offset: 0x40
 	private string m_OverrideInteractions; //Field offset: 0x48

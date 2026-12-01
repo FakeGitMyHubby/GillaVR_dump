@@ -1,9 +1,6 @@
 namespace Unity.Mathematics;
 
-[DebuggerTypeProxy(typeof(DebuggerProxy))]
-[DefaultMember("Item")]
-[Il2CppEagerStaticClassConstruction]
-public struct float2 : IEquatable<U>, T
+public struct float2 : T, PlayFabRequestEvent<LoginWithIOSDeviceIDRequest>
 {
 	internal sealed class DebuggerProxy
 	{

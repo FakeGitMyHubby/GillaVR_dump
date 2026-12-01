@@ -2,7 +2,6 @@
 
 public class GillaFuseBox : MonoBehaviour
 {
-	[CompilerGenerated]
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
@@ -16,19 +15,15 @@ public class GillaFuseBox : MonoBehaviour
 
 	}
 
-	[CompilerGenerated]
-	private sealed class <>c__DisplayClass93_0
+	private sealed class <>c__DisplayClass87_1
 	{
-		public GillaFriends <>4__this; //Field offset: 0x10
-		public string function; //Field offset: 0x18
-		public string name; //Field offset: 0x20
-		public string id; //Field offset: 0x28
+		public Friend f; //Field offset: 0x10
 
-		public <>c__DisplayClass93_0() { }
+		public <>c__DisplayClass87_1() { }
 
-		internal void <Send>b__0(string json) { }
+		internal bool <Take>b__1(Friend q) { }
 
-		internal void <Send>b__1(string why) { }
+		internal bool <Take>b__2(Person q) { }
 
 	}
 
@@ -40,35 +35,19 @@ public class GillaFuseBox : MonoBehaviour
 	}
 
 	private static readonly int BaseColorId; //Field offset: 0x0
-	private const float LieHigh = null; //Field offset: 0x0
-	public const int Places = null; //Field offset: 0x0
-	private const float Again = null; //Field offset: 0x0
-	[CompilerGenerated]
 	private static GillaFuseBox <Instance>k__BackingField; //Field offset: 0x8
 	public GillaDoor door; //Field offset: 0x20
-	[Tooltip("Where a fuse sits in each holder.")]
 	public Transform[] seats; //Field offset: 0x28
-	[Tooltip("A fuse in each holder, shown once yours is in (off till then).")]
 	public GameObject[] seated; //Field offset: 0x30
-	[Tooltip("Each holder's lamp: red empty, green with your fuse in.")]
 	public Renderer[] lamps; //Field offset: 0x38
-	[Tooltip("Green with both of yours in: the button's yours.")]
 	public Renderer powerLamp; //Field offset: 0x40
-	[Tooltip("The button's cap: green while it'll open the door for you, red otherwise.")]
 	public Renderer buttonCap; //Field offset: 0x48
-	[Tooltip("The button's face, where a hand presses it.")]
 	public Transform press; //Field offset: 0x50
-	[Tooltip("The fuse you carry (Gilla_Item_Fuse: a GillaItem with GillaFuse, no NetworkObject).")]
 	public GameObject fusePrefab; //Field offset: 0x58
-	[Tooltip("What `spots` are in (the base).")]
 	public Transform spotsSpace; //Field offset: 0x60
-	[Tooltip("Where your fuses may lie, in spotsSpace: each of yours at one of these, picked at random.")]
 	public Vector3[] spots; //Field offset: 0x68
-	[Tooltip("How near a holder (m) your fuse has to come, in your hand; and a hand to the button.")]
 	public float reach; //Field offset: 0x70
-	[Tooltip("How near a holder (m) your fuse has to come, in your hand; and a hand to the button.")]
 	public float handReach; //Field offset: 0x74
-	[Tooltip("How long the door stays open (s).")]
 	public float stayOpen; //Field offset: 0x78
 	public AudioClip seatSound; //Field offset: 0x80
 	public AudioClip powerSound; //Field offset: 0x88
@@ -87,9 +66,7 @@ public class GillaFuseBox : MonoBehaviour
 
 	public static GillaFuseBox Instance
 	{
-		[CompilerGenerated]
 		 get { } //Length: 88
-		[CompilerGenerated]
 		private set { } //Length: 96
 	}
 
@@ -102,14 +79,12 @@ public class GillaFuseBox : MonoBehaviour
 
 	public GillaFuseBox() { }
 
-	[CompilerGenerated]
 	private bool <SomeoneInDoorway>g__In|50_0(Vector3 p, ref <>c__DisplayClass50_0 unnamed_param_1) { }
 
 	private void Awake() { }
 
 	private void Beep(AudioClip clip, float buzz) { }
 
-	[CompilerGenerated]
 	public static GillaFuseBox get_Instance() { }
 
 	public IReadOnlyList<GillaFuse> get_Yours() { }
@@ -130,7 +105,6 @@ public class GillaFuseBox : MonoBehaviour
 
 	private void Refresh() { }
 
-	[CompilerGenerated]
 	private static void set_Instance(GillaFuseBox value) { }
 
 	private void Show(Renderer r, bool on) { }

@@ -1,13 +1,9 @@
 namespace Unity.Collections.LowLevel.Unsafe;
 
-[DebuggerDisplay("Length = {Length}, Capacity = {Capacity}, IsCreated = {IsCreated}, IsEmpty = {IsEmpty}")]
-[DebuggerTypeProxy(typeof(UnsafeRingQueueDebugView`1))]
-[GenerateTestsForBurstCompatibility(GenericTypeArguments = new IL2CPP_TYPE_IL2CPP_TYPE_INDEX[] {typeof(int)})]
-public struct UnsafeRingQueue`1 : Func<Exception, bool>, T
+public struct UnsafeRingQueue`1 : T, List<GillaDoor>
 {
 	public const int MaxCapacity = null; //Field offset: 0x0
-	[NativeDisableUnsafePtrRestriction]
-	public T* Ptr; //Field offset: 0x0
+	public TKey* Ptr; //Field offset: 0x0
 	public AllocatorHandle Allocator; //Field offset: 0x0
 	internal readonly int m_Capacity; //Field offset: 0x0
 	internal int m_Filled; //Field offset: 0x0
@@ -16,71 +12,59 @@ public struct UnsafeRingQueue`1 : Func<Exception, bool>, T
 
 	public int Capacity
 	{
-		[IsReadOnly]
 		 get { } //Length: 8
 	}
 
 	public bool IsCreated
 	{
-		[IsReadOnly]
 		 get { } //Length: 16
 	}
 
 	public bool IsEmpty
 	{
-		[IsReadOnly]
 		 get { } //Length: 16
 	}
 
 	public int Length
 	{
-		[IsReadOnly]
 		 get { } //Length: 8
 	}
 
-	public UnsafeRingQueue`1(T* ptr, int capacity) { }
+	public UnsafeRingQueue`1(TKey* ptr, int capacity) { }
 
 	public UnsafeRingQueue`1(int capacity, AllocatorHandle allocator, NativeArrayOptions options = null) { }
 
-	internal static UnsafeRingQueue<T>* Alloc(AllocatorHandle allocator) { }
+	internal static UnsafeRingQueue<TKey>* Alloc(AllocatorHandle allocator) { }
 
-	public T Dequeue() { }
+	public TKey Dequeue() { }
 
 	public JobHandle Dispose(JobHandle inputDeps) { }
 
 	public void Dispose() { }
 
-	public void Enqueue(T value) { }
+	public void Enqueue(TKey value) { }
 
-	internal static void Free(UnsafeRingQueue<T>* data) { }
+	internal static void Free(UnsafeRingQueue<TKey>* data) { }
 
-	[IsReadOnly]
 	public int get_Capacity() { }
 
-	[IsReadOnly]
 	public bool get_IsCreated() { }
 
-	[IsReadOnly]
 	public bool get_IsEmpty() { }
 
-	[IsReadOnly]
 	public int get_Length() { }
 
-	[Conditional("ENABLE_UNITY_COLLECTIONS_CHECKS")]
-	[Conditional("UNITY_DOTS_DEBUG")]
 	private static void ThrowQueueEmpty() { }
 
-	[Conditional("ENABLE_UNITY_COLLECTIONS_CHECKS")]
-	[Conditional("UNITY_DOTS_DEBUG")]
 	private static void ThrowQueueFull() { }
 
-	public bool TryDequeue(out T item) { }
+	public bool TryDequeue(out TKey item) { }
 
-	private bool TryDequeueInternal(out T item) { }
+	private bool TryDequeueInternal(out TKey item) { }
 
-	public bool TryEnqueue(T value) { }
+	public bool TryEnqueue(TKey value) { }
 
-	private bool TryEnqueueInternal(T value) { }
+	private bool TryEnqueueInternal(TKey value) { }
 
 }
 

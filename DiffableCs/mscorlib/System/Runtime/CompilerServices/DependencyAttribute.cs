@@ -1,6 +1,5 @@
 namespace System.Runtime.CompilerServices;
 
-[AttributeUsage(1, AllowMultiple = True)]
 public sealed class DependencyAttribute : Attribute
 {
 	private string dependentAssembly; //Field offset: 0x10

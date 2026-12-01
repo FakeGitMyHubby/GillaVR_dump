@@ -1,6 +1,5 @@
 namespace UnityEngine.UIElements.StyleSheets;
 
-[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIBuilderModule"})]
 internal class StylePropertyReader
 {
 	public enum Unit : int
@@ -22,73 +21,53 @@ internal class StylePropertyReader
 	private StyleVariableResolver m_Resolver; //Field offset: 0x20
 	private StyleSheet m_Sheet; //Field offset: 0x28
 	private StyleProperty[] m_Properties; //Field offset: 0x30
-	[CompilerGenerated]
 	private int <m_CurrentValueIndex>k__BackingField; //Field offset: 0x38
 	private int m_CurrentPropertyIndex; //Field offset: 0x3C
-	[CompilerGenerated]
 	private StyleProperty <property>k__BackingField; //Field offset: 0x40
-	[CompilerGenerated]
 	private StylePropertyId <propertyId>k__BackingField; //Field offset: 0x48
-	[CompilerGenerated]
 	private int <valueCount>k__BackingField; //Field offset: 0x4C
-	[CompilerGenerated]
 	private float <dpiScaling>k__BackingField; //Field offset: 0x50
 
 	public float dpiScaling
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		private set { } //Length: 8
 	}
 
 	private int m_CurrentValueIndex
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		 set { } //Length: 8
 	}
 
 	public StyleProperty property
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		private set { } //Length: 8
 	}
 
 	public StylePropertyId propertyId
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		private set { } //Length: 8
 	}
 
 	public int valueCount
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		private set { } //Length: 8
 	}
 
 	public StylePropertyReader() { }
 
-	[CompilerGenerated]
 	public float get_dpiScaling() { }
 
-	[CompilerGenerated]
 	private int get_m_CurrentValueIndex() { }
 
-	[CompilerGenerated]
 	public StyleProperty get_property() { }
 
-	[CompilerGenerated]
 	public StylePropertyId get_propertyId() { }
 
-	[CompilerGenerated]
 	public int get_valueCount() { }
 
 	public StylePropertyValue GetValue(int index) { }
@@ -187,19 +166,14 @@ internal class StylePropertyReader
 
 	public Translate ReadTranslate(int index) { }
 
-	[CompilerGenerated]
 	private void set_dpiScaling(float value) { }
 
-	[CompilerGenerated]
 	private void set_m_CurrentValueIndex(int value) { }
 
-	[CompilerGenerated]
 	private void set_property(StyleProperty value) { }
 
-	[CompilerGenerated]
 	private void set_propertyId(StylePropertyId value) { }
 
-	[CompilerGenerated]
 	private void set_valueCount(int value) { }
 
 	public void SetContext(StyleSheet sheet, StyleComplexSelector selector, StyleVariableContext varContext, float dpiScaling = null) { }
@@ -208,7 +182,6 @@ internal class StylePropertyReader
 
 	public void SetInlineContext(StyleSheet sheet, StyleProperty[] properties, StyleVariableContext varContext, float dpiScaling = null) { }
 
-	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIBuilderModule"})]
 	internal static bool TryGetImageSourceFromValue(StylePropertyValue propertyValue, float dpiScaling, out ImageSource source) { }
 
 	private static bool TryReadEnum(StyleEnumType enumType, StylePropertyValue value, out int intValue) { }

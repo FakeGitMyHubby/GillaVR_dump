@@ -1,7 +1,6 @@
 namespace System.Collections.Generic;
 
-[DefaultMember("Item")]
-public interface IList`1 : T, T, T
+public interface IList`1 : IEnumerable<CultureInfo>, T, IEnumerable<DataMember>
 {
 
 	public T Item

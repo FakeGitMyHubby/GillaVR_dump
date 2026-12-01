@@ -1,6 +1,6 @@
 namespace UnityEngine.InputSystem.Utilities;
 
-public struct InternedString : Action<TEvent>, T
+public struct InternedString : T, IList<IDataNode>
 {
 	private readonly string m_StringOriginalCase; //Field offset: 0x0
 	private readonly string m_StringLowerCase; //Field offset: 0x8

@@ -1,6 +1,5 @@
 namespace System.Runtime.Remoting;
 
-[ComVisible(True)]
 public class TypeEntry
 {
 	private string assembly_name; //Field offset: 0x10

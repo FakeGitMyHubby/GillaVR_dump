@@ -2,8 +2,7 @@ namespace TMPro.SpriteAssetUtilities;
 
 public class TexturePacker_JsonArray
 {
-	[CompilerGenerated]
-	private sealed class <DelayedMaterialRebuild>d__19 : T, Func<Ratio, Ratio, bool>, T
+	private sealed class <DelayedMaterialRebuild>d__19 : List<LayoutManager>, T, List<LeaderboardDefinition>
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -11,31 +10,24 @@ public class TexturePacker_JsonArray
 
 		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
-			[DebuggerHidden]
 			 get { } //Length: 8
 		}
 
 		private object System.Collections.IEnumerator.Current
 		{
-			[DebuggerHidden]
 			 get { } //Length: 8
 		}
 
-		[DebuggerHidden]
 		public <DelayedMaterialRebuild>d__19(int <>1__state) { }
 
 		private bool MoveNext() { }
 
-		[DebuggerHidden]
 		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
-		[DebuggerHidden]
 		private object System.Collections.IEnumerator.get_Current() { }
 
-		[DebuggerHidden]
 		private void System.Collections.IEnumerator.Reset() { }
 
-		[DebuggerHidden]
 		private void System.IDisposable.Dispose() { }
 
 	}

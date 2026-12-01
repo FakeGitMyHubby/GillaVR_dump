@@ -1,6 +1,5 @@
 namespace UnityEngine.ProBuilder;
 
-[Flags]
 public enum CullingMode : int
 {
 	None = null,

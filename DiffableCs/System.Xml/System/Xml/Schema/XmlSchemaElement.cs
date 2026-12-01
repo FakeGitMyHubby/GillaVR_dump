@@ -24,30 +24,22 @@ public class XmlSchemaElement : XmlSchemaParticle
 	private XmlSchemaObjectCollection constraints; //Field offset: 0xD8
 	private SchemaElementDecl elementDecl; //Field offset: 0xE0
 
-	[DefaultValue(256)]
-	[XmlAttribute("block")]
 	public XmlSchemaDerivationMethod Block
 	{
 		 get { } //Length: 8
 		 set { } //Length: 8
 	}
 
-	[XmlIgnore]
 	public XmlSchemaDerivationMethod BlockResolved
 	{
 		 get { } //Length: 8
 	}
 
-	[XmlElement("key", typeof(XmlSchemaKey))]
-	[XmlElement("keyref", typeof(XmlSchemaKeyref))]
-	[XmlElement("unique", typeof(XmlSchemaUnique))]
 	public XmlSchemaObjectCollection Constraints
 	{
 		 get { } //Length: 112
 	}
 
-	[DefaultValue(null)]
-	[XmlAttribute("default")]
 	public string DefaultValue
 	{
 		 get { } //Length: 8
@@ -60,43 +52,34 @@ public class XmlSchemaElement : XmlSchemaParticle
 		 set { } //Length: 8
 	}
 
-	[XmlIgnore]
 	public XmlSchemaType ElementSchemaType
 	{
 		 get { } //Length: 8
 	}
 
-	[DefaultValue(256)]
-	[XmlAttribute("final")]
 	public XmlSchemaDerivationMethod Final
 	{
 		 get { } //Length: 8
 		 set { } //Length: 8
 	}
 
-	[XmlIgnore]
 	public XmlSchemaDerivationMethod FinalResolved
 	{
 		 get { } //Length: 8
 	}
 
-	[DefaultValue(null)]
-	[XmlAttribute("fixed")]
 	public string FixedValue
 	{
 		 get { } //Length: 8
 		 set { } //Length: 8
 	}
 
-	[DefaultValue(0)]
-	[XmlAttribute("form")]
 	public XmlSchemaForm Form
 	{
 		 get { } //Length: 8
 		 set { } //Length: 8
 	}
 
-	[XmlIgnore]
 	internal bool HasAbstractAttribute
 	{
 		 get { } //Length: 8
@@ -107,14 +90,11 @@ public class XmlSchemaElement : XmlSchemaParticle
 		 get { } //Length: 36
 	}
 
-	[XmlIgnore]
 	internal bool HasNillableAttribute
 	{
 		 get { } //Length: 8
 	}
 
-	[DefaultValue(False)]
-	[XmlAttribute("abstract")]
 	public bool IsAbstract
 	{
 		 get { } //Length: 8
@@ -127,64 +107,52 @@ public class XmlSchemaElement : XmlSchemaParticle
 		 set { } //Length: 8
 	}
 
-	[DefaultValue(False)]
-	[XmlAttribute("nillable")]
 	public bool IsNillable
 	{
 		 get { } //Length: 8
 		 set { } //Length: 16
 	}
 
-	[DefaultValue(null)]
-	[XmlAttribute("name")]
 	public string Name
 	{
 		 get { } //Length: 8
 		 set { } //Length: 8
 	}
 
-	[XmlIgnore]
 	internal override string NameAttribute
 	{
 		 get { } //Length: 8
 		 set { } //Length: 8
 	}
 
-	[XmlIgnore]
 	internal override string NameString
 	{
 		 get { } //Length: 28
 	}
 
-	[XmlIgnore]
 	public XmlQualifiedName QualifiedName
 	{
 		 get { } //Length: 8
 	}
 
-	[XmlAttribute("ref")]
 	public XmlQualifiedName RefName
 	{
 		 get { } //Length: 8
 		 set { } //Length: 160
 	}
 
-	[XmlElement("simpleType", typeof(XmlSchemaSimpleType))]
-	[XmlElement("complexType", typeof(XmlSchemaComplexType))]
 	public XmlSchemaType SchemaType
 	{
 		 get { } //Length: 8
 		 set { } //Length: 8
 	}
 
-	[XmlAttribute("type")]
 	public XmlQualifiedName SchemaTypeName
 	{
 		 get { } //Length: 8
 		 set { } //Length: 160
 	}
 
-	[XmlAttribute("substitutionGroup")]
 	public XmlQualifiedName SubstitutionGroup
 	{
 		 get { } //Length: 8

@@ -2,15 +2,11 @@ namespace TMPro;
 
 public class TMP_TextElement
 {
-	[SerializeField]
 	internal TextElementType m_ElementType; //Field offset: 0x10
-	[SerializeField]
 	internal uint m_Unicode; //Field offset: 0x14
 	internal TMP_Asset m_TextAsset; //Field offset: 0x18
 	internal Glyph m_Glyph; //Field offset: 0x20
-	[SerializeField]
 	internal uint m_GlyphIndex; //Field offset: 0x28
-	[SerializeField]
 	internal float m_Scale; //Field offset: 0x2C
 
 	public TextElementType elementType

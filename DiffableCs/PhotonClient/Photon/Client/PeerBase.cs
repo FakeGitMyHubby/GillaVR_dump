@@ -2,7 +2,6 @@ namespace Photon.Client;
 
 public abstract class PeerBase
 {
-	[CompilerGenerated]
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
@@ -19,7 +18,6 @@ public abstract class PeerBase
 
 	}
 
-	[CompilerGenerated]
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
@@ -34,7 +32,6 @@ public abstract class PeerBase
 
 	}
 
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass128_0
 	{
 		public PeerBase <>4__this; //Field offset: 0x10
@@ -73,11 +70,7 @@ public abstract class PeerBase
 	public Protocol SerializationProtocol; //Field offset: 0x18
 	internal ConnectionProtocol usedTransportProtocol; //Field offset: 0x20
 	internal PhotonSocket PhotonSocket; //Field offset: 0x28
-	[CompilerGenerated]
-	[DebuggerBrowsable(0)]
 	private string <ServerAddress>k__BackingField; //Field offset: 0x30
-	[CompilerGenerated]
-	[DebuggerBrowsable(0)]
 	private string <ProxyServerAddress>k__BackingField; //Field offset: 0x38
 	private int peerConnectionStateField; //Field offset: 0x40
 	internal int ByteCountLastOperation; //Field offset: 0x44
@@ -110,17 +103,9 @@ public abstract class PeerBase
 	internal bool ApplicationIsInitialized; //Field offset: 0xD8
 	internal bool isEncryptionAvailable; //Field offset: 0xD9
 	private ushort serverFeatureFlags; //Field offset: 0xDA
-	[CompilerGenerated]
-	[DebuggerBrowsable(0)]
 	private bool <serverFeatureFlagsAvailable>k__BackingField; //Field offset: 0xDC
-	[CompilerGenerated]
-	[DebuggerBrowsable(0)]
 	private bool <serverFeatureAck2Available>k__BackingField; //Field offset: 0xDD
-	[CompilerGenerated]
-	[DebuggerBrowsable(0)]
 	private bool <serverFeatureSyncReliableQueue>k__BackingField; //Field offset: 0xDE
-	[CompilerGenerated]
-	[DebuggerBrowsable(0)]
 	private ushort <ServerMaxQueueableReliableCommands>k__BackingField; //Field offset: 0xE0
 	internal byte[] messageHeader; //Field offset: 0xE8
 	private int prepareWebSocketUrlCount; //Field offset: 0xF0
@@ -183,9 +168,7 @@ public abstract class PeerBase
 
 	public string ProxyServerAddress
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		internal set { } //Length: 8
 	}
 
@@ -206,17 +189,13 @@ public abstract class PeerBase
 
 	public string ServerAddress
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		internal set { } //Length: 8
 	}
 
 	internal bool serverFeatureAck2Available
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		private set { } //Length: 8
 	}
 
@@ -228,25 +207,19 @@ public abstract class PeerBase
 
 	internal bool serverFeatureFlagsAvailable
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		private set { } //Length: 8
 	}
 
 	internal bool serverFeatureSyncReliableQueue
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		private set { } //Length: 8
 	}
 
 	public ushort ServerMaxQueueableReliableCommands
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		internal set { } //Length: 8
 	}
 
@@ -269,7 +242,6 @@ public abstract class PeerBase
 
 	protected PeerBase() { }
 
-	[CompilerGenerated]
 	private void <DeserializeMessageAndCallback>b__121_0() { }
 
 	internal abstract bool Connect(string serverAddress, string proxyServerAddress, string appID, object photonToken) { }
@@ -314,7 +286,6 @@ public abstract class PeerBase
 
 	internal int get_PingInterval() { }
 
-	[CompilerGenerated]
 	public string get_ProxyServerAddress() { }
 
 	internal abstract int get_QueuedIncomingCommandsCount() { }
@@ -323,21 +294,16 @@ public abstract class PeerBase
 
 	internal string get_rttVarString() { }
 
-	[CompilerGenerated]
 	public string get_ServerAddress() { }
 
-	[CompilerGenerated]
 	internal bool get_serverFeatureAck2Available() { }
 
 	public ushort get_ServerFeatureFlags() { }
 
-	[CompilerGenerated]
 	internal bool get_serverFeatureFlagsAvailable() { }
 
-	[CompilerGenerated]
 	internal bool get_serverFeatureSyncReliableQueue() { }
 
-	[CompilerGenerated]
 	public ushort get_ServerMaxQueueableReliableCommands() { }
 
 	internal TrafficStats get_Stats() { }
@@ -362,7 +328,6 @@ public abstract class PeerBase
 
 	protected internal void NetworkSimRun() { }
 
-	[Obsolete("This callback is no longer required by PhotonSocket implementations.")]
 	public void OnConnect() { }
 
 	internal void OnInitResponse() { }
@@ -387,24 +352,18 @@ public abstract class PeerBase
 
 	internal void set_peerConnectionState(ConnectionStateValue value) { }
 
-	[CompilerGenerated]
 	internal void set_ProxyServerAddress(string value) { }
 
-	[CompilerGenerated]
 	internal void set_ServerAddress(string value) { }
 
-	[CompilerGenerated]
 	private void set_serverFeatureAck2Available(bool value) { }
 
 	internal void set_ServerFeatureFlags(ushort value) { }
 
-	[CompilerGenerated]
 	private void set_serverFeatureFlagsAvailable(bool value) { }
 
-	[CompilerGenerated]
 	private void set_serverFeatureSyncReliableQueue(bool value) { }
 
-	[CompilerGenerated]
 	internal void set_ServerMaxQueueableReliableCommands(ushort value) { }
 
 	internal abstract void SimulateTimeoutDisconnect(bool queueStatusChangeCallback = null) { }

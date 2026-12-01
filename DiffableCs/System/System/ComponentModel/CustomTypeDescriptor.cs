@@ -1,6 +1,6 @@
 namespace System.ComponentModel;
 
-public abstract class CustomTypeDescriptor : TValue
+public abstract class CustomTypeDescriptor : IEqualityComparer<PlayerRef>
 {
 	private readonly ICustomTypeDescriptor _parent; //Field offset: 0x10
 

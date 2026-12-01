@@ -1,8 +1,6 @@
 namespace System;
 
-[CLSCompliant(False)]
-[IsReadOnly]
-public struct uint : T, TKey, T, BaseType, T, K
+public struct uint : T, ICollectionPropertyBagAccept<TSet>, T, ICollectionPropertyBagAccept<HashSet<TKey>>, T, ICollectionPropertyBag<TSet, KeyValuePair<TElement, TDictionary>>
 {
 	private readonly uint m_value; //Field offset: 0x0
 
@@ -12,23 +10,18 @@ public struct uint : T, TKey, T, BaseType, T, K
 
 	public override bool Equals(object obj) { }
 
-	[NonVersionable]
 	public bool Equals(uint obj) { }
 
 	public override int GetHashCode() { }
 
 	public TypeCode GetTypeCode() { }
 
-	[CLSCompliant(False)]
 	public static uint Parse(string s) { }
 
-	[CLSCompliant(False)]
 	public static uint Parse(string s, IFormatProvider provider) { }
 
-	[CLSCompliant(False)]
 	public static uint Parse(string s, NumberStyles style, IFormatProvider provider) { }
 
-	[CLSCompliant(False)]
 	public static uint Parse(ReadOnlySpan<char> s, NumberStyles style = null, IFormatProvider provider = null) { }
 
 	private bool System.IConvertible.ToBoolean(IFormatProvider provider) { }
@@ -69,10 +62,8 @@ public struct uint : T, TKey, T, BaseType, T, K
 
 	public bool TryFormat(Span<char> destination, out int charsWritten, ReadOnlySpan<char> format = null, IFormatProvider provider = null) { }
 
-	[CLSCompliant(False)]
 	public static bool TryParse(string s, NumberStyles style, IFormatProvider provider, out uint result) { }
 
-	[CLSCompliant(False)]
 	public static bool TryParse(string s, out uint result) { }
 
 }

@@ -1,6 +1,6 @@
 namespace Fusion.LagCompensation;
 
-public abstract class Query : T
+public abstract class Query : InvokableCall<T3>
 {
 	public QueryTriggerInteraction TriggerInteraction; //Field offset: 0x10
 	public HitOptions Options; //Field offset: 0x14

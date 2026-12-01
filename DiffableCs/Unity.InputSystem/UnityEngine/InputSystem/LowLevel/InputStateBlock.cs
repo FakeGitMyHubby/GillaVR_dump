@@ -42,12 +42,9 @@ public struct InputStateBlock
 	public static readonly FourCC FormatVector2Byte; //Field offset: 0x48
 	public static readonly FourCC FormatVector3Byte; //Field offset: 0x4C
 	public static readonly FourCC FormatPose; //Field offset: 0x50
-	[CompilerGenerated]
 	private FourCC <format>k__BackingField; //Field offset: 0x0
 	internal uint m_ByteOffset; //Field offset: 0x4
-	[CompilerGenerated]
 	private uint <bitOffset>k__BackingField; //Field offset: 0x8
-	[CompilerGenerated]
 	private uint <sizeInBits>k__BackingField; //Field offset: 0xC
 
 	internal uint alignedSizeInBytes
@@ -57,10 +54,7 @@ public struct InputStateBlock
 
 	public uint bitOffset
 	{
-		[CompilerGenerated]
-		[IsReadOnly]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		 set { } //Length: 8
 	}
 
@@ -82,19 +76,13 @@ public struct InputStateBlock
 
 	public FourCC format
 	{
-		[CompilerGenerated]
-		[IsReadOnly]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		 set { } //Length: 8
 	}
 
 	public uint sizeInBits
 	{
-		[CompilerGenerated]
-		[IsReadOnly]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		 set { } //Length: 8
 	}
 
@@ -106,8 +94,6 @@ public struct InputStateBlock
 
 	internal uint get_alignedSizeInBytes() { }
 
-	[CompilerGenerated]
-	[IsReadOnly]
 	public uint get_bitOffset() { }
 
 	public uint get_byteOffset() { }
@@ -116,12 +102,8 @@ public struct InputStateBlock
 
 	internal uint get_effectiveByteOffset() { }
 
-	[CompilerGenerated]
-	[IsReadOnly]
 	public FourCC get_format() { }
 
-	[CompilerGenerated]
-	[IsReadOnly]
 	public uint get_sizeInBits() { }
 
 	public static FourCC GetPrimitiveFormatFromType(Type type) { }
@@ -134,15 +116,12 @@ public struct InputStateBlock
 
 	public int ReadInt(void* statePtr) { }
 
-	[CompilerGenerated]
 	public void set_bitOffset(uint value) { }
 
 	public void set_byteOffset(uint value) { }
 
-	[CompilerGenerated]
 	public void set_format(FourCC value) { }
 
-	[CompilerGenerated]
 	public void set_sizeInBits(uint value) { }
 
 	public void Write(void* statePtr, PrimitiveValue value) { }

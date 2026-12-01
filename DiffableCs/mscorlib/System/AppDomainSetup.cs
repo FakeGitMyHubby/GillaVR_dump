@@ -1,7 +1,5 @@
 namespace System;
 
-[ClassInterface(0)]
-[ComVisible(True)]
 public sealed class AppDomainSetup
 {
 	private string application_base; //Field offset: 0x10
@@ -29,7 +27,6 @@ public sealed class AppDomainSetup
 	private string manager_assembly; //Field offset: 0xA8
 	private string manager_type; //Field offset: 0xB0
 	private string[] partial_visible_assemblies; //Field offset: 0xB8
-	[CompilerGenerated]
 	private string <TargetFrameworkName>k__BackingField; //Field offset: 0xC0
 
 	public AppDomainSetup() { }

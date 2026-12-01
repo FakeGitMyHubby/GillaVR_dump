@@ -1,18 +1,22 @@
 //Type is in global namespace
 
-[RequireComponent(typeof(AudioSource))]
 public class VoiceBoost : MonoBehaviour
 {
-	private const float Knee = null; //Field offset: 0x0
-	[Range(1, 6)]
-	[Tooltip("How many times louder: 2.5 is about +8 dB, 4 about +12 dB.")]
 	public float gain; //Field offset: 0x20
+	private float envelope; //Field offset: 0x24
+	private float release; //Field offset: 0x28
 
 	public VoiceBoost() { }
 
 	private void OnAudioFilterRead(float[] data, int channels) { }
 
+	private void OnDisable() { }
+
 	private void OnEnable() { }
+
+	private void RateChanged(bool deviceWasChanged) { }
+
+	public static float Release(int rate) { }
 
 }
 

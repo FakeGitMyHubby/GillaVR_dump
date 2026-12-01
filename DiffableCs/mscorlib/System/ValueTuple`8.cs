@@ -1,28 +1,28 @@
 namespace System;
 
-public struct ValueTuple`8 : T, T, T, T, T, T1, T
+public struct ValueTuple`8 : T, IComparable<FixedList4096Bytes<T>>, T, IComparable<FixedList512Bytes<T>>, T, IComparable<FixedList512Bytes<T>>, T
 {
-	public T1 Item1; //Field offset: 0x0
-	public T2 Item2; //Field offset: 0x0
-	public T3 Item3; //Field offset: 0x0
-	public T4 Item4; //Field offset: 0x0
-	public T5 Item5; //Field offset: 0x0
-	public T6 Item6; //Field offset: 0x0
-	public T7 Item7; //Field offset: 0x0
-	public TRest Rest; //Field offset: 0x0
+	public T5 Item1; //Field offset: 0x0
+	public T6 Item2; //Field offset: 0x0
+	public T1 Item3; //Field offset: 0x0
+	public T2 Item4; //Field offset: 0x0
+	public T3 Item5; //Field offset: 0x0
+	public T4 Item6; //Field offset: 0x0
+	public T5 Item7; //Field offset: 0x0
+	public T6 Rest; //Field offset: 0x0
 
 	private int System.Runtime.CompilerServices.ITuple.Length
 	{
-		 get { } //Length: 228
+		 get { } //Length: 432
 	}
 
-	public ValueTuple`8(T1 item1, T2 item2, T3 item3, T4 item4, T5 item5, T6 item6, T7 item7, TRest rest) { }
+	public ValueTuple`8(T5 item1, T6 item2, T1 item3, T2 item4, T3 item5, T4 item6, T5 item7, T6 rest) { }
 
-	public int CompareTo(ValueTuple<T1, T2, T3, T4, T5, T6, T7, TRest> other) { }
+	public int CompareTo(ValueTuple<T5, T6, T1, T2, T3, T4, T5, T6> other) { }
 
 	public override bool Equals(object obj) { }
 
-	public bool Equals(ValueTuple<T1, T2, T3, T4, T5, T6, T7, TRest> other) { }
+	public bool Equals(ValueTuple<T5, T6, T1, T2, T3, T4, T5, T6> other) { }
 
 	public override int GetHashCode() { }
 

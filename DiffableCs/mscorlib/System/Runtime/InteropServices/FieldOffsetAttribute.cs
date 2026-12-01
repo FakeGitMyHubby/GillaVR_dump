@@ -1,7 +1,5 @@
 namespace System.Runtime.InteropServices;
 
-[AttributeUsage(256, Inherited = False)]
-[ComVisible(True)]
 public sealed class FieldOffsetAttribute : Attribute
 {
 	internal int _val; //Field offset: 0x10

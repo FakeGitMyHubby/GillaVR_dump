@@ -1,6 +1,5 @@
 namespace UnityEngine.Rendering;
 
-[AttributeUsage(256)]
 public class SurfaceDataAttributes : Attribute
 {
 	public string[] displayNames; //Field offset: 0x10

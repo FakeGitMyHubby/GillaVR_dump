@@ -1,6 +1,6 @@
 namespace System.Xml;
 
-internal interface IDtdParserAdapterWithValidation : Action<AddSharedGroupMembersResult>
+internal interface IDtdParserAdapterWithValidation : T
 {
 
 	public bool DtdValidation

@@ -1,6 +1,5 @@
 namespace UnityEngine;
 
-[UsedByNativeCode]
 public enum ParticleSystemVertexStream : int
 {
 	Position = null,

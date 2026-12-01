@@ -1,12 +1,8 @@
 namespace System.Collections.Concurrent;
 
-[DebuggerDisplay("Count = {Count}")]
-[DebuggerTypeProxy(typeof(IDictionaryDebugView`2))]
-[DefaultMember("Item")]
-public class ConcurrentDictionary`2 : T, T, TKey, T, TKey, T, TKey, T
+public class ConcurrentDictionary`2 : IEnumerable<KeyValuePair<string, object>>, T, IEnumerable<KeyValuePair<string, string>>, T, IEnumerable<KeyValue<TKey, TValue>>, T, IEnumerable<KeyValuePair<string, JToken>>, T
 {
-	[CompilerGenerated]
-	private sealed class <Enumerate>d__28 : T, T, T
+	private sealed class <Enumerate>d__28 : IEnumerable<KVPair<TKey, TValue>>, T, IEnumerable<KVPair<TKey, TValue>>
 	{
 		private int <>1__state; //Field offset: 0x0
 		private T <>2__current; //Field offset: 0x0
@@ -22,36 +18,29 @@ public class ConcurrentDictionary`2 : T, T, TKey, T, TKey, T, TKey, T
 
 		private T System.Collections.Generic.IEnumerator<T>.Current
 		{
-			[DebuggerHidden]
 			 get { } //Length: 32
 		}
 
 		private object System.Collections.IEnumerator.Current
 		{
-			[DebuggerHidden]
 			 get { } //Length: 68
 		}
 
-		[DebuggerHidden]
 		public <Enumerate>d__28(int <>1__state) { }
 
 		private bool MoveNext() { }
 
-		[DebuggerHidden]
 		private T System.Collections.Generic.IEnumerator<T>.get_Current() { }
 
-		[DebuggerHidden]
 		private object System.Collections.IEnumerator.get_Current() { }
 
-		[DebuggerHidden]
 		private void System.Collections.IEnumerator.Reset() { }
 
-		[DebuggerHidden]
 		private void System.IDisposable.Dispose() { }
 
 	}
 
-	private sealed class DictionaryEnumerator : T, TValue
+	private sealed class DictionaryEnumerator : T, IEnumerable<KeyValuePair<object, object>>
 	{
 		private IEnumerator<KeyValuePair<TKey, TValue>> _enumerator; //Field offset: 0x0
 
@@ -104,11 +93,11 @@ public class ConcurrentDictionary`2 : T, T, TKey, T, TKey, T, TKey, T
 
 	private sealed class Tables
 	{
-		internal readonly Node<TKey, TValue>[] _buckets; //Field offset: 0x0
+		internal readonly Node<T, T>[] _buckets; //Field offset: 0x0
 		internal readonly object[] _locks; //Field offset: 0x0
 		internal int[] _countPerLock; //Field offset: 0x0
 
-		internal Tables(Node<TKey, TValue>[] buckets, object[] locks, int[] countPerLock) { }
+		internal Tables(Node<T, T>[] buckets, object[] locks, int[] countPerLock) { }
 
 	}
 
@@ -236,7 +225,6 @@ public class ConcurrentDictionary`2 : T, T, TKey, T, TKey, T, TKey, T
 
 	private int GetCountInternal() { }
 
-	[IteratorStateMachine(typeof(<GetEnumerator>d__35))]
 	public IEnumerator<KeyValuePair<TKey, TValue>> GetEnumerator() { }
 
 	private ReadOnlyCollection<TKey> GetKeys() { }
@@ -253,13 +241,10 @@ public class ConcurrentDictionary`2 : T, T, TKey, T, TKey, T, TKey, T
 
 	private static bool IsValueWriteAtomic() { }
 
-	[OnDeserialized]
 	private void OnDeserialized(StreamingContext context) { }
 
-	[OnSerialized]
 	private void OnSerialized(StreamingContext context) { }
 
-	[OnSerializing]
 	private void OnSerializing(StreamingContext context) { }
 
 	private void ReleaseLocks(int fromInclusive, int toExclusive) { }

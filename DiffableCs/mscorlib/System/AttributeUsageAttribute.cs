@@ -1,6 +1,5 @@
 namespace System;
 
-[AttributeUsage(4, Inherited = True)]
 public sealed class AttributeUsageAttribute : Attribute
 {
 	internal static AttributeUsageAttribute Default; //Field offset: 0x0

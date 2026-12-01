@@ -2,7 +2,6 @@ namespace UnityEngine.UIElements;
 
 public abstract class EventBase : T
 {
-	[CompilerGenerated]
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
@@ -15,8 +14,6 @@ public abstract class EventBase : T
 
 	}
 
-	[Flags]
-	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.GraphToolkitModule"})]
 	internal enum EventPropagation : int
 	{
 		None = null,
@@ -28,25 +25,16 @@ public abstract class EventBase : T
 
 	private static long s_LastTypeId; //Field offset: 0x0
 	private static ulong s_NextEventId; //Field offset: 0x8
-	[CompilerGenerated]
 	private readonly int <eventCategories>k__BackingField; //Field offset: 0x10
-	[CompilerGenerated]
 	private long <timestamp>k__BackingField; //Field offset: 0x18
-	[CompilerGenerated]
 	private ulong <eventId>k__BackingField; //Field offset: 0x20
-	[CompilerGenerated]
 	private ulong <triggerEventId>k__BackingField; //Field offset: 0x28
-	[CompilerGenerated]
 	private EventPropagation <propagation>k__BackingField; //Field offset: 0x30
-	[CompilerGenerated]
 	private LifeCycleStatus <lifeCycleStatus>k__BackingField; //Field offset: 0x34
-	[CompilerGenerated]
 	private VisualElement <elementTarget>k__BackingField; //Field offset: 0x38
-	[CompilerGenerated]
 	private PropagationPhase <propagationPhase>k__BackingField; //Field offset: 0x40
 	private IEventHandler m_CurrentTarget; //Field offset: 0x48
 	private Event m_ImguiEvent; //Field offset: 0x50
-	[CompilerGenerated]
 	private Vector2 <originalMousePosition>k__BackingField; //Field offset: 0x58
 
 	public bool bubbles
@@ -78,26 +66,20 @@ public abstract class EventBase : T
 		 set { } //Length: 32
 	}
 
-	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIBuilderModule", "UnityEditor.UIToolkitAuthoringModule"})]
 	internal VisualElement elementTarget
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		 set { } //Length: 8
 	}
 
 	internal int eventCategories
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
 	}
 
 	internal ulong eventId
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		private set { } //Length: 8
 	}
 
@@ -138,17 +120,13 @@ public abstract class EventBase : T
 
 	private LifeCycleStatus lifeCycleStatus
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		 set { } //Length: 8
 	}
 
 	public Vector2 originalMousePosition
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		private set { } //Length: 8
 	}
 
@@ -178,16 +156,12 @@ public abstract class EventBase : T
 
 	internal EventPropagation propagation
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
-		[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.GraphToolkitModule"})]
 		 set { } //Length: 8
 	}
 
 	internal PropagationPhase propagationPhase
 	{
-		[CompilerGenerated]
 		 set { } //Length: 8
 	}
 
@@ -199,9 +173,7 @@ public abstract class EventBase : T
 
 	public long timestamp
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		private set { } //Length: 8
 	}
 
@@ -213,7 +185,6 @@ public abstract class EventBase : T
 
 	private ulong triggerEventId
 	{
-		[CompilerGenerated]
 		 set { } //Length: 8
 	}
 
@@ -237,13 +208,10 @@ public abstract class EventBase : T
 
 	private bool get_dispatched() { }
 
-	[CompilerGenerated]
 	internal VisualElement get_elementTarget() { }
 
-	[CompilerGenerated]
 	internal int get_eventCategories() { }
 
-	[CompilerGenerated]
 	internal ulong get_eventId() { }
 
 	public virtual long get_eventTypeId() { }
@@ -258,10 +226,8 @@ public abstract class EventBase : T
 
 	public bool get_isPropagationStopped() { }
 
-	[CompilerGenerated]
 	private LifeCycleStatus get_lifeCycleStatus() { }
 
-	[CompilerGenerated]
 	public Vector2 get_originalMousePosition() { }
 
 	protected bool get_pooled() { }
@@ -272,12 +238,10 @@ public abstract class EventBase : T
 
 	internal bool get_propagateToIMGUI() { }
 
-	[CompilerGenerated]
 	internal EventPropagation get_propagation() { }
 
 	public IEventHandler get_target() { }
 
-	[CompilerGenerated]
 	public long get_timestamp() { }
 
 	public bool get_tricklesDown() { }
@@ -290,12 +254,10 @@ public abstract class EventBase : T
 
 	protected internal virtual void PostDispatch(IPanel panel) { }
 
-	[Obsolete("Override PostDispatch(IPanel panel) instead.")]
 	protected virtual void PostDispatch() { }
 
 	protected internal virtual void PreDispatch(IPanel panel) { }
 
-	[Obsolete("Override PreDispatch(IPanel panel) instead.")]
 	protected virtual void PreDispatch() { }
 
 	protected static long RegisterEventType() { }
@@ -308,10 +270,8 @@ public abstract class EventBase : T
 
 	private void set_dispatched(bool value) { }
 
-	[CompilerGenerated]
 	internal void set_elementTarget(VisualElement value) { }
 
-	[CompilerGenerated]
 	private void set_eventId(ulong value) { }
 
 	protected internal void set_ignoreDisabledElements(bool value) { }
@@ -324,10 +284,8 @@ public abstract class EventBase : T
 
 	private void set_isPropagationStopped(bool value) { }
 
-	[CompilerGenerated]
 	private void set_lifeCycleStatus(LifeCycleStatus value) { }
 
-	[CompilerGenerated]
 	private void set_originalMousePosition(Vector2 value) { }
 
 	protected void set_pooled(bool value) { }
@@ -338,21 +296,16 @@ public abstract class EventBase : T
 
 	internal void set_propagateToIMGUI(bool value) { }
 
-	[CompilerGenerated]
-	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.GraphToolkitModule"})]
 	internal void set_propagation(EventPropagation value) { }
 
-	[CompilerGenerated]
 	internal void set_propagationPhase(PropagationPhase value) { }
 
 	public void set_target(IEventHandler value) { }
 
-	[CompilerGenerated]
 	private void set_timestamp(long value) { }
 
 	protected void set_tricklesDown(bool value) { }
 
-	[CompilerGenerated]
 	private void set_triggerEventId(ulong value) { }
 
 	internal void SetTriggerEventId(ulong id) { }

@@ -1,7 +1,5 @@
 namespace UnityEngine.EventSystems;
 
-[AddComponentMenu("Event/Standalone Input Module")]
-[UGUIHelpURL("StandaloneInputModule")]
 public class StandaloneInputModule : PointerInputModule
 {
 	public class MouseButtonEventData
@@ -25,24 +23,14 @@ public class StandaloneInputModule : PointerInputModule
 	private Vector2 m_MousePosition; //Field offset: 0x80
 	private GameObject m_CurrentFocusedGameObject; //Field offset: 0x88
 	private readonly Dictionary<int, PointerEventData> m_InputPointerEvents; //Field offset: 0x90
-	[SerializeField]
 	private string m_HorizontalAxis; //Field offset: 0x98
-	[SerializeField]
 	private string m_VerticalAxis; //Field offset: 0xA0
-	[SerializeField]
 	private string m_SubmitButton; //Field offset: 0xA8
-	[SerializeField]
 	private string m_CancelButton; //Field offset: 0xB0
-	[SerializeField]
 	private float m_InputActionsPerSecond; //Field offset: 0xB8
-	[SerializeField]
 	private float m_RepeatDelay; //Field offset: 0xBC
-	[FormerlySerializedAs("m_AllowActivationOnMobileDevice")]
-	[HideInInspector]
-	[SerializeField]
 	private bool m_ForceModuleActive; //Field offset: 0xC0
 
-	[Obsolete("allowActivationOnMobileDevice has been deprecated. Use forceModuleActive instead (UnityUpgradable) -> forceModuleActive")]
 	public bool allowActivationOnMobileDevice
 	{
 		 get { } //Length: 8
@@ -55,7 +43,6 @@ public class StandaloneInputModule : PointerInputModule
 		 set { } //Length: 8
 	}
 
-	[Obsolete("forceModuleActive has been deprecated. There is no need to force the module awake as StandaloneInputModule works for all platforms")]
 	public bool forceModuleActive
 	{
 		 get { } //Length: 8
@@ -74,7 +61,6 @@ public class StandaloneInputModule : PointerInputModule
 		 set { } //Length: 8
 	}
 
-	[Obsolete("Mode is no longer needed on input module as it handles both mouse and keyboard simultaneously.", False)]
 	public InputMode inputMode
 	{
 		 get { } //Length: 8
@@ -104,7 +90,6 @@ public class StandaloneInputModule : PointerInputModule
 
 	public override void DeactivateModule() { }
 
-	[Obsolete("This method is no longer checked, overriding it with return true does nothing!")]
 	protected virtual bool ForceAutoSelect() { }
 
 	public bool get_allowActivationOnMobileDevice() { }

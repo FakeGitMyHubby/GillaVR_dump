@@ -1,6 +1,5 @@
 namespace System.Configuration;
 
-[AttributeUsage(132)]
 public sealed class SpecialSettingAttribute : Attribute
 {
 

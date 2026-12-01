@@ -1,6 +1,5 @@
 namespace UnityEngine.TextCore.Text;
 
-[DebuggerDisplay("Item count = {m_Count}")]
 internal struct TextProcessingStack`1
 {
 	public T[] itemStack; //Field offset: 0x0

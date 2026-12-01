@@ -1,6 +1,6 @@
 namespace Fusion;
 
-public interface INetworkRunnerCallbacks : Action<UnlinkKongregateAccountResult>
+public interface INetworkRunnerCallbacks : T
 {
 
 	public void OnConnectedToServer(NetworkRunner runner) { }
@@ -39,7 +39,6 @@ public interface INetworkRunnerCallbacks : Action<UnlinkKongregateAccountResult>
 
 	public void OnShutdown(NetworkRunner runner, ShutdownReason shutdownReason) { }
 
-	[Obsolete("No longer used")]
 	public void OnUserSimulationMessage(NetworkRunner runner, SimulationMessagePtr message) { }
 
 }

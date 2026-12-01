@@ -1,7 +1,6 @@
 namespace Fusion;
 
-[IsReadOnly]
-public struct MetaConstant93 : IEnumerable<JsonProperty>
+public struct MetaConstant93 : T
 {
 
 	public int ExpectedSize

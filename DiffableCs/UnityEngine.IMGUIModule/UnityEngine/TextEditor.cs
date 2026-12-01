@@ -19,7 +19,6 @@ public class TextEditor
 	public Vector2 scrollOffset; //Field offset: 0x48
 	private bool focus; //Field offset: 0x50
 	private string m_TextWithWhitespace; //Field offset: 0x58
-	[CompilerGenerated]
 	private Rect <position>k__BackingField; //Field offset: 0x60
 	public Vector2 graphicalCursorPos; //Field offset: 0x70
 	private Vector2 lastCursorPos; //Field offset: 0x78
@@ -51,9 +50,7 @@ public class TextEditor
 
 	public Rect position
 	{
-		[CompilerGenerated]
 		 get { } //Length: 12
-		[CompilerGenerated]
 		 set { } //Length: 12
 	}
 
@@ -79,7 +76,6 @@ public class TextEditor
 		 set { } //Length: 60
 	}
 
-	[RequiredByNativeCode]
 	public TextEditor() { }
 
 	public void DblClickSnap(DblClickSnapping snapping) { }
@@ -94,7 +90,6 @@ public class TextEditor
 
 	internal bool get_m_HasFocus() { }
 
-	[CompilerGenerated]
 	public Rect get_position() { }
 
 	public int get_selectIndex() { }
@@ -145,14 +140,12 @@ public class TextEditor
 
 	internal void set_m_HasFocus(bool value) { }
 
-	[CompilerGenerated]
 	public void set_position(Rect value) { }
 
 	public void set_text(string value) { }
 
 	internal void set_textWithWhitespace(string value) { }
 
-	[VisibleToOtherModules]
 	internal void UpdateScrollOffset() { }
 
 	public void UpdateScrollOffsetIfNeeded(Event evt) { }

@@ -1,7 +1,6 @@
 namespace Fusion;
 
-[AddComponentMenu("Fusion/Network Events")]
-public class NetworkEvents : Behaviour, Action<UnlinkGooglePlayGamesServicesAccountResult>, T
+public class NetworkEvents : Behaviour, T, IUnityValueSurrogate<T>
 {
 	public class ConnectFailedEvent
 	{

@@ -1,8 +1,8 @@
 namespace System;
 
-public abstract class Array : T, T, TProfilerType, T, TContainer, T
+public abstract class Array : IComparable<InstanceHandle>, T, IComparable<short>, T, IComparable<InternedString>, T
 {
-	private sealed class ArrayEnumerator : T, T
+	private sealed class ArrayEnumerator : IComparable<ValueTuple<T1, T2, T1>>, T
 	{
 		private Array _array; //Field offset: 0x10
 		private int _index; //Field offset: 0x18
@@ -25,11 +25,11 @@ public abstract class Array : T, T, TProfilerType, T, TContainer, T
 
 	}
 
-	internal class EmptyInternalEnumerator`1 : T, T, T
+	internal class EmptyInternalEnumerator`1 : T, IComparable<GPUComponentSet>, T
 	{
-		public static readonly EmptyInternalEnumerator<T> Value; //Field offset: 0x0
+		public static readonly EmptyInternalEnumerator<R> Value; //Field offset: 0x0
 
-		public T Current
+		public R Current
 		{
 			 get { } //Length: 72
 		}
@@ -45,7 +45,7 @@ public abstract class Array : T, T, TProfilerType, T, TContainer, T
 
 		public void Dispose() { }
 
-		public T get_Current() { }
+		public R get_Current() { }
 
 		public bool MoveNext() { }
 
@@ -55,12 +55,12 @@ public abstract class Array : T, T, TProfilerType, T, TContainer, T
 
 	}
 
-	internal struct InternalEnumerator`1 : T, T, T
+	internal struct InternalEnumerator`1 : IComparable<DiscreteTime>, T, IComparable<GPUComponentHandle>
 	{
 		private readonly Array array; //Field offset: 0x0
 		private int idx; //Field offset: 0x0
 
-		public T Current
+		public S Current
 		{
 			 get { } //Length: 196
 		}
@@ -74,7 +74,7 @@ public abstract class Array : T, T, TProfilerType, T, TContainer, T
 
 		public void Dispose() { }
 
-		public T get_Current() { }
+		public S get_Current() { }
 
 		public bool MoveNext() { }
 
@@ -84,8 +84,6 @@ public abstract class Array : T, T, TProfilerType, T, TContainer, T
 
 	}
 
-	[IsByRefLike]
-	[Obsolete("Types with embedded references are not supported in this version of your compiler.", True)]
 	internal struct NumberBuffer
 	{
 		private struct GuidResult
@@ -191,7 +189,6 @@ public abstract class Array : T, T, TProfilerType, T, TContainer, T
 
 	public int Length
 	{
-		[ReliabilityContract(3, 2)]
 		 get { } //Length: 96
 	}
 
@@ -202,7 +199,6 @@ public abstract class Array : T, T, TProfilerType, T, TContainer, T
 
 	public int Rank
 	{
-		[ReliabilityContract(3, 2)]
 		 get { } //Length: 4
 	}
 
@@ -229,7 +225,7 @@ public abstract class Array : T, T, TProfilerType, T, TContainer, T
 
 	private Array() { }
 
-	public static ReadOnlyCollection<T> AsReadOnly(T[] array) { }
+	public static ReadOnlyCollection<TRest> AsReadOnly(TRest[] array) { }
 
 	public static int BinarySearch(Array array, object value, IComparer comparer) { }
 
@@ -237,7 +233,7 @@ public abstract class Array : T, T, TProfilerType, T, TContainer, T
 
 	public static int BinarySearch(T[] array, T value, IComparer<T> comparer) { }
 
-	public static int BinarySearch(T[] array, T value) { }
+	public static int BinarySearch(TOutput[] array, TOutput value) { }
 
 	public static int BinarySearch(Array array, int index, int length, object value, IComparer comparer) { }
 
@@ -249,7 +245,6 @@ public abstract class Array : T, T, TProfilerType, T, TContainer, T
 
 	private static bool CanAssignArrayElement(Type source, Type target) { }
 
-	[ReliabilityContract(3, 2)]
 	public static void Clear(Array array, int index, int length) { }
 
 	private static void ClearInternal(Array a, int index, int count) { }
@@ -258,19 +253,16 @@ public abstract class Array : T, T, TProfilerType, T, TContainer, T
 
 	internal static int CombineHashCodes(int h1, int h2) { }
 
-	[ReliabilityContract(3, 2)]
 	public static void ConstrainedCopy(Array sourceArray, int sourceIndex, Array destinationArray, int destinationIndex, int length) { }
 
-	public static TOutput[] ConvertAll(TInput[] array, Converter<TInput, TOutput> converter) { }
+	public static T[] ConvertAll(T[] array, Converter<T, T> converter) { }
 
 	public static void Copy(Array sourceArray, Array destinationArray, long length) { }
 
 	public static void Copy(Array sourceArray, long sourceIndex, Array destinationArray, long destinationIndex, long length) { }
 
-	[ReliabilityContract(2, 1)]
 	public static void Copy(Array sourceArray, Array destinationArray, int length) { }
 
-	[ReliabilityContract(2, 1)]
 	public static void Copy(Array sourceArray, int sourceIndex, Array destinationArray, int destinationIndex, int length) { }
 
 	public void CopyTo(Array array, int index) { }
@@ -295,13 +287,13 @@ public abstract class Array : T, T, TProfilerType, T, TContainer, T
 
 	public static T[] Empty() { }
 
-	public static bool Exists(T[] array, Predicate<T> match) { }
+	public static bool Exists(TKey[] array, Predicate<TKey> match) { }
 
 	internal static bool FastCopy(Array source, int source_idx, Array dest, int dest_idx, int length) { }
 
 	public static void Fill(T[] array, T value, int startIndex, int count) { }
 
-	public static void Fill(T[] array, T value) { }
+	public static void Fill(TValue[] array, TValue value) { }
 
 	public static T Find(T[] array, Predicate<T> match) { }
 
@@ -321,7 +313,7 @@ public abstract class Array : T, T, TProfilerType, T, TContainer, T
 
 	public static int FindLastIndex(T[] array, int startIndex, int count, Predicate<T> match) { }
 
-	public static void ForEach(T[] array, Action<T> action) { }
+	public static void ForEach(TInput[] array, Action<TInput> action) { }
 
 	public bool get_IsFixedSize() { }
 
@@ -329,12 +321,10 @@ public abstract class Array : T, T, TProfilerType, T, TContainer, T
 
 	public bool get_IsSynchronized() { }
 
-	[ReliabilityContract(3, 2)]
 	public int get_Length() { }
 
 	public long get_LongLength() { }
 
-	[ReliabilityContract(3, 2)]
 	public int get_Rank() { }
 
 	public object get_SyncRoot() { }
@@ -347,7 +337,6 @@ public abstract class Array : T, T, TProfilerType, T, TContainer, T
 
 	public long GetLongLength(int dimension) { }
 
-	[ReliabilityContract(3, 2)]
 	public int GetLowerBound(int dimension) { }
 
 	private static int GetMedian(int low, int hi) { }
@@ -356,7 +345,6 @@ public abstract class Array : T, T, TProfilerType, T, TContainer, T
 
 	internal byte GetRawSzArrayData() { }
 
-	[ReliabilityContract(3, 2)]
 	public int GetUpperBound(int dimension) { }
 
 	public object GetValue(long index) { }
@@ -467,7 +455,7 @@ public abstract class Array : T, T, TProfilerType, T, TContainer, T
 
 	internal void SetValueImpl(object value, int pos) { }
 
-	public static void Sort(TKey[] keys, TValue[] items) { }
+	public static void Sort(T[] keys, T[] items) { }
 
 	public static void Sort(TKey[] keys, TValue[] items, int index, int length, IComparer<TKey> comparer) { }
 
@@ -541,7 +529,7 @@ public abstract class Array : T, T, TProfilerType, T, TContainer, T
 
 	internal static T UnsafeLoad(T[] array, int index) { }
 
-	internal static R UnsafeMov(S instance) { }
+	internal static T UnsafeMov(T instance) { }
 
 	internal static void UnsafeStore(T[] array, int index, T value) { }
 

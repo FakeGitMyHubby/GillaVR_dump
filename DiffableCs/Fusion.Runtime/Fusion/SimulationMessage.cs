@@ -1,6 +1,6 @@
 namespace Fusion;
 
-internal class SimulationMessage : Action<CallbackContext>
+internal class SimulationMessage : T
 {
 	public SimulationMessageHeader Header; //Field offset: 0x10
 	public int RefCount; //Field offset: 0x30

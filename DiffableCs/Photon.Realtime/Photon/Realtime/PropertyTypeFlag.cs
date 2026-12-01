@@ -1,6 +1,5 @@
 namespace Photon.Realtime;
 
-[Flags]
 public enum PropertyTypeFlag : byte
 {
 	None = null,

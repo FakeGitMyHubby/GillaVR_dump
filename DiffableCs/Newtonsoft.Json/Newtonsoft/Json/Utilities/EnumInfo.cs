@@ -1,7 +1,5 @@
 namespace Newtonsoft.Json.Utilities;
 
-[Nullable(0)]
-[NullableContext(1)]
 internal class EnumInfo
 {
 	public readonly bool IsFlags; //Field offset: 0x10

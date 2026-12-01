@@ -1,6 +1,5 @@
 namespace UnityEngine.Rendering;
 
-[DefaultMember("Item")]
 internal struct JaggedBitSpan
 {
 	private UnsafeList<UnsafeBitArray> m_Sections; //Field offset: 0x0

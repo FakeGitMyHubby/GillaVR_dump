@@ -3,12 +3,10 @@ namespace System;
 public sealed class ConsoleCancelEventArgs : EventArgs
 {
 	private readonly ConsoleSpecialKey _type; //Field offset: 0x10
-	[CompilerGenerated]
 	private bool <Cancel>k__BackingField; //Field offset: 0x14
 
 	public bool Cancel
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
 	}
 
@@ -16,7 +14,6 @@ public sealed class ConsoleCancelEventArgs : EventArgs
 
 	internal ConsoleCancelEventArgs() { }
 
-	[CompilerGenerated]
 	public bool get_Cancel() { }
 
 }

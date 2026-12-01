@@ -1,6 +1,6 @@
 namespace SouthPointe.Serialization.MessagePack;
 
-public class DynamicMapHandler : T
+public class DynamicMapHandler : PlayFabRequestEvent<LinkPSNAccountRequest>
 {
 	private static readonly object[] callbackParameters; //Field offset: 0x0
 	private readonly SerializationContext context; //Field offset: 0x10

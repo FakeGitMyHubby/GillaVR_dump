@@ -10,19 +10,16 @@ internal struct NetworkObjectHeaderSnapshotList
 
 	public int Count
 	{
-		[IsReadOnly]
 		 get { } //Length: 8
 	}
 
 	public NetworkObjectHeaderSnapshot Latest
 	{
-		[IsReadOnly]
 		 get { } //Length: 8
 	}
 
 	public NetworkObjectHeaderSnapshot Oldest
 	{
-		[IsReadOnly]
 		 get { } //Length: 8
 	}
 
@@ -34,13 +31,10 @@ internal struct NetworkObjectHeaderSnapshotList
 
 	public void AddLast(NetworkObjectHeaderSnapshot item) { }
 
-	[IsReadOnly]
 	public int get_Count() { }
 
-	[IsReadOnly]
 	public NetworkObjectHeaderSnapshot get_Latest() { }
 
-	[IsReadOnly]
 	public NetworkObjectHeaderSnapshot get_Oldest() { }
 
 	private bool IsInList(NetworkObjectHeaderSnapshot item) { }

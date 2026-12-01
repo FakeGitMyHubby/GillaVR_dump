@@ -1,46 +1,38 @@
 namespace System.Collections.Generic;
 
-[DebuggerDisplay("Count = {Count}")]
-[DebuggerTypeProxy(typeof(ICollectionDebugView`1))]
-public class LinkedList`1 : T3, T, T3, T, T3, T, T1
+public class LinkedList`1 : T, IEquatable<T>, T, IEquatable<T>, T, IEquatable<T>, T
 {
-	[DefaultMember("Item")]
-	public class KeysCollection : TEnumeratorKey, T
+	private sealed class Enumerator : T, IEquatable<T>, T
 	{
-		private NameObjectCollectionBase _coll; //Field offset: 0x10
+		private readonly T[] _array; //Field offset: 0x0
+		private T _current; //Field offset: 0x0
+		private int _index; //Field offset: 0x0
 
-		public int Count
-		{
-			 get { } //Length: 32
-		}
-
-		private bool System.Collections.ICollection.IsSynchronized
+		public T Current
 		{
 			 get { } //Length: 8
 		}
 
-		private object System.Collections.ICollection.SyncRoot
+		private object System.Collections.IEnumerator.Current
 		{
-			 get { } //Length: 164
+			 get { } //Length: 124
 		}
 
-		internal KeysCollection(NameObjectCollectionBase coll) { }
+		public Enumerator(T[] array) { }
 
-		internal KeysCollection() { }
+		public void Dispose() { }
 
-		public int get_Count() { }
+		public T get_Current() { }
 
-		public IEnumerator GetEnumerator() { }
+		public bool MoveNext() { }
 
-		private void System.Collections.ICollection.CopyTo(Array array, int index) { }
+		public void Reset() { }
 
-		private bool System.Collections.ICollection.get_IsSynchronized() { }
-
-		private object System.Collections.ICollection.get_SyncRoot() { }
+		private object System.Collections.IEnumerator.get_Current() { }
 
 	}
 
-	internal LinkedListNode<T> head; //Field offset: 0x0
+	internal LinkedListNode<TValue> head; //Field offset: 0x0
 	internal int count; //Field offset: 0x0
 	internal int version; //Field offset: 0x0
 	private object _syncRoot; //Field offset: 0x0
@@ -51,12 +43,12 @@ public class LinkedList`1 : T3, T, T3, T, T3, T, T1
 		 get { } //Length: 8
 	}
 
-	public LinkedListNode<T> First
+	public LinkedListNode<TValue> First
 	{
 		 get { } //Length: 8
 	}
 
-	public LinkedListNode<T> Last
+	public LinkedListNode<TValue> Last
 	{
 		 get { } //Length: 24
 	}
@@ -80,55 +72,55 @@ public class LinkedList`1 : T3, T, T3, T, T3, T, T1
 
 	protected LinkedList`1(SerializationInfo info, StreamingContext context) { }
 
-	public LinkedListNode<T> AddAfter(LinkedListNode<T> node, T value) { }
+	public LinkedListNode<TValue> AddAfter(LinkedListNode<TValue> node, TValue value) { }
 
-	public LinkedListNode<T> AddFirst(T value) { }
+	public LinkedListNode<TValue> AddFirst(TValue value) { }
 
-	public void AddFirst(LinkedListNode<T> node) { }
+	public void AddFirst(LinkedListNode<TValue> node) { }
 
-	public LinkedListNode<T> AddLast(T value) { }
+	public LinkedListNode<TValue> AddLast(TValue value) { }
 
-	public void AddLast(LinkedListNode<T> node) { }
+	public void AddLast(LinkedListNode<TValue> node) { }
 
 	public void Clear() { }
 
-	public bool Contains(T value) { }
+	public bool Contains(TValue value) { }
 
-	public void CopyTo(T[] array, int index) { }
+	public void CopyTo(TValue[] array, int index) { }
 
-	public LinkedListNode<T> Find(T value) { }
+	public LinkedListNode<TValue> Find(TValue value) { }
 
 	public int get_Count() { }
 
-	public LinkedListNode<T> get_First() { }
+	public LinkedListNode<TValue> get_First() { }
 
-	public LinkedListNode<T> get_Last() { }
+	public LinkedListNode<TValue> get_Last() { }
 
-	public Enumerator<T> GetEnumerator() { }
+	public Enumerator<TValue> GetEnumerator() { }
 
 	public virtual void GetObjectData(SerializationInfo info, StreamingContext context) { }
 
-	private void InternalInsertNodeBefore(LinkedListNode<T> node, LinkedListNode<T> newNode) { }
+	private void InternalInsertNodeBefore(LinkedListNode<TValue> node, LinkedListNode<TValue> newNode) { }
 
-	private void InternalInsertNodeToEmptyList(LinkedListNode<T> newNode) { }
+	private void InternalInsertNodeToEmptyList(LinkedListNode<TValue> newNode) { }
 
-	internal void InternalRemoveNode(LinkedListNode<T> node) { }
+	internal void InternalRemoveNode(LinkedListNode<TValue> node) { }
 
 	public virtual void OnDeserialization(object sender) { }
 
-	public bool Remove(T value) { }
+	public bool Remove(TValue value) { }
 
-	public void Remove(LinkedListNode<T> node) { }
+	public void Remove(LinkedListNode<TValue> node) { }
 
 	public void RemoveFirst() { }
 
 	public void RemoveLast() { }
 
-	private void System.Collections.Generic.ICollection<T>.Add(T value) { }
+	private void System.Collections.Generic.ICollection<T>.Add(TValue value) { }
 
 	private bool System.Collections.Generic.ICollection<T>.get_IsReadOnly() { }
 
-	private IEnumerator<T> System.Collections.Generic.IEnumerable<T>.GetEnumerator() { }
+	private IEnumerator<TValue> System.Collections.Generic.IEnumerable<T>.GetEnumerator() { }
 
 	private void System.Collections.ICollection.CopyTo(Array array, int index) { }
 
@@ -138,9 +130,9 @@ public class LinkedList`1 : T3, T, T3, T, T3, T, T1
 
 	private IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
 
-	internal void ValidateNewNode(LinkedListNode<T> node) { }
+	internal void ValidateNewNode(LinkedListNode<TValue> node) { }
 
-	internal void ValidateNode(LinkedListNode<T> node) { }
+	internal void ValidateNode(LinkedListNode<TValue> node) { }
 
 }
 

@@ -2,7 +2,6 @@ namespace UnityEngine.XR.OpenXR.Features.Interactions;
 
 public class ValveIndexControllerProfile : OpenXRInteractionFeature
 {
-	[CompilerGenerated]
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0

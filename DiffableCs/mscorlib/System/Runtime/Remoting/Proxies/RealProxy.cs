@@ -1,6 +1,5 @@
 namespace System.Runtime.Remoting.Proxies;
 
-[ComVisible(True)]
 public abstract class RealProxy
 {
 	private Type class_to_proxy; //Field offset: 0x10

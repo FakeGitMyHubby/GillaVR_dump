@@ -1,6 +1,6 @@
 namespace UnityEngine.InputSystem;
 
-public class DefaultInputActions : T, T12, T, T12, T
+public class DefaultInputActions : IEquatable<Vector3>, T, IEquatable<Vector3Compressed>, T, IEquatable<float3x3>
 {
 	public enum InputActionPropertyDrawerMode : int
 	{
@@ -161,7 +161,6 @@ public class DefaultInputActions : T, T12, T, T12, T
 
 	}
 
-	[CompilerGenerated]
 	private readonly InputActionAsset <asset>k__BackingField; //Field offset: 0x10
 	private readonly InputActionMap m_Player; //Field offset: 0x18
 	private IPlayerActions m_PlayerActionsCallbackInterface; //Field offset: 0x20
@@ -188,7 +187,6 @@ public class DefaultInputActions : T, T12, T, T12, T
 
 	public InputActionAsset asset
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
 	}
 
@@ -263,7 +261,6 @@ public class DefaultInputActions : T, T12, T, T12, T
 
 	public int FindBinding(InputBinding bindingMask, out InputAction action) { }
 
-	[CompilerGenerated]
 	public InputActionAsset get_asset() { }
 
 	public Nullable<InputBinding> get_bindingMask() { }

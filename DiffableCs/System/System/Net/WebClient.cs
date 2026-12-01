@@ -2,7 +2,6 @@ namespace System.Net;
 
 public class WebClient : Component
 {
-	[CompilerGenerated]
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
@@ -67,7 +66,6 @@ public class WebClient : Component
 
 	}
 
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass164_0
 	{
 		public WebClient <>4__this; //Field offset: 0x10
@@ -80,7 +78,6 @@ public class WebClient : Component
 
 	}
 
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass167_0
 	{
 		public WebClient <>4__this; //Field offset: 0x10
@@ -93,7 +90,6 @@ public class WebClient : Component
 
 	}
 
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass182_0
 	{
 		public WebClient <>4__this; //Field offset: 0x10
@@ -105,7 +101,6 @@ public class WebClient : Component
 
 	}
 
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass185_0
 	{
 		public WebClient <>4__this; //Field offset: 0x10
@@ -117,7 +112,6 @@ public class WebClient : Component
 
 	}
 
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass188_0
 	{
 		public WebClient <>4__this; //Field offset: 0x10
@@ -129,7 +123,6 @@ public class WebClient : Component
 
 	}
 
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass192_0
 	{
 		public WebClient <>4__this; //Field offset: 0x10
@@ -142,7 +135,6 @@ public class WebClient : Component
 
 	}
 
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass194_0
 	{
 		public WebClient <>4__this; //Field offset: 0x10
@@ -155,7 +147,6 @@ public class WebClient : Component
 
 	}
 
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass198_0
 	{
 		public WebClient <>4__this; //Field offset: 0x10
@@ -168,7 +159,6 @@ public class WebClient : Component
 
 	}
 
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass202_0
 	{
 		public WebClient <>4__this; //Field offset: 0x10
@@ -181,7 +171,6 @@ public class WebClient : Component
 
 	}
 
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass204_0
 	{
 		public WebClient <>4__this; //Field offset: 0x10
@@ -194,7 +183,6 @@ public class WebClient : Component
 
 	}
 
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass206_0
 	{
 		public WebClient <>4__this; //Field offset: 0x10
@@ -207,7 +195,6 @@ public class WebClient : Component
 
 	}
 
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass210_0
 	{
 		public WebClient <>4__this; //Field offset: 0x10
@@ -220,7 +207,6 @@ public class WebClient : Component
 
 	}
 
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass214_0
 	{
 		public WebClient <>4__this; //Field offset: 0x10
@@ -233,8 +219,7 @@ public class WebClient : Component
 
 	}
 
-	[CompilerGenerated]
-	private struct <DownloadBitsAsync>d__150 : T
+	private struct <DownloadBitsAsync>d__150 : IEquatable<T>
 	{
 		public int <>1__state; //Field offset: 0x0
 		public AsyncVoidMethodBuilder <>t__builder; //Field offset: 0x8
@@ -253,13 +238,11 @@ public class WebClient : Component
 
 		private void MoveNext() { }
 
-		[DebuggerHidden]
 		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
-	[CompilerGenerated]
-	private struct <GetWebResponseTaskAsync>d__112 : T4
+	private struct <GetWebResponseTaskAsync>d__112 : T
 	{
 		public int <>1__state; //Field offset: 0x0
 		public AsyncTaskMethodBuilder<WebResponse> <>t__builder; //Field offset: 0x8
@@ -270,13 +253,11 @@ public class WebClient : Component
 
 		private void MoveNext() { }
 
-		[DebuggerHidden]
 		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
-	[CompilerGenerated]
-	private struct <UploadBitsAsync>d__152 : T4
+	private struct <UploadBitsAsync>d__152 : T
 	{
 		public int <>1__state; //Field offset: 0x0
 		public AsyncVoidMethodBuilder <>t__builder; //Field offset: 0x8
@@ -300,7 +281,6 @@ public class WebClient : Component
 
 		private void MoveNext() { }
 
-		[DebuggerHidden]
 		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
@@ -371,148 +351,102 @@ public class WebClient : Component
 	private SendOrPostCallback _uploadValuesOperationCompleted; //Field offset: 0xD8
 	private SendOrPostCallback _reportDownloadProgressChanged; //Field offset: 0xE0
 	private SendOrPostCallback _reportUploadProgressChanged; //Field offset: 0xE8
-	[CompilerGenerated]
 	private DownloadStringCompletedEventHandler DownloadStringCompleted; //Field offset: 0xF0
-	[CompilerGenerated]
 	private DownloadDataCompletedEventHandler DownloadDataCompleted; //Field offset: 0xF8
-	[CompilerGenerated]
 	private AsyncCompletedEventHandler DownloadFileCompleted; //Field offset: 0x100
-	[CompilerGenerated]
 	private UploadStringCompletedEventHandler UploadStringCompleted; //Field offset: 0x108
-	[CompilerGenerated]
 	private UploadDataCompletedEventHandler UploadDataCompleted; //Field offset: 0x110
-	[CompilerGenerated]
 	private UploadFileCompletedEventHandler UploadFileCompleted; //Field offset: 0x118
-	[CompilerGenerated]
 	private UploadValuesCompletedEventHandler UploadValuesCompleted; //Field offset: 0x120
-	[CompilerGenerated]
 	private OpenReadCompletedEventHandler OpenReadCompleted; //Field offset: 0x128
-	[CompilerGenerated]
 	private OpenWriteCompletedEventHandler OpenWriteCompleted; //Field offset: 0x130
-	[CompilerGenerated]
 	private DownloadProgressChangedEventHandler DownloadProgressChanged; //Field offset: 0x138
-	[CompilerGenerated]
 	private UploadProgressChangedEventHandler UploadProgressChanged; //Field offset: 0x140
-	[CompilerGenerated]
 	private RequestCachePolicy <CachePolicy>k__BackingField; //Field offset: 0x148
-	[CompilerGenerated]
 	private bool <AllowReadStreamBuffering>k__BackingField; //Field offset: 0x150
-	[CompilerGenerated]
 	private bool <AllowWriteStreamBuffering>k__BackingField; //Field offset: 0x151
 
 	public event DownloadDataCompletedEventHandler DownloadDataCompleted
 	{
-		[CompilerGenerated]
 		 add { } //Length: 156
-		[CompilerGenerated]
 		 remove { } //Length: 156
 	}
 
 	public event AsyncCompletedEventHandler DownloadFileCompleted
 	{
-		[CompilerGenerated]
 		 add { } //Length: 156
-		[CompilerGenerated]
 		 remove { } //Length: 156
 	}
 
 	public event DownloadProgressChangedEventHandler DownloadProgressChanged
 	{
-		[CompilerGenerated]
 		 add { } //Length: 156
-		[CompilerGenerated]
 		 remove { } //Length: 156
 	}
 
 	public event DownloadStringCompletedEventHandler DownloadStringCompleted
 	{
-		[CompilerGenerated]
 		 add { } //Length: 156
-		[CompilerGenerated]
 		 remove { } //Length: 156
 	}
 
 	public event OpenReadCompletedEventHandler OpenReadCompleted
 	{
-		[CompilerGenerated]
 		 add { } //Length: 156
-		[CompilerGenerated]
 		 remove { } //Length: 156
 	}
 
 	public event OpenWriteCompletedEventHandler OpenWriteCompleted
 	{
-		[CompilerGenerated]
 		 add { } //Length: 156
-		[CompilerGenerated]
 		 remove { } //Length: 156
 	}
 
 	public event UploadDataCompletedEventHandler UploadDataCompleted
 	{
-		[CompilerGenerated]
 		 add { } //Length: 156
-		[CompilerGenerated]
 		 remove { } //Length: 156
 	}
 
 	public event UploadFileCompletedEventHandler UploadFileCompleted
 	{
-		[CompilerGenerated]
 		 add { } //Length: 156
-		[CompilerGenerated]
 		 remove { } //Length: 156
 	}
 
 	public event UploadProgressChangedEventHandler UploadProgressChanged
 	{
-		[CompilerGenerated]
 		 add { } //Length: 156
-		[CompilerGenerated]
 		 remove { } //Length: 156
 	}
 
 	public event UploadStringCompletedEventHandler UploadStringCompleted
 	{
-		[CompilerGenerated]
 		 add { } //Length: 156
-		[CompilerGenerated]
 		 remove { } //Length: 156
 	}
 
 	public event UploadValuesCompletedEventHandler UploadValuesCompleted
 	{
-		[CompilerGenerated]
 		 add { } //Length: 156
-		[CompilerGenerated]
 		 remove { } //Length: 156
 	}
 
-	[EditorBrowsable(1)]
-	[Obsolete("This API supports the .NET Framework infrastructure and is not intended to be used directly from your code.", True)]
 	public event WriteStreamClosedEventHandler WriteStreamClosed
 	{
 		 add { } //Length: 4
 		 remove { } //Length: 4
 	}
 
-	[EditorBrowsable(1)]
-	[Obsolete("This API supports the .NET Framework infrastructure and is not intended to be used directly from your code.", True)]
 	public bool AllowReadStreamBuffering
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		 set { } //Length: 8
 	}
 
-	[EditorBrowsable(1)]
-	[Obsolete("This API supports the .NET Framework infrastructure and is not intended to be used directly from your code.", True)]
 	public bool AllowWriteStreamBuffering
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		 set { } //Length: 8
 	}
 
@@ -524,9 +458,7 @@ public class WebClient : Component
 
 	public RequestCachePolicy CachePolicy
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		 set { } //Length: 16
 	}
 
@@ -580,75 +512,52 @@ public class WebClient : Component
 
 	public WebClient() { }
 
-	[CompilerGenerated]
 	private void <StartAsyncOperation>b__78_0(object arg) { }
 
-	[CompilerGenerated]
 	private void <StartAsyncOperation>b__78_1(object arg) { }
 
-	[CompilerGenerated]
 	private void <StartAsyncOperation>b__78_10(object arg) { }
 
-	[CompilerGenerated]
 	private void <StartAsyncOperation>b__78_2(object arg) { }
 
-	[CompilerGenerated]
 	private void <StartAsyncOperation>b__78_3(object arg) { }
 
-	[CompilerGenerated]
 	private void <StartAsyncOperation>b__78_4(object arg) { }
 
-	[CompilerGenerated]
 	private void <StartAsyncOperation>b__78_5(object arg) { }
 
-	[CompilerGenerated]
 	private void <StartAsyncOperation>b__78_6(object arg) { }
 
-	[CompilerGenerated]
 	private void <StartAsyncOperation>b__78_7(object arg) { }
 
-	[CompilerGenerated]
 	private void <StartAsyncOperation>b__78_8(object arg) { }
 
-	[CompilerGenerated]
 	private void <StartAsyncOperation>b__78_9(object arg) { }
 
-	[CompilerGenerated]
 	private void <UploadStringAsync>b__179_0(byte[] bytesResult, Exception error, AsyncOperation uploadAsyncOp) { }
 
 	private static void AbortRequest(WebRequest request) { }
 
-	[CompilerGenerated]
 	public void add_DownloadDataCompleted(DownloadDataCompletedEventHandler value) { }
 
-	[CompilerGenerated]
 	public void add_DownloadFileCompleted(AsyncCompletedEventHandler value) { }
 
-	[CompilerGenerated]
 	public void add_DownloadProgressChanged(DownloadProgressChangedEventHandler value) { }
 
-	[CompilerGenerated]
 	public void add_DownloadStringCompleted(DownloadStringCompletedEventHandler value) { }
 
-	[CompilerGenerated]
 	public void add_OpenReadCompleted(OpenReadCompletedEventHandler value) { }
 
-	[CompilerGenerated]
 	public void add_OpenWriteCompleted(OpenWriteCompletedEventHandler value) { }
 
-	[CompilerGenerated]
 	public void add_UploadDataCompleted(UploadDataCompletedEventHandler value) { }
 
-	[CompilerGenerated]
 	public void add_UploadFileCompleted(UploadFileCompletedEventHandler value) { }
 
-	[CompilerGenerated]
 	public void add_UploadProgressChanged(UploadProgressChangedEventHandler value) { }
 
-	[CompilerGenerated]
 	public void add_UploadStringCompleted(UploadStringCompletedEventHandler value) { }
 
-	[CompilerGenerated]
 	public void add_UploadValuesCompleted(UploadValuesCompletedEventHandler value) { }
 
 	public void add_WriteStreamClosed(WriteStreamClosedEventHandler value) { }
@@ -661,7 +570,6 @@ public class WebClient : Component
 
 	private byte[] DownloadBits(WebRequest request, Stream writeStream) { }
 
-	[AsyncStateMachine(typeof(<DownloadBitsAsync>d__150))]
 	private void DownloadBitsAsync(WebRequest request, Stream writeStream, AsyncOperation asyncOp, Action<byte[], Exception, AsyncOperation> completionDelegate) { }
 
 	public byte[] DownloadData(Uri address) { }
@@ -710,15 +618,12 @@ public class WebClient : Component
 
 	private void EndOperation() { }
 
-	[CompilerGenerated]
 	public bool get_AllowReadStreamBuffering() { }
 
-	[CompilerGenerated]
 	public bool get_AllowWriteStreamBuffering() { }
 
 	public string get_BaseAddress() { }
 
-	[CompilerGenerated]
 	public RequestCachePolicy get_CachePolicy() { }
 
 	public ICredentials get_Credentials() { }
@@ -753,10 +658,9 @@ public class WebClient : Component
 
 	protected virtual WebResponse GetWebResponse(WebRequest request) { }
 
-	[AsyncStateMachine(typeof(<GetWebResponseTaskAsync>d__112))]
 	private Task<WebResponse> GetWebResponseTaskAsync(WebRequest request) { }
 
-	private void HandleCompletion(TaskCompletionSource<T> tcs, TAsyncCompletedEventArgs e, Func<TAsyncCompletedEventArgs, T> getResult, TCompletionDelegate handler, Action<WebClient, TCompletionDelegate> unregisterHandler) { }
+	private void HandleCompletion(TaskCompletionSource<TAsyncCompletedEventArgs> tcs, T e, Func<T, TAsyncCompletedEventArgs> getResult, T handler, Action<WebClient, T> unregisterHandler) { }
 
 	private static char IntToHex(int n) { }
 
@@ -788,8 +692,6 @@ public class WebClient : Component
 
 	protected virtual void OnUploadValuesCompleted(UploadValuesCompletedEventArgs e) { }
 
-	[EditorBrowsable(1)]
-	[Obsolete("This API supports the .NET Framework infrastructure and is not intended to be used directly from your code.", True)]
 	protected virtual void OnWriteStreamClosed(WriteStreamClosedEventArgs e) { }
 
 	private void OpenFileInternal(bool needsHeaderAndBoundary, string fileName, ref FileStream fs, ref byte[] buffer, ref byte[] formHeaderBytes, ref byte[] boundaryBytes) { }
@@ -830,50 +732,36 @@ public class WebClient : Component
 
 	private void PostProgressChanged(AsyncOperation asyncOp, ProgressData progress) { }
 
-	[CompilerGenerated]
 	public void remove_DownloadDataCompleted(DownloadDataCompletedEventHandler value) { }
 
-	[CompilerGenerated]
 	public void remove_DownloadFileCompleted(AsyncCompletedEventHandler value) { }
 
-	[CompilerGenerated]
 	public void remove_DownloadProgressChanged(DownloadProgressChangedEventHandler value) { }
 
-	[CompilerGenerated]
 	public void remove_DownloadStringCompleted(DownloadStringCompletedEventHandler value) { }
 
-	[CompilerGenerated]
 	public void remove_OpenReadCompleted(OpenReadCompletedEventHandler value) { }
 
-	[CompilerGenerated]
 	public void remove_OpenWriteCompleted(OpenWriteCompletedEventHandler value) { }
 
-	[CompilerGenerated]
 	public void remove_UploadDataCompleted(UploadDataCompletedEventHandler value) { }
 
-	[CompilerGenerated]
 	public void remove_UploadFileCompleted(UploadFileCompletedEventHandler value) { }
 
-	[CompilerGenerated]
 	public void remove_UploadProgressChanged(UploadProgressChangedEventHandler value) { }
 
-	[CompilerGenerated]
 	public void remove_UploadStringCompleted(UploadStringCompletedEventHandler value) { }
 
-	[CompilerGenerated]
 	public void remove_UploadValuesCompleted(UploadValuesCompletedEventHandler value) { }
 
 	public void remove_WriteStreamClosed(WriteStreamClosedEventHandler value) { }
 
-	[CompilerGenerated]
 	public void set_AllowReadStreamBuffering(bool value) { }
 
-	[CompilerGenerated]
 	public void set_AllowWriteStreamBuffering(bool value) { }
 
 	public void set_BaseAddress(string value) { }
 
-	[CompilerGenerated]
 	public void set_CachePolicy(RequestCachePolicy value) { }
 
 	public void set_Credentials(ICredentials value) { }
@@ -896,7 +784,6 @@ public class WebClient : Component
 
 	private byte[] UploadBits(WebRequest request, Stream readStream, byte[] buffer, int chunkSize, byte[] header, byte[] footer) { }
 
-	[AsyncStateMachine(typeof(<UploadBitsAsync>d__152))]
 	private void UploadBitsAsync(WebRequest request, Stream readStream, byte[] buffer, int chunkSize, byte[] header, byte[] footer, AsyncOperation asyncOp, Action<byte[], Exception, AsyncOperation> completionDelegate) { }
 
 	public byte[] UploadData(Uri address, string method, byte[] data) { }

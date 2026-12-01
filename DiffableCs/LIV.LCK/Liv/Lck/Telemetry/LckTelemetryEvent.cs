@@ -2,7 +2,6 @@ namespace Liv.Lck.Telemetry;
 
 public class LckTelemetryEvent
 {
-	[UnmanagedFunctionPointer(2)]
 	public delegate EchoCompletionCallback
 	{
 
@@ -16,24 +15,18 @@ public class LckTelemetryEvent
 
 	}
 
-	[CompilerGenerated]
 	private LckTelemetryEventType <EventType>k__BackingField; //Field offset: 0x10
-	[CompilerGenerated]
 	private Dictionary<string, object> <Context>k__BackingField; //Field offset: 0x18
 
 	public Dictionary<string, object> Context
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		 set { } //Length: 8
 	}
 
 	public LckTelemetryEventType EventType
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		 set { } //Length: 8
 	}
 
@@ -41,16 +34,12 @@ public class LckTelemetryEvent
 
 	public LckTelemetryEvent(LckTelemetryEventType eventType, Dictionary<string, object> context) { }
 
-	[CompilerGenerated]
 	public Dictionary<string, object> get_Context() { }
 
-	[CompilerGenerated]
 	public LckTelemetryEventType get_EventType() { }
 
-	[CompilerGenerated]
 	public void set_Context(Dictionary<string, object> value) { }
 
-	[CompilerGenerated]
 	public void set_EventType(LckTelemetryEventType value) { }
 
 	public override string ToString() { }

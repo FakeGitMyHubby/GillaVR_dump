@@ -2,7 +2,6 @@ namespace UnityEngine.Rendering;
 
 public static class SweepLineRectUtils
 {
-	[CompilerGenerated]
 	private struct <>c__DisplayClass10_0
 	{
 		public MeshGizmo <>4__this; //Field offset: 0x0
@@ -10,7 +9,7 @@ public static class SweepLineRectUtils
 
 	}
 
-	private struct EventComparer : T
+	private struct EventComparer : IEquatable<ValueTuple<T1, T2, T1>>
 	{
 
 		public int Compare(Vector4 a, Vector4 b) { }

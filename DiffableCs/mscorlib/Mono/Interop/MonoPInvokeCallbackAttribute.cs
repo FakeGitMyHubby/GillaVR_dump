@@ -1,6 +1,5 @@
 namespace Mono.Interop;
 
-[AttributeUsage(64)]
 internal sealed class MonoPInvokeCallbackAttribute : Attribute
 {
 

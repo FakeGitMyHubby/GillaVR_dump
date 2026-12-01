@@ -13,14 +13,11 @@ internal class TempMeshAllocatorImpl : T
 	private ThreadData[] m_ThreadData; //Field offset: 0x18
 	private TempAllocator<Vertex> m_VertexPool; //Field offset: 0x20
 	private TempAllocator<ushort> m_IndexPool; //Field offset: 0x28
-	[CompilerGenerated]
 	private bool <disposed>k__BackingField; //Field offset: 0x30
 
 	protected bool disposed
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		private set { } //Length: 8
 	}
 
@@ -38,10 +35,8 @@ internal class TempMeshAllocatorImpl : T
 
 	protected void Dispose(bool disposing) { }
 
-	[CompilerGenerated]
 	protected bool get_disposed() { }
 
-	[CompilerGenerated]
 	private void set_disposed(bool value) { }
 
 }

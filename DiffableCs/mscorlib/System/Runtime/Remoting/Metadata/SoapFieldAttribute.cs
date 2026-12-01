@@ -1,7 +1,5 @@
 namespace System.Runtime.Remoting.Metadata;
 
-[AttributeUsage(256)]
-[ComVisible(True)]
 public sealed class SoapFieldAttribute : SoapAttribute
 {
 	private string _elementName; //Field offset: 0x28

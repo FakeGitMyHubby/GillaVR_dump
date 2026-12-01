@@ -1,10 +1,8 @@
 namespace Liv.Lck.UI;
 
-public class LckToggleHelper : MonoBehaviour, IComparer<T>, T, IComparer<T>, T, IComparer<T>
+public class LckToggleHelper : MonoBehaviour, T, List<FocusedElement>, T, List<FocusedElement>, T
 {
-	[SerializeField]
 	private LckToggle _lckToggle; //Field offset: 0x20
-	[SerializeField]
 	private Toggle _toggle; //Field offset: 0x28
 
 	public LckToggleHelper() { }

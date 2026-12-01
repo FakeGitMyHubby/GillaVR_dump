@@ -19,5 +19,15 @@ internal static class FileSystem
 
 	private static bool FileExists(ReadOnlySpan<char> fullPath, int fileType, out ErrorInfo errorInfo) { }
 
+	private static void LinkOrCopyFile(string sourceFullPath, string destFullPath) { }
+
+	public static void MoveFile(string sourceFullPath, string destFullPath) { }
+
+	public static void RemoveDirectory(string fullPath, bool recursive) { }
+
+	private static void RemoveDirectoryInternal(DirectoryInfo directory, bool recursive, bool throwOnTopLevelDirectoryNotFound) { }
+
+	private static bool ShouldIgnoreDirectory(string name) { }
+
 }
 

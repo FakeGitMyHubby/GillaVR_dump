@@ -1,7 +1,6 @@
 namespace Fusion;
 
-[IsReadOnly]
-public struct MetaConstant146 : T
+public struct MetaConstant146 : Nullable<MissingMemberHandling>
 {
 
 	public int ExpectedSize

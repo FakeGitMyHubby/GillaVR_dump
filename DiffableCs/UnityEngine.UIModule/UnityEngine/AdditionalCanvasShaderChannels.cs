@@ -1,6 +1,5 @@
 namespace UnityEngine;
 
-[Flags]
 public enum AdditionalCanvasShaderChannels : int
 {
 	None = null,

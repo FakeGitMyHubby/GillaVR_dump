@@ -1,6 +1,5 @@
 namespace Fusion.Protocol;
 
-[Flags]
 internal enum JoinRequests : uint
 {
 	None = null,

@@ -1,6 +1,5 @@
 namespace System.Security.Cryptography;
 
-[ComVisible(True)]
 public abstract class KeyedHashAlgorithm : HashAlgorithm
 {
 	protected byte[] KeyValue; //Field offset: 0x28

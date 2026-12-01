@@ -1,9 +1,7 @@
 namespace UnityEngine.ProBuilder;
 
-[Extension]
 public static class MeshUtility
 {
-	[CompilerGenerated]
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
@@ -35,7 +33,6 @@ public static class MeshUtility
 
 	public static void GenerateTangent(Mesh mesh) { }
 
-	[Extension]
 	internal static Bounds GetBounds(ProBuilderMesh mesh) { }
 
 	public static uint GetIndexCount(Mesh mesh) { }
@@ -44,7 +41,6 @@ public static class MeshUtility
 
 	public static uint GetPrimitiveCount(Mesh mesh) { }
 
-	[Extension]
 	public static Vertex[] GetVertices(Mesh mesh) { }
 
 	internal static bool IsUsedInParticleSystem(ProBuilderMesh pbmesh) { }

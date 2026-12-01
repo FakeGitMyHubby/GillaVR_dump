@@ -1,6 +1,5 @@
 namespace System.Runtime.Remoting.Messaging;
 
-[ComVisible(True)]
 public class RemotingSurrogateSelector : T
 {
 	private static Type s_cachedTypeObjRef; //Field offset: 0x0

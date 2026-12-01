@@ -1,7 +1,6 @@
 namespace Fusion;
 
-[DefaultMember("Item")]
-public interface INetworkArray : Action<PayForPurchaseResult>
+public interface INetworkArray : T
 {
 
 	public object Item

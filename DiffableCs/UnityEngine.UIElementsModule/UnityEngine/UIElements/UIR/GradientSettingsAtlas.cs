@@ -1,8 +1,7 @@
 namespace UnityEngine.UIElements.UIR;
 
-internal class GradientSettingsAtlas : T2
+internal class GradientSettingsAtlas : IEnumerator<KeyValue<TKey, TValue>>
 {
-	[CompilerGenerated]
 	private sealed class <>c
 	{
 		public static readonly <>c<T> <>9; //Field offset: 0x0
@@ -23,9 +22,7 @@ internal class GradientSettingsAtlas : T2
 	private BestFitAllocator m_Allocator; //Field offset: 0x18
 	private Texture2D m_Atlas; //Field offset: 0x20
 	private RawTexture m_RawAtlas; //Field offset: 0x28
-	[CompilerGenerated]
 	private bool <disposed>k__BackingField; //Field offset: 0x38
-	[CompilerGenerated]
 	private bool <MustCommit>k__BackingField; //Field offset: 0x39
 
 	public Texture2D atlas
@@ -35,9 +32,7 @@ internal class GradientSettingsAtlas : T2
 
 	protected bool disposed
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		private set { } //Length: 8
 	}
 
@@ -48,9 +43,7 @@ internal class GradientSettingsAtlas : T2
 
 	public bool MustCommit
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		private set { } //Length: 8
 	}
 
@@ -68,12 +61,10 @@ internal class GradientSettingsAtlas : T2
 
 	public Texture2D get_atlas() { }
 
-	[CompilerGenerated]
 	protected bool get_disposed() { }
 
 	internal int get_length() { }
 
-	[CompilerGenerated]
 	public bool get_MustCommit() { }
 
 	private void PrepareAtlas() { }
@@ -82,10 +73,8 @@ internal class GradientSettingsAtlas : T2
 
 	public void Reset() { }
 
-	[CompilerGenerated]
 	private void set_disposed(bool value) { }
 
-	[CompilerGenerated]
 	private void set_MustCommit(bool value) { }
 
 	public void Write(Alloc alloc, GradientSettings[] settings, GradientRemap remap) { }

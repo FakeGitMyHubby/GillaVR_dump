@@ -1,6 +1,5 @@
 namespace UnityEngine.InputSystem.Android.LowLevel;
 
-[DesignTimeVisible(False)]
 internal class AndroidCompensateDirectionProcessor : CompensateDirectionProcessor
 {
 	private const float kSensorStandardGravity = null; //Field offset: 0x0

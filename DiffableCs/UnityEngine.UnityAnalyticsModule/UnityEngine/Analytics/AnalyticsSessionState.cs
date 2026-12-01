@@ -1,6 +1,5 @@
 namespace UnityEngine.Analytics;
 
-[RequiredByNativeCode]
 public enum AnalyticsSessionState : int
 {
 	kSessionStopped = null,

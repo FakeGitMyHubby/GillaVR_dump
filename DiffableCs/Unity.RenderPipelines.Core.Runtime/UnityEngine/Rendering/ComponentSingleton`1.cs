@@ -2,14 +2,14 @@ namespace UnityEngine.Rendering;
 
 public static class ComponentSingleton`1
 {
-	private static TType s_Instance; //Field offset: 0x0
+	private static T s_Instance; //Field offset: 0x0
 
-	public static TType instance
+	public static T instance
 	{
 		 get { } //Length: 556
 	}
 
-	public static TType get_instance() { }
+	public static T get_instance() { }
 
 	public static void Release() { }
 

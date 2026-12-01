@@ -11,7 +11,6 @@ internal struct Peer
 
 	public double Clock
 	{
-		[IsReadOnly]
 		 get { } //Length: 196
 	}
 
@@ -19,7 +18,6 @@ internal struct Peer
 
 	public static void Free(Peer* peer) { }
 
-	[IsReadOnly]
 	public double get_Clock() { }
 
 	public static void Send(INetSocket socket, Peer* peer, Packet* packet) { }

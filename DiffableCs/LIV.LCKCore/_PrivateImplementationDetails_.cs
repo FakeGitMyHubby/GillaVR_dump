@@ -1,6 +1,5 @@
 //Type is in global namespace
 
-[CompilerGenerated]
 internal sealed class <PrivateImplementationDetails>
 {
 	internal struct __StaticArrayInitTypeSize=806
@@ -8,7 +7,6 @@ internal sealed class <PrivateImplementationDetails>
 
 	}
 
-	[UnmanagedFunctionPointer(2)]
 	internal delegate start_login_attempt_callback_delegate
 	{
 

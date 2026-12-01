@@ -1,11 +1,8 @@
 namespace Unity.Collections;
 
-[GenerateTestsForBurstCompatibility]
-[NativeContainer]
-public struct NativeStream : T, Func<TSource, TResult>
+public struct NativeStream : List<ValueTuple<int, int, int, int>>, T
 {
-	[BurstCompile]
-	private struct ConstructJob : Func<TSource, bool>
+	private struct ConstructJob : T
 	{
 		public NativeStream Container; //Field offset: 0x0
 		public ReadOnly<int> ForEachCount; //Field offset: 0x20
@@ -14,33 +11,26 @@ public struct NativeStream : T, Func<TSource, TResult>
 
 	}
 
-	[BurstCompile]
-	private struct ConstructJobArray : T
+	private struct ConstructJobArray : List<ValueTuple<string, ulong, int>>
 	{
 		public NativeStream Container; //Field offset: 0x0
-		[ReadOnly]
 		public NativeArray<int> ForEachCountArray; //Field offset: 0x20
 
 		public void Execute() { }
 
 	}
 
-	[BurstCompile]
-	private struct ConstructJobList : Func<TSource, bool>
+	private struct ConstructJobList : T
 	{
 		public NativeStream Container; //Field offset: 0x0
-		[NativeDisableUnsafePtrRestriction]
-		[ReadOnly]
 		public UntypedUnsafeList* List; //Field offset: 0x20
 
 		public void Execute() { }
 
 	}
 
-	[BurstCompile]
-	public struct SegmentSortMerge : T
+	public struct SegmentSortMerge : List<ValueTuple<string, Renderer, Mesh>>
 	{
-		[NativeDisableUnsafePtrRestriction]
 		internal NativeList<T> Data; //Field offset: 0x0
 		internal U Comp; //Field offset: 0x0
 		internal int SegmentWidth; //Field offset: 0x0
@@ -49,9 +39,6 @@ public struct NativeStream : T, Func<TSource, TResult>
 
 	}
 
-	[GenerateTestsForBurstCompatibility]
-	[NativeContainer]
-	[NativeContainerSupportsMinMaxWriteRestriction]
 	public struct Writer
 	{
 		private Writer m_Writer; //Field offset: 0x0
@@ -63,23 +50,16 @@ public struct NativeStream : T, Func<TSource, TResult>
 
 		internal Writer(ref NativeStream stream) { }
 
-		[GenerateTestsForBurstCompatibility(GenericTypeArguments = new IL2CPP_TYPE_IL2CPP_TYPE_INDEX[] {typeof(int)})]
 		public T Allocate() { }
 
 		public byte* Allocate(int size) { }
 
 		public void BeginForEachIndex(int foreachIndex) { }
 
-		[Conditional("ENABLE_UNITY_COLLECTIONS_CHECKS")]
-		[Conditional("UNITY_DOTS_DEBUG")]
 		private void CheckAllocateSize(int size) { }
 
-		[Conditional("ENABLE_UNITY_COLLECTIONS_CHECKS")]
-		[Conditional("UNITY_DOTS_DEBUG")]
 		private void CheckBeginForEachIndex(int foreachIndex) { }
 
-		[Conditional("ENABLE_UNITY_COLLECTIONS_CHECKS")]
-		[Conditional("UNITY_DOTS_DEBUG")]
 		private void CheckEndForEachIndex() { }
 
 		public void EndForEachIndex() { }
@@ -88,7 +68,6 @@ public struct NativeStream : T, Func<TSource, TResult>
 
 		public void PatchMinMaxRange(int foreEachIndex) { }
 
-		[GenerateTestsForBurstCompatibility(GenericTypeArguments = new IL2CPP_TYPE_IL2CPP_TYPE_INDEX[] {typeof(int)})]
 		public void Write(T value) { }
 
 	}
@@ -97,13 +76,11 @@ public struct NativeStream : T, Func<TSource, TResult>
 
 	public int ForEachCount
 	{
-		[IsReadOnly]
 		 get { } //Length: 4
 	}
 
 	public bool IsCreated
 	{
-		[IsReadOnly]
 		 get { } //Length: 16
 	}
 
@@ -117,12 +94,8 @@ public struct NativeStream : T, Func<TSource, TResult>
 
 	public Writer AsWriter() { }
 
-	[Conditional("ENABLE_UNITY_COLLECTIONS_CHECKS")]
-	[Conditional("UNITY_DOTS_DEBUG")]
 	private static void CheckForEachCountGreaterThanZero(int forEachCount) { }
 
-	[Conditional("ENABLE_UNITY_COLLECTIONS_CHECKS")]
-	[IsReadOnly]
 	private void CheckRead() { }
 
 	public int Count() { }
@@ -131,26 +104,21 @@ public struct NativeStream : T, Func<TSource, TResult>
 
 	public JobHandle Dispose(JobHandle inputDeps) { }
 
-	[IsReadOnly]
 	public int get_ForEachCount() { }
 
-	[IsReadOnly]
 	public bool get_IsCreated() { }
 
 	internal UnsafeStream GetUnsafeStream() { }
 
-	[IsReadOnly]
 	public bool IsEmpty() { }
 
 	public static JobHandle ScheduleConstruct(out NativeStream stream, NativeReference<int> bufferCount, JobHandle dependency, AllocatorHandle allocator) { }
 
 	public static JobHandle ScheduleConstruct(out NativeStream stream, NativeArray<int> bufferCount, JobHandle dependency, AllocatorHandle allocator) { }
 
-	[GenerateTestsForBurstCompatibility(GenericTypeArguments = new IL2CPP_TYPE_IL2CPP_TYPE_INDEX[] {typeof(int)})]
 	public static JobHandle ScheduleConstruct(out NativeStream stream, NativeList<T> bufferCount, JobHandle dependency, AllocatorHandle allocator) { }
 
-	[GenerateTestsForBurstCompatibility(GenericTypeArguments = new IL2CPP_TYPE_IL2CPP_TYPE_INDEX[] {typeof(int)})]
-	public NativeArray<T> ToNativeArray(AllocatorHandle allocator) { }
+	public NativeArray<U> ToNativeArray(AllocatorHandle allocator) { }
 
 }
 

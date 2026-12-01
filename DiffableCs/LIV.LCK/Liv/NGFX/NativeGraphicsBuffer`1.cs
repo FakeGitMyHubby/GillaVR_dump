@@ -1,6 +1,6 @@
 namespace Liv.NGFX;
 
-public class NativeGraphicsBuffer`1 : IComparable<ValueTuple<T1>>
+public class NativeGraphicsBuffer`1 : T
 {
 	public struct BufferCreateInfo
 	{

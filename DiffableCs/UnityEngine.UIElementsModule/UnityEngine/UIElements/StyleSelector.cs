@@ -1,9 +1,7 @@
 namespace UnityEngine.UIElements;
 
-[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIBuilderModule", "UnityEditor.UIToolkitAuthoringModule"})]
 internal class StyleSelector
 {
-	[CompilerGenerated]
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
@@ -20,9 +18,7 @@ internal class StyleSelector
 
 	}
 
-	[SerializeField]
 	private StyleSelectorPart[] m_Parts; //Field offset: 0x10
-	[SerializeField]
 	private StyleSelectorRelationship m_PreviousRelationship; //Field offset: 0x18
 	internal int pseudoStateMask; //Field offset: 0x1C
 	internal int negatedPseudoStateMask; //Field offset: 0x20
@@ -30,14 +26,12 @@ internal class StyleSelector
 	public StyleSelectorPart[] parts
 	{
 		 get { } //Length: 8
-		[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIBuilderModule"})]
 		internal set { } //Length: 8
 	}
 
 	public StyleSelectorRelationship previousRelationship
 	{
 		 get { } //Length: 8
-		[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIBuilderModule"})]
 		internal set { } //Length: 8
 	}
 
@@ -47,10 +41,8 @@ internal class StyleSelector
 
 	public StyleSelectorRelationship get_previousRelationship() { }
 
-	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIBuilderModule"})]
 	internal void set_parts(StyleSelectorPart[] value) { }
 
-	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIBuilderModule"})]
 	internal void set_previousRelationship(StyleSelectorRelationship value) { }
 
 	public override string ToString() { }

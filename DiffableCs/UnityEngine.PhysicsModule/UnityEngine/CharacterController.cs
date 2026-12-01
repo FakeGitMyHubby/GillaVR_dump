@@ -1,6 +1,5 @@
 namespace UnityEngine;
 
-[NativeHeader("Modules/Physics/CharacterController.h")]
 public class CharacterController : Collider
 {
 
@@ -8,6 +7,11 @@ public class CharacterController : Collider
 	{
 		 get { } //Length: 152
 		 set { } //Length: 144
+	}
+
+	public CollisionFlags collisionFlags
+	{
+		 get { } //Length: 120
 	}
 
 	public float height
@@ -18,7 +22,6 @@ public class CharacterController : Collider
 
 	public bool isGrounded
 	{
-		[NativeName("IsGrounded")]
 		 get { } //Length: 120
 	}
 
@@ -41,7 +44,13 @@ public class CharacterController : Collider
 
 	public float stepOffset
 	{
+		 get { } //Length: 120
 		 set { } //Length: 136
+	}
+
+	public Vector3 velocity
+	{
+		 get { } //Length: 152
 	}
 
 	public CharacterController() { }
@@ -50,11 +59,14 @@ public class CharacterController : Collider
 
 	private static void get_center_Injected(nint _unity_self, out Vector3 ret) { }
 
+	public CollisionFlags get_collisionFlags() { }
+
+	private static CollisionFlags get_collisionFlags_Injected(nint _unity_self) { }
+
 	public float get_height() { }
 
 	private static float get_height_Injected(nint _unity_self) { }
 
-	[NativeName("IsGrounded")]
 	public bool get_isGrounded() { }
 
 	private static bool get_isGrounded_Injected(nint _unity_self) { }
@@ -66,6 +78,14 @@ public class CharacterController : Collider
 	public float get_skinWidth() { }
 
 	private static float get_skinWidth_Injected(nint _unity_self) { }
+
+	public float get_stepOffset() { }
+
+	private static float get_stepOffset_Injected(nint _unity_self) { }
+
+	public Vector3 get_velocity() { }
+
+	private static void get_velocity_Injected(nint _unity_self, out Vector3 ret) { }
 
 	public CollisionFlags Move(Vector3 motion) { }
 

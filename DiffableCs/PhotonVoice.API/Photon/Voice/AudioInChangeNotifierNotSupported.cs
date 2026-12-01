@@ -1,6 +1,6 @@
 namespace Photon.Voice;
 
-public class AudioInChangeNotifierNotSupported : T, IEnumerator<KeyValuePair<TKey, TValue>>
+public class AudioInChangeNotifierNotSupported : ParallelForJobStruct<CalculateInterpolatedLightAndOcclusionProbesBatchJob>, T
 {
 
 	public string Error

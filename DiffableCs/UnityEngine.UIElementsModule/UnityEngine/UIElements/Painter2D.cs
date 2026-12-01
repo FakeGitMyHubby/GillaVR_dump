@@ -1,8 +1,7 @@
 namespace UnityEngine.UIElements;
 
-public class Painter2D : T2
+public class Painter2D : IEnumerator<TSource>
 {
-	[Flags]
 	internal enum MeshFlags : int
 	{
 		None = null,
@@ -21,7 +20,6 @@ public class Painter2D : T2
 	}
 
 	private static readonly MemoryLabel k_MemoryLabel; //Field offset: 0x0
-	[CompilerGenerated]
 	private static bool <isPainterActive>k__BackingField; //Field offset: 0x10
 	private static readonly ProfilerMarker s_StrokeMarker; //Field offset: 0x18
 	private static readonly ProfilerMarker s_FillMarker; //Field offset: 0x20
@@ -41,7 +39,6 @@ public class Painter2D : T2
 
 	internal static bool isPainterActive
 	{
-		[CompilerGenerated]
 		 set { } //Length: 96
 	}
 
@@ -59,7 +56,6 @@ public class Painter2D : T2
 
 	internal void ScheduleJobs(MeshGenerationContext mgc) { }
 
-	[CompilerGenerated]
 	internal static void set_isPainterActive(bool value) { }
 
 }

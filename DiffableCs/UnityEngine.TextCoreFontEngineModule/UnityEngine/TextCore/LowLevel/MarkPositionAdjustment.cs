@@ -1,14 +1,8 @@
 namespace UnityEngine.TextCore.LowLevel;
 
-[UsedByNativeCode]
-[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEngine.TextCoreTextEngineModule"})]
 internal struct MarkPositionAdjustment
 {
-	[NativeName("xCoordinate")]
-	[SerializeField]
 	private float m_XPositionAdjustment; //Field offset: 0x0
-	[NativeName("yCoordinate")]
-	[SerializeField]
 	private float m_YPositionAdjustment; //Field offset: 0x4
 
 	public float xPositionAdjustment

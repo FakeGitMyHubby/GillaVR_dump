@@ -1,6 +1,6 @@
 namespace System.Xml.Linq;
 
-public abstract class XObject : T
+public abstract class XObject : PlayFabRequestEvent<LoginWithGooglePlayGamesServicesRequest>
 {
 	internal XContainer parent; //Field offset: 0x10
 	internal object annotations; //Field offset: 0x18
@@ -39,7 +39,7 @@ public abstract class XObject : T
 
 	public void AddAnnotation(object annotation) { }
 
-	public T Annotation() { }
+	public TValue Annotation() { }
 
 	private object AnnotationForSealedType(Type type) { }
 

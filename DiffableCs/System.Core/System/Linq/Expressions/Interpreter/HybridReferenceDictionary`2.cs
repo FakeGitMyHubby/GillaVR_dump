@@ -1,9 +1,7 @@
 namespace System.Linq.Expressions.Interpreter;
 
-[DefaultMember("Item")]
 internal class HybridReferenceDictionary`2
 {
-	[CompilerGenerated]
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
@@ -34,7 +32,6 @@ internal class HybridReferenceDictionary`2
 
 	public IEnumerator<KeyValuePair<TKey, TValue>> GetEnumerator() { }
 
-	[IteratorStateMachine(typeof(<GetEnumeratorWorker>d__7))]
 	private IEnumerator<KeyValuePair<TKey, TValue>> GetEnumeratorWorker() { }
 
 	public void Remove(TKey key) { }

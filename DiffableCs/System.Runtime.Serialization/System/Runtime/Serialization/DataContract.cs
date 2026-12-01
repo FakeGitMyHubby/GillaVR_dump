@@ -2,7 +2,7 @@ namespace System.Runtime.Serialization;
 
 internal abstract class DataContract
 {
-	public class GenericDictionaryEnumerator`2 : Func<Translate, Translate, bool>, T, Func<Type, Type[], Type>
+	public class GenericDictionaryEnumerator`2 : T, List<MarkToMarkAdjustmentRecord>, T
 	{
 		private IEnumerator<KeyValuePair<K, V>> enumerator; //Field offset: 0x0
 
@@ -119,7 +119,6 @@ internal abstract class DataContract
 
 	protected DataContract(DataContractCriticalHelper helper) { }
 
-	[SecurityTreatAsSafe]
 	internal static void CheckAndAdd(Type type, Dictionary<Type, Type> typesChecked, ref Dictionary<XmlQualifiedName, DataContract> nameToDataContractTable) { }
 
 	private static void CheckExplicitDataContractNamespaceUri(string dataContractNs, Type type) { }

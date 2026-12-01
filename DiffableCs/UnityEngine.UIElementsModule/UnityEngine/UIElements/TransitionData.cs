@@ -1,6 +1,6 @@
 namespace UnityEngine.UIElements;
 
-internal struct TransitionData : U, T
+internal struct TransitionData : IEnumerator<TValue>, T
 {
 	public UnmanagedRefCountedList<TimeValue> transitionDelay; //Field offset: 0x0
 	public UnmanagedRefCountedList<TimeValue> transitionDuration; //Field offset: 0x8

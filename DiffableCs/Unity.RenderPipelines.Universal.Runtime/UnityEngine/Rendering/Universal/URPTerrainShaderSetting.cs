@@ -1,20 +1,13 @@
 namespace UnityEngine.Rendering.Universal;
 
-[CategoryInfo(Name = "Terrain Shader Inclusion Settings", Order = 50)]
-[ElementInfo(Order = 10)]
-[SupportedOnRenderPipeline(typeof(UniversalRenderPipelineAsset))]
-public class URPTerrainShaderSetting : AlignOfHelper<RangeInt>
+public class URPTerrainShaderSetting : T
 {
 	internal enum Version : int
 	{
 		Initial = null,
 	}
 
-	[HideInInspector]
-	[SerializeField]
 	private Version m_Version; //Field offset: 0x10
-	[SerializeField]
-	[Tooltip("Include terrain shaders in build even if not referenced.")]
 	private bool m_IncludeTerrainShaders; //Field offset: 0x14
 
 	public bool includeTerrainShaders

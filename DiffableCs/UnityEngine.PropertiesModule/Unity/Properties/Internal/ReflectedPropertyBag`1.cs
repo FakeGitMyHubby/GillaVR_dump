@@ -1,6 +1,5 @@
 namespace Unity.Properties.Internal;
 
-[ReflectedPropertyBag]
 internal class ReflectedPropertyBag`1
 {
 

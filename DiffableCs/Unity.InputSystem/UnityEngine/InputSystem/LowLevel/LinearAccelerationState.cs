@@ -1,8 +1,7 @@
 namespace UnityEngine.InputSystem.LowLevel;
 
-internal struct LinearAccelerationState : <>c__1<MessageType>
+internal struct LinearAccelerationState : T
 {
-	[InputControl(displayName = "Acceleration", processors = "CompensateDirection", noisy = True)]
 	public Vector3 acceleration; //Field offset: 0x0
 
 	public FourCC format

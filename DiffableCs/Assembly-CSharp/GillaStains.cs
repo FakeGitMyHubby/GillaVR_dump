@@ -2,7 +2,6 @@
 
 public static class GillaStains
 {
-	[CompilerGenerated]
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
@@ -16,7 +15,6 @@ public static class GillaStains
 
 	}
 
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass39_0
 	{
 		public Job j; //Field offset: 0x10
@@ -108,12 +106,7 @@ public static class GillaStains
 		Yolk = null,
 	}
 
-	public const int Size = null; //Field offset: 0x0
-	private const float EggLasts = null; //Field offset: 0x0
-	private const float FadeEvery = null; //Field offset: 0x0
-	private const int MostSpare = null; //Field offset: 0x0
 	private static readonly List<Sheet> sheets; //Field offset: 0x0
-	private const int Across = null; //Field offset: 0x0
 	private static readonly Stack<Sheet> spare; //Field offset: 0x8
 	private static readonly Dictionary<Texture, Sheet> ofMap; //Field offset: 0x10
 	private static readonly Queue<Job> waiting; //Field offset: 0x18
@@ -150,7 +143,6 @@ public static class GillaStains
 
 	public static void Finish() { }
 
-	[RuntimeInitializeOnLoadMethod(4)]
 	private static void Fresh() { }
 
 	private static void Landed(Job j, Random rng) { }

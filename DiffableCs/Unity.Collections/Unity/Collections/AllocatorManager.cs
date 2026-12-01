@@ -1,9 +1,8 @@
 namespace Unity.Collections;
 
-[Extension]
 public static class AllocatorManager
 {
-	public struct AllocatorHandle : FixedList64Bytes<T>, T, FixedList64Bytes<T>, T
+	public struct AllocatorHandle : T, LinkedList<RunnerVisibilityLink>, T, LinkedList<Task>
 	{
 		public ushort Index; //Field offset: 0x0
 		public ushort Version; //Field offset: 0x2
@@ -51,8 +50,6 @@ public static class AllocatorManager
 
 		public Block AllocateBlock(int items) { }
 
-		[Conditional("ENABLE_UNITY_COLLECTIONS_CHECKS")]
-		[Conditional("UNITY_DOTS_DEBUG")]
 		private static void CheckAllocatedSuccessfully(int error) { }
 
 		public int CompareTo(AllocatorHandle other) { }
@@ -153,7 +150,7 @@ public static class AllocatorManager
 
 	}
 
-	internal struct Array32768`1 : T
+	internal struct Array32768`1 : LinkedPoolItem<Row>
 	{
 		internal Array4096<T> f0; //Field offset: 0x0
 		internal Array4096<T> f1; //Field offset: 0x0
@@ -199,7 +196,7 @@ public static class AllocatorManager
 
 	}
 
-	public struct Block : T
+	public struct Block : LinkedList<WebOperation>
 	{
 		public Range Range; //Field offset: 0x0
 		public int BytesPerItem; //Field offset: 0x10
@@ -227,12 +224,8 @@ public static class AllocatorManager
 
 		public void Allocate() { }
 
-		[Conditional("ENABLE_UNITY_COLLECTIONS_CHECKS")]
-		[Conditional("UNITY_DOTS_DEBUG")]
 		private void CheckFailedToAllocate(int error) { }
 
-		[Conditional("ENABLE_UNITY_COLLECTIONS_CHECKS")]
-		[Conditional("UNITY_DOTS_DEBUG")]
 		private void CheckFailedToFree(int error) { }
 
 		public void Dispose() { }
@@ -259,7 +252,7 @@ public static class AllocatorManager
 
 	}
 
-	public interface IAllocator : FixedList64Bytes<T>
+	public interface IAllocator : T
 	{
 
 		public TryFunction Function
@@ -320,15 +313,13 @@ public static class AllocatorManager
 
 		private static Managed() { }
 
-		[ExcludeFromBurstCompatTesting("Uses managed delegate")]
 		public static void RegisterDelegate(int index, TryFunction function) { }
 
-		[ExcludeFromBurstCompatTesting("Uses managed delegate")]
 		public static void UnregisterDelegate(int index) { }
 
 	}
 
-	public struct Range : FixedList64Bytes<T>
+	public struct Range : T
 	{
 		public nint Pointer; //Field offset: 0x0
 		public int Items; //Field offset: 0x8
@@ -366,7 +357,6 @@ public static class AllocatorManager
 
 			private static nint GetFunctionPointer() { }
 
-			[BurstDiscard]
 			private static void GetFunctionPointerDiscard(ref nint unnamed_param_0) { }
 
 			public static int Invoke(nint allocatorState, ref Block block) { }
@@ -378,8 +368,7 @@ public static class AllocatorManager
 
 	}
 
-	[BurstCompile]
-	internal struct SlabAllocator : T, FixedList64Bytes<T>
+	internal struct SlabAllocator : LinkedPoolItem<GradientRemap>, T
 	{
 		internal static class Try_000000AB$BurstDirectCall
 		{
@@ -387,14 +376,12 @@ public static class AllocatorManager
 
 			private static nint GetFunctionPointer() { }
 
-			[BurstDiscard]
 			private static void GetFunctionPointerDiscard(ref nint unnamed_param_0) { }
 
 			public static int Invoke(nint allocatorState, ref Block block) { }
 
 		}
 
-		[UnmanagedFunctionPointer(2)]
 		internal delegate Try_000000B9$PostfixBurstDelegate
 		{
 
@@ -483,18 +470,13 @@ public static class AllocatorManager
 
 		public int Try(ref Block block) { }
 
-		[BurstCompile]
-		[MonoPInvokeCallback(typeof(TryFunction))]
 		public static int Try(nint allocatorState, ref Block block) { }
 
-		[BurstCompile]
-		[MonoPInvokeCallback(typeof(TryFunction))]
 		internal static int Try$BurstManaged(nint allocatorState, ref Block block) { }
 
 	}
 
-	[BurstCompile]
-	internal struct StackAllocator : T, FixedList64Bytes<T>
+	internal struct StackAllocator : LinkedList<DeviceToFree>, T
 	{
 		internal struct JobParallelForDeferProducer`1
 		{
@@ -517,7 +499,6 @@ public static class AllocatorManager
 
 					public struct JobWrapper
 					{
-						[NativeDisableParallelForRestriction]
 						public NativeList<int> outputIndices; //Field offset: 0x0
 						public int appendCount; //Field offset: 0x0
 						public T JobData; //Field offset: 0x0
@@ -534,7 +515,6 @@ public static class AllocatorManager
 
 					public static void ExecuteFilter(ref JobWrapper<T> jobWrapper, nint bufferRangePatchData) { }
 
-					[BurstDiscard]
 					internal static void Initialize() { }
 
 				}
@@ -545,7 +525,6 @@ public static class AllocatorManager
 
 				public static void Execute(ref T jobData, nint additionalPtr, nint bufferRangePatchData, ref JobRanges ranges, int jobIndex) { }
 
-				[BurstDiscard]
 				internal static void Initialize() { }
 
 			}
@@ -556,12 +535,10 @@ public static class AllocatorManager
 
 			public static void Execute(ref T jobData, nint additionalPtr, nint bufferRangePatchData, ref JobRanges ranges, int jobIndex) { }
 
-			[BurstDiscard]
 			internal static void Initialize() { }
 
 		}
 
-		[UnmanagedFunctionPointer(2)]
 		internal delegate Try_000000AB$PostfixBurstDelegate
 		{
 
@@ -616,12 +593,8 @@ public static class AllocatorManager
 
 		public int Try(ref Block block) { }
 
-		[BurstCompile]
-		[MonoPInvokeCallback(typeof(TryFunction))]
 		public static int Try(nint allocatorState, ref Block block) { }
 
-		[BurstCompile]
-		[MonoPInvokeCallback(typeof(TryFunction))]
 		internal static int Try$BurstManaged(nint allocatorState, ref Block block) { }
 
 	}
@@ -633,7 +606,6 @@ public static class AllocatorManager
 
 	}
 
-	[UnmanagedFunctionPointer(2)]
 	public delegate TryFunction
 	{
 
@@ -664,11 +636,9 @@ public static class AllocatorManager
 
 	private static AllocatorManager() { }
 
-	[Extension]
 	public static void* Allocate(ref T t, int sizeOf, int alignOf, int items = null) { }
 
-	[Extension]
-	internal static U* Allocate(ref T t, U u, int items) { }
+	internal static T* Allocate(ref U t, T u, int items) { }
 
 	public static T* Allocate(AllocatorHandle handle, int items = null) { }
 
@@ -676,55 +646,38 @@ public static class AllocatorManager
 
 	private static int allocate_block(ref Block block) { }
 
-	[Extension]
 	internal static Block AllocateBlock(ref T t, int sizeOf, int alignOf, int items) { }
 
-	[Extension]
-	internal static Block AllocateBlock(ref T t, U u, int items) { }
+	internal static Block AllocateBlock(ref T t, T u, int items) { }
 
-	[Extension]
 	internal static void* AllocateStruct(ref T t, U u, int items) { }
 
-	[BurstDiscard]
 	private static void CheckDelegate(ref bool useDelegate) { }
 
-	[Conditional("ENABLE_UNITY_COLLECTIONS_CHECKS")]
-	[Conditional("UNITY_DOTS_DEBUG")]
 	internal static void CheckFailedToAllocate(int error) { }
 
-	[Conditional("ENABLE_UNITY_COLLECTIONS_CHECKS")]
-	[Conditional("UNITY_DOTS_DEBUG")]
 	internal static void CheckFailedToFree(int error) { }
 
-	[Conditional("ENABLE_UNITY_COLLECTIONS_CHECKS")]
-	[Conditional("UNITY_DOTS_DEBUG")]
 	internal static void CheckValid(AllocatorHandle handle) { }
 
 	public static AllocatorHandle ConvertToAllocatorHandle(Allocator a) { }
 
-	[ExcludeFromBurstCompatTesting("Register uses managed delegate")]
 	internal static T CreateAllocator(AllocatorHandle backingAllocator, bool isGlobal = null, int globalIndex = null) { }
 
-	[ExcludeFromBurstCompatTesting("Registration uses managed delegates")]
-	[Extension]
 	internal static void DestroyAllocator(ref T t, AllocatorHandle backingAllocator) { }
 
-	[BurstDiscard]
 	private static void forward_mono_allocate_block(ref Block block, ref int error) { }
 
-	[Extension]
-	internal static void Free(ref T t, void* pointer, int sizeOf, int alignOf, int items) { }
+	internal static void Free(ref U t, void* pointer, int sizeOf, int alignOf, int items) { }
 
-	[Extension]
-	internal static void Free(ref T t, U* pointer, int items) { }
+	internal static void Free(ref T t, T* pointer, int items) { }
 
 	public static void Free(AllocatorHandle handle, void* pointer, int itemSizeInBytes, int alignmentInBytes, int items = null) { }
 
-	public static void Free(AllocatorHandle handle, T* pointer, int items = null) { }
+	public static void Free(AllocatorHandle handle, U* pointer, int items = null) { }
 
 	public static void Free(AllocatorHandle handle, void* pointer) { }
 
-	[Extension]
 	internal static void FreeBlock(ref T t, ref Block block) { }
 
 	public static void Initialize() { }
@@ -739,8 +692,6 @@ public static class AllocatorManager
 
 	internal static AllocatorHandle Register(nint allocatorState, FunctionPointer<TryFunction> functionPointer, bool IsAutoDispose = null, bool isGlobal = null, int globalIndex = null) { }
 
-	[ExcludeFromBurstCompatTesting("Uses managed delegate")]
-	[Extension]
 	public static void Register(ref T t, bool IsAutoDispose = null, bool isGlobal = null, int globalIndex = null) { }
 
 	public static void Shutdown() { }
@@ -749,11 +700,8 @@ public static class AllocatorManager
 
 	private static int TryLegacy(ref Block block) { }
 
-	[Extension]
 	public static void UnmanagedUnregister(ref T t) { }
 
-	[ExcludeFromBurstCompatTesting("Uses managed delegate")]
-	[Extension]
 	public static void Unregister(ref T t) { }
 
 	private static bool UseDelegate() { }

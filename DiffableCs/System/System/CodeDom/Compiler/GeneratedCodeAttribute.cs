@@ -1,6 +1,5 @@
 namespace System.CodeDom.Compiler;
 
-[AttributeUsage(32767, Inherited = False, AllowMultiple = False)]
 public sealed class GeneratedCodeAttribute : Attribute
 {
 	private readonly string tool; //Field offset: 0x10

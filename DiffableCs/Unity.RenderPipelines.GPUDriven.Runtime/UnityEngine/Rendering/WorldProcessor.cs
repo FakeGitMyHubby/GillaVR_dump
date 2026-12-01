@@ -1,6 +1,6 @@
 namespace UnityEngine.Rendering;
 
-internal class WorldProcessor : T
+internal class WorldProcessor : List<UsingEntry>
 {
 	private GPUDrivenProcessor m_GPUDrivenProcessor; //Field offset: 0x10
 	private ObjectDispatcher m_ObjectDispatcher; //Field offset: 0x18

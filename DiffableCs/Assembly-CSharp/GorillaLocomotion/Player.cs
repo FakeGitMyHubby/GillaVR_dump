@@ -71,6 +71,8 @@ public class Player : MonoBehaviour
 	private readonly Vector3[] intoAt; //Field offset: 0x200
 	private readonly Vector3[] intoFaces; //Field offset: 0x208
 	private readonly Collider[] intoOn; //Field offset: 0x210
+	private Transform drawnLeft; //Field offset: 0x218
+	private Transform drawnRight; //Field offset: 0x220
 
 	public static Player Instance
 	{
@@ -83,13 +85,19 @@ public class Player : MonoBehaviour
 
 	private void Awake() { }
 
+	public void Carry(Vector3 by) { }
+
 	private bool CollisionsSphereCast(Vector3 startPosition, float sphereRadius, Vector3 movementVector, float precision, out Vector3 finalPosition, out RaycastHit hitInfo) { }
 
 	private Vector3 CurrentLeftHandPosition() { }
 
 	private Vector3 CurrentRightHandPosition() { }
 
+	public static Transform Drawn(Transform hand) { }
+
 	private void FollowerToHand(Transform follower, Vector3 hand) { }
+
+	private Transform FreeHand(ref Transform drawn, string name, Vector3 at, Quaternion turn) { }
 
 	public static Player get_Instance() { }
 

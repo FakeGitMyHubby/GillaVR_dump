@@ -1,6 +1,6 @@
 namespace System.ComponentModel;
 
-public class Win32Exception : ExternalException, C
+public class Win32Exception : ExternalException, IEquatable<T>
 {
 	private readonly int nativeErrorCode; //Field offset: 0x8C
 

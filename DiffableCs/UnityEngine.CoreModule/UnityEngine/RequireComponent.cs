@@ -1,7 +1,5 @@
 namespace UnityEngine;
 
-[AttributeUsage(4, AllowMultiple = True)]
-[RequiredByNativeCode]
 public sealed class RequireComponent : Attribute
 {
 	public Type m_Type0; //Field offset: 0x10

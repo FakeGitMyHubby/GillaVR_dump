@@ -9,7 +9,6 @@ public static class NetworkAssetSourceAssetBundle
 
 	internal static object LoadAssetFromBundle(AssetBundle bundle, string assetName, string nestedAssetName, bool synchronous) { }
 
-	[RuntimeInitializeOnLoadMethod(4)]
 	private static void ResetStaticFields() { }
 
 }

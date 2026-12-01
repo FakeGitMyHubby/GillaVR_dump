@@ -1,6 +1,6 @@
 namespace Liv.Lck;
 
-internal interface ILckAudioMixer : IComparable<ValueTuple<T1, T2, T3>>
+internal interface ILckAudioMixer : T
 {
 
 	public float GetGameOutputLevel() { }

@@ -1,15 +1,13 @@
 namespace System.Collections;
 
-[DebuggerDisplay("Count = {Count}")]
-[DebuggerTypeProxy(typeof(StackDebugView))]
-public class Stack : TResult, T, T
+public class Stack : IEnumerable<TValue>, T, IEnumerable<T>
 {
 	internal class SortedListDebugView
 	{
 
 	}
 
-	private class StackEnumerator : TResult, T
+	private class StackEnumerator : IEnumerable<TValue>, T
 	{
 		private Stack _stack; //Field offset: 0x10
 		private int _index; //Field offset: 0x18

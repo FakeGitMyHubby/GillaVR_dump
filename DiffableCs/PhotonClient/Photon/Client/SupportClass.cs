@@ -60,7 +60,6 @@ public class SupportClass
 
 	public static uint CalculateCrc(byte[] buffer, int offset, int length) { }
 
-	[Obsolete("Use overloaded CalculateCrc version with offset.")]
 	public static uint CalculateCrc(byte[] buffer, int length) { }
 
 	public static string DictionaryToString(IDictionary dictionary, bool includeTypes = null) { }

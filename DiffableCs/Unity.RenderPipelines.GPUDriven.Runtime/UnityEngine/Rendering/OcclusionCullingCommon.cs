@@ -1,6 +1,6 @@
 namespace UnityEngine.Rendering;
 
-internal class OcclusionCullingCommon : T
+internal class OcclusionCullingCommon : List<Frame>
 {
 	private struct DebugOccluderViewData
 	{
@@ -106,10 +106,8 @@ internal class OcclusionCullingCommon : T
 
 	public OcclusionCullingCommon() { }
 
-	[CompilerGenerated]
 	private void <Initialize>b__23_0(OcclusionTestOverlaySetupPassData data, ComputeGraphContext ctx) { }
 
-	[CompilerGenerated]
 	private void <Initialize>b__23_1(OcclusionTestOverlayPassData data, RasterGraphContext ctx) { }
 
 	private void CreateFarDepthPyramid(ComputeCommandBuffer cmd, in OccluderParameters occluderParams, ReadOnlySpan<OccluderSubviewUpdate> occluderSubviewUpdates, in OccluderHandles occluderHandles) { }

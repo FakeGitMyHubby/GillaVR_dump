@@ -2,7 +2,6 @@ namespace UnityEngine.XR.OpenXR;
 
 internal class OpenXRRestarter : MonoBehaviour
 {
-	[CompilerGenerated]
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
@@ -22,8 +21,7 @@ internal class OpenXRRestarter : MonoBehaviour
 
 	}
 
-	[CompilerGenerated]
-	private sealed class <PauseAndRetryInitializationCoroutine>d__35 : T, IComparable<FixedList32Bytes<T>>, T
+	private sealed class <PauseAndRetryInitializationCoroutine>d__35 : List<float>, T, List<float>
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -32,39 +30,31 @@ internal class OpenXRRestarter : MonoBehaviour
 
 		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
-			[DebuggerHidden]
 			 get { } //Length: 8
 		}
 
 		private object System.Collections.IEnumerator.Current
 		{
-			[DebuggerHidden]
 			 get { } //Length: 8
 		}
 
-		[DebuggerHidden]
 		public <PauseAndRetryInitializationCoroutine>d__35(int <>1__state) { }
 
 		private void <>m__Finally1() { }
 
 		private bool MoveNext() { }
 
-		[DebuggerHidden]
 		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
-		[DebuggerHidden]
 		private object System.Collections.IEnumerator.get_Current() { }
 
-		[DebuggerHidden]
 		private void System.Collections.IEnumerator.Reset() { }
 
-		[DebuggerHidden]
 		private void System.IDisposable.Dispose() { }
 
 	}
 
-	[CompilerGenerated]
-	private sealed class <PauseAndShutdownAndRestartCoroutine>d__34 : IComparable<FixedList32Bytes<T>>, T, IComparable<FixedList32Bytes<T>>
+	private sealed class <PauseAndShutdownAndRestartCoroutine>d__34 : T, List<float>, T
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -73,33 +63,26 @@ internal class OpenXRRestarter : MonoBehaviour
 
 		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
-			[DebuggerHidden]
 			 get { } //Length: 8
 		}
 
 		private object System.Collections.IEnumerator.Current
 		{
-			[DebuggerHidden]
 			 get { } //Length: 8
 		}
 
-		[DebuggerHidden]
 		public <PauseAndShutdownAndRestartCoroutine>d__34(int <>1__state) { }
 
 		private void <>m__Finally1() { }
 
 		private bool MoveNext() { }
 
-		[DebuggerHidden]
 		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
-		[DebuggerHidden]
 		private object System.Collections.IEnumerator.get_Current() { }
 
-		[DebuggerHidden]
 		private void System.Collections.IEnumerator.Reset() { }
 
-		[DebuggerHidden]
 		private void System.IDisposable.Dispose() { }
 
 	}
@@ -107,9 +90,7 @@ internal class OpenXRRestarter : MonoBehaviour
 	private static OpenXRRestarter s_Instance; //Field offset: 0x0
 	private static int m_pauseAndRestartCoroutineCount; //Field offset: 0x8
 	private static int m_pauseAndRestartAttempts; //Field offset: 0xC
-	[CompilerGenerated]
 	private static float <TimeBetweenRestartAttempts>k__BackingField; //Field offset: 0x10
-	[CompilerGenerated]
 	private static bool <DisableApplicationQuit>k__BackingField; //Field offset: 0x14
 	internal Action onAfterRestart; //Field offset: 0x20
 	internal Action onAfterShutdown; //Field offset: 0x28
@@ -121,9 +102,7 @@ internal class OpenXRRestarter : MonoBehaviour
 
 	internal static bool DisableApplicationQuit
 	{
-		[CompilerGenerated]
 		 get { } //Length: 88
-		[CompilerGenerated]
 		 set { } //Length: 96
 	}
 
@@ -149,9 +128,7 @@ internal class OpenXRRestarter : MonoBehaviour
 
 	public static float TimeBetweenRestartAttempts
 	{
-		[CompilerGenerated]
 		 get { } //Length: 88
-		[CompilerGenerated]
 		 set { } //Length: 100
 	}
 
@@ -161,7 +138,6 @@ internal class OpenXRRestarter : MonoBehaviour
 
 	private void DecrementPauseAndRestartCoroutineCount() { }
 
-	[CompilerGenerated]
 	internal static bool get_DisableApplicationQuit() { }
 
 	public static OpenXRRestarter get_Instance() { }
@@ -172,30 +148,24 @@ internal class OpenXRRestarter : MonoBehaviour
 
 	internal static int get_PauseAndRestartCoroutineCount() { }
 
-	[CompilerGenerated]
 	public static float get_TimeBetweenRestartAttempts() { }
 
 	private void IncrementPauseAndRestartCoroutineCount() { }
 
 	public void PauseAndRetryInitialization() { }
 
-	[IteratorStateMachine(typeof(<PauseAndRetryInitializationCoroutine>d__35))]
 	private IEnumerator PauseAndRetryInitializationCoroutine(float pauseTimeInSeconds) { }
 
 	public void PauseAndShutdownAndRestart() { }
 
-	[IteratorStateMachine(typeof(<PauseAndShutdownAndRestartCoroutine>d__34))]
 	private IEnumerator PauseAndShutdownAndRestartCoroutine(float pauseTimeInSeconds) { }
 
 	public void ResetCallbacks() { }
 
-	[IteratorStateMachine(typeof(<RestartCoroutine>d__36))]
 	private IEnumerator RestartCoroutine(bool shouldRestart, bool shouldShutdown) { }
 
-	[CompilerGenerated]
 	internal static void set_DisableApplicationQuit(bool value) { }
 
-	[CompilerGenerated]
 	public static void set_TimeBetweenRestartAttempts(float value) { }
 
 	public void Shutdown() { }

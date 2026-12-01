@@ -1,7 +1,5 @@
 namespace UnityEditor.Analytics;
 
-[ExcludeFromDocs]
-[RequiredByNativeCode(GenerateProxy = True)]
 public class PackageManagerResolvePackageAnalytic : PackageManagerBaseAnalytic
 {
 	public string[] packages; //Field offset: 0x60
@@ -15,7 +13,6 @@ public class PackageManagerResolvePackageAnalytic : PackageManagerBaseAnalytic
 
 	public PackageManagerResolvePackageAnalytic() { }
 
-	[RequiredByNativeCode]
 	internal static PackageManagerResolvePackageAnalytic CreatePackageManagerResolvePackageAnalytic() { }
 
 }

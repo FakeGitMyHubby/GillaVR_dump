@@ -1,10 +1,7 @@
 namespace Photon.Voice.Unity;
 
-[AddComponentMenu("Photon Voice/Unity Voice Client")]
-[HelpURL("https://doc.photonengine.com/en-us/voice/v2/getting-started/voice-intro")]
 public class UnityVoiceClient : VoiceConnection
 {
-	[SerializeField]
 	public bool UseVoiceAppSettings; //Field offset: 0xDD
 
 	public override bool AlwaysUsePrimaryRecorder

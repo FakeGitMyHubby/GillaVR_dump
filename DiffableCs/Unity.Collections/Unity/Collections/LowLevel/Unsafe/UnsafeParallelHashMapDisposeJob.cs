@@ -1,9 +1,7 @@
 namespace Unity.Collections.LowLevel.Unsafe;
 
-[BurstCompile]
-internal struct UnsafeParallelHashMapDisposeJob : Func<DataColumn, Type>
+internal struct UnsafeParallelHashMapDisposeJob : T
 {
-	[NativeDisableUnsafePtrRestriction]
 	public UnsafeParallelHashMapData* Data; //Field offset: 0x0
 	public AllocatorHandle Allocator; //Field offset: 0x8
 

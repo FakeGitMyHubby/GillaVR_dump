@@ -76,16 +76,12 @@ public static class Blitter
 
 	private static Blitter() { }
 
-	[CompilerGenerated]
 	internal static Vector2[] <Initialize>g__GetFullScreenTriangleTexCoord|17_1() { }
 
-	[CompilerGenerated]
 	internal static Vector3[] <Initialize>g__GetFullScreenTriangleVertexPosition|17_0(float z) { }
 
-	[CompilerGenerated]
 	internal static Vector2[] <Initialize>g__GetQuadTexCoord|17_3() { }
 
-	[CompilerGenerated]
 	internal static Vector3[] <Initialize>g__GetQuadVertexPosition|17_2(float z) { }
 
 	public static void BlitCameraTexture(CommandBuffer cmd, RTHandle source, RTHandle destination, float mipLevel = null, bool bilinear = null) { }

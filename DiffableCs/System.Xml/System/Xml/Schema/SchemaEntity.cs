@@ -1,6 +1,6 @@
 namespace System.Xml.Schema;
 
-internal sealed class SchemaEntity : T
+internal sealed class SchemaEntity : INamedProperties<Translate>
 {
 	private XmlQualifiedName qname; //Field offset: 0x10
 	private string url; //Field offset: 0x18

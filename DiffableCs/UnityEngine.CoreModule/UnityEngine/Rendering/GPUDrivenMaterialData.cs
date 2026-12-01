@@ -1,6 +1,5 @@
 namespace UnityEngine.Rendering;
 
-[UsedByNativeCode]
 internal struct GPUDrivenMaterialData
 {
 	private uint data; //Field offset: 0x0

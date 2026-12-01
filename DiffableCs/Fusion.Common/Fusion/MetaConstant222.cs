@@ -1,7 +1,6 @@
 namespace Fusion;
 
-[IsReadOnly]
-public struct MetaConstant222 : T
+public struct MetaConstant222 : Nullable<TimeSpan>
 {
 
 	public int ExpectedSize

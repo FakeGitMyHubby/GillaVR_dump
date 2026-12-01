@@ -9,7 +9,7 @@ public class ApiProcessingEventArgs
 
 	public ApiProcessingEventArgs() { }
 
-	public TRequest GetRequest() { }
+	public TEventArgs GetRequest() { }
 
 }
 

@@ -2,7 +2,6 @@ namespace UnityEngine.Rendering.RenderGraphModule;
 
 public sealed class RenderGraphObjectPool
 {
-	[CompilerGenerated]
 	private sealed class <>c
 	{
 		public static readonly <>c<T> <>9; //Field offset: 0x0
@@ -36,9 +35,9 @@ public sealed class RenderGraphObjectPool
 
 	internal void Cleanup() { }
 
-	internal T Get() { }
+	internal PassData Get() { }
 
-	public T[] GetTempArray(int size) { }
+	public PassData[] GetTempArray(int size) { }
 
 	public MaterialPropertyBlock GetTempMaterialPropertyBlock() { }
 

@@ -1,9 +1,7 @@
 namespace UnityEngine.InputSystem.LowLevel;
 
-[Extension]
 public static class InputState
 {
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass7_0
 	{
 		public InputUpdateDelegate value; //Field offset: 0x10
@@ -48,7 +46,7 @@ public static class InputState
 
 	public static void Change(InputControl control, TState state, InputUpdateType updateType = null, InputEventPtr eventPtr = null) { }
 
-	public static void Change(InputControl control, ref TState state, InputUpdateType updateType = null, InputEventPtr eventPtr = null) { }
+	public static void Change(InputControl control, ref TCommand state, InputUpdateType updateType = null, InputEventPtr eventPtr = null) { }
 
 	public static double get_currentTime() { }
 
@@ -56,7 +54,6 @@ public static class InputState
 
 	public static uint get_updateCount() { }
 
-	[Extension]
 	public static bool IsIntegerFormat(FourCC format) { }
 
 	public static void remove_onChange(Action<InputDevice, InputEventPtr> value) { }

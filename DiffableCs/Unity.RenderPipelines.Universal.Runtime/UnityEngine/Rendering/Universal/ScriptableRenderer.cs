@@ -1,8 +1,7 @@
 namespace UnityEngine.Rendering.Universal;
 
-public abstract class ScriptableRenderer : AlignOfHelper<GPUDrivenMaterial>
+public abstract class ScriptableRenderer : T
 {
-	[CompilerGenerated]
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
@@ -92,184 +91,128 @@ public abstract class ScriptableRenderer : AlignOfHelper<GPUDrivenMaterial>
 
 	public class RenderingFeatures
 	{
-		[CompilerGenerated]
 		private bool <cameraStacking>k__BackingField; //Field offset: 0x10
-		[CompilerGenerated]
 		private bool <msaa>k__BackingField; //Field offset: 0x11
-		[CompilerGenerated]
 		private bool <overlayCamera>k__BackingField; //Field offset: 0x12
-		[CompilerGenerated]
 		private bool <supportsHDR>k__BackingField; //Field offset: 0x13
-		[CompilerGenerated]
 		private bool <postProcessing>k__BackingField; //Field offset: 0x14
-		[CompilerGenerated]
 		private bool <upscaling>k__BackingField; //Field offset: 0x15
-		[CompilerGenerated]
 		private bool <gpuOcclusionCulling>k__BackingField; //Field offset: 0x16
-		[CompilerGenerated]
 		private bool <antiAliasing>k__BackingField; //Field offset: 0x17
-		[CompilerGenerated]
 		private bool <cameraOpaqueTexture>k__BackingField; //Field offset: 0x18
-		[CompilerGenerated]
 		private bool <cameraDepthTexture>k__BackingField; //Field offset: 0x19
-		[CompilerGenerated]
 		private bool <deferredLighting>k__BackingField; //Field offset: 0x1A
 
 		internal bool antiAliasing
 		{
-			[CompilerGenerated]
 			 get { } //Length: 8
-			[CompilerGenerated]
 			 set { } //Length: 8
 		}
 
 		internal bool cameraDepthTexture
 		{
-			[CompilerGenerated]
 			 get { } //Length: 8
-			[CompilerGenerated]
 			 set { } //Length: 8
 		}
 
 		internal bool cameraOpaqueTexture
 		{
-			[CompilerGenerated]
 			 get { } //Length: 8
-			[CompilerGenerated]
 			 set { } //Length: 8
 		}
 
-		[Obsolete("cameraStacking has been deprecated use SupportedCameraRenderTypes() in ScriptableRenderer instead. #from(2022.2) #breakingFrom(2023.1)", True)]
 		public bool cameraStacking
 		{
-			[CompilerGenerated]
 			 get { } //Length: 8
-			[CompilerGenerated]
 			 set { } //Length: 8
 		}
 
 		internal bool deferredLighting
 		{
-			[CompilerGenerated]
 			 get { } //Length: 8
-			[CompilerGenerated]
 			 set { } //Length: 8
 		}
 
 		internal bool gpuOcclusionCulling
 		{
-			[CompilerGenerated]
 			 get { } //Length: 8
-			[CompilerGenerated]
 			 set { } //Length: 8
 		}
 
 		public bool msaa
 		{
-			[CompilerGenerated]
 			 get { } //Length: 8
-			[CompilerGenerated]
 			 set { } //Length: 8
 		}
 
 		internal bool overlayCamera
 		{
-			[CompilerGenerated]
 			 get { } //Length: 8
-			[CompilerGenerated]
 			 set { } //Length: 8
 		}
 
 		internal bool postProcessing
 		{
-			[CompilerGenerated]
 			 get { } //Length: 8
-			[CompilerGenerated]
 			 set { } //Length: 8
 		}
 
 		internal bool supportsHDR
 		{
-			[CompilerGenerated]
 			 get { } //Length: 8
-			[CompilerGenerated]
 			 set { } //Length: 8
 		}
 
 		internal bool upscaling
 		{
-			[CompilerGenerated]
 			 get { } //Length: 8
-			[CompilerGenerated]
 			 set { } //Length: 8
 		}
 
 		public RenderingFeatures() { }
 
-		[CompilerGenerated]
 		internal bool get_antiAliasing() { }
 
-		[CompilerGenerated]
 		internal bool get_cameraDepthTexture() { }
 
-		[CompilerGenerated]
 		internal bool get_cameraOpaqueTexture() { }
 
-		[CompilerGenerated]
 		public bool get_cameraStacking() { }
 
-		[CompilerGenerated]
 		internal bool get_deferredLighting() { }
 
-		[CompilerGenerated]
 		internal bool get_gpuOcclusionCulling() { }
 
-		[CompilerGenerated]
 		public bool get_msaa() { }
 
-		[CompilerGenerated]
 		internal bool get_overlayCamera() { }
 
-		[CompilerGenerated]
 		internal bool get_postProcessing() { }
 
-		[CompilerGenerated]
 		internal bool get_supportsHDR() { }
 
-		[CompilerGenerated]
 		internal bool get_upscaling() { }
 
-		[CompilerGenerated]
 		internal void set_antiAliasing(bool value) { }
 
-		[CompilerGenerated]
 		internal void set_cameraDepthTexture(bool value) { }
 
-		[CompilerGenerated]
 		internal void set_cameraOpaqueTexture(bool value) { }
 
-		[CompilerGenerated]
 		public void set_cameraStacking(bool value) { }
 
-		[CompilerGenerated]
 		internal void set_deferredLighting(bool value) { }
 
-		[CompilerGenerated]
 		internal void set_gpuOcclusionCulling(bool value) { }
 
-		[CompilerGenerated]
 		public void set_msaa(bool value) { }
 
-		[CompilerGenerated]
 		internal void set_overlayCamera(bool value) { }
 
-		[CompilerGenerated]
 		internal void set_postProcessing(bool value) { }
 
-		[CompilerGenerated]
 		internal void set_supportsHDR(bool value) { }
 
-		[CompilerGenerated]
 		internal void set_upscaling(bool value) { }
 
 	}
@@ -288,23 +231,16 @@ public abstract class ScriptableRenderer : AlignOfHelper<GPUDrivenMaterial>
 	internal static ScriptableRenderer current; //Field offset: 0x0
 	private static Plane[] s_Planes; //Field offset: 0x8
 	private static Vector4[] s_VectorPlanes; //Field offset: 0x10
-	[CompilerGenerated]
 	private string <name>k__BackingField; //Field offset: 0x10
-	[CompilerGenerated]
 	private readonly DebugHandler <DebugHandler>k__BackingField; //Field offset: 0x18
-	[CompilerGenerated]
 	private RenderingFeatures <supportedRenderingFeatures>k__BackingField; //Field offset: 0x20
-	[CompilerGenerated]
 	private GraphicsDeviceType[] <unsupportedGraphicsDeviceTypes>k__BackingField; //Field offset: 0x28
 	private List<ScriptableRenderPass> m_ActiveRenderPassQueue; //Field offset: 0x30
 	private List<ScriptableRendererFeature> m_RendererFeatures; //Field offset: 0x38
 	private bool m_IsPipelineExecuting; //Field offset: 0x40
 	private ContextContainer m_frameData; //Field offset: 0x48
-	[CompilerGenerated]
 	private bool <useDepthPriming>k__BackingField; //Field offset: 0x50
-	[CompilerGenerated]
 	private bool <stripShadowsOffVariants>k__BackingField; //Field offset: 0x51
-	[CompilerGenerated]
 	private bool <stripAdditionalLightOffVariants>k__BackingField; //Field offset: 0x52
 
 	protected List<ScriptableRenderPass> activeRenderPassQueue
@@ -314,7 +250,6 @@ public abstract class ScriptableRenderer : AlignOfHelper<GPUDrivenMaterial>
 
 	internal DebugHandler DebugHandler
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
 	}
 
@@ -325,9 +260,7 @@ public abstract class ScriptableRenderer : AlignOfHelper<GPUDrivenMaterial>
 
 	internal string name
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		 set { } //Length: 8
 	}
 
@@ -338,25 +271,19 @@ public abstract class ScriptableRenderer : AlignOfHelper<GPUDrivenMaterial>
 
 	internal bool stripAdditionalLightOffVariants
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		 set { } //Length: 8
 	}
 
 	internal bool stripShadowsOffVariants
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		 set { } //Length: 8
 	}
 
 	public RenderingFeatures supportedRenderingFeatures
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		 set { } //Length: 8
 	}
 
@@ -367,17 +294,13 @@ public abstract class ScriptableRenderer : AlignOfHelper<GPUDrivenMaterial>
 
 	public GraphicsDeviceType[] unsupportedGraphicsDeviceTypes
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		 set { } //Length: 8
 	}
 
 	internal bool useDepthPriming
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		 set { } //Length: 8
 	}
 
@@ -415,31 +338,24 @@ public abstract class ScriptableRenderer : AlignOfHelper<GPUDrivenMaterial>
 
 	protected List<ScriptableRenderPass> get_activeRenderPassQueue() { }
 
-	[CompilerGenerated]
 	internal DebugHandler get_DebugHandler() { }
 
 	internal ContextContainer get_frameData() { }
 
-	[CompilerGenerated]
 	internal string get_name() { }
 
 	protected List<ScriptableRendererFeature> get_rendererFeatures() { }
 
-	[CompilerGenerated]
 	internal bool get_stripAdditionalLightOffVariants() { }
 
-	[CompilerGenerated]
 	internal bool get_stripShadowsOffVariants() { }
 
-	[CompilerGenerated]
 	public RenderingFeatures get_supportedRenderingFeatures() { }
 
 	public virtual bool get_supportsGPUOcclusion() { }
 
-	[CompilerGenerated]
 	public GraphicsDeviceType[] get_unsupportedGraphicsDeviceTypes() { }
 
-	[CompilerGenerated]
 	internal bool get_useDepthPriming() { }
 
 	protected static ClearFlag GetCameraClearFlag(ref CameraData cameraData) { }
@@ -474,22 +390,16 @@ public abstract class ScriptableRenderer : AlignOfHelper<GPUDrivenMaterial>
 
 	internal virtual void ReleaseRenderTargets() { }
 
-	[CompilerGenerated]
 	internal void set_name(string value) { }
 
-	[CompilerGenerated]
 	internal void set_stripAdditionalLightOffVariants(bool value) { }
 
-	[CompilerGenerated]
 	internal void set_stripShadowsOffVariants(bool value) { }
 
-	[CompilerGenerated]
 	public void set_supportedRenderingFeatures(RenderingFeatures value) { }
 
-	[CompilerGenerated]
 	public void set_unsupportedGraphicsDeviceTypes(GraphicsDeviceType[] value) { }
 
-	[CompilerGenerated]
 	internal void set_useDepthPriming(bool value) { }
 
 	internal static void SetCameraMatrices(RasterCommandBuffer cmd, UniversalCameraData cameraData, bool setInverseMatrices, bool isTargetFlipped) { }

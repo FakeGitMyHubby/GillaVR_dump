@@ -1,6 +1,6 @@
 namespace UnityEngine;
 
-public struct Pose : AlignOfHelper<UnsafeList<AttachmentDescriptor>>, T
+public struct Pose : T, JsonConverter<bool>
 {
 	private static readonly Pose k_Identity; //Field offset: 0x0
 	public Vector3 position; //Field offset: 0x0

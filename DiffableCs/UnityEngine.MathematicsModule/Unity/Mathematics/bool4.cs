@@ -1,9 +1,6 @@
 namespace Unity.Mathematics;
 
-[DebuggerTypeProxy(typeof(DebuggerProxy))]
-[DefaultMember("Item")]
-[Il2CppEagerStaticClassConstruction]
-public struct bool4 : T
+public struct bool4 : PlayFabRequestEvent<LoginWithGooglePlayGamesServicesRequest>
 {
 	internal sealed class DebuggerProxy
 	{

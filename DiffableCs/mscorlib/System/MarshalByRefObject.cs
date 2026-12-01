@@ -1,6 +1,5 @@
 namespace System;
 
-[ComVisible(True)]
 public abstract class MarshalByRefObject
 {
 	private object _identity; //Field offset: 0x10

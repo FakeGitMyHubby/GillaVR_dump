@@ -1,6 +1,5 @@
 namespace System.Security.Cryptography;
 
-[ComVisible(True)]
 public class RSAPKCS1KeyExchangeFormatter : AsymmetricKeyExchangeFormatter
 {
 	private RandomNumberGenerator RngValue; //Field offset: 0x10

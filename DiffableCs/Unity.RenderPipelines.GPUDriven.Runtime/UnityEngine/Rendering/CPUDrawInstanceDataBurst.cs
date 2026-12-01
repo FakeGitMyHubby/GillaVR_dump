@@ -1,6 +1,5 @@
 namespace UnityEngine.Rendering;
 
-[BurstCompile]
 internal static class CPUDrawInstanceDataBurst
 {
 	private struct MonoScriptData
@@ -13,7 +12,6 @@ internal static class CPUDrawInstanceDataBurst
 
 	}
 
-	[UnmanagedFunctionPointer(2)]
 	internal delegate RemoveDrawInstanceIndices_00000018$PostfixBurstDelegate
 	{
 
@@ -30,11 +28,8 @@ internal static class CPUDrawInstanceDataBurst
 
 	private static void RemoveDrawBatch(in DrawKey key, ref NativeParallelHashMap<RangeKey, int> rangeHash, ref NativeParallelHashMap<DrawKey, int> batchHash, ref NativeList<DrawRange> drawRanges, ref NativeList<DrawBatch> drawBatches) { }
 
-	[BurstCompile(DisableSafetyChecks = True, OptimizeFor = 1)]
-	[MonoPInvokeCallback(typeof(RemoveDrawInstanceIndices_00000018$PostfixBurstDelegate))]
 	public static void RemoveDrawInstanceIndices(in NativeArray<int> drawInstanceIndicesSorted, ref NativeList<DrawInstance> drawInstances, ref NativeParallelHashMap<RangeKey, int> rangeHash, ref NativeParallelHashMap<DrawKey, int> batchHash, ref NativeList<DrawRange> drawRanges, ref NativeList<DrawBatch> drawBatches) { }
 
-	[BurstCompile(DisableSafetyChecks = True, OptimizeFor = 1)]
 	internal static void RemoveDrawInstanceIndices$BurstManaged(in NativeArray<int> drawInstanceIndicesSorted, ref NativeList<DrawInstance> drawInstances, ref NativeParallelHashMap<RangeKey, int> rangeHash, ref NativeParallelHashMap<DrawKey, int> batchHash, ref NativeList<DrawRange> drawRanges, ref NativeList<DrawBatch> drawBatches) { }
 
 	private static void RemoveDrawRange(in RangeKey key, ref NativeParallelHashMap<RangeKey, int> rangeHash, ref NativeList<DrawRange> drawRanges) { }

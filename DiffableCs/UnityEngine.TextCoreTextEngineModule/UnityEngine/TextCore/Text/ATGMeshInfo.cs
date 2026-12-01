@@ -1,7 +1,5 @@
 namespace UnityEngine.TextCore.Text;
 
-[NativeHeader("Modules/TextCoreTextEngine/Native/ATGMeshInfo.h")]
-[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEngine.UIElementsModule", "UnityEngine.IMGUIModule"})]
 internal struct ATGMeshInfo
 {
 	private nint m_TextElementInfosPtr; //Field offset: 0x0

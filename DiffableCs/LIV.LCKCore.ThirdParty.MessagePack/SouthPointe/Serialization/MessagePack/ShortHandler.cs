@@ -1,6 +1,6 @@
 namespace SouthPointe.Serialization.MessagePack;
 
-public class ShortHandler : T
+public class ShortHandler : PlayFabRequestEvent<LinkXboxAccountRequest>
 {
 
 	public ShortHandler() { }

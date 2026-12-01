@@ -1,7 +1,6 @@
 namespace Fusion;
 
-[NetworkStructWeaved(4)]
-public struct NetworkRNG : Action<long>
+public struct NetworkRNG : T
 {
 	public const int SIZE = null; //Field offset: 0x0
 	public const uint MAX = null; //Field offset: 0x0
@@ -14,16 +13,13 @@ public struct NetworkRNG : Action<long>
 
 	public NetworkRNG Peek
 	{
-		[IsReadOnly]
 		 get { } //Length: 12
 	}
 
 	public NetworkRNG(int seed) { }
 
-	[IsReadOnly]
 	public NetworkRNG get_Peek() { }
 
-	[IsReadOnly]
 	public override int GetHashCode() { }
 
 	public ulong Next(ulong minInclusive, ulong maxExclusive) { }
@@ -74,22 +70,16 @@ public struct NetworkRNG : Action<long>
 
 	public ulong NextUInt64() { }
 
-	[Obsolete("Prefer using Next")]
 	public int RangeExclusive(int minExclusive, int maxExclusive) { }
 
-	[Obsolete("Prefer using Next")]
 	public uint RangeExclusive(uint minExclusive, uint maxExclusive) { }
 
-	[Obsolete("Prefer using NextInclusive")]
 	public double RangeInclusive(double minInclusive, double maxInclusive) { }
 
-	[Obsolete("Prefer using NextInclusive")]
 	public float RangeInclusive(float minInclusive, float maxInclusive) { }
 
-	[Obsolete("Prefer using NextInclusive")]
 	public int RangeInclusive(int minInclusive, int maxInclusive) { }
 
-	[Obsolete("Prefer using NextInclusive")]
 	public uint RangeInclusive(uint minInclusive, uint maxInclusive) { }
 
 }

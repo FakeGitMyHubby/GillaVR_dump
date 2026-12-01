@@ -1,18 +1,11 @@
 namespace Photon.Voice.Unity;
 
-[AddComponentMenu("Photon Voice/Speaker")]
-[DisallowMultipleComponent]
-[RequireComponent(typeof(AudioSource))]
 public class Speaker : VoiceComponent
 {
 	protected IAudioOut<float> audioOutput; //Field offset: 0x28
-	[SerializeField]
 	protected PlayDelayConfig playDelayConfig; //Field offset: 0x30
-	[SerializeField]
 	protected bool restartOnDeviceChange; //Field offset: 0x40
-	[CompilerGenerated]
 	private Action<Speaker> <OnRemoteVoiceRemoveAction>k__BackingField; //Field offset: 0x48
-	[CompilerGenerated]
 	private RemoteVoiceLink <RemoteVoice>k__BackingField; //Field offset: 0x50
 	private int restartPlaybackPending; //Field offset: 0x58
 
@@ -33,9 +26,7 @@ public class Speaker : VoiceComponent
 
 	public Action<Speaker> OnRemoteVoiceRemoveAction
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		 set { } //Length: 8
 	}
 
@@ -53,9 +44,7 @@ public class Speaker : VoiceComponent
 
 	public RemoteVoiceLink RemoteVoice
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		private set { } //Length: 8
 	}
 
@@ -79,14 +68,12 @@ public class Speaker : VoiceComponent
 
 	public int get_Lag() { }
 
-	[CompilerGenerated]
 	public Action<Speaker> get_OnRemoteVoiceRemoveAction() { }
 
 	public int get_PlayDelay() { }
 
 	public PlayDelayConfig get_PlayDelayConfig() { }
 
-	[CompilerGenerated]
 	public RemoteVoiceLink get_RemoteVoice() { }
 
 	public bool get_RestartOnDeviceChange() { }
@@ -103,14 +90,12 @@ public class Speaker : VoiceComponent
 
 	public void RestartPlayback() { }
 
-	[CompilerGenerated]
 	public void set_OnRemoteVoiceRemoveAction(Action<Speaker> value) { }
 
 	public void set_PlayDelay(int value) { }
 
 	public void set_PlayDelayConfig(PlayDelayConfig value) { }
 
-	[CompilerGenerated]
 	private void set_RemoteVoice(RemoteVoiceLink value) { }
 
 	public void set_RestartOnDeviceChange(bool value) { }

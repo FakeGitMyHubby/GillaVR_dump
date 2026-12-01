@@ -1,6 +1,5 @@
 namespace UnityEngine.ProBuilder;
 
-[Extension]
 public static class Math
 {
 	public const float phi = null; //Field offset: 0x0
@@ -12,22 +11,16 @@ public static class Math
 	private static Vector3 tv3; //Field offset: 0x18
 	private static Vector3 tv4; //Field offset: 0x24
 
-	[Extension]
 	internal static Vector3 Abs(Vector3 v) { }
 
-	[Extension]
 	internal static bool Approx(float a, float b, float delta = null) { }
 
-	[Extension]
 	internal static bool Approx2(Vector2 a, Vector2 b, float delta = null) { }
 
-	[Extension]
 	internal static bool Approx3(Vector3 a, Vector3 b, float delta = null) { }
 
-	[Extension]
 	internal static bool Approx4(Vector4 a, Vector4 b, float delta = null) { }
 
-	[Extension]
 	internal static bool ApproxC(Color a, Color b, float delta = null) { }
 
 	public static Vector4 Average(IList<Vector4> array, IList<int> indexes = null) { }
@@ -44,10 +37,8 @@ public static class Math
 
 	public static float DistancePointLineSegment(Vector2 point, Vector2 lineStart, Vector2 lineEnd) { }
 
-	[Extension]
 	internal static Vector3 DivideBy(Vector3 v, Vector3 o) { }
 
-	[Extension]
 	internal static Vector2 DivideBy(Vector2 v, Vector2 o) { }
 
 	internal static Vector3 EnsureUnitVector(Vector3 value) { }
@@ -90,7 +81,7 @@ public static class Math
 
 	internal static float MakeNonZero(float value, float min = null) { }
 
-	internal static T Max(T[] array) { }
+	internal static K Max(K[] array) { }
 
 	internal static T Min(T[] array) { }
 
@@ -130,15 +121,12 @@ public static class Math
 
 	public static Vector2 ReflectPoint(Vector2 point, Vector2 lineStart, Vector2 lineEnd) { }
 
-	[Extension]
 	internal static Vector2 RotateAroundPoint(Vector2 v, Vector2 origin, float theta) { }
 
-	[Extension]
 	public static Vector2 ScaleAroundPoint(Vector2 v, Vector2 origin, Vector2 scale) { }
 
 	public static float Secant(float x) { }
 
-	[Extension]
 	internal static Vector3 Sign(Vector3 v) { }
 
 	internal static float SignedAngle(Vector2 a, Vector2 b) { }
@@ -153,7 +141,6 @@ public static class Math
 
 	internal static void Subtract(Vector3 a, Vector3 b, ref Vector3 res) { }
 
-	[Extension]
 	internal static float Sum(Vector3 v) { }
 
 	public static float TriangleArea(Vector3 x, Vector3 y, Vector3 z) { }

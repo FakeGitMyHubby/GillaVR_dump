@@ -1,6 +1,5 @@
 namespace UnityEngine.UIElements.StyleSheets;
 
-[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIBuilderModule", "UnityEditor.UIToolkitAuthoringModule"})]
 internal enum StyleEnumType : int
 {
 	Align = null,

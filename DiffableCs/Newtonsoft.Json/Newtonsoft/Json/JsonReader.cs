@@ -1,87 +1,64 @@
 namespace Newtonsoft.Json;
 
-[Nullable(0)]
-[NullableContext(2)]
-public abstract class JsonReader : AlignOfHelper<Info>
+public abstract class JsonReader : T
 {
-	[CompilerGenerated]
-	private struct <MoveToContentFromNonContentAsync>d__14 : T
+	private struct <MoveToContentFromNonContentAsync>d__14 : KeyValuePair<string, AngleUnit>
 	{
 		public int <>1__state; //Field offset: 0x0
-		[Nullable(0)]
 		public AsyncTaskMethodBuilder<bool> <>t__builder; //Field offset: 0x8
-		[Nullable(0)]
 		public JsonReader <>4__this; //Field offset: 0x20
 		public CancellationToken cancellationToken; //Field offset: 0x28
-		[Nullable(0)]
 		private ConfiguredTaskAwaiter<bool> <>u__1; //Field offset: 0x30
 
 		private void MoveNext() { }
 
-		[DebuggerHidden]
 		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
-	[CompilerGenerated]
-	private struct <ReadAndMoveToContentAsync>d__12 : AlignOfHelper<AnimatedFadeData>
+	private struct <ReadAndMoveToContentAsync>d__12 : T
 	{
 		public int <>1__state; //Field offset: 0x0
-		[Nullable(0)]
 		public AsyncTaskMethodBuilder<bool> <>t__builder; //Field offset: 0x8
-		[Nullable(0)]
 		public JsonReader <>4__this; //Field offset: 0x20
 		public CancellationToken cancellationToken; //Field offset: 0x28
-		[Nullable(0)]
 		private ConfiguredTaskAwaiter<bool> <>u__1; //Field offset: 0x30
 
 		private void MoveNext() { }
 
-		[DebuggerHidden]
 		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
-	[CompilerGenerated]
-	private struct <ReadArrayIntoByteArrayAsync>d__5 : T
+	private struct <ReadArrayIntoByteArrayAsync>d__5 : KeyValuePair<string, bool>
 	{
 		public int <>1__state; //Field offset: 0x0
-		[Nullable(0)]
 		public AsyncTaskMethodBuilder<byte[]> <>t__builder; //Field offset: 0x8
-		[Nullable(0)]
 		public JsonReader <>4__this; //Field offset: 0x20
 		public CancellationToken cancellationToken; //Field offset: 0x28
-		[Nullable(0)]
 		private List<byte> <buffer>5__2; //Field offset: 0x30
-		[Nullable(0)]
 		private ConfiguredTaskAwaiter<bool> <>u__1; //Field offset: 0x38
 
 		private void MoveNext() { }
 
-		[DebuggerHidden]
 		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
-	[CompilerGenerated]
-	private struct <ReaderReadAndAssertAsync>d__2 : AlignOfHelper<Info>
+	private struct <ReaderReadAndAssertAsync>d__2 : T
 	{
 		public int <>1__state; //Field offset: 0x0
 		public AsyncTaskMethodBuilder <>t__builder; //Field offset: 0x8
-		[Nullable(0)]
 		public JsonReader <>4__this; //Field offset: 0x20
 		public CancellationToken cancellationToken; //Field offset: 0x28
-		[Nullable(0)]
 		private ConfiguredTaskAwaiter<bool> <>u__1; //Field offset: 0x30
 
 		private void MoveNext() { }
 
-		[DebuggerHidden]
 		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
-	[Nullable(0)]
 	private class Entry
 	{
 		internal readonly string Value; //Field offset: 0x10
@@ -92,7 +69,6 @@ public abstract class JsonReader : AlignOfHelper<Info>
 
 	}
 
-	[NullableContext(0)]
 	protected internal enum State : int
 	{
 		Start = null,
@@ -123,25 +99,18 @@ public abstract class JsonReader : AlignOfHelper<Info>
 	internal FloatParseHandling _floatParseHandling; //Field offset: 0x5C
 	private string _dateFormatString; //Field offset: 0x60
 	private List<JsonPosition> _stack; //Field offset: 0x68
-	[CompilerGenerated]
 	private bool <CloseInput>k__BackingField; //Field offset: 0x70
-	[CompilerGenerated]
 	private bool <SupportMultipleContent>k__BackingField; //Field offset: 0x71
 
 	public bool CloseInput
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		 set { } //Length: 8
 	}
 
-	[Nullable(1)]
 	public CultureInfo Culture
 	{
-		[NullableContext(1)]
 		 get { } //Length: 104
-		[NullableContext(1)]
 		 set { } //Length: 8
 	}
 
@@ -185,10 +154,8 @@ public abstract class JsonReader : AlignOfHelper<Info>
 		 set { } //Length: 188
 	}
 
-	[Nullable(1)]
 	public virtual string Path
 	{
-		[NullableContext(1)]
 		 get { } //Length: 264
 	}
 
@@ -200,9 +167,7 @@ public abstract class JsonReader : AlignOfHelper<Info>
 
 	public bool SupportMultipleContent
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		 set { } //Length: 8
 	}
 
@@ -225,15 +190,12 @@ public abstract class JsonReader : AlignOfHelper<Info>
 
 	public virtual void Close() { }
 
-	[NullableContext(1)]
 	internal JsonReaderException CreateUnexpectedEndException() { }
 
 	protected virtual void Dispose(bool disposing) { }
 
-	[CompilerGenerated]
 	public bool get_CloseInput() { }
 
-	[NullableContext(1)]
 	public CultureInfo get_Culture() { }
 
 	protected State get_CurrentState() { }
@@ -250,12 +212,10 @@ public abstract class JsonReader : AlignOfHelper<Info>
 
 	public Nullable<int> get_MaxDepth() { }
 
-	[NullableContext(1)]
 	public virtual string get_Path() { }
 
 	public virtual char get_QuoteChar() { }
 
-	[CompilerGenerated]
 	public bool get_SupportMultipleContent() { }
 
 	public virtual JsonToken get_TokenType() { }
@@ -272,11 +232,8 @@ public abstract class JsonReader : AlignOfHelper<Info>
 
 	internal bool MoveToContent() { }
 
-	[NullableContext(1)]
 	internal Task<bool> MoveToContentAsync(CancellationToken cancellationToken) { }
 
-	[AsyncStateMachine(typeof(<MoveToContentFromNonContentAsync>d__14))]
-	[NullableContext(1)]
 	private Task<bool> MoveToContentFromNonContentAsync(CancellationToken cancellationToken) { }
 
 	private JsonContainerType Peek() { }
@@ -291,22 +248,16 @@ public abstract class JsonReader : AlignOfHelper<Info>
 
 	internal bool ReadAndMoveToContent() { }
 
-	[AsyncStateMachine(typeof(<ReadAndMoveToContentAsync>d__12))]
-	[NullableContext(1)]
 	internal Task<bool> ReadAndMoveToContentAsync(CancellationToken cancellationToken) { }
 
-	[NullableContext(1)]
 	private bool ReadArrayElementIntoByteArrayReportDone(List<byte> buffer) { }
 
-	[NullableContext(1)]
 	internal byte[] ReadArrayIntoByteArray() { }
 
-	[AsyncStateMachine(typeof(<ReadArrayIntoByteArrayAsync>d__5))]
 	internal Task<byte[]> ReadArrayIntoByteArrayAsync(CancellationToken cancellationToken) { }
 
 	public virtual Nullable<bool> ReadAsBoolean() { }
 
-	[NullableContext(1)]
 	public virtual Task<Nullable<bool>> ReadAsBooleanAsync(CancellationToken cancellationToken = null) { }
 
 	public virtual byte[] ReadAsBytes() { }
@@ -315,34 +266,28 @@ public abstract class JsonReader : AlignOfHelper<Info>
 
 	public virtual Nullable<DateTime> ReadAsDateTime() { }
 
-	[NullableContext(1)]
 	public virtual Task<Nullable<DateTime>> ReadAsDateTimeAsync(CancellationToken cancellationToken = null) { }
 
 	public virtual Nullable<DateTimeOffset> ReadAsDateTimeOffset() { }
 
-	[NullableContext(1)]
 	public virtual Task<Nullable<DateTimeOffset>> ReadAsDateTimeOffsetAsync(CancellationToken cancellationToken = null) { }
 
 	public virtual Nullable<decimal> ReadAsDecimal() { }
 
-	[NullableContext(1)]
 	public virtual Task<Nullable<decimal>> ReadAsDecimalAsync(CancellationToken cancellationToken = null) { }
 
 	public virtual Nullable<double> ReadAsDouble() { }
 
-	[NullableContext(1)]
 	public virtual Task<Nullable<double>> ReadAsDoubleAsync(CancellationToken cancellationToken = null) { }
 
 	public virtual Nullable<int> ReadAsInt32() { }
 
-	[NullableContext(1)]
 	public virtual Task<Nullable<int>> ReadAsInt32Async(CancellationToken cancellationToken = null) { }
 
 	public virtual string ReadAsString() { }
 
 	public virtual Task<string> ReadAsStringAsync(CancellationToken cancellationToken = null) { }
 
-	[NullableContext(1)]
 	public virtual Task<bool> ReadAsync(CancellationToken cancellationToken = null) { }
 
 	internal Nullable<bool> ReadBooleanString(string s) { }
@@ -357,8 +302,6 @@ public abstract class JsonReader : AlignOfHelper<Info>
 
 	internal void ReaderReadAndAssert() { }
 
-	[AsyncStateMachine(typeof(<ReaderReadAndAssertAsync>d__2))]
-	[NullableContext(1)]
 	internal Task ReaderReadAndAssertAsync(CancellationToken cancellationToken) { }
 
 	internal bool ReadForType(JsonContract contract, bool hasConverter) { }
@@ -369,10 +312,8 @@ public abstract class JsonReader : AlignOfHelper<Info>
 
 	internal void ReadIntoWrappedTypeObject() { }
 
-	[CompilerGenerated]
 	public void set_CloseInput(bool value) { }
 
-	[NullableContext(1)]
 	public void set_Culture(CultureInfo value) { }
 
 	public void set_DateFormatString(string value) { }
@@ -387,7 +328,6 @@ public abstract class JsonReader : AlignOfHelper<Info>
 
 	protected internal virtual void set_QuoteChar(char value) { }
 
-	[CompilerGenerated]
 	public void set_SupportMultipleContent(bool value) { }
 
 	private void SetFinished() { }
@@ -404,8 +344,6 @@ public abstract class JsonReader : AlignOfHelper<Info>
 
 	public void Skip() { }
 
-	[AsyncStateMachine(typeof(<SkipAsync>d__1))]
-	[NullableContext(1)]
 	public Task SkipAsync(CancellationToken cancellationToken = null) { }
 
 	private void System.IDisposable.Dispose() { }

@@ -1,7 +1,6 @@
 namespace Fusion;
 
-[IsReadOnly]
-public struct MetaConstant153 : IEnumerable<XAttribute>
+public struct MetaConstant153 : T
 {
 
 	public int ExpectedSize

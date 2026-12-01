@@ -2,8 +2,7 @@ namespace System.Net;
 
 internal class WebCompletionSource`1
 {
-	[CompilerGenerated]
-	private struct <WaitAsync>d__46 : T4
+	private struct <WaitAsync>d__46 : T
 	{
 		public int <>1__state; //Field offset: 0x0
 		public AsyncTaskMethodBuilder<bool> <>t__builder; //Field offset: 0x8
@@ -15,35 +14,28 @@ internal class WebCompletionSource`1
 
 		private void MoveNext() { }
 
-		[DebuggerHidden]
 		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
 	internal class Result
 	{
-		[CompilerGenerated]
 		private readonly Status<T> <Status>k__BackingField; //Field offset: 0x0
-		[CompilerGenerated]
 		private readonly ExceptionDispatchInfo <Error>k__BackingField; //Field offset: 0x0
-		[CompilerGenerated]
 		private readonly T <Argument>k__BackingField; //Field offset: 0x0
 
 		public T Argument
 		{
-			[CompilerGenerated]
 			 get { } //Length: 12
 		}
 
 		public ExceptionDispatchInfo Error
 		{
-			[CompilerGenerated]
 			 get { } //Length: 8
 		}
 
 		public Status<T> Status
 		{
-			[CompilerGenerated]
 			 get { } //Length: 8
 		}
 
@@ -56,13 +48,10 @@ internal class WebCompletionSource`1
 
 		public Result(Status<T> state, ExceptionDispatchInfo error) { }
 
-		[CompilerGenerated]
 		public T get_Argument() { }
 
-		[CompilerGenerated]
 		public ExceptionDispatchInfo get_Error() { }
 
-		[CompilerGenerated]
 		public Status<T> get_Status() { }
 
 		public bool get_Success() { }
@@ -115,7 +104,6 @@ internal class WebCompletionSource`1
 
 	public bool TrySetException(Exception error) { }
 
-	[AsyncStateMachine(typeof(<WaitForCompletion>d__15))]
 	public Task<T> WaitForCompletion() { }
 
 }

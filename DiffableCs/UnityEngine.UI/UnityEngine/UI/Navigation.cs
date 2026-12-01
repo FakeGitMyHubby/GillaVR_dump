@@ -1,6 +1,6 @@
 namespace UnityEngine.UI;
 
-public struct Navigation : IEnumerable<T>
+public struct Navigation : T
 {
 	public class CullStateChangedEvent
 	{
@@ -9,18 +9,11 @@ public struct Navigation : IEnumerable<T>
 
 	}
 
-	[SerializeField]
 	private Mode m_Mode; //Field offset: 0x0
-	[SerializeField]
-	[Tooltip("Enables navigation to wrap around from last to first or first to last element. Does not work for automatic grid navigation")]
 	private bool m_WrapAround; //Field offset: 0x4
-	[SerializeField]
 	private Selectable m_SelectOnUp; //Field offset: 0x8
-	[SerializeField]
 	private Selectable m_SelectOnDown; //Field offset: 0x10
-	[SerializeField]
 	private Selectable m_SelectOnLeft; //Field offset: 0x18
-	[SerializeField]
 	private Selectable m_SelectOnRight; //Field offset: 0x20
 
 	public static Navigation defaultNavigation

@@ -1,9 +1,5 @@
 namespace UnityEngine.UIElements;
 
-[IsByRefLike]
-[IsReadOnly]
-[Obsolete("Types with embedded references are not supported in this version of your compiler.", True)]
-[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIBuilderModule"})]
 internal struct CustomPropertyListRef
 {
 	private readonly CustomPropertyList m_Self; //Field offset: 0x0

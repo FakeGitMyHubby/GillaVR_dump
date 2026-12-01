@@ -1,6 +1,5 @@
 namespace Liv.Lck;
 
-[DefaultExecutionOrder(-1000)]
 public class LckMonoBehaviourMediator : MonoBehaviour
 {
 	public enum ApplicationLifecycleEventType : int
@@ -28,7 +27,6 @@ public class LckMonoBehaviourMediator : MonoBehaviour
 	private static readonly Queue<Action> _executionQueue; //Field offset: 0x0
 	private const float DurationForHMDToBecomeIdle = null; //Field offset: 0x0
 	private static LckMonoBehaviourMediator _instance; //Field offset: 0x8
-	[CompilerGenerated]
 	private static LckApplicationLifecycleEventDelegate OnApplicationLifecycleEvent; //Field offset: 0x10
 	private float _hMDIdleTime; //Field offset: 0x20
 	private Dictionary<string, Coroutine> _activeCoroutines; //Field offset: 0x28
@@ -39,9 +37,7 @@ public class LckMonoBehaviourMediator : MonoBehaviour
 
 	public static event LckApplicationLifecycleEventDelegate OnApplicationLifecycleEvent
 	{
-		[CompilerGenerated]
 		 add { } //Length: 220
-		[CompilerGenerated]
 		 remove { } //Length: 220
 	}
 
@@ -54,16 +50,15 @@ public class LckMonoBehaviourMediator : MonoBehaviour
 
 	public LckMonoBehaviourMediator() { }
 
-	[CompilerGenerated]
 	public static void add_OnApplicationLifecycleEvent(LckApplicationLifecycleEventDelegate value) { }
 
-	public static T AddComponentToMediator() { }
+	public static TResult AddComponentToMediator() { }
 
 	private void Awake() { }
 
 	public void EnqueueMainThreadAction(Action action) { }
 
-	public static T[] FindObjectsOfComponentType() { }
+	public static TResult[] FindObjectsOfComponentType() { }
 
 	public static LckMonoBehaviourMediator get_Instance() { }
 
@@ -77,7 +72,6 @@ public class LckMonoBehaviourMediator : MonoBehaviour
 
 	private static void ProcessExectionQueue() { }
 
-	[CompilerGenerated]
 	public static void remove_OnApplicationLifecycleEvent(LckApplicationLifecycleEventDelegate value) { }
 
 	public static Coroutine StartCoroutine(string coroutineName, IEnumerator routine) { }

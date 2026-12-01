@@ -1,6 +1,6 @@
 namespace Fusion;
 
-public class SimulationConfig : T
+public class SimulationConfig : InputControl<Pose>
 {
 	public enum DataConsistency : int
 	{
@@ -15,11 +15,9 @@ public class SimulationConfig : T
 		LatestState = null,
 	}
 
-	[DebuggerTypeProxy(typeof(DebuggerProxy))]
-	internal class List : T, Action<Reply>
+	internal class List : InputControl<double>, T
 	{
-		[CompilerGenerated]
-		private sealed class <get_Connections>d__165 : Action<Panel>, T, Action<Widget>, T, Action<Widget>
+		private sealed class <get_Connections>d__165 : T, InlineStyleProperty<StyleInt>, T, InlinedArray<TOther>, T
 		{
 			private int <>1__state; //Field offset: 0x10
 			private SimulationConnection <>2__current; //Field offset: 0x18
@@ -30,39 +28,30 @@ public class SimulationConfig : T
 
 			private SimulationConnection System.Collections.Generic.IEnumerator<Fusion.SimulationConnection>.Current
 			{
-				[DebuggerHidden]
 				 get { } //Length: 8
 			}
 
 			private object System.Collections.IEnumerator.Current
 			{
-				[DebuggerHidden]
 				 get { } //Length: 8
 			}
 
-			[DebuggerHidden]
 			public <get_Connections>d__165(int <>1__state) { }
 
 			private void <>m__Finally1() { }
 
 			private bool MoveNext() { }
 
-			[DebuggerHidden]
 			private IEnumerator<SimulationConnection> System.Collections.Generic.IEnumerable<Fusion.SimulationConnection>.GetEnumerator() { }
 
-			[DebuggerHidden]
 			private SimulationConnection System.Collections.Generic.IEnumerator<Fusion.SimulationConnection>.get_Current() { }
 
-			[DebuggerHidden]
 			private IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
 
-			[DebuggerHidden]
 			private object System.Collections.IEnumerator.get_Current() { }
 
-			[DebuggerHidden]
 			private void System.Collections.IEnumerator.Reset() { }
 
-			[DebuggerHidden]
 			private void System.IDisposable.Dispose() { }
 
 		}
@@ -121,27 +110,13 @@ public class SimulationConfig : T
 
 	}
 
-	[HideInInspector]
-	[InlineHelp]
 	public int InputDataWordCount; //Field offset: 0x10
-	[InlineHelp]
 	public ReplicationFeatures ReplicationFeatures; //Field offset: 0x14
-	[DrawIf("ReplicationFeatures", 2, 0, 0, Hide = True)]
 	public InterestManagementConfig InterestManagementConfig; //Field offset: 0x18
-	[FormerlySerializedAs("inputTransferMode")]
-	[InlineHelp]
 	public InputTransferModes InputTransferMode; //Field offset: 0x20
 	public DataConsistency ObjectDataConsistency; //Field offset: 0x24
-	[InlineHelp]
 	public SimulationTimeMode SimulationUpdateTimeMode; //Field offset: 0x28
-	[FormerlySerializedAs("DefaultPlayerCount")]
-	[FormerlySerializedAs("DefaultPlayers")]
-	[FormerlySerializedAs("Players")]
-	[InlineHelp]
-	[RangeEx(1, 255)]
-	[Unit(0)]
 	public int PlayerCount; //Field offset: 0x2C
-	[InlineHelp]
 	public Selection TickRateSelection; //Field offset: 0x30
 	public Topologies Topology; //Field offset: 0x40
 	public bool HostMigration; //Field offset: 0x44

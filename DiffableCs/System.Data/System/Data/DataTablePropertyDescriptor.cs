@@ -2,7 +2,6 @@ namespace System.Data;
 
 internal sealed class DataTablePropertyDescriptor : PropertyDescriptor
 {
-	[CompilerGenerated]
 	private readonly DataTable <Table>k__BackingField; //Field offset: 0x88
 
 	public override Type ComponentType
@@ -22,7 +21,6 @@ internal sealed class DataTablePropertyDescriptor : PropertyDescriptor
 
 	public DataTable Table
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
 	}
 
@@ -38,7 +36,6 @@ internal sealed class DataTablePropertyDescriptor : PropertyDescriptor
 
 	public override Type get_PropertyType() { }
 
-	[CompilerGenerated]
 	public DataTable get_Table() { }
 
 	public override int GetHashCode() { }

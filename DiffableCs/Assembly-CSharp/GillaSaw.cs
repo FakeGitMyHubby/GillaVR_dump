@@ -2,11 +2,6 @@
 
 public static class GillaSaw
 {
-	public const byte Door = null; //Field offset: 0x0
-	public const float Width = null; //Field offset: 0x0
-	public const float BiteEvery = null; //Field offset: 0x0
-	private const float MostCutWait = null; //Field offset: 0x0
-	[TupleElementNames(new IL2CPP_TYPE_STRING[] {"ready", "then", "since"})]
 	private static readonly List<ValueTuple<Func<bool>, Action, float>> waitingCuts; //Field offset: 0x0
 
 	public static int CutsWaiting
@@ -22,7 +17,6 @@ public static class GillaSaw
 
 	public static void CutPart(Dismemberment copy, ApePart part, Along along, Vector3 impulse) { }
 
-	[RuntimeInitializeOnLoadMethod(4)]
 	private static void ForgetCuts() { }
 
 	public static int get_CutsWaiting() { }

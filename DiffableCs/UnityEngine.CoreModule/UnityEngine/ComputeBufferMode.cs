@@ -1,6 +1,5 @@
 namespace UnityEngine;
 
-[NativeHeader("Runtime/GfxDevice/GfxDeviceTypes.h")]
 public enum ComputeBufferMode : int
 {
 	Immutable = null,

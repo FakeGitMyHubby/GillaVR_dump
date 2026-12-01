@@ -1,6 +1,6 @@
 namespace System.Resources;
 
-internal class FileBasedResourceGroveler : TKey
+internal class FileBasedResourceGroveler : IElementReaderWriter<T>
 {
 	private ResourceManagerMediator _mediator; //Field offset: 0x10
 

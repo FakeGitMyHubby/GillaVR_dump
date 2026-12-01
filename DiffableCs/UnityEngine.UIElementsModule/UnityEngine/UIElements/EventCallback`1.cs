@@ -5,7 +5,7 @@ public delegate EventCallback`1
 
 	public EventCallback`1(object object, nint method) { }
 
-	public virtual void Invoke(TEventType evt) { }
+	public virtual void Invoke(T evt) { }
 
 }
 

@@ -1,8 +1,6 @@
 namespace System.Security;
 
-[ComVisible(True)]
-[MonoTODO("CAS support is experimental (and unsupported).")]
-public class PermissionSet : T, TKey, T, TKey
+public class PermissionSet : T, IConstructor<Rotate>, T, IConstructor<Scale>
 {
 	private static object[] psUnrestricted; //Field offset: 0x0
 	private static object[] action; //Field offset: 0x8
@@ -40,7 +38,6 @@ public class PermissionSet : T, TKey, T, TKey
 
 	public void Demand() { }
 
-	[ComVisible(False)]
 	public override bool Equals(object obj) { }
 
 	public virtual int get_Count() { }
@@ -51,14 +48,12 @@ public class PermissionSet : T, TKey, T, TKey
 
 	public IEnumerator GetEnumerator() { }
 
-	[ComVisible(False)]
 	public override int GetHashCode() { }
 
 	public bool IsEmpty() { }
 
 	public bool IsUnrestricted() { }
 
-	[MonoTODO("may not be required")]
 	private void System.Runtime.Serialization.IDeserializationCallback.OnDeserialization(object sender) { }
 
 	public override string ToString() { }

@@ -1,8 +1,5 @@
 namespace System.Reflection;
 
-[ClassInterface(0)]
-[ComDefaultInterface(typeof(_Assembly))]
-[ComVisible(True)]
 internal class RuntimeAssembly : Assembly
 {
 	private class LazyCAttrData
@@ -51,7 +48,6 @@ internal class RuntimeAssembly : Assembly
 		 get { } //Length: 8
 	}
 
-	[ComVisible(False)]
 	public override bool ReflectionOnly
 	{
 		 get { } //Length: 4

@@ -1,15 +1,8 @@
 namespace UnityEngine.Rendering.Universal;
 
-[CategoryInfo(Name = "R: On Tile Post Process Resources", Order = 1000)]
-[HideInInspector]
-[SupportedOnRenderPipeline(typeof(UniversalRenderPipelineAsset))]
-internal class OnTilePostProcessResource : T, AlignOfHelper<PassInputData>
+internal class OnTilePostProcessResource : KeyValuePair<PlayerRef, int>, T
 {
-	[HideInInspector]
-	[SerializeField]
 	private int m_Version; //Field offset: 0x10
-	[ResourcePath("Runtime/RendererFeatures/OnTileUberPost.shader", 0)]
-	[SerializeField]
 	private Shader m_UberPostShader; //Field offset: 0x18
 
 	public Shader uberPostShader

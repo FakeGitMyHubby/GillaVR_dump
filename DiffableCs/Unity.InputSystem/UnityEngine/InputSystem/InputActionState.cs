@@ -1,6 +1,6 @@
 namespace UnityEngine.InputSystem;
 
-internal class InputActionState : T10, T, TResult
+internal class InputActionState : T, IEquatable<Guid>, T
 {
 	public struct ActionMapIndices
 	{
@@ -21,7 +21,6 @@ internal class InputActionState : T10, T, TResult
 
 	internal struct BindingState
 	{
-		[Flags]
 		private enum Flags : int
 		{
 			TimerRunning = null,
@@ -241,7 +240,6 @@ internal class InputActionState : T10, T, TResult
 
 	}
 
-	[Flags]
 	public enum Flags : int
 	{
 		HaveMagnitude = null,
@@ -263,7 +261,6 @@ internal class InputActionState : T10, T, TResult
 
 	internal struct InteractionState
 	{
-		[CompilerGenerated]
 		private sealed class <>c__DisplayClass5_0
 		{
 			public InputBinding binding; //Field offset: 0x10
@@ -389,7 +386,6 @@ internal class InputActionState : T10, T, TResult
 
 	public struct TriggerState
 	{
-		[Flags]
 		public enum Flags : int
 		{
 			ChainsWithNext = null,
@@ -666,7 +662,7 @@ internal class InputActionState : T10, T, TResult
 
 	}
 
-	public struct UnmanagedMemory : T
+	public struct UnmanagedMemory : IEquatable<GraphicsBufferHandle>
 	{
 		public void* basePtr; //Field offset: 0x0
 		public int mapCount; //Field offset: 0x8
@@ -822,7 +818,7 @@ internal class InputActionState : T10, T, TResult
 
 	private void AddToGlobalList() { }
 
-	internal TValue ApplyProcessors(int bindingIndex, TValue value, InputControl<TValue> controlOfType = null) { }
+	internal TDevice ApplyProcessors(int bindingIndex, TDevice value, InputControl<TDevice> controlOfType = null) { }
 
 	private void CallActionListeners(int actionIndex, InputActionMap actionMap, InputActionPhase phase, ref CallbackArray<Action<CallbackContext>> listeners, string callbackName) { }
 
@@ -990,13 +986,13 @@ internal class InputActionState : T10, T, TResult
 
 	internal bool ReadCompositePartValue(int bindingIndex, int partNumber, void* buffer, int bufferSize) { }
 
-	internal TValue ReadCompositePartValue(int bindingIndex, int partNumber, bool* buttonValuePtr, out int controlIndex, TComparer comparer = null) { }
+	internal TValue ReadCompositePartValue(int bindingIndex, int partNumber, bool* buttonValuePtr, out int controlIndex, TValue comparer = null) { }
 
 	internal object ReadCompositePartValueAsObject(int bindingIndex, int partNumber) { }
 
 	internal void ReadValue(int bindingIndex, int controlIndex, void* buffer, int bufferSize, bool ignoreComposites = null) { }
 
-	internal TValue ReadValue(int bindingIndex, int controlIndex, bool ignoreComposites = null) { }
+	internal TDevice ReadValue(int bindingIndex, int controlIndex, bool ignoreComposites = null) { }
 
 	internal bool ReadValueAsButton(int bindingIndex, int controlIndex) { }
 

@@ -1,6 +1,5 @@
 //Type is in global namespace
 
-[CompilerGenerated]
 internal sealed class <PrivateImplementationDetails>
 {
 	internal struct __StaticArrayInitTypeSize=132
@@ -33,16 +32,11 @@ internal sealed class <PrivateImplementationDetails>
 
 	}
 
-	[GenerateTestsForBurstCompatibility]
 	public struct Reader
 	{
-		[NativeDisableUnsafePtrRestriction]
 		internal Block m_BlockData; //Field offset: 0x0
-		[NativeDisableUnsafePtrRestriction]
 		internal UnsafeStreamBlock* m_CurrentBlock; //Field offset: 0x20
-		[NativeDisableUnsafePtrRestriction]
 		internal byte* m_CurrentPtr; //Field offset: 0x28
-		[NativeDisableUnsafePtrRestriction]
 		internal byte* m_CurrentBlockEnd; //Field offset: 0x30
 		internal int m_RemainingItemCount; //Field offset: 0x38
 		internal int m_LastBlockSize; //Field offset: 0x3C
@@ -77,10 +71,8 @@ internal sealed class <PrivateImplementationDetails>
 
 		public ReaderState get_State() { }
 
-		[GenerateTestsForBurstCompatibility(GenericTypeArguments = new IL2CPP_TYPE_IL2CPP_TYPE_INDEX[] {typeof(int)})]
 		public T Peek() { }
 
-		[GenerateTestsForBurstCompatibility(GenericTypeArguments = new IL2CPP_TYPE_IL2CPP_TYPE_INDEX[] {typeof(int)})]
 		public T Read() { }
 
 		public byte* ReadUnsafePtr(int size) { }

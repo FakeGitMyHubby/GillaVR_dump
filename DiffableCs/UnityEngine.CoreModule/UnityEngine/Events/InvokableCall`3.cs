@@ -2,8 +2,7 @@ namespace UnityEngine.Events;
 
 internal class InvokableCall`3 : BaseInvokableCall
 {
-	[CompilerGenerated]
-	private UnityAction<T1, T2, T3> Delegate; //Field offset: 0x0
+	private UnityAction<T1, T2, T1> Delegate; //Field offset: 0x0
 
 	public InvokableCall`3(object target, MethodInfo theFunction) { }
 
@@ -11,7 +10,7 @@ internal class InvokableCall`3 : BaseInvokableCall
 
 	public override void Invoke(object[] args) { }
 
-	public void Invoke(T1 args0, T2 args1, T3 args2) { }
+	public void Invoke(T1 args0, T2 args1, T1 args2) { }
 
 }
 

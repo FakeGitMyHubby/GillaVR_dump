@@ -1,6 +1,5 @@
 namespace System;
 
-[ComVisible(True)]
 public sealed class LocalDataStoreSlot
 {
 	private LocalDataStoreMgr m_mgr; //Field offset: 0x10

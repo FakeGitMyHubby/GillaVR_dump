@@ -39,10 +39,8 @@ public static class Marshal
 
 	private static Marshal() { }
 
-	[ReliabilityContract(3, 1)]
 	public static nint AllocHGlobal(nint cb) { }
 
-	[ReliabilityContract(3, 1)]
 	public static nint AllocHGlobal(int cb) { }
 
 	private static void ClearAnsi(nint ptr) { }
@@ -69,26 +67,24 @@ public static class Marshal
 
 	public static void FreeBSTR(nint ptr) { }
 
-	[ReliabilityContract(3, 2)]
 	public static void FreeHGlobal(nint hglobal) { }
 
 	internal static ICustomMarshaler GetCustomMarshalerInstance(Type type, string cookie) { }
 
 	public static Delegate GetDelegateForFunctionPointer(nint ptr, Type t) { }
 
-	public static TDelegate GetDelegateForFunctionPointer(nint ptr) { }
+	public static T GetDelegateForFunctionPointer(nint ptr) { }
 
 	private static Delegate GetDelegateForFunctionPointerInternal(nint ptr, Type t) { }
 
 	public static nint GetFunctionPointerForDelegate(Delegate d) { }
 
-	public static nint GetFunctionPointerForDelegate(TDelegate d) { }
+	public static nint GetFunctionPointerForDelegate(T d) { }
 
 	private static nint GetFunctionPointerForDelegateInternal(Delegate d) { }
 
 	public static int GetHRForException(Exception e) { }
 
-	[ReliabilityContract(3, 2)]
 	public static int GetLastWin32Error() { }
 
 	public static bool IsComObject(object o) { }
@@ -101,7 +97,6 @@ public static class Marshal
 
 	public static string PtrToStringUni(nint ptr, int len) { }
 
-	[ComVisible(True)]
 	public static object PtrToStructure(nint ptr, Type structureType) { }
 
 	public static T PtrToStructure(nint ptr) { }
@@ -112,7 +107,6 @@ public static class Marshal
 
 	public static short ReadInt16(nint ptr, int ofs) { }
 
-	[ReliabilityContract(3, 2)]
 	public static int ReadInt32(nint ptr) { }
 
 	internal static nint SecureStringGlobalAllocator(int len) { }
@@ -137,8 +131,6 @@ public static class Marshal
 
 	public static void StructureToPtr(T structure, nint ptr, bool fDeleteOld) { }
 
-	[ComVisible(True)]
-	[ReliabilityContract(3, 1)]
 	public static void StructureToPtr(object structure, nint ptr, bool fDeleteOld) { }
 
 	public static nint UnsafeAddrOfPinnedArrayElement(T[] arr, int index) { }

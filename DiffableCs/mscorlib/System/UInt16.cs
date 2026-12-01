@@ -1,8 +1,6 @@
 namespace System;
 
-[CLSCompliant(False)]
-[IsReadOnly]
-public struct ushort : T, TValue, T, TSource, T, TSource
+public struct ushort : T, ICollectionMarshallingAccessor<TMarshalledElementType>, T, ICollectionPropertyBagAccept<TKey>, T, ICollectionPropertyBagAccept<TKey>
 {
 	private readonly ushort m_value; //Field offset: 0x0
 
@@ -12,7 +10,6 @@ public struct ushort : T, TValue, T, TSource, T, TSource
 
 	public override bool Equals(object obj) { }
 
-	[NonVersionable]
 	public bool Equals(ushort obj) { }
 
 	public override int GetHashCode() { }
@@ -21,13 +18,10 @@ public struct ushort : T, TValue, T, TSource, T, TSource
 
 	private static ushort Parse(ReadOnlySpan<char> s, NumberStyles style, NumberFormatInfo info) { }
 
-	[CLSCompliant(False)]
 	public static ushort Parse(string s, NumberStyles style, IFormatProvider provider) { }
 
-	[CLSCompliant(False)]
 	public static ushort Parse(string s) { }
 
-	[CLSCompliant(False)]
 	public static ushort Parse(string s, IFormatProvider provider) { }
 
 	private bool System.IConvertible.ToBoolean(IFormatProvider provider) { }
@@ -68,10 +62,8 @@ public struct ushort : T, TValue, T, TSource, T, TSource
 
 	public bool TryFormat(Span<char> destination, out int charsWritten, ReadOnlySpan<char> format = null, IFormatProvider provider = null) { }
 
-	[CLSCompliant(False)]
 	public static bool TryParse(string s, out ushort result) { }
 
-	[CLSCompliant(False)]
 	public static bool TryParse(string s, NumberStyles style, IFormatProvider provider, out ushort result) { }
 
 	private static bool TryParse(ReadOnlySpan<char> s, NumberStyles style, NumberFormatInfo info, out ushort result) { }

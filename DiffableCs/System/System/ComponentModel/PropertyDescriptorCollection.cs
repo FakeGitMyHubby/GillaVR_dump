@@ -1,25 +1,20 @@
 namespace System.ComponentModel;
 
-[DefaultMember("Item")]
-public class PropertyDescriptorCollection : T, V, T, T3
+public class PropertyDescriptorCollection : T, IEquatable<T>, T, IEquatable<T>
 {
-	private class Site : T, T2, T
+	private class Site : T, IEquatable<T>, T
 	{
 		private string _name; //Field offset: 0x10
-		[CompilerGenerated]
 		private readonly IComponent <Component>k__BackingField; //Field offset: 0x18
-		[CompilerGenerated]
 		private readonly IContainer <Container>k__BackingField; //Field offset: 0x20
 
 		public IComponent Component
 		{
-			[CompilerGenerated]
 			 get { } //Length: 8
 		}
 
 		public IContainer Container
 		{
-			[CompilerGenerated]
 			 get { } //Length: 8
 		}
 
@@ -41,10 +36,8 @@ public class PropertyDescriptorCollection : T, V, T, T3
 
 		internal Site(IComponent component, NestedContainer container, string name) { }
 
-		[CompilerGenerated]
 		public IComponent get_Component() { }
 
-		[CompilerGenerated]
 		public IContainer get_Container() { }
 
 		public bool get_DesignMode() { }
@@ -69,14 +62,11 @@ public class PropertyDescriptorCollection : T, V, T, T3
 	private bool _needSort; //Field offset: 0x39
 	private bool _readOnly; //Field offset: 0x3A
 	private readonly object _internalSyncObject; //Field offset: 0x40
-	[CompilerGenerated]
 	private int <Count>k__BackingField; //Field offset: 0x48
 
 	public int Count
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		private set { } //Length: 8
 	}
 
@@ -169,7 +159,6 @@ public class PropertyDescriptorCollection : T, V, T, T3
 
 	public virtual PropertyDescriptor Find(string name, bool ignoreCase) { }
 
-	[CompilerGenerated]
 	public int get_Count() { }
 
 	public virtual PropertyDescriptor get_Item(int index) { }
@@ -190,7 +179,6 @@ public class PropertyDescriptorCollection : T, V, T, T3
 
 	public void RemoveAt(int index) { }
 
-	[CompilerGenerated]
 	private void set_Count(int value) { }
 
 	public virtual PropertyDescriptorCollection Sort() { }

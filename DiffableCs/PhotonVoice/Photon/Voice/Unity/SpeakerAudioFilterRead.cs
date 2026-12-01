@@ -1,6 +1,5 @@
 namespace Photon.Voice.Unity;
 
-[AddComponentMenu("Photon Voice/Speaker AudioFilterRead")]
 public class SpeakerAudioFilterRead : Speaker
 {
 	private AudioSyncBuffer<float> outBuffer; //Field offset: 0x60

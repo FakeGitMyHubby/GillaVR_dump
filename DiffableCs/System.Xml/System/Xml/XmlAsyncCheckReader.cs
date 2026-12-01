@@ -1,6 +1,5 @@
 namespace System.Xml;
 
-[DefaultMember("Item")]
 internal class XmlAsyncCheckReader : XmlReader
 {
 	private readonly XmlReader coreReader; //Field offset: 0x10

@@ -1,19 +1,14 @@
 namespace UnityEngine.InputSystem.Utilities;
 
-public struct NamedValue : T
+public struct NamedValue : IList<JToken>
 {
 	public const string Separator = null; //Field offset: 0x0
-	[CompilerGenerated]
 	private string <name>k__BackingField; //Field offset: 0x0
-	[CompilerGenerated]
 	private PrimitiveValue <value>k__BackingField; //Field offset: 0x8
 
 	public string name
 	{
-		[CompilerGenerated]
-		[IsReadOnly]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		 set { } //Length: 8
 	}
 
@@ -24,14 +19,11 @@ public struct NamedValue : T
 
 	public PrimitiveValue value
 	{
-		[CompilerGenerated]
-		[IsReadOnly]
 		 get { } //Length: 12
-		[CompilerGenerated]
 		 set { } //Length: 8
 	}
 
-	public static void ApplyAllToObject(object instance, TParameterList parameters) { }
+	public static void ApplyAllToObject(object instance, TValue parameters) { }
 
 	public void ApplyToObject(object instance) { }
 
@@ -43,14 +35,10 @@ public struct NamedValue : T
 
 	public static NamedValue From(string name, TValue value) { }
 
-	[CompilerGenerated]
-	[IsReadOnly]
 	public string get_name() { }
 
 	public TypeCode get_type() { }
 
-	[CompilerGenerated]
-	[IsReadOnly]
 	public PrimitiveValue get_value() { }
 
 	public override int GetHashCode() { }
@@ -65,10 +53,8 @@ public struct NamedValue : T
 
 	private static NamedValue ParseParameter(string parameterString, ref int index) { }
 
-	[CompilerGenerated]
 	public void set_name(string value) { }
 
-	[CompilerGenerated]
 	public void set_value(PrimitiveValue value) { }
 
 	public override string ToString() { }

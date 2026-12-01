@@ -1,178 +1,126 @@
 namespace Liv.Lck;
 
-public sealed class DisabledLckService : T, IComparable<sbyte>
+public sealed class DisabledLckService : List<VisualElement>, T
 {
 	private const string DisabledMessage = null; //Field offset: 0x0
-	[CompilerGenerated]
 	private Action<LckResult> OnRecordingStarted; //Field offset: 0x10
-	[CompilerGenerated]
 	private Action<LckResult> OnRecordingPaused; //Field offset: 0x18
-	[CompilerGenerated]
 	private Action<LckResult> OnRecordingResumed; //Field offset: 0x20
-	[CompilerGenerated]
 	private Action<LckResult> OnRecordingStopped; //Field offset: 0x28
-	[CompilerGenerated]
 	private Action<LckResult> OnStreamingStarted; //Field offset: 0x30
-	[CompilerGenerated]
 	private Action<LckResult> OnStreamingStopped; //Field offset: 0x38
-	[CompilerGenerated]
 	private Action<LckResult> OnLowStorageSpace; //Field offset: 0x40
-	[CompilerGenerated]
 	private Action<LckResult<RecordingData>> OnRecordingSaved; //Field offset: 0x48
-	[CompilerGenerated]
 	private Action<LckResult> OnPhotoSaved; //Field offset: 0x50
-	[CompilerGenerated]
 	private Action<LckResult<ILckCamera>> OnActiveCameraSet; //Field offset: 0x58
-	[CompilerGenerated]
 	private Action<LckResult<RecordingData>> OnEchoSaved; //Field offset: 0x60
-	[CompilerGenerated]
 	private Action<LckResult> OnEchoEnabled; //Field offset: 0x68
-	[CompilerGenerated]
 	private Action<LckResult, EchoDisableReason> OnEchoDisabled; //Field offset: 0x70
 
 	public event Action<LckResult<ILckCamera>> OnActiveCameraSet
 	{
-		[CompilerGenerated]
 		 add { } //Length: 176
-		[CompilerGenerated]
 		 remove { } //Length: 176
 	}
 
 	public event Action<LckResult, EchoDisableReason> OnEchoDisabled
 	{
-		[CompilerGenerated]
 		 add { } //Length: 176
-		[CompilerGenerated]
 		 remove { } //Length: 176
 	}
 
 	public event Action<LckResult> OnEchoEnabled
 	{
-		[CompilerGenerated]
 		 add { } //Length: 176
-		[CompilerGenerated]
 		 remove { } //Length: 176
 	}
 
 	public event Action<LckResult<RecordingData>> OnEchoSaved
 	{
-		[CompilerGenerated]
 		 add { } //Length: 176
-		[CompilerGenerated]
 		 remove { } //Length: 176
 	}
 
 	public event Action<LckResult> OnLowStorageSpace
 	{
-		[CompilerGenerated]
 		 add { } //Length: 176
-		[CompilerGenerated]
 		 remove { } //Length: 176
 	}
 
 	public event Action<LckResult> OnPhotoSaved
 	{
-		[CompilerGenerated]
 		 add { } //Length: 176
-		[CompilerGenerated]
 		 remove { } //Length: 176
 	}
 
 	public event Action<LckResult> OnRecordingPaused
 	{
-		[CompilerGenerated]
 		 add { } //Length: 176
-		[CompilerGenerated]
 		 remove { } //Length: 176
 	}
 
 	public event Action<LckResult> OnRecordingResumed
 	{
-		[CompilerGenerated]
 		 add { } //Length: 176
-		[CompilerGenerated]
 		 remove { } //Length: 176
 	}
 
 	public event Action<LckResult<RecordingData>> OnRecordingSaved
 	{
-		[CompilerGenerated]
 		 add { } //Length: 176
-		[CompilerGenerated]
 		 remove { } //Length: 176
 	}
 
 	public event Action<LckResult> OnRecordingStarted
 	{
-		[CompilerGenerated]
 		 add { } //Length: 176
-		[CompilerGenerated]
 		 remove { } //Length: 176
 	}
 
 	public event Action<LckResult> OnRecordingStopped
 	{
-		[CompilerGenerated]
 		 add { } //Length: 176
-		[CompilerGenerated]
 		 remove { } //Length: 176
 	}
 
 	public event Action<LckResult> OnStreamingStarted
 	{
-		[CompilerGenerated]
 		 add { } //Length: 176
-		[CompilerGenerated]
 		 remove { } //Length: 176
 	}
 
 	public event Action<LckResult> OnStreamingStopped
 	{
-		[CompilerGenerated]
 		 add { } //Length: 176
-		[CompilerGenerated]
 		 remove { } //Length: 176
 	}
 
 	public DisabledLckService() { }
 
-	[CompilerGenerated]
 	public void add_OnActiveCameraSet(Action<LckResult<ILckCamera>> value) { }
 
-	[CompilerGenerated]
 	public void add_OnEchoDisabled(Action<LckResult, EchoDisableReason> value) { }
 
-	[CompilerGenerated]
 	public void add_OnEchoEnabled(Action<LckResult> value) { }
 
-	[CompilerGenerated]
 	public void add_OnEchoSaved(Action<LckResult<RecordingData>> value) { }
 
-	[CompilerGenerated]
 	public void add_OnLowStorageSpace(Action<LckResult> value) { }
 
-	[CompilerGenerated]
 	public void add_OnPhotoSaved(Action<LckResult> value) { }
 
-	[CompilerGenerated]
 	public void add_OnRecordingPaused(Action<LckResult> value) { }
 
-	[CompilerGenerated]
 	public void add_OnRecordingResumed(Action<LckResult> value) { }
 
-	[CompilerGenerated]
 	public void add_OnRecordingSaved(Action<LckResult<RecordingData>> value) { }
 
-	[CompilerGenerated]
 	public void add_OnRecordingStarted(Action<LckResult> value) { }
 
-	[CompilerGenerated]
 	public void add_OnRecordingStopped(Action<LckResult> value) { }
 
-	[CompilerGenerated]
 	public void add_OnStreamingStarted(Action<LckResult> value) { }
 
-	[CompilerGenerated]
 	public void add_OnStreamingStopped(Action<LckResult> value) { }
 
 	public LckResult CapturePhoto() { }
@@ -219,43 +167,30 @@ public sealed class DisabledLckService : T, IComparable<sbyte>
 
 	public LckResult PreloadDiscreetAudio(AudioClip audioClip, float volume, bool forceReload = null) { }
 
-	[CompilerGenerated]
 	public void remove_OnActiveCameraSet(Action<LckResult<ILckCamera>> value) { }
 
-	[CompilerGenerated]
 	public void remove_OnEchoDisabled(Action<LckResult, EchoDisableReason> value) { }
 
-	[CompilerGenerated]
 	public void remove_OnEchoEnabled(Action<LckResult> value) { }
 
-	[CompilerGenerated]
 	public void remove_OnEchoSaved(Action<LckResult<RecordingData>> value) { }
 
-	[CompilerGenerated]
 	public void remove_OnLowStorageSpace(Action<LckResult> value) { }
 
-	[CompilerGenerated]
 	public void remove_OnPhotoSaved(Action<LckResult> value) { }
 
-	[CompilerGenerated]
 	public void remove_OnRecordingPaused(Action<LckResult> value) { }
 
-	[CompilerGenerated]
 	public void remove_OnRecordingResumed(Action<LckResult> value) { }
 
-	[CompilerGenerated]
 	public void remove_OnRecordingSaved(Action<LckResult<RecordingData>> value) { }
 
-	[CompilerGenerated]
 	public void remove_OnRecordingStarted(Action<LckResult> value) { }
 
-	[CompilerGenerated]
 	public void remove_OnRecordingStopped(Action<LckResult> value) { }
 
-	[CompilerGenerated]
 	public void remove_OnStreamingStarted(Action<LckResult> value) { }
 
-	[CompilerGenerated]
 	public void remove_OnStreamingStopped(Action<LckResult> value) { }
 
 	public LckResult ResumeRecording() { }

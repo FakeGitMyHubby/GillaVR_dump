@@ -1,6 +1,6 @@
 namespace System.Runtime.Remoting.Channels;
 
-internal class CrossAppDomainChannel : T1, T, T1
+internal class CrossAppDomainChannel : IDictionary<T, T>, T, IDictionary<K, V>
 {
 	private static object s_lock; //Field offset: 0x0
 

@@ -1,8 +1,6 @@
 namespace Unity.Mathematics;
 
-[DefaultMember("Item")]
-[Il2CppEagerStaticClassConstruction]
-public struct float2x2 : IEquatable<U>, T
+public struct float2x2 : T, PlayFabRequestEvent<LoginWithIOSDeviceIDRequest>
 {
 	public static readonly float2x2 identity; //Field offset: 0x0
 	public float2 c0; //Field offset: 0x0

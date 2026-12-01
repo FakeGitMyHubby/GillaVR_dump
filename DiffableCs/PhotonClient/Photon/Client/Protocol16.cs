@@ -144,7 +144,6 @@ public class Protocol16 : Protocol
 
 	private void SerializeParameterTable(StreamBuffer stream, ParameterDictionary parameters) { }
 
-	[Obsolete("Use ParameterDictionary instead of Dictionary<byte, object>.")]
 	private void SerializeParameterTable(StreamBuffer stream, Dictionary<byte, object> parameters) { }
 
 	public override void SerializeShort(StreamBuffer dout, short serObject, bool setType) { }

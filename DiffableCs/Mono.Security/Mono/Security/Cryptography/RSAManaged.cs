@@ -68,7 +68,6 @@ public class RSAManaged : RSA
 	private BigInteger qInv; //Field offset: 0x50
 	private BigInteger n; //Field offset: 0x58
 	private BigInteger e; //Field offset: 0x60
-	[CompilerGenerated]
 	private KeyGeneratedEventHandler KeyGenerated; //Field offset: 0x68
 
 	public override string KeyExchangeAlgorithm

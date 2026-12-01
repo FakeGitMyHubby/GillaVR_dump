@@ -49,41 +49,18 @@ public abstract class OpenXRFeature : ScriptableObject
 		XrRequestGetSystemLoop = null,
 	}
 
-	[CompilerGenerated]
 	private static bool <requiredFeatureFailed>k__BackingField; //Field offset: 0x0
 	private const string Library = null; //Field offset: 0x0
-	[FormerlySerializedAs("enabled")]
-	[HideInInspector]
-	[SerializeField]
 	private bool m_enabled; //Field offset: 0x18
-	[CompilerGenerated]
 	private bool <failedInitialization>k__BackingField; //Field offset: 0x19
-	[HideInInspector]
-	[SerializeField]
 	internal string nameUi; //Field offset: 0x20
-	[HideInInspector]
-	[SerializeField]
 	internal string version; //Field offset: 0x28
-	[HideInInspector]
-	[SerializeField]
 	internal string featureIdInternal; //Field offset: 0x30
-	[HideInInspector]
-	[SerializeField]
 	internal string openxrExtensionStrings; //Field offset: 0x38
-	[HideInInspector]
-	[SerializeField]
 	internal string company; //Field offset: 0x40
-	[HideInInspector]
-	[SerializeField]
 	internal int priority; //Field offset: 0x48
-	[HideInInspector]
-	[SerializeField]
 	internal string targetOpenXRApiVersion; //Field offset: 0x50
-	[HideInInspector]
-	[SerializeField]
 	internal bool required; //Field offset: 0x58
-	[HideInInspector]
-	[SerializeField]
 	internal string customRuntimeLoaderName; //Field offset: 0x60
 	internal bool internalFieldsUpdated; //Field offset: 0x68
 
@@ -95,17 +72,13 @@ public abstract class OpenXRFeature : ScriptableObject
 
 	internal bool failedInitialization
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		private set { } //Length: 8
 	}
 
 	internal static bool requiredFeatureFailed
 	{
-		[CompilerGenerated]
 		 get { } //Length: 72
-		[CompilerGenerated]
 		private set { } //Length: 80
 	}
 
@@ -118,16 +91,14 @@ public abstract class OpenXRFeature : ScriptableObject
 
 	protected virtual void Awake() { }
 
-	protected void CreateSubsystem(List<TDescriptor> descriptors, string id) { }
+	protected void CreateSubsystem(List<T> descriptors, string id) { }
 
 	protected void DestroySubsystem() { }
 
 	public bool get_enabled() { }
 
-	[CompilerGenerated]
 	internal bool get_failedInitialization() { }
 
-	[CompilerGenerated]
 	internal static bool get_requiredFeatureFailed() { }
 
 	protected static nint get_xrGetInstanceProcAddr() { }
@@ -240,10 +211,8 @@ public abstract class OpenXRFeature : ScriptableObject
 
 	public void set_enabled(bool value) { }
 
-	[CompilerGenerated]
 	private void set_failedInitialization(bool value) { }
 
-	[CompilerGenerated]
 	private static void set_requiredFeatureFailed(bool value) { }
 
 	protected static void SetEnvironmentBlendMode(XrEnvironmentBlendMode xrEnvironmentBlendMode) { }

@@ -1,6 +1,6 @@
 namespace System.Net;
 
-internal interface IWebProxyFinder : T
+internal interface IWebProxyFinder : IEquatable<T>
 {
 
 	public bool IsValid

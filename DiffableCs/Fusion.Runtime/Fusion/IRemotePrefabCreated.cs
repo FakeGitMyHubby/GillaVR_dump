@@ -1,6 +1,6 @@
 namespace Fusion;
 
-public interface IRemotePrefabCreated : Action<IncrementLeaderboardVersionResponse>
+public interface IRemotePrefabCreated : T
 {
 
 	public void RemotePrefabCreated() { }

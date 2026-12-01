@@ -1,16 +1,16 @@
 namespace System;
 
-public class Tuple`2 : T, T, T, T, T
+public class Tuple`2 : HashSet<Type>, T, HashSet<uint>, T, HyperRect<T>
 {
-	private readonly T1 m_Item1; //Field offset: 0x0
-	private readonly T2 m_Item2; //Field offset: 0x0
+	private readonly T2 m_Item1; //Field offset: 0x0
+	private readonly T3 m_Item2; //Field offset: 0x0
 
-	public T1 Item1
+	public T2 Item1
 	{
 		 get { } //Length: 12
 	}
 
-	public T2 Item2
+	public T3 Item2
 	{
 		 get { } //Length: 8
 	}
@@ -20,13 +20,13 @@ public class Tuple`2 : T, T, T, T, T
 		 get { } //Length: 8
 	}
 
-	public Tuple`2(T1 item1, T2 item2) { }
+	public Tuple`2(T2 item1, T3 item2) { }
 
 	public override bool Equals(object obj) { }
 
-	public T1 get_Item1() { }
+	public T2 get_Item1() { }
 
-	public T2 get_Item2() { }
+	public T3 get_Item2() { }
 
 	public override int GetHashCode() { }
 

@@ -1,7 +1,5 @@
 namespace UnityEngine.UIElements.StyleSheets;
 
-[NativeClass("UnmanagedStylePropertyValue")]
-[NativeHeader("Modules/UIElements/Core/Native/Style/StylePropertyValue.h")]
 internal struct UnmanagedStylePropertyValue
 {
 	public EntityId sheet; //Field offset: 0x0

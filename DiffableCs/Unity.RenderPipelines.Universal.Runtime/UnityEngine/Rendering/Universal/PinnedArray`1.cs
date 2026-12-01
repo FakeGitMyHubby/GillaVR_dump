@@ -1,6 +1,6 @@
 namespace UnityEngine.Rendering.Universal;
 
-internal struct PinnedArray`1 : AlignOfHelper<GfxUpdateBufferRange>
+internal struct PinnedArray`1 : T
 {
 	public T[] managedArray; //Field offset: 0x0
 	public GCHandle handle; //Field offset: 0x0

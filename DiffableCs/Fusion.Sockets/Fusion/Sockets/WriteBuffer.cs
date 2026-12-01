@@ -1,8 +1,7 @@
 namespace Fusion.Sockets;
 
-internal class WriteBuffer : T
+internal class WriteBuffer : NativeArray<XrSpatialEntityTrackingStateEXT>
 {
-	[CompilerGenerated]
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0

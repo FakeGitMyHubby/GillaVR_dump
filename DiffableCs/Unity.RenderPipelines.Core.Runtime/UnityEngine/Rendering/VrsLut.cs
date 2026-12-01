@@ -1,12 +1,10 @@
 namespace UnityEngine.Rendering;
 
-[DefaultMember("Item")]
 public class VrsLut
 {
 	private const uint Rate1x = null; //Field offset: 0x0
 	private const uint Rate2x = null; //Field offset: 0x0
 	private const uint Rate4x = null; //Field offset: 0x0
-	[SerializeField]
 	private Color[] m_Data; //Field offset: 0x10
 
 	public Color Item

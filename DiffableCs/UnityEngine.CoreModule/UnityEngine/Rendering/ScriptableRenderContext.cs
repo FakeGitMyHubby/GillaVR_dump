@@ -1,12 +1,6 @@
 namespace UnityEngine.Rendering;
 
-[NativeHeader("Modules/UI/Canvas.h")]
-[NativeHeader("Modules/UI/CanvasManager.h")]
-[NativeHeader("Runtime/Graphics/ScriptableRenderLoop/ScriptableDrawRenderersUtility.h")]
-[NativeHeader("Runtime/Export/RenderPipeline/ScriptableRenderPipeline.bindings.h")]
-[NativeHeader("Runtime/Graphics/ScriptableRenderLoop/ScriptableRenderContext.h")]
-[NativeHeader("Runtime/Export/RenderPipeline/ScriptableRenderContext.bindings.h")]
-public struct ScriptableRenderContext : AlignOfHelper<UnsafeList<PassRandomWriteData>>
+public struct ScriptableRenderContext : T
 {
 	public class StandardRequest
 	{
@@ -70,7 +64,6 @@ public struct ScriptableRenderContext : AlignOfHelper<UnsafeList<PassRandomWrite
 
 	public void CullShadowCasters(CullingResults cullingResults, ShadowCastersCullingInfos infos) { }
 
-	[FreeFunction("PlayerEmitCanvasGeometryForCamera")]
 	public static void EmitGeometryForCamera(Camera camera) { }
 
 	private static void EmitGeometryForCamera_Injected(nint camera) { }
@@ -81,14 +74,12 @@ public struct ScriptableRenderContext : AlignOfHelper<UnsafeList<PassRandomWrite
 
 	public void ExecuteCommandBuffer(CommandBuffer commandBuffer) { }
 
-	[NativeMethod(ThrowsException = True)]
 	private void ExecuteCommandBuffer_Internal(CommandBuffer commandBuffer) { }
 
 	private static void ExecuteCommandBuffer_Internal_Injected(ref ScriptableRenderContext _unity_self, nint commandBuffer) { }
 
 	public void ExecuteCommandBufferAsync(CommandBuffer commandBuffer, ComputeQueueType queueType) { }
 
-	[NativeMethod(ThrowsException = True)]
 	private void ExecuteCommandBufferAsync_Internal(CommandBuffer commandBuffer, ComputeQueueType queueType) { }
 
 	private static void ExecuteCommandBufferAsync_Internal_Injected(ref ScriptableRenderContext _unity_self, nint commandBuffer, ComputeQueueType queueType) { }
@@ -101,20 +92,16 @@ public struct ScriptableRenderContext : AlignOfHelper<UnsafeList<PassRandomWrite
 
 	public bool HasInvokeOnRenderObjectCallbacks() { }
 
-	[FreeFunction("ScriptableRenderContext::HasInvokeOnRenderObjectCallbacks")]
 	private static bool HasInvokeOnRenderObjectCallbacks_Internal() { }
 
-	[FreeFunction("InitializeSortSettings")]
 	internal static void InitializeSortSettings(Camera camera, out SortingSettings sortingSettings) { }
 
 	private static void InitializeSortSettings_Injected(nint camera, out SortingSettings sortingSettings) { }
 
-	[FreeFunction("ScriptableRenderPipeline_Bindings::Internal_Cull")]
 	private static void Internal_Cull(ref ScriptableCullingParameters parameters, ScriptableRenderContext renderLoop, nint results) { }
 
 	private static void Internal_Cull_Injected(ref ScriptableCullingParameters parameters, in ScriptableRenderContext renderLoop, nint results) { }
 
-	[FreeFunction("ScriptableRenderPipeline_Bindings::Internal_CullShadowCasters")]
 	private static void Internal_CullShadowCasters(ScriptableRenderContext renderLoop, nint context) { }
 
 	private static void Internal_CullShadowCasters_Injected(in ScriptableRenderContext renderLoop, nint context) { }

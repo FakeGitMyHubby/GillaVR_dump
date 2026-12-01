@@ -1,6 +1,5 @@
 namespace System.Runtime.Remoting.Services;
 
-[ComVisible(True)]
 public class TrackingServices
 {
 	private static ArrayList _handlers; //Field offset: 0x0

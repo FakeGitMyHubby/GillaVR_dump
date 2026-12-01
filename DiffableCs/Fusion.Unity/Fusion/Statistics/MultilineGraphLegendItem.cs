@@ -2,11 +2,8 @@ namespace Fusion.Statistics;
 
 public class MultilineGraphLegendItem : MonoBehaviour
 {
-	[SerializeField]
 	private Image _swatch; //Field offset: 0x20
-	[SerializeField]
 	private Image[] _dashedSwatch; //Field offset: 0x28
-	[SerializeField]
 	private Text _label; //Field offset: 0x30
 	private Color _color; //Field offset: 0x38
 	private bool _visible; //Field offset: 0x48

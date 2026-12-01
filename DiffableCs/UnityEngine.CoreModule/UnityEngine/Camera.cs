@@ -1,17 +1,7 @@
 namespace UnityEngine;
 
-[NativeHeader("Runtime/Graphics/CommandBuffer/RenderingCommandBuffer.h")]
-[NativeHeader("Runtime/Misc/GameObjectUtility.h")]
-[NativeHeader("Runtime/Camera/RenderManager.h")]
-[NativeHeader("Runtime/Shaders/Shader.h")]
-[NativeHeader("Runtime/GfxDevice/GfxDeviceTypes.h")]
-[NativeHeader("Runtime/Camera/Camera.h")]
-[NativeHeader("Runtime/Graphics/RenderTexture.h")]
-[RequireComponent(typeof(Transform))]
-[UsedByNativeCode]
 public sealed class Camera : Behaviour
 {
-	[CompilerGenerated]
 	private static class <>O
 	{
 		public static Action <0>__Internal_EnterPlayModeLifecycleScope; //Field offset: 0x0
@@ -108,7 +98,6 @@ public sealed class Camera : Behaviour
 
 	private static Camera currentInternal
 	{
-		[FreeFunction("GetCurrentCameraPPtr")]
 		 get { } //Length: 96
 	}
 
@@ -129,21 +118,18 @@ public sealed class Camera : Behaviour
 		 get { } //Length: 120
 	}
 
-	[NativeProperty("Far")]
 	public float farClipPlane
 	{
 		 get { } //Length: 120
 		 set { } //Length: 136
 	}
 
-	[NativeProperty("VerticalFieldOfView")]
 	public float fieldOfView
 	{
 		 get { } //Length: 120
 		 set { } //Length: 136
 	}
 
-	[NativeProperty("ForceIntoRT")]
 	public bool forceIntoRenderTexture
 	{
 		 set { } //Length: 128
@@ -151,17 +137,29 @@ public sealed class Camera : Behaviour
 
 	public bool isProcessingRenderRequest
 	{
-		[NativeMethod("IsProcessingRenderRequest")]
 		 get { } //Length: 120
+	}
+
+	public float[] layerCullDistances
+	{
+		 set { } //Length: 104
+	}
+
+	public bool layerCullSpherical
+	{
+		 set { } //Length: 176
+	}
+
+	internal bool layerCullSphericalInternal
+	{
+		 set { } //Length: 128
 	}
 
 	public static Camera main
 	{
-		[FreeFunction("FindMainCamera")]
 		 get { } //Length: 96
 	}
 
-	[NativeProperty("Near")]
 	public float nearClipPlane
 	{
 		 get { } //Length: 120
@@ -185,11 +183,9 @@ public sealed class Camera : Behaviour
 
 	public int pixelHeight
 	{
-		[FreeFunction("CameraScripting::GetPixelHeight", HasExplicitThis = True)]
 		 get { } //Length: 120
 	}
 
-	[NativeProperty("ScreenViewportRect")]
 	public Rect pixelRect
 	{
 		 get { } //Length: 148
@@ -197,7 +193,6 @@ public sealed class Camera : Behaviour
 
 	public int pixelWidth
 	{
-		[FreeFunction("CameraScripting::GetPixelWidth", HasExplicitThis = True)]
 		 get { } //Length: 120
 	}
 
@@ -207,7 +202,6 @@ public sealed class Camera : Behaviour
 		 set { } //Length: 128
 	}
 
-	[NativeProperty("NormalizedViewportRect")]
 	public Rect rect
 	{
 		 get { } //Length: 148
@@ -221,13 +215,11 @@ public sealed class Camera : Behaviour
 
 	public MonoOrStereoscopicEye stereoActiveEye
 	{
-		[FreeFunction("CameraScripting::GetStereoActiveEye", HasExplicitThis = True)]
 		 get { } //Length: 120
 	}
 
 	public bool stereoEnabled
 	{
-		[NativeMethod("GetStereoEnabledForBuiltInOrSRP")]
 		 get { } //Length: 120
 	}
 
@@ -236,7 +228,6 @@ public sealed class Camera : Behaviour
 		 set { } //Length: 176
 	}
 
-	[NativeProperty("StereoTargetEye")]
 	internal StereoTargetEyeMask stereoTargetEyeInternal
 	{
 		 set { } //Length: 128
@@ -271,21 +262,16 @@ public sealed class Camera : Behaviour
 
 	public Camera() { }
 
-	[RequiredByNativeCode]
 	private static void BumpNonSerializedVersion(Camera cam) { }
 
-	[FreeFunction("CameraScripting::CopyFrom", HasExplicitThis = True)]
 	public void CopyFrom(Camera other) { }
 
 	private static void CopyFrom_Injected(nint _unity_self, nint other) { }
 
-	[RequiredByNativeCode]
 	private static void FireOnPostRender(Camera cam) { }
 
-	[RequiredByNativeCode]
 	private static void FireOnPreCull(Camera cam) { }
 
-	[RequiredByNativeCode]
 	private static void FireOnPreRender(Camera cam) { }
 
 	public static Camera[] get_allCameras() { }
@@ -330,7 +316,6 @@ public sealed class Camera : Behaviour
 
 	public static Camera get_current() { }
 
-	[FreeFunction("GetCurrentCameraPPtr")]
 	private static Camera get_currentInternal() { }
 
 	private static nint get_currentInternal_Injected() { }
@@ -355,12 +340,10 @@ public sealed class Camera : Behaviour
 
 	private static float get_fieldOfView_Injected(nint _unity_self) { }
 
-	[NativeMethod("IsProcessingRenderRequest")]
 	public bool get_isProcessingRenderRequest() { }
 
 	private static bool get_isProcessingRenderRequest_Injected(nint _unity_self) { }
 
-	[FreeFunction("FindMainCamera")]
 	public static Camera get_main() { }
 
 	private static nint get_main_Injected() { }
@@ -381,7 +364,6 @@ public sealed class Camera : Behaviour
 
 	private static float get_orthographicSize_Injected(nint _unity_self) { }
 
-	[FreeFunction("CameraScripting::GetPixelHeight", HasExplicitThis = True)]
 	public int get_pixelHeight() { }
 
 	private static int get_pixelHeight_Injected(nint _unity_self) { }
@@ -390,7 +372,6 @@ public sealed class Camera : Behaviour
 
 	private static void get_pixelRect_Injected(nint _unity_self, out Rect ret) { }
 
-	[FreeFunction("CameraScripting::GetPixelWidth", HasExplicitThis = True)]
 	public int get_pixelWidth() { }
 
 	private static int get_pixelWidth_Injected(nint _unity_self) { }
@@ -403,12 +384,10 @@ public sealed class Camera : Behaviour
 
 	private static void get_rect_Injected(nint _unity_self, out Rect ret) { }
 
-	[FreeFunction("CameraScripting::GetStereoActiveEye", HasExplicitThis = True)]
 	public MonoOrStereoscopicEye get_stereoActiveEye() { }
 
 	private static MonoOrStereoscopicEye get_stereoActiveEye_Injected(nint _unity_self) { }
 
-	[NativeMethod("GetStereoEnabledForBuiltInOrSRP")]
 	public bool get_stereoEnabled() { }
 
 	private static bool get_stereoEnabled_Injected(nint _unity_self) { }
@@ -431,36 +410,28 @@ public sealed class Camera : Behaviour
 
 	public static int GetAllCameras(Camera[] cameras) { }
 
-	[FreeFunction("CameraScripting::GetAllCamerasCount")]
 	private static int GetAllCamerasCount() { }
 
-	[FreeFunction("CameraScripting::GetAllCameras")]
 	private static int GetAllCamerasImpl(out Camera[] cam) { }
 
 	private static int GetAllCamerasImpl_Injected(out Camera[] cam) { }
 
-	[FreeFunction("ScriptableRenderPipeline_Bindings::GetCullingParameters_Internal")]
-	[NativeHeader("Runtime/Export/RenderPipeline/ScriptableRenderPipeline.bindings.h")]
 	private static bool GetCullingParameters_Internal(Camera camera, bool stereoAware, out ScriptableCullingParameters cullingParameters, int managedCullingParametersSize) { }
 
 	private static bool GetCullingParameters_Internal_Injected(nint camera, bool stereoAware, out ScriptableCullingParameters cullingParameters, int managedCullingParametersSize) { }
 
-	[FreeFunction("CameraScripting::GetStereoProjectionMatrix", HasExplicitThis = True)]
 	public Matrix4x4 GetStereoProjectionMatrix(StereoscopicEye eye) { }
 
 	private static void GetStereoProjectionMatrix_Injected(nint _unity_self, StereoscopicEye eye, out Matrix4x4 ret) { }
 
-	[FreeFunction("CameraScripting::GetStereoViewMatrix", HasExplicitThis = True)]
 	public Matrix4x4 GetStereoViewMatrix(StereoscopicEye eye) { }
 
 	private static void GetStereoViewMatrix_Injected(nint _unity_self, StereoscopicEye eye, out Matrix4x4 ret) { }
 
-	[FreeFunction("CameraScripting::Render", HasExplicitThis = True)]
 	public void Render() { }
 
 	private static void Render_Injected(nint _unity_self) { }
 
-	[FreeFunction("CameraScripting::RenderWithShader", HasExplicitThis = True)]
 	public void RenderWithShader(Shader shader, string replacementTag) { }
 
 	private static void RenderWithShader_Injected(nint _unity_self, nint shader, ref ManagedSpanWrapper replacementTag) { }
@@ -521,6 +492,14 @@ public sealed class Camera : Behaviour
 
 	private static void set_forceIntoRenderTexture_Injected(nint _unity_self, bool value) { }
 
+	public void set_layerCullDistances(float[] value) { }
+
+	public void set_layerCullSpherical(bool value) { }
+
+	internal void set_layerCullSphericalInternal(bool value) { }
+
+	private static void set_layerCullSphericalInternal_Injected(nint _unity_self, bool value) { }
+
 	public void set_nearClipPlane(float value) { }
 
 	private static void set_nearClipPlane_Injected(nint _unity_self, float value) { }
@@ -555,6 +534,10 @@ public sealed class Camera : Behaviour
 
 	private static void set_worldToCameraMatrix_Injected(nint _unity_self, in Matrix4x4 value) { }
 
+	private void SetLayerCullDistances(float[] d) { }
+
+	private static void SetLayerCullDistances_Injected(nint _unity_self, ref ManagedSpanWrapper d) { }
+
 	public void SetStereoProjectionMatrix(StereoscopicEye eye, Matrix4x4 matrix) { }
 
 	private static void SetStereoProjectionMatrix_Injected(nint _unity_self, StereoscopicEye eye, in Matrix4x4 matrix) { }
@@ -563,14 +546,12 @@ public sealed class Camera : Behaviour
 
 	private static void SetStereoViewMatrix_Injected(nint _unity_self, StereoscopicEye eye, in Matrix4x4 matrix) { }
 
-	[FreeFunction("CameraScripting::SetupCurrent")]
 	public static void SetupCurrent(Camera cur) { }
 
 	private static void SetupCurrent_Injected(nint cur) { }
 
-	public void SubmitRenderRequest(RequestData renderRequest) { }
+	public void SubmitRenderRequest(T renderRequest) { }
 
-	[FreeFunction("CameraScripting::SubmitRenderRequests", HasExplicitThis = True)]
 	private void SubmitRenderRequestsInternal(object requests) { }
 
 	private static void SubmitRenderRequestsInternal_Injected(nint _unity_self, object requests) { }
@@ -579,9 +560,9 @@ public sealed class Camera : Behaviour
 
 	public static float VerticalToHorizontalFieldOfView(float verticalFieldOfView, float aspectRatio) { }
 
-	public Vector3 WorldToScreenPoint(Vector3 position) { }
-
 	public Vector3 WorldToScreenPoint(Vector3 position, MonoOrStereoscopicEye eye) { }
+
+	public Vector3 WorldToScreenPoint(Vector3 position) { }
 
 	private static void WorldToScreenPoint_Injected(nint _unity_self, in Vector3 position, MonoOrStereoscopicEye eye, out Vector3 ret) { }
 

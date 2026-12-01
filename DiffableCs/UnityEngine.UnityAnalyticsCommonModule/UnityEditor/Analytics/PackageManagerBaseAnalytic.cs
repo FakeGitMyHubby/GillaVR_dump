@@ -1,7 +1,5 @@
 namespace UnityEditor.Analytics;
 
-[ExcludeFromDocs]
-[RequiredByNativeCode(GenerateProxy = True)]
 public class PackageManagerBaseAnalytic : AnalyticsEventBase
 {
 	public long start_ts; //Field offset: 0x30

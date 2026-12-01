@@ -4,8 +4,8 @@ internal abstract class RenderGraphResourcePool`1 : IRenderGraphResourcePool
 {
 	private const int kStaleResourceLifetime = null; //Field offset: 0x0
 	private static List<ulong> s_ToRemoveList; //Field offset: 0x0
-	protected Dictionary<int, SortedList<ulong, PooledResourceEntry<Type>>> m_ResourcePool; //Field offset: 0x0
-	private List<ValueTuple<int, Type>> m_FrameAllocatedResources; //Field offset: 0x0
+	protected Dictionary<int, SortedList<ulong, PooledResourceEntry<PassData>>> m_ResourcePool; //Field offset: 0x0
+	private List<ValueTuple<int, PassData>> m_FrameAllocatedResources; //Field offset: 0x0
 
 	private static RenderGraphResourcePool`1() { }
 
@@ -19,29 +19,25 @@ internal abstract class RenderGraphResourcePool`1 : IRenderGraphResourcePool
 
 	public int GetNumResourcesAvailable() { }
 
-	protected abstract string GetResourceName(in Type res) { }
+	protected abstract string GetResourceName(in PassData res) { }
 
-	protected abstract long GetResourceSize(in Type res) { }
+	protected abstract long GetResourceSize(in PassData res) { }
 
 	protected abstract string GetResourceTypeName() { }
 
-	protected abstract ulong GetSortIndex(Type res) { }
+	protected abstract ulong GetSortIndex(PassData res) { }
 
 	public override void PurgeUnusedResources(int currentFrameIndex) { }
 
-	[Conditional("DEVELOPMENT_BUILD")]
-	[Conditional("UNITY_EDITOR")]
-	public void RegisterFrameAllocation(int hash, Type value) { }
+	public void RegisterFrameAllocation(int hash, PassData value) { }
 
-	protected abstract void ReleaseInternalResource(Type res) { }
+	protected abstract void ReleaseInternalResource(PassData res) { }
 
-	public void ReleaseResource(int hash, Type resource, int currentFrameIndex, int currentExecutionCount) { }
+	public void ReleaseResource(int hash, PassData resource, int currentFrameIndex, int currentExecutionCount) { }
 
-	public bool TryGetResource(int hashCode, out Type resource, int currentFrameIndex, int currentExecutionCount) { }
+	public bool TryGetResource(int hashCode, out PassData resource, int currentFrameIndex, int currentExecutionCount) { }
 
-	[Conditional("DEVELOPMENT_BUILD")]
-	[Conditional("UNITY_EDITOR")]
-	public void UnregisterFrameAllocation(int hash, Type value) { }
+	public void UnregisterFrameAllocation(int hash, PassData value) { }
 
 }
 

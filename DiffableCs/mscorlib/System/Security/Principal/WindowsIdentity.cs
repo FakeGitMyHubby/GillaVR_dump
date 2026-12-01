@@ -1,7 +1,6 @@
 namespace System.Security.Principal;
 
-[ComVisible(True)]
-public class WindowsIdentity : ClaimsIdentity, T, TCreatedType, T, TCreatedType
+public class WindowsIdentity : ClaimsIdentity, T, IDataReader<short>, T, IDataReader<float>
 {
 	private static nint invalidWindows; //Field offset: 0x0
 	private nint _token; //Field offset: 0x78
@@ -21,8 +20,6 @@ public class WindowsIdentity : ClaimsIdentity, T, TCreatedType, T, TCreatedType
 		 get { } //Length: 124
 	}
 
-	[ComVisible(False)]
-	[MonoTODO("not implemented")]
 	public SecurityIdentifier User
 	{
 		 get { } //Length: 56
@@ -38,7 +35,6 @@ public class WindowsIdentity : ClaimsIdentity, T, TCreatedType, T, TCreatedType
 
 	internal ClaimsIdentity CloneAsBase() { }
 
-	[ComVisible(False)]
 	public void Dispose() { }
 
 	public sealed override string get_AuthenticationType() { }

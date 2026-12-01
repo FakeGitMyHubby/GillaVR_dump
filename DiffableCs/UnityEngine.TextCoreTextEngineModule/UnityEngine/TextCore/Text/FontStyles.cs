@@ -1,6 +1,5 @@
 namespace UnityEngine.TextCore.Text;
 
-[Flags]
 public enum FontStyles : int
 {
 	Normal = null,

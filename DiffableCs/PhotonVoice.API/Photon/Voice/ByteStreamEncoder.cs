@@ -1,9 +1,8 @@
 namespace Photon.Voice;
 
-public class ByteStreamEncoder : IEnumerator<IProperty<TContainer>>, T, IEnumerator<IProperty<KeyValuePair<TKey, TValue>>>
+public class ByteStreamEncoder : T, ParallelForJobStruct<InstancesToGPUIndicesJob>, T
 {
 	private static readonly ArraySegment<byte> EmptyBuffer; //Field offset: 0x0
-	[CompilerGenerated]
 	private Action<ArraySegment<byte>, FrameFlags> <Output>k__BackingField; //Field offset: 0x10
 
 	public string Error
@@ -13,9 +12,7 @@ public class ByteStreamEncoder : IEnumerator<IProperty<TContainer>>, T, IEnumera
 
 	public Action<ArraySegment<byte>, FrameFlags> Output
 	{
-		[CompilerGenerated]
 		private get { } //Length: 8
-		[CompilerGenerated]
 		 set { } //Length: 8
 	}
 
@@ -31,14 +28,12 @@ public class ByteStreamEncoder : IEnumerator<IProperty<TContainer>>, T, IEnumera
 
 	public string get_Error() { }
 
-	[CompilerGenerated]
 	private Action<ArraySegment<byte>, FrameFlags> get_Output() { }
 
-	public I GetPlatformAPI() { }
+	public T GetPlatformAPI() { }
 
 	public void Input(byte[] buf) { }
 
-	[CompilerGenerated]
 	public void set_Output(Action<ArraySegment<byte>, FrameFlags> value) { }
 
 }

@@ -13,7 +13,6 @@ public class GillaQuestTracker : MonoBehaviour
 
 	private static void Attach() { }
 
-	[RuntimeInitializeOnLoadMethod(0)]
 	private static void Boot() { }
 
 	private void OnApplicationPause(bool paused) { }

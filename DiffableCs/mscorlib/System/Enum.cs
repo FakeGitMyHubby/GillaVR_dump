@@ -1,9 +1,7 @@
 namespace System;
 
-[ComVisible(True)]
-public abstract class Enum : T, T, T
+public abstract class Enum : T, IComparable<OpenXRResultStatus>, T
 {
-	[CompilerGenerated]
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
@@ -59,7 +57,6 @@ public abstract class Enum : T, T, T
 
 	public override bool Equals(object obj) { }
 
-	[ComVisible(True)]
 	public static string Format(Type enumType, object value, string format) { }
 
 	private int get_hashcode() { }
@@ -72,20 +69,16 @@ public abstract class Enum : T, T, T
 
 	public override int GetHashCode() { }
 
-	[ComVisible(True)]
 	public static string GetName(Type enumType, object value) { }
 
-	[ComVisible(True)]
 	public static string[] GetNames(Type enumType) { }
 
 	public TypeCode GetTypeCode() { }
 
-	[ComVisible(True)]
 	public static Type GetUnderlyingType(Type enumType) { }
 
 	internal object GetValue() { }
 
-	[ComVisible(True)]
 	public static Array GetValues(Type enumType) { }
 
 	public bool HasFlag(Enum flag) { }
@@ -108,13 +101,10 @@ public abstract class Enum : T, T, T
 
 	private bool InternalHasFlag(Enum flags) { }
 
-	[ComVisible(True)]
 	public static bool IsDefined(Type enumType, object value) { }
 
-	[ComVisible(True)]
 	public static object Parse(Type enumType, string value) { }
 
-	[ComVisible(True)]
 	public static object Parse(Type enumType, string value, bool ignoreCase) { }
 
 	private bool System.IConvertible.ToBoolean(IFormatProvider provider) { }
@@ -147,45 +137,30 @@ public abstract class Enum : T, T, T
 
 	private ulong System.IConvertible.ToUInt64(IFormatProvider provider) { }
 
-	[ComVisible(True)]
 	public static object ToObject(Type enumType, short value) { }
 
-	[CLSCompliant(False)]
-	[ComVisible(True)]
 	public static object ToObject(Type enumType, sbyte value) { }
 
 	private static object ToObject(Type enumType, bool value) { }
 
-	[ComVisible(True)]
 	public static object ToObject(Type enumType, object value) { }
 
-	[ComVisible(True)]
 	public static object ToObject(Type enumType, long value) { }
 
-	[CLSCompliant(False)]
-	[ComVisible(True)]
 	public static object ToObject(Type enumType, uint value) { }
 
-	[ComVisible(True)]
 	public static object ToObject(Type enumType, int value) { }
 
 	private static object ToObject(Type enumType, char value) { }
 
-	[CLSCompliant(False)]
-	[ComVisible(True)]
 	public static object ToObject(Type enumType, ulong value) { }
 
-	[CLSCompliant(False)]
-	[ComVisible(True)]
 	public static object ToObject(Type enumType, ushort value) { }
 
-	[ComVisible(True)]
 	public static object ToObject(Type enumType, byte value) { }
 
-	[Obsolete("The provider argument is not used. Please use ToString(String).")]
 	public string ToString(string format, IFormatProvider provider) { }
 
-	[Obsolete("The provider argument is not used. Please use ToString().")]
 	public string ToString(IFormatProvider provider) { }
 
 	public override string ToString() { }
@@ -194,9 +169,9 @@ public abstract class Enum : T, T, T
 
 	internal static ulong ToUInt64(object value) { }
 
-	public static bool TryParse(string value, out TEnum result) { }
+	public static bool TryParse(string value, out T result) { }
 
-	public static bool TryParse(string value, bool ignoreCase, out TEnum result) { }
+	public static bool TryParse(string value, bool ignoreCase, out T result) { }
 
 	public static bool TryParse(Type enumType, string value, bool ignoreCase, out object result) { }
 

@@ -1,6 +1,5 @@
 namespace UnityEngine.Rendering;
 
-[Flags]
 internal enum MeshRendererComponentMask : int
 {
 	None = null,

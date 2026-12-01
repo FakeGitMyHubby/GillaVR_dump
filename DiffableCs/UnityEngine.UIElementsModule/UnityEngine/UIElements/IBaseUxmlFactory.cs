@@ -1,6 +1,5 @@
 namespace UnityEngine.UIElements;
 
-[Obsolete("IUxmlFactory is deprecated and will be removed. Use UxmlElementAttribute instead.", False)]
 public interface IBaseUxmlFactory
 {
 

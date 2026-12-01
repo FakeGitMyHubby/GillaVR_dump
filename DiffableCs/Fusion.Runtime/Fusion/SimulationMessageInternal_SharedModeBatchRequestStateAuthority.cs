@@ -2,8 +2,7 @@ namespace Fusion;
 
 internal struct SimulationMessageInternal_SharedModeBatchRequestStateAuthority
 {
-	[DebuggerTypeProxy(typeof(DebuggerProxy))]
-	internal class List : Action<Result>, T
+	internal class List : T, InputFeatureUsage<TException>
 	{
 		public enum Unit : int
 		{
@@ -77,7 +76,6 @@ internal struct SimulationMessageInternal_SharedModeBatchRequestStateAuthority
 	private const uint __STATIC_ASSERT_ENSURE_PERFECT_FIT = null; //Field offset: 0x0
 	public int Acquire; //Field offset: 0x0
 	public int Count; //Field offset: 0x4
-	[FixedBuffer(typeof(uint), 16)]
 	private <_buffer>e__FixedBuffer _buffer; //Field offset: 0x8
 
 	public Span<NetworkId> IdsAsSpan() { }

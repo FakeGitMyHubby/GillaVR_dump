@@ -1,13 +1,8 @@
 namespace System.Collections;
 
-[DebuggerDisplay("Count = {Count}")]
-[DebuggerTypeProxy(typeof(SortedListDebugView))]
-[DefaultMember("Item")]
-public class SortedList : T, T, TKey, T
+public class SortedList : IEnumerable<TSource>, T, IEnumerable<TSource>, T
 {
-	[DefaultMember("Item")]
-	[TypeForwardedFrom("mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089")]
-	private class KeyList : T, T, T
+	private class KeyList : IEnumerable<TKey>, T, IEnumerable<TSource>
 	{
 		private SortedList sortedList; //Field offset: 0x10
 
@@ -83,7 +78,7 @@ public class SortedList : T, T, TKey, T
 
 	}
 
-	private class SortedListEnumerator : T, MessageType, T
+	private class SortedListEnumerator : T, IEnumerable<TKey>, T
 	{
 		private SortedList _sortedList; //Field offset: 0x10
 		private object _key; //Field offset: 0x18
@@ -133,7 +128,6 @@ public class SortedList : T, T, TKey, T
 
 	}
 
-	[DefaultMember("Item")]
 	private class SyncSortedList : SortedList
 	{
 		private SortedList _list; //Field offset: 0x48
@@ -220,9 +214,7 @@ public class SortedList : T, T, TKey, T
 
 	}
 
-	[DefaultMember("Item")]
-	[TypeForwardedFrom("mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089")]
-	private class ValueList : T, T, T
+	private class ValueList : T, IEnumerable<TSource>, T
 	{
 		private SortedList sortedList; //Field offset: 0x10
 

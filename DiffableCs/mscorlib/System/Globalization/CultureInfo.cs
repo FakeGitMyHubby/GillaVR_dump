@@ -1,7 +1,6 @@
 namespace System.Globalization;
 
-[ComVisible(True)]
-public class CultureInfo : T, TKey
+public class CultureInfo : T, IEnumerable<T>
 {
 	private struct Data
 	{
@@ -330,7 +329,6 @@ public class CultureInfo : T, TKey
 
 	private static CultureInfo[] internal_get_cultures(bool neutral, bool specific, bool installed) { }
 
-	[MonoPInvokeCallback(typeof(OnCultureInfoChangedDelegate))]
 	private static void OnCultureInfoChangedInAppX(string language) { }
 
 	public static CultureInfo ReadOnly(CultureInfo ci) { }

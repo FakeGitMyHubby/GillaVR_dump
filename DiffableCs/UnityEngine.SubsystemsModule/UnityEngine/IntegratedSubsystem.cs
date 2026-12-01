@@ -1,10 +1,7 @@
 namespace UnityEngine;
 
-[NativeHeader("Modules/Subsystems/Subsystem.h")]
-[UsedByNativeCode]
-public class IntegratedSubsystem : IEquatable<HierarchyFlattenedNode>
+public class IntegratedSubsystem : T
 {
-	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEngine.XRModule"})]
 	internal nint m_Ptr; //Field offset: 0x10
 	internal ISubsystemDescriptor m_SubsystemDescriptor; //Field offset: 0x18
 

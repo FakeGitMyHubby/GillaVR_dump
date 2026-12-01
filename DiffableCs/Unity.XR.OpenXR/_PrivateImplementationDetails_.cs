@@ -1,6 +1,5 @@
 //Type is in global namespace
 
-[CompilerGenerated]
 internal sealed class <PrivateImplementationDetails>
 {
 	internal struct __StaticArrayInitTypeSize=11675
@@ -13,8 +12,7 @@ internal sealed class <PrivateImplementationDetails>
 
 	}
 
-	[AnalyticInfo("xr_additive_playmode_usage", "unity.xr.openxr", 1, 1000, 1000)]
-	private class Event : IComparable<FixedList64Bytes<T>>
+	private class Event : T
 	{
 		private Nullable<Payload> m_Data; //Field offset: 0x10
 

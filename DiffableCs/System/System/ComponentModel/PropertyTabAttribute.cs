@@ -1,11 +1,9 @@
 namespace System.ComponentModel;
 
-[AttributeUsage(32767)]
 public class PropertyTabAttribute : Attribute
 {
 	private Type[] _tabClasses; //Field offset: 0x10
 	private string[] _tabClassNames; //Field offset: 0x18
-	[CompilerGenerated]
 	private PropertyTabScope[] <TabScopes>k__BackingField; //Field offset: 0x20
 
 	public Type[] TabClasses
@@ -20,9 +18,7 @@ public class PropertyTabAttribute : Attribute
 
 	public PropertyTabScope[] TabScopes
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		private set { } //Length: 8
 	}
 
@@ -44,7 +40,6 @@ public class PropertyTabAttribute : Attribute
 
 	protected string[] get_TabClassNames() { }
 
-	[CompilerGenerated]
 	public PropertyTabScope[] get_TabScopes() { }
 
 	public override int GetHashCode() { }
@@ -55,7 +50,6 @@ public class PropertyTabAttribute : Attribute
 
 	private void InitializeArrays(string[] tabClassNames, Type[] tabClasses, PropertyTabScope[] tabScopes) { }
 
-	[CompilerGenerated]
 	private void set_TabScopes(PropertyTabScope[] value) { }
 
 }

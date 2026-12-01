@@ -1,6 +1,5 @@
 namespace UnityEngine.UIElements;
 
-[NativeHeader("Modules/UIElements/Core/Native/UIAnimationBinder.h")]
 internal sealed class UIAnimationBinder : Object, T
 {
 	private struct Manager
@@ -54,14 +53,12 @@ internal sealed class UIAnimationBinder : Object, T
 
 		public Manager() { }
 
-		[MonoPInvokeCallback(typeof(ContainsPointDelegate))]
 		private static bool ContainsPoint(UnmanagedDataHandle handle, float x, float y) { }
 
 	}
 
 	private static readonly int[] m_ChannelCount; //Field offset: 0x0
 	private static readonly PropertyType[] m_PropertyTypeMapping; //Field offset: 0x8
-	[CompilerGenerated]
 	private VisualElement <rootVisualElement>k__BackingField; //Field offset: 0x18
 	private bool exposeRootElement; //Field offset: 0x20
 	internal List<KeyValuePair<string, VisualElement>> m_Elements; //Field offset: 0x28
@@ -69,9 +66,7 @@ internal sealed class UIAnimationBinder : Object, T
 
 	private VisualElement rootVisualElement
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		 set { } //Length: 8
 	}
 
@@ -79,22 +74,18 @@ internal sealed class UIAnimationBinder : Object, T
 
 	internal void ApplyAnimatedValues() { }
 
-	[RequiredByNativeCode(Optional = True)]
 	private void ClearElementCaches() { }
 
 	private void ClearElementNames() { }
 
-	[RequiredByNativeCode(Optional = True)]
 	private void FetchCurrentValue(nint values, int count) { }
 
 	private void GatherAnimatableElements(string path, VisualElement element, bool skipElement) { }
 
-	[CompilerGenerated]
 	private VisualElement get_rootVisualElement() { }
 
 	internal int GetChannelCount(StylePropertyId id) { }
 
-	[RequiredByNativeCode(Optional = True)]
 	internal float GetFloatValue(int elementIndex, int propertyId, int channel) { }
 
 	internal EntityId GetObjectValue(int elementIndex, int propertyId, int channel) { }
@@ -109,12 +100,10 @@ internal sealed class UIAnimationBinder : Object, T
 
 	private static void Internal_AssignKnownElementNames_Injected(nint _unity_self, string[] names, ref ManagedSpanWrapper propertyHashes) { }
 
-	[RequiredByNativeCode(Optional = True)]
 	private void IterateOnBoundValues(nint values, int count) { }
 
 	internal void RegisterRootDocument(VisualElement element, bool exposeRootElement) { }
 
-	[CompilerGenerated]
 	private void set_rootVisualElement(VisualElement value) { }
 
 	internal void SetFloatValue(int elementIndex, int propertyId, int channel, float value) { }
@@ -123,10 +112,8 @@ internal sealed class UIAnimationBinder : Object, T
 
 	private void UnityEngine.UIElements.Experimental.IValueAnimationUpdate.Tick(long currentTimeMs) { }
 
-	[RequiredByNativeCode(Optional = True)]
 	private void UnregisterRootElement() { }
 
-	[RequiredByNativeCode(Optional = True)]
 	internal void UpdateElementNames() { }
 
 }

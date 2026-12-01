@@ -1,6 +1,6 @@
 namespace UnityEngine;
 
-public struct SecondarySpriteTexture : T
+public struct SecondarySpriteTexture : JaggedSpan<InternalMeshRendererSettings>
 {
 	public string name; //Field offset: 0x0
 	public Texture2D texture; //Field offset: 0x8

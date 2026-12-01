@@ -2,14 +2,13 @@ namespace Fusion;
 
 internal class SimulationBehaviourUpdater
 {
-	[CompilerGenerated]
 	private struct <>c__DisplayClass21_0
 	{
 		public Type type; //Field offset: 0x0
 
 	}
 
-	internal class BehaviourList : T
+	internal class BehaviourList : IPropertyBag<TKey>
 	{
 		public Type Type; //Field offset: 0x10
 		public int ExecutionOrder; //Field offset: 0x18
@@ -66,7 +65,6 @@ internal class SimulationBehaviourUpdater
 
 	private BehaviourList FindList(Type type) { }
 
-	[Conditional("DEBUG")]
 	public void FinishBehaviourStatisticsPendingSnapshot() { }
 
 	private static Type[] get_CallbackInterfacesDefualts() { }

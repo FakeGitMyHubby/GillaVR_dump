@@ -1,7 +1,6 @@
 namespace Fusion;
 
-[NetworkStructWeaved(1)]
-internal struct ChangeTick : T, Action<ListBuildAliasesResponse>, T
+internal struct ChangeTick : IProperty<BackgroundPosition>, T, IProperty<InlineStyleAccess>
 {
 	public const int ALIGNMENT = null; //Field offset: 0x0
 	public const int SIZE = null; //Field offset: 0x0
@@ -13,13 +12,11 @@ internal struct ChangeTick : T, Action<ListBuildAliasesResponse>, T
 
 	public Tick AsPrevSimulationTick
 	{
-		[IsReadOnly]
 		 get { } //Length: 100
 	}
 
 	public bool IsSimulationTick
 	{
-		[IsReadOnly]
 		 get { } //Length: 16
 	}
 
@@ -30,10 +27,8 @@ internal struct ChangeTick : T, Action<ListBuildAliasesResponse>, T
 
 	public int CompareTo(ChangeTick other) { }
 
-	[IsReadOnly]
 	public bool Equals(ChangeTick other) { }
 
-	[IsReadOnly]
 	public override bool Equals(object obj) { }
 
 	public static ChangeTick FromRaw(uint tick) { }
@@ -42,15 +37,12 @@ internal struct ChangeTick : T, Action<ListBuildAliasesResponse>, T
 
 	public static ChangeTick FromSimulationTick(Tick tick) { }
 
-	[IsReadOnly]
 	public Tick get_AsPrevSimulationTick() { }
 
-	[IsReadOnly]
 	public bool get_IsSimulationTick() { }
 
 	public static ChangeTick get_MaxValue() { }
 
-	[IsReadOnly]
 	public override int GetHashCode() { }
 
 	public static ChangeTick Max(ChangeTick a, ChangeTick b) { }
@@ -71,7 +63,6 @@ internal struct ChangeTick : T, Action<ListBuildAliasesResponse>, T
 
 	public static ChangeTick op_Subtraction(ChangeTick a, ChangeTick b) { }
 
-	[IsReadOnly]
 	public override string ToString() { }
 
 }

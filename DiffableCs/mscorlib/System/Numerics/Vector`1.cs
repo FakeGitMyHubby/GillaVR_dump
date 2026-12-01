@@ -1,46 +1,40 @@
 namespace System.Numerics;
 
-[DefaultMember("Item")]
-[Intrinsic]
-public struct Vector`1 : T, MessageType
+public struct Vector`1 : T, IEncoderDirect<short[]>
 {
 	private delegate StaticGetter`1
 	{
 
 		public StaticGetter`1(object object, nint method) { }
 
-		public virtual R Invoke() { }
+		public virtual T Invoke() { }
 
 	}
 
 	private static readonly int s_count; //Field offset: 0x0
-	private static readonly Vector<T> s_zero; //Field offset: 0x0
-	private static readonly Vector<T> s_one; //Field offset: 0x0
-	private static readonly Vector<T> s_allOnes; //Field offset: 0x0
+	private static readonly Vector<R> s_zero; //Field offset: 0x0
+	private static readonly Vector<R> s_one; //Field offset: 0x0
+	private static readonly Vector<R> s_allOnes; //Field offset: 0x0
 	private Register register; //Field offset: 0x0
 
 	public static int Count
 	{
-		[Intrinsic]
 		 get { } //Length: 92
 	}
 
-	public T Item
+	public R Item
 	{
-		[Intrinsic]
 		 get { } //Length: 308
 	}
 
-	public static Vector<T> Zero
+	public static Vector<R> Zero
 	{
-		[Intrinsic]
 		 get { } //Length: 92
 	}
 
 	private static Vector`1() { }
 
-	[Intrinsic]
-	public Vector`1(T value) { }
+	public Vector`1(R value) { }
 
 	internal Vector`1(void* dataPointer) { }
 
@@ -48,40 +42,33 @@ public struct Vector`1 : T, MessageType
 
 	private Vector`1(ref Register existingRegister) { }
 
-	[Intrinsic]
-	internal static Vector<T> Equals(Vector<T> left, Vector<T> right) { }
+	internal static Vector<R> Equals(Vector<R> left, Vector<R> right) { }
 
-	[Intrinsic]
-	public bool Equals(Vector<T> other) { }
+	public bool Equals(Vector<R> other) { }
 
 	public override bool Equals(object obj) { }
 
-	[Intrinsic]
 	public static int get_Count() { }
 
-	[Intrinsic]
-	public T get_Item(int index) { }
+	public R get_Item(int index) { }
 
-	[Intrinsic]
-	public static Vector<T> get_Zero() { }
+	public static Vector<R> get_Zero() { }
 
-	private static T GetAllBitsSetValue() { }
+	private static R GetAllBitsSetValue() { }
 
 	public override int GetHashCode() { }
 
-	private static T GetOneValue() { }
+	private static R GetOneValue() { }
 
 	private static int InitializeCount() { }
 
-	public static bool op_Equality(Vector<T> left, Vector<T> right) { }
+	public static bool op_Equality(Vector<R> left, Vector<R> right) { }
 
-	[CLSCompliant(False)]
-	[Intrinsic]
-	public static Vector<ulong> op_Explicit(Vector<T> value) { }
+	public static Vector<ulong> op_Explicit(Vector<R> value) { }
 
-	public static bool op_Inequality(Vector<T> left, Vector<T> right) { }
+	public static bool op_Inequality(Vector<R> left, Vector<R> right) { }
 
-	private static bool ScalarEquals(T left, T right) { }
+	private static bool ScalarEquals(R left, R right) { }
 
 	public override string ToString() { }
 

@@ -1,9 +1,8 @@
 namespace UnityEngine.InputSystem.Utilities;
 
-[Extension]
 public static class Observable
 {
-	private class ForDevice : Action<T>
+	private class ForDevice : T
 	{
 		private IObserver<InputEventPtr> m_Observer; //Field offset: 0x10
 		private InputDevice m_Device; //Field offset: 0x18
@@ -20,28 +19,20 @@ public static class Observable
 	}
 
 
-	[Extension]
-	public static IDisposable Call(IObservable<TValue> source, Action<TValue> action) { }
+	public static IDisposable Call(IObservable<TDevice> source, Action<TDevice> action) { }
 
-	[Extension]
 	public static IDisposable CallOnce(IObservable<TValue> source, Action<TValue> action) { }
 
-	[Extension]
 	public static IObservable<InputEventPtr> ForDevice(IObservable<InputEventPtr> source, InputDevice device) { }
 
-	[Extension]
 	public static IObservable<InputEventPtr> ForDevice(IObservable<InputEventPtr> source) { }
 
-	[Extension]
-	public static IObservable<TResult> Select(IObservable<TSource> source, Func<TSource, TResult> filter) { }
+	public static IObservable<TValue> Select(IObservable<TParameterList> source, Func<TParameterList, TValue> filter) { }
 
-	[Extension]
 	public static IObservable<TResult> SelectMany(IObservable<TSource> source, Func<TSource, IEnumerable<TResult>> filter) { }
 
-	[Extension]
-	public static IObservable<TValue> Take(IObservable<TValue> source, int count) { }
+	public static IObservable<TSource> Take(IObservable<TSource> source, int count) { }
 
-	[Extension]
 	public static IObservable<TValue> Where(IObservable<TValue> source, Func<TValue, bool> predicate) { }
 
 }

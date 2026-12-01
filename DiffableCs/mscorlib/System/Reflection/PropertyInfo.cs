@@ -54,26 +54,18 @@ public abstract class PropertyInfo : MemberInfo
 
 	public MethodInfo GetSetMethod() { }
 
-	[DebuggerHidden]
-	[DebuggerStepThrough]
 	public virtual object GetValue(object obj, object[] index) { }
 
 	public abstract object GetValue(object obj, BindingFlags invokeAttr, Binder binder, object[] index, CultureInfo culture) { }
 
-	[DebuggerHidden]
-	[DebuggerStepThrough]
 	public object GetValue(object obj) { }
 
 	public static bool op_Equality(PropertyInfo left, PropertyInfo right) { }
 
 	public static bool op_Inequality(PropertyInfo left, PropertyInfo right) { }
 
-	[DebuggerHidden]
-	[DebuggerStepThrough]
 	public void SetValue(object obj, object value) { }
 
-	[DebuggerHidden]
-	[DebuggerStepThrough]
 	public virtual void SetValue(object obj, object value, object[] index) { }
 
 	public abstract void SetValue(object obj, object value, BindingFlags invokeAttr, Binder binder, object[] index, CultureInfo culture) { }

@@ -1,6 +1,5 @@
 namespace System.Globalization;
 
-[Flags]
 internal enum DateTimeFormatFlags : int
 {
 	None = null,

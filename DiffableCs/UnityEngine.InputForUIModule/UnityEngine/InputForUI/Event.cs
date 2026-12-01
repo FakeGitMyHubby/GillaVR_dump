@@ -1,7 +1,6 @@
 namespace UnityEngine.InputForUI;
 
-[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEngine.UIElementsModule"})]
-internal struct Event : IEquatable<TKey>
+internal struct Event : T
 {
 	public enum Command : int
 	{
@@ -34,18 +33,18 @@ internal struct Event : IEquatable<TKey>
 	private interface IMapFn`1
 	{
 
-		public TOutputType Map(ref TEventType ev) { }
+		public TMapType Map(ref TOutputType ev) { }
 
 	}
 
-	private struct MapAsEventSource : IEquatable<T>
+	private struct MapAsEventSource : T
 	{
 
-		public EventSource Map(ref TEventType ev) { }
+		public EventSource Map(ref TOutputType ev) { }
 
 	}
 
-	private struct MapAsObject : T
+	private struct MapAsObject : PlayFabRequestEvent<ListStatisticDefinitionsRequest>
 	{
 
 		public IEventProperties Map(ref TEventType ev) { }
@@ -162,7 +161,7 @@ internal struct Event : IEquatable<TKey>
 
 	private TOutputType Map() { }
 
-	private TOutputType Map(TMapType fn) { }
+	private T Map(T fn) { }
 
 	public override string ToString() { }
 

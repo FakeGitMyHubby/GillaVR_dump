@@ -1,6 +1,5 @@
 namespace Fusion;
 
-[AttributeUsage(256, AllowMultiple = True)]
 public class SpaceAfterAttribute : DecoratingPropertyAttribute
 {
 	public const int DefaultOrder = null; //Field offset: 0x0

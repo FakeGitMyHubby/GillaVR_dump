@@ -1,6 +1,5 @@
 namespace Fusion;
 
-[Flags]
 public enum NetworkSpawnFlags : short
 {
 	DontDestroyOnLoad = null,

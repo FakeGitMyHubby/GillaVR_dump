@@ -7,10 +7,9 @@ internal delegate MethodCall`2
 
 	public virtual IAsyncResult BeginInvoke(T target, object[] args, AsyncCallback callback, object object) { }
 
-	public virtual TResult EndInvoke(IAsyncResult result) { }
+	public virtual T EndInvoke(IAsyncResult result) { }
 
-	[NullableContext(1)]
-	public virtual TResult Invoke(T target, object[] args) { }
+	public virtual T Invoke(T target, object[] args) { }
 
 }
 

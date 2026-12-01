@@ -1,6 +1,5 @@
 namespace UnityEngine.Rendering.UnifiedRayTracing;
 
-[Flags]
 public enum BuildFlags : int
 {
 	None = null,

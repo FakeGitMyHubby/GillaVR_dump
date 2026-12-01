@@ -1,8 +1,7 @@
 namespace UnityEngine.UIElements;
 
-public class VisualElementFocusRing : T1
+public class VisualElementFocusRing : IEnumerator<KeyValuePair<TKey, TValue>>
 {
-	[CompilerGenerated]
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
@@ -23,15 +22,12 @@ public class VisualElementFocusRing : T1
 	}
 
 	private readonly VisualElement root; //Field offset: 0x10
-	[CompilerGenerated]
 	private DefaultFocusOrder <defaultFocusOrder>k__BackingField; //Field offset: 0x18
 	private List<FocusRingRecord> m_FocusRing; //Field offset: 0x20
 
 	public DefaultFocusOrder defaultFocusOrder
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		 set { } //Length: 8
 	}
 
@@ -50,7 +46,6 @@ public class VisualElementFocusRing : T1
 
 	private int FocusRingSort(FocusRingRecord a, FocusRingRecord b) { }
 
-	[CompilerGenerated]
 	public DefaultFocusOrder get_defaultFocusOrder() { }
 
 	private FocusController get_focusController() { }
@@ -71,7 +66,6 @@ public class VisualElementFocusRing : T1
 
 	internal VisualElement GetPreviousFocusableInTree(VisualElement currentFocusable) { }
 
-	[CompilerGenerated]
 	public void set_defaultFocusOrder(DefaultFocusOrder value) { }
 
 	private void SortAndFlattenScopeLists(List<FocusRingRecord> rootScopeList) { }

@@ -2,7 +2,6 @@ namespace UnityEngine.UIElements;
 
 public struct AuthoringIdPath : T
 {
-	[SerializeField]
 	private int[] m_PathIds; //Field offset: 0x0
 
 	public ReadOnlySpan<int> path

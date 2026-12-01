@@ -1,11 +1,7 @@
 namespace System.Collections.Generic;
 
-[DebuggerDisplay("Count = {Count}")]
-[DebuggerTypeProxy(typeof(IDictionaryDebugView`2))]
-[DefaultMember("Item")]
-public class SortedList`2 : T, T3, T, T3, T, T3, T, T3
+public class SortedList`2 : IEquatable<T>, T, IEquatable<T>, T, IEquatable<T>, T, IEquatable<T>, T
 {
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass34_1
 	{
 		public EqualityComparer<TValue> valueComparer; //Field offset: 0x0
@@ -17,16 +13,16 @@ public class SortedList`2 : T, T3, T, T3, T, T3, T, T3
 
 	}
 
-	private struct Enumerator : T, T3, T, T3
+	private struct Enumerator : IEquatable<T>, T, IEquatable<T>, T
 	{
-		private SortedList<TKey, TValue> _sortedList; //Field offset: 0x0
-		private TKey _key; //Field offset: 0x0
-		private TValue _value; //Field offset: 0x0
+		private SortedList<TValue, T> _sortedList; //Field offset: 0x0
+		private TValue _key; //Field offset: 0x0
+		private T _value; //Field offset: 0x0
 		private int _index; //Field offset: 0x0
 		private int _version; //Field offset: 0x0
 		private int _getEnumeratorRetType; //Field offset: 0x0
 
-		public KeyValuePair<TKey, TValue> Current
+		public KeyValuePair<TValue, T> Current
 		{
 			 get { } //Length: 92
 		}
@@ -51,11 +47,11 @@ public class SortedList`2 : T, T3, T, T3, T, T3, T, T3
 			 get { } //Length: 448
 		}
 
-		internal Enumerator(SortedList<TKey, TValue> sortedList, int getEnumeratorRetType) { }
+		internal Enumerator(SortedList<TValue, T> sortedList, int getEnumeratorRetType) { }
 
 		public void Dispose() { }
 
-		public KeyValuePair<TKey, TValue> get_Current() { }
+		public KeyValuePair<TValue, T> get_Current() { }
 
 		public bool MoveNext() { }
 
@@ -71,10 +67,7 @@ public class SortedList`2 : T, T3, T, T3, T, T3, T, T3
 
 	}
 
-	[DebuggerDisplay("Count = {Count}")]
-	[DebuggerTypeProxy(typeof(DictionaryKeyCollectionDebugView`2))]
-	[DefaultMember("Item")]
-	private sealed class KeyList : T, T3, T, T3, T
+	private sealed class KeyList : IEquatable<T>, T, IEquatable<T>, T, IEquatable<T>
 	{
 		private SortedList<TKey, TValue> _dict; //Field offset: 0x0
 
@@ -142,7 +135,7 @@ public class SortedList`2 : T, T3, T, T3, T, T3, T, T3
 
 	}
 
-	private sealed class SortedListKeyEnumerator : T, T3, T
+	private sealed class SortedListKeyEnumerator : IEquatable<T>, T, IEquatable<T>
 	{
 		private SortedList<TKey, TValue> _sortedList; //Field offset: 0x0
 		private int _index; //Field offset: 0x0
@@ -173,7 +166,7 @@ public class SortedList`2 : T, T3, T, T3, T, T3, T, T3
 
 	}
 
-	private sealed class SortedListValueEnumerator : T3, T, T3
+	private sealed class SortedListValueEnumerator : T, IEquatable<T>, T
 	{
 		private SortedList<TKey, TValue> _sortedList; //Field offset: 0x0
 		private int _index; //Field offset: 0x0

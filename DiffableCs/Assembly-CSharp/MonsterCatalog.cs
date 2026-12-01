@@ -1,6 +1,5 @@
 //Type is in global namespace
 
-[CreateAssetMenu(menuName = "Gilla/Monster Catalog")]
 public class MonsterCatalog : ScriptableObject
 {
 	private struct Target

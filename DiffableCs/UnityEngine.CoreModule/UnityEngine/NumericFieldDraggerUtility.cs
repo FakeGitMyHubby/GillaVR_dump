@@ -1,7 +1,5 @@
 namespace UnityEngine;
 
-[MovedFrom("UnityEditor")]
-[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEngine.UIElementsModule", "UnityEditor.UIBuilderModule", "UnityEditor.UIToolkitAuthoringModule"})]
 internal class NumericFieldDraggerUtility
 {
 	private static bool s_UseYSign; //Field offset: 0x0

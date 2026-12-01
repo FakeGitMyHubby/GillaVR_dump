@@ -1,22 +1,17 @@
 namespace System.ComponentModel;
 
-[AttributeUsage(128)]
 public class AttributeProviderAttribute : Attribute
 {
-	[CompilerGenerated]
 	private readonly string <TypeName>k__BackingField; //Field offset: 0x10
-	[CompilerGenerated]
 	private readonly string <PropertyName>k__BackingField; //Field offset: 0x18
 
 	public string PropertyName
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
 	}
 
 	public string TypeName
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
 	}
 
@@ -26,10 +21,8 @@ public class AttributeProviderAttribute : Attribute
 
 	public AttributeProviderAttribute(Type type) { }
 
-	[CompilerGenerated]
 	public string get_PropertyName() { }
 
-	[CompilerGenerated]
 	public string get_TypeName() { }
 
 }

@@ -6,7 +6,6 @@ public static class GC
 
 	private static void _ReRegisterForFinalize(object o) { }
 
-	[ReliabilityContract(3, 2)]
 	private static void _SuppressFinalize(object o) { }
 
 	private static GC() { }
@@ -19,7 +18,6 @@ public static class GC
 
 	public static void Collect(int generation) { }
 
-	[ReliabilityContract(3, 2)]
 	public static int CollectionCount(int generation) { }
 
 	private static object get_ephemeron_tombstone() { }
@@ -32,14 +30,12 @@ public static class GC
 
 	private static void InternalCollect(int generation) { }
 
-	[ReliabilityContract(3, 2)]
 	public static void KeepAlive(object obj) { }
 
 	internal static void register_ephemeron_array(Ephemeron[] array) { }
 
 	public static void ReRegisterForFinalize(object obj) { }
 
-	[ReliabilityContract(3, 2)]
 	public static void SuppressFinalize(object obj) { }
 
 }

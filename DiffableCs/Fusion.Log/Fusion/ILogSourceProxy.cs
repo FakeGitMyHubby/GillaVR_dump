@@ -1,6 +1,5 @@
 namespace Fusion;
 
-[Obsolete]
 public interface ILogSourceProxy
 {
 

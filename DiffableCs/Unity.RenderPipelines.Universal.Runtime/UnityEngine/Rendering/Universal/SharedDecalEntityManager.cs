@@ -1,6 +1,6 @@
 namespace UnityEngine.Rendering.Universal;
 
-internal class SharedDecalEntityManager : T
+internal class SharedDecalEntityManager : KeyValuePair<PlayerRef, byte>
 {
 	private DecalEntityManager m_DecalEntityManager; //Field offset: 0x10
 	private int m_ReferenceCounter; //Field offset: 0x18

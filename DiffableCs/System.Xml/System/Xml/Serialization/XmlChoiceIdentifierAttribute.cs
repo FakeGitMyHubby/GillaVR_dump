@@ -1,6 +1,5 @@
 namespace System.Xml.Serialization;
 
-[AttributeUsage(10624, AllowMultiple = False)]
 public class XmlChoiceIdentifierAttribute : Attribute
 {
 	private string memberName; //Field offset: 0x10

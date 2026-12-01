@@ -1,10 +1,8 @@
 namespace UnityEngine.UIElements;
 
-public struct StyleTransformOrigin : TArg2, T
+public struct StyleTransformOrigin : IEnumerator<U>, T
 {
-	[SerializeField]
 	private TransformOrigin m_Value; //Field offset: 0x0
-	[SerializeField]
 	private StyleKeyword m_Keyword; //Field offset: 0x14
 
 	public StyleKeyword keyword

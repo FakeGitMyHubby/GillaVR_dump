@@ -1,6 +1,6 @@
 namespace System.Net;
 
-internal class CaseInsensitiveAscii : T, T4
+internal class CaseInsensitiveAscii : IEquatable<T>, T
 {
 	internal static readonly CaseInsensitiveAscii StaticInstance; //Field offset: 0x0
 	internal static readonly byte[] AsciiToLower; //Field offset: 0x8

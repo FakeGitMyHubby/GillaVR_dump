@@ -7,7 +7,6 @@ public abstract class SafeBuffer : SafeHandleZeroOrMinusOneIsInvalid
 
 	private static SafeBuffer() { }
 
-	[CLSCompliant(False)]
 	public void AcquirePointer(ref byte* pointer) { }
 
 	private static InvalidOperationException NotInitialized() { }

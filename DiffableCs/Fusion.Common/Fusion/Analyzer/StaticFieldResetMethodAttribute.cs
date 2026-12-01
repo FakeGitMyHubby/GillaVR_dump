@@ -1,7 +1,5 @@
 namespace Fusion.Analyzer;
 
-[AttributeUsage(64)]
-[Conditional("false")]
 public class StaticFieldResetMethodAttribute : Attribute
 {
 

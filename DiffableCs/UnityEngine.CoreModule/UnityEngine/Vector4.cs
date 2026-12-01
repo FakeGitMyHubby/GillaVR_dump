@@ -1,11 +1,6 @@
 namespace UnityEngine;
 
-[DefaultMember("Item")]
-[Il2CppEagerStaticClassConstruction]
-[NativeClass("Vector4f")]
-[NativeHeader("Runtime/Math/Vector4.h")]
-[RequiredByNativeCode(Optional = True, GenerateProxy = True)]
-public struct Vector4 : T, Action<Vector3, Vector3, float, Collider>
+public struct Vector4 : JobStruct<ConstructJobList>, T
 {
 	private static readonly Vector4 zeroVector; //Field offset: 0x0
 	private static readonly Vector4 oneVector; //Field offset: 0x10
@@ -18,20 +13,17 @@ public struct Vector4 : T, Action<Vector3, Vector3, float, Collider>
 
 	public float Item
 	{
-		[IsReadOnly]
 		 get { } //Length: 140
 		 set { } //Length: 140
 	}
 
 	public float magnitude
 	{
-		[IsReadOnly]
 		 get { } //Length: 124
 	}
 
 	public Vector4 normalized
 	{
-		[IsReadOnly]
 		 get { } //Length: 220
 	}
 
@@ -42,7 +34,6 @@ public struct Vector4 : T, Action<Vector3, Vector3, float, Collider>
 
 	public float sqrMagnitude
 	{
-		[IsReadOnly]
 		 get { } //Length: 36
 	}
 
@@ -63,32 +54,24 @@ public struct Vector4 : T, Action<Vector3, Vector3, float, Collider>
 
 	public static float Dot(Vector4 a, Vector4 b) { }
 
-	[IsReadOnly]
 	public bool Equals(in Vector4 other) { }
 
-	[IsReadOnly]
 	public bool Equals(Vector4 other) { }
 
-	[IsReadOnly]
 	public override bool Equals(object other) { }
 
-	[IsReadOnly]
 	public float get_Item(int index) { }
 
-	[IsReadOnly]
 	public float get_magnitude() { }
 
-	[IsReadOnly]
 	public Vector4 get_normalized() { }
 
 	public static Vector4 get_one() { }
 
-	[IsReadOnly]
 	public float get_sqrMagnitude() { }
 
 	public static Vector4 get_zero() { }
 
-	[IsReadOnly]
 	public override int GetHashCode() { }
 
 	public static Vector4 Lerp(Vector4 a, Vector4 b, float t) { }
@@ -133,13 +116,10 @@ public struct Vector4 : T, Action<Vector3, Vector3, float, Collider>
 
 	public void set_Item(int index, float value) { }
 
-	[IsReadOnly]
 	public override string ToString() { }
 
-	[IsReadOnly]
 	public string ToString(string format) { }
 
-	[IsReadOnly]
 	public string ToString(string format, IFormatProvider formatProvider) { }
 
 }

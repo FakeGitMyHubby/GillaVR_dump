@@ -1,6 +1,5 @@
 namespace UnityEngine.ProBuilder.Shapes;
 
-[Shape("Prism")]
 public class Prism : Shape
 {
 

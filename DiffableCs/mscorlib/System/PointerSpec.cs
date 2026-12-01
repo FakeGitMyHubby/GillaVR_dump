@@ -1,6 +1,6 @@
 namespace System;
 
-internal class PointerSpec : T
+internal class PointerSpec : IComparer<U>
 {
 	private int pointer_level; //Field offset: 0x10
 

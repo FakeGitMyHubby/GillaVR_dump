@@ -1,7 +1,6 @@
 namespace Fusion;
 
-[IsReadOnly]
-public struct MetaConstant27 : IEnumerable<DataMember>
+public struct MetaConstant27 : T
 {
 
 	public int ExpectedSize

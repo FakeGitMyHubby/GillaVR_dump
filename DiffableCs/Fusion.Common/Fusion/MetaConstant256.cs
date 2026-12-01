@@ -1,7 +1,6 @@
 namespace Fusion;
 
-[IsReadOnly]
-public struct MetaConstant256 : T
+public struct MetaConstant256 : ObjectFactory<TType, TInfo>
 {
 
 	public int ExpectedSize

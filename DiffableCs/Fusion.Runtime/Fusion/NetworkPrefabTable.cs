@@ -2,7 +2,7 @@ namespace Fusion;
 
 public class NetworkPrefabTable
 {
-	public sealed class EqualityComparer : Action<SetGlobalPolicyResponse>
+	public sealed class EqualityComparer : T
 	{
 
 		public EqualityComparer() { }
@@ -19,22 +19,18 @@ public class NetworkPrefabTable
 
 		public int InstanceCount
 		{
-			[IsReadOnly]
 			 get { } //Length: 12
 			 set { } //Length: 16
 		}
 
 		public bool IsSynchronous
 		{
-			[IsReadOnly]
 			 get { } //Length: 12
 			 set { } //Length: 28
 		}
 
-		[IsReadOnly]
 		public int get_InstanceCount() { }
 
-		[IsReadOnly]
 		public bool get_IsSynchronous() { }
 
 		public void set_InstanceCount(int value) { }
@@ -81,7 +77,6 @@ public class NetworkPrefabTable
 
 	private int GetBitSetCapacity(int length) { }
 
-	[IteratorStateMachine(typeof(<GetEntries>d__14))]
 	public IEnumerable<ValueTuple<NetworkPrefabId, INetworkPrefabSource>> GetEntries() { }
 
 	public NetworkObjectGuid GetGuid(NetworkPrefabId prefabId) { }

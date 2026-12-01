@@ -1,9 +1,8 @@
 namespace System.Data;
 
-[DefaultMember("Item")]
-public class DataViewSettingCollection : FixedBuffer2<Length>, T
+public class DataViewSettingCollection : T, LifecycleScopeWithContext<T>
 {
-	private sealed class DataRowReferenceComparer : Entry<AudioSpeakerMode, int>
+	private sealed class DataRowReferenceComparer : T
 	{
 		internal static readonly DataRowReferenceComparer s_default; //Field offset: 0x0
 
@@ -20,13 +19,11 @@ public class DataViewSettingCollection : FixedBuffer2<Length>, T
 	private readonly DataViewManager _dataViewManager; //Field offset: 0x10
 	private readonly Hashtable _list; //Field offset: 0x18
 
-	[Browsable(False)]
 	public virtual int Count
 	{
 		 get { } //Length: 60
 	}
 
-	[Browsable(False)]
 	public bool IsSynchronized
 	{
 		 get { } //Length: 8
@@ -38,7 +35,6 @@ public class DataViewSettingCollection : FixedBuffer2<Length>, T
 		 set { } //Length: 176
 	}
 
-	[Browsable(False)]
 	public object SyncRoot
 	{
 		 get { } //Length: 4

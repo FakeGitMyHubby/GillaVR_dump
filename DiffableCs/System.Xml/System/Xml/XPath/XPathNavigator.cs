@@ -1,7 +1,6 @@
 namespace System.Xml.XPath;
 
-[DebuggerDisplay("{debuggerDisplayProxy}")]
-public abstract class XPathNavigator : XPathItem, Action<DeleteInventoryCollectionResponse>, T
+public abstract class XPathNavigator : XPathItem, T, INamedProperties<Length>
 {
 	internal static readonly XPathNavigatorKeyComparer comparer; //Field offset: 0x0
 	internal static readonly char[] NodeTypeLetter; //Field offset: 0x8

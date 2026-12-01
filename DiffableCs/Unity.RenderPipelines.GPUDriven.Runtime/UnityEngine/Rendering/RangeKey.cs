@@ -1,6 +1,6 @@
 namespace UnityEngine.Rendering;
 
-internal struct RangeKey : T
+internal struct RangeKey : List<Toss>
 {
 	public byte layer; //Field offset: 0x0
 	public uint renderingLayerMask; //Field offset: 0x4

@@ -1,6 +1,6 @@
 namespace Fusion;
 
-public interface ISceneLoadStart : Action<IncrementStatisticVersionResponse>
+public interface ISceneLoadStart : T
 {
 
 	public void SceneLoadStart(SceneRef sceneRef) { }

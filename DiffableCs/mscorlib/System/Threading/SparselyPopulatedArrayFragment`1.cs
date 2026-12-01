@@ -1,6 +1,5 @@
 namespace System.Threading;
 
-[DefaultMember("Item")]
 internal class SparselyPopulatedArrayFragment`1
 {
 	internal readonly T[] _elements; //Field offset: 0x0

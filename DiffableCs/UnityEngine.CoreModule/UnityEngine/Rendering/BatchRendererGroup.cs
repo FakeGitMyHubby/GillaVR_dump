@@ -1,11 +1,7 @@
 namespace UnityEngine.Rendering;
 
-[NativeHeader("Runtime/Math/Matrix4x4.h")]
-[NativeHeader("Runtime/Camera/BatchRendererGroup.h")]
-[RequiredByNativeCode]
-public class BatchRendererGroup : T
+public class BatchRendererGroup : KeyValuePair<Bounds, __Canon>
 {
-	[Flags]
 	public enum LightmapMixedBakeModes : int
 	{
 		None = null,
@@ -66,13 +62,10 @@ public class BatchRendererGroup : T
 
 	private static BatchBufferTarget GetBufferTarget() { }
 
-	[RequiredByNativeCode]
 	private static void InvokeOnFinishedCulling(BatchRendererGroup group, nint customCullingResult) { }
 
-	[RequiredByNativeCode]
 	private static void InvokeOnPerformCulling(BatchRendererGroup group, ref BatchRendererCullingOutput context, ref LODParameters lodParameters, nint userContext) { }
 
-	[FreeFunction("BatchRendererGroup::OcclusionTestAABB", IsThreadSafe = True)]
 	internal static bool OcclusionTestAABB(nint occlusionBuffer, Bounds aabb) { }
 
 	private static bool OcclusionTestAABB_Injected(nint occlusionBuffer, in Bounds aabb) { }

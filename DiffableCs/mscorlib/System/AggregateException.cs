@@ -1,6 +1,5 @@
 namespace System;
 
-[DebuggerDisplay("Count = {InnerExceptionCount}")]
 public class AggregateException : Exception
 {
 	private ReadOnlyCollection<Exception> m_innerExceptions; //Field offset: 0x90

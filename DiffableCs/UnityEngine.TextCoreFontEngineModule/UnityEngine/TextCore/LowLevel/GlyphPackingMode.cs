@@ -1,6 +1,5 @@
 namespace UnityEngine.TextCore.LowLevel;
 
-[UsedByNativeCode]
 public enum GlyphPackingMode : int
 {
 	BestShortSideFit = null,

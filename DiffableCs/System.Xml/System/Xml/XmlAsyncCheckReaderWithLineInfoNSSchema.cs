@@ -1,6 +1,6 @@
 namespace System.Xml;
 
-internal class XmlAsyncCheckReaderWithLineInfoNSSchema : XmlAsyncCheckReaderWithLineInfoNS, T
+internal class XmlAsyncCheckReaderWithLineInfoNSSchema : XmlAsyncCheckReaderWithLineInfoNS, IList<string>
 {
 	private readonly IXmlSchemaInfo readerAsIXmlSchemaInfo; //Field offset: 0x30
 

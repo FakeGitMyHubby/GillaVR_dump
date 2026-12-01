@@ -1,6 +1,6 @@
 namespace UnityEngine.Rendering.Universal;
 
-internal sealed class PostProcess : T
+internal sealed class PostProcess : KeyValuePair<NetworkObjectGuid, int>
 {
 	private StopNanPostProcessPass m_StopNanPostProcessPass; //Field offset: 0x10
 	private SmaaPostProcessPass m_SmaaPostProcessPass; //Field offset: 0x18

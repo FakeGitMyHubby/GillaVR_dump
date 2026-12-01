@@ -1,6 +1,5 @@
 //Type is in global namespace
 
-[CreateAssetMenu(fileName = "PlayFabSharedSettings", menuName = "PlayFab/CreateSharedSettings", order = 1)]
 public class PlayFabSharedSettings : ScriptableObject
 {
 	public string TitleId; //Field offset: 0x18

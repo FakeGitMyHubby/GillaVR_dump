@@ -2,7 +2,6 @@
 
 public static class Cosmetics
 {
-	public const int Slots = null; //Field offset: 0x0
 	private static readonly byte[] worn; //Field offset: 0x0
 	private static bool loaded; //Field offset: 0x8
 	public static byte[] Disguise; //Field offset: 0x10
@@ -19,7 +18,7 @@ public static class Cosmetics
 
 	public static string WornNames
 	{
-		 get { } //Length: 472
+		 get { } //Length: 524
 	}
 
 	private static Cosmetics() { }
@@ -43,6 +42,8 @@ public static class Cosmetics
 	private static void Set(CosmeticSlot slot, byte id) { }
 
 	public static void TakeOff(CosmeticSlot slot) { }
+
+	public static int TakeOffUnowned() { }
 
 	public static void Wear(string name) { }
 

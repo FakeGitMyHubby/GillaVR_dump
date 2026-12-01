@@ -1,6 +1,5 @@
 namespace System.Threading;
 
-[ComVisible(False)]
 public sealed class Semaphore : WaitHandle
 {
 

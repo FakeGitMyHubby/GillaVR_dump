@@ -1,7 +1,6 @@
 namespace UnityEngine.Rendering.Universal;
 
-[ExcludeFromPreset]
-public class UniversalRenderPipelineAsset : T, AlignOfHelper<BoneWeight1>, T, AlignOfHelper<BoundingSphere>, T
+public class UniversalRenderPipelineAsset : KeyValuePair<Codec, int>, T, KeyValuePair<Collider, SurfaceKind>, T, KeyValuePair<ConnectionProtocol, Type>
 {
 	private static class Strings
 	{
@@ -13,22 +12,12 @@ public class UniversalRenderPipelineAsset : T, AlignOfHelper<BoneWeight1>, T, Al
 
 	}
 
-	[CategoryInfo(Name = "R: Default PostProcess Textures", Order = 1000)]
-	[ElementInfo(Order = 0)]
-	[HideInInspector]
-	[SupportedOnRenderPipeline(typeof(UniversalRenderPipelineAsset))]
-	public sealed class TextureResources : T, AlignOfHelper<BatchID>
+	public sealed class TextureResources : KeyValuePair<char, Glyph>, T
 	{
-		[ResourceFormattedPaths("Textures/BlueNoise16/L/LDR_LLL1_{0}.png", 0, 32, 0)]
 		public Texture2D[] blueNoise16LTex; //Field offset: 0x10
-		[ResourcePaths(new IL2CPP_TYPE_STRING[] {"Textures/FilmGrain/Thin01.png", "Textures/FilmGrain/Thin02.png", "Textures/FilmGrain/Medium01.png", "Textures/FilmGrain/Medium02.png", "Textures/FilmGrain/Medium03.png", "Textures/FilmGrain/Medium04.png", "Textures/FilmGrain/Medium05.png", "Textures/FilmGrain/Medium06.png", "Textures/FilmGrain/Large01.png", "Textures/FilmGrain/Large02.png"}, 0)]
 		public Texture2D[] filmGrainTex; //Field offset: 0x18
-		[ResourcePath("Textures/SMAA/AreaTex.tga", 0)]
 		public Texture2D smaaAreaTex; //Field offset: 0x20
-		[ResourcePath("Textures/SMAA/SearchTex.tga", 0)]
 		public Texture2D smaaSearchTex; //Field offset: 0x28
-		[HideInInspector]
-		[SerializeField]
 		private int m_TexturesResourcesVersion; //Field offset: 0x30
 
 		public bool isAvailableInPlayerBuild
@@ -62,177 +51,87 @@ public class UniversalRenderPipelineAsset : T, AlignOfHelper<BoneWeight1>, T, Al
 	private static GraphicsFormat[][] s_LightCookieFormatList; //Field offset: 0x20
 	private Shader m_DefaultShader; //Field offset: 0x20
 	private ScriptableRenderer[] m_Renderers; //Field offset: 0x28
-	[SerializeField]
 	private int k_AssetVersion; //Field offset: 0x30
-	[SerializeField]
 	private int k_AssetPreviousVersion; //Field offset: 0x34
-	[SerializeField]
 	private RendererType m_RendererType; //Field offset: 0x38
-	[EditorBrowsable(1)]
-	[Obsolete("Use m_RendererDataList instead. #from(2023.1)")]
-	[SerializeField]
 	internal ScriptableRendererData m_RendererData; //Field offset: 0x40
-	[SerializeField]
 	internal ScriptableRendererData[] m_RendererDataList; //Field offset: 0x48
-	[SerializeField]
 	internal int m_DefaultRendererIndex; //Field offset: 0x50
-	[SerializeField]
 	private bool m_RequireDepthTexture; //Field offset: 0x54
-	[SerializeField]
 	private bool m_RequireOpaqueTexture; //Field offset: 0x55
-	[SerializeField]
 	private Downsampling m_OpaqueDownsampling; //Field offset: 0x58
-	[SerializeField]
 	private bool m_SupportsTerrainHoles; //Field offset: 0x5C
-	[SerializeField]
 	private bool m_SupportsHDR; //Field offset: 0x5D
-	[SerializeField]
 	private HDRColorBufferPrecision m_HDRColorBufferPrecision; //Field offset: 0x60
-	[SerializeField]
 	private MsaaQuality m_MSAA; //Field offset: 0x64
-	[SerializeField]
 	private float m_RenderScale; //Field offset: 0x68
-	[SerializeField]
 	private UpscalingFilterSelection m_UpscalingFilter; //Field offset: 0x6C
-	[SerializeField]
 	private bool m_FsrOverrideSharpness; //Field offset: 0x70
-	[SerializeField]
 	private float m_FsrSharpness; //Field offset: 0x74
-	[SerializeField]
 	private bool m_EnableLODCrossFade; //Field offset: 0x78
-	[SerializeField]
 	private LODCrossFadeDitheringType m_LODCrossFadeDitheringType; //Field offset: 0x7C
-	[SerializeField]
 	private ShEvalMode m_ShEvalMode; //Field offset: 0x80
-	[SerializeField]
 	private LightProbeSystem m_LightProbeSystem; //Field offset: 0x84
-	[SerializeField]
 	private ProbeVolumeTextureMemoryBudget m_ProbeVolumeMemoryBudget; //Field offset: 0x88
-	[SerializeField]
 	private ProbeVolumeBlendingTextureMemoryBudget m_ProbeVolumeBlendingMemoryBudget; //Field offset: 0x8C
-	[FormerlySerializedAs("m_SupportProbeVolumeStreaming")]
-	[SerializeField]
 	private bool m_SupportProbeVolumeGPUStreaming; //Field offset: 0x90
-	[SerializeField]
 	private bool m_SupportProbeVolumeDiskStreaming; //Field offset: 0x91
-	[SerializeField]
 	private bool m_SupportProbeVolumeScenarios; //Field offset: 0x92
-	[SerializeField]
 	private bool m_SupportProbeVolumeScenarioBlending; //Field offset: 0x93
-	[SerializeField]
 	private ProbeVolumeSHBands m_ProbeVolumeSHBands; //Field offset: 0x94
-	[SerializeField]
 	private LightRenderingMode m_MainLightRenderingMode; //Field offset: 0x98
-	[SerializeField]
 	private bool m_MainLightShadowsSupported; //Field offset: 0x9C
-	[SerializeField]
 	private ShadowResolution m_MainLightShadowmapResolution; //Field offset: 0xA0
-	[SerializeField]
 	private LightRenderingMode m_AdditionalLightsRenderingMode; //Field offset: 0xA4
-	[SerializeField]
 	private int m_AdditionalLightsPerObjectLimit; //Field offset: 0xA8
-	[SerializeField]
 	private bool m_AdditionalLightShadowsSupported; //Field offset: 0xAC
-	[SerializeField]
 	private ShadowResolution m_AdditionalLightsShadowmapResolution; //Field offset: 0xB0
-	[SerializeField]
 	private int m_AdditionalLightsShadowResolutionTierLow; //Field offset: 0xB4
-	[SerializeField]
 	private int m_AdditionalLightsShadowResolutionTierMedium; //Field offset: 0xB8
-	[SerializeField]
 	private int m_AdditionalLightsShadowResolutionTierHigh; //Field offset: 0xBC
-	[SerializeField]
 	private bool m_ReflectionProbeBlending; //Field offset: 0xC0
-	[SerializeField]
 	private bool m_ReflectionProbeBoxProjection; //Field offset: 0xC1
-	[SerializeField]
 	private bool m_ReflectionProbeAtlas; //Field offset: 0xC2
-	[SerializeField]
 	private float m_ShadowDistance; //Field offset: 0xC4
-	[SerializeField]
 	private int m_ShadowCascadeCount; //Field offset: 0xC8
-	[SerializeField]
 	private float m_Cascade2Split; //Field offset: 0xCC
-	[SerializeField]
 	private Vector2 m_Cascade3Split; //Field offset: 0xD0
-	[SerializeField]
 	private Vector3 m_Cascade4Split; //Field offset: 0xD8
-	[SerializeField]
 	private float m_CascadeBorder; //Field offset: 0xE4
-	[SerializeField]
 	private float m_ShadowDepthBias; //Field offset: 0xE8
-	[SerializeField]
 	private float m_ShadowNormalBias; //Field offset: 0xEC
-	[SerializeField]
 	private bool m_SoftShadowsSupported; //Field offset: 0xF0
-	[SerializeField]
 	private bool m_ConservativeEnclosingSphere; //Field offset: 0xF1
-	[SerializeField]
 	private int m_NumIterationsEnclosingSphere; //Field offset: 0xF4
-	[SerializeField]
 	private SoftShadowQuality m_SoftShadowQuality; //Field offset: 0xF8
-	[SerializeField]
 	private LightCookieResolution m_AdditionalLightsCookieResolution; //Field offset: 0xFC
-	[SerializeField]
 	private LightCookieFormat m_AdditionalLightsCookieFormat; //Field offset: 0x100
-	[SerializeField]
 	private bool m_UseSRPBatcher; //Field offset: 0x104
-	[SerializeField]
 	private bool m_SupportsDynamicBatching; //Field offset: 0x105
-	[SerializeField]
 	private bool m_MixedLightingSupported; //Field offset: 0x106
-	[SerializeField]
 	private bool m_SupportsLightCookies; //Field offset: 0x107
-	[SerializeField]
 	private bool m_SupportsLightLayers; //Field offset: 0x108
-	[Obsolete("#from(6000.0) #breakingFrom(6000.4)", True)]
-	[SerializeField]
 	private StoreActionsOptimization m_StoreActionsOptimization; //Field offset: 0x10C
-	[SerializeField]
 	private bool m_UseAdaptivePerformance; //Field offset: 0x110
-	[SerializeField]
 	private ColorGradingMode m_ColorGradingMode; //Field offset: 0x114
-	[SerializeField]
 	private int m_ColorGradingLutSize; //Field offset: 0x118
-	[SerializeField]
 	private bool m_AllowPostProcessAlphaOutput; //Field offset: 0x11C
-	[SerializeField]
 	private bool m_UseFastSRGBLinearConversion; //Field offset: 0x11D
-	[SerializeField]
 	private bool m_SupportDataDrivenLensFlare; //Field offset: 0x11E
-	[SerializeField]
 	private bool m_SupportScreenSpaceLensFlare; //Field offset: 0x11F
-	[FormerlySerializedAs("m_MacroBatcherMode")]
-	[SerializeField]
 	private GPUResidentDrawerMode m_GPUResidentDrawerMode; //Field offset: 0x120
-	[SerializeField]
 	private float m_SmallMeshScreenPercentage; //Field offset: 0x124
-	[SerializeField]
 	private bool m_GPUResidentDrawerEnableOcclusionCullingInCameras; //Field offset: 0x128
-	[SerializeField]
 	private ShadowQuality m_ShadowType; //Field offset: 0x12C
-	[SerializeField]
 	private bool m_LocalShadowsSupported; //Field offset: 0x130
-	[SerializeField]
 	private ShadowResolution m_LocalShadowsAtlasResolution; //Field offset: 0x134
-	[SerializeField]
 	private int m_MaxPixelLights; //Field offset: 0x138
-	[SerializeField]
 	private ShadowResolution m_ShadowAtlasResolution; //Field offset: 0x13C
-	[SerializeField]
 	private VolumeFrameworkUpdateMode m_VolumeFrameworkUpdateMode; //Field offset: 0x140
-	[SerializeField]
 	private VolumeProfile m_VolumeProfile; //Field offset: 0x148
-	[Obsolete("Kept for migration. #from(2023.3")]
-	[SerializeField]
 	internal ProbeVolumeSceneData apvScenesData; //Field offset: 0x150
-	[SerializeField]
 	private int m_ShaderVariantLogLevel; //Field offset: 0x158
-	[Obsolete("This is obsolete, please use shadowCascadeCount instead. #from(2021.1)")]
-	[SerializeField]
 	private ShadowCascadesOption m_ShadowCascades; //Field offset: 0x15C
-	[Obsolete("Moved to UniversalRenderPipelineRuntimeTextures on GraphicsSettings. #from(2023.3)")]
-	[SerializeField]
 	private TextureResources m_Textures; //Field offset: 0x160
 
 	internal GraphicsFormat additionalLightsCookieFormat
@@ -397,7 +296,6 @@ public class UniversalRenderPipelineAsset : T, AlignOfHelper<BoneWeight1>, T, Al
 		 set { } //Length: 8
 	}
 
-	[Obsolete("This property is not used. #from(6000.3)", False)]
 	public IntermediateTextureMode intermediateTextureMode
 	{
 		 get { } //Length: 8
@@ -414,7 +312,6 @@ public class UniversalRenderPipelineAsset : T, AlignOfHelper<BoneWeight1>, T, Al
 		 get { } //Length: 16
 	}
 
-	[Obsolete("This is obsolete, please use renderingLayerMaskNames instead. #from(2023.1) #breakingFrom(2023.1)", True)]
 	public string[] lightLayerMaskNames
 	{
 		 get { } //Length: 68
@@ -471,7 +368,6 @@ public class UniversalRenderPipelineAsset : T, AlignOfHelper<BoneWeight1>, T, Al
 		 get { } //Length: 8
 	}
 
-	[Obsolete("This property is obsolete. Use RenderingLayerMask API and Tags & Layers project settings instead. #from(2023.3)")]
 	public override string[] prefixedRenderingLayerMaskNames
 	{
 		 get { } //Length: 116
@@ -489,7 +385,6 @@ public class UniversalRenderPipelineAsset : T, AlignOfHelper<BoneWeight1>, T, Al
 		internal set { } //Length: 8
 	}
 
-	[Obsolete("This property is no longer necessary. #from(2023.3)")]
 	public ProbeVolumeSceneData probeVolumeSceneData
 	{
 		 get { } //Length: 8
@@ -534,7 +429,6 @@ public class UniversalRenderPipelineAsset : T, AlignOfHelper<BoneWeight1>, T, Al
 		 get { } //Length: 72
 	}
 
-	[Obsolete("This property is obsolete. Use RenderingLayerMask API and Tags & Layers project settings instead. #from(2023.3)")]
 	public override string[] renderingLayerMaskNames
 	{
 		 get { } //Length: 80
@@ -566,7 +460,6 @@ public class UniversalRenderPipelineAsset : T, AlignOfHelper<BoneWeight1>, T, Al
 		 get { } //Length: 192
 	}
 
-	[Obsolete("Use GraphicsSettings.GetRenderPipelineSettings<ShaderStrippingSetting>().shaderVariantLogLevel instead. #from(2022.2)")]
 	public ShaderVariantLogLevel shaderVariantLogLevel
 	{
 		 get { } //Length: 116
@@ -579,7 +472,6 @@ public class UniversalRenderPipelineAsset : T, AlignOfHelper<BoneWeight1>, T, Al
 		 set { } //Length: 200
 	}
 
-	[Obsolete("This is obsolete, please use shadowCascadeCount instead. #from(2021.1) #breakingFrom(2023.1)", True)]
 	public ShadowCascadesOption shadowCascadeOption
 	{
 		 get { } //Length: 128
@@ -622,7 +514,6 @@ public class UniversalRenderPipelineAsset : T, AlignOfHelper<BoneWeight1>, T, Al
 		 set { } //Length: 8
 	}
 
-	[Obsolete("#from(6000.0) #breakingFrom(6000.4)", True)]
 	public StoreActionsOptimization storeActionsOptimization
 	{
 		 get { } //Length: 8
@@ -663,7 +554,6 @@ public class UniversalRenderPipelineAsset : T, AlignOfHelper<BoneWeight1>, T, Al
 		internal set { } //Length: 8
 	}
 
-	[Obsolete("This is obsolete, use supportProbeVolumeGPUStreaming instead. #from(2023.3)")]
 	public bool supportProbeVolumeStreaming
 	{
 		 get { } //Length: 8
@@ -693,7 +583,6 @@ public class UniversalRenderPipelineAsset : T, AlignOfHelper<BoneWeight1>, T, Al
 		 get { } //Length: 8
 	}
 
-	[Obsolete("supportsDynamicBatching is deprecated and will be removed in a future release. #from(6000.5)", False)]
 	public bool supportsDynamicBatching
 	{
 		 get { } //Length: 8
@@ -711,7 +600,6 @@ public class UniversalRenderPipelineAsset : T, AlignOfHelper<BoneWeight1>, T, Al
 		 get { } //Length: 8
 	}
 
-	[Obsolete("This is obsolete, use useRenderingLayers instead. #from(2023.1) #breakingFrom(2023.1)", True)]
 	public bool supportsLightLayers
 	{
 		 get { } //Length: 8
@@ -754,7 +642,6 @@ public class UniversalRenderPipelineAsset : T, AlignOfHelper<BoneWeight1>, T, Al
 		 get { } //Length: 140
 	}
 
-	[Obsolete("Moved to UniversalRenderPipelineRuntimeTextures on GraphicsSettings. #from(2023.3)")]
 	public TextureResources textures
 	{
 		 get { } //Length: 112

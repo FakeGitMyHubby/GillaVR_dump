@@ -1,6 +1,5 @@
 namespace UnityEngine;
 
-[UsedByNativeCode]
 public struct TreeInstance
 {
 	public Vector3 position; //Field offset: 0x0

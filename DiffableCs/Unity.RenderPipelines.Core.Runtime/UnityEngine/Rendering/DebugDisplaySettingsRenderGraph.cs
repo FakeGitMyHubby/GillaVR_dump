@@ -1,6 +1,6 @@
 namespace UnityEngine.Rendering;
 
-internal class DebugDisplaySettingsRenderGraph : T, T8
+internal class DebugDisplaySettingsRenderGraph : IEquatable<FixedList64Bytes<T>>, T
 {
 	private enum Version : int
 	{

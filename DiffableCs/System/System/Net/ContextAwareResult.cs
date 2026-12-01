@@ -18,7 +18,6 @@ internal class ContextAwareResult : LazyAsyncResult
 
 	}
 
-	[Flags]
 	private enum StateFlags : byte
 	{
 		None = null,

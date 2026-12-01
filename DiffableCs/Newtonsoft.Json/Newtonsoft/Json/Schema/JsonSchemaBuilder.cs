@@ -1,9 +1,7 @@
 namespace Newtonsoft.Json.Schema;
 
-[Obsolete("JSON Schema validation has been moved to its own package. See https://www.newtonsoft.com/jsonschema for more details.")]
 internal class JsonSchemaBuilder
 {
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass1_0
 	{
 		public IList<string> errors; //Field offset: 0x10

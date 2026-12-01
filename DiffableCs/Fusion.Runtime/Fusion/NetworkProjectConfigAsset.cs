@@ -1,7 +1,5 @@
 namespace Fusion;
 
-[FusionGlobalScriptableObject("Assets/Photon/Fusion/Resources/NetworkProjectConfig.fusion", DefaultContentsGeneratorMethod = "GenerateDefaultContents")]
-[ScriptHelp]
 public class NetworkProjectConfigAsset
 {
 	public enum InvokeRenderModes : int
@@ -12,18 +10,9 @@ public class NetworkProjectConfigAsset
 		NotInBatchModeAndEditorAsServer = null,
 	}
 
-	[DrawInline]
-	[SerializeField]
 	public NetworkProjectConfig Config; //Field offset: 0x20
-	[HideArrayElementLabel]
-	[InlineHelp]
-	[ResolveNetworkPrefabSource]
-	[SerializeReference]
 	public List<INetworkPrefabSource> Prefabs; //Field offset: 0x28
 	public NetworkPrefabTableOptions PrefabOptions; //Field offset: 0x30
-	[InlineHelp]
-	[ReadOnly]
-	[SerializeField]
 	public SerializableSimulationBehaviourMeta[] BehaviourMeta; //Field offset: 0x38
 
 	public static NetworkProjectConfigAsset Global

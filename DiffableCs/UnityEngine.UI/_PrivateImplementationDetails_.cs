@@ -1,6 +1,5 @@
 //Type is in global namespace
 
-[CompilerGenerated]
 internal sealed class <PrivateImplementationDetails>
 {
 	internal struct __StaticArrayInitTypeSize=12
@@ -13,7 +12,7 @@ internal sealed class <PrivateImplementationDetails>
 
 	}
 
-	private class RaycastHitComparer : IEnumerable<KeyValuePair<TKey, TValue>>
+	private class RaycastHitComparer : T
 	{
 		public static RaycastHitComparer instance; //Field offset: 0x0
 

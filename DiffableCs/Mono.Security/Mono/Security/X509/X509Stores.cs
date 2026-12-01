@@ -2,7 +2,7 @@ namespace Mono.Security.X509;
 
 public class X509Stores
 {
-	public class X509CertificateEnumerator : IEnumerator<LckCaptureError>
+	public class X509CertificateEnumerator : T
 	{
 		private IEnumerator enumerator; //Field offset: 0x10
 

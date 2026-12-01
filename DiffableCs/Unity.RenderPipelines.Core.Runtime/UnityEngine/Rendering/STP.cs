@@ -2,8 +2,6 @@ namespace UnityEngine.Rendering;
 
 public static class STP
 {
-	[CompilerGenerated]
-	[UnsafeValueType]
 	public struct <_StpSetupPerViewConstants>e__FixedBuffer
 	{
 		public float FixedElementField; //Field offset: 0x0
@@ -39,7 +37,7 @@ public static class STP
 
 	}
 
-	public sealed class HistoryContext : T
+	public sealed class HistoryContext : IEquatable<NativeSlice<T>>
 	{
 		private RTHandle[] m_textures; //Field offset: 0x10
 		private Hash128 m_hash; //Field offset: 0x18
@@ -109,20 +107,10 @@ public static class STP
 		StpTaa = null,
 	}
 
-	[CategoryInfo(Name = "R: STP", Order = 1000)]
-	[ElementInfo(Order = 0)]
-	[HideInInspector]
-	[SupportedOnRenderPipeline(new IL2CPP_TYPE_IL2CPP_TYPE_INDEX[] {})]
-	internal class RuntimeResources : T8, T
+	internal class RuntimeResources : T, IEquatable<NetworkString<TOtherSize>>
 	{
-		[ResourcePath("Runtime/STP/StpSetup.compute", 0)]
-		[SerializeField]
 		private ComputeShader m_setupCS; //Field offset: 0x10
-		[ResourcePath("Runtime/STP/StpPreTaa.compute", 0)]
-		[SerializeField]
 		private ComputeShader m_preTaaCS; //Field offset: 0x18
-		[ResourcePath("Runtime/STP/StpTaa.compute", 0)]
-		[SerializeField]
 		private ComputeShader m_taaCS; //Field offset: 0x20
 
 		public ComputeShader preTaaCS
@@ -229,19 +217,17 @@ public static class STP
 
 	}
 
-	[GenerateHLSL(0, True, False, False, 1, False, False, False, -1, ".\\Library\\PackageCache\\com.unity.render-pipelines.core@9fe9377312a8\\Runtime\\STP\\STP.cs", needAccessors = False, generateCBuffer = True)]
 	private struct StpConstantBufferData
 	{
-		[CompilerGenerated]
 		private sealed class <>c
 		{
-			public static readonly <>c<TGlobalRenderPipelineSettings, TRenderPipeline> <>9; //Field offset: 0x0
+			public static readonly <>c<T, T> <>9; //Field offset: 0x0
 
 			private static <>c() { }
 
 			public <>c() { }
 
-			internal TGlobalRenderPipelineSettings <.cctor>b__5_0() { }
+			internal T <.cctor>b__5_0() { }
 
 		}
 
@@ -252,8 +238,6 @@ public static class STP
 		public Vector4 _StpSetupConstants3; //Field offset: 0x40
 		public Vector4 _StpSetupConstants4; //Field offset: 0x50
 		public Vector4 _StpSetupConstants5; //Field offset: 0x60
-		[FixedBuffer(typeof(float), 64)]
-		[HLSLArray(16, typeof(Vector4))]
 		public <_StpSetupPerViewConstants>e__FixedBuffer _StpSetupPerViewConstants; //Field offset: 0x70
 		public Vector4 _StpDilConstants0; //Field offset: 0x170
 		public Vector4 _StpTaaConstants0; //Field offset: 0x180
@@ -263,7 +247,6 @@ public static class STP
 
 	}
 
-	[GenerateHLSL(0, True, False, False, 1, False, False, False, -1, ".\\Library\\PackageCache\\com.unity.render-pipelines.core@9fe9377312a8\\Runtime\\STP\\STP.cs")]
 	private enum StpSetupPerViewConstants : int
 	{
 		Count = null,

@@ -1,48 +1,27 @@
 namespace Unity.Collections;
 
-[Extension]
 public static class FixedListExtensions
 {
 
-	[Extension]
-	[GenerateTestsForBurstCompatibility(GenericTypeArguments = new IL2CPP_TYPE_IL2CPP_TYPE_INDEX[] {typeof(int)})]
-	public static void Sort(ref FixedList32Bytes<T> list) { }
+	public static void Sort(ref FixedList32Bytes<U> list) { }
 
-	[Extension]
-	[GenerateTestsForBurstCompatibility(GenericTypeArguments = new IL2CPP_TYPE_IL2CPP_TYPE_INDEX[] {typeof(int), typeof(Unity.Collections.NativeSortExtension+DefaultComparer`1<System.Int32>)})]
-	public static void Sort(ref FixedList32Bytes<T> list, U comp) { }
+	public static void Sort(ref FixedList32Bytes<T> list, T comp) { }
 
-	[Extension]
-	[GenerateTestsForBurstCompatibility(GenericTypeArguments = new IL2CPP_TYPE_IL2CPP_TYPE_INDEX[] {typeof(int)})]
 	public static void Sort(ref FixedList64Bytes<T> list) { }
 
-	[Extension]
-	[GenerateTestsForBurstCompatibility(GenericTypeArguments = new IL2CPP_TYPE_IL2CPP_TYPE_INDEX[] {typeof(int), typeof(Unity.Collections.NativeSortExtension+DefaultComparer`1<System.Int32>)})]
-	public static void Sort(ref FixedList64Bytes<T> list, U comp) { }
+	public static void Sort(ref FixedList64Bytes<U> list, T comp) { }
 
-	[Extension]
-	[GenerateTestsForBurstCompatibility(GenericTypeArguments = new IL2CPP_TYPE_IL2CPP_TYPE_INDEX[] {typeof(int)})]
 	public static void Sort(ref FixedList128Bytes<T> list) { }
 
-	[Extension]
-	[GenerateTestsForBurstCompatibility(GenericTypeArguments = new IL2CPP_TYPE_IL2CPP_TYPE_INDEX[] {typeof(int), typeof(Unity.Collections.NativeSortExtension+DefaultComparer`1<System.Int32>)})]
-	public static void Sort(ref FixedList128Bytes<T> list, U comp) { }
+	public static void Sort(ref FixedList128Bytes<U> list, T comp) { }
 
-	[Extension]
-	[GenerateTestsForBurstCompatibility(GenericTypeArguments = new IL2CPP_TYPE_IL2CPP_TYPE_INDEX[] {typeof(int)})]
 	public static void Sort(ref FixedList512Bytes<T> list) { }
 
-	[Extension]
-	[GenerateTestsForBurstCompatibility(GenericTypeArguments = new IL2CPP_TYPE_IL2CPP_TYPE_INDEX[] {typeof(int), typeof(Unity.Collections.NativeSortExtension+DefaultComparer`1<System.Int32>)})]
-	public static void Sort(ref FixedList512Bytes<T> list, U comp) { }
+	public static void Sort(ref FixedList512Bytes<U> list, T comp) { }
 
-	[Extension]
-	[GenerateTestsForBurstCompatibility(GenericTypeArguments = new IL2CPP_TYPE_IL2CPP_TYPE_INDEX[] {typeof(int)})]
 	public static void Sort(ref FixedList4096Bytes<T> list) { }
 
-	[Extension]
-	[GenerateTestsForBurstCompatibility(GenericTypeArguments = new IL2CPP_TYPE_IL2CPP_TYPE_INDEX[] {typeof(int), typeof(Unity.Collections.NativeSortExtension+DefaultComparer`1<System.Int32>)})]
-	public static void Sort(ref FixedList4096Bytes<T> list, U comp) { }
+	public static void Sort(ref FixedList4096Bytes<U> list, T comp) { }
 
 }
 

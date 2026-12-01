@@ -1,6 +1,5 @@
 namespace UnityEngine.Rendering;
 
-[AttributeUsage(28)]
 public class GenerateHLSL : Attribute
 {
 	public PackingRules packingRules; //Field offset: 0x10

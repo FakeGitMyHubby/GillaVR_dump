@@ -27,7 +27,6 @@ internal struct SimulationMessageHeader
 	public uint MessageType; //Field offset: 0x10
 	public NetworkBehaviourId TargetObject; //Field offset: 0x14
 
-	[IsReadOnly]
 	public override string ToString() { }
 
 	public static bool TryRead(ReadBuffer buffer, out SimulationMessageHeader header) { }

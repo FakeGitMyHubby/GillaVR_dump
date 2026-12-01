@@ -1,12 +1,8 @@
 namespace System.Collections.ObjectModel;
 
-[DebuggerDisplay("Count = {Count}")]
-[DebuggerTypeProxy(typeof(DictionaryDebugView`2))]
-[DefaultMember("Item")]
-public class ReadOnlyDictionary`2 : TKey, T, TKey, T, T, T, T, T
+public class ReadOnlyDictionary`2 : IEnumerable<AchievementProgress>, T, IEnumerable<ApplicationInvite>, T, IEnumerable<AssetBundle>, T, IEnumerable<KeyValue<TKey, TValue>>, T
 {
-	[CompilerGenerated]
-	private sealed class <GetEnumerator>d__35 : T, T, T
+	private sealed class <GetEnumerator>d__35 : T, IEnumerable<KeyValuePair<PlayerRef, List<Heard>>>, T
 	{
 		private int <>1__state; //Field offset: 0x0
 		private KeyValuePair<TKey, TValue> <>2__current; //Field offset: 0x0
@@ -17,39 +13,32 @@ public class ReadOnlyDictionary`2 : TKey, T, TKey, T, T, T, T, T
 
 		private KeyValuePair<TKey, TValue> System.Collections.Generic.IEnumerator<System.Collections.Generic.KeyValuePair<TKey,TValue>>.Current
 		{
-			[DebuggerHidden]
 			 get { } //Length: 20
 		}
 
 		private object System.Collections.IEnumerator.Current
 		{
-			[DebuggerHidden]
 			 get { } //Length: 56
 		}
 
-		[DebuggerHidden]
 		public <GetEnumerator>d__35(int <>1__state) { }
 
 		private bool MoveNext() { }
 
-		[DebuggerHidden]
 		private KeyValuePair<TKey, TValue> System.Collections.Generic.IEnumerator<System.Collections.Generic.KeyValuePair<TKey,TValue>>.get_Current() { }
 
-		[DebuggerHidden]
 		private object System.Collections.IEnumerator.get_Current() { }
 
-		[DebuggerHidden]
 		private void System.Collections.IEnumerator.Reset() { }
 
-		[DebuggerHidden]
 		private void System.IDisposable.Dispose() { }
 
 	}
 
-	private struct DictionaryEnumerator : T, T
+	private struct DictionaryEnumerator : IEnumerable<ValueTuple<int, GoreSection, Along, Vector3, Vector3, Vector3>>, T
 	{
-		private readonly IDictionary<TKey, TValue> _dictionary; //Field offset: 0x0
-		private IEnumerator<KeyValuePair<TKey, TValue>> _enumerator; //Field offset: 0x0
+		private readonly IDictionary<TKey, TItem> _dictionary; //Field offset: 0x0
+		private IEnumerator<KeyValuePair<TKey, TItem>> _enumerator; //Field offset: 0x0
 
 		public object Current
 		{
@@ -71,7 +60,7 @@ public class ReadOnlyDictionary`2 : TKey, T, TKey, T, T, T, T, T
 			 get { } //Length: 200
 		}
 
-		public DictionaryEnumerator(IDictionary<TKey, TValue> dictionary) { }
+		public DictionaryEnumerator(IDictionary<TKey, TItem> dictionary) { }
 
 		public object get_Current() { }
 
@@ -87,9 +76,7 @@ public class ReadOnlyDictionary`2 : TKey, T, TKey, T, T, T, T, T
 
 	}
 
-	[DebuggerDisplay("Count = {Count}")]
-	[DebuggerTypeProxy(typeof(CollectionDebugView`1))]
-	public sealed class KeyCollection : TScope, T, T, T, T
+	public sealed class KeyCollection : IEnumerable<T[]>, T, IEnumerable<I[]>, T, IEnumerable<T[]>
 	{
 		private readonly ICollection<TKey> _collection; //Field offset: 0x0
 		private object _syncRoot; //Field offset: 0x0

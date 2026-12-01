@@ -1,10 +1,6 @@
 namespace UnityEngine.Rendering;
 
-[CategoryInfo(Name = "R : Rendering Debugger Resources", Order = 100)]
-[ElementInfo(Order = 0)]
-[HideInInspector]
-[SupportedOnRenderPipeline(new IL2CPP_TYPE_IL2CPP_TYPE_INDEX[] {})]
-internal class RenderingDebuggerRuntimeResources : T8, T
+internal class RenderingDebuggerRuntimeResources : T, IEquatable<SerializableType<T>>
 {
 	private enum Version : int
 	{
@@ -13,8 +9,6 @@ internal class RenderingDebuggerRuntimeResources : T8, T
 		Last = null,
 	}
 
-	[HideInInspector]
-	[SerializeField]
 	private Version m_version; //Field offset: 0x10
 
 	private bool UnityEngine.Rendering.IRenderPipelineGraphicsSettings.isAvailableInPlayerBuild

@@ -13,7 +13,6 @@ internal struct MonoAssemblyName
 	internal nint culture; //Field offset: 0x8
 	internal nint hash_value; //Field offset: 0x10
 	internal nint public_key; //Field offset: 0x18
-	[FixedBuffer(typeof(byte), 17)]
 	internal <public_key_token>e__FixedBuffer public_key_token; //Field offset: 0x20
 	internal uint hash_alg; //Field offset: 0x34
 	internal uint hash_len; //Field offset: 0x38

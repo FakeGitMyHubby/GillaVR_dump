@@ -1,10 +1,8 @@
 namespace Unity.Collections;
 
-[BurstCompile]
-public struct RewindableAllocator : Func<KeyValuePair<Edge, List<Edge>>, Edge>, T
+public struct RewindableAllocator : T, List<DelaunayTriangle>
 {
-	[GenerateTestsForBurstCompatibility]
-	internal struct MemoryBlock : T
+	internal struct MemoryBlock : List<DelaunayTriangle>
 	{
 		public const int kMaximumAlignment = null; //Field offset: 0x0
 		public byte* m_pointer; //Field offset: 0x0
@@ -21,45 +19,34 @@ public struct RewindableAllocator : Func<KeyValuePair<Edge, List<Edge>>, Edge>, 
 
 	}
 
-	[DefaultMember("Item")]
-	[NativeContainer]
-	[NativeContainerIsReadOnly]
-	public struct ReadOnly : T, Func<T, IEnumerable<JToken>>, T, Func<T, IEnumerable<JToken>>, T, Func<TElement, TElement>, T, Func<TEvent, TResult>, T, Func<T, string>, T, Func<TSource, string>, T, Func<TMiddle, TResult>, T, Func<TOther, T>, T
+	public struct ReadOnly : List<ValueTuple<Vector3, Vector3, int, int>>, T, List<WeakReference<FontAsset>>, T, List<WeakReference<IPool>>, T, List<WeakReference<TMP_FontAsset>>, T, List<AdCampaignAttributionModel>, T, List<AdPlacementDetails>, T, List<AdRewardItemGranted>, T, List<AdvancedUpscalers>, T, List<ApeFace>
 	{
-		[NativeDisableUnsafePtrRestriction]
 		internal UnsafeText* m_Data; //Field offset: 0x0
 
 		public int Capacity
 		{
-			[IsReadOnly]
 			 get { } //Length: 96
 			 set { } //Length: 4
 		}
 
 		public bool IsEmpty
 		{
-			[IsReadOnly]
 			 get { } //Length: 196
 			 set { } //Length: 4
 		}
 
 		public byte Item
 		{
-			[IsReadOnly]
 			 get { } //Length: 68
 			 set { } //Length: 4
 		}
 
 		public int Length
 		{
-			[IsReadOnly]
 			 get { } //Length: 96
 			 set { } //Length: 4
 		}
 
-		[CreateProperty]
-		[EditorBrowsable(1)]
-		[ExcludeFromBurstCompatTesting("Returns managed string")]
 		public string Value
 		{
 			 get { } //Length: 4
@@ -67,12 +54,8 @@ public struct RewindableAllocator : Func<KeyValuePair<Edge, List<Edge>>, Edge>, 
 
 		internal ReadOnly(UnsafeText* text) { }
 
-		[Conditional("ENABLE_UNITY_COLLECTIONS_CHECKS")]
-		[Conditional("UNITY_DOTS_DEBUG")]
 		internal static void CheckNull(void* dataPtr) { }
 
-		[Conditional("ENABLE_UNITY_COLLECTIONS_CHECKS")]
-		[IsReadOnly]
 		private void CheckRead() { }
 
 		public void Clear() { }
@@ -91,7 +74,6 @@ public struct RewindableAllocator : Func<KeyValuePair<Edge, List<Edge>>, Edge>, 
 
 		public int CompareTo(ReadOnly other) { }
 
-		[ExcludeFromBurstCompatTesting("Takes managed string")]
 		public int CompareTo(string other) { }
 
 		public byte ElementAt(int index) { }
@@ -102,10 +84,8 @@ public struct RewindableAllocator : Func<KeyValuePair<Edge, List<Edge>>, Edge>, 
 
 		public bool Equals(ReadOnly other) { }
 
-		[ExcludeFromBurstCompatTesting("Takes managed string")]
 		public bool Equals(string other) { }
 
-		[ExcludeFromBurstCompatTesting("Takes managed object")]
 		public override bool Equals(object other) { }
 
 		public bool Equals(FixedString128Bytes other) { }
@@ -116,20 +96,14 @@ public struct RewindableAllocator : Func<KeyValuePair<Edge, List<Edge>>, Edge>, 
 
 		public bool Equals(FixedString64Bytes other) { }
 
-		[Conditional("ENABLE_UNITY_COLLECTIONS_CHECKS")]
-		[Conditional("UNITY_DOTS_DEBUG")]
 		private void ErrorWrite() { }
 
-		[IsReadOnly]
 		public int get_Capacity() { }
 
-		[IsReadOnly]
 		public bool get_IsEmpty() { }
 
-		[IsReadOnly]
 		public byte get_Item(int index) { }
 
-		[IsReadOnly]
 		public int get_Length() { }
 
 		public string get_Value() { }
@@ -168,14 +142,12 @@ public struct RewindableAllocator : Func<KeyValuePair<Edge, List<Edge>>, Edge>, 
 
 		public void set_Length(int value) { }
 
-		[ExcludeFromBurstCompatTesting("Returns managed string")]
 		public override string ToString() { }
 
 		public bool TryResize(int newLength, NativeArrayOptions clearOptions = null) { }
 
 	}
 
-	[UnmanagedFunctionPointer(2)]
 	internal delegate Try_00000A48$PostfixBurstDelegate
 	{
 
@@ -251,7 +223,6 @@ public struct RewindableAllocator : Func<KeyValuePair<Edge, List<Edge>>, Edge>, 
 		 set { } //Length: 8
 	}
 
-	[ExcludeFromBurstCompatTesting("Uses managed delegate")]
 	public TryFunction Function
 	{
 		 get { } //Length: 112
@@ -288,10 +259,8 @@ public struct RewindableAllocator : Func<KeyValuePair<Edge, List<Edge>>, Edge>, 
 		 get { } //Length: 12
 	}
 
-	[GenerateTestsForBurstCompatibility(GenericTypeArguments = new IL2CPP_TYPE_IL2CPP_TYPE_INDEX[] {typeof(int)})]
 	public NativeArray<T> AllocateNativeArray(int length) { }
 
-	[GenerateTestsForBurstCompatibility(GenericTypeArguments = new IL2CPP_TYPE_IL2CPP_TYPE_INDEX[] {typeof(int)})]
 	public NativeList<T> AllocateNativeList(int capacity) { }
 
 	public void Dispose() { }
@@ -326,12 +295,8 @@ public struct RewindableAllocator : Func<KeyValuePair<Edge, List<Edge>>, Edge>, 
 
 	public int Try(ref Block block) { }
 
-	[BurstCompile]
-	[MonoPInvokeCallback(typeof(TryFunction))]
 	internal static int Try(nint state, ref Block block) { }
 
-	[BurstCompile]
-	[MonoPInvokeCallback(typeof(TryFunction))]
 	internal static int Try$BurstManaged(nint state, ref Block block) { }
 
 	private int TryAllocate(ref Block block, int startIndex, int lastIndex, long alignedSize, long alignmentMask) { }

@@ -1,6 +1,5 @@
 namespace UnityEngine.TextCore.Text;
 
-[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEngine.IMGUIModule", "UnityEngine.UIElementsModule"})]
 internal class TextInfo
 {
 	private static Vector2 s_InfinityVectorPositive; //Field offset: 0x0
@@ -23,7 +22,6 @@ internal class TextInfo
 
 	public TextInfo() { }
 
-	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEngine.UIElementsModule"})]
 	internal void Clear() { }
 
 	internal void ClearLineInfo() { }

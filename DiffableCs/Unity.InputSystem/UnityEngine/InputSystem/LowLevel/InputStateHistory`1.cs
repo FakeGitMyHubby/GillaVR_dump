@@ -1,9 +1,8 @@
 namespace UnityEngine.InputSystem.LowLevel;
 
-[DefaultMember("Item")]
-public class InputStateHistory`1 : InputStateHistory, T, <ReceiveAsyncPrivate>d__61<TWebSocketReceiveResultGetter, TWebSocketReceiveResult>, T, <ReceiveAsyncPrivate>d__61<WebSocketReceiveResultGetter, __Canon>
+public class InputStateHistory`1 : InputStateHistory, IList<TElement>, T, IList<TElement>, T
 {
-	private struct Enumerator : T, <GetGlobalAsyncInternal>d__18<T>, T
+	private struct Enumerator : IList<T>, T, IList<T>
 	{
 		private readonly InputStateHistory<TValue> m_History; //Field offset: 0x0
 		private int m_Index; //Field offset: 0x0
@@ -32,7 +31,7 @@ public class InputStateHistory`1 : InputStateHistory, T, <ReceiveAsyncPrivate>d_
 
 	}
 
-	public struct Record : <GetGlobalAsyncInternal>d__18<T>
+	public struct Record : T
 	{
 		private readonly InputStateHistory m_Owner; //Field offset: 0x0
 		private readonly int m_IndexPlusOne; //Field offset: 0x8
@@ -128,7 +127,7 @@ public class InputStateHistory`1 : InputStateHistory, T, <ReceiveAsyncPrivate>d_
 
 		internal void* GetUnsafeMemoryPtrUnchecked() { }
 
-		public TValue ReadValue() { }
+		public TState ReadValue() { }
 
 		public object ReadValueAsObject() { }
 

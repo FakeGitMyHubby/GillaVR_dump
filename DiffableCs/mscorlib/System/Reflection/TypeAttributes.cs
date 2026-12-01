@@ -1,6 +1,5 @@
 namespace System.Reflection;
 
-[Flags]
 public enum TypeAttributes : int
 {
 	VisibilityMask = null,

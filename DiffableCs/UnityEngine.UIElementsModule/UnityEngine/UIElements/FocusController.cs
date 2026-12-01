@@ -2,7 +2,6 @@ namespace UnityEngine.UIElements;
 
 public class FocusController
 {
-	[CompilerGenerated]
 	private static class <>O
 	{
 		public static ComputeRequiredMarginsDelegate <0>__ComputeHorizontalBlurMargins; //Field offset: 0x0
@@ -12,15 +11,12 @@ public class FocusController
 
 	}
 
-	[CompilerGenerated]
 	private readonly IFocusRing <focusRing>k__BackingField; //Field offset: 0x10
 	private TextElement m_SelectedTextElement; //Field offset: 0x18
 	private List<FocusedElement> m_FocusedElements; //Field offset: 0x20
 	private Focusable m_LastFocusedElement; //Field offset: 0x28
-	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIBuilderModule"})]
 	internal Focusable m_LastPendingFocusedElement; //Field offset: 0x30
 	private int m_PendingFocusCount; //Field offset: 0x38
-	[CompilerGenerated]
 	private int <imguiKeyboardControl>k__BackingField; //Field offset: 0x3C
 
 	public Focusable focusedElement
@@ -30,19 +26,15 @@ public class FocusController
 
 	private IFocusRing focusRing
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
 	}
 
 	internal int imguiKeyboardControl
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		 set { } //Length: 8
 	}
 
-	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIBuilderModule"})]
 	internal TextElement selectedTextElement
 	{
 		 set { } //Length: 240
@@ -56,27 +48,22 @@ public class FocusController
 
 	internal void Blur(Focusable focusable, bool bIsFocusDelegated = null, DispatchMode dispatchMode = null) { }
 
-	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIBuilderModule"})]
 	internal void BlurLastFocusedElement() { }
 
-	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIBuilderModule"})]
 	internal void DoFocusChange(Focusable f) { }
 
 	internal Focusable FocusNextInDirection(Focusable currentFocusable, FocusChangeDirection direction) { }
 
 	public Focusable get_focusedElement() { }
 
-	[CompilerGenerated]
 	private IFocusRing get_focusRing() { }
 
-	[CompilerGenerated]
 	internal int get_imguiKeyboardControl() { }
 
 	internal bool GetFocusableParentForPointerEvent(Focusable target, out Focusable effectiveTarget) { }
 
 	private static void GetFocusTargets(Focusable f, List<FocusedElement> outTargets) { }
 
-	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIBuilderModule"})]
 	internal Focusable GetLeafFocusedElement() { }
 
 	internal Focusable GetRetargetedFocusedElement(VisualElement retargetAgainst) { }
@@ -89,7 +76,6 @@ public class FocusController
 
 	private bool IsLocalElement(Focusable f) { }
 
-	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIBuilderModule"})]
 	internal bool IsPendingFocus(Focusable f) { }
 
 	internal void ProcessPendingFocusChange(Focusable f) { }
@@ -98,7 +84,6 @@ public class FocusController
 
 	private void ReleaseFocus(Focusable focusable, Focusable willGiveFocusTo, FocusChangeDirection direction, DispatchMode dispatchMode) { }
 
-	[CompilerGenerated]
 	internal void set_imguiKeyboardControl(int value) { }
 
 	internal void set_selectedTextElement(TextElement value) { }

@@ -1,13 +1,9 @@
 namespace UnityEngine.Rendering;
 
-[IgnoredByDeepProfiler]
 public class ProfilingSampler
 {
-	[CompilerGenerated]
 	private CustomSampler <sampler>k__BackingField; //Field offset: 0x10
-	[CompilerGenerated]
 	private CustomSampler <inlineSampler>k__BackingField; //Field offset: 0x18
-	[CompilerGenerated]
 	private string <name>k__BackingField; //Field offset: 0x20
 	private Recorder m_Recorder; //Field offset: 0x28
 	private Recorder m_InlineRecorder; //Field offset: 0x30
@@ -49,25 +45,19 @@ public class ProfilingSampler
 
 	internal CustomSampler inlineSampler
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		private set { } //Length: 8
 	}
 
 	public string name
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		private set { } //Length: 8
 	}
 
 	internal CustomSampler sampler
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		private set { } //Length: 8
 	}
 
@@ -79,7 +69,7 @@ public class ProfilingSampler
 
 	public void End(CommandBuffer cmd) { }
 
-	public static ProfilingSampler Get(TEnum marker) { }
+	public static ProfilingSampler Get(T marker) { }
 
 	public float get_cpuElapsedTime() { }
 
@@ -93,26 +83,20 @@ public class ProfilingSampler
 
 	public int get_inlineCpuSampleCount() { }
 
-	[CompilerGenerated]
 	internal CustomSampler get_inlineSampler() { }
 
-	[CompilerGenerated]
 	public string get_name() { }
 
-	[CompilerGenerated]
 	internal CustomSampler get_sampler() { }
 
 	internal bool IsValid() { }
 
 	public void set_enableRecording(bool value) { }
 
-	[CompilerGenerated]
 	private void set_inlineSampler(CustomSampler value) { }
 
-	[CompilerGenerated]
 	private void set_name(string value) { }
 
-	[CompilerGenerated]
 	private void set_sampler(CustomSampler value) { }
 
 }

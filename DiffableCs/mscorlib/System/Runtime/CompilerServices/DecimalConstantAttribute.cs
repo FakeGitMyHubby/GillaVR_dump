@@ -1,6 +1,5 @@
 namespace System.Runtime.CompilerServices;
 
-[AttributeUsage(2304, Inherited = False)]
 public sealed class DecimalConstantAttribute : Attribute
 {
 	private decimal _dec; //Field offset: 0x10
@@ -10,7 +9,6 @@ public sealed class DecimalConstantAttribute : Attribute
 		 get { } //Length: 12
 	}
 
-	[CLSCompliant(False)]
 	public DecimalConstantAttribute(byte scale, byte sign, uint hi, uint mid, uint low) { }
 
 	public decimal get_Value() { }

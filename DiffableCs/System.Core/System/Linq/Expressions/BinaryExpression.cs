@@ -1,11 +1,8 @@
 namespace System.Linq.Expressions;
 
-[DebuggerTypeProxy(typeof(BinaryExpressionProxy))]
 public class BinaryExpression : Expression
 {
-	[CompilerGenerated]
 	private readonly Expression <Right>k__BackingField; //Field offset: 0x10
-	[CompilerGenerated]
 	private readonly Expression <Left>k__BackingField; //Field offset: 0x18
 
 	public override bool CanReduce
@@ -40,7 +37,6 @@ public class BinaryExpression : Expression
 
 	public Expression Left
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
 	}
 
@@ -51,7 +47,6 @@ public class BinaryExpression : Expression
 
 	public Expression Right
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
 	}
 
@@ -71,12 +66,10 @@ public class BinaryExpression : Expression
 
 	internal bool get_IsReferenceComparison() { }
 
-	[CompilerGenerated]
 	public Expression get_Left() { }
 
 	public MethodInfo get_Method() { }
 
-	[CompilerGenerated]
 	public Expression get_Right() { }
 
 	private static ExpressionType GetBinaryOpFromAssignmentOp(ExpressionType op) { }

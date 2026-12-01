@@ -1,9 +1,7 @@
 namespace UnityEngine.ProBuilder.MeshOperations;
 
-[Extension]
 public static class MeshValidation
 {
-	[CompilerGenerated]
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
@@ -17,7 +15,6 @@ public static class MeshValidation
 
 	}
 
-	[CompilerGenerated]
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
@@ -37,7 +34,6 @@ public static class MeshValidation
 
 	}
 
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass10_0
 	{
 		public ProBuilderMesh mesh; //Field offset: 0x10
@@ -55,27 +51,21 @@ public static class MeshValidation
 	}
 
 
-	[Extension]
 	internal static List<List<Triangle>> CollectFaceGroups(ProBuilderMesh mesh, Face face) { }
 
-	[Extension]
 	public static bool ContainsDegenerateTriangles(ProBuilderMesh mesh) { }
 
-	[Extension]
 	public static bool ContainsDegenerateTriangles(ProBuilderMesh mesh, IList<Face> faces) { }
 
-	[Extension]
 	public static bool ContainsDegenerateTriangles(ProBuilderMesh mesh, Face face) { }
 
-	[Extension]
 	public static bool ContainsNonContiguousTriangles(ProBuilderMesh mesh, Face face) { }
 
-	private static void EnsureArraySize(ref T[] attribute, int expectedVertexCount, AttributeValidationStrategy strategy = null, T fill = null) { }
+	private static void EnsureArraySize(ref T2[] attribute, int expectedVertexCount, AttributeValidationStrategy strategy = null, T2 fill = null) { }
 
-	[Extension]
 	public static List<Face> EnsureFacesAreComposedOfContiguousTriangles(ProBuilderMesh mesh, IEnumerable<Face> faces) { }
 
-	private static void EnsureListSize(ref List<T> attribute, int expectedVertexCount, AttributeValidationStrategy strategy = null, T fill = null) { }
+	private static void EnsureListSize(ref List<T3> attribute, int expectedVertexCount, AttributeValidationStrategy strategy = null, T3 fill = null) { }
 
 	internal static bool EnsureMeshIsValid(ProBuilderMesh mesh, out int removedVertices) { }
 

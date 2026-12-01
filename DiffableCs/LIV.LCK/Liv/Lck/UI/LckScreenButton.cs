@@ -1,16 +1,10 @@
 namespace Liv.Lck.UI;
 
-public class LckScreenButton : MonoBehaviour, IComparer<T>, T, IComparer<T>, T, IComparer<T>
+public class LckScreenButton : MonoBehaviour, T, List<ChangesFromUI>, T, List<Panel>, T
 {
-	[Header("References")]
-	[SerializeField]
 	private LckButtonColors _colors; //Field offset: 0x20
-	[SerializeField]
 	private Button _button; //Field offset: 0x28
-	[SerializeField]
 	private Image _icon; //Field offset: 0x30
-	[Header("Audio")]
-	[SerializeField]
 	private LckDiscreetAudioController _audioController; //Field offset: 0x38
 	private bool _isDisabled; //Field offset: 0x40
 	private bool _hasCollided; //Field offset: 0x41

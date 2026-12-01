@@ -2,7 +2,6 @@ namespace UnityEngine;
 
 internal static class SpookyHash
 {
-	[Flags]
 	public enum EXRFlags : int
 	{
 		None = null,

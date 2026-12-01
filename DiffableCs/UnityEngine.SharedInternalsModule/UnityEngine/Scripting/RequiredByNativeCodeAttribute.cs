@@ -1,31 +1,23 @@
 namespace UnityEngine.Scripting;
 
-[AttributeUsage(1532, Inherited = False)]
-[VisibleToOtherModules]
 internal class RequiredByNativeCodeAttribute : Attribute
 {
-	[CompilerGenerated]
 	private string <Name>k__BackingField; //Field offset: 0x10
-	[CompilerGenerated]
 	private bool <Optional>k__BackingField; //Field offset: 0x18
-	[CompilerGenerated]
 	private bool <GenerateProxy>k__BackingField; //Field offset: 0x19
 
 	public bool GenerateProxy
 	{
-		[CompilerGenerated]
 		 set { } //Length: 8
 	}
 
 	public string Name
 	{
-		[CompilerGenerated]
 		 set { } //Length: 8
 	}
 
 	public bool Optional
 	{
-		[CompilerGenerated]
 		 set { } //Length: 8
 	}
 
@@ -35,13 +27,10 @@ internal class RequiredByNativeCodeAttribute : Attribute
 
 	public RequiredByNativeCodeAttribute(bool optional) { }
 
-	[CompilerGenerated]
 	public void set_GenerateProxy(bool value) { }
 
-	[CompilerGenerated]
 	public void set_Name(string value) { }
 
-	[CompilerGenerated]
 	public void set_Optional(bool value) { }
 
 }

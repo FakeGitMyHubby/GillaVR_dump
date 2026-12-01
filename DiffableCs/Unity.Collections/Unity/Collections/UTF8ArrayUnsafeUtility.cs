@@ -1,10 +1,7 @@
 namespace Unity.Collections;
 
-[GenerateTestsForBurstCompatibility]
 public static class UTF8ArrayUnsafeUtility
 {
-	[CompilerGenerated]
-	[UnsafeValueType]
 	public struct <encodeTable>e__FixedBuffer
 	{
 		public ushort FixedElementField; //Field offset: 0x0

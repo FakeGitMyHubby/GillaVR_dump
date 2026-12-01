@@ -1,6 +1,6 @@
 namespace System.Xml;
 
-internal class SecureStringHasher : T
+internal class SecureStringHasher : IList<SharedVertex>
 {
 	private enum State : int
 	{

@@ -1,22 +1,12 @@
 namespace UnityEngine;
 
-[NativeHeader("Modules/Physics/RaycastHit.h")]
-[NativeHeader("PhysicsScriptingClasses.h")]
-[NativeHeader("Runtime/Interfaces/IPhysics.h")]
-[UsedByNativeCode]
 public struct RaycastHit
 {
-	[NativeName("point")]
 	internal Vector3 m_Point; //Field offset: 0x0
-	[NativeName("normal")]
 	internal Vector3 m_Normal; //Field offset: 0xC
-	[NativeName("faceID")]
 	internal uint m_FaceID; //Field offset: 0x18
-	[NativeName("distance")]
 	internal float m_Distance; //Field offset: 0x1C
-	[NativeName("uv")]
 	internal Vector2 m_UV; //Field offset: 0x20
-	[NativeName("collider")]
 	internal EntityId m_Collider; //Field offset: 0x28
 
 	public Collider collider

@@ -1,8 +1,6 @@
 namespace Unity.Hierarchy;
 
-[IsReadOnly]
-[NativeHeader("Modules/HierarchyCore/Public/HierarchyNodeType.h")]
-public struct HierarchyNodeType : IEquatable<HashAlgorithmName>
+public struct HierarchyNodeType : T
 {
 	private static readonly HierarchyNodeType s_Null; //Field offset: 0x0
 	private readonly int m_Id; //Field offset: 0x0
@@ -12,29 +10,23 @@ public struct HierarchyNodeType : IEquatable<HashAlgorithmName>
 		 get { } //Length: 8
 	}
 
-	[IsReadOnly]
 	public static HierarchyNodeType Null
 	{
 		 get { } //Length: 68
 	}
 
-	[ExcludeFromDocs]
 	public bool Equals(HierarchyNodeType other) { }
 
-	[ExcludeFromDocs]
 	public override bool Equals(object obj) { }
 
 	public int get_Id() { }
 
 	public static HierarchyNodeType get_Null() { }
 
-	[ExcludeFromDocs]
 	public override int GetHashCode() { }
 
-	[ExcludeFromDocs]
 	public static bool op_Equality(in HierarchyNodeType lhs, in HierarchyNodeType rhs) { }
 
-	[ExcludeFromDocs]
 	public override string ToString() { }
 
 }

@@ -1,6 +1,5 @@
 namespace System;
 
-[CLSCompliant(False)]
 public interface IConvertible
 {
 

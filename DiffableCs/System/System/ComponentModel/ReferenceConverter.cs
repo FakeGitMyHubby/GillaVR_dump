@@ -2,7 +2,7 @@ namespace System.ComponentModel;
 
 public class ReferenceConverter : TypeConverter
 {
-	private class PropertyDescriptorEnumerator : T, T2
+	private class PropertyDescriptorEnumerator : T, IEquatable<T>
 	{
 		private PropertyDescriptorCollection _owner; //Field offset: 0x10
 		private int _index; //Field offset: 0x18

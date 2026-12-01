@@ -2,7 +2,6 @@ namespace Liv.Lck.Streaming;
 
 public class LckInternalErrorState : LckStreamingBaseState
 {
-	[CompilerGenerated]
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
@@ -20,7 +19,6 @@ public class LckInternalErrorState : LckStreamingBaseState
 
 	public LckInternalErrorState() { }
 
-	[AsyncStateMachine(typeof(<CheckInternalError>d__2))]
 	private Task CheckInternalError(LckStreamingController controller, CancellationToken cancellationToken) { }
 
 	public override void EnterState(LckStreamingController controller) { }

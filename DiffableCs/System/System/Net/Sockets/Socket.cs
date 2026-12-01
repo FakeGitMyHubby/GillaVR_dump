@@ -1,8 +1,7 @@
 namespace System.Net.Sockets;
 
-public class Socket : T5
+public class Socket : T
 {
-	[CompilerGenerated]
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
@@ -23,7 +22,6 @@ public class Socket : T5
 
 	}
 
-	[CompilerGenerated]
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
@@ -103,7 +101,6 @@ public class Socket : T5
 
 	}
 
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass240_0
 	{
 		public SocketAsyncResult sockares; //Field offset: 0x10
@@ -114,7 +111,6 @@ public class Socket : T5
 
 	}
 
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass298_0
 	{
 		public int sent_so_far; //Field offset: 0x10
@@ -125,10 +121,9 @@ public class Socket : T5
 
 	}
 
-	internal sealed class AwaitableSocketAsyncEventArgs : SocketAsyncEventArgs, T4, T
+	internal sealed class AwaitableSocketAsyncEventArgs : SocketAsyncEventArgs, T, IEquatable<T>
 	{
-		[CompilerGenerated]
-		private struct <InitReadAsync>d__52 : T
+		private struct <InitReadAsync>d__52 : IEquatable<T>
 		{
 			public int <>1__state; //Field offset: 0x0
 			public AsyncTaskMethodBuilder <>t__builder; //Field offset: 0x8
@@ -141,7 +136,6 @@ public class Socket : T5
 
 			private void MoveNext() { }
 
-			[DebuggerHidden]
 			private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 		}
@@ -153,14 +147,11 @@ public class Socket : T5
 		private ExecutionContext _executionContext; //Field offset: 0x90
 		private object _scheduler; //Field offset: 0x98
 		private short _token; //Field offset: 0xA0
-		[CompilerGenerated]
 		private bool <WrapExceptionsInIOExceptions>k__BackingField; //Field offset: 0xA2
 
 		public bool WrapExceptionsInIOExceptions
 		{
-			[CompilerGenerated]
 			 get { } //Length: 8
-			[CompilerGenerated]
 			 set { } //Length: 8
 		}
 
@@ -170,7 +161,6 @@ public class Socket : T5
 
 		private Exception CreateException(SocketError error) { }
 
-		[CompilerGenerated]
 		public bool get_WrapExceptionsInIOExceptions() { }
 
 		public int GetResult(short token) { }
@@ -191,7 +181,6 @@ public class Socket : T5
 
 		public ValueTask SendAsyncForNetworkStream(Socket socket) { }
 
-		[CompilerGenerated]
 		public void set_WrapExceptionsInIOExceptions(bool value) { }
 
 		private void System.Threading.Tasks.Sources.IValueTaskSource.GetResult(short token) { }
@@ -226,12 +215,12 @@ public class Socket : T5
 
 	private class TaskSocketAsyncEventArgs`1 : SocketAsyncEventArgs
 	{
-		internal AsyncTaskMethodBuilder<TResult> _builder; //Field offset: 0x0
+		internal AsyncTaskMethodBuilder<T> _builder; //Field offset: 0x0
 		internal bool _accessed; //Field offset: 0x0
 
 		internal TaskSocketAsyncEventArgs`1() { }
 
-		internal AsyncTaskMethodBuilder<TResult> GetCompletionResponsibility(out bool responsibleForReturningToPool) { }
+		internal AsyncTaskMethodBuilder<T> GetCompletionResponsibility(out bool responsibleForReturningToPool) { }
 
 	}
 
@@ -584,7 +573,6 @@ public class Socket : T5
 
 	private int Receive(Memory<byte> buffer, int offset, int size, SocketFlags socketFlags, out SocketError errorCode) { }
 
-	[CLSCompliant(False)]
 	public int Receive(IList<ArraySegment<byte>> buffers, SocketFlags socketFlags, out SocketError errorCode) { }
 
 	public int Receive(Span<byte> buffer, SocketFlags socketFlags, out SocketError errorCode) { }
@@ -621,7 +609,6 @@ public class Socket : T5
 
 	private void ReturnSocketAsyncEventArgs(Int32TaskSocketAsyncEventArgs saea, bool isReceive) { }
 
-	[CLSCompliant(False)]
 	public int Send(IList<ArraySegment<byte>> buffers, SocketFlags socketFlags, out SocketError errorCode) { }
 
 	public int Send(byte[] buffer, int offset, int size, SocketFlags socketFlags, out SocketError errorCode) { }

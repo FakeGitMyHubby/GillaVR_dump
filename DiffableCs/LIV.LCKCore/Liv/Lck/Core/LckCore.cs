@@ -2,7 +2,6 @@ namespace Liv.Lck.Core;
 
 public static class LckCore
 {
-	[CompilerGenerated]
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
@@ -16,7 +15,6 @@ public static class LckCore
 
 	}
 
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass10_0
 	{
 		public ReturnCode returnCode; //Field offset: 0x10
@@ -28,7 +26,6 @@ public static class LckCore
 
 	}
 
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass12_0
 	{
 		public ReturnCode returnCode; //Field offset: 0x10
@@ -40,7 +37,6 @@ public static class LckCore
 
 	}
 
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass13_0
 	{
 		public ReturnCode returnCode; //Field offset: 0x10
@@ -52,7 +48,6 @@ public static class LckCore
 
 	}
 
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass6_0
 	{
 		public ReturnCode returnCode; //Field offset: 0x10
@@ -64,8 +59,7 @@ public static class LckCore
 
 	}
 
-	[CompilerGenerated]
-	private struct <CheckLoginCompletedAsync>d__12 : IEquatable<AnimationScriptPlayable>
+	private struct <CheckLoginCompletedAsync>d__12 : T
 	{
 		public int <>1__state; //Field offset: 0x0
 		public AsyncTaskMethodBuilder<Result<bool>> <>t__builder; //Field offset: 0x8
@@ -74,13 +68,11 @@ public static class LckCore
 
 		private void MoveNext() { }
 
-		[DebuggerHidden]
 		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
-	[CompilerGenerated]
-	private struct <GetRemainingBackoffTimeSeconds>d__13 : T
+	private struct <GetRemainingBackoffTimeSeconds>d__13 : PlayFabRequestEvent<PostFunctionResultForScheduledTaskRequest>
 	{
 		public int <>1__state; //Field offset: 0x0
 		public AsyncTaskMethodBuilder<Result<float>> <>t__builder; //Field offset: 0x8
@@ -89,13 +81,11 @@ public static class LckCore
 
 		private void MoveNext() { }
 
-		[DebuggerHidden]
 		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
-	[CompilerGenerated]
-	private struct <HasUserConfiguredStreaming>d__6 : IEquatable<AuthoringIdPath>
+	private struct <HasUserConfiguredStreaming>d__6 : T
 	{
 		public int <>1__state; //Field offset: 0x0
 		public AsyncTaskMethodBuilder<Result<bool>> <>t__builder; //Field offset: 0x8
@@ -105,13 +95,11 @@ public static class LckCore
 
 		private void MoveNext() { }
 
-		[DebuggerHidden]
 		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
-	[CompilerGenerated]
-	private struct <IsUserSubscribed>d__10 : T
+	private struct <IsUserSubscribed>d__10 : PlayFabRequestEvent<PostFunctionResultForScheduledTaskRequest>
 	{
 		public int <>1__state; //Field offset: 0x0
 		public AsyncTaskMethodBuilder<Result<bool>> <>t__builder; //Field offset: 0x8
@@ -121,7 +109,6 @@ public static class LckCore
 
 		private void MoveNext() { }
 
-		[DebuggerHidden]
 		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
@@ -142,7 +129,6 @@ public static class LckCore
 
 	private static LckCore() { }
 
-	[AsyncStateMachine(typeof(<CheckLoginCompletedAsync>d__12))]
 	public static Task<Result<bool>> CheckLoginCompletedAsync() { }
 
 	public static void Dispose() { }
@@ -151,15 +137,12 @@ public static class LckCore
 
 	public static string GetLastStreamingError() { }
 
-	[AsyncStateMachine(typeof(<GetRemainingBackoffTimeSeconds>d__13))]
 	public static Task<Result<float>> GetRemainingBackoffTimeSeconds() { }
 
-	[AsyncStateMachine(typeof(<HasUserConfiguredStreaming>d__6))]
 	public static Task<Result<bool>> HasUserConfiguredStreaming() { }
 
 	public static Result<bool> Initialize(string trackingId, GameInfo gameInfo, LckInfo lckInfo) { }
 
-	[AsyncStateMachine(typeof(<IsUserSubscribed>d__10))]
 	public static Task<Result<bool>> IsUserSubscribed() { }
 
 	public static void Log(LogType level, string message, string memberName = null, string filePath = null, int lineNumber = null) { }
@@ -168,10 +151,8 @@ public static class LckCore
 
 	public static void SetMaxLogLevel(LevelFilter levelFilter) { }
 
-	[AsyncStateMachine(typeof(<StartLoginAttemptAsync>d__11))]
 	public static Task<Result<string>> StartLoginAttemptAsync() { }
 
-	[MonoPInvokeCallback(typeof(start_login_attempt_callback_delegate))]
 	private static void StartLoginAttemptCallback(ReturnCode returnCode, nint loginCodePtr) { }
 
 }

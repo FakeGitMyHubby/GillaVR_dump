@@ -1,6 +1,5 @@
 namespace Unity.Jobs;
 
-[Extension]
 public static class IJobParallelForBatchExtensions
 {
 	internal delegate ExecuteJobFunction
@@ -21,34 +20,24 @@ public static class IJobParallelForBatchExtensions
 
 	private static nint GetReflectionData() { }
 
-	[Extension]
 	public static void Run(T jobData, int arrayLength, int indicesPerJobCount) { }
 
-	[Extension]
 	public static void RunBatch(T jobData, int arrayLength) { }
 
-	[Extension]
 	public static void RunBatchByRef(ref T jobData, int arrayLength) { }
 
-	[Extension]
 	public static void RunByRef(ref T jobData, int arrayLength, int indicesPerJobCount) { }
 
-	[Extension]
 	public static JobHandle Schedule(T jobData, int arrayLength, int indicesPerJobCount, JobHandle dependsOn = null) { }
 
-	[Extension]
 	public static JobHandle ScheduleBatch(T jobData, int arrayLength, int indicesPerJobCount, JobHandle dependsOn = null) { }
 
-	[Extension]
 	public static JobHandle ScheduleBatchByRef(ref T jobData, int arrayLength, int indicesPerJobCount, JobHandle dependsOn = null) { }
 
-	[Extension]
 	public static JobHandle ScheduleByRef(ref T jobData, int arrayLength, int indicesPerJobCount, JobHandle dependsOn = null) { }
 
-	[Extension]
 	public static JobHandle ScheduleParallel(T jobData, int arrayLength, int indicesPerJobCount, JobHandle dependsOn = null) { }
 
-	[Extension]
 	public static JobHandle ScheduleParallelByRef(ref T jobData, int arrayLength, int indicesPerJobCount, JobHandle dependsOn = null) { }
 
 }

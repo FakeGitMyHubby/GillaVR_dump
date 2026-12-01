@@ -1,7 +1,6 @@
 namespace System.Collections;
 
-[DefaultMember("Item")]
-public sealed class BitArray : T, T, T
+public sealed class BitArray : T, IEnumerable<TKey>, T
 {
 	internal class StackDebugView
 	{

@@ -2,15 +2,14 @@ namespace UnityEngine.ProBuilder;
 
 public struct AutoUnwrapSettings
 {
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass21_0`2
 	{
-		public HashSet<TKey> knownKeys; //Field offset: 0x0
-		public Func<TSource, TKey> keySelector; //Field offset: 0x0
+		public HashSet<T> knownKeys; //Field offset: 0x0
+		public Func<T, T> keySelector; //Field offset: 0x0
 
 		public <>c__DisplayClass21_0`2() { }
 
-		internal bool <DistinctBy>b__0(TSource x) { }
+		internal bool <DistinctBy>b__0(T x) { }
 
 	}
 
@@ -28,32 +27,14 @@ public struct AutoUnwrapSettings
 		None = null,
 	}
 
-	[FormerlySerializedAs("useWorldSpace")]
-	[SerializeField]
 	private bool m_UseWorldSpace; //Field offset: 0x0
-	[FormerlySerializedAs("flipU")]
-	[SerializeField]
 	private bool m_FlipU; //Field offset: 0x1
-	[FormerlySerializedAs("flipV")]
-	[SerializeField]
 	private bool m_FlipV; //Field offset: 0x2
-	[FormerlySerializedAs("swapUV")]
-	[SerializeField]
 	private bool m_SwapUV; //Field offset: 0x3
-	[FormerlySerializedAs("fill")]
-	[SerializeField]
 	private Fill m_Fill; //Field offset: 0x4
-	[FormerlySerializedAs("scale")]
-	[SerializeField]
 	private Vector2 m_Scale; //Field offset: 0x8
-	[FormerlySerializedAs("offset")]
-	[SerializeField]
 	private Vector2 m_Offset; //Field offset: 0x10
-	[FormerlySerializedAs("rotation")]
-	[SerializeField]
 	private float m_Rotation; //Field offset: 0x18
-	[FormerlySerializedAs("anchor")]
-	[SerializeField]
 	private Anchor m_Anchor; //Field offset: 0x1C
 
 	public Anchor anchor

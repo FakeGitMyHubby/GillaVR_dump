@@ -1,8 +1,7 @@
 namespace UnityEngine.Rendering;
 
-public class DebugDisplayGPUResidentDrawer : IEnumerable<T>, T, IEnumerable<T>
+public class DebugDisplayGPUResidentDrawer : T, List<TextureInfo>, T
 {
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass33_0
 	{
 		public int viewIndex; //Field offset: 0x10
@@ -25,7 +24,6 @@ public class DebugDisplayGPUResidentDrawer : IEnumerable<T>, T, IEnumerable<T>
 
 	}
 
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass4_0
 	{
 		public DebugDisplayGPUResidentDrawer data; //Field offset: 0x10
@@ -36,7 +34,6 @@ public class DebugDisplayGPUResidentDrawer : IEnumerable<T>, T, IEnumerable<T>
 
 	}
 
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass40_0
 	{
 		public int eventIndex; //Field offset: 0x10
@@ -65,18 +62,14 @@ public class DebugDisplayGPUResidentDrawer : IEnumerable<T>, T, IEnumerable<T>
 
 	}
 
-	[DisplayInfo(name = "Rendering", order = 5)]
 	private class SettingsPanel : DebugDisplaySettingsPanel
 	{
-		[CompilerGenerated]
-		[UnsafeValueType]
 		public struct <_OccluderMipBounds>e__FixedBuffer
 		{
 			public uint FixedElementField; //Field offset: 0x0
 
 		}
 
-		[CompilerGenerated]
 		private sealed class <>c
 		{
 			public static readonly <>c <>9; //Field offset: 0x0
@@ -129,7 +122,6 @@ public class DebugDisplayGPUResidentDrawer : IEnumerable<T>, T, IEnumerable<T>
 
 		}
 
-		[CompilerGenerated]
 		private sealed class <>c__DisplayClass0_0
 		{
 			public DebugDisplayGPUResidentDrawer data; //Field offset: 0x10
@@ -180,7 +172,6 @@ public class DebugDisplayGPUResidentDrawer : IEnumerable<T>, T, IEnumerable<T>
 
 		}
 
-		[CompilerGenerated]
 		private sealed class <>c__DisplayClass3_0
 		{
 			public DebugDisplayGPUResidentDrawer data; //Field offset: 0x10
@@ -231,13 +222,9 @@ public class DebugDisplayGPUResidentDrawer : IEnumerable<T>, T, IEnumerable<T>
 	private const int k_MaxViewCount = null; //Field offset: 0x0
 	private const int k_MaxOcclusionPassCount = null; //Field offset: 0x0
 	private const int k_MaxContextCount = null; //Field offset: 0x0
-	[CompilerGenerated]
 	private bool <displayBatcherStats>k__BackingField; //Field offset: 0x10
-	[CompilerGenerated]
 	private bool <occlusionTestOverlayEnabled>k__BackingField; //Field offset: 0x11
-	[CompilerGenerated]
 	private bool <occlusionTestOverlayCountVisible>k__BackingField; //Field offset: 0x12
-	[CompilerGenerated]
 	private bool <overrideOcclusionTestToAlwaysPass>k__BackingField; //Field offset: 0x13
 	public bool occluderDebugViewEnable; //Field offset: 0x14
 	internal bool occluderContextStats; //Field offset: 0x15
@@ -251,9 +238,7 @@ public class DebugDisplayGPUResidentDrawer : IEnumerable<T>, T, IEnumerable<T>
 
 	internal bool displayBatcherStats
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		 set { } //Length: 8
 	}
 
@@ -269,25 +254,19 @@ public class DebugDisplayGPUResidentDrawer : IEnumerable<T>, T, IEnumerable<T>
 
 	internal bool occlusionTestOverlayCountVisible
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		 set { } //Length: 8
 	}
 
 	internal bool occlusionTestOverlayEnabled
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		 set { } //Length: 8
 	}
 
 	internal bool overrideOcclusionTestToAlwaysPass
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		 set { } //Length: 8
 	}
 
@@ -305,20 +284,16 @@ public class DebugDisplayGPUResidentDrawer : IEnumerable<T>, T, IEnumerable<T>
 
 	public bool get_AreAnySettingsActive() { }
 
-	[CompilerGenerated]
 	internal bool get_displayBatcherStats() { }
 
 	public bool get_IsLightingActive() { }
 
 	public bool get_IsPostProcessingAllowed() { }
 
-	[CompilerGenerated]
 	internal bool get_occlusionTestOverlayCountVisible() { }
 
-	[CompilerGenerated]
 	internal bool get_occlusionTestOverlayEnabled() { }
 
-	[CompilerGenerated]
 	internal bool get_overrideOcclusionTestToAlwaysPass() { }
 
 	private static int GetInstanceCullerViewCount() { }
@@ -339,16 +314,12 @@ public class DebugDisplayGPUResidentDrawer : IEnumerable<T>, T, IEnumerable<T>
 
 	private static object OcclusionTestString(in InstanceOcclusionEventStats stats) { }
 
-	[CompilerGenerated]
 	internal void set_displayBatcherStats(bool value) { }
 
-	[CompilerGenerated]
 	internal void set_occlusionTestOverlayCountVisible(bool value) { }
 
-	[CompilerGenerated]
 	internal void set_occlusionTestOverlayEnabled(bool value) { }
 
-	[CompilerGenerated]
 	internal void set_overrideOcclusionTestToAlwaysPass(bool value) { }
 
 	public bool TryGetScreenClearColor(ref Color color) { }

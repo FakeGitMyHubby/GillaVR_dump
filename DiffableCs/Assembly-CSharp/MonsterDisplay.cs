@@ -13,7 +13,6 @@ public class MonsterDisplay : MonoBehaviour
 	}
 
 	public Entry entry; //Field offset: 0x20
-	[Tooltip("Its saw shown off, its arm up (RobotSaw.demo).")]
 	public bool showOff; //Field offset: 0x28
 	private Transform up; //Field offset: 0x30
 	private Transform lo; //Field offset: 0x38
@@ -28,7 +27,6 @@ public class MonsterDisplay : MonoBehaviour
 
 	public MonsterDisplay() { }
 
-	[CompilerGenerated]
 	internal static Transform <Make>g__B|12_0(string n, ref <>c__DisplayClass12_0 unnamed_param_1) { }
 
 	private void HoldUp() { }

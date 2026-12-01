@@ -1,6 +1,5 @@
 namespace Fusion;
 
-[IsReadOnly]
 internal struct NetworkInputMeta
 {
 	public readonly uint Key; //Field offset: 0x0

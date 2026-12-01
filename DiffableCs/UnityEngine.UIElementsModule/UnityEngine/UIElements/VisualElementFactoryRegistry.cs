@@ -1,6 +1,5 @@
 namespace UnityEngine.UIElements;
 
-[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIBuilderModule"})]
 internal class VisualElementFactoryRegistry
 {
 	private static Dictionary<string, List<IUxmlFactory>> s_Factories; //Field offset: 0x0
@@ -8,11 +7,9 @@ internal class VisualElementFactoryRegistry
 
 	internal static Dictionary<string, List<IUxmlFactory>> factories
 	{
-		[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIBuilderModule"})]
 		 get { } //Length: 244
 	}
 
-	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIBuilderModule"})]
 	internal static Dictionary<string, List<IUxmlFactory>> get_factories() { }
 
 	internal static string GetMovedUIControlTypeName(Type type, MovedFromAttribute attr) { }
@@ -21,7 +18,6 @@ internal class VisualElementFactoryRegistry
 
 	internal static void RegisterUserFactories() { }
 
-	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIBuilderModule"})]
 	internal static bool TryGetValue(string fullTypeName, out List<IUxmlFactory> factoryList) { }
 
 }

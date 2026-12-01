@@ -2,7 +2,6 @@ namespace UnityEngine.Rendering.Universal.Internal;
 
 public class DepthNormalOnlyPass : ScriptableRenderPass
 {
-	[CompilerGenerated]
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
@@ -32,35 +31,26 @@ public class DepthNormalOnlyPass : ScriptableRenderPass
 	private static readonly int s_CameraDepthTextureID; //Field offset: 0x18
 	private static readonly int s_CameraNormalsTextureID; //Field offset: 0x1C
 	private static readonly int s_CameraRenderingLayersTextureID; //Field offset: 0x20
-	[CompilerGenerated]
 	private List<ShaderTagId> <shaderTagIds>k__BackingField; //Field offset: 0x60
-	[CompilerGenerated]
 	private bool <enableRenderingLayers>k__BackingField; //Field offset: 0x68
-	[CompilerGenerated]
 	private MaskSize <renderingLayersMaskSize>k__BackingField; //Field offset: 0x6C
 	private FilteringSettings m_FilteringSettings; //Field offset: 0x70
 
 	internal bool enableRenderingLayers
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		 set { } //Length: 8
 	}
 
 	internal MaskSize renderingLayersMaskSize
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		 set { } //Length: 8
 	}
 
 	internal List<ShaderTagId> shaderTagIds
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		 set { } //Length: 8
 	}
 
@@ -70,13 +60,10 @@ public class DepthNormalOnlyPass : ScriptableRenderPass
 
 	private static void ExecutePass(RasterCommandBuffer cmd, PassData passData, RendererList rendererList) { }
 
-	[CompilerGenerated]
 	internal bool get_enableRenderingLayers() { }
 
-	[CompilerGenerated]
 	internal MaskSize get_renderingLayersMaskSize() { }
 
-	[CompilerGenerated]
 	internal List<ShaderTagId> get_shaderTagIds() { }
 
 	public static GraphicsFormat GetGraphicsFormat() { }
@@ -87,13 +74,10 @@ public class DepthNormalOnlyPass : ScriptableRenderPass
 
 	internal void Render(RenderGraph renderGraph, ContextContainer frameData, in TextureHandle cameraNormalsTexture, in TextureHandle depthTexture, in TextureHandle renderingLayersTexture, uint batchLayerMask, bool setGlobalDepth, bool setGlobalNormalAndRenderingLayers, bool allowPartialPass) { }
 
-	[CompilerGenerated]
 	internal void set_enableRenderingLayers(bool value) { }
 
-	[CompilerGenerated]
 	internal void set_renderingLayersMaskSize(MaskSize value) { }
 
-	[CompilerGenerated]
 	internal void set_shaderTagIds(List<ShaderTagId> value) { }
 
 	public void Setup(RTHandle depthHandle, RTHandle normalHandle) { }

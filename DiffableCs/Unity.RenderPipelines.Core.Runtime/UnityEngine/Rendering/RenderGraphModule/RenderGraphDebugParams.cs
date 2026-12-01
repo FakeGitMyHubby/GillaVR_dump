@@ -1,8 +1,7 @@
 namespace UnityEngine.Rendering.RenderGraphModule;
 
-internal class RenderGraphDebugParams : T
+internal class RenderGraphDebugParams : IEquatable<VolumeParameter<APVLeakReductionMode>>
 {
-	[CompilerGenerated]
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
@@ -33,28 +32,20 @@ internal class RenderGraphDebugParams : T
 
 	public RenderGraphDebugParams() { }
 
-	[CompilerGenerated]
 	private bool <GetWidgetList>b__8_0() { }
 
-	[CompilerGenerated]
 	private void <GetWidgetList>b__8_1(bool value) { }
 
-	[CompilerGenerated]
 	private bool <GetWidgetList>b__8_2() { }
 
-	[CompilerGenerated]
 	private void <GetWidgetList>b__8_3(bool value) { }
 
-	[CompilerGenerated]
 	private bool <GetWidgetList>b__8_4() { }
 
-	[CompilerGenerated]
 	private void <GetWidgetList>b__8_5(bool value) { }
 
-	[CompilerGenerated]
 	private bool <GetWidgetList>b__8_6() { }
 
-	[CompilerGenerated]
 	private void <GetWidgetList>b__8_7(bool value) { }
 
 	public bool get_AreAnySettingsActive() { }

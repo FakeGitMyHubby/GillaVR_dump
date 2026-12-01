@@ -1,7 +1,5 @@
 namespace UnityEngine;
 
-[NativeHeader("Runtime/GfxDevice/ScalableBufferManager.h")]
-[StaticAccessor("ScalableBufferManager::GetInstance()", 0)]
 public static class ScalableBufferManager
 {
 

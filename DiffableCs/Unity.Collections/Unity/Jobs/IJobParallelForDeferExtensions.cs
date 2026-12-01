@@ -1,6 +1,5 @@
 namespace Unity.Jobs;
 
-[Extension]
 public static class IJobParallelForDeferExtensions
 {
 	public delegate ExecuteJobFunction
@@ -19,17 +18,13 @@ public static class IJobParallelForDeferExtensions
 
 	public static void EarlyJobInit() { }
 
-	[Extension]
-	public static JobHandle Schedule(T jobData, NativeList<U> list, int innerloopBatchCount, JobHandle dependsOn = null) { }
+	public static JobHandle Schedule(T jobData, NativeList<T> list, int innerloopBatchCount, JobHandle dependsOn = null) { }
 
-	[Extension]
 	public static JobHandle Schedule(T jobData, int* forEachCount, int innerloopBatchCount, JobHandle dependsOn = null) { }
 
-	[Extension]
 	public static JobHandle ScheduleByRef(ref T jobData, NativeList<U> list, int innerloopBatchCount, JobHandle dependsOn = null) { }
 
-	[Extension]
-	public static JobHandle ScheduleByRef(ref T jobData, int* forEachCount, int innerloopBatchCount, JobHandle dependsOn = null) { }
+	public static JobHandle ScheduleByRef(ref U jobData, int* forEachCount, int innerloopBatchCount, JobHandle dependsOn = null) { }
 
 	private static JobHandle ScheduleInternal(ref T jobData, int innerloopBatchCount, void* forEachListPtr, void* atomicSafetyHandlePtr, JobHandle dependsOn) { }
 

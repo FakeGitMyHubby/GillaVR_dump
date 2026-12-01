@@ -17,7 +17,6 @@ public class BehaviourStatisticsManager
 
 	internal BehaviourStatisticsManager() { }
 
-	[Conditional("DEBUG")]
 	internal void FinishPendingSnapshot() { }
 
 	public BehaviourStatisticsSnapshot get_CompletedSnapshot() { }

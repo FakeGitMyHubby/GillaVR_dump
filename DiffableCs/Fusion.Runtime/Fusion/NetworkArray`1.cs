@@ -1,11 +1,7 @@
 namespace Fusion;
 
-[DebuggerDisplay("Length = {Length}")]
-[DebuggerTypeProxy(typeof(DebuggerProxy))]
-[DefaultMember("Item")]
-public struct NetworkArray`1 : T, Action<NCommand>, T
+public struct NetworkArray`1 : IReadOnlyCollection<T>, T, IReadOnlyCollection<TValue>
 {
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass0_0
 	{
 		public NetworkArray<T> array; //Field offset: 0x0
@@ -16,14 +12,13 @@ public struct NetworkArray`1 : T, Action<NCommand>, T
 
 	}
 
-	public struct Enumerator : Action<MeshGenerationContext>, T, Action<ModifyUserVirtualCurrencyResult>
+	public struct Enumerator : T, IReadOnlyCollection<TKey>, T
 	{
 		private int _index; //Field offset: 0x0
 		private NetworkArray<T> _array; //Field offset: 0x0
 
 		public T Current
 		{
-			[IsReadOnly]
 			 get { } //Length: 144
 		}
 
@@ -36,7 +31,6 @@ public struct NetworkArray`1 : T, Action<NCommand>, T
 
 		public void Dispose() { }
 
-		[IsReadOnly]
 		public T get_Current() { }
 
 		public bool MoveNext() { }
@@ -60,14 +54,12 @@ public struct NetworkArray`1 : T, Action<NCommand>, T
 
 	public T Item
 	{
-		[IsReadOnly]
 		 get { } //Length: 244
 		 set { } //Length: 264
 	}
 
 	public int Length
 	{
-		[IsReadOnly]
 		 get { } //Length: 8
 	}
 
@@ -89,13 +81,10 @@ public struct NetworkArray`1 : T, Action<NCommand>, T
 
 	private void Fusion.INetworkArray.set_Item(int index, object value) { }
 
-	[IsReadOnly]
 	public T Get(int index) { }
 
-	[IsReadOnly]
 	public T get_Item(int index) { }
 
-	[IsReadOnly]
 	public int get_Length() { }
 
 	public Enumerator<T> GetEnumerator() { }
@@ -114,12 +103,10 @@ public struct NetworkArray`1 : T, Action<NCommand>, T
 
 	public T[] ToArray() { }
 
-	[IsReadOnly]
 	private string ToListString() { }
 
 	public NetworkArrayReadOnly<T> ToReadOnly() { }
 
-	[IsReadOnly]
 	public override string ToString() { }
 
 }

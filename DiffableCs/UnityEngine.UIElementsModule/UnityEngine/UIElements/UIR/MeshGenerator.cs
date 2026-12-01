@@ -1,6 +1,6 @@
 namespace UnityEngine.UIElements.UIR;
 
-internal class MeshGenerator : T, TValue
+internal class MeshGenerator : T, IEnumerator<Record<TValue>>
 {
 	public struct BackgroundRepeatInstance
 	{
@@ -129,9 +129,7 @@ internal class MeshGenerator : T, TValue
 	private NativePagedList<BackgroundRepeatInstance> m_BackgroundRepeatInstanceList; //Field offset: 0x20
 	private GCHandlePool m_GCHandlePool; //Field offset: 0x28
 	private NativeArray<TessellationJobParameters> m_JobParameters; //Field offset: 0x30
-	[CompilerGenerated]
 	private VisualElement <currentElement>k__BackingField; //Field offset: 0x40
-	[CompilerGenerated]
 	private TextJobSystem <textJobSystem>k__BackingField; //Field offset: 0x48
 	private TextInfo m_TextInfo; //Field offset: 0x50
 	private TextGenerationSettings m_Settings; //Field offset: 0x58
@@ -142,28 +140,22 @@ internal class MeshGenerator : T, TValue
 	private List<GlyphRenderMode> m_RenderModes; //Field offset: 0x80
 	private MeshGenerationCallback m_OnMeshGenerationDelegate; //Field offset: 0x88
 	private List<TessellationJobParameters> m_TesselationJobParameters; //Field offset: 0x90
-	[CompilerGenerated]
 	private bool <disposed>k__BackingField; //Field offset: 0x98
 
 	public VisualElement currentElement
 	{
-		[CompilerGenerated]
 		 set { } //Length: 8
 	}
 
 	internal bool disposed
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		private set { } //Length: 8
 	}
 
 	public TextJobSystem textJobSystem
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		 set { } //Length: 8
 	}
 
@@ -195,10 +187,8 @@ internal class MeshGenerator : T, TValue
 
 	public void DrawText(List<NativeSlice<Vertex>> vertices, List<NativeSlice<ushort>> indices, List<Material> materials, List<GlyphRenderMode> renderModes) { }
 
-	[CompilerGenerated]
 	internal bool get_disposed() { }
 
-	[CompilerGenerated]
 	public TextJobSystem get_textJobSystem() { }
 
 	public static void GetVisualElementRadii(VisualElement ve, out Vector2 topLeft, out Vector2 bottomLeft, out Vector2 topRight, out Vector2 bottomRight) { }
@@ -209,13 +199,10 @@ internal class MeshGenerator : T, TValue
 
 	public void ScheduleJobs(MeshGenerationContext mgc) { }
 
-	[CompilerGenerated]
 	public void set_currentElement(VisualElement value) { }
 
-	[CompilerGenerated]
 	private void set_disposed(bool value) { }
 
-	[CompilerGenerated]
 	public void set_textJobSystem(TextJobSystem value) { }
 
 	private void StampRectangleWithSubRect(RectangleParams rectParams, Rect targetRect, Rect totalRect, Rect targetUV, ref NativePagedList<BackgroundRepeatInstance> backgroundRepeatInstanceList) { }

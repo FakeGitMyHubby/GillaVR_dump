@@ -1,12 +1,9 @@
 namespace UnityEngine.XR.OpenXR;
 
-internal class OpenXRApiVersion : T, IComparable<FixedList128Bytes<T>>
+internal class OpenXRApiVersion : List<ShaderTagId>, T
 {
-	[SerializeField]
 	private ushort m_major; //Field offset: 0x10
-	[SerializeField]
 	private ushort m_minor; //Field offset: 0x12
-	[SerializeField]
 	private uint m_patch; //Field offset: 0x14
 
 	internal static OpenXRApiVersion Current

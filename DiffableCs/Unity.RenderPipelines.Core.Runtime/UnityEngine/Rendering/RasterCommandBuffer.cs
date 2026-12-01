@@ -1,6 +1,6 @@
 namespace UnityEngine.Rendering;
 
-public class RasterCommandBuffer : BaseCommandBuffer, T, T7
+public class RasterCommandBuffer : BaseCommandBuffer, IEquatable<TValue>, T
 {
 
 	internal RasterCommandBuffer(CommandBuffer wrapped, RenderGraphPass executingPass, bool isAsync) { }

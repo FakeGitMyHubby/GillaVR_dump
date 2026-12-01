@@ -1,7 +1,5 @@
 namespace TMPro;
 
-[RequireComponent(typeof(CanvasRenderer))]
-[TMPHelpURL("index")]
 public class TMP_SelectionCaret : MaskableGraphic
 {
 

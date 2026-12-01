@@ -1,6 +1,5 @@
 namespace System.Diagnostics;
 
-[SwitchLevel(typeof(bool))]
 public class BooleanSwitch : Switch
 {
 

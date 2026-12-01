@@ -1,7 +1,6 @@
 namespace Fusion;
 
-[IsReadOnly]
-public struct MetaConstant25 : IEnumerable<CultureInfo>
+public struct MetaConstant25 : T
 {
 
 	public int ExpectedSize

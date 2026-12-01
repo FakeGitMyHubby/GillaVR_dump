@@ -1,6 +1,5 @@
 namespace System.Xml.Schema;
 
-[DefaultMember("Item")]
 public class XmlSchemaObjectCollection : CollectionBase
 {
 	private XmlSchemaObject parent; //Field offset: 0x18

@@ -1,6 +1,5 @@
 namespace System.Linq.Expressions.Interpreter;
 
-[IsReadOnly]
 internal struct RuntimeLabel
 {
 	public readonly int Index; //Field offset: 0x0

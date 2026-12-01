@@ -1,6 +1,5 @@
 namespace System.Security.Cryptography;
 
-[ComVisible(True)]
 public class SHA512Managed : SHA512
 {
 	private static readonly ulong[] _K; //Field offset: 0x0

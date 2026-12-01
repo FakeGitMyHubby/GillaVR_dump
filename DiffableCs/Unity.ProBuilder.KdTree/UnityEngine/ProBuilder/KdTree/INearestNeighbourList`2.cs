@@ -13,15 +13,15 @@ internal interface INearestNeighbourList`2
 		 get { } //Length: 0
 	}
 
-	public bool Add(TItem item, TDistance distance) { }
+	public bool Add(TValue item, T distance) { }
 
 	public int get_Count() { }
 
 	public int get_MaxCapacity() { }
 
-	public TItem GetFurtherest() { }
+	public TValue GetFurtherest() { }
 
-	public TItem RemoveFurtherest() { }
+	public TValue RemoveFurtherest() { }
 
 }
 

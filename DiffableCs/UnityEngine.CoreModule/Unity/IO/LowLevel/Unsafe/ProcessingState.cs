@@ -1,6 +1,5 @@
 namespace Unity.IO.LowLevel.Unsafe;
 
-[NativeHeader("Runtime/File/AsyncReadManagerMetrics.h")]
 public enum ProcessingState : int
 {
 	Unknown = null,

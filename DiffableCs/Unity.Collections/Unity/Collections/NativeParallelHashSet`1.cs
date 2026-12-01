@@ -1,12 +1,8 @@
 namespace Unity.Collections;
 
-[DebuggerTypeProxy(typeof(NativeParallelHashSetDebuggerTypeProxy`1))]
-[GenerateTestsForBurstCompatibility(GenericTypeArguments = new IL2CPP_TYPE_IL2CPP_TYPE_INDEX[] {typeof(int)})]
-public struct NativeParallelHashSet`1 : T, Func<TSource, IEnumerable<TResult>>, T, Func<TSource, TResult>
+public struct NativeParallelHashSet`1 : List<ValueTuple<Along, int>>, T, List<ValueTuple<Source, Side>>, T
 {
-	[NativeContainer]
-	[NativeContainerIsReadOnly]
-	public struct Enumerator : T, Func<TValue, bool>, T
+	public struct Enumerator : List<ValueTuple<Vector3, float>>, T, List<ValueTuple<Vector3, float>>
 	{
 		internal UnsafeParallelHashMapDataEnumerator m_Enumerator; //Field offset: 0x0
 
@@ -32,13 +28,11 @@ public struct NativeParallelHashSet`1 : T, Func<TSource, IEnumerable<TResult>>, 
 
 	}
 
-	[NativeContainer]
-	[NativeContainerIsReadOnly]
-	public struct Enumerator : Func<TSource, bool>, T, Func<TSource, TMiddle>
+	public struct Enumerator : T, List<ValueTuple<Volume, float>>, T
 	{
 		internal UnsafeParallelHashMapDataEnumerator m_Enumerator; //Field offset: 0x0
 
-		public T Current
+		public TValue Current
 		{
 			 get { } //Length: 104
 		}
@@ -50,7 +44,7 @@ public struct NativeParallelHashSet`1 : T, Func<TSource, IEnumerable<TResult>>, 
 
 		public void Dispose() { }
 
-		public T get_Current() { }
+		public TValue get_Current() { }
 
 		public bool MoveNext() { }
 
@@ -60,28 +54,24 @@ public struct NativeParallelHashSet`1 : T, Func<TSource, IEnumerable<TResult>>, 
 
 	}
 
-	[GenerateTestsForBurstCompatibility(GenericTypeArguments = new IL2CPP_TYPE_IL2CPP_TYPE_INDEX[] {typeof(int)})]
-	[NativeContainerIsAtomicWriteOnly]
 	public struct ParallelWriter
 	{
-		internal ParallelWriter<T, bool> m_Data; //Field offset: 0x0
+		internal ParallelWriter<TKey, bool> m_Data; //Field offset: 0x0
 
 		public int Capacity
 		{
-			[IsReadOnly]
 			 get { } //Length: 88
 		}
 
-		public bool Add(T item) { }
+		public bool Add(TKey item) { }
 
-		public bool Add(T item, int threadIndexOverride) { }
+		public bool Add(TKey item, int threadIndexOverride) { }
 
-		[IsReadOnly]
 		public int get_Capacity() { }
 
-		public bool TryAdd(T item) { }
+		public bool TryAdd(TKey item) { }
 
-		public bool TryAdd(T item, int threadIndexOverride) { }
+		public bool TryAdd(TKey item, int threadIndexOverride) { }
 
 	}
 
@@ -90,21 +80,18 @@ public struct NativeParallelHashSet`1 : T, Func<TSource, IEnumerable<TResult>>, 
 
 	public int Capacity
 	{
-		[IsReadOnly]
 		 get { } //Length: 88
 		 set { } //Length: 72
 	}
 
 	public bool IsCreated
 	{
-		[IsReadOnly]
-		 get { } //Length: 84
+		 get { } //Length: 56
 	}
 
 	public bool IsEmpty
 	{
-		[IsReadOnly]
-		 get { } //Length: 192
+		 get { } //Length: 176
 	}
 
 	public NativeParallelHashSet`1(int capacity, AllocatorHandle allocator) { }
@@ -125,13 +112,10 @@ public struct NativeParallelHashSet`1 : T, Func<TSource, IEnumerable<TResult>>, 
 
 	public void Dispose() { }
 
-	[IsReadOnly]
 	public int get_Capacity() { }
 
-	[IsReadOnly]
 	public bool get_IsCreated() { }
 
-	[IsReadOnly]
 	public bool get_IsEmpty() { }
 
 	public Enumerator<T> GetEnumerator() { }

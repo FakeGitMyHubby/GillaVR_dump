@@ -1,6 +1,6 @@
 namespace Photon.Voice;
 
-public interface IEncoder : T
+public interface IEncoder : PlayFabRequestEvent<AuthenticateCustomIdRequest>
 {
 
 	public string Error
@@ -19,7 +19,7 @@ public interface IEncoder : T
 
 	public string get_Error() { }
 
-	public I GetPlatformAPI() { }
+	public T GetPlatformAPI() { }
 
 	public void set_Output(Action<ArraySegment<byte>, FrameFlags> value) { }
 

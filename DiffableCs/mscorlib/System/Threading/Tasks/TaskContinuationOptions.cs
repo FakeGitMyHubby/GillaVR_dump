@@ -1,6 +1,5 @@
 namespace System.Threading.Tasks;
 
-[Flags]
 public enum TaskContinuationOptions : int
 {
 	None = null,

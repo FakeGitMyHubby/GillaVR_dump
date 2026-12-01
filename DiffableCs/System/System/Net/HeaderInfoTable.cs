@@ -1,6 +1,5 @@
 namespace System.Net;
 
-[DefaultMember("Item")]
 internal class HeaderInfoTable
 {
 	private static Hashtable HeaderHashTable; //Field offset: 0x0

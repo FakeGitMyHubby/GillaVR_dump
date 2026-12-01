@@ -1,7 +1,5 @@
 namespace UnityEngine;
 
-[AttributeUsage(64, AllowMultiple = True)]
-[RequiredByNativeCode]
 public sealed class ContextMenu : Attribute
 {
 	public readonly string menuItem; //Field offset: 0x10

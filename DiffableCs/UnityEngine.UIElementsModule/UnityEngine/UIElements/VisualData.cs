@@ -1,6 +1,6 @@
 namespace UnityEngine.UIElements;
 
-internal struct VisualData : T2, T
+internal struct VisualData : IEnumerator<T>, T
 {
 	public Color backgroundColor; //Field offset: 0x0
 	public Color borderBottomColor; //Field offset: 0x10

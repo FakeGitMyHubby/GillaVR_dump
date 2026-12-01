@@ -1,6 +1,6 @@
 namespace System.Linq.Expressions;
 
-internal sealed class InstanceMethodCallExpression2 : InstanceMethodCallExpression, ICollection<NetSyncSession>
+internal sealed class InstanceMethodCallExpression2 : InstanceMethodCallExpression, T
 {
 	private object _arg0; //Field offset: 0x20
 	private readonly Expression _arg1; //Field offset: 0x28

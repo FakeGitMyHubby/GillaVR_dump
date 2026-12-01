@@ -1,6 +1,6 @@
 namespace UnityEngine.Rendering;
 
-internal struct GPUArchetypeManager : T
+internal struct GPUArchetypeManager : List<LensFlareCompInfo>
 {
 	public const int kMaxComponentsCount = null; //Field offset: 0x0
 	public const int kGPUArchetypeBits = null; //Field offset: 0x0

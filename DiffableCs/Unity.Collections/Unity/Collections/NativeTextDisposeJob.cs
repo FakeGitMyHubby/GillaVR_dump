@@ -1,7 +1,6 @@
 namespace Unity.Collections;
 
-[BurstCompile]
-internal struct NativeTextDisposeJob : T
+internal struct NativeTextDisposeJob : List<DelaunayTriangle>
 {
 	public NativeTextDispose Data; //Field offset: 0x0
 

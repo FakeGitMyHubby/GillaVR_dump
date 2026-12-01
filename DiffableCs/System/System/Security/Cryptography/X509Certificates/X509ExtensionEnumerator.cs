@@ -1,6 +1,6 @@
 namespace System.Security.Cryptography.X509Certificates;
 
-public sealed class X509ExtensionEnumerator : T2
+public sealed class X509ExtensionEnumerator : IEqualityComparer<JToken>
 {
 	private IEnumerator enumerator; //Field offset: 0x10
 

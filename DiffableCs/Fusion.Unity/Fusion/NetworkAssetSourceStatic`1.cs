@@ -2,7 +2,6 @@ namespace Fusion;
 
 public class NetworkAssetSourceStatic`1
 {
-	[FormerlySerializedAs("Prefab")]
 	public T Object; //Field offset: 0x0
 
 	public string Description
@@ -15,7 +14,6 @@ public class NetworkAssetSourceStatic`1
 		 get { } //Length: 8
 	}
 
-	[Obsolete("Use Object instead")]
 	public T Prefab
 	{
 		 get { } //Length: 8

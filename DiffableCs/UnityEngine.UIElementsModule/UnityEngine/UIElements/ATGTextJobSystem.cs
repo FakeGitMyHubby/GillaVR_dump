@@ -2,10 +2,9 @@ namespace UnityEngine.UIElements;
 
 internal class ATGTextJobSystem
 {
-	private struct ConvertToUIRVertexJobData : T2
+	private struct ConvertToUIRVertexJobData : IEnumerator<TElement>
 	{
 		public GCHandle managedJobDataHandle; //Field offset: 0x0
-		[ReadOnly]
 		public TempMeshAllocator alloc; //Field offset: 0x8
 
 		public void Execute(int index) { }
@@ -15,7 +14,6 @@ internal class ATGTextJobSystem
 	private struct GenerateTextJobData : T
 	{
 		public GCHandle managedJobDataHandle; //Field offset: 0x0
-		[ReadOnly]
 		public TempMeshAllocator alloc; //Field offset: 0x8
 
 		public void Execute(int index) { }
@@ -44,7 +42,7 @@ internal class ATGTextJobSystem
 
 	}
 
-	private struct PrepareShapingJob : T2
+	private struct PrepareShapingJob : IEnumerator<T>
 	{
 		public GCHandle managedJobDataHandle; //Field offset: 0x0
 

@@ -1,15 +1,12 @@
 namespace UnityEngine.UIElements;
 
-public interface IRuntimePanel : T2, T
+public interface IRuntimePanel : IEnumerator<S>, T
 {
-	[CompilerGenerated]
 	private static CodeStrippingSafeUIElementsRuntimeUtility <uIElementsRuntimeUtility>k__BackingField; //Field offset: 0x0
 
 	internal event Action destroyed
 	{
-		[CompilerGenerated]
 		 add { } //Length: 0
-		[CompilerGenerated]
 		 remove { } //Length: 0
 	}
 
@@ -61,9 +58,7 @@ public interface IRuntimePanel : T2, T
 
 	internal static CodeStrippingSafeUIElementsRuntimeUtility uIElementsRuntimeUtility
 	{
-		[CompilerGenerated]
 		 get { } //Length: 72
-		[CompilerGenerated]
 		 set { } //Length: 88
 	}
 
@@ -72,7 +67,6 @@ public interface IRuntimePanel : T2, T
 		 get { } //Length: 0
 	}
 
-	[CompilerGenerated]
 	internal void add_destroyed(Action value) { }
 
 	internal void Blur() { }
@@ -99,7 +93,6 @@ public interface IRuntimePanel : T2, T
 
 	internal int get_targetDisplay() { }
 
-	[CompilerGenerated]
 	internal static CodeStrippingSafeUIElementsRuntimeUtility get_uIElementsRuntimeUtility() { }
 
 	internal IEventHandler get_visualTree_as_IEventHandler() { }
@@ -114,7 +107,6 @@ public interface IRuntimePanel : T2, T
 
 	internal void RegisterRootFocusCallback(Action callback) { }
 
-	[CompilerGenerated]
 	internal void remove_destroyed(Action value) { }
 
 	internal bool ScreenToPanel(Vector2 screenPosition, Vector2 screenDelta, out Vector3 panelPosition, bool allowOutside = null) { }
@@ -135,7 +127,6 @@ public interface IRuntimePanel : T2, T
 
 	public void set_selectableGameObject(GameObject value) { }
 
-	[CompilerGenerated]
 	internal static void set_uIElementsRuntimeUtility(CodeStrippingSafeUIElementsRuntimeUtility value) { }
 
 	internal void SetTopElementUnderPointer(int pointerId, IEventHandler element, Vector2 position) { }

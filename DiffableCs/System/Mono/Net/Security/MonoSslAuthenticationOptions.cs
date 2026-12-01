@@ -2,7 +2,6 @@ namespace Mono.Net.Security;
 
 internal abstract class MonoSslAuthenticationOptions
 {
-	[CompilerGenerated]
 	private ServerCertSelectionCallback <ServerCertSelectionDelegate>k__BackingField; //Field offset: 0x10
 
 	public abstract X509RevocationMode CertificateRevocationCheckMode
@@ -41,7 +40,6 @@ internal abstract class MonoSslAuthenticationOptions
 
 	internal ServerCertSelectionCallback ServerCertSelectionDelegate
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
 	}
 
@@ -66,7 +64,6 @@ internal abstract class MonoSslAuthenticationOptions
 
 	public abstract X509Certificate get_ServerCertificate() { }
 
-	[CompilerGenerated]
 	internal ServerCertSelectionCallback get_ServerCertSelectionDelegate() { }
 
 	public abstract bool get_ServerMode() { }

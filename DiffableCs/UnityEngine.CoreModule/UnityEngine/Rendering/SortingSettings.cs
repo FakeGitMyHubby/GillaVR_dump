@@ -1,6 +1,6 @@
 namespace UnityEngine.Rendering;
 
-public struct SortingSettings : T
+public struct SortingSettings : KeyValuePair<T[][], object>
 {
 	private Matrix4x4 m_WorldToCameraMatrix; //Field offset: 0x0
 	private Vector3 m_CameraPosition; //Field offset: 0x40

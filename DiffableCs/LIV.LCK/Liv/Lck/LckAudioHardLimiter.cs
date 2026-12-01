@@ -1,6 +1,6 @@
 namespace Liv.Lck;
 
-internal class LckAudioHardLimiter : T
+internal class LckAudioHardLimiter : List<TMP_Text>
 {
 	private readonly float _threshold; //Field offset: 0x10
 	private readonly float _ratio; //Field offset: 0x14

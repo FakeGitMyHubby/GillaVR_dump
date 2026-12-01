@@ -1,6 +1,5 @@
 namespace System.Xml.Serialization;
 
-[DefaultMember("Item")]
 public class XmlAnyElementAttributes : CollectionBase
 {
 

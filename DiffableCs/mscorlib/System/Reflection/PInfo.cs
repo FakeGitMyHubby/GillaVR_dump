@@ -1,6 +1,5 @@
 namespace System.Reflection;
 
-[Flags]
 internal enum PInfo : int
 {
 	Attributes = null,

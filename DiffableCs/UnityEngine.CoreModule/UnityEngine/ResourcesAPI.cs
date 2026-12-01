@@ -3,7 +3,6 @@ namespace UnityEngine;
 public class ResourcesAPI
 {
 	private static ResourcesAPI s_DefaultAPI; //Field offset: 0x0
-	[CompilerGenerated]
 	private static ResourcesAPI <overrideAPI>k__BackingField; //Field offset: 0x8
 
 	internal static ResourcesAPI ActiveAPI
@@ -13,7 +12,6 @@ public class ResourcesAPI
 
 	public static ResourcesAPI overrideAPI
 	{
-		[CompilerGenerated]
 		 get { } //Length: 88
 	}
 
@@ -27,7 +25,6 @@ public class ResourcesAPI
 
 	internal static ResourcesAPI get_ActiveAPI() { }
 
-	[CompilerGenerated]
 	public static ResourcesAPI get_overrideAPI() { }
 
 	protected internal virtual Object Load(string path, Type systemTypeInstance) { }

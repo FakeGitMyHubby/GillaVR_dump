@@ -1,6 +1,5 @@
 //Type is in global namespace
 
-[CompilerGenerated]
 internal sealed class <PrivateImplementationDetails>
 {
 	private struct __StaticArrayInitTypeSize=10
@@ -63,7 +62,6 @@ internal sealed class <PrivateImplementationDetails>
 
 	}
 
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass21_0
 	{
 		public LocalCertificateSelectionCallback callback; //Field offset: 0x10

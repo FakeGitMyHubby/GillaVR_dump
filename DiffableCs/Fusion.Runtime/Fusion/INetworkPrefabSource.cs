@@ -1,6 +1,6 @@
 namespace Fusion;
 
-public interface INetworkPrefabSource : T
+public interface INetworkPrefabSource : IStyleValue<Font>
 {
 
 	public NetworkObjectGuid AssetGuid

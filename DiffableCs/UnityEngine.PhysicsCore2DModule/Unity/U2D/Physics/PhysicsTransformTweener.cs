@@ -1,12 +1,9 @@
 namespace Unity.U2D.Physics;
 
-[IsReadOnly]
 internal struct PhysicsTransformTweener
 {
-	[IsReadOnly]
-	public struct JointThresholdCallbackTargets : IEquatable<T>
+	public struct JointThresholdCallbackTargets : T
 	{
-		[IsReadOnly]
 		public struct ContactEndTarget
 		{
 			private readonly ContactEndEvent m_EndEvent; //Field offset: 0x0
@@ -49,18 +46,14 @@ internal struct PhysicsTransformTweener
 
 	private static TransformAccessArray[] s_WorldTransformAccessArrays; //Field offset: 0x0
 
-	[RequiredByNativeCode]
 	private static void CreateWorldTransformAccessArray(PhysicsWorld world, int capacity, int desiredJobCount) { }
 
-	[RequiredByNativeCode]
 	private static void DestroyWorldTransformAccessArray(PhysicsWorld world) { }
 
 	internal static TransformAccessArray GetWorldTransformAccessArray(PhysicsWorld world) { }
 
-	[RequiredByNativeCode]
 	private static void WriteTransformTweens(bool syncInterpolation, PhysicsWorld world, float interpolationTime, float extrapolationTime, TransformWriteMode transformWriteMode, TransformTweenMode transformTweenMode, TransformPlane transformPlane, TransformPlaneCustom transformPlaneCustom, PhysicsBuffer transformWriteTweensBuffer) { }
 
-	[RequiredByNativeCode]
 	private static void WriteTransformTweensCustom(object transformWriteCallbackTarget, PhysicsWorld world, float interpolationTime, float extrapolationTime, TransformWriteMode transformWriteMode, TransformPlane transformPlane, TransformPlaneCustom transformPlaneCustom, PhysicsBuffer transformWriteTweensBuffer) { }
 
 	private static void WriteTransformTweensTask(bool syncInterpolation, float interpolationTime, float extrapolationTime, TransformWriteMode transformWriteMode, TransformPlane transformPlane, ref TransformPlaneCustom transformPlaneCustom, ref NativeArray<TransformWriteTween> transformWriteTweens) { }

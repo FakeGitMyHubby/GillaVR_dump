@@ -1,7 +1,5 @@
 namespace UnityEngine.UIElements.Unmanaged;
 
-[DefaultMember("Item")]
-[IsReadOnly]
 internal struct UnmanagedRefCountedList`1
 {
 	private struct Data
@@ -9,9 +7,7 @@ internal struct UnmanagedRefCountedList`1
 		public int Capacity; //Field offset: 0x0
 		public int NextFreeIndex; //Field offset: 0x4
 		public int ComponentCount; //Field offset: 0x8
-		[NativeDisableUnsafePtrRestriction]
 		public int* Versions; //Field offset: 0x10
-		[NativeDisableUnsafePtrRestriction]
 		public ComponentDataStore* Components; //Field offset: 0x18
 
 	}
@@ -20,7 +16,7 @@ internal struct UnmanagedRefCountedList`1
 	{
 		public int Size; //Field offset: 0x0
 		public int RefCount; //Field offset: 0x0
-		public T Items; //Field offset: 0x0
+		public TOther Items; //Field offset: 0x0
 
 	}
 
@@ -63,7 +59,7 @@ internal struct UnmanagedRefCountedList`1
 
 	internal UnmanagedRefCountedList`1(int size) { }
 
-	public void CopyTo(ref List<TOther> other, Func<T, TOther> convert) { }
+	public void CopyTo(ref List<T4> other, Func<T, T4> convert) { }
 
 	public override bool Equals(object obj) { }
 
@@ -91,7 +87,7 @@ internal struct UnmanagedRefCountedList`1
 
 	public static bool op_Inequality(UnmanagedRefCountedList<T> a, UnmanagedRefCountedList<T> b) { }
 
-	public List<TOther> ToList(Func<T, TOther> convert) { }
+	public List<T3> ToList(Func<T, T3> convert) { }
 
 	public ReadOnlySpan<T> ToReadOnlySpan() { }
 

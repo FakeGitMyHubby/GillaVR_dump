@@ -2,8 +2,7 @@ namespace System.Net;
 
 internal class ChunkedInputStream : RequestStream
 {
-	[CompilerGenerated]
-	private struct <ProcessReadAsync>d__2 : T4
+	private struct <ProcessReadAsync>d__2 : T
 	{
 		public int <>1__state; //Field offset: 0x0
 		public AsyncTaskMethodBuilder<int> <>t__builder; //Field offset: 0x8
@@ -16,7 +15,6 @@ internal class ChunkedInputStream : RequestStream
 
 		private void MoveNext() { }
 
-		[DebuggerHidden]
 		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}

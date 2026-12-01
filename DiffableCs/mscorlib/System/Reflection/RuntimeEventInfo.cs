@@ -1,6 +1,6 @@
 namespace System.Reflection;
 
-internal sealed class RuntimeEventInfo : EventInfo, TSource
+internal sealed class RuntimeEventInfo : EventInfo, IElementReaderWriter<V>
 {
 	private nint klass; //Field offset: 0x18
 	private nint handle; //Field offset: 0x20

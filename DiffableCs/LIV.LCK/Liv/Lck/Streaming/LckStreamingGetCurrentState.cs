@@ -2,8 +2,7 @@ namespace Liv.Lck.Streaming;
 
 public class LckStreamingGetCurrentState : LckStreamingBaseState
 {
-	[CompilerGenerated]
-	private struct <CheckServiceStatus>d__2 : IComparable<Specificity>
+	private struct <CheckServiceStatus>d__2 : T
 	{
 		public int <>1__state; //Field offset: 0x0
 		public AsyncTaskMethodBuilder <>t__builder; //Field offset: 0x8
@@ -14,7 +13,6 @@ public class LckStreamingGetCurrentState : LckStreamingBaseState
 
 		private void MoveNext() { }
 
-		[DebuggerHidden]
 		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
@@ -24,7 +22,6 @@ public class LckStreamingGetCurrentState : LckStreamingBaseState
 
 	public override void EnterState(LckStreamingController controller) { }
 
-	[AsyncStateMachine(typeof(<GetCurrentState>d__1))]
 	private Task GetCurrentState(LckStreamingController controller, CancellationToken cancellationToken) { }
 
 }

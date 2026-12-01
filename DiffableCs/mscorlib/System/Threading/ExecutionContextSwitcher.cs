@@ -7,11 +7,8 @@ internal struct ExecutionContextSwitcher
 	internal object hecsw; //Field offset: 0x10
 	internal Thread thread; //Field offset: 0x18
 
-	[ReliabilityContract(3, 1)]
 	internal void Undo() { }
 
-	[HandleProcessCorruptedStateExceptions]
-	[ReliabilityContract(3, 1)]
 	internal bool UndoNoThrow() { }
 
 }

@@ -1,8 +1,5 @@
 namespace Fusion;
 
-[IsByRefLike]
-[IsReadOnly]
-[Obsolete("Types with embedded references are not supported in this version of your compiler.", True)]
 public struct NetworkBehaviourBufferInterpolator
 {
 	public readonly NetworkBehaviour Behaviour; //Field offset: 0x0
@@ -17,10 +14,8 @@ public struct NetworkBehaviourBufferInterpolator
 
 	public float Angle(PropertyReader<Angle> property) { }
 
-	[Obsolete("Use NetworkBool instead. It is strongly recommended to use NetworkBool instead of bool. For interpolating a bool Select can be used if necessary.", False)]
 	public bool Bool(PropertyReader<bool> property) { }
 
-	[Obsolete("Use NetworkBool instead. It is strongly recommended to use NetworkBool instead of bool. For interpolating a bool Select can be used if necessary.", False)]
 	public bool Bool(string property) { }
 
 	public float Float(string property) { }

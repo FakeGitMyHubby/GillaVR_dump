@@ -1,6 +1,6 @@
 namespace UnityEngine;
 
-public interface ILogger : T
+public interface ILogger : JobParallelForBatchProducer<GetVisibleNonProcessedTreeInstancesJob>
 {
 
 	public bool logEnabled
@@ -11,6 +11,7 @@ public interface ILogger : T
 	public ILogHandler logHandler
 	{
 		 get { } //Length: 0
+		 set { } //Length: 0
 	}
 
 	public bool get_logEnabled() { }
@@ -26,6 +27,8 @@ public interface ILogger : T
 	public void LogError(string tag, object message) { }
 
 	public void LogFormat(LogType logType, string format, object[] args) { }
+
+	public void set_logHandler(ILogHandler value) { }
 
 }
 

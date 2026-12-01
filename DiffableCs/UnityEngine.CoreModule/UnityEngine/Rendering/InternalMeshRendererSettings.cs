@@ -1,6 +1,5 @@
 namespace UnityEngine.Rendering;
 
-[UsedByNativeCode]
 internal struct InternalMeshRendererSettings
 {
 	public static readonly InternalMeshRendererSettings Default; //Field offset: 0x0

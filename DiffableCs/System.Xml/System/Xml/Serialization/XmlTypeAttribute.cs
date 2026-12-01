@@ -1,6 +1,5 @@
 namespace System.Xml.Serialization;
 
-[AttributeUsage(1052)]
 public class XmlTypeAttribute : Attribute
 {
 	private bool includeInSchema; //Field offset: 0x10

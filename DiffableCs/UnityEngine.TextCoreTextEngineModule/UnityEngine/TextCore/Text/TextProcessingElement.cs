@@ -1,6 +1,5 @@
 namespace UnityEngine.TextCore.Text;
 
-[DebuggerDisplay("Unicode ({unicode})  '{(char)unicode}'")]
 internal struct TextProcessingElement
 {
 	public TextProcessingElementType elementType; //Field offset: 0x0

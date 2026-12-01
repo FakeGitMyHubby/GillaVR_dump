@@ -1,6 +1,6 @@
 namespace System.Collections.Generic;
 
-internal sealed class ShortEnumEqualityComparer`1 : T
+internal sealed class ShortEnumEqualityComparer`1 : IEnumerable<JsonConverter>
 {
 
 	public ShortEnumEqualityComparer`1() { }

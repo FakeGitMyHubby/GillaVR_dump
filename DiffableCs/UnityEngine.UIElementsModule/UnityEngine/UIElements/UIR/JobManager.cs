@@ -6,14 +6,11 @@ internal class JobManager : T
 	private NativePagedList<ConvertMeshJobData> m_ConvertMeshJobs; //Field offset: 0x18
 	private NativePagedList<CopyMeshJobData> m_CopyMeshJobs; //Field offset: 0x20
 	private JobMerger m_JobMerger; //Field offset: 0x28
-	[CompilerGenerated]
 	private bool <disposed>k__BackingField; //Field offset: 0x30
 
 	protected bool disposed
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		private set { } //Length: 8
 	}
 
@@ -35,10 +32,8 @@ internal class JobManager : T
 
 	protected void Dispose(bool disposing) { }
 
-	[CompilerGenerated]
 	protected bool get_disposed() { }
 
-	[CompilerGenerated]
 	private void set_disposed(bool value) { }
 
 }

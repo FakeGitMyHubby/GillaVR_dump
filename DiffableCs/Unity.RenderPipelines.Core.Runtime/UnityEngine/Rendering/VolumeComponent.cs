@@ -2,7 +2,7 @@ namespace UnityEngine.Rendering;
 
 public class VolumeComponent : ScriptableObject
 {
-	private struct ActiveComparer : T9
+	private struct ActiveComparer : T
 	{
 
 		public int Compare(Vector2 a, Vector2 b) { }
@@ -18,17 +18,13 @@ public class VolumeComponent : ScriptableObject
 	}
 
 	public bool active; //Field offset: 0x18
-	[CompilerGenerated]
 	private string <displayName>k__BackingField; //Field offset: 0x20
 	internal VolumeParameter[] parameterList; //Field offset: 0x28
 	private ReadOnlyCollection<VolumeParameter> m_ParameterReadOnlyCollection; //Field offset: 0x30
 
-	[Obsolete("Use DisplayInfo attribute to define a display name instead. #from(6000.3)", False)]
 	public string displayName
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		protected set { } //Length: 8
 	}
 
@@ -43,7 +39,6 @@ public class VolumeComponent : ScriptableObject
 
 	internal static void FindParameters(object o, List<VolumeParameter> parameters, Func<FieldInfo, bool> filter = null) { }
 
-	[CompilerGenerated]
 	public string get_displayName() { }
 
 	public ReadOnlyCollection<VolumeParameter> get_parameters() { }
@@ -60,7 +55,6 @@ public class VolumeComponent : ScriptableObject
 
 	public void Release() { }
 
-	[CompilerGenerated]
 	protected void set_displayName(string value) { }
 
 	public void SetAllOverridesTo(bool state) { }

@@ -1,6 +1,5 @@
 namespace System.Xml.Serialization;
 
-[DefaultMember("Item")]
 public class XmlMembersMapping : XmlMapping
 {
 	private bool _hasWrapperElement; //Field offset: 0x48

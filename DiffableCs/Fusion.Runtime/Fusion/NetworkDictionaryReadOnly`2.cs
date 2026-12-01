@@ -1,8 +1,5 @@
 namespace Fusion;
 
-[IsByRefLike]
-[IsReadOnly]
-[Obsolete("Types with embedded references are not supported in this version of your compiler.", True)]
 public struct NetworkDictionaryReadOnly`2
 {
 	private const int INVALID_ENTRY = null; //Field offset: 0x0

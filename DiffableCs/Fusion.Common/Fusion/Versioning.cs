@@ -1,6 +1,5 @@
 namespace Fusion;
 
-[Extension]
 public static class Versioning
 {
 	public static readonly Version InvalidVersion; //Field offset: 0x0
@@ -16,7 +15,6 @@ public static class Versioning
 
 	public static Version get_GetCurrentVersion() { }
 
-	[Extension]
 	public static Version ShortVersion(Version version) { }
 
 }

@@ -1,12 +1,9 @@
 namespace System.Linq.Expressions;
 
-[DebuggerTypeProxy(typeof(MethodCallExpressionProxy))]
-public class MethodCallExpression : Expression, ICollection<TValue>
+public class MethodCallExpression : Expression, T
 {
-	[CompilerGenerated]
 	private readonly MethodInfo <Method>k__BackingField; //Field offset: 0x10
 
-	[ExcludeFromCodeCoverage]
 	public virtual int ArgumentCount
 	{
 		 get { } //Length: 40
@@ -14,7 +11,6 @@ public class MethodCallExpression : Expression, ICollection<TValue>
 
 	public MethodInfo Method
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
 	}
 
@@ -39,7 +35,6 @@ public class MethodCallExpression : Expression, ICollection<TValue>
 
 	public virtual int get_ArgumentCount() { }
 
-	[CompilerGenerated]
 	public MethodInfo get_Method() { }
 
 	public sealed override ExpressionType get_NodeType() { }
@@ -48,12 +43,10 @@ public class MethodCallExpression : Expression, ICollection<TValue>
 
 	public sealed override Type get_Type() { }
 
-	[ExcludeFromCodeCoverage]
 	public virtual Expression GetArgument(int index) { }
 
 	internal virtual Expression GetInstance() { }
 
-	[ExcludeFromCodeCoverage]
 	internal virtual MethodCallExpression Rewrite(Expression instance, IReadOnlyList<Expression> args) { }
 
 }

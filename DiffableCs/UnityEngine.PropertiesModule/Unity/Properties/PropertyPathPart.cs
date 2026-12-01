@@ -1,7 +1,6 @@
 namespace Unity.Properties;
 
-[IsReadOnly]
-public struct PropertyPathPart : T
+public struct PropertyPathPart : PlayFabRequestEvent<DeleteSecretRequest>
 {
 	private readonly PropertyPathPartKind m_Kind; //Field offset: 0x0
 	private readonly string m_Name; //Field offset: 0x8

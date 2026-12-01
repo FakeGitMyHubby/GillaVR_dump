@@ -12,13 +12,11 @@ public class AuthenticationManager
 		 set { } //Length: 96
 	}
 
-	[MonoTODO]
 	public static StringDictionary CustomTargetNameDictionary
 	{
 		 get { } //Length: 52
 	}
 
-	[MonoTODO]
 	internal static bool OSSupportsExtendedProtection
 	{
 		 get { } //Length: 8

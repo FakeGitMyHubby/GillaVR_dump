@@ -1,6 +1,6 @@
 namespace UnityEngine.EventSystems;
 
-public interface IMoveHandler : T
+public interface IMoveHandler : NativeArray<T>
 {
 
 	public void OnMove(AxisEventData eventData) { }

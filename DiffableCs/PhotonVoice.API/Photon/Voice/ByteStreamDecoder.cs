@@ -1,6 +1,6 @@
 namespace Photon.Voice;
 
-public class ByteStreamDecoder : T, IEnumerator<KVPair<TKey, TValue>>
+public class ByteStreamDecoder : ParallelForJobStruct<RegisterNewMaterialsJob>, T
 {
 	public struct PlayDelayConfig
 	{

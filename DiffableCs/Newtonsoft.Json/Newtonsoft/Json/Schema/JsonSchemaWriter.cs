@@ -1,9 +1,7 @@
 namespace Newtonsoft.Json.Schema;
 
-[Obsolete("JSON Schema validation has been moved to its own package. See https://www.newtonsoft.com/jsonschema for more details.")]
 internal class JsonSchemaWriter
 {
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass5_0
 	{
 		public string reference; //Field offset: 0x10

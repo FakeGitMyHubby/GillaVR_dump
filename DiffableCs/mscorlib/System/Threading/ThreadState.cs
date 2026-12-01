@@ -1,6 +1,5 @@
 namespace System.Threading;
 
-[Flags]
 public enum ThreadState : int
 {
 	Running = null,

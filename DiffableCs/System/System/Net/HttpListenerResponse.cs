@@ -1,6 +1,6 @@
 namespace System.Net;
 
-public sealed class HttpListenerResponse : T4
+public sealed class HttpListenerResponse : T
 {
 	private static string tspecials; //Field offset: 0x0
 	private bool disposed; //Field offset: 0x10

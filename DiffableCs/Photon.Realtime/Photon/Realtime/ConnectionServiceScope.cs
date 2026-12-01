@@ -1,6 +1,6 @@
 namespace Photon.Realtime;
 
-public class ConnectionServiceScope : IEnumerator<object>
+public class ConnectionServiceScope : T
 {
 	private CancellationTokenSource cancellationTokenSource; //Field offset: 0x10
 

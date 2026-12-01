@@ -2,8 +2,7 @@ namespace UnityEngine.InputSystem;
 
 public class InputSettings : ScriptableObject
 {
-	[CompilerGenerated]
-	private sealed class <ListControlLayouts>d__100 : TResult, T, T12, T, T12
+	private sealed class <ListControlLayouts>d__100 : T, IEquatable<StyleTransformOrigin>, T, IEquatable<StyleTranslate>, T
 	{
 		private int <>1__state; //Field offset: 0x10
 		private string <>2__current; //Field offset: 0x18
@@ -18,17 +17,14 @@ public class InputSettings : ScriptableObject
 
 		private string System.Collections.Generic.IEnumerator<System.String>.Current
 		{
-			[DebuggerHidden]
 			 get { } //Length: 8
 		}
 
 		private object System.Collections.IEnumerator.Current
 		{
-			[DebuggerHidden]
 			 get { } //Length: 8
 		}
 
-		[DebuggerHidden]
 		public <ListControlLayouts>d__100(int <>1__state) { }
 
 		private void <>m__Finally1() { }
@@ -45,22 +41,16 @@ public class InputSettings : ScriptableObject
 
 		private bool MoveNext() { }
 
-		[DebuggerHidden]
 		private IEnumerator<string> System.Collections.Generic.IEnumerable<System.String>.GetEnumerator() { }
 
-		[DebuggerHidden]
 		private string System.Collections.Generic.IEnumerator<System.String>.get_Current() { }
 
-		[DebuggerHidden]
 		private IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
 
-		[DebuggerHidden]
 		private object System.Collections.IEnumerator.get_Current() { }
 
-		[DebuggerHidden]
 		private void System.Collections.IEnumerator.Reset() { }
 
-		[DebuggerHidden]
 		private void System.IDisposable.Dispose() { }
 
 	}
@@ -93,48 +83,25 @@ public class InputSettings : ScriptableObject
 	}
 
 	internal const int s_OldUnsupportedFixedAndDynamicUpdateSetting = null; //Field offset: 0x0
-	[SerializeField]
-	[Tooltip("Determine which type of devices are used by the application. By default, this is empty meaning that all devices recognized by Unity will be used. Restricting the set of supported devices will make only those devices appear in the input system.")]
 	private string[] m_SupportedDevices; //Field offset: 0x18
-	[SerializeField]
-	[Tooltip("Determine when Unity processes events. By default, accumulated input events are flushed out before each fixed update and before each dynamic update. This setting can be used to restrict event processing to only where the application needs it.")]
 	private UpdateMode m_UpdateMode; //Field offset: 0x20
-	[SerializeField]
 	private ScrollDeltaBehavior m_ScrollDeltaBehavior; //Field offset: 0x24
-	[SerializeField]
 	private int m_MaxEventBytesPerUpdate; //Field offset: 0x28
-	[SerializeField]
 	private int m_MaxQueuedEventsPerUpdate; //Field offset: 0x2C
-	[SerializeField]
 	private bool m_CompensateForScreenOrientation; //Field offset: 0x30
-	[SerializeField]
 	private BackgroundBehavior m_BackgroundBehavior; //Field offset: 0x34
-	[SerializeField]
 	private EditorInputBehaviorInPlayMode m_EditorInputBehaviorInPlayMode; //Field offset: 0x38
-	[SerializeField]
 	private InputActionPropertyDrawerMode m_InputActionPropertyDrawerMode; //Field offset: 0x3C
-	[SerializeField]
 	private float m_DefaultDeadzoneMin; //Field offset: 0x40
-	[SerializeField]
 	private float m_DefaultDeadzoneMax; //Field offset: 0x44
-	[Min(0.0001)]
-	[SerializeField]
 	private float m_DefaultButtonPressPoint; //Field offset: 0x48
-	[SerializeField]
 	private float m_ButtonReleaseThreshold; //Field offset: 0x4C
-	[SerializeField]
 	private float m_DefaultTapTime; //Field offset: 0x50
-	[SerializeField]
 	private float m_DefaultSlowTapTime; //Field offset: 0x54
-	[SerializeField]
 	private float m_DefaultHoldTime; //Field offset: 0x58
-	[SerializeField]
 	private float m_TapRadius; //Field offset: 0x5C
-	[SerializeField]
 	private float m_MultiTapDelayTime; //Field offset: 0x60
-	[SerializeField]
 	private bool m_DisableRedundantEventsMerging; //Field offset: 0x64
-	[SerializeField]
 	private bool m_ShortcutKeysConsumeInputs; //Field offset: 0x65
 	internal HashSet<string> m_FeatureFlags; //Field offset: 0x68
 
@@ -204,7 +171,6 @@ public class InputSettings : ScriptableObject
 		 set { } //Length: 24
 	}
 
-	[Obsolete("filterNoiseOnCurrent is deprecated, filtering of noise is always enabled now.", False)]
 	public bool filterNoiseOnCurrent
 	{
 		 get { } //Length: 8
@@ -273,7 +239,7 @@ public class InputSettings : ScriptableObject
 
 	private static bool CompareFloats(float a, float b) { }
 
-	private static bool CompareSets(ReadOnlyArray<T> a, ReadOnlyArray<T> b) { }
+	private static bool CompareSets(ReadOnlyArray<TCommand> a, ReadOnlyArray<TCommand> b) { }
 
 	public BackgroundBehavior get_backgroundBehavior() { }
 

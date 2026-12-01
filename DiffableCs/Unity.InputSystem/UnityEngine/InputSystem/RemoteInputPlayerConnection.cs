@@ -1,6 +1,6 @@
 namespace UnityEngine.InputSystem;
 
-internal class RemoteInputPlayerConnection : ScriptableObject, T, T12
+internal class RemoteInputPlayerConnection : ScriptableObject, IEquatable<StyleFontDefinition>, T
 {
 	private static class RemoveDeviceMsg
 	{
@@ -18,10 +18,8 @@ internal class RemoteInputPlayerConnection : ScriptableObject, T, T12
 	public static readonly Guid kChangeUsagesMsg; //Field offset: 0x40
 	public static readonly Guid kStartSendingMsg; //Field offset: 0x50
 	public static readonly Guid kStopSendingMsg; //Field offset: 0x60
-	[SerializeField]
 	private IEditorPlayerConnection m_Connection; //Field offset: 0x18
 	private Subscriber[] m_Subscribers; //Field offset: 0x20
-	[SerializeField]
 	private int[] m_ConnectedIds; //Field offset: 0x28
 
 	private static RemoteInputPlayerConnection() { }

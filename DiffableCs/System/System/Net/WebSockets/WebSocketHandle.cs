@@ -2,7 +2,6 @@ namespace System.Net.WebSockets;
 
 internal sealed class WebSocketHandle
 {
-	[CompilerGenerated]
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
@@ -22,7 +21,6 @@ internal sealed class WebSocketHandle
 
 	}
 
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass30_0
 	{
 		public string headerValue; //Field offset: 0x10
@@ -33,8 +31,7 @@ internal sealed class WebSocketHandle
 
 	}
 
-	[CompilerGenerated]
-	private struct <ConnectAsyncCore>d__16 : T
+	private struct <ConnectAsyncCore>d__16 : IEquatable<T>
 	{
 		public int <>1__state; //Field offset: 0x0
 		public AsyncTaskMethodBuilder <>t__builder; //Field offset: 0x8
@@ -45,13 +42,11 @@ internal sealed class WebSocketHandle
 
 		private void MoveNext() { }
 
-		[DebuggerHidden]
 		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
-	[CompilerGenerated]
-	private struct <ConnectAsyncCore>d__26 : T5
+	private struct <ConnectAsyncCore>d__26 : T
 	{
 		public int <>1__state; //Field offset: 0x0
 		public AsyncTaskMethodBuilder <>t__builder; //Field offset: 0x8
@@ -69,13 +64,11 @@ internal sealed class WebSocketHandle
 
 		private void MoveNext() { }
 
-		[DebuggerHidden]
 		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
-	[CompilerGenerated]
-	private struct <ConnectSocketAsync>d__27 : T
+	private struct <ConnectSocketAsync>d__27 : IEquatable<TValue>
 	{
 		public int <>1__state; //Field offset: 0x0
 		public AsyncTaskMethodBuilder<Socket> <>t__builder; //Field offset: 0x8
@@ -93,13 +86,11 @@ internal sealed class WebSocketHandle
 
 		private void MoveNext() { }
 
-		[DebuggerHidden]
 		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
-	[CompilerGenerated]
-	private struct <ParseAndValidateConnectResponseAsync>d__30 : T6
+	private struct <ParseAndValidateConnectResponseAsync>d__30 : T
 	{
 		public int <>1__state; //Field offset: 0x0
 		public AsyncTaskMethodBuilder<string> <>t__builder; //Field offset: 0x8
@@ -115,12 +106,10 @@ internal sealed class WebSocketHandle
 
 		private void MoveNext() { }
 
-		[DebuggerHidden]
 		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
-	[ThreadStatic]
 	private static StringBuilder t_cachedStringBuilder; //Field offset: 0x80000000
 	private static readonly Encoding s_defaultHttpEncoding; //Field offset: 0x0
 	private readonly CancellationTokenSource _abortSource; //Field offset: 0x10
@@ -156,10 +145,8 @@ internal sealed class WebSocketHandle
 
 	public Task CloseOutputAsync(WebSocketCloseStatus closeStatus, string statusDescription, CancellationToken cancellationToken) { }
 
-	[AsyncStateMachine(typeof(<ConnectAsyncCore>d__26))]
 	public Task ConnectAsyncCore(Uri uri, CancellationToken cancellationToken, ClientWebSocketOptions options) { }
 
-	[AsyncStateMachine(typeof(<ConnectSocketAsync>d__27))]
 	private Task<Socket> ConnectSocketAsync(string host, int port, CancellationToken cancellationToken) { }
 
 	public static WebSocketHandle Create() { }
@@ -176,10 +163,8 @@ internal sealed class WebSocketHandle
 
 	public static bool IsValid(WebSocketHandle handle) { }
 
-	[AsyncStateMachine(typeof(<ParseAndValidateConnectResponseAsync>d__30))]
 	private Task<string> ParseAndValidateConnectResponseAsync(Stream stream, ClientWebSocketOptions options, string expectedSecWebSocketAccept, CancellationToken cancellationToken) { }
 
-	[AsyncStateMachine(typeof(<ReadResponseHeaderLineAsync>d__32))]
 	private static Task<string> ReadResponseHeaderLineAsync(Stream stream, CancellationToken cancellationToken) { }
 
 	public Task<WebSocketReceiveResult> ReceiveAsync(ArraySegment<byte> buffer, CancellationToken cancellationToken) { }

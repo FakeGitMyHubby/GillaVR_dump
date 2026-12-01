@@ -1,6 +1,5 @@
 namespace System.Globalization;
 
-[ComVisible(True)]
 public class RegionInfo
 {
 	private static RegionInfo currentRegion; //Field offset: 0x0
@@ -15,13 +14,11 @@ public class RegionInfo
 	private string currencyEnglishName; //Field offset: 0x50
 	private string currencyNativeName; //Field offset: 0x58
 
-	[ComVisible(False)]
 	public virtual string CurrencyEnglishName
 	{
 		 get { } //Length: 8
 	}
 
-	[ComVisible(False)]
 	public virtual string CurrencyNativeName
 	{
 		 get { } //Length: 8
@@ -37,7 +34,6 @@ public class RegionInfo
 		 get { } //Length: 196
 	}
 
-	[MonoTODO("DisplayName currently only returns the EnglishName")]
 	public virtual string DisplayName
 	{
 		 get { } //Length: 8
@@ -48,7 +44,6 @@ public class RegionInfo
 		 get { } //Length: 8
 	}
 
-	[ComVisible(False)]
 	public virtual int GeoId
 	{
 		 get { } //Length: 8
@@ -69,7 +64,6 @@ public class RegionInfo
 		 get { } //Length: 8
 	}
 
-	[ComVisible(False)]
 	public virtual string NativeName
 	{
 		 get { } //Length: 8

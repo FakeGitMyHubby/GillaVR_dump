@@ -1,6 +1,6 @@
 namespace UnityEngine.Rendering;
 
-internal struct InstanceGPUHandle : T, IEnumerable<TSource>
+internal struct InstanceGPUHandle : List<ActionConfig>, T
 {
 	public static readonly InstanceGPUHandle Invalid; //Field offset: 0x0
 	private int m_Data; //Field offset: 0x0

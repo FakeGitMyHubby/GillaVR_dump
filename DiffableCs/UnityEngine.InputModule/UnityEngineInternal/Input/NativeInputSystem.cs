@@ -1,7 +1,5 @@
 namespace UnityEngineInternal.Input;
 
-[NativeHeader("Modules/Input/Private/InputModuleBindings.h")]
-[NativeHeader("Modules/Input/Private/InputInternal.h")]
 internal class NativeInputSystem
 {
 	public static NativeUpdateCallback onUpdate; //Field offset: 0x0
@@ -9,13 +7,11 @@ internal class NativeInputSystem
 	public static Func<NativeInputUpdateType, bool> onShouldRunUpdate; //Field offset: 0x10
 	private static Action<int, string> s_OnDeviceDiscoveredCallback; //Field offset: 0x18
 
-	[NativeProperty(IsThreadSafe = True)]
 	public static double currentTime
 	{
 		 get { } //Length: 40
 	}
 
-	[NativeProperty(IsThreadSafe = True)]
 	public static double currentTimeOffsetToRealtimeSinceStartup
 	{
 		 get { } //Length: 40
@@ -26,7 +22,6 @@ internal class NativeInputSystem
 		 set { } //Length: 60
 	}
 
-	[NativeProperty("NormalizeScrollWheelDelta")]
 	internal static bool normalizeScrollWheelDelta
 	{
 		 get { } //Length: 40
@@ -46,7 +41,6 @@ internal class NativeInputSystem
 
 	private static NativeInputSystem() { }
 
-	[FreeFunction("AllocateInputDeviceId")]
 	public static int AllocateDeviceId() { }
 
 	internal static void DoSendMouseEvents(bool leftButtonPressed, bool wasPressedThisFrame, float posX, float posY) { }
@@ -67,16 +61,12 @@ internal class NativeInputSystem
 
 	public static long IOCTL(int deviceId, int code, nint data, int sizeInBytes) { }
 
-	[RequiredByNativeCode]
 	internal static void NotifyBeforeUpdate(NativeInputUpdateType updateType) { }
 
-	[RequiredByNativeCode]
 	internal static void NotifyDeviceDiscovered(int deviceId, string deviceDescriptor) { }
 
-	[RequiredByNativeCode]
 	internal static void NotifyUpdate(NativeInputUpdateType updateType, nint eventBuffer) { }
 
-	[NativeMethod(IsThreadSafe = True)]
 	public static void QueueInputEvent(nint inputEvent) { }
 
 	internal static void set_hasDeviceDiscoveredCallback(bool value) { }
@@ -87,7 +77,6 @@ internal class NativeInputSystem
 
 	public static void SetPollingFrequency(float hertz) { }
 
-	[RequiredByNativeCode]
 	internal static void ShouldRunUpdate(NativeInputUpdateType updateType, out bool retval) { }
 
 	public static void Update(NativeInputUpdateType updateType) { }

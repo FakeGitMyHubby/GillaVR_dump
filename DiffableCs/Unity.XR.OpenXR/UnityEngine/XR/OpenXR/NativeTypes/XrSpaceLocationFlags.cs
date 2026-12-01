@@ -1,6 +1,5 @@
 namespace UnityEngine.XR.OpenXR.NativeTypes;
 
-[Flags]
 public enum XrSpaceLocationFlags : int
 {
 	None = null,

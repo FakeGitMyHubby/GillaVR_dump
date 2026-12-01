@@ -1,6 +1,6 @@
 namespace System.Collections;
 
-public sealed class Comparer : T, T
+public sealed class Comparer : IEnumerable<TResult>, T
 {
 	public static readonly Comparer Default; //Field offset: 0x0
 	public static readonly Comparer DefaultInvariant; //Field offset: 0x8

@@ -1,6 +1,5 @@
 namespace System;
 
-[ComVisible(True)]
 public class WeakReference : T
 {
 	private bool isLongReference; //Field offset: 0x10

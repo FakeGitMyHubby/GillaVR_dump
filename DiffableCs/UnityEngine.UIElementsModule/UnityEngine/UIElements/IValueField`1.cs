@@ -1,6 +1,5 @@
 namespace UnityEngine.UIElements;
 
-[MovedFrom(True, "UnityEditor.UIElements", "UnityEditor.UIElementsModule", null)]
 public interface IValueField`1
 {
 

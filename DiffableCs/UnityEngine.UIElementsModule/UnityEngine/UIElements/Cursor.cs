@@ -4,29 +4,23 @@ public struct Cursor : T
 {
 	private class DefaultCursorIdProperty
 	{
-		[CompilerGenerated]
 		private readonly string <Name>k__BackingField; //Field offset: 0x18
-		[CompilerGenerated]
 		private readonly bool <IsReadOnly>k__BackingField; //Field offset: 0x20
 
 		public override bool IsReadOnly
 		{
-			[CompilerGenerated]
 			 get { } //Length: 8
 		}
 
 		public override string Name
 		{
-			[CompilerGenerated]
 			 get { } //Length: 8
 		}
 
 		public DefaultCursorIdProperty() { }
 
-		[CompilerGenerated]
 		public override bool get_IsReadOnly() { }
 
-		[CompilerGenerated]
 		public override string get_Name() { }
 
 		public override int GetValue(ref Cursor container) { }
@@ -35,14 +29,11 @@ public struct Cursor : T
 
 	}
 
-	[SerializeField]
 	private EntityId m_Texture; //Field offset: 0x0
 	private int m_DefaultCursorId; //Field offset: 0x8
 	private int __dummy; //Field offset: 0xC
-	[SerializeField]
 	private Vector2 m_Hotspot; //Field offset: 0x10
 
-	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIBuilderModule"})]
 	internal int defaultCursorId
 	{
 		 get { } //Length: 8

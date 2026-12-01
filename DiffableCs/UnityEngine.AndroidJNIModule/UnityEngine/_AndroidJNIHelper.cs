@@ -1,6 +1,5 @@
 namespace UnityEngine;
 
-[UsedByNativeCode]
 internal sealed class _AndroidJNIHelper
 {
 	private static int FRAME_SIZE_FOR_ARRAYS; //Field offset: 0x0
@@ -11,7 +10,7 @@ internal sealed class _AndroidJNIHelper
 
 	public static AndroidJavaObject Box(object obj) { }
 
-	public static ArrayType ConvertFromJNIArray(nint array) { }
+	public static ReturnType ConvertFromJNIArray(nint array) { }
 
 	public static nint ConvertToJNIArray(Array array) { }
 
@@ -45,7 +44,6 @@ internal sealed class _AndroidJNIHelper
 
 	public static string GetSignature(object[] args) { }
 
-	[RequiredByNativeCode]
 	public static nint InvokeJavaProxyMethod(AndroidJavaProxy proxy, nint jmethodName, nint jargs) { }
 
 	public static object Unbox(AndroidJavaObject obj) { }

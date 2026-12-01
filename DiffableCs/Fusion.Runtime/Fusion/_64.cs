@@ -1,10 +1,7 @@
 namespace Fusion;
 
-[NetworkStructWeaved(64)]
-public struct _64 : T, Action<ListUsersCharactersResult>, T
+public struct _64 : IReadOnlyCollection<T>, T, IReadOnlyCollection<T>
 {
-	[CompilerGenerated]
-	[UnsafeValueType]
 	public struct <Data>e__FixedBuffer
 	{
 		public uint FixedElementField; //Field offset: 0x0
@@ -12,7 +9,6 @@ public struct _64 : T, Action<ListUsersCharactersResult>, T
 	}
 
 	public const int SIZE = null; //Field offset: 0x0
-	[FixedBuffer(typeof(uint), 64)]
 	public <Data>e__FixedBuffer Data; //Field offset: 0x0
 	private uint _data0; //Field offset: 0x0
 	private uint _data1; //Field offset: 0x4

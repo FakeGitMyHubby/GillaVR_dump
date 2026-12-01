@@ -1,7 +1,6 @@
 namespace Fusion;
 
-[IsReadOnly]
-public struct MetaConstant141 : IEnumerable<UxmlAsset>
+public struct MetaConstant141 : T
 {
 
 	public int ExpectedSize

@@ -1,7 +1,6 @@
 namespace System.Data.SqlTypes;
 
-[XmlSchemaProvider("GetXsdType")]
-public struct SqlInt32 : FixedList32Bytes<T>, T, FixedList32Bytes<T>
+public struct SqlInt32 : T, LinkedList<Action<T, A>>, T
 {
 	private static readonly long s_iIntMin; //Field offset: 0x0
 	private static readonly long s_lBitNotIntMax; //Field offset: 0x8

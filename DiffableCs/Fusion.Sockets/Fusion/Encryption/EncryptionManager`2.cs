@@ -1,34 +1,34 @@
 namespace Fusion.Encryption;
 
-internal class EncryptionManager`2 : IEnumerable<BillingPlan>
+internal class EncryptionManager`2 : T
 {
-	private readonly Dictionary<THandler, TEncryption> _cyphers; //Field offset: 0x0
+	private readonly Dictionary<T, T> _cyphers; //Field offset: 0x0
 
 	public EncryptionManager`2() { }
 
-	public bool ComputeHash(THandler handle, byte* buffer, ref int length, int capacity) { }
+	public bool ComputeHash(T handle, byte* buffer, ref int length, int capacity) { }
 
-	public bool Decrypt(THandler handle, byte* buffer, ref int length, int capacity) { }
+	public bool Decrypt(T handle, byte* buffer, ref int length, int capacity) { }
 
-	public void DeleteEncryptionKey(THandler handle) { }
+	public void DeleteEncryptionKey(T handle) { }
 
 	public void Dispose() { }
 
-	public bool Encrypt(THandler handle, byte* buffer, ref int length, int capacity) { }
+	public bool Encrypt(T handle, byte* buffer, ref int length, int capacity) { }
 
 	public byte[] GenerateKey() { }
 
-	public bool HasEncryptionForHandle(THandler handle) { }
+	public bool HasEncryptionForHandle(T handle) { }
 
-	public void RegisterEncryptionKey(THandler handle, byte[] key) { }
+	public void RegisterEncryptionKey(T handle, byte[] key) { }
 
-	public bool Unwrap(THandler handle, byte* buffer, ref int length, int capacity) { }
+	public bool Unwrap(T handle, byte* buffer, ref int length, int capacity) { }
 
 	public bool ValidateKey(byte[] key) { }
 
-	public bool VerifyHash(THandler handle, byte* buffer, ref int length, int capacity) { }
+	public bool VerifyHash(T handle, byte* buffer, ref int length, int capacity) { }
 
-	public bool Wrap(THandler handle, byte* buffer, ref int length, int capacity) { }
+	public bool Wrap(T handle, byte* buffer, ref int length, int capacity) { }
 
 }
 

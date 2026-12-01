@@ -6,28 +6,24 @@ public class XmlSchemaAnnotated : XmlSchemaObject
 	private XmlSchemaAnnotation annotation; //Field offset: 0x40
 	private XmlAttribute[] moreAttributes; //Field offset: 0x48
 
-	[XmlElement("annotation", typeof(XmlSchemaAnnotation))]
 	public XmlSchemaAnnotation Annotation
 	{
 		 get { } //Length: 8
 		 set { } //Length: 8
 	}
 
-	[XmlAttribute("id", DataType = "ID")]
 	public string Id
 	{
 		 get { } //Length: 8
 		 set { } //Length: 8
 	}
 
-	[XmlIgnore]
 	internal override string IdAttribute
 	{
 		 get { } //Length: 8
 		 set { } //Length: 8
 	}
 
-	[XmlAnyAttribute]
 	public XmlAttribute[] UnhandledAttributes
 	{
 		 get { } //Length: 8

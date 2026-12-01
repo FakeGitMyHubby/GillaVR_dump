@@ -1,6 +1,5 @@
 namespace System;
 
-[ComVisible(True)]
 public struct RuntimeFieldHandle : T
 {
 	private nint value; //Field offset: 0x0
@@ -14,7 +13,6 @@ public struct RuntimeFieldHandle : T
 
 	private RuntimeFieldHandle(SerializationInfo info, StreamingContext context) { }
 
-	[ReliabilityContract(3, 2)]
 	public override bool Equals(object obj) { }
 
 	public nint get_Value() { }

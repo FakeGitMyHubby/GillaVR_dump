@@ -1,6 +1,6 @@
 namespace System.Security.Cryptography.X509Certificates;
 
-public sealed class X509ChainElementEnumerator : TCleanupDelegate
+public sealed class X509ChainElementEnumerator : IEqualityComparer<DataRow>
 {
 	private IEnumerator enumerator; //Field offset: 0x10
 

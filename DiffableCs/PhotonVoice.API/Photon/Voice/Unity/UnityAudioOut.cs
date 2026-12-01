@@ -2,7 +2,6 @@ namespace Photon.Voice.Unity;
 
 public class UnityAudioOut
 {
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass8_0
 	{
 		public Action<float[]> callback; //Field offset: 0x10

@@ -1,19 +1,14 @@
 namespace UnityEngine.Audio;
 
-[IsReadOnly]
-public struct ProcessorInstance : IEquatable<T>
+public struct ProcessorInstance : T
 {
 	public struct CreationParameters
 	{
-		[CompilerGenerated]
 		private UpdateSetting <controlUpdateSetting>k__BackingField; //Field offset: 0x0
-		[CompilerGenerated]
 		private UpdateSetting <realtimeUpdateSetting>k__BackingField; //Field offset: 0x4
 
 	}
 
-	[NativeHeader("Modules/Audio/Public/ScriptableProcessors/ScriptBindings/GeneratorHandle.h")]
-	[RequiredByNativeCode]
 	internal struct GeneratorHeader
 	{
 		internal ProcessorHeader Processor; //Field offset: 0x0

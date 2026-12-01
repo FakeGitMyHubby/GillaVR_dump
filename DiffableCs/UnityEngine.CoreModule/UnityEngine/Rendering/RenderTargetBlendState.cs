@@ -1,6 +1,6 @@
 namespace UnityEngine.Rendering;
 
-public struct RenderTargetBlendState : AlignOfHelper<UnsafeList<PassOutputData>>
+public struct RenderTargetBlendState : T
 {
 	private byte m_WriteMask; //Field offset: 0x0
 	private byte m_SourceColorBlendMode; //Field offset: 0x1

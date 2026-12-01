@@ -1,8 +1,6 @@
 namespace UnityEngine.EventSystems;
 
-[AddComponentMenu("Event/Event Trigger")]
-[UGUIHelpURL("EventTrigger")]
-public class EventTrigger : MonoBehaviour, IEnumerable<IProperty<KeyValuePair<TKey, TValue>>>, T, IEnumerable<IProperty<KeyValuePair<TKey, TValue>>>, T, IEnumerable<KVPair<TKey, TValue>>, T, IEnumerable<KVPair<TKey, TValue>>, T, IEnumerable<KdTreeNode<TKey, TValue>>, T, IEnumerable<KdTreeNode<TKey, TValue>>, T, IEnumerable<KeyValuePair<TKey, TValue>>, T, IEnumerable<KeyValuePair<TKey, TValue>>, T, IEnumerable<KeyValuePair<TKey, TValue>>, T
+public class EventTrigger : MonoBehaviour, T, NativeArray<T>, T, NativeArray<Type>, T, NativeArray<T>, T, NativeArray<T>, T, NativeArray<TSettingsInterfaceType>, T, NativeArray<T>, T, NativeArray<T>, T, NativeArray<T>, T, NativeArray<T>
 {
 	public class TriggerEvent
 	{
@@ -19,12 +17,8 @@ public class EventTrigger : MonoBehaviour, IEnumerable<IProperty<KeyValuePair<TK
 
 	}
 
-	[FormerlySerializedAs("delegates")]
-	[SerializeField]
 	private List<Entry> m_Delegates; //Field offset: 0x20
 
-	[EditorBrowsable(1)]
-	[Obsolete("Please use triggers instead (UnityUpgradable) -> triggers", True)]
 	public List<Entry> delegates
 	{
 		 get { } //Length: 4

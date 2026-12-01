@@ -1,6 +1,5 @@
 namespace Oculus.Platform;
 
-[Preserve]
 public enum AnalyticsSegmentEventType : int
 {
 	Unknown = null,

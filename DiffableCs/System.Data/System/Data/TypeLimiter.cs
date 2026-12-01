@@ -2,7 +2,6 @@ namespace System.Data;
 
 internal sealed class TypeLimiter
 {
-	[CompilerGenerated]
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
@@ -16,7 +15,7 @@ internal sealed class TypeLimiter
 
 	}
 
-	private sealed class Scope : T
+	private sealed class Scope : LevelMeter<float>
 	{
 		internal struct DSRowDiffIdUsageSection
 		{
@@ -28,7 +27,6 @@ internal sealed class TypeLimiter
 
 		private static readonly HashSet<Type> s_allowedTypes; //Field offset: 0x0
 		private HashSet<Type> m_allowedTypes; //Field offset: 0x10
-		[Nullable(2)]
 		private readonly Scope m_previousScope; //Field offset: 0x18
 
 		private static Scope() { }
@@ -43,8 +41,6 @@ internal sealed class TypeLimiter
 
 	}
 
-	[Nullable(2)]
-	[ThreadStatic]
 	private static Scope s_activeScope; //Field offset: 0x80000000
 	private Scope m_instanceScope; //Field offset: 0x10
 
@@ -55,10 +51,8 @@ internal sealed class TypeLimiter
 
 	private TypeLimiter(Scope scope) { }
 
-	[NullableContext(2)]
 	public static TypeLimiter Capture() { }
 
-	[NullableContext(2)]
 	public static void EnsureTypeIsAllowed(Type type, TypeLimiter capturedLimiter = null) { }
 
 	public static IDisposable EnterRestrictedScope(DataSet dataSet) { }

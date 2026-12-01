@@ -1,8 +1,7 @@
 namespace System.Net;
 
-internal class WebConnection : T4
+internal class WebConnection : T
 {
-	[CompilerGenerated]
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
@@ -19,8 +18,7 @@ internal class WebConnection : T4
 
 	}
 
-	[CompilerGenerated]
-	private struct <Connect>d__16 : T
+	private struct <Connect>d__16 : IEquatable<T>
 	{
 		public int <>1__state; //Field offset: 0x0
 		public AsyncTaskMethodBuilder <>t__builder; //Field offset: 0x8
@@ -34,13 +32,11 @@ internal class WebConnection : T4
 
 		private void MoveNext() { }
 
-		[DebuggerHidden]
 		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
-	[CompilerGenerated]
-	private struct <CreateStream>d__18 : T4
+	private struct <CreateStream>d__18 : T
 	{
 		public int <>1__state; //Field offset: 0x0
 		public AsyncTaskMethodBuilder<bool> <>t__builder; //Field offset: 0x8
@@ -54,13 +50,11 @@ internal class WebConnection : T4
 
 		private void MoveNext() { }
 
-		[DebuggerHidden]
 		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
-	[CompilerGenerated]
-	private struct <WaitForCompletion>d__15 : T4
+	private struct <WaitForCompletion>d__15 : T
 	{
 		public int <>1__state; //Field offset: 0x0
 		public AsyncTaskMethodBuilder<T> <>t__builder; //Field offset: 0x0
@@ -69,7 +63,6 @@ internal class WebConnection : T4
 
 		private void MoveNext() { }
 
-		[DebuggerHidden]
 		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
@@ -82,7 +75,6 @@ internal class WebConnection : T4
 	private MonoTlsStream monoTlsStream; //Field offset: 0x30
 	private WebConnectionTunnel tunnel; //Field offset: 0x38
 	private int disposed; //Field offset: 0x40
-	[CompilerGenerated]
 	private readonly ServicePoint <ServicePoint>k__BackingField; //Field offset: 0x48
 	internal readonly int ID; //Field offset: 0x50
 	private DateTime idleSince; //Field offset: 0x58
@@ -117,7 +109,6 @@ internal class WebConnection : T4
 
 	public ServicePoint ServicePoint
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
 	}
 
@@ -139,18 +130,14 @@ internal class WebConnection : T4
 
 	private void CloseSocket() { }
 
-	[AsyncStateMachine(typeof(<Connect>d__16))]
 	private Task Connect(WebOperation operation, CancellationToken cancellationToken) { }
 
 	public bool Continue(WebOperation next) { }
 
-	[AsyncStateMachine(typeof(<CreateStream>d__18))]
 	private Task<bool> CreateStream(WebOperation operation, bool reused, CancellationToken cancellationToken) { }
 
-	[Conditional("MONO_WEB_DEBUG")]
 	internal static void Debug(string message, object[] args) { }
 
-	[Conditional("MONO_WEB_DEBUG")]
 	internal static void Debug(string message) { }
 
 	public void Dispose() { }
@@ -167,14 +154,12 @@ internal class WebConnection : T4
 
 	internal NetworkCredential get_NtlmCredential() { }
 
-	[CompilerGenerated]
 	public ServicePoint get_ServicePoint() { }
 
 	internal bool get_UnsafeAuthenticatedConnectionSharing() { }
 
 	internal static WebException GetException(WebExceptionStatus status, Exception error) { }
 
-	[AsyncStateMachine(typeof(<InitConnection>d__19))]
 	internal Task<WebRequestStream> InitConnection(WebOperation operation, CancellationToken cancellationToken) { }
 
 	private bool PrepareSharingNtlm(WebOperation operation) { }

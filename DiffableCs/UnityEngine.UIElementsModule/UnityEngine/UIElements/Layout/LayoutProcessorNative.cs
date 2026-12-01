@@ -1,6 +1,6 @@
 namespace UnityEngine.UIElements.Layout;
 
-internal class LayoutProcessorNative : TValue
+internal class LayoutProcessorNative : IEnumerator<GameObject>
 {
 	private LayoutState m_State; //Field offset: 0x10
 

@@ -27,26 +27,12 @@ internal struct PanelInputSettings
 	}
 
 	private static PanelInputSettings s_Default; //Field offset: 0x0
-	[SerializeField]
-	[Tooltip("Determines whether world space panels process input events. Disable this if you need UGUI support but do not require world space input to improve performance.")]
 	internal bool m_ProcessWorldSpaceInput; //Field offset: 0x0
-	[SerializeField]
-	[Tooltip("Determines which layers can block input events on world space panels.")]
 	internal LayerMask m_InteractionLayers; //Field offset: 0x4
-	[SerializeField]
-	[Tooltip("Sets how far away interactions with world-space UI are possible. Defaults to unlimited (infinity), but you can customize it for XR or performance needs. The distance uses GameObject units, consistent with transform positions and Camera clipping planes.")]
 	internal float m_MaxInteractionDistance; //Field offset: 0x8
-	[SerializeField]
-	[Tooltip("Defines whether the Main Camera is used as the Event Camera for world space panels. Disable to specify alternative Event Camera(s) for raycasting input.")]
 	internal bool m_DefaultEventCameraIsMainCamera; //Field offset: 0xC
-	[SerializeField]
-	[Tooltip("Defines the Event Camera(s) used for world space raycasting input.")]
 	internal Camera[] m_EventCameras; //Field offset: 0x10
-	[SerializeField]
-	[Tooltip("Determines which input event system is used for UI interactions when combining UI Toolkit and UGUI.")]
 	internal InputRedirection m_PanelInputRedirection; //Field offset: 0x18
-	[SerializeField]
-	[Tooltip("Automatically adds UI Toolkit components under the EventSystem to handle input redirection between UI Toolkit and UGUI panels. Disable to manually assign these components through code.")]
 	internal bool m_AutoCreatePanelComponents; //Field offset: 0x1C
 
 	public bool autoCreatePanelComponents

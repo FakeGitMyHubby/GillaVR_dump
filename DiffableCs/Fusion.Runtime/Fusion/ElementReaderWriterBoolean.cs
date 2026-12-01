@@ -1,6 +1,6 @@
 namespace Fusion;
 
-public struct ElementReaderWriterBoolean : Action<ListGroupBlocksResponse>
+public struct ElementReaderWriterBoolean : T
 {
 	private static IElementReaderWriter<bool> Instance; //Field offset: 0x0
 

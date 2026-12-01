@@ -2,8 +2,6 @@ namespace Fusion.LagCompensation;
 
 internal struct BVHNode
 {
-	[CompilerGenerated]
-	[UnsafeValueType]
 	public struct <_buffer>e__FixedBuffer
 	{
 		public uint FixedElementField; //Field offset: 0x0
@@ -30,49 +28,41 @@ internal struct BVHNode
 
 	internal bool HasLeft
 	{
-		[IsReadOnly]
 		 get { } //Length: 16
 	}
 
 	internal bool HasParent
 	{
-		[IsReadOnly]
 		 get { } //Length: 16
 	}
 
 	internal bool HasRight
 	{
-		[IsReadOnly]
 		 get { } //Length: 16
 	}
 
 	internal bool HasValidRoot
 	{
-		[IsReadOnly]
 		 get { } //Length: 48
 	}
 
 	internal int Index
 	{
-		[IsReadOnly]
 		 get { } //Length: 8
 	}
 
 	internal bool IsLeaf
 	{
-		[IsReadOnly]
 		 get { } //Length: 8
 	}
 
 	internal bool IsRootNode
 	{
-		[IsReadOnly]
 		 get { } //Length: 16
 	}
 
 	internal bool IsValid
 	{
-		[IsReadOnly]
 		 get { } //Length: 16
 	}
 
@@ -106,28 +96,20 @@ internal struct BVHNode
 
 	internal void FindOverlappingLeaves(BVH bvh, Vector3 origin, float radius, List<BVHNode> overlapList) { }
 
-	[IsReadOnly]
 	internal bool get_HasLeft() { }
 
-	[IsReadOnly]
 	internal bool get_HasParent() { }
 
-	[IsReadOnly]
 	internal bool get_HasRight() { }
 
-	[IsReadOnly]
 	internal bool get_HasValidRoot() { }
 
-	[IsReadOnly]
 	internal int get_Index() { }
 
-	[IsReadOnly]
 	internal bool get_IsLeaf() { }
 
-	[IsReadOnly]
 	internal bool get_IsRootNode() { }
 
-	[IsReadOnly]
 	internal bool get_IsValid() { }
 
 	private static Bounds GetEntryBounds(HitboxRoot entry) { }
@@ -164,7 +146,6 @@ internal struct BVHNode
 
 	internal Bounds ToBounds() { }
 
-	[IsReadOnly]
 	public override string ToString() { }
 
 	private void UpdateBoundsCache() { }

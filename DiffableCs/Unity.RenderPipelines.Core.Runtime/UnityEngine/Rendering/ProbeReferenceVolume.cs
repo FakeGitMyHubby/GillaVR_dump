@@ -2,7 +2,6 @@ namespace UnityEngine.Rendering;
 
 public class ProbeReferenceVolume
 {
-	[CompilerGenerated]
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
@@ -125,8 +124,7 @@ public class ProbeReferenceVolume
 
 	}
 
-	[DebuggerDisplay("Index = {desc.index} Loaded = {loaded}")]
-	internal class Cell : T8
+	internal class Cell : T
 	{
 		public CellDesc desc; //Field offset: 0x10
 		public CellData data; //Field offset: 0x18
@@ -192,85 +190,61 @@ public class ProbeReferenceVolume
 		}
 
 		public NativeArray<byte> validityNeighMaskData; //Field offset: 0x10
-		[CompilerGenerated]
 		private NativeArray<ushort> <skyOcclusionDataL0L1>k__BackingField; //Field offset: 0x20
-		[CompilerGenerated]
 		private NativeArray<byte> <skyShadingDirectionIndices>k__BackingField; //Field offset: 0x30
 		public Dictionary<string, PerScenarioData> scenarios; //Field offset: 0x40
-		[CompilerGenerated]
 		private NativeArray<Brick> <bricks>k__BackingField; //Field offset: 0x48
-		[CompilerGenerated]
 		private NativeArray<Vector3> <probePositions>k__BackingField; //Field offset: 0x58
-		[CompilerGenerated]
 		private NativeArray<float> <touchupVolumeInteraction>k__BackingField; //Field offset: 0x68
-		[CompilerGenerated]
 		private NativeArray<Vector3> <offsetVectors>k__BackingField; //Field offset: 0x78
-		[CompilerGenerated]
 		private NativeArray<float> <validity>k__BackingField; //Field offset: 0x88
-		[CompilerGenerated]
 		private NativeArray<byte> <layer>k__BackingField; //Field offset: 0x98
 
 		public NativeArray<Brick> bricks
 		{
-			[CompilerGenerated]
 			 get { } //Length: 12
-			[CompilerGenerated]
 			internal set { } //Length: 8
 		}
 
 		public NativeArray<byte> layer
 		{
-			[CompilerGenerated]
 			 get { } //Length: 12
-			[CompilerGenerated]
 			internal set { } //Length: 8
 		}
 
 		public NativeArray<Vector3> offsetVectors
 		{
-			[CompilerGenerated]
 			 get { } //Length: 12
-			[CompilerGenerated]
 			internal set { } //Length: 8
 		}
 
 		public NativeArray<Vector3> probePositions
 		{
-			[CompilerGenerated]
 			 get { } //Length: 12
-			[CompilerGenerated]
 			internal set { } //Length: 8
 		}
 
 		public NativeArray<ushort> skyOcclusionDataL0L1
 		{
-			[CompilerGenerated]
 			 get { } //Length: 12
-			[CompilerGenerated]
 			internal set { } //Length: 8
 		}
 
 		public NativeArray<byte> skyShadingDirectionIndices
 		{
-			[CompilerGenerated]
 			 get { } //Length: 12
-			[CompilerGenerated]
 			internal set { } //Length: 8
 		}
 
 		public NativeArray<float> touchupVolumeInteraction
 		{
-			[CompilerGenerated]
 			 get { } //Length: 12
-			[CompilerGenerated]
 			internal set { } //Length: 8
 		}
 
 		public NativeArray<float> validity
 		{
-			[CompilerGenerated]
 			 get { } //Length: 12
-			[CompilerGenerated]
 			internal set { } //Length: 8
 		}
 
@@ -280,52 +254,36 @@ public class ProbeReferenceVolume
 
 		public void CleanupPerScenarioData(in PerScenarioData data) { }
 
-		[CompilerGenerated]
 		public NativeArray<Brick> get_bricks() { }
 
-		[CompilerGenerated]
 		public NativeArray<byte> get_layer() { }
 
-		[CompilerGenerated]
 		public NativeArray<Vector3> get_offsetVectors() { }
 
-		[CompilerGenerated]
 		public NativeArray<Vector3> get_probePositions() { }
 
-		[CompilerGenerated]
 		public NativeArray<ushort> get_skyOcclusionDataL0L1() { }
 
-		[CompilerGenerated]
 		public NativeArray<byte> get_skyShadingDirectionIndices() { }
 
-		[CompilerGenerated]
 		public NativeArray<float> get_touchupVolumeInteraction() { }
 
-		[CompilerGenerated]
 		public NativeArray<float> get_validity() { }
 
-		[CompilerGenerated]
 		internal void set_bricks(NativeArray<Brick> value) { }
 
-		[CompilerGenerated]
 		internal void set_layer(NativeArray<byte> value) { }
 
-		[CompilerGenerated]
 		internal void set_offsetVectors(NativeArray<Vector3> value) { }
 
-		[CompilerGenerated]
 		internal void set_probePositions(NativeArray<Vector3> value) { }
 
-		[CompilerGenerated]
 		internal void set_skyOcclusionDataL0L1(NativeArray<ushort> value) { }
 
-		[CompilerGenerated]
 		internal void set_skyShadingDirectionIndices(NativeArray<byte> value) { }
 
-		[CompilerGenerated]
 		internal void set_touchupVolumeInteraction(NativeArray<float> value) { }
 
-		[CompilerGenerated]
 		internal void set_validity(NativeArray<float> value) { }
 
 	}
@@ -399,7 +357,6 @@ public class ProbeReferenceVolume
 
 	}
 
-	[DebuggerDisplay("Index = {cell.desc.index} State = {state}")]
 	internal class CellStreamingRequest
 	{
 		internal struct IndexMetaData
@@ -425,19 +382,12 @@ public class ProbeReferenceVolume
 			Complete = null,
 		}
 
-		[CompilerGenerated]
 		private Cell <cell>k__BackingField; //Field offset: 0x10
-		[CompilerGenerated]
 		private State <state>k__BackingField; //Field offset: 0x18
-		[CompilerGenerated]
 		private CellStreamingScratchBuffer <scratchBuffer>k__BackingField; //Field offset: 0x20
-		[CompilerGenerated]
 		private CellStreamingScratchBufferLayout <scratchBufferLayout>k__BackingField; //Field offset: 0x28
-		[CompilerGenerated]
 		private PerScenarioDataInfo <scenarioData>k__BackingField; //Field offset: 0x98
-		[CompilerGenerated]
 		private int <poolIndex>k__BackingField; //Field offset: 0xA0
-		[CompilerGenerated]
 		private bool <streamSharedData>k__BackingField; //Field offset: 0xA4
 		public OnStreamingCompleteDelegate onStreamingComplete; //Field offset: 0xA8
 		public DiskStreamingRequest cellDataStreamingRequest; //Field offset: 0xB0
@@ -450,57 +400,43 @@ public class ProbeReferenceVolume
 
 		public Cell cell
 		{
-			[CompilerGenerated]
 			 get { } //Length: 8
-			[CompilerGenerated]
 			 set { } //Length: 8
 		}
 
 		public int poolIndex
 		{
-			[CompilerGenerated]
 			 get { } //Length: 8
-			[CompilerGenerated]
 			 set { } //Length: 8
 		}
 
 		public PerScenarioDataInfo scenarioData
 		{
-			[CompilerGenerated]
 			 get { } //Length: 8
-			[CompilerGenerated]
 			 set { } //Length: 8
 		}
 
 		public CellStreamingScratchBuffer scratchBuffer
 		{
-			[CompilerGenerated]
 			 get { } //Length: 8
-			[CompilerGenerated]
 			 set { } //Length: 8
 		}
 
 		public CellStreamingScratchBufferLayout scratchBufferLayout
 		{
-			[CompilerGenerated]
 			 get { } //Length: 16
-			[CompilerGenerated]
 			 set { } //Length: 12
 		}
 
 		public State state
 		{
-			[CompilerGenerated]
 			 get { } //Length: 8
-			[CompilerGenerated]
 			 set { } //Length: 8
 		}
 
 		public bool streamSharedData
 		{
-			[CompilerGenerated]
 			 get { } //Length: 8
-			[CompilerGenerated]
 			 set { } //Length: 8
 		}
 
@@ -512,50 +448,36 @@ public class ProbeReferenceVolume
 
 		public void Dispose() { }
 
-		[CompilerGenerated]
 		public Cell get_cell() { }
 
-		[CompilerGenerated]
 		public int get_poolIndex() { }
 
-		[CompilerGenerated]
 		public PerScenarioDataInfo get_scenarioData() { }
 
-		[CompilerGenerated]
 		public CellStreamingScratchBuffer get_scratchBuffer() { }
 
-		[CompilerGenerated]
 		public CellStreamingScratchBufferLayout get_scratchBufferLayout() { }
 
-		[CompilerGenerated]
 		public State get_state() { }
 
-		[CompilerGenerated]
 		public bool get_streamSharedData() { }
 
 		public bool IsStreaming() { }
 
 		public void Reset() { }
 
-		[CompilerGenerated]
 		public void set_cell(Cell value) { }
 
-		[CompilerGenerated]
 		public void set_poolIndex(int value) { }
 
-		[CompilerGenerated]
 		public void set_scenarioData(PerScenarioDataInfo value) { }
 
-		[CompilerGenerated]
 		public void set_scratchBuffer(CellStreamingScratchBuffer value) { }
 
-		[CompilerGenerated]
 		public void set_scratchBufferLayout(CellStreamingScratchBufferLayout value) { }
 
-		[CompilerGenerated]
 		public void set_state(State value) { }
 
-		[CompilerGenerated]
 		public void set_streamSharedData(bool value) { }
 
 		public bool UpdateRequestState(DiskStreamingRequest request, ref bool isComplete) { }
@@ -569,9 +491,7 @@ public class ProbeReferenceVolume
 	internal class CellStreamingScratchBuffer
 	{
 		public NativeArray<byte> stagingBuffer; //Field offset: 0x10
-		[CompilerGenerated]
 		private readonly int <chunkCount>k__BackingField; //Field offset: 0x20
-		[CompilerGenerated]
 		private readonly int <chunkSize>k__BackingField; //Field offset: 0x24
 		private int m_CurrentBuffer; //Field offset: 0x28
 		private GraphicsBuffer[] m_GraphicsBuffers; //Field offset: 0x30
@@ -583,13 +503,11 @@ public class ProbeReferenceVolume
 
 		public int chunkCount
 		{
-			[CompilerGenerated]
 			 get { } //Length: 8
 		}
 
 		public int chunkSize
 		{
-			[CompilerGenerated]
 			 get { } //Length: 8
 		}
 
@@ -599,17 +517,14 @@ public class ProbeReferenceVolume
 
 		public GraphicsBuffer get_buffer() { }
 
-		[CompilerGenerated]
 		public int get_chunkCount() { }
 
-		[CompilerGenerated]
 		public int get_chunkSize() { }
 
 		public void Swap() { }
 
 	}
 
-	[GenerateHLSL(0, True, False, False, 1, False, False, False, -1, ".\\Library\\PackageCache\\com.unity.render-pipelines.core@9fe9377312a8\\Runtime\\Lighting\\ProbeVolume\\ProbeReferenceVolume.Streaming.cs", needAccessors = False, generateCBuffer = True)]
 	internal struct CellStreamingScratchBufferLayout
 	{
 		public int _SharedDestChunksOffset; //Field offset: 0x0
@@ -760,7 +675,7 @@ public class ProbeReferenceVolume
 
 	}
 
-	internal struct Volume : T
+	internal struct Volume : IEquatable<FixedList32Bytes<T>>
 	{
 		internal Vector3 corner; //Field offset: 0x0
 		internal Vector3 X; //Field offset: 0xC
@@ -800,9 +715,7 @@ public class ProbeReferenceVolume
 	internal static string defaultLightingScenario; //Field offset: 0x28
 	private static ProbeReferenceVolume s_Instance; //Field offset: 0x30
 	private ComputeBuffer m_EmptyIndexBuffer; //Field offset: 0x10
-	[CompilerGenerated]
 	private ProbeVolumeDebug <probeVolumeDebug>k__BackingField; //Field offset: 0x18
-	[CompilerGenerated]
 	private readonly Color[] <subdivisionDebugColors>k__BackingField; //Field offset: 0x20
 	private Mesh m_DebugMesh; //Field offset: 0x28
 	private Widget[] m_DebugItems; //Field offset: 0x30
@@ -873,7 +786,6 @@ public class ProbeReferenceVolume
 	private ObjectPool<Cell> m_CellPool; //Field offset: 0x200
 	private DataLocation m_TemporaryDataLocation; //Field offset: 0x208
 	private int m_TemporaryDataLocationMemCost; //Field offset: 0x270
-	[Obsolete("This field is only kept for migration purpose. #from(2023.3)")]
 	internal ProbeVolumeSceneData sceneData; //Field offset: 0x278
 	private Vector3Int minLoadedCellPos; //Field offset: 0x280
 	private Vector3Int maxLoadedCellPos; //Field offset: 0x28C
@@ -895,7 +807,6 @@ public class ProbeReferenceVolume
 	private ProbeVolumeBlendingTextureMemoryBudget m_BlendingMemoryBudget; //Field offset: 0x2E0
 	private ProbeVolumeSHBands m_SHBands; //Field offset: 0x2E4
 	internal bool clearAssetsOnVolumeClear; //Field offset: 0x2E8
-	[CompilerGenerated]
 	private List<ProbeVolumePerSceneData> <perSceneDataList>k__BackingField; //Field offset: 0x2F0
 
 	public ProbeVolumeBakingSet currentBakingSet
@@ -996,9 +907,7 @@ public class ProbeReferenceVolume
 
 	internal List<ProbeVolumePerSceneData> perSceneDataList
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		private set { } //Length: 16
 	}
 
@@ -1009,9 +918,7 @@ public class ProbeReferenceVolume
 
 	internal ProbeVolumeDebug probeVolumeDebug
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		private set { } //Length: 8
 	}
 
@@ -1038,7 +945,6 @@ public class ProbeReferenceVolume
 
 	public Color[] subdivisionDebugColors
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
 	}
 
@@ -1072,187 +978,126 @@ public class ProbeReferenceVolume
 
 	private ProbeReferenceVolume() { }
 
-	[CompilerGenerated]
 	private void <RegisterDebug>b__43_10(bool value) { }
 
-	[CompilerGenerated]
 	private bool <RegisterDebug>b__43_11() { }
 
-	[CompilerGenerated]
 	private int <RegisterDebug>b__43_12() { }
 
-	[CompilerGenerated]
 	private void <RegisterDebug>b__43_13(int value) { }
 
-	[CompilerGenerated]
 	private int <RegisterDebug>b__43_14() { }
 
-	[CompilerGenerated]
 	private void <RegisterDebug>b__43_15(int value) { }
 
-	[CompilerGenerated]
 	private float <RegisterDebug>b__43_16() { }
 
-	[CompilerGenerated]
 	private void <RegisterDebug>b__43_17(float value) { }
 
-	[CompilerGenerated]
 	private bool <RegisterDebug>b__43_2() { }
 
-	[CompilerGenerated]
 	private float <RegisterDebug>b__43_20() { }
 
-	[CompilerGenerated]
 	private void <RegisterDebug>b__43_21(float value) { }
 
-	[CompilerGenerated]
 	private bool <RegisterDebug>b__43_22() { }
 
-	[CompilerGenerated]
 	private int <RegisterDebug>b__43_23() { }
 
-	[CompilerGenerated]
 	private void <RegisterDebug>b__43_24(int v) { }
 
-	[CompilerGenerated]
 	private int <RegisterDebug>b__43_26() { }
 
-	[CompilerGenerated]
 	private int <RegisterDebug>b__43_27() { }
 
-	[CompilerGenerated]
 	private void <RegisterDebug>b__43_28(int v) { }
 
-	[CompilerGenerated]
 	private void <RegisterDebug>b__43_3(bool value) { }
 
-	[CompilerGenerated]
 	private int <RegisterDebug>b__43_30() { }
 
-	[CompilerGenerated]
 	private bool <RegisterDebug>b__43_31() { }
 
-	[CompilerGenerated]
 	private void <RegisterDebug>b__43_32(bool value) { }
 
-	[CompilerGenerated]
 	private bool <RegisterDebug>b__43_33() { }
 
-	[CompilerGenerated]
 	private float <RegisterDebug>b__43_34() { }
 
-	[CompilerGenerated]
 	private void <RegisterDebug>b__43_35(float value) { }
 
-	[CompilerGenerated]
 	private bool <RegisterDebug>b__43_38() { }
 
-	[CompilerGenerated]
 	private void <RegisterDebug>b__43_39(bool value) { }
 
-	[CompilerGenerated]
 	private bool <RegisterDebug>b__43_4() { }
 
-	[CompilerGenerated]
 	private bool <RegisterDebug>b__43_40() { }
 
-	[CompilerGenerated]
 	private void <RegisterDebug>b__43_41(bool value) { }
 
-	[CompilerGenerated]
 	private bool <RegisterDebug>b__43_42() { }
 
-	[CompilerGenerated]
 	private float <RegisterDebug>b__43_43() { }
 
-	[CompilerGenerated]
 	private void <RegisterDebug>b__43_44(float value) { }
 
-	[CompilerGenerated]
 	private bool <RegisterDebug>b__43_47() { }
 
-	[CompilerGenerated]
 	private float <RegisterDebug>b__43_48() { }
 
-	[CompilerGenerated]
 	private void <RegisterDebug>b__43_49(float value) { }
 
-	[CompilerGenerated]
 	private void <RegisterDebug>b__43_5(bool value) { }
 
-	[CompilerGenerated]
 	private bool <RegisterDebug>b__43_51() { }
 
-	[CompilerGenerated]
 	private void <RegisterDebug>b__43_52(bool value) { }
 
-	[CompilerGenerated]
 	private bool <RegisterDebug>b__43_53() { }
 
-	[CompilerGenerated]
 	private void <RegisterDebug>b__43_54(bool value) { }
 
-	[CompilerGenerated]
 	private bool <RegisterDebug>b__43_55() { }
 
-	[CompilerGenerated]
 	private bool <RegisterDebug>b__43_56() { }
 
-	[CompilerGenerated]
 	private void <RegisterDebug>b__43_57(bool value) { }
 
-	[CompilerGenerated]
 	private bool <RegisterDebug>b__43_58() { }
 
-	[CompilerGenerated]
 	private void <RegisterDebug>b__43_59(bool value) { }
 
-	[CompilerGenerated]
 	private float <RegisterDebug>b__43_6() { }
 
-	[CompilerGenerated]
 	private bool <RegisterDebug>b__43_67() { }
 
-	[CompilerGenerated]
 	private void <RegisterDebug>b__43_68(bool value) { }
 
-	[CompilerGenerated]
 	private bool <RegisterDebug>b__43_69() { }
 
-	[CompilerGenerated]
 	private void <RegisterDebug>b__43_7(float value) { }
 
-	[CompilerGenerated]
 	private bool <RegisterDebug>b__43_71() { }
 
-	[CompilerGenerated]
 	private void <RegisterDebug>b__43_72(bool value) { }
 
-	[CompilerGenerated]
 	private bool <RegisterDebug>b__43_73() { }
 
-	[CompilerGenerated]
 	private void <RegisterDebug>b__43_74(bool value) { }
 
-	[CompilerGenerated]
 	private int <RegisterDebug>b__43_83() { }
 
-	[CompilerGenerated]
 	private void <RegisterDebug>b__43_84(int value) { }
 
-	[CompilerGenerated]
 	private int <RegisterDebug>b__43_85() { }
 
-	[CompilerGenerated]
 	private void <RegisterDebug>b__43_86(int value) { }
 
-	[CompilerGenerated]
 	private bool <RegisterDebug>b__43_9() { }
 
-	[CompilerGenerated]
 	private void <RegisterDebug>g__RefreshDebug|43_0(Field<T> field, T value) { }
 
-	[CompilerGenerated]
 	private void <RegisterDebug>g__RefreshScenarioNames|43_75(string guid) { }
 
 	private bool AddBlendingBricks(Cell cell) { }
@@ -1371,12 +1216,10 @@ public class ProbeReferenceVolume
 
 	public string get_otherScenario() { }
 
-	[CompilerGenerated]
 	internal List<ProbeVolumePerSceneData> get_perSceneDataList() { }
 
 	public bool get_probeOcclusion() { }
 
-	[CompilerGenerated]
 	internal ProbeVolumeDebug get_probeVolumeDebug() { }
 
 	public float get_scenarioBlendingFactor() { }
@@ -1387,7 +1230,6 @@ public class ProbeReferenceVolume
 
 	public bool get_skyOcclusionShadingDirection() { }
 
-	[CompilerGenerated]
 	public Color[] get_subdivisionDebugColors() { }
 
 	internal bool get_supportLightingScenarios() { }
@@ -1448,8 +1290,6 @@ public class ProbeReferenceVolume
 
 	private bool LoadCells(List<int> cellIndices) { }
 
-	[Conditional("UNITY_EDITOR")]
-	[Conditional("DEVELOPMENT_BUILD")]
 	private void LogStreaming(string log) { }
 
 	internal float MaxBrickSize() { }
@@ -1496,7 +1336,6 @@ public class ProbeReferenceVolume
 
 	internal void RemovePendingScene(string sceneGUID, List<int> cellList) { }
 
-	[Obsolete("Use the other override to support sampling offset in debug modes. #from(6000.0)")]
 	public void RenderDebug(Camera camera, Texture exposureTexture) { }
 
 	public void RenderDebug(Camera camera, ProbeVolumesOptions options, Texture exposureTexture) { }
@@ -1523,10 +1362,8 @@ public class ProbeReferenceVolume
 
 	public void set_numberOfCellsBlendedPerFrame(int value) { }
 
-	[CompilerGenerated]
 	private void set_perSceneDataList(List<ProbeVolumePerSceneData> value) { }
 
-	[CompilerGenerated]
 	private void set_probeVolumeDebug(ProbeVolumeDebug value) { }
 
 	public void set_scenarioBlendingFactor(float value) { }
@@ -1593,7 +1430,7 @@ public class ProbeReferenceVolume
 
 	internal void UpdateConstantBuffer(CommandBuffer cmd, ProbeVolumeShadingParameters parameters) { }
 
-	private void UpdateDataLocationTexture(Texture output, NativeArray<T> input) { }
+	private void UpdateDataLocationTexture(Texture output, NativeArray<TEnum> input) { }
 
 	private static void UpdateDebugFromSelection(ref Vector4[] _AdjustmentVolumeBounds, ref int _AdjustmentVolumeCount) { }
 

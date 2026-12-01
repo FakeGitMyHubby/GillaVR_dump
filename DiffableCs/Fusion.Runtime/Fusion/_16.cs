@@ -1,10 +1,7 @@
 namespace Fusion;
 
-[NetworkStructWeaved(16)]
-public struct _16 : T, Action<ListPlayerCustomPropertiesResult>, T
+public struct _16 : IReadOnlyCollection<T>, T, IReadOnlyCollection<TContainer>
 {
-	[CompilerGenerated]
-	[UnsafeValueType]
 	public struct <Data>e__FixedBuffer
 	{
 		public uint FixedElementField; //Field offset: 0x0
@@ -12,7 +9,6 @@ public struct _16 : T, Action<ListPlayerCustomPropertiesResult>, T
 	}
 
 	public const int SIZE = null; //Field offset: 0x0
-	[FixedBuffer(typeof(uint), 16)]
 	public <Data>e__FixedBuffer Data; //Field offset: 0x0
 	private uint _data0; //Field offset: 0x0
 	private uint _data1; //Field offset: 0x4

@@ -1,125 +1,133 @@
 //Type is in global namespace
 
-[DefaultExecutionOrder(60)]
 public class ModMenu : MonoBehaviour
 {
-	[CompilerGenerated]
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Comparison<ModPlayer> <>9__19_0; //Field offset: 0x8
-		public static Action <>9__24_12; //Field offset: 0x10
-		public static Action <>9__24_14; //Field offset: 0x18
-		public static Action <>9__24_16; //Field offset: 0x20
-		public static Action <>9__24_18; //Field offset: 0x28
-		public static Func<bool> <>9__177_27; //Field offset: 0x30
-		public static Func<bool> <>9__177_28; //Field offset: 0x38
-		public static Action<bool> <>9__177_29; //Field offset: 0x40
-		public static Func<bool> <>9__177_33; //Field offset: 0x48
-		public static Func<bool> <>9__177_39; //Field offset: 0x50
-		public static Action<bool> <>9__177_40; //Field offset: 0x58
-		public static Func<string> <>9__177_41; //Field offset: 0x60
-		public static Func<string> <>9__177_43; //Field offset: 0x68
-		public static Func<string> <>9__177_45; //Field offset: 0x70
-		public static Func<string> <>9__177_47; //Field offset: 0x78
-		public static Func<string> <>9__177_49; //Field offset: 0x80
-		public static Func<string> <>9__177_51; //Field offset: 0x88
-		public static Func<string> <>9__177_53; //Field offset: 0x90
-		public static Func<string> <>9__177_55; //Field offset: 0x98
-		public static Func<bool> <>9__184_0; //Field offset: 0xA0
-		public static Action<bool> <>9__184_1; //Field offset: 0xA8
+		public static Predicate<Transform> <>9__38_0; //Field offset: 0x8
 
 		private static <>c() { }
 
 		public <>c() { }
 
-		internal bool <BuildPages>b__177_27() { }
-
-		internal bool <BuildPages>b__177_28() { }
-
-		internal void <BuildPages>b__177_29(bool on) { }
-
-		internal bool <BuildPages>b__177_33() { }
-
-		internal bool <BuildPages>b__177_39() { }
-
-		internal void <BuildPages>b__177_40(bool on) { }
-
-		internal string <BuildPages>b__177_41() { }
-
-		internal string <BuildPages>b__177_43() { }
-
-		internal string <BuildPages>b__177_45() { }
-
-		internal string <BuildPages>b__177_47() { }
-
-		internal string <BuildPages>b__177_49() { }
-
-		internal string <BuildPages>b__177_51() { }
-
-		internal string <BuildPages>b__177_53() { }
-
-		internal string <BuildPages>b__177_55() { }
-
-		internal void <ModGo>b__24_12() { }
-
-		internal void <ModGo>b__24_14() { }
-
-		internal void <ModGo>b__24_16() { }
-
-		internal void <ModGo>b__24_18() { }
-
-		internal int <PlayersInRoom>b__19_0(ModPlayer x, ModPlayer y) { }
-
-		internal bool <PunchItems>b__184_0() { }
-
-		internal void <PunchItems>b__184_1(bool on) { }
+		internal bool <Loose>b__38_0(Transform t) { }
 
 	}
 
-	[CompilerGenerated]
-	private sealed class <>c__DisplayClass177_0
+	private sealed class <>c
 	{
-		public Entry entry; //Field offset: 0x10
-		public ModMenu <>4__this; //Field offset: 0x18
+		public static readonly <>c <>9; //Field offset: 0x0
+		public static Comparison<ModPlayer> <>9__21_0; //Field offset: 0x8
+		public static Func<bool> <>9__26_0; //Field offset: 0x10
+		public static Action <>9__26_14; //Field offset: 0x18
+		public static Action <>9__26_16; //Field offset: 0x20
+		public static Action <>9__26_18; //Field offset: 0x28
+		public static Action <>9__26_20; //Field offset: 0x30
+		public static Func<bool> <>9__183_25; //Field offset: 0x38
+		public static Func<bool> <>9__183_26; //Field offset: 0x40
+		public static Action<bool> <>9__183_27; //Field offset: 0x48
+		public static Func<bool> <>9__183_31; //Field offset: 0x50
+		public static Func<bool> <>9__183_33; //Field offset: 0x58
+		public static Func<bool> <>9__183_38; //Field offset: 0x60
+		public static Action<bool> <>9__183_39; //Field offset: 0x68
+		public static Func<string> <>9__183_40; //Field offset: 0x70
+		public static Func<string> <>9__183_42; //Field offset: 0x78
+		public static Func<string> <>9__183_44; //Field offset: 0x80
+		public static Func<string> <>9__183_46; //Field offset: 0x88
+		public static Func<string> <>9__183_48; //Field offset: 0x90
+		public static Func<string> <>9__183_50; //Field offset: 0x98
+		public static Func<string> <>9__183_52; //Field offset: 0xA0
+		public static Func<string> <>9__183_54; //Field offset: 0xA8
+		public static Func<string> <>9__183_56; //Field offset: 0xB0
+		public static Func<string> <>9__183_58; //Field offset: 0xB8
+		public static Func<bool> <>9__190_0; //Field offset: 0xC0
+		public static Action<bool> <>9__190_1; //Field offset: 0xC8
 
-		public <>c__DisplayClass177_0() { }
+		private static <>c() { }
 
-		internal void <BuildPages>b__72() { }
+		public <>c() { }
+
+		internal bool <BuildPages>b__183_25() { }
+
+		internal bool <BuildPages>b__183_26() { }
+
+		internal void <BuildPages>b__183_27(bool on) { }
+
+		internal bool <BuildPages>b__183_31() { }
+
+		internal bool <BuildPages>b__183_33() { }
+
+		internal bool <BuildPages>b__183_38() { }
+
+		internal void <BuildPages>b__183_39(bool on) { }
+
+		internal string <BuildPages>b__183_40() { }
+
+		internal string <BuildPages>b__183_42() { }
+
+		internal string <BuildPages>b__183_44() { }
+
+		internal string <BuildPages>b__183_46() { }
+
+		internal string <BuildPages>b__183_48() { }
+
+		internal string <BuildPages>b__183_50() { }
+
+		internal string <BuildPages>b__183_52() { }
+
+		internal string <BuildPages>b__183_54() { }
+
+		internal string <BuildPages>b__183_56() { }
+
+		internal string <BuildPages>b__183_58() { }
+
+		internal bool <ModGo>b__26_0() { }
+
+		internal void <ModGo>b__26_14() { }
+
+		internal void <ModGo>b__26_16() { }
+
+		internal void <ModGo>b__26_18() { }
+
+		internal void <ModGo>b__26_20() { }
+
+		internal int <PlayersInRoom>b__21_0(ModPlayer x, ModPlayer y) { }
+
+		internal bool <PunchItems>b__190_0() { }
+
+		internal void <PunchItems>b__190_1(bool on) { }
 
 	}
 
-	[CompilerGenerated]
-	private sealed class <>c__DisplayClass177_1
+	private sealed class <>c__DisplayClass183_0
 	{
 		public int index; //Field offset: 0x10
 		public Entry e; //Field offset: 0x18
 		public ModMenu <>4__this; //Field offset: 0x20
 
-		public <>c__DisplayClass177_1() { }
+		public <>c__DisplayClass183_0() { }
 
-		internal void <BuildPages>b__73() { }
+		internal void <BuildPages>b__75() { }
 
 	}
 
-	[CompilerGenerated]
-	private sealed class <>c__DisplayClass181_0
+	private sealed class <>c__DisplayClass187_0
 	{
 		public ModMenu <>4__this; //Field offset: 0x10
 		public bool sold; //Field offset: 0x18
 
-		public <>c__DisplayClass181_0() { }
+		public <>c__DisplayClass187_0() { }
 
 	}
 
-	[CompilerGenerated]
-	private sealed class <>c__DisplayClass181_1
+	private sealed class <>c__DisplayClass187_1
 	{
 		public float size; //Field offset: 0x10
 		public string label; //Field offset: 0x18
-		public <>c__DisplayClass181_0 CS$<>8__locals1; //Field offset: 0x20
+		public <>c__DisplayClass187_0 CS$<>8__locals1; //Field offset: 0x20
 
-		public <>c__DisplayClass181_1() { }
+		public <>c__DisplayClass187_1() { }
 
 		internal bool <SizeItems>b__0() { }
 
@@ -127,145 +135,123 @@ public class ModMenu : MonoBehaviour
 
 	}
 
-	[CompilerGenerated]
-	private sealed class <>c__DisplayClass189_0
+	private sealed class <>c__DisplayClass193_0
+	{
+		public int at; //Field offset: 0x10
+		public int level; //Field offset: 0x14
+		public ModMenu <>4__this; //Field offset: 0x18
+
+		public <>c__DisplayClass193_0() { }
+
+		internal void <TeleportItems>b__0() { }
+
+		internal bool <TeleportItems>b__1() { }
+
+	}
+
+	private sealed class <>c__DisplayClass199_0
 	{
 		public Action<bool> set; //Field offset: 0x10
 		public Func<bool> on; //Field offset: 0x18
 		public string label; //Field offset: 0x20
 		public ModMenu <>4__this; //Field offset: 0x28
 
-		public <>c__DisplayClass189_0() { }
+		public <>c__DisplayClass199_0() { }
 
 		internal void <Toggle>b__0() { }
 
 	}
 
-	[CompilerGenerated]
-	private sealed class <>c__DisplayClass211_0
+	private sealed class <>c__DisplayClass235_0
 	{
 		public Row r; //Field offset: 0x10
 
-		public <>c__DisplayClass211_0() { }
+		public <>c__DisplayClass235_0() { }
 
 		internal void <MakeSimpleRow>b__0() { }
 
 	}
 
-	[CompilerGenerated]
-	private sealed class <>c__DisplayClass216_0
+	private sealed class <>c__DisplayClass240_0
 	{
 		public Row r; //Field offset: 0x10
 
-		public <>c__DisplayClass216_0() { }
+		public <>c__DisplayClass240_0() { }
 
 		internal void <MakeRow>b__0() { }
 
 	}
 
-	[CompilerGenerated]
-	private sealed class <>c__DisplayClass24_0
+	private sealed class <>c__DisplayClass26_0
 	{
 		public int per; //Field offset: 0x10
 		public ModMenu <>4__this; //Field offset: 0x18
 
-		public <>c__DisplayClass24_0() { }
+		public <>c__DisplayClass26_0() { }
 
-		internal void <ModGo>b__1() { }
+		internal void <ModGo>b__3() { }
 
 	}
 
-	[CompilerGenerated]
-	private sealed class <>c__DisplayClass24_1
+	private sealed class <>c__DisplayClass26_1
 	{
 		public ModPlayer who; //Field offset: 0x10
-		public <>c__DisplayClass24_0 CS$<>8__locals1; //Field offset: 0x28
+		public <>c__DisplayClass26_0 CS$<>8__locals1; //Field offset: 0x30
 
-		public <>c__DisplayClass24_1() { }
+		public <>c__DisplayClass26_1() { }
 
-		internal void <ModGo>b__0() { }
+		internal void <ModGo>b__2() { }
 
 	}
 
-	[CompilerGenerated]
-	private sealed class <>c__DisplayClass24_2
+	private sealed class <>c__DisplayClass26_2
 	{
 		public int m; //Field offset: 0x10
 		public ModMenu <>4__this; //Field offset: 0x18
 
-		public <>c__DisplayClass24_2() { }
-
-		internal void <ModGo>b__7() { }
-
-	}
-
-	[CompilerGenerated]
-	private sealed class <>c__DisplayClass24_3
-	{
-		public string r; //Field offset: 0x10
-		public ModMenu <>4__this; //Field offset: 0x18
-
-		public <>c__DisplayClass24_3() { }
+		public <>c__DisplayClass26_2() { }
 
 		internal void <ModGo>b__9() { }
 
 	}
 
-	[CompilerGenerated]
-	private sealed class <>c__DisplayClass26_0
+	private sealed class <>c__DisplayClass26_3
+	{
+		public string r; //Field offset: 0x10
+		public ModMenu <>4__this; //Field offset: 0x18
+
+		public <>c__DisplayClass26_3() { }
+
+		internal void <ModGo>b__11() { }
+
+	}
+
+	private sealed class <>c__DisplayClass28_0
 	{
 		public ModMenu <>4__this; //Field offset: 0x10
 		public string what; //Field offset: 0x18
 		public ModPlayer who; //Field offset: 0x20
-		public int minutes; //Field offset: 0x38
+		public int minutes; //Field offset: 0x40
 
-		public <>c__DisplayClass26_0() { }
+		public <>c__DisplayClass28_0() { }
 
 		internal void <ModSendNow>b__0(bool done, string said) { }
 
 	}
 
-	[CompilerGenerated]
-	private sealed class <Fireworks>d__319 : T, TKey, T
+	private sealed class <>c__DisplayClass30_0
 	{
-		private int <>1__state; //Field offset: 0x10
-		private object <>2__current; //Field offset: 0x18
-		public ModMenu <>4__this; //Field offset: 0x20
-		private Vector3 <from>5__2; //Field offset: 0x28
-		private int <i>5__3; //Field offset: 0x34
-		private Vector3 <start>5__4; //Field offset: 0x38
-		private Vector3 <top>5__5; //Field offset: 0x44
-		private GameObject <trail>5__6; //Field offset: 0x50
-		private float <t>5__7; //Field offset: 0x58
+		public string account; //Field offset: 0x10
+		public Action<string, string, int, string, string, Action<bool, string>> send; //Field offset: 0x18
+		public string what; //Field offset: 0x20
+		public int minutes; //Field offset: 0x28
+		public string why; //Field offset: 0x30
+		public string room; //Field offset: 0x38
+		public Action<bool, string> done; //Field offset: 0x40
 
-		private object System.Collections.Generic.IEnumerator<System.Object>.Current
-		{
-			[DebuggerHidden]
-			 get { } //Length: 8
-		}
+		public <>c__DisplayClass30_0() { }
 
-		private object System.Collections.IEnumerator.Current
-		{
-			[DebuggerHidden]
-			 get { } //Length: 8
-		}
-
-		[DebuggerHidden]
-		public <Fireworks>d__319(int <>1__state) { }
-
-		private bool MoveNext() { }
-
-		[DebuggerHidden]
-		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
-
-		[DebuggerHidden]
-		private object System.Collections.IEnumerator.get_Current() { }
-
-		[DebuggerHidden]
-		private void System.Collections.IEnumerator.Reset() { }
-
-		[DebuggerHidden]
-		private void System.IDisposable.Dispose() { }
+		internal void <ModSendTo>b__0(bool ok, string said, string refused) { }
 
 	}
 
@@ -292,6 +278,8 @@ public class ModMenu : MonoBehaviour
 		public Func<string> value; //Field offset: 0x20
 		public Action press; //Field offset: 0x28
 		public bool repeats; //Field offset: 0x30
+		public Func<bool> locked; //Field offset: 0x38
+		public string lockNote; //Field offset: 0x40
 
 		public Item() { }
 
@@ -305,6 +293,7 @@ public class ModMenu : MonoBehaviour
 		SizeAndOP = null,
 		Punch = null,
 		Moderator = null,
+		Teleport = null,
 	}
 
 	private class Marker
@@ -317,22 +306,12 @@ public class ModMenu : MonoBehaviour
 
 	}
 
-	public enum MicState : int
-	{
-		Starting = null,
-		NoPermission = null,
-		NoDevice = null,
-		StartFailed = null,
-		Stalled = null,
-		SilentInput = null,
-		Running = null,
-	}
-
 	public struct ModPlayer
 	{
 		public string name; //Field offset: 0x0
 		public string account; //Field offset: 0x8
-		public NetworkApe ape; //Field offset: 0x10
+		public string uid; //Field offset: 0x10
+		public NetworkApe ape; //Field offset: 0x18
 
 	}
 
@@ -375,233 +354,182 @@ public class ModMenu : MonoBehaviour
 		public Color offCol; //Field offset: 0x88
 		public Color onCol; //Field offset: 0x98
 		public float knobT; //Field offset: 0xA8
+		public Image[] lockIcon; //Field offset: 0xB0
+		public Text lockNote; //Field offset: 0xB8
 
 		public Row() { }
 
 	}
 
-	public const string ModeratorsTitle = null; //Field offset: 0x0
-	private const float Pad = null; //Field offset: 0x0
-	private const float HeaderH = null; //Field offset: 0x0
-	private const float TabsH = null; //Field offset: 0x0
-	private const float DotsH = null; //Field offset: 0x0
-	private const float RowH = null; //Field offset: 0x0
-	private const float RowGap = null; //Field offset: 0x0
-	private const float FootH = null; //Field offset: 0x0
-	private const float SimpleTitleH = null; //Field offset: 0x0
-	private const string Prefs = null; //Field offset: 0x0
-	private const float SimpleRowH = null; //Field offset: 0x0
-	private const float SimpleRowGap = null; //Field offset: 0x0
-	private const float SimpleFootH = null; //Field offset: 0x0
-	private const float BaseW = null; //Field offset: 0x0
-	private const float OpW = null; //Field offset: 0x0
-	public const float OpPulse = null; //Field offset: 0x0
-	private const int SpawnMask = null; //Field offset: 0x0
-	private const int ItemsAtMost = null; //Field offset: 0x0
-	private const float CeilingFar = null; //Field offset: 0x0
-	private const float RepeatEvery = null; //Field offset: 0x0
-	private const float RepeatAfter = null; //Field offset: 0x0
-	public const float HeldUp = null; //Field offset: 0x0
-	public const float HeldAlong = null; //Field offset: 0x0
-	public const float HeldOut = null; //Field offset: 0x0
-	private const float PunchW = null; //Field offset: 0x0
-	private const float OpFit = null; //Field offset: 0x0
-	private const float FitM = null; //Field offset: 0x0
-	private const float OpColGap = null; //Field offset: 0x0
-	private const int PerPage = null; //Field offset: 0x0
-	private const float SimpleWhereH = null; //Field offset: 0x0
-	[TupleElementNames(new IL2CPP_TYPE_STRING[] {"label", "minutes"})]
 	public static readonly ValueTuple<string, int>[] ModTimes; //Field offset: 0x0
-	public const int ModBanMinutes = null; //Field offset: 0x0
-	public static readonly string[] ModReasons; //Field offset: 0x8
-	public static Func<List<ModPlayer>> ModPlayersNow; //Field offset: 0x10
-	public static Action<string, string, int, string, string, Action<bool, string>> ModSend; //Field offset: 0x18
-	private static Kind making; //Field offset: 0x20
-	private static readonly float FullH; //Field offset: 0x24
-	private static readonly Color OpLitBand; //Field offset: 0x28
-	public static readonly Color OpGlow; //Field offset: 0x38
-	public static readonly Color OpGlow2; //Field offset: 0x48
-	private static readonly Color SimpleOff; //Field offset: 0x58
-	private static readonly Color SimpleOn; //Field offset: 0x68
-	private static readonly Color SimpleBox; //Field offset: 0x78
-	private static readonly Color SimpleBoxOn; //Field offset: 0x88
-	private static readonly Color SimpleWhere; //Field offset: 0x98
-	private static ModMenu makingHost; //Field offset: 0xA8
-	private static readonly Color KnobOff; //Field offset: 0xB0
-	private static readonly Color TextDim; //Field offset: 0xC0
-	private static readonly Color DotOff; //Field offset: 0xD0
-	private static readonly Quaternion AimFromGrip; //Field offset: 0xE0
-	private static readonly string[] PlaceNames; //Field offset: 0xF0
-	public static readonly float[] SoldSizes; //Field offset: 0xF8
-	private static readonly ValueTuple<string, float>[] OwnerSizes; //Field offset: 0x100
-	private static readonly List<ModMenu> rowBoards; //Field offset: 0x108
+	public static readonly ValueTuple<string, int>[] ModBanDays; //Field offset: 0x8
+	public static readonly string[] ModReasons; //Field offset: 0x10
+	public static Func<List<ModPlayer>> ModPlayersNow; //Field offset: 0x18
+	public static Action<string, string, int, string, string, Action<bool, string>> ModSend; //Field offset: 0x20
+	public static Action<string, string, int, string, string, Action<bool, string, string>> ModSendRaw; //Field offset: 0x28
+	private static Kind making; //Field offset: 0x30
+	private static readonly float FullH; //Field offset: 0x34
+	private static readonly Color OpLitBand; //Field offset: 0x38
+	public static readonly Color OpGlow; //Field offset: 0x48
+	public static readonly Color OpGlow2; //Field offset: 0x58
+	private static readonly Color SimpleOff; //Field offset: 0x68
+	private static readonly Color SimpleOn; //Field offset: 0x78
+	private static readonly Color SimpleBox; //Field offset: 0x88
+	private static readonly Color SimpleBoxOn; //Field offset: 0x98
+	private static readonly Color SimpleWhere; //Field offset: 0xA8
+	private static ModMenu makingHost; //Field offset: 0xB8
+	private static readonly Color KnobOff; //Field offset: 0xC0
+	private static readonly Color TextDim; //Field offset: 0xD0
+	private static readonly Color DotOff; //Field offset: 0xE0
+	private static readonly Quaternion AimFromGrip; //Field offset: 0xF0
+	private static readonly string[] PlaceNames; //Field offset: 0x100
+	private static bool ownerMenuReported; //Field offset: 0x108
+	public static readonly float[] SoldSizes; //Field offset: 0x110
+	private static readonly ValueTuple<string, float>[] OwnerSizes; //Field offset: 0x118
+	private static readonly ValueTuple<string, string, Vector3, Vector3, int>[] TeleportPlaces; //Field offset: 0x120
+	private static readonly Color TeleGreen; //Field offset: 0x128
+	private static readonly Color TeleBox; //Field offset: 0x138
+	private static readonly Color TeleRow; //Field offset: 0x148
+	private static readonly Color TeleWhere; //Field offset: 0x158
+	private static readonly Color32 TeleSlabMid; //Field offset: 0x168
+	private static readonly Color32 TeleSlabEdge; //Field offset: 0x16C
+	private static readonly Color TeleLockedRow; //Field offset: 0x170
+	private static readonly Color TeleLockedBox; //Field offset: 0x180
+	private static readonly Color TeleLockedWords; //Field offset: 0x190
+	private static readonly Color LockGold; //Field offset: 0x1A0
+	private static readonly List<ModMenu> rowBoards; //Field offset: 0x1B0
 	private ModStep modStep; //Field offset: 0x20
 	private ModPlayer modWho; //Field offset: 0x28
-	private string modWhat; //Field offset: 0x40
-	private string modWhy; //Field offset: 0x48
-	private string modListed; //Field offset: 0x50
-	private string modRoom; //Field offset: 0x58
-	private string modRoomCode; //Field offset: 0x60
-	private int modMinutes; //Field offset: 0x68
-	private int modFrom; //Field offset: 0x6C
-	private bool modSending; //Field offset: 0x70
-	private float modListAt; //Field offset: 0x74
-	private bool leaving; //Field offset: 0x78
-	private bool wasOff; //Field offset: 0x79
-	private Nullable<Lobby> game; //Field offset: 0x7C
-	[Header("Which menu")]
-	public Kind kind; //Field offset: 0x84
-	[Tooltip("A shop menu's stand: its board stands here (its face out along this transform's -Z), up while you're near.")]
-	public Transform stand; //Field offset: 0x88
-	[Tooltip("A shop menu's board: how wide it is (m), and how near your head must be for it to be up (m).")]
-	public float standWidth; //Field offset: 0x90
-	[Tooltip("A shop menu's board: how wide it is (m), and how near your head must be for it to be up (m).")]
-	public float standReach; //Field offset: 0x94
-	[Header("Menu")]
-	[Tooltip("Your right index fingertip, this far (m) out from the controller along where it points (when the ape's own isn't to be had).")]
-	public float fingerLength; //Field offset: 0x98
-	[Tooltip("A press counts this far (m) in front of a row's face, and this far behind it.")]
-	public float pressReach; //Field offset: 0x9C
-	[Tooltip("A press counts this far (m) in front of a row's face, and this far behind it.")]
-	public float pressThrough; //Field offset: 0xA0
-	[Tooltip("Seconds before another row can be pressed.")]
-	public float pressCooldown; //Field offset: 0xA4
-	[Tooltip("Played on a press (empty: borrowed from one of the map's own buttons).")]
-	public AudioClip click; //Field offset: 0xA8
-	[Header("Mods")]
-	[Tooltip("Speed boost: the jump multiplier and the cap on launch speed are multiplied by these.")]
-	public float boostMultiplier; //Field offset: 0xB0
-	[Header("Mods")]
-	[Tooltip("Speed boost: the jump multiplier and the cap on launch speed are multiplied by these.")]
-	public float boostMaxJump; //Field offset: 0xB4
-	[Tooltip("Super jump: the same, multiplied again.")]
-	public float superJump; //Field offset: 0xB8
-	[Tooltip("Super jump: the same, multiplied again.")]
-	public float superMaxJump; //Field offset: 0xBC
-	[Tooltip("Low gravity: this much of the gravity there was.")]
-	public float lowGravity; //Field offset: 0xC0
-	[Tooltip("Long arms: your hands reach this much further (m), and the most an arm can stretch grows by this much.")]
-	public float longArmReach; //Field offset: 0xC4
-	[Tooltip("Long arms: your hands reach this much further (m), and the most an arm can stretch grows by this much.")]
-	public float longArmStretch; //Field offset: 0xC8
-	[Tooltip("Platforms: how wide each one is (m).")]
-	public float platformSize; //Field offset: 0xCC
-	[Tooltip("Spawned monsters appear this far away (m), in front of you if there's room.")]
-	public float spawnMin; //Field offset: 0xD0
-	[Tooltip("Spawned monsters appear this far away (m), in front of you if there's room.")]
-	public float spawnMax; //Field offset: 0xD4
-	[Tooltip("Fullbright: the ambient light everything gets.")]
-	public Color fullbrightAmbient; //Field offset: 0xD8
-	public Color monsterColour; //Field offset: 0xE8
-	public Color playerColour; //Field offset: 0xF8
-	private float W; //Field offset: 0x108
-	private float H; //Field offset: 0x10C
-	private ModMenu host; //Field offset: 0x110
-	private bool extra; //Field offset: 0x118
-	private readonly List<Item> simpleItems; //Field offset: 0x120
-	private bool opLook; //Field offset: 0x128
-	private bool showSize; //Field offset: 0x129
-	private bool swapping; //Field offset: 0x12A
-	private Outline titleRim; //Field offset: 0x130
-	private Image frameDots; //Field offset: 0x138
-	private Image wash; //Field offset: 0x140
-	private Sprite dotsSprite; //Field offset: 0x148
-	private Hit swapKey; //Field offset: 0x150
-	private Sprite backSprite; //Field offset: 0x158
-	private Font titleFont; //Field offset: 0x160
-	private Font bodyFont; //Field offset: 0x168
-	private Sprite square; //Field offset: 0x170
-	private Color Accent; //Field offset: 0x178
-	private Color AccentHot; //Field offset: 0x188
-	private readonly List<Page> pages; //Field offset: 0x198
-	private readonly List<Row> rows; //Field offset: 0x1A0
-	private readonly List<Image> dots; //Field offset: 0x1A8
-	private Hit prev; //Field offset: 0x1B0
-	private Hit next; //Field offset: 0x1B8
-	private int page; //Field offset: 0x1C0
-	private Canvas canvas; //Field offset: 0x1C8
-	private Transform root; //Field offset: 0x1D0
-	private Text pageText; //Field offset: 0x1D8
-	private Text countText; //Field offset: 0x1E0
-	private Text footText; //Field offset: 0x1E8
-	private Transform cursor; //Field offset: 0x1F0
-	private Font font; //Field offset: 0x1F8
-	private Sprite rounded; //Field offset: 0x200
-	private Sprite circle; //Field offset: 0x208
-	private Sprite soft; //Field offset: 0x210
-	private Material unlitMat; //Field offset: 0x218
-	private AudioSource sound; //Field offset: 0x220
-	private bool shown; //Field offset: 0x228
-	private bool closing; //Field offset: 0x229
-	private float anim; //Field offset: 0x22C
-	private float closeAt; //Field offset: 0x230
-	private float slide; //Field offset: 0x234
-	private int slideDir; //Field offset: 0x238
-	private Hit lastTouched; //Field offset: 0x240
-	private float nextPress; //Field offset: 0x248
-	private string toast; //Field offset: 0x250
-	private float toastUntil; //Field offset: 0x258
-	private Transform apeTip; //Field offset: 0x260
-	private Player gt; //Field offset: 0x268
-	private Rigidbody body; //Field offset: 0x270
-	private Vector3 spawnPos; //Field offset: 0x278
-	private Quaternion spawnRot; //Field offset: 0x284
-	private Place place; //Field offset: 0x294
-	private float sizeM; //Field offset: 0x298
-	private float upM; //Field offset: 0x29C
-	private float outM; //Field offset: 0x2A0
-	private float turnDeg; //Field offset: 0x2A4
-	private float flySpeed; //Field offset: 0x2A8
-	private Renderer[] hiddenToy; //Field offset: 0x2B0
-	private float nextRepeat; //Field offset: 0x2B8
-	private Hit clicked; //Field offset: 0x2C0
-	private bool fly; //Field offset: 0x2C8
-	private bool fastFly; //Field offset: 0x2C9
-	private bool speed; //Field offset: 0x2CA
-	private bool superJumpOn; //Field offset: 0x2CB
-	private bool longArms; //Field offset: 0x2CC
-	private bool hover; //Field offset: 0x2CD
-	private bool noclip; //Field offset: 0x2CE
-	private bool floating; //Field offset: 0x2CF
-	private bool savedUseGravity; //Field offset: 0x2D0
-	private float baseJump; //Field offset: 0x2D4
-	private float baseMaxJump; //Field offset: 0x2D8
-	private float savedArmLength; //Field offset: 0x2DC
-	private Vector3 savedLeftOffset; //Field offset: 0x2E0
-	private Vector3 savedRightOffset; //Field offset: 0x2EC
-	private LayerMask savedLayers; //Field offset: 0x2F8
-	private readonly List<Collider> offColliders; //Field offset: 0x300
-	private bool hadLongArms; //Field offset: 0x308
-	private bool hadNoclip; //Field offset: 0x309
-	private int gravityMode; //Field offset: 0x30C
-	private int gravityNow; //Field offset: 0x310
-	private Vector3 savedGravity; //Field offset: 0x314
-	private Nullable<Vector3> checkpoint; //Field offset: 0x320
-	private int playerCursor; //Field offset: 0x330
-	private bool platforms; //Field offset: 0x334
-	private Material platformMat; //Field offset: 0x338
-	private Transform platL; //Field offset: 0x340
-	private Transform platR; //Field offset: 0x348
-	private readonly List<GameObject> dropped; //Field offset: 0x350
-	private readonly Dictionary<Animator, float> frozenAnims; //Field offset: 0x358
-	private bool fullbright; //Field offset: 0x360
-	private AmbientMode savedAmbientMode; //Field offset: 0x364
-	private Color savedSky; //Field offset: 0x368
-	private Color savedEquator; //Field offset: 0x378
-	private Color savedGround; //Field offset: 0x388
-	private bool savedFog; //Field offset: 0x398
-	private Light savedSun; //Field offset: 0x3A0
-	private Light lamp; //Field offset: 0x3A8
-	private readonly List<GillaAtmosphere> stilled; //Field offset: 0x3B0
-	private bool monsterEsp; //Field offset: 0x3B8
-	private bool playerEsp; //Field offset: 0x3B9
-	private bool tracers; //Field offset: 0x3BA
-	private Material espMat; //Field offset: 0x3C0
-	private readonly Dictionary<Object, Marker> markers; //Field offset: 0x3C8
-	private readonly Dictionary<Object, LineRenderer> lines; //Field offset: 0x3D0
-	private readonly List<Object> gone; //Field offset: 0x3D8
-	private readonly HashSet<Object> seen; //Field offset: 0x3E0
-	private readonly Vector3[] corners; //Field offset: 0x3E8
+	private string modWhat; //Field offset: 0x48
+	private string modWhy; //Field offset: 0x50
+	private string modListed; //Field offset: 0x58
+	private string modRoom; //Field offset: 0x60
+	private string modRoomCode; //Field offset: 0x68
+	private int modMinutes; //Field offset: 0x70
+	private int modFrom; //Field offset: 0x74
+	private bool modSending; //Field offset: 0x78
+	private float modListAt; //Field offset: 0x7C
+	private bool leaving; //Field offset: 0x80
+	private bool wasOff; //Field offset: 0x81
+	private Nullable<Lobby> game; //Field offset: 0x84
+	public Kind kind; //Field offset: 0x8C
+	public Transform stand; //Field offset: 0x90
+	public float standWidth; //Field offset: 0x98
+	public float standReach; //Field offset: 0x9C
+	public float fingerLength; //Field offset: 0xA0
+	public float pressReach; //Field offset: 0xA4
+	public float pressThrough; //Field offset: 0xA8
+	public float pressCooldown; //Field offset: 0xAC
+	public AudioClip click; //Field offset: 0xB0
+	public float boostMultiplier; //Field offset: 0xB8
+	public float boostMaxJump; //Field offset: 0xBC
+	public float superJump; //Field offset: 0xC0
+	public float superMaxJump; //Field offset: 0xC4
+	public float lowGravity; //Field offset: 0xC8
+	public float longArmReach; //Field offset: 0xCC
+	public float longArmStretch; //Field offset: 0xD0
+	public float platformSize; //Field offset: 0xD4
+	public Color monsterColour; //Field offset: 0xD8
+	public Color playerColour; //Field offset: 0xE8
+	private float W; //Field offset: 0xF8
+	private float H; //Field offset: 0xFC
+	private ModMenu host; //Field offset: 0x100
+	private bool extra; //Field offset: 0x108
+	private readonly List<Item> simpleItems; //Field offset: 0x110
+	private bool opLook; //Field offset: 0x118
+	private bool teleLook; //Field offset: 0x119
+	private bool showSize; //Field offset: 0x11A
+	private bool swapping; //Field offset: 0x11B
+	private Outline titleRim; //Field offset: 0x120
+	private Image frameDots; //Field offset: 0x128
+	private Image wash; //Field offset: 0x130
+	private Sprite dotsSprite; //Field offset: 0x138
+	private Hit swapKey; //Field offset: 0x140
+	private Sprite backSprite; //Field offset: 0x148
+	private Font titleFont; //Field offset: 0x150
+	private Font bodyFont; //Field offset: 0x158
+	private Sprite square; //Field offset: 0x160
+	private Color Accent; //Field offset: 0x168
+	private Color AccentHot; //Field offset: 0x178
+	private readonly List<Page> pages; //Field offset: 0x188
+	private readonly List<Row> rows; //Field offset: 0x190
+	private readonly List<Image> dots; //Field offset: 0x198
+	private Hit prev; //Field offset: 0x1A0
+	private Hit next; //Field offset: 0x1A8
+	private int page; //Field offset: 0x1B0
+	private Canvas canvas; //Field offset: 0x1B8
+	private Transform root; //Field offset: 0x1C0
+	private Text pageText; //Field offset: 0x1C8
+	private Text countText; //Field offset: 0x1D0
+	private Text footText; //Field offset: 0x1D8
+	private Transform cursor; //Field offset: 0x1E0
+	private Font font; //Field offset: 0x1E8
+	private Sprite rounded; //Field offset: 0x1F0
+	private Sprite circle; //Field offset: 0x1F8
+	private Sprite soft; //Field offset: 0x200
+	private Material unlitMat; //Field offset: 0x208
+	private AudioSource sound; //Field offset: 0x210
+	private bool shown; //Field offset: 0x218
+	private bool closing; //Field offset: 0x219
+	private float anim; //Field offset: 0x21C
+	private float closeAt; //Field offset: 0x220
+	private float slide; //Field offset: 0x224
+	private int slideDir; //Field offset: 0x228
+	private Hit lastTouched; //Field offset: 0x230
+	private float nextPress; //Field offset: 0x238
+	private string toast; //Field offset: 0x240
+	private float toastUntil; //Field offset: 0x248
+	private Transform apeTip; //Field offset: 0x250
+	private Player gt; //Field offset: 0x258
+	private Rigidbody body; //Field offset: 0x260
+	private Vector3 spawnPos; //Field offset: 0x268
+	private Quaternion spawnRot; //Field offset: 0x274
+	private Place place; //Field offset: 0x284
+	private float sizeM; //Field offset: 0x288
+	private float upM; //Field offset: 0x28C
+	private float outM; //Field offset: 0x290
+	private float turnDeg; //Field offset: 0x294
+	private float flySpeed; //Field offset: 0x298
+	private Renderer[] hiddenToy; //Field offset: 0x2A0
+	private float nextRepeat; //Field offset: 0x2A8
+	private Hit clicked; //Field offset: 0x2B0
+	private bool fly; //Field offset: 0x2B8
+	private bool fastFly; //Field offset: 0x2B9
+	private bool speed; //Field offset: 0x2BA
+	private bool superJumpOn; //Field offset: 0x2BB
+	private bool longArms; //Field offset: 0x2BC
+	private bool hover; //Field offset: 0x2BD
+	private bool noclip; //Field offset: 0x2BE
+	private bool floating; //Field offset: 0x2BF
+	private bool savedUseGravity; //Field offset: 0x2C0
+	private float baseJump; //Field offset: 0x2C4
+	private float baseMaxJump; //Field offset: 0x2C8
+	private float savedArmLength; //Field offset: 0x2CC
+	private Vector3 savedLeftOffset; //Field offset: 0x2D0
+	private Vector3 savedRightOffset; //Field offset: 0x2DC
+	private LayerMask savedLayers; //Field offset: 0x2E8
+	private readonly List<Collider> offColliders; //Field offset: 0x2F0
+	private bool hadLongArms; //Field offset: 0x2F8
+	private bool hadNoclip; //Field offset: 0x2F9
+	private int gravityMode; //Field offset: 0x2FC
+	private int gravityNow; //Field offset: 0x300
+	private Vector3 savedGravity; //Field offset: 0x304
+	private Nullable<Vector3> checkpoint; //Field offset: 0x310
+	private int playerCursor; //Field offset: 0x320
+	private bool platforms; //Field offset: 0x324
+	private Material platformMat; //Field offset: 0x328
+	private Transform platL; //Field offset: 0x330
+	private Transform platR; //Field offset: 0x338
+	private readonly List<GameObject> dropped; //Field offset: 0x340
+	private bool monsterEsp; //Field offset: 0x348
+	private bool playerEsp; //Field offset: 0x349
+	private bool tracers; //Field offset: 0x34A
+	private Material espMat; //Field offset: 0x350
+	private readonly Dictionary<Object, Marker> markers; //Field offset: 0x358
+	private readonly Dictionary<Object, LineRenderer> lines; //Field offset: 0x360
+	private readonly List<Object> gone; //Field offset: 0x368
+	private readonly HashSet<Object> seen; //Field offset: 0x370
+	private readonly Vector3[] corners; //Field offset: 0x378
 
 	private bool Free
 	{
@@ -642,278 +570,189 @@ public class ModMenu : MonoBehaviour
 
 	public ModMenu() { }
 
-	[CompilerGenerated]
-	private void <BuildBoard>b__195_0() { }
+	private void <BuildBoard>b__205_0() { }
 
-	[CompilerGenerated]
-	private void <BuildBoard>b__195_1() { }
+	private void <BuildBoard>b__205_1() { }
 
-	[CompilerGenerated]
-	private bool <BuildPages>b__177_0() { }
+	private bool <BuildPages>b__183_0() { }
 
-	[CompilerGenerated]
-	private void <BuildPages>b__177_1(bool on) { }
+	private void <BuildPages>b__183_1(bool on) { }
 
-	[CompilerGenerated]
-	private void <BuildPages>b__177_10(bool on) { }
+	private void <BuildPages>b__183_10(bool on) { }
 
-	[CompilerGenerated]
-	private bool <BuildPages>b__177_11() { }
+	private bool <BuildPages>b__183_11() { }
 
-	[CompilerGenerated]
-	private bool <BuildPages>b__177_12() { }
+	private bool <BuildPages>b__183_12() { }
 
-	[CompilerGenerated]
-	private void <BuildPages>b__177_13(bool on) { }
+	private void <BuildPages>b__183_13(bool on) { }
 
-	[CompilerGenerated]
-	private bool <BuildPages>b__177_14() { }
+	private bool <BuildPages>b__183_14() { }
 
-	[CompilerGenerated]
-	private void <BuildPages>b__177_15(bool on) { }
+	private void <BuildPages>b__183_15(bool on) { }
 
-	[CompilerGenerated]
-	private bool <BuildPages>b__177_16() { }
+	private bool <BuildPages>b__183_16() { }
 
-	[CompilerGenerated]
-	private void <BuildPages>b__177_17(bool on) { }
+	private void <BuildPages>b__183_17(bool on) { }
 
-	[CompilerGenerated]
-	private string <BuildPages>b__177_18() { }
+	private string <BuildPages>b__183_18() { }
 
-	[CompilerGenerated]
-	private bool <BuildPages>b__177_19() { }
+	private bool <BuildPages>b__183_19() { }
 
-	[CompilerGenerated]
-	private bool <BuildPages>b__177_2() { }
+	private bool <BuildPages>b__183_2() { }
 
-	[CompilerGenerated]
-	private string <BuildPages>b__177_20() { }
+	private string <BuildPages>b__183_20() { }
 
-	[CompilerGenerated]
-	private void <BuildPages>b__177_21() { }
+	private void <BuildPages>b__183_21() { }
 
-	[CompilerGenerated]
-	private void <BuildPages>b__177_22() { }
+	private void <BuildPages>b__183_22() { }
 
-	[CompilerGenerated]
-	private void <BuildPages>b__177_23() { }
+	private void <BuildPages>b__183_23() { }
 
-	[CompilerGenerated]
-	private void <BuildPages>b__177_24() { }
+	private void <BuildPages>b__183_24() { }
 
-	[CompilerGenerated]
-	private void <BuildPages>b__177_25() { }
+	private bool <BuildPages>b__183_28() { }
 
-	[CompilerGenerated]
-	private bool <BuildPages>b__177_26() { }
+	private void <BuildPages>b__183_29(bool on) { }
 
-	[CompilerGenerated]
-	private void <BuildPages>b__177_3(bool on) { }
+	private void <BuildPages>b__183_3(bool on) { }
 
-	[CompilerGenerated]
-	private bool <BuildPages>b__177_30() { }
+	private void <BuildPages>b__183_30() { }
 
-	[CompilerGenerated]
-	private void <BuildPages>b__177_31(bool on) { }
+	private void <BuildPages>b__183_32(bool on) { }
 
-	[CompilerGenerated]
-	private void <BuildPages>b__177_32() { }
+	private bool <BuildPages>b__183_34() { }
 
-	[CompilerGenerated]
-	private void <BuildPages>b__177_34(bool on) { }
+	private void <BuildPages>b__183_35(bool on) { }
 
-	[CompilerGenerated]
-	private bool <BuildPages>b__177_35() { }
+	private bool <BuildPages>b__183_36() { }
 
-	[CompilerGenerated]
-	private void <BuildPages>b__177_36(bool on) { }
+	private void <BuildPages>b__183_37(bool on) { }
 
-	[CompilerGenerated]
-	private bool <BuildPages>b__177_37() { }
+	private bool <BuildPages>b__183_4() { }
 
-	[CompilerGenerated]
-	private void <BuildPages>b__177_38(bool on) { }
+	private void <BuildPages>b__183_41() { }
 
-	[CompilerGenerated]
-	private bool <BuildPages>b__177_4() { }
+	private void <BuildPages>b__183_43() { }
 
-	[CompilerGenerated]
-	private void <BuildPages>b__177_42() { }
+	private void <BuildPages>b__183_45() { }
 
-	[CompilerGenerated]
-	private void <BuildPages>b__177_44() { }
+	private void <BuildPages>b__183_47() { }
 
-	[CompilerGenerated]
-	private void <BuildPages>b__177_46() { }
+	private void <BuildPages>b__183_49() { }
 
-	[CompilerGenerated]
-	private void <BuildPages>b__177_48() { }
+	private void <BuildPages>b__183_5(bool on) { }
 
-	[CompilerGenerated]
-	private void <BuildPages>b__177_5(bool on) { }
+	private void <BuildPages>b__183_51() { }
 
-	[CompilerGenerated]
-	private void <BuildPages>b__177_50() { }
+	private void <BuildPages>b__183_53() { }
 
-	[CompilerGenerated]
-	private void <BuildPages>b__177_52() { }
+	private void <BuildPages>b__183_55() { }
 
-	[CompilerGenerated]
-	private void <BuildPages>b__177_54() { }
+	private void <BuildPages>b__183_57() { }
 
-	[CompilerGenerated]
-	private void <BuildPages>b__177_56() { }
+	private void <BuildPages>b__183_59() { }
 
-	[CompilerGenerated]
-	private void <BuildPages>b__177_57() { }
+	private bool <BuildPages>b__183_6() { }
 
-	[CompilerGenerated]
-	private void <BuildPages>b__177_58() { }
+	private void <BuildPages>b__183_60() { }
 
-	[CompilerGenerated]
-	private string <BuildPages>b__177_59() { }
+	private void <BuildPages>b__183_61() { }
 
-	[CompilerGenerated]
-	private bool <BuildPages>b__177_6() { }
+	private string <BuildPages>b__183_62() { }
 
-	[CompilerGenerated]
-	private void <BuildPages>b__177_60() { }
+	private void <BuildPages>b__183_63() { }
 
-	[CompilerGenerated]
-	private string <BuildPages>b__177_61() { }
+	private string <BuildPages>b__183_64() { }
 
-	[CompilerGenerated]
-	private void <BuildPages>b__177_62() { }
+	private void <BuildPages>b__183_65() { }
 
-	[CompilerGenerated]
-	private string <BuildPages>b__177_63() { }
+	private string <BuildPages>b__183_66() { }
 
-	[CompilerGenerated]
-	private void <BuildPages>b__177_64() { }
+	private void <BuildPages>b__183_67() { }
 
-	[CompilerGenerated]
-	private string <BuildPages>b__177_65() { }
+	private string <BuildPages>b__183_68() { }
 
-	[CompilerGenerated]
-	private void <BuildPages>b__177_66() { }
+	private void <BuildPages>b__183_69() { }
 
-	[CompilerGenerated]
-	private string <BuildPages>b__177_67() { }
+	private void <BuildPages>b__183_7(bool on) { }
 
-	[CompilerGenerated]
-	private void <BuildPages>b__177_68() { }
+	private string <BuildPages>b__183_70() { }
 
-	[CompilerGenerated]
-	private string <BuildPages>b__177_69() { }
+	private void <BuildPages>b__183_71() { }
 
-	[CompilerGenerated]
-	private void <BuildPages>b__177_7(bool on) { }
+	private string <BuildPages>b__183_72() { }
 
-	[CompilerGenerated]
-	private void <BuildPages>b__177_70() { }
+	private void <BuildPages>b__183_73() { }
 
-	[CompilerGenerated]
-	private void <BuildPages>b__177_71() { }
+	private void <BuildPages>b__183_74() { }
 
-	[CompilerGenerated]
-	private bool <BuildPages>b__177_8() { }
+	private bool <BuildPages>b__183_8() { }
 
-	[CompilerGenerated]
-	private bool <BuildPages>b__177_9() { }
+	private bool <BuildPages>b__183_9() { }
 
-	[CompilerGenerated]
-	private void <MakeSwapKey>b__212_0() { }
+	private void <MakeSwapKey>b__236_0() { }
 
-	[CompilerGenerated]
-	private void <ModGo>b__24_10() { }
+	private void <ModGo>b__26_1() { }
 
-	[CompilerGenerated]
-	private string <ModGo>b__24_11() { }
+	private void <ModGo>b__26_10() { }
 
-	[CompilerGenerated]
-	private string <ModGo>b__24_13() { }
+	private void <ModGo>b__26_12() { }
 
-	[CompilerGenerated]
-	private string <ModGo>b__24_15() { }
+	private string <ModGo>b__26_13() { }
 
-	[CompilerGenerated]
-	private string <ModGo>b__24_17() { }
+	private string <ModGo>b__26_15() { }
 
-	[CompilerGenerated]
-	private void <ModGo>b__24_19() { }
+	private string <ModGo>b__26_17() { }
 
-	[CompilerGenerated]
-	private void <ModGo>b__24_2() { }
+	private string <ModGo>b__26_19() { }
 
-	[CompilerGenerated]
-	private void <ModGo>b__24_3() { }
+	private void <ModGo>b__26_21() { }
 
-	[CompilerGenerated]
-	private void <ModGo>b__24_4() { }
+	private void <ModGo>b__26_4() { }
 
-	[CompilerGenerated]
-	private void <ModGo>b__24_5() { }
+	private void <ModGo>b__26_5() { }
 
-	[CompilerGenerated]
-	private void <ModGo>b__24_6() { }
+	private void <ModGo>b__26_6() { }
 
-	[CompilerGenerated]
-	private void <ModGo>b__24_8() { }
+	private void <ModGo>b__26_7() { }
 
-	[CompilerGenerated]
-	private bool <OpItems>b__183_0() { }
+	private void <ModGo>b__26_8() { }
 
-	[CompilerGenerated]
-	private void <OpItems>b__183_1(bool on) { }
+	private bool <OpItems>b__189_0() { }
 
-	[CompilerGenerated]
-	private bool <OpItems>b__183_10() { }
+	private void <OpItems>b__189_1(bool on) { }
 
-	[CompilerGenerated]
-	private void <OpItems>b__183_11(bool on) { }
+	private bool <OpItems>b__189_10() { }
 
-	[CompilerGenerated]
-	private bool <OpItems>b__183_12() { }
+	private void <OpItems>b__189_11(bool on) { }
 
-	[CompilerGenerated]
-	private void <OpItems>b__183_13(bool on) { }
+	private bool <OpItems>b__189_12() { }
 
-	[CompilerGenerated]
-	private bool <OpItems>b__183_14() { }
+	private void <OpItems>b__189_13(bool on) { }
 
-	[CompilerGenerated]
-	private void <OpItems>b__183_15(bool on) { }
+	private bool <OpItems>b__189_14() { }
 
-	[CompilerGenerated]
-	private bool <OpItems>b__183_16() { }
+	private void <OpItems>b__189_15(bool on) { }
 
-	[CompilerGenerated]
-	private void <OpItems>b__183_17(bool on) { }
+	private bool <OpItems>b__189_16() { }
 
-	[CompilerGenerated]
-	private bool <OpItems>b__183_2() { }
+	private void <OpItems>b__189_17(bool on) { }
 
-	[CompilerGenerated]
-	private void <OpItems>b__183_3(bool on) { }
+	private bool <OpItems>b__189_2() { }
 
-	[CompilerGenerated]
-	private bool <OpItems>b__183_4() { }
+	private void <OpItems>b__189_3(bool on) { }
 
-	[CompilerGenerated]
-	private void <OpItems>b__183_5(bool on) { }
+	private bool <OpItems>b__189_4() { }
 
-	[CompilerGenerated]
-	private bool <OpItems>b__183_6() { }
+	private void <OpItems>b__189_5(bool on) { }
 
-	[CompilerGenerated]
-	private void <OpItems>b__183_7(bool on) { }
+	private bool <OpItems>b__189_6() { }
 
-	[CompilerGenerated]
-	private bool <OpItems>b__183_8() { }
+	private void <OpItems>b__189_7(bool on) { }
 
-	[CompilerGenerated]
-	private bool <OpItems>b__183_9() { }
+	private bool <OpItems>b__189_8() { }
+
+	private bool <OpItems>b__189_9() { }
 
 	private void Action(Page p, string label, Action press, Func<string> value = null) { }
 
@@ -935,7 +774,6 @@ public class ModMenu : MonoBehaviour
 
 	private void BecomeMonster(int index, string name) { }
 
-	[RuntimeInitializeOnLoadMethod(0)]
 	private static void Boot() { }
 
 	private static AudioClip BorrowClick() { }
@@ -954,7 +792,7 @@ public class ModMenu : MonoBehaviour
 
 	private void BuildSizeBoard(List<Item> sizes) { }
 
-	private static void Burst(Vector3 at, int count, float speed, float size, float life, float gravity) { }
+	private void BuildTeleportBoard(List<Item> items) { }
 
 	private static string Clean(string label) { }
 
@@ -968,8 +806,6 @@ public class ModMenu : MonoBehaviour
 
 	private static string Cm(float m) { }
 
-	private void Confetti() { }
-
 	private static float Cycle(float v, float min, float max, float step) { }
 
 	private static void DestroyMarker(Marker m) { }
@@ -980,18 +816,11 @@ public class ModMenu : MonoBehaviour
 
 	private static float EaseOutBack(float x) { }
 
-	private static GameObject Emitter(Vector3 at, float rate, float size, float life) { }
-
 	private Material EspMat() { }
 
 	private Vector3 Fingertip() { }
 
-	[IteratorStateMachine(typeof(<Fireworks>d__319))]
-	private IEnumerator Fireworks() { }
-
 	private static bool FlyButton() { }
-
-	private void FreezeAnimators() { }
 
 	private bool get_Free() { }
 
@@ -1009,7 +838,11 @@ public class ModMenu : MonoBehaviour
 
 	private void Give(int coins, int bolts, int xp) { }
 
+	private void GiveLevel(int level) { }
+
 	private void GoToCheckpoint() { }
+
+	private static Color32[] Greened(Color32[] px) { }
 
 	private static Color Grey(int v) { }
 
@@ -1034,8 +867,6 @@ public class ModMenu : MonoBehaviour
 	private void Join(Nullable<Lobby> kind, string code) { }
 
 	private void KickFromLobby() { }
-
-	private void KillAllMonsters() { }
 
 	private static void KillPlatform(ref Transform plat) { }
 
@@ -1077,6 +908,8 @@ public class ModMenu : MonoBehaviour
 
 	private static bool MenuButton() { }
 
+	private bool ModBack() { }
+
 	private void ModeratorPage() { }
 
 	private string ModFoot() { }
@@ -1088,6 +921,8 @@ public class ModMenu : MonoBehaviour
 	private void Mods(float dt) { }
 
 	private void ModSendNow() { }
+
+	public static void ModSendTo(string uid, string account, string what, int minutes, string why, string room, Action<string, string, int, string, string, Action<bool, string>> send, Action<bool, string> done) { }
 
 	private void ModTick() { }
 
@@ -1117,8 +952,6 @@ public class ModMenu : MonoBehaviour
 
 	private Transform PalmHand() { }
 
-	private static Material ParticleMat() { }
-
 	private void Place3D() { }
 
 	private void Platforms() { }
@@ -1129,7 +962,6 @@ public class ModMenu : MonoBehaviour
 
 	private void Press(Hit h, bool byHand) { }
 
-	[IteratorStateMachine(typeof(<Pressable>d__249))]
 	private IEnumerable<Hit> Pressable() { }
 
 	private void Presses() { }
@@ -1144,6 +976,8 @@ public class ModMenu : MonoBehaviour
 
 	private void Repeats(Hit h) { }
 
+	private static void ReportOwnerMenu() { }
+
 	private void RigChanged() { }
 
 	private void RigChanging() { }
@@ -1156,13 +990,13 @@ public class ModMenu : MonoBehaviour
 
 	private void SavePlacement() { }
 
+	public static bool ServerTakesUid(string uid) { }
+
 	private void SetCheckpoint() { }
 
 	private void SetFloating(bool on) { }
 
 	private void SetFreeze(bool on) { }
-
-	private void SetFullbright(bool on) { }
 
 	private void SetGravity(int mode) { }
 
@@ -1192,10 +1026,6 @@ public class ModMenu : MonoBehaviour
 
 	private void SpawnItem(GameObject thing, string says) { }
 
-	private void SpawnMonster(Entry e) { }
-
-	private bool Spot(GameObject prefab, out Vector3 feet, out Quaternion facing) { }
-
 	private void Start() { }
 
 	private static void Step(Hit h, Color baseCol, float dt) { }
@@ -1203,6 +1033,10 @@ public class ModMenu : MonoBehaviour
 	private void SwapBoard() { }
 
 	private void TeleportForward() { }
+
+	private Page TeleportItems() { }
+
+	private void TeleportTo(int i) { }
 
 	private void TeleportToPlayer() { }
 

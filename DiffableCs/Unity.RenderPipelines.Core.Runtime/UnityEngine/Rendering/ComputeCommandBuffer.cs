@@ -1,6 +1,6 @@
 namespace UnityEngine.Rendering;
 
-public class ComputeCommandBuffer : BaseCommandBuffer, T7, T
+public class ComputeCommandBuffer : BaseCommandBuffer, T, IEquatable<TValue>
 {
 
 	internal ComputeCommandBuffer(CommandBuffer wrapped, RenderGraphPass executingPass, bool isAsync) { }
@@ -87,9 +87,9 @@ public class ComputeCommandBuffer : BaseCommandBuffer, T7, T
 
 	public void SetBufferData(ComputeBuffer buffer, Array data, int managedBufferStartIndex, int graphicsBufferStartIndex, int count) { }
 
-	public void SetBufferData(ComputeBuffer buffer, NativeArray<T> data) { }
+	public void SetBufferData(ComputeBuffer buffer, NativeArray<Type> data) { }
 
-	public void SetBufferData(ComputeBuffer buffer, List<T> data) { }
+	public void SetBufferData(ComputeBuffer buffer, List<Type> data) { }
 
 	public void SetBufferData(ComputeBuffer buffer, Array data) { }
 

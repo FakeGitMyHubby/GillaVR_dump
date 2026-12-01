@@ -1,6 +1,5 @@
 namespace System;
 
-[Flags]
 public enum AttributeTargets : int
 {
 	Assembly = null,

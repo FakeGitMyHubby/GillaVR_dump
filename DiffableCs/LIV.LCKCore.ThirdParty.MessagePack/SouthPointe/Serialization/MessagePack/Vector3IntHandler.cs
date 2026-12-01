@@ -1,6 +1,6 @@
 namespace SouthPointe.Serialization.MessagePack;
 
-public class Vector3IntHandler : T
+public class Vector3IntHandler : PlayFabRequestEvent<ListBuildSummariesRequest>
 {
 	private readonly SerializationContext context; //Field offset: 0x10
 	private ITypeHandler intHandler; //Field offset: 0x18

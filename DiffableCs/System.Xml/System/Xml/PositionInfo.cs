@@ -1,6 +1,6 @@
 namespace System.Xml;
 
-internal class PositionInfo : Action<DeleteFacebookResponse>
+internal class PositionInfo : T
 {
 
 	public virtual int LineNumber

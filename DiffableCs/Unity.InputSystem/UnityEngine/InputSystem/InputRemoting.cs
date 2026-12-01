@@ -1,8 +1,7 @@
 namespace UnityEngine.InputSystem;
 
-public sealed class InputRemoting : T12, T
+public sealed class InputRemoting : T, IEquatable<StyleColor>
 {
-	[CompilerGenerated]
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
@@ -18,7 +17,6 @@ public sealed class InputRemoting : T12, T
 
 	private static class ChangeUsageMsg
 	{
-		[CompilerGenerated]
 		private sealed class <>c
 		{
 			public static readonly <>c <>9; //Field offset: 0x0
@@ -60,7 +58,6 @@ public sealed class InputRemoting : T12, T
 
 	}
 
-	[Flags]
 	private enum Flags : int
 	{
 		Sending = null,
@@ -179,7 +176,7 @@ public sealed class InputRemoting : T12, T
 
 	}
 
-	internal class Subscriber : T
+	internal class Subscriber : IEquatable<StyleBackgroundSize>
 	{
 		public InputRemoting owner; //Field offset: 0x10
 		public IObserver<Message> observer; //Field offset: 0x18
@@ -210,7 +207,7 @@ public sealed class InputRemoting : T12, T
 
 	private static InternedString BuildLayoutNamespace(int senderId) { }
 
-	private static TData DeserializeData(byte[] data) { }
+	private static TDevice DeserializeData(byte[] data) { }
 
 	private int FindLocalDeviceId(int remoteDeviceId, int senderIndex) { }
 
@@ -240,7 +237,7 @@ public sealed class InputRemoting : T12, T
 
 	private void SendLayoutChange(string layout, InputControlLayoutChange change) { }
 
-	private static byte[] SerializeData(TData data) { }
+	private static byte[] SerializeData(TCommand data) { }
 
 	private void set_sending(bool value) { }
 

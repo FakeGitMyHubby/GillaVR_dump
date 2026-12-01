@@ -1,9 +1,7 @@
 namespace UnityEngine.InputSystem.LowLevel;
 
-public struct QueryKeyboardLayoutCommand : T16
+public struct QueryKeyboardLayoutCommand : T
 {
-	[CompilerGenerated]
-	[UnsafeValueType]
 	public struct <nameBuffer>e__FixedBuffer
 	{
 		public byte FixedElementField; //Field offset: 0x0
@@ -12,7 +10,6 @@ public struct QueryKeyboardLayoutCommand : T16
 
 	internal const int kMaxNameLength = null; //Field offset: 0x0
 	public InputDeviceCommand baseCommand; //Field offset: 0x0
-	[FixedBuffer(typeof(byte), 256)]
 	public <nameBuffer>e__FixedBuffer nameBuffer; //Field offset: 0x8
 
 	public static FourCC Type

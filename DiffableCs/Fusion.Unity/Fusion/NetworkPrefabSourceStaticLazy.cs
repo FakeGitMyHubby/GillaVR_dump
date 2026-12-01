@@ -1,6 +1,6 @@
 namespace Fusion;
 
-public class NetworkPrefabSourceStaticLazy : T, Func<HierarchySearchFilter, bool>
+public class NetworkPrefabSourceStaticLazy : List<Glyph>, T
 {
 	public NetworkObjectGuid AssetGuid; //Field offset: 0x18
 	public string AssetPath; //Field offset: 0x28

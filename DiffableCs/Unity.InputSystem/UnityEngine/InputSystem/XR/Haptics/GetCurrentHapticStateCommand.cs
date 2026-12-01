@@ -1,6 +1,6 @@
 namespace UnityEngine.InputSystem.XR.Haptics;
 
-public struct GetCurrentHapticStateCommand : T12
+public struct GetCurrentHapticStateCommand : T
 {
 	private const int kSize = null; //Field offset: 0x0
 	private InputDeviceCommand baseCommand; //Field offset: 0x0

@@ -21,7 +21,6 @@ public struct GPUPrefixSum
 
 	}
 
-	[GenerateHLSL(0, True, False, False, 1, False, False, False, -1, ".\\Library\\PackageCache\\com.unity.render-pipelines.core@9fe9377312a8\\Runtime\\Utilities\\GPUPrefixSum\\GPUPrefixSum.Data.cs")]
 	public struct LevelOffsets
 	{
 		public uint count; //Field offset: 0x0
@@ -46,7 +45,6 @@ public struct GPUPrefixSum
 			 get { } //Length: 16
 		}
 
-		[Obsolete("This Create signature is deprecated and will be removed in the future. Please use Create(IBaseRenderGraphBuilder) instead. #from(6000.5)", True)]
 		public static RenderGraphResources Create(int newMaxElementCount, RenderGraph renderGraph, RenderGraphBuilder builder, bool outputIsTemp = null) { }
 
 		public static RenderGraphResources Create(int newMaxElementCount, RenderGraph renderGraph, IBaseRenderGraphBuilder builder, bool outputIsTemp = null) { }
@@ -69,7 +67,6 @@ public struct GPUPrefixSum
 
 	}
 
-	[GenerateHLSL(0, True, False, False, 1, False, False, False, -1, ".\\Library\\PackageCache\\com.unity.render-pipelines.core@9fe9377312a8\\Runtime\\Utilities\\GPUPrefixSum\\GPUPrefixSum.Data.cs")]
 	internal static class ShaderDefs
 	{
 		public const int GroupSize = null; //Field offset: 0x0
@@ -102,7 +99,6 @@ public struct GPUPrefixSum
 			 get { } //Length: 8
 		}
 
-		[CompilerGenerated]
 		internal static void <Dispose>g__TryFreeBuffer|15_0(GraphicsBuffer resource) { }
 
 		public static SupportResources Create(int maxElementCount) { }

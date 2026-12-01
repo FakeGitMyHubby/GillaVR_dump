@@ -2,7 +2,6 @@ namespace TMPro;
 
 public abstract class TMP_Text : MaskableGraphic
 {
-	[CompilerGenerated]
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
@@ -52,7 +51,6 @@ public abstract class TMP_Text : MaskableGraphic
 
 	}
 
-	[DefaultMember("Item")]
 	private struct TextBackingContainer
 	{
 		private uint[] m_Array; //Field offset: 0x0
@@ -106,7 +104,6 @@ public abstract class TMP_Text : MaskableGraphic
 		TextString = null,
 	}
 
-	[DebuggerDisplay("Unicode ({unicode})  '{(char)unicode}'")]
 	internal struct TextProcessingElement
 	{
 		public TextProcessingElementType elementType; //Field offset: 0x0
@@ -120,17 +117,11 @@ public abstract class TMP_Text : MaskableGraphic
 	protected static Dictionary<EntityId, int> m_materialReferenceIndexLookup; //Field offset: 0x8
 	protected static TMP_TextProcessingStack<MaterialReference> m_materialReferenceStack; //Field offset: 0x10
 	protected static Color32 s_colorWhite; //Field offset: 0x68
-	[CompilerGenerated]
 	private static Func<uint, TMP_Text, TMP_FontAsset> OnCharacterRequest; //Field offset: 0x70
-	[CompilerGenerated]
 	private static Func<int, string, TMP_FontAsset> OnFontAssetRequest; //Field offset: 0x78
-	[CompilerGenerated]
 	private static Func<int, string, Material> OnFontMaterialRequest; //Field offset: 0x80
-	[CompilerGenerated]
 	private static Func<int, string, TMP_SpriteAsset> OnSpriteAssetRequest; //Field offset: 0x88
-	[CompilerGenerated]
 	private static Func<int, string, TMP_ColorGradient> OnColorGradientAssetRequest; //Field offset: 0x90
-	[CompilerGenerated]
 	private static MissingCharacterEventCallback OnMissingCharacter; //Field offset: 0x98
 	private static char[] m_htmlTag; //Field offset: 0xA0
 	private static RichTextTagAttribute[] m_xmlAttribute; //Field offset: 0xA8
@@ -140,184 +131,121 @@ public abstract class TMP_Text : MaskableGraphic
 	internal static WordWrapState m_SavedEllipsisState; //Field offset: 0x828
 	internal static WordWrapState m_SavedLastValidState; //Field offset: 0xBE0
 	internal static WordWrapState m_SavedSoftLineBreakState; //Field offset: 0xF98
-	[SerializeField]
-	[TextArea(5, 10)]
 	protected string m_text; //Field offset: 0xD8
 	private bool m_IsTextBackingStringDirty; //Field offset: 0xE0
-	[SerializeField]
 	protected ITextPreprocessor m_TextPreprocessor; //Field offset: 0xE8
-	[SerializeField]
 	protected bool m_isRightToLeft; //Field offset: 0xF0
-	[SerializeField]
 	protected TMP_FontAsset m_fontAsset; //Field offset: 0xF8
 	protected TMP_FontAsset m_currentFontAsset; //Field offset: 0x100
 	protected bool m_isSDFShader; //Field offset: 0x108
-	[SerializeField]
 	protected Material m_sharedMaterial; //Field offset: 0x110
 	protected Material m_currentMaterial; //Field offset: 0x118
 	protected int m_currentMaterialIndex; //Field offset: 0x120
-	[SerializeField]
 	protected Material[] m_fontSharedMaterials; //Field offset: 0x128
-	[SerializeField]
 	protected Material m_fontMaterial; //Field offset: 0x130
-	[SerializeField]
 	protected Material[] m_fontMaterials; //Field offset: 0x138
 	protected bool m_isMaterialDirty; //Field offset: 0x140
-	[SerializeField]
 	protected Color32 m_fontColor32; //Field offset: 0x144
-	[SerializeField]
 	protected Color m_fontColor; //Field offset: 0x148
 	protected Color32 m_underlineColor; //Field offset: 0x158
 	protected Color32 m_strikethroughColor; //Field offset: 0x15C
 	internal HighlightState m_HighlightState; //Field offset: 0x160
 	internal bool m_ConvertToLinearSpace; //Field offset: 0x174
-	[SerializeField]
 	protected bool m_enableVertexGradient; //Field offset: 0x175
-	[SerializeField]
 	protected ColorMode m_colorMode; //Field offset: 0x178
-	[SerializeField]
 	protected VertexGradient m_fontColorGradient; //Field offset: 0x17C
-	[SerializeField]
 	protected TMP_ColorGradient m_fontColorGradientPreset; //Field offset: 0x1C0
-	[SerializeField]
 	protected TMP_SpriteAsset m_spriteAsset; //Field offset: 0x1C8
-	[SerializeField]
 	protected bool m_tintAllSprites; //Field offset: 0x1D0
 	protected bool m_tintSprite; //Field offset: 0x1D1
 	protected Color32 m_spriteColor; //Field offset: 0x1D4
-	[SerializeField]
 	protected TMP_StyleSheet m_StyleSheet; //Field offset: 0x1D8
 	internal TMP_Style m_TextStyle; //Field offset: 0x1E0
-	[SerializeField]
 	protected int m_TextStyleHashCode; //Field offset: 0x1E8
-	[SerializeField]
 	protected bool m_overrideHtmlColors; //Field offset: 0x1EC
-	[SerializeField]
 	protected Color32 m_faceColor; //Field offset: 0x1F0
 	protected Color32 m_outlineColor; //Field offset: 0x1F4
 	protected float m_outlineWidth; //Field offset: 0x1F8
 	protected Vector3 m_currentEnvMapRotation; //Field offset: 0x1FC
 	protected bool m_hasEnvMapProperty; //Field offset: 0x208
-	[SerializeField]
 	protected float m_fontSize; //Field offset: 0x20C
 	protected float m_currentFontSize; //Field offset: 0x210
-	[SerializeField]
 	protected float m_fontSizeBase; //Field offset: 0x214
 	protected TMP_TextProcessingStack<float> m_sizeStack; //Field offset: 0x218
-	[SerializeField]
 	protected FontWeight m_fontWeight; //Field offset: 0x238
 	protected FontWeight m_FontWeightInternal; //Field offset: 0x23C
 	protected TMP_TextProcessingStack<FontWeight> m_FontWeightStack; //Field offset: 0x240
-	[SerializeField]
 	protected bool m_enableAutoSizing; //Field offset: 0x260
 	protected float m_maxFontSize; //Field offset: 0x264
 	protected float m_minFontSize; //Field offset: 0x268
 	protected int m_AutoSizeIterationCount; //Field offset: 0x26C
 	protected int m_AutoSizeMaxIterationCount; //Field offset: 0x270
 	protected bool m_IsAutoSizePointSizeSet; //Field offset: 0x274
-	[SerializeField]
 	protected float m_fontSizeMin; //Field offset: 0x278
-	[SerializeField]
 	protected float m_fontSizeMax; //Field offset: 0x27C
-	[SerializeField]
 	protected FontStyles m_fontStyle; //Field offset: 0x280
 	protected FontStyles m_FontStyleInternal; //Field offset: 0x284
 	protected TMP_FontStyleStack m_fontStyleStack; //Field offset: 0x288
 	protected bool m_isUsingBold; //Field offset: 0x292
-	[SerializeField]
 	protected HorizontalAlignmentOptions m_HorizontalAlignment; //Field offset: 0x294
-	[SerializeField]
 	protected VerticalAlignmentOptions m_VerticalAlignment; //Field offset: 0x298
-	[FormerlySerializedAs("m_lineJustification")]
-	[SerializeField]
 	protected TextAlignmentOptions m_textAlignment; //Field offset: 0x29C
 	protected HorizontalAlignmentOptions m_lineJustification; //Field offset: 0x2A0
 	protected TMP_TextProcessingStack<HorizontalAlignmentOptions> m_lineJustificationStack; //Field offset: 0x2A8
 	protected Vector3[] m_textContainerLocalCorners; //Field offset: 0x2C8
-	[SerializeField]
 	protected float m_characterSpacing; //Field offset: 0x2D0
 	protected float m_cSpacing; //Field offset: 0x2D4
 	protected float m_monoSpacing; //Field offset: 0x2D8
 	protected bool m_duoSpace; //Field offset: 0x2DC
-	[SerializeField]
 	private protected float m_characterHorizontalScale; //Field offset: 0x2E0
-	[SerializeField]
 	protected float m_wordSpacing; //Field offset: 0x2E4
-	[SerializeField]
 	protected float m_lineSpacing; //Field offset: 0x2E8
 	protected float m_lineSpacingDelta; //Field offset: 0x2EC
 	protected float m_lineHeight; //Field offset: 0x2F0
 	protected bool m_IsDrivenLineSpacing; //Field offset: 0x2F4
-	[SerializeField]
 	protected float m_lineSpacingMax; //Field offset: 0x2F8
-	[SerializeField]
 	protected float m_paragraphSpacing; //Field offset: 0x2FC
-	[SerializeField]
 	protected float m_charWidthMaxAdj; //Field offset: 0x300
 	protected float m_charWidthAdjDelta; //Field offset: 0x304
-	[FormerlySerializedAs("m_enableWordWrapping")]
-	[SerializeField]
 	protected TextWrappingModes m_TextWrappingMode; //Field offset: 0x308
 	protected bool m_isCharacterWrappingEnabled; //Field offset: 0x30C
 	protected bool m_isNonBreakingSpace; //Field offset: 0x30D
 	protected bool m_isIgnoringAlignment; //Field offset: 0x30E
-	[SerializeField]
 	protected float m_wordWrappingRatios; //Field offset: 0x310
-	[SerializeField]
 	protected TextOverflowModes m_overflowMode; //Field offset: 0x314
 	protected int m_firstOverflowCharacterIndex; //Field offset: 0x318
-	[SerializeField]
 	protected TMP_Text m_linkedTextComponent; //Field offset: 0x320
-	[SerializeField]
 	internal TMP_Text parentLinkedComponent; //Field offset: 0x328
 	protected bool m_isTextTruncated; //Field offset: 0x330
-	[SerializeField]
 	protected bool m_enableKerning; //Field offset: 0x331
 	protected int m_LastBaseGlyphIndex; //Field offset: 0x334
-	[SerializeField]
 	protected List<OTL_FeatureTag> m_ActiveFontFeatures; //Field offset: 0x338
-	[SerializeField]
 	protected bool m_enableExtraPadding; //Field offset: 0x340
-	[SerializeField]
 	protected bool checkPaddingRequired; //Field offset: 0x341
-	[SerializeField]
 	protected bool m_isRichText; //Field offset: 0x342
-	[SerializeField]
 	private bool m_EmojiFallbackSupport; //Field offset: 0x343
-	[SerializeField]
 	protected bool m_parseCtrlCharacters; //Field offset: 0x344
 	protected bool m_isOverlay; //Field offset: 0x345
-	[SerializeField]
 	protected bool m_isOrthographic; //Field offset: 0x346
-	[SerializeField]
 	protected bool m_isCullingEnabled; //Field offset: 0x347
 	protected bool m_isMaskingEnabled; //Field offset: 0x348
 	protected bool isMaskUpdateRequired; //Field offset: 0x349
 	protected bool m_ignoreCulling; //Field offset: 0x34A
-	[SerializeField]
 	protected TextureMappingOptions m_horizontalMapping; //Field offset: 0x34C
-	[SerializeField]
 	protected TextureMappingOptions m_verticalMapping; //Field offset: 0x350
 	internal static TMP_TextProcessingStack<WordWrapState> m_EllipsisInsertionCandidateStack; //Field offset: 0x1350
-	[SerializeField]
 	protected float m_uvLineOffset; //Field offset: 0x354
 	protected TextRenderFlags m_renderMode; //Field offset: 0x358
-	[SerializeField]
 	protected VertexSortingOrder m_geometrySortingOrder; //Field offset: 0x35C
-	[SerializeField]
 	protected bool m_IsTextObjectScaleStatic; //Field offset: 0x360
-	[SerializeField]
 	protected bool m_VertexBufferAutoSizeReduction; //Field offset: 0x361
 	protected int m_firstVisibleCharacter; //Field offset: 0x364
 	protected int m_maxVisibleCharacters; //Field offset: 0x368
 	protected int m_maxVisibleWords; //Field offset: 0x36C
 	protected int m_maxVisibleLines; //Field offset: 0x370
-	[SerializeField]
 	protected bool m_useMaxVisibleDescender; //Field offset: 0x374
-	[SerializeField]
 	protected int m_pageToDisplay; //Field offset: 0x378
 	protected bool m_isNewPage; //Field offset: 0x37C
-	[SerializeField]
 	protected Vector4 m_margin; //Field offset: 0x380
 	protected float m_marginLeft; //Field offset: 0x390
 	protected float m_marginRight; //Field offset: 0x394
@@ -326,19 +254,15 @@ public abstract class TMP_Text : MaskableGraphic
 	protected float m_width; //Field offset: 0x3A0
 	protected TMP_TextInfo m_textInfo; //Field offset: 0x3A8
 	protected bool m_havePropertiesChanged; //Field offset: 0x3B0
-	[SerializeField]
 	protected bool m_isUsingLegacyAnimationComponent; //Field offset: 0x3B1
 	protected Transform m_transform; //Field offset: 0x3B8
 	protected RectTransform m_rectTransform; //Field offset: 0x3C0
 	protected Vector2 m_PreviousRectTransformSize; //Field offset: 0x3C8
 	protected Vector2 m_PreviousPivotPosition; //Field offset: 0x3D0
-	[CompilerGenerated]
 	private bool <autoSizeTextContainer>k__BackingField; //Field offset: 0x3D8
 	protected bool m_autoSizeTextContainer; //Field offset: 0x3D9
 	protected Mesh m_mesh; //Field offset: 0x3E0
-	[SerializeField]
 	protected bool m_isVolumetricText; //Field offset: 0x3E8
-	[CompilerGenerated]
 	private Action<TMP_TextInfo> OnPreRenderText; //Field offset: 0x3F0
 	protected TMP_SpriteAnimator m_spriteAnimator; //Field offset: 0x3F8
 	protected float m_flexibleHeight; //Field offset: 0x400
@@ -434,57 +358,43 @@ public abstract class TMP_Text : MaskableGraphic
 
 	public static event Func<uint, TMP_Text, TMP_FontAsset> OnCharacterRequest
 	{
-		[CompilerGenerated]
 		 add { } //Length: 244
-		[CompilerGenerated]
 		 remove { } //Length: 244
 	}
 
 	public static event Func<int, string, TMP_ColorGradient> OnColorGradientAssetRequest
 	{
-		[CompilerGenerated]
 		 add { } //Length: 244
-		[CompilerGenerated]
 		 remove { } //Length: 244
 	}
 
 	public static event Func<int, string, TMP_FontAsset> OnFontAssetRequest
 	{
-		[CompilerGenerated]
 		 add { } //Length: 244
-		[CompilerGenerated]
 		 remove { } //Length: 244
 	}
 
 	public static event Func<int, string, Material> OnFontMaterialRequest
 	{
-		[CompilerGenerated]
 		 add { } //Length: 244
-		[CompilerGenerated]
 		 remove { } //Length: 244
 	}
 
 	public static event MissingCharacterEventCallback OnMissingCharacter
 	{
-		[CompilerGenerated]
 		 add { } //Length: 220
-		[CompilerGenerated]
 		 remove { } //Length: 220
 	}
 
 	public virtual event Action<TMP_TextInfo> OnPreRenderText
 	{
-		[CompilerGenerated]
 		 add { } //Length: 176
-		[CompilerGenerated]
 		 remove { } //Length: 176
 	}
 
 	public static event Func<int, string, TMP_SpriteAsset> OnSpriteAssetRequest
 	{
-		[CompilerGenerated]
 		 add { } //Length: 244
-		[CompilerGenerated]
 		 remove { } //Length: 244
 	}
 
@@ -502,9 +412,7 @@ public abstract class TMP_Text : MaskableGraphic
 
 	public virtual bool autoSizeTextContainer
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		 set { } //Length: 8
 	}
 
@@ -567,7 +475,6 @@ public abstract class TMP_Text : MaskableGraphic
 		 set { } //Length: 60
 	}
 
-	[Obsolete("The \"enableKerning\" property has been deprecated. Use the \"fontFeatures\" property to control what features are enabled on the text component.")]
 	public bool enableKerning
 	{
 		 get { } //Length: 88
@@ -580,7 +487,6 @@ public abstract class TMP_Text : MaskableGraphic
 		 set { } //Length: 48
 	}
 
-	[Obsolete("The enabledWordWrapping property is now obsolete. Please use the textWrappingMode property instead.")]
 	public bool enableWordWrapping
 	{
 		 get { } //Length: 20
@@ -1036,25 +942,18 @@ public abstract class TMP_Text : MaskableGraphic
 
 	protected TMP_Text() { }
 
-	[CompilerGenerated]
 	public static void add_OnCharacterRequest(Func<uint, TMP_Text, TMP_FontAsset> value) { }
 
-	[CompilerGenerated]
 	public static void add_OnColorGradientAssetRequest(Func<int, string, TMP_ColorGradient> value) { }
 
-	[CompilerGenerated]
 	public static void add_OnFontAssetRequest(Func<int, string, TMP_FontAsset> value) { }
 
-	[CompilerGenerated]
 	public static void add_OnFontMaterialRequest(Func<int, string, Material> value) { }
 
-	[CompilerGenerated]
 	public static void add_OnMissingCharacter(MissingCharacterEventCallback value) { }
 
-	[CompilerGenerated]
 	public virtual void add_OnPreRenderText(Action<TMP_TextInfo> value) { }
 
-	[CompilerGenerated]
 	public static void add_OnSpriteAssetRequest(Func<int, string, TMP_SpriteAsset> value) { }
 
 	private void AddFloatToInternalTextBackingArray(float value, int padding, int precision, ref int writeIndex) { }
@@ -1101,7 +1000,6 @@ public abstract class TMP_Text : MaskableGraphic
 
 	public float get_alpha() { }
 
-	[CompilerGenerated]
 	public virtual bool get_autoSizeTextContainer() { }
 
 	public Bounds get_bounds() { }
@@ -1424,25 +1322,18 @@ public abstract class TMP_Text : MaskableGraphic
 
 	internal void ReleaseLinkedTextComponent(TMP_Text targetTextComponent) { }
 
-	[CompilerGenerated]
 	public static void remove_OnCharacterRequest(Func<uint, TMP_Text, TMP_FontAsset> value) { }
 
-	[CompilerGenerated]
 	public static void remove_OnColorGradientAssetRequest(Func<int, string, TMP_ColorGradient> value) { }
 
-	[CompilerGenerated]
 	public static void remove_OnFontAssetRequest(Func<int, string, TMP_FontAsset> value) { }
 
-	[CompilerGenerated]
 	public static void remove_OnFontMaterialRequest(Func<int, string, Material> value) { }
 
-	[CompilerGenerated]
 	public static void remove_OnMissingCharacter(MissingCharacterEventCallback value) { }
 
-	[CompilerGenerated]
 	public virtual void remove_OnPreRenderText(Action<TMP_TextInfo> value) { }
 
-	[CompilerGenerated]
 	public static void remove_OnSpriteAssetRequest(Func<int, string, TMP_SpriteAsset> value) { }
 
 	private void ReplaceClosingStyleTag(ref TextProcessingElement[] charBuffer, ref int writeIndex) { }
@@ -1471,7 +1362,6 @@ public abstract class TMP_Text : MaskableGraphic
 
 	public void set_alpha(float value) { }
 
-	[CompilerGenerated]
 	public virtual void set_autoSizeTextContainer(bool value) { }
 
 	public void set_characterHorizontalScale(float value) { }
@@ -1640,7 +1530,6 @@ public abstract class TMP_Text : MaskableGraphic
 
 	private void SetText(StringBuilder sourceText, int start, int length) { }
 
-	[Obsolete("Use the SetText(string) function instead.")]
 	public void SetText(string sourceText, bool syncTextInputBox = null) { }
 
 	public void SetText(StringBuilder sourceText) { }
@@ -1673,7 +1562,7 @@ public abstract class TMP_Text : MaskableGraphic
 
 	public virtual void SetVertices(Vector3[] vertices) { }
 
-	private bool TryLoadAsset(int assetHashCode, string assetName, string defaultResourcePath, Func<int, string, TAsset> assetRequest, out TAsset asset) { }
+	private bool TryLoadAsset(int assetHashCode, string assetName, string defaultResourcePath, Func<int, string, T> assetRequest, out T asset) { }
 
 	internal virtual void UpdateCulling() { }
 

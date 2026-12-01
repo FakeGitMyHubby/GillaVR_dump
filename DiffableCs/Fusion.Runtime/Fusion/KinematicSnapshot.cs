@@ -8,7 +8,6 @@ public struct KinematicSnapshot
 	public Vector3 AngularVelocity; //Field offset: 0x28
 	public bool IsSleeping; //Field offset: 0x34
 
-	[IsReadOnly]
 	public override string ToString() { }
 
 }

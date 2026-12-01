@@ -1,7 +1,5 @@
 namespace UnityEngine.Rendering;
 
-[NativeHeader("Runtime/Camera/GraphicsSettings.h")]
-[StaticAccessor("GetGraphicsSettings()", 0)]
 public sealed class GraphicsSettings : Object
 {
 	private static Lazy<RenderPipelineGlobalSettings> s_CurrentRenderPipelineGlobalSettings; //Field offset: 0x0
@@ -22,13 +20,11 @@ public sealed class GraphicsSettings : Object
 		 set { } //Length: 92
 	}
 
-	[NativeName("CurrentRenderPipeline")]
 	private static ScriptableObject INTERNAL_currentRenderPipeline
 	{
 		 get { } //Length: 132
 	}
 
-	[NativeName("DefaultRenderPipeline")]
 	private static ScriptableObject INTERNAL_defaultRenderPipeline
 	{
 		 get { } //Length: 132
@@ -76,12 +72,8 @@ public sealed class GraphicsSettings : Object
 
 	public static bool get_lightsUseLinearIntensity() { }
 
-	[RequiredByNativeCode]
-	[VisibleToOtherModules]
 	internal static Material GetDefaultMaterial(DefaultMaterialType type) { }
 
-	[RequiredByNativeCode]
-	[VisibleToOtherModules]
 	internal static Shader GetDefaultShader(DefaultShaderType type) { }
 
 	public static T GetRenderPipelineSettings() { }
@@ -94,7 +86,6 @@ public sealed class GraphicsSettings : Object
 
 	private static RenderPipelineGlobalSettings Internal_GetCurrentRenderPipelineGlobalSettings() { }
 
-	[NativeName("GetSettingsForRenderPipeline")]
 	private static Object Internal_GetSettingsForRenderPipeline(string renderpipelineName) { }
 
 	private static nint Internal_GetSettingsForRenderPipeline_Injected(ref ManagedSpanWrapper renderpipelineName) { }

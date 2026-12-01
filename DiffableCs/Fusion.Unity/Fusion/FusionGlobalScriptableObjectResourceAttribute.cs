@@ -1,9 +1,7 @@
 namespace Fusion;
 
-[Preserve]
 public class FusionGlobalScriptableObjectResourceAttribute : FusionGlobalScriptableObjectSourceAttribute
 {
-	[CompilerGenerated]
 	private sealed class <>c
 	{
 		public static readonly <>c<T> <>9; //Field offset: 0x0
@@ -17,7 +15,6 @@ public class FusionGlobalScriptableObjectResourceAttribute : FusionGlobalScripta
 
 	}
 
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass11_0
 	{
 		public Object instance; //Field offset: 0x10
@@ -28,7 +25,6 @@ public class FusionGlobalScriptableObjectResourceAttribute : FusionGlobalScripta
 
 	}
 
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass11_1
 	{
 		public Object clone; //Field offset: 0x10
@@ -39,31 +35,24 @@ public class FusionGlobalScriptableObjectResourceAttribute : FusionGlobalScripta
 
 	}
 
-	[CompilerGenerated]
 	private readonly string <ResourcePath>k__BackingField; //Field offset: 0x20
-	[CompilerGenerated]
 	private bool <InstantiateIfLoadedInEditor>k__BackingField; //Field offset: 0x28
 
 	public bool InstantiateIfLoadedInEditor
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		 set { } //Length: 8
 	}
 
 	public string ResourcePath
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
 	}
 
 	public FusionGlobalScriptableObjectResourceAttribute(Type objectType, string resourcePath = null) { }
 
-	[CompilerGenerated]
 	public bool get_InstantiateIfLoadedInEditor() { }
 
-	[CompilerGenerated]
 	public string get_ResourcePath() { }
 
 	private string GetResourcePath(Type type, FusionGlobalScriptableObjectAttribute attribute) { }
@@ -74,7 +63,6 @@ public class FusionGlobalScriptableObjectResourceAttribute : FusionGlobalScripta
 
 	public override Task<FusionGlobalScriptableObjectLoadResult> LoadAsync(Type type) { }
 
-	[CompilerGenerated]
 	public void set_InstantiateIfLoadedInEditor(bool value) { }
 
 }

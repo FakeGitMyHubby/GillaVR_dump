@@ -1,6 +1,6 @@
 namespace UnityEngine.Rendering;
 
-internal struct GPUInstanceUploadData : T
+internal struct GPUInstanceUploadData : List<AllocToUpdate>
 {
 	private NativeArray<GPUComponentHandle> m_Components; //Field offset: 0x0
 	private NativeArray<int> m_ComponentGPUAddress; //Field offset: 0x10

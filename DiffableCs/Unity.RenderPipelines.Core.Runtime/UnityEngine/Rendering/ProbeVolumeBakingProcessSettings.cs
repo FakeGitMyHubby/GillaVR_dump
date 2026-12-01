@@ -9,7 +9,6 @@ internal struct ProbeVolumeBakingProcessSettings
 		Local = null,
 	}
 
-	[SerializeField]
 	private SettingsVersion m_Version; //Field offset: 0x0
 	public ProbeDilationSettings dilationSettings; //Field offset: 0x4
 	public VirtualOffsetSettings virtualOffsetSettings; //Field offset: 0x18

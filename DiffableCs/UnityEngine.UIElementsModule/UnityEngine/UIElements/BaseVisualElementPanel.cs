@@ -1,82 +1,62 @@
 namespace UnityEngine.UIElements;
 
-[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIBuilderModule", "UnityEditor.UIToolkitAuthoringModule", "UnityEditor.VectorGraphicsModule", "UnityEditor.GraphToolkitModule"})]
-internal abstract class BaseVisualElementPanel : T, T2
+internal abstract class BaseVisualElementPanel : T, IEnumerator<TResult>
 {
-	[CompilerGenerated]
 	private sealed class <>c
 	{
-		public static readonly <>c<T> <>9; //Field offset: 0x0
-		public static Func<T> <>9__6_0; //Field offset: 0x0
+		public static readonly <>c<TPointerEvent> <>9; //Field offset: 0x0
+		public static Func<TPointerEvent> <>9__6_0; //Field offset: 0x0
 
 		private static <>c() { }
 
 		public <>c() { }
 
-		internal T <.ctor>b__6_0() { }
+		internal TPointerEvent <.ctor>b__6_0() { }
 
 	}
 
 	internal static readonly Dictionary<UnmanagedDataHandle, BaseVisualElementPanel> PanelsByHandle; //Field offset: 0x0
 	internal static readonly Vector2 s_OutsidePanelCoordinates; //Field offset: 0x8
-	[CompilerGenerated]
 	private Action<BaseVisualElementPanel> panelDisposed; //Field offset: 0x10
 	internal readonly Dictionary<UnmanagedDataHandle, VisualElement> MemberElementsByHandle; //Field offset: 0x18
 	private UIElementsBridge m_UIElementsBridge; //Field offset: 0x20
 	private float m_Scale; //Field offset: 0x28
 	internal LayoutConfig layoutConfig; //Field offset: 0x30
 	private float m_PixelsPerPoint; //Field offset: 0x70
-	[CompilerGenerated]
 	private float <referenceSpritePixelsPerUnit>k__BackingField; //Field offset: 0x74
-	[CompilerGenerated]
 	private PanelClearSettings <clearSettings>k__BackingField; //Field offset: 0x78
 	internal IPanelRenderer panelRenderer; //Field offset: 0x90
-	[CompilerGenerated]
 	private RepaintData <repaintData>k__BackingField; //Field offset: 0x98
-	[CompilerGenerated]
 	private ICursorManager <cursorManager>k__BackingField; //Field offset: 0xA0
-	[CompilerGenerated]
 	private ContextualMenuManager <contextualMenuManager>k__BackingField; //Field offset: 0xA8
-	[CompilerGenerated]
 	private DataBindingManager <dataBindingManager>k__BackingField; //Field offset: 0xB0
 	private TimerEventScheduler m_Scheduler; //Field offset: 0xB8
 	private TimeFunction m_TimeSinceStartupFunc; //Field offset: 0xC0
-	[CompilerGenerated]
 	private bool <disposed>k__BackingField; //Field offset: 0xC8
 	internal ElementUnderPointer m_TopElementUnderPointers; //Field offset: 0xD0
-	[CompilerGenerated]
 	private Action isFlatChanged; //Field offset: 0xD8
 	protected bool m_DrawsInCameras; //Field offset: 0xE0
-	[CompilerGenerated]
 	private Action atlasChanged; //Field offset: 0xE8
-	[CompilerGenerated]
 	private HierarchyEvent hierarchyChanged; //Field offset: 0xF0
-	[CompilerGenerated]
 	private Action<IPanel> beforeUpdate; //Field offset: 0xF8
 	public readonly Lazy<HashSet<TextElement>> textElementRegistry; //Field offset: 0x100
 	internal Func<AbstractGenericMenu> CreateMenuFunctor; //Field offset: 0x108
 
 	internal event Action atlasChanged
 	{
-		[CompilerGenerated]
 		 add { } //Length: 156
-		[CompilerGenerated]
 		 remove { } //Length: 156
 	}
 
 	internal event HierarchyEvent hierarchyChanged
 	{
-		[CompilerGenerated]
 		 add { } //Length: 156
-		[CompilerGenerated]
 		 remove { } //Length: 156
 	}
 
 	internal event Action isFlatChanged
 	{
-		[CompilerGenerated]
 		 add { } //Length: 156
-		[CompilerGenerated]
 		 remove { } //Length: 156
 	}
 
@@ -88,9 +68,7 @@ internal abstract class BaseVisualElementPanel : T, T2
 
 	internal PanelClearSettings clearSettings
 	{
-		[CompilerGenerated]
 		 get { } //Length: 20
-		[CompilerGenerated]
 		 set { } //Length: 20
 	}
 
@@ -101,25 +79,19 @@ internal abstract class BaseVisualElementPanel : T, T2
 
 	public ContextualMenuManager contextualMenuManager
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		internal set { } //Length: 8
 	}
 
 	internal virtual ICursorManager cursorManager
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		 set { } //Length: 8
 	}
 
 	internal virtual DataBindingManager dataBindingManager
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		 set { } //Length: 8
 	}
 
@@ -131,13 +103,10 @@ internal abstract class BaseVisualElementPanel : T, T2
 
 	internal bool disposed
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		private set { } //Length: 8
 	}
 
-	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIToolkitAuthoringModule"})]
 	internal bool drawsInCameras
 	{
 		 get { } //Length: 8
@@ -190,17 +159,13 @@ internal abstract class BaseVisualElementPanel : T, T2
 
 	public float referenceSpritePixelsPerUnit
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		 set { } //Length: 8
 	}
 
 	internal virtual RepaintData repaintData
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		 set { } //Length: 8
 	}
 
@@ -232,14 +197,12 @@ internal abstract class BaseVisualElementPanel : T, T2
 
 	internal TimerEventScheduler scheduler
 	{
-		[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.GraphToolkitModule"})]
 		 get { } //Length: 120
 	}
 
 	internal abstract IStylePropertyAnimationSystem styleAnimationSystem
 	{
 		 get { } //Length: 0
-		[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIBuilderModule"})]
 		 set { } //Length: 0
 	}
 
@@ -272,13 +235,10 @@ internal abstract class BaseVisualElementPanel : T, T2
 
 	protected BaseVisualElementPanel() { }
 
-	[CompilerGenerated]
 	internal void add_atlasChanged(Action value) { }
 
-	[CompilerGenerated]
 	internal void add_hierarchyChanged(HierarchyEvent value) { }
 
-	[CompilerGenerated]
 	internal void add_isFlatChanged(Action value) { }
 
 	public abstract void ApplyStyles() { }
@@ -295,23 +255,18 @@ internal abstract class BaseVisualElementPanel : T, T2
 
 	public abstract AtlasBase get_atlas() { }
 
-	[CompilerGenerated]
 	internal PanelClearSettings get_clearSettings() { }
 
 	public abstract ContextType get_contextType() { }
 
-	[CompilerGenerated]
 	public ContextualMenuManager get_contextualMenuManager() { }
 
-	[CompilerGenerated]
 	internal virtual ICursorManager get_cursorManager() { }
 
-	[CompilerGenerated]
 	internal virtual DataBindingManager get_dataBindingManager() { }
 
 	public abstract EventDispatcher get_dispatcher() { }
 
-	[CompilerGenerated]
 	internal bool get_disposed() { }
 
 	internal bool get_drawsInCameras() { }
@@ -332,10 +287,8 @@ internal abstract class BaseVisualElementPanel : T, T2
 
 	public abstract ScriptableObject get_ownerObject() { }
 
-	[CompilerGenerated]
 	public float get_referenceSpritePixelsPerUnit() { }
 
-	[CompilerGenerated]
 	internal virtual RepaintData get_repaintData() { }
 
 	internal abstract uint get_repaintVersion() { }
@@ -348,7 +301,6 @@ internal abstract class BaseVisualElementPanel : T, T2
 
 	public float get_scaledPixelsPerPoint() { }
 
-	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.GraphToolkitModule"})]
 	internal TimerEventScheduler get_scheduler() { }
 
 	internal abstract IStylePropertyAnimationSystem get_styleAnimationSystem() { }
@@ -371,7 +323,6 @@ internal abstract class BaseVisualElementPanel : T, T2
 
 	internal VisualElement GetTopElementUnderPointer(int pointerId) { }
 
-	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIBuilderModule"})]
 	internal abstract IVisualTreeUpdater GetUpdater(VisualTreeUpdatePhase phase) { }
 
 	protected void InvokeAtlasChanged() { }
@@ -388,13 +339,10 @@ internal abstract class BaseVisualElementPanel : T, T2
 
 	internal VisualElement RecomputeTopElementUnderPointer(int pointerId, Vector2 pointerPos, EventBase triggerEvent) { }
 
-	[CompilerGenerated]
 	internal void remove_atlasChanged(Action value) { }
 
-	[CompilerGenerated]
 	internal void remove_hierarchyChanged(HierarchyEvent value) { }
 
-	[CompilerGenerated]
 	internal void remove_isFlatChanged(Action value) { }
 
 	internal void RemoveElementFromPointerCache(VisualElement e) { }
@@ -407,21 +355,16 @@ internal abstract class BaseVisualElementPanel : T, T2
 
 	public abstract void set_atlas(AtlasBase value) { }
 
-	[CompilerGenerated]
 	internal void set_clearSettings(PanelClearSettings value) { }
 
-	[CompilerGenerated]
 	internal void set_contextualMenuManager(ContextualMenuManager value) { }
 
-	[CompilerGenerated]
 	internal virtual void set_cursorManager(ICursorManager value) { }
 
-	[CompilerGenerated]
 	internal virtual void set_dataBindingManager(DataBindingManager value) { }
 
 	public abstract void set_dispatcher(EventDispatcher value) { }
 
-	[CompilerGenerated]
 	private void set_disposed(bool value) { }
 
 	public void set_duringLayoutPhase(bool value) { }
@@ -434,15 +377,12 @@ internal abstract class BaseVisualElementPanel : T, T2
 
 	protected abstract void set_ownerObject(ScriptableObject value) { }
 
-	[CompilerGenerated]
 	public void set_referenceSpritePixelsPerUnit(float value) { }
 
-	[CompilerGenerated]
 	internal virtual void set_repaintData(RepaintData value) { }
 
 	internal void set_scale(float value) { }
 
-	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIBuilderModule"})]
 	internal abstract void set_styleAnimationSystem(IStylePropertyAnimationSystem value) { }
 
 	internal void SetSpecializedHierarchyFlagsUpdater() { }

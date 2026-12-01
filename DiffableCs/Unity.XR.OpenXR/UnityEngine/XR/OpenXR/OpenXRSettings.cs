@@ -1,8 +1,7 @@
 namespace UnityEngine.XR.OpenXR;
 
-public class OpenXRSettings : ScriptableObject, IComparable<FixedList128Bytes<T>>
+public class OpenXRSettings : ScriptableObject, T
 {
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass27_0
 	{
 		public string layerName; //Field offset: 0x10
@@ -73,46 +72,22 @@ public class OpenXRSettings : ScriptableObject, IComparable<FixedList128Bytes<T>
 	public static readonly ColorSubmissionModeGroup kDefaultColorMode; //Field offset: 0x0
 	private const string LibraryName = null; //Field offset: 0x0
 	private static OpenXRSettings s_RuntimeInstance; //Field offset: 0x8
-	[FormerlySerializedAs("extensions")]
-	[HideInInspector]
-	[SerializeField]
 	internal OpenXRFeature[] features; //Field offset: 0x18
-	[HideInInspector]
-	[SerializeField]
 	internal string customLoaderName; //Field offset: 0x20
 	private string m_eyeTrackingQuestPermissionsToRequest; //Field offset: 0x28
 	private string m_eyeTrackingAndroidXRPermissionsToRequest; //Field offset: 0x30
-	[SerializeField]
 	private RenderMode m_renderMode; //Field offset: 0x38
-	[SerializeField]
 	private LatencyOptimization m_latencyOptimization; //Field offset: 0x3C
-	[SerializeField]
 	private bool m_autoColorSubmissionMode; //Field offset: 0x40
-	[SerializeField]
 	private ColorSubmissionModeList m_colorSubmissionModes; //Field offset: 0x48
-	[SerializeField]
-	[Tooltip("Enables XR_KHR_composition_layer_depth if possible and resolves or submits depth to OpenXR runtime.")]
 	private DepthSubmissionMode m_depthSubmissionMode; //Field offset: 0x50
-	[SerializeField]
 	private SpaceWarpMotionVectorTextureFormat m_spacewarpMotionVectorTextureFormat; //Field offset: 0x54
-	[SerializeField]
 	private bool m_optimizeBufferDiscards; //Field offset: 0x58
-	[SerializeField]
 	private bool m_symmetricProjection; //Field offset: 0x59
-	[HideInInspector]
-	[Obsolete("m_optimizeMultiviewRenderRegions is deprecated. Use m_multiviewRenderRegionsOptimizationMode instead.", False)]
-	[SerializeField]
 	private bool m_optimizeMultiviewRenderRegions; //Field offset: 0x5A
-	[HideInInspector]
-	[SerializeField]
 	private MultiviewRenderRegionsOptimizationMode m_multiviewRenderRegionsOptimizationMode; //Field offset: 0x5B
-	[HideInInspector]
-	[SerializeField]
 	private bool m_hasMigratedMultiviewRenderRegionSetting; //Field offset: 0x5C
-	[SerializeField]
 	private BackendFovationApi m_foveatedRenderingApi; //Field offset: 0x5D
-	[SerializeField]
-	[Tooltip("When enabled, Unity uses OpenXR's time prediction methods to predict the display presentation time of the next frame. OpenXR time prediction ensures that the user's view on the device matches their movement to enhance real-time feedback. This results in smoother rendering on OpenXR runtimes through synchronization between application and display rendering. Unity recommends enabling this setting for smoother rendering on headsets to reduce unwanted effects such as motion sickness.")]
 	private bool m_useOpenXRPredictedTime; //Field offset: 0x5E
 
 	public static OpenXRSettings ActiveBuildTargetInstance
@@ -182,7 +157,6 @@ public class OpenXRSettings : ScriptableObject, IComparable<FixedList128Bytes<T>
 		 set { } //Length: 240
 	}
 
-	[Obsolete("optimizeMultiviewRenderRegions is deprecated. Use multiviewRenderRegionsMode instead.", False)]
 	public bool optimizeMultiviewRenderRegions
 	{
 		 get { } //Length: 20
@@ -259,7 +233,7 @@ public class OpenXRSettings : ScriptableObject, IComparable<FixedList128Bytes<T>
 
 	public OpenXRFeature GetFeature(Type featureType) { }
 
-	public TFeature GetFeature() { }
+	public T GetFeature() { }
 
 	public OpenXRFeature[] GetFeatures(Type featureType) { }
 

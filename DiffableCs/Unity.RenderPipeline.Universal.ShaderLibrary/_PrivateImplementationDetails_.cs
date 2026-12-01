@@ -1,6 +1,5 @@
 //Type is in global namespace
 
-[CompilerGenerated]
 internal sealed class <PrivateImplementationDetails>
 {
 	internal struct __StaticArrayInitTypeSize=213
@@ -8,7 +7,6 @@ internal sealed class <PrivateImplementationDetails>
 
 	}
 
-	[GenerateHLSL(0, False, False, False, 1, False, False, False, -1, ".\\Library\\PackageCache\\com.unity.render-pipelines.universal@748d7458cc62\\ShaderLibrary\\ShaderTypes.cs")]
 	public struct LightData
 	{
 		public Vector4 position; //Field offset: 0x0

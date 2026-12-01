@@ -1,6 +1,5 @@
 namespace System.ComponentModel;
 
-[AttributeUsage(128)]
 public sealed class NotifyParentPropertyAttribute : Attribute
 {
 	public static readonly NotifyParentPropertyAttribute Yes; //Field offset: 0x0

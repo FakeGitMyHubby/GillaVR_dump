@@ -9,56 +9,48 @@ public abstract class XmlSchemaObject
 	private XmlSchemaObject parent; //Field offset: 0x28
 	private bool isProcessing; //Field offset: 0x30
 
-	[XmlIgnore]
 	internal virtual string IdAttribute
 	{
 		 get { } //Length: 8
 		 set { } //Length: 4
 	}
 
-	[XmlIgnore]
 	internal bool IsProcessing
 	{
 		 get { } //Length: 8
 		 set { } //Length: 8
 	}
 
-	[XmlIgnore]
 	public int LineNumber
 	{
 		 get { } //Length: 8
 		 set { } //Length: 8
 	}
 
-	[XmlIgnore]
 	public int LinePosition
 	{
 		 get { } //Length: 8
 		 set { } //Length: 8
 	}
 
-	[XmlIgnore]
 	internal virtual string NameAttribute
 	{
 		 get { } //Length: 8
 		 set { } //Length: 4
 	}
 
-	[XmlNamespaceDeclarations]
 	public XmlSerializerNamespaces Namespaces
 	{
 		 get { } //Length: 112
 		 set { } //Length: 8
 	}
 
-	[XmlIgnore]
 	public XmlSchemaObject Parent
 	{
 		 get { } //Length: 8
 		 set { } //Length: 8
 	}
 
-	[XmlIgnore]
 	public string SourceUri
 	{
 		 get { } //Length: 8

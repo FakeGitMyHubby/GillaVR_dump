@@ -2,7 +2,6 @@ namespace UnityEngine.Rendering;
 
 public class Texture2DAtlas
 {
-	[CompilerGenerated]
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
@@ -19,8 +18,7 @@ public class Texture2DAtlas
 
 	}
 
-	[IsReadOnly]
-	public struct TextureIdentifier : T
+	public struct TextureIdentifier : IEquatable<StyleDataRef<T>>
 	{
 		internal readonly ulong value; //Field offset: 0x0
 
@@ -55,7 +53,6 @@ public class Texture2DAtlas
 	private protected bool m_UseMipMaps; //Field offset: 0x24
 	private bool m_IsAtlasTextureOwner; //Field offset: 0x25
 	private AtlasAllocator m_AtlasAllocator; //Field offset: 0x28
-	[TupleElementNames(new IL2CPP_TYPE_STRING[] {"scaleOffset", "size"})]
 	private Dictionary<TextureIdentifier, ValueTuple<Vector4, Vector2Int>> m_AllocationCache; //Field offset: 0x30
 	private Dictionary<TextureIdentifier, int> m_IsGPUTextureUpToDate; //Field offset: 0x38
 	private Dictionary<TextureIdentifier, int> m_TextureHashes; //Field offset: 0x40
@@ -76,14 +73,12 @@ public class Texture2DAtlas
 
 	public virtual bool AddTexture(CommandBuffer cmd, ref Vector4 scaleOffset, Texture texture) { }
 
-	[Obsolete("AllocateTexture(CommandBuffer, ref Vector4, Texture, int, int, int) is obsolete, use AllocateTexture(CommandBuffer, ref Vector4, Texture, int, int, TextureIdentifier) instead.", True)]
 	public virtual bool AllocateTexture(CommandBuffer cmd, ref Vector4 scaleOffset, Texture texture, int width, int height, int overrideInstanceID) { }
 
 	public virtual bool AllocateTexture(CommandBuffer cmd, ref Vector4 scaleOffset, Texture texture, int width, int height, TextureIdentifier overrideIdentifier = null) { }
 
 	public virtual bool AllocateTextureWithoutBlit(TextureIdentifier identifier, int width, int height, ref Vector4 scaleOffset) { }
 
-	[Obsolete("AllocateTextureWithoutBlit(int, int, int, ref Vector4) is obsolete, use AllocateTextureWithoutBlit(TextureIdentifier, int, int, ref Vector4) instead.", True)]
 	public virtual bool AllocateTextureWithoutBlit(int instanceId, int width, int height, ref Vector4 scaleOffset) { }
 
 	public bool AllocateTextureWithoutBlit(Texture texture, int width, int height, ref Vector4 scaleOffset) { }
@@ -92,24 +87,18 @@ public class Texture2DAtlas
 
 	public virtual void BlitCubeTexture2D(CommandBuffer cmd, Vector4 scaleOffset, Texture texture, bool blitMips = null, TextureIdentifier overrideIdentifier = null) { }
 
-	[Obsolete("BlitCubeTexture2D(CommandBuffer, Vector4, Texture, int) is obsolete, use BlitCubeTexture2D(CommandBuffer, Vector4, Texture, bool, TextureIdentifier) instead.", True)]
 	public virtual void BlitCubeTexture2D(CommandBuffer cmd, Vector4 scaleOffset, Texture texture, int overrideInstanceID) { }
 
-	[Obsolete("BlitCubeTexture2D(CommandBuffer, Vector4, Texture, bool blitMips, int ) is obsolete, use BlitCubeTexture2D(CommandBuffer, Vector4, Texture, bool, TextureIdentifier) instead.", True)]
 	public virtual void BlitCubeTexture2D(CommandBuffer cmd, Vector4 scaleOffset, Texture texture, bool blitMips, int overrideInstanceID) { }
 
-	[Obsolete("BlitOctahedralTexture(CommandBuffer, Vector4, Texture, Vector4, bool, int) is obsolete, use BlitOctahedralTexture(CommandBuffer, Vector4, Texture, Vector4, bool, TextureIdentifier) instead.", True)]
 	public virtual void BlitOctahedralTexture(CommandBuffer cmd, Vector4 scaleOffset, Texture texture, Vector4 sourceScaleOffset, bool blitMips, int overrideInstanceID) { }
 
-	[Obsolete("BlitOctahedralTexture(CommandBuffer, Vector4, Texture, Vector4, int) is obsolete, use BlitOctahedralTexture(CommandBuffer, Vector4, Texture, Vector4, bool, TextureIdentifier) instead.", True)]
 	public virtual void BlitOctahedralTexture(CommandBuffer cmd, Vector4 scaleOffset, Texture texture, Vector4 sourceScaleOffset, int overrideInstanceID) { }
 
 	public virtual void BlitOctahedralTexture(CommandBuffer cmd, Vector4 scaleOffset, Texture texture, Vector4 sourceScaleOffset, bool blitMips = null, TextureIdentifier overrideIdentifier = null) { }
 
-	[Obsolete("BlitTexture(CommandBuffer, Vector4, Texture, Vector4 , bool , int) is obsolete, use BlitTexture(CommandBuffer, Vector4, Texture, Vector4, bool, TextureIdentifier) instead.", True)]
 	public virtual void BlitTexture(CommandBuffer cmd, Vector4 scaleOffset, Texture texture, Vector4 sourceScaleOffset, bool blitMips, int overrideInstanceID) { }
 
-	[Obsolete("BlitTexture(CommandBuffer, Vector4, Texture, Vector4, int) is obsolete, use BlitTexture(CommandBuffer, Vector4, Texture, Vector4, bool, TextureIdentifier) instead.", True)]
 	public virtual void BlitTexture(CommandBuffer cmd, Vector4 scaleOffset, Texture texture, Vector4 sourceScaleOffset, int overrideInstanceID) { }
 
 	public virtual void BlitTexture(CommandBuffer cmd, Vector4 scaleOffset, Texture texture, Vector4 sourceScaleOffset, bool blitMips = null, TextureIdentifier overrideIdentifier = null) { }
@@ -124,15 +113,12 @@ public class Texture2DAtlas
 
 	internal Vector2Int GetCachedTextureSize(TextureIdentifier identifier) { }
 
-	[Obsolete("GetCachedTextureSize(int) is obsolete, use GetCachedTextureSize(TextureIdentifier) instead.", True)]
 	internal Vector2Int GetCachedTextureSize(int id) { }
 
 	private protected int GetTextureHash(Texture textureA, Texture textureB) { }
 
-	[Obsolete("int GetTextureID(Texture texture) is obsolete, use GetTextureIdentifier(Texture texture) instead.", True)]
 	public int GetTextureID(Texture texture) { }
 
-	[Obsolete("GetTextureID(Texture textureA, Texture textureB) is obsolete , use GetTextureIdentifier(Texture textureA, Texture textureB) instead.", True)]
 	public int GetTextureID(Texture textureA, Texture textureB) { }
 
 	public TextureIdentifier GetTextureIdentifier(Texture texture) { }
@@ -145,7 +131,6 @@ public class Texture2DAtlas
 
 	public bool IsCached(out Vector4 scaleOffset, TextureIdentifier identifier) { }
 
-	[Obsolete("IsCached(out Vector4, int) is obsolete, use IsCached(out Vector4, TextureIdentifier) instead.", True)]
 	public bool IsCached(out Vector4 scaleOffset, int id) { }
 
 	public bool IsCached(out Vector4 scaleOffset, Texture texture) { }
@@ -160,7 +145,6 @@ public class Texture2DAtlas
 
 	public virtual bool NeedsUpdate(Texture texture, bool needMips = null) { }
 
-	[Obsolete("NeedsUpdate(int, int, bool) is obsolete, use NeedsUpdate(TextureIdentifier, int, bool) instead.", True)]
 	public virtual bool NeedsUpdate(int id, int updateCount, bool needMips) { }
 
 	public virtual bool NeedsUpdate(TextureIdentifier identifier, int updateCount, bool needMips = null) { }

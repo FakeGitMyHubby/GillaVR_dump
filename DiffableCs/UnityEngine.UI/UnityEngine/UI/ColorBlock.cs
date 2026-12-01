@@ -1,28 +1,14 @@
 namespace UnityEngine.UI;
 
-public struct ColorBlock : IEnumerable<T>
+public struct ColorBlock : T
 {
 	public static ColorBlock defaultColorBlock; //Field offset: 0x0
-	[FormerlySerializedAs("normalColor")]
-	[SerializeField]
 	private Color m_NormalColor; //Field offset: 0x0
-	[FormerlySerializedAs("highlightedColor")]
-	[SerializeField]
 	private Color m_HighlightedColor; //Field offset: 0x10
-	[FormerlySerializedAs("pressedColor")]
-	[SerializeField]
 	private Color m_PressedColor; //Field offset: 0x20
-	[FormerlySerializedAs("m_HighlightedColor")]
-	[SerializeField]
 	private Color m_SelectedColor; //Field offset: 0x30
-	[FormerlySerializedAs("disabledColor")]
-	[SerializeField]
 	private Color m_DisabledColor; //Field offset: 0x40
-	[Range(1, 5)]
-	[SerializeField]
 	private float m_ColorMultiplier; //Field offset: 0x50
-	[FormerlySerializedAs("fadeDuration")]
-	[SerializeField]
 	private float m_FadeDuration; //Field offset: 0x54
 
 	public float colorMultiplier

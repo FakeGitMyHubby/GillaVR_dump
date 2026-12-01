@@ -2,25 +2,23 @@ namespace Fusion;
 
 internal class NativeDynamicLibrary : SafeHandleZeroOrMinusOneIsInvalid
 {
-	[CompilerGenerated]
-	private sealed class <GetOrLoadGlobalInstanceAsync>d__21 : T
+	private sealed class <GetOrLoadGlobalInstanceAsync>d__21 : ObjectPool<ElementNode>
 	{
 		public int <>1__state; //Field offset: 0x0
-		public AsyncTaskMethodBuilder<T> <>t__builder; //Field offset: 0x0
+		public AsyncTaskMethodBuilder<BaseType> <>t__builder; //Field offset: 0x0
 		private FusionGlobalScriptableObjectSourceAttribute[] <>s__1; //Field offset: 0x0
 		private int <>s__2; //Field offset: 0x0
 		private FusionGlobalScriptableObjectSourceAttribute <sourceAttribute>5__3; //Field offset: 0x0
 		private Task<FusionGlobalScriptableObjectLoadResult> <task>5__4; //Field offset: 0x0
 		private FusionGlobalScriptableObjectLoadResult <result>5__5; //Field offset: 0x0
 		private FusionGlobalScriptableObjectLoadResult <>s__6; //Field offset: 0x0
-		private T <instance>5__7; //Field offset: 0x0
+		private BaseType <instance>5__7; //Field offset: 0x0
 		private TaskAwaiter<FusionGlobalScriptableObjectLoadResult> <>u__1; //Field offset: 0x0
 
 		public <GetOrLoadGlobalInstanceAsync>d__21() { }
 
 		private void MoveNext() { }
 
-		[DebuggerHidden]
 		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}

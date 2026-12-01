@@ -1,149 +1,110 @@
 namespace Liv.Lck;
 
-public interface ILckService : IComparable<long>
+public interface ILckService : T
 {
 
 	public event Action<LckResult<ILckCamera>> OnActiveCameraSet
 	{
-		[CompilerGenerated]
 		 add { } //Length: 0
-		[CompilerGenerated]
 		 remove { } //Length: 0
 	}
 
 	public event Action<LckResult, EchoDisableReason> OnEchoDisabled
 	{
-		[CompilerGenerated]
 		 add { } //Length: 0
-		[CompilerGenerated]
 		 remove { } //Length: 0
 	}
 
 	public event Action<LckResult> OnEchoEnabled
 	{
-		[CompilerGenerated]
 		 add { } //Length: 0
-		[CompilerGenerated]
 		 remove { } //Length: 0
 	}
 
 	public event Action<LckResult<RecordingData>> OnEchoSaved
 	{
-		[CompilerGenerated]
 		 add { } //Length: 0
-		[CompilerGenerated]
 		 remove { } //Length: 0
 	}
 
 	public event Action<LckResult> OnLowStorageSpace
 	{
-		[CompilerGenerated]
 		 add { } //Length: 0
-		[CompilerGenerated]
 		 remove { } //Length: 0
 	}
 
 	public event Action<LckResult> OnPhotoSaved
 	{
-		[CompilerGenerated]
 		 add { } //Length: 0
-		[CompilerGenerated]
 		 remove { } //Length: 0
 	}
 
 	public event Action<LckResult> OnRecordingPaused
 	{
-		[CompilerGenerated]
 		 add { } //Length: 0
-		[CompilerGenerated]
 		 remove { } //Length: 0
 	}
 
 	public event Action<LckResult> OnRecordingResumed
 	{
-		[CompilerGenerated]
 		 add { } //Length: 0
-		[CompilerGenerated]
 		 remove { } //Length: 0
 	}
 
 	public event Action<LckResult<RecordingData>> OnRecordingSaved
 	{
-		[CompilerGenerated]
 		 add { } //Length: 0
-		[CompilerGenerated]
 		 remove { } //Length: 0
 	}
 
 	public event Action<LckResult> OnRecordingStarted
 	{
-		[CompilerGenerated]
 		 add { } //Length: 0
-		[CompilerGenerated]
 		 remove { } //Length: 0
 	}
 
 	public event Action<LckResult> OnRecordingStopped
 	{
-		[CompilerGenerated]
 		 add { } //Length: 0
-		[CompilerGenerated]
 		 remove { } //Length: 0
 	}
 
 	public event Action<LckResult> OnStreamingStarted
 	{
-		[CompilerGenerated]
 		 add { } //Length: 0
-		[CompilerGenerated]
 		 remove { } //Length: 0
 	}
 
 	public event Action<LckResult> OnStreamingStopped
 	{
-		[CompilerGenerated]
 		 add { } //Length: 0
-		[CompilerGenerated]
 		 remove { } //Length: 0
 	}
 
-	[CompilerGenerated]
 	public void add_OnActiveCameraSet(Action<LckResult<ILckCamera>> value) { }
 
-	[CompilerGenerated]
 	public void add_OnEchoDisabled(Action<LckResult, EchoDisableReason> value) { }
 
-	[CompilerGenerated]
 	public void add_OnEchoEnabled(Action<LckResult> value) { }
 
-	[CompilerGenerated]
 	public void add_OnEchoSaved(Action<LckResult<RecordingData>> value) { }
 
-	[CompilerGenerated]
 	public void add_OnLowStorageSpace(Action<LckResult> value) { }
 
-	[CompilerGenerated]
 	public void add_OnPhotoSaved(Action<LckResult> value) { }
 
-	[CompilerGenerated]
 	public void add_OnRecordingPaused(Action<LckResult> value) { }
 
-	[CompilerGenerated]
 	public void add_OnRecordingResumed(Action<LckResult> value) { }
 
-	[CompilerGenerated]
 	public void add_OnRecordingSaved(Action<LckResult<RecordingData>> value) { }
 
-	[CompilerGenerated]
 	public void add_OnRecordingStarted(Action<LckResult> value) { }
 
-	[CompilerGenerated]
 	public void add_OnRecordingStopped(Action<LckResult> value) { }
 
-	[CompilerGenerated]
 	public void add_OnStreamingStarted(Action<LckResult> value) { }
 
-	[CompilerGenerated]
 	public void add_OnStreamingStopped(Action<LckResult> value) { }
 
 	public LckResult CapturePhoto() { }
@@ -184,43 +145,30 @@ public interface ILckService : IComparable<long>
 
 	public LckResult PreloadDiscreetAudio(AudioClip audioClip, float volume, bool forceReload = null) { }
 
-	[CompilerGenerated]
 	public void remove_OnActiveCameraSet(Action<LckResult<ILckCamera>> value) { }
 
-	[CompilerGenerated]
 	public void remove_OnEchoDisabled(Action<LckResult, EchoDisableReason> value) { }
 
-	[CompilerGenerated]
 	public void remove_OnEchoEnabled(Action<LckResult> value) { }
 
-	[CompilerGenerated]
 	public void remove_OnEchoSaved(Action<LckResult<RecordingData>> value) { }
 
-	[CompilerGenerated]
 	public void remove_OnLowStorageSpace(Action<LckResult> value) { }
 
-	[CompilerGenerated]
 	public void remove_OnPhotoSaved(Action<LckResult> value) { }
 
-	[CompilerGenerated]
 	public void remove_OnRecordingPaused(Action<LckResult> value) { }
 
-	[CompilerGenerated]
 	public void remove_OnRecordingResumed(Action<LckResult> value) { }
 
-	[CompilerGenerated]
 	public void remove_OnRecordingSaved(Action<LckResult<RecordingData>> value) { }
 
-	[CompilerGenerated]
 	public void remove_OnRecordingStarted(Action<LckResult> value) { }
 
-	[CompilerGenerated]
 	public void remove_OnRecordingStopped(Action<LckResult> value) { }
 
-	[CompilerGenerated]
 	public void remove_OnStreamingStarted(Action<LckResult> value) { }
 
-	[CompilerGenerated]
 	public void remove_OnStreamingStopped(Action<LckResult> value) { }
 
 	public LckResult ResumeRecording() { }

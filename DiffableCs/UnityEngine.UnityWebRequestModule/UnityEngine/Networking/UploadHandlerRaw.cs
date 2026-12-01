@@ -1,6 +1,5 @@
 namespace UnityEngine.Networking;
 
-[NativeHeader("Modules/UnityWebRequest/Public/UploadHandler/UploadHandlerRaw.h")]
 public sealed class UploadHandlerRaw : UploadHandler
 {
 	private NativeArray<byte> m_Payload; //Field offset: 0x18

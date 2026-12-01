@@ -1,7 +1,6 @@
 namespace System.Xml;
 
-[DefaultMember("ItemOf")]
-public sealed class XmlAttributeCollection : XmlNamedNodeMap, T, Action<DeleteEntityItemReviewsResponse>
+public sealed class XmlAttributeCollection : XmlNamedNodeMap, IList<BlitInfo>, T
 {
 
 	public XmlAttribute ItemOf

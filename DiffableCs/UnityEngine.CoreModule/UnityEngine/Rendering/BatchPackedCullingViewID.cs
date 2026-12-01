@@ -1,6 +1,6 @@
 namespace UnityEngine.Rendering;
 
-public struct BatchPackedCullingViewID : AlignOfHelper<UnsafeList<Info>>
+public struct BatchPackedCullingViewID : T
 {
 	internal readonly ulong handle; //Field offset: 0x0
 
@@ -10,7 +10,6 @@ public struct BatchPackedCullingViewID : AlignOfHelper<UnsafeList<Info>>
 
 	public override bool Equals(object obj) { }
 
-	[IsReadOnly]
 	public EntityId GetEntityId() { }
 
 	public override int GetHashCode() { }

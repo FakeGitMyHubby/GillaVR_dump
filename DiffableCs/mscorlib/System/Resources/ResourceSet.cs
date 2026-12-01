@@ -1,7 +1,6 @@
 namespace System.Resources;
 
-[ComVisible(True)]
-public class ResourceSet : T, T
+public class ResourceSet : T, IElementReaderWriter<T>
 {
 	protected IResourceReader Reader; //Field offset: 0x10
 	protected Hashtable Table; //Field offset: 0x18
@@ -19,7 +18,6 @@ public class ResourceSet : T, T
 
 	private object GetCaseInsensitiveObjectInternal(string name) { }
 
-	[ComVisible(False)]
 	public virtual IDictionaryEnumerator GetEnumerator() { }
 
 	private IDictionaryEnumerator GetEnumeratorHelper() { }

@@ -25,10 +25,8 @@ public class X509Chain : T
 
 	internal X509Chain(X509ChainImpl impl) { }
 
-	[MonoTODO("Mono's X509Chain is fully managed. All handles are invalid.")]
 	public X509Chain(nint chainContext) { }
 
-	[MonoTODO("Not totally RFC3280 compliant, but neither is MS implementation...")]
 	public bool Build(X509Certificate2 certificate) { }
 
 	public static X509Chain Create() { }

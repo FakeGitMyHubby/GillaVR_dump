@@ -7,38 +7,32 @@ public struct NetworkInput
 
 	public uint* Data
 	{
-		[IsReadOnly]
 		 get { } //Length: 20
 	}
 
 	public bool IsValid
 	{
-		[IsReadOnly]
 		 get { } //Length: 16
 	}
 
 	internal uint* Ptr
 	{
-		[IsReadOnly]
 		 get { } //Length: 8
 	}
 
 	public Type Type
 	{
-		[IsReadOnly]
 		 get { } //Length: 156
 	}
 
 	internal int TypeKey
 	{
-		[IsReadOnly]
 		 get { } //Length: 24
 		 set { } //Length: 16
 	}
 
 	public int WordCount
 	{
-		[IsReadOnly]
 		 get { } //Length: 8
 	}
 
@@ -52,22 +46,16 @@ public struct NetworkInput
 
 	public T Get() { }
 
-	[IsReadOnly]
 	public uint* get_Data() { }
 
-	[IsReadOnly]
 	public bool get_IsValid() { }
 
-	[IsReadOnly]
 	internal uint* get_Ptr() { }
 
-	[IsReadOnly]
 	public Type get_Type() { }
 
-	[IsReadOnly]
 	internal int get_TypeKey() { }
 
-	[IsReadOnly]
 	public int get_WordCount() { }
 
 	public bool Is() { }

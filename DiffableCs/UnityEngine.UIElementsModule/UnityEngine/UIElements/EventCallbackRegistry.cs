@@ -2,7 +2,6 @@ namespace UnityEngine.UIElements;
 
 internal class EventCallbackRegistry
 {
-	[CompilerGenerated]
 	private sealed class <>c
 	{
 		public static readonly <>c<T> <>9; //Field offset: 0x0
@@ -31,13 +30,13 @@ internal class EventCallbackRegistry
 
 	public void RegisterCallback(EventCallback<TEventType> callback, CallbackOptions callbackOptions = null) { }
 
-	public void RegisterCallback(EventCallback<TEventType, TCallbackArgs> callback, TCallbackArgs userArgs, CallbackOptions callbackOptions = null) { }
+	public void RegisterCallback(EventCallback<TCallbackArgs, TEventType> callback, TEventType userArgs, CallbackOptions callbackOptions = null) { }
 
 	private static void ReleaseCallbackList(EventCallbackList toRelease) { }
 
 	public bool UnregisterCallback(EventCallback<TEventType> callback, CallbackOptions callbackOptions = null) { }
 
-	public bool UnregisterCallback(EventCallback<TEventType, TCallbackArgs> callback, CallbackOptions callbackOptions = null) { }
+	public bool UnregisterCallback(EventCallback<TCallbackArgs, TEventType> callback, CallbackOptions callbackOptions = null) { }
 
 }
 

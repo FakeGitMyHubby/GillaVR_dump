@@ -1,6 +1,5 @@
 namespace UnityEngine.XR.OpenXR.NativeTypes;
 
-[Flags]
 public enum XrViewStateFlags : int
 {
 	None = null,

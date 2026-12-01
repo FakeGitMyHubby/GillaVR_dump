@@ -1,6 +1,6 @@
 namespace Fusion;
 
-public interface IBeforeUpdate : Action<IRuntimePanel>
+public interface IBeforeUpdate : T
 {
 
 	public void BeforeUpdate() { }

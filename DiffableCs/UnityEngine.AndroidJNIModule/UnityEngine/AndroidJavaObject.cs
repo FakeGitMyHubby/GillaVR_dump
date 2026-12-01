@@ -1,6 +1,6 @@
 namespace UnityEngine;
 
-public class AndroidJavaObject : T
+public class AndroidJavaObject : PlayFabRequestEvent<DeleteNintendoRequest>
 {
 	private static bool enableDebugPrints; //Field offset: 0x0
 	internal GlobalJavaObjectRef m_jobject; //Field offset: 0x10
@@ -18,25 +18,25 @@ public class AndroidJavaObject : T
 
 	protected ReturnType _Call(nint methodID, object[] args) { }
 
-	protected ReturnType _CallStatic(nint methodID, object[] args) { }
+	protected FieldType _CallStatic(nint methodID, object[] args) { }
 
-	protected ReturnType _CallStatic(string methodName, object[] args) { }
+	protected FieldType _CallStatic(string methodName, object[] args) { }
 
 	protected void _CallStatic(nint methodID, object[] args) { }
 
 	protected void _CallStatic(string methodName, object[] args) { }
 
-	protected FieldType _Get(nint fieldID) { }
+	protected ReturnType _Get(nint fieldID) { }
 
-	protected FieldType _Get(string fieldName) { }
+	protected ReturnType _Get(string fieldName) { }
 
 	protected nint _GetRawClass() { }
 
 	protected nint _GetRawObject() { }
 
-	protected FieldType _GetStatic(string fieldName) { }
+	protected ReturnType _GetStatic(string fieldName) { }
 
-	protected FieldType _GetStatic(nint fieldID) { }
+	protected ReturnType _GetStatic(nint fieldID) { }
 
 	protected void _Set(nint fieldID, FieldType val) { }
 
@@ -74,13 +74,13 @@ public class AndroidJavaObject : T
 
 	public ReturnType Call(string methodName, object[] args) { }
 
-	public ReturnType Call(nint methodID, object[] args) { }
+	public T Call(nint methodID, object[] args) { }
 
 	public void Call(string methodName, object[] args) { }
 
 	public ReturnType Call(nint methodID, T[] args) { }
 
-	public ReturnType Call(string methodName, T[] args) { }
+	public FieldType Call(string methodName, FieldType[] args) { }
 
 	public void Call(nint methodID, object[] args) { }
 
@@ -92,13 +92,13 @@ public class AndroidJavaObject : T
 
 	public void CallStatic(string methodName, object[] args) { }
 
-	public ReturnType CallStatic(string methodName, T[] args) { }
+	public ReturnType CallStatic(string methodName, ReturnType[] args) { }
 
 	public ReturnType CallStatic(nint methodID, T[] args) { }
 
 	public ReturnType CallStatic(string methodName, object[] args) { }
 
-	public ReturnType CallStatic(nint methodID, object[] args) { }
+	public T CallStatic(nint methodID, object[] args) { }
 
 	public AndroidJavaObject CloneReference() { }
 
@@ -112,13 +112,13 @@ public class AndroidJavaObject : T
 
 	protected override void Finalize() { }
 
-	internal static ReturnType FromJavaArray(nint jobject) { }
+	internal static FieldType FromJavaArray(nint jobject) { }
 
-	internal static ReturnType FromJavaArrayDeleteLocalRef(nint jobject) { }
+	internal static FieldType FromJavaArrayDeleteLocalRef(nint jobject) { }
 
-	public FieldType Get(nint fieldID) { }
+	public T Get(nint fieldID) { }
 
-	public FieldType Get(string fieldName) { }
+	public T Get(string fieldName) { }
 
 	public nint GetRawClass() { }
 

@@ -1,6 +1,6 @@
 namespace UnityEngine.Rendering;
 
-public abstract class DebugDisplaySettingsPanel : T, T8, T
+public abstract class DebugDisplaySettingsPanel : IEquatable<K>, T, IEquatable<K>
 {
 	private readonly List<Widget> m_Widgets; //Field offset: 0x10
 	private readonly DisplayInfoAttribute m_DisplayInfo; //Field offset: 0x18

@@ -9,19 +9,16 @@ internal struct NetSequencer
 
 	public int Bits
 	{
-		[IsReadOnly]
 		 get { } //Length: 12
 	}
 
 	public int Bytes
 	{
-		[IsReadOnly]
 		 get { } //Length: 8
 	}
 
 	public ulong Sequence
 	{
-		[IsReadOnly]
 		 get { } //Length: 8
 		 set { } //Length: 112
 	}
@@ -30,13 +27,10 @@ internal struct NetSequencer
 
 	public int Distance(ulong from, ulong to) { }
 
-	[IsReadOnly]
 	public int get_Bits() { }
 
-	[IsReadOnly]
 	public int get_Bytes() { }
 
-	[IsReadOnly]
 	public ulong get_Sequence() { }
 
 	public ulong Next() { }

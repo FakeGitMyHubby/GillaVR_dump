@@ -1,10 +1,8 @@
 namespace UnityEngine.UIElements;
 
-public struct StyleRotate : U, T
+public struct StyleRotate : IEnumerator<T>, T
 {
-	[SerializeField]
 	private Rotate m_Value; //Field offset: 0x0
-	[SerializeField]
 	private StyleKeyword m_Keyword; //Field offset: 0x18
 
 	public StyleKeyword keyword

@@ -1,24 +1,15 @@
 namespace UnityEngine.ProBuilder;
 
-public sealed class Vertex : T
+public sealed class Vertex : List<SerializationCallback>
 {
-	[SerializeField]
 	private Vector3 m_Position; //Field offset: 0x10
-	[SerializeField]
 	private Color m_Color; //Field offset: 0x1C
-	[SerializeField]
 	private Vector3 m_Normal; //Field offset: 0x2C
-	[SerializeField]
 	private Vector4 m_Tangent; //Field offset: 0x38
-	[SerializeField]
 	private Vector2 m_UV0; //Field offset: 0x48
-	[SerializeField]
 	private Vector2 m_UV2; //Field offset: 0x50
-	[SerializeField]
 	private Vector4 m_UV3; //Field offset: 0x58
-	[SerializeField]
 	private Vector4 m_UV4; //Field offset: 0x68
-	[SerializeField]
 	private MeshArrays m_Attributes; //Field offset: 0x78
 
 	internal MeshArrays attributes

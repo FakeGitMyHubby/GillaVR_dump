@@ -1,6 +1,6 @@
 namespace UnityEngine.UIElements.UIR;
 
-internal class RenderTreeCompositor : TValue
+internal class RenderTreeCompositor : IEnumerator<ValueTuple<NetworkPrefabId, INetworkPrefabSource>>
 {
 	public struct AtlasBlock
 	{
@@ -102,14 +102,11 @@ internal class RenderTreeCompositor : TValue
 	private List<RenderTexture> m_AllocatedTextures; //Field offset: 0x20
 	private MaterialPropertyBlock m_Block; //Field offset: 0x28
 	private ObjectPool<DrawOperation> m_DrawOperationPool; //Field offset: 0x30
-	[CompilerGenerated]
 	private bool <disposed>k__BackingField; //Field offset: 0x38
 
 	protected bool disposed
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		private set { } //Length: 8
 	}
 
@@ -135,7 +132,6 @@ internal class RenderTreeCompositor : TValue
 
 	private void ExecuteDrawOperation_PostOrder(DrawOperation op) { }
 
-	[CompilerGenerated]
 	protected bool get_disposed() { }
 
 	private static PostProcessingMargins GetReadMargins(PostProcessingPass effect, FilterFunction func) { }
@@ -144,7 +140,6 @@ internal class RenderTreeCompositor : TValue
 
 	public void RenderNestedPasses() { }
 
-	[CompilerGenerated]
 	private void set_disposed(bool value) { }
 
 	public void Update(RenderTree rootRenderTree) { }

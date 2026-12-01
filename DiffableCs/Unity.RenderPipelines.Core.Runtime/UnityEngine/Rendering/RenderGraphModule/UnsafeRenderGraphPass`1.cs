@@ -1,6 +1,5 @@
 namespace UnityEngine.Rendering.RenderGraphModule;
 
-[DebuggerDisplay("RenderPass: {name} (Index:{index} Async:{enableAsyncCompute})")]
 internal sealed class UnsafeRenderGraphPass`1
 {
 	internal static UnsafeGraphContext c; //Field offset: 0x0

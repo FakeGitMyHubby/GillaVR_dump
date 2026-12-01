@@ -1058,7 +1058,7 @@ internal class ResolvedStyleAccessPropertyBag : T
 
 	}
 
-	internal interface IStyleProperty : T2, T, T2
+	internal interface IStyleProperty : IEnumerator<T>, T, IEnumerator<TKey>
 	{
 
 		public string ussName
@@ -1719,7 +1719,7 @@ internal class ResolvedStyleAccessPropertyBag : T
 
 	}
 
-	private abstract class ResolvedStyleProperty`1 : T, T2, T, T2
+	private abstract class ResolvedStyleProperty`1 : T, IEnumerator<TValue>, T, IEnumerator<TValue>
 	{
 
 		public abstract string ussName

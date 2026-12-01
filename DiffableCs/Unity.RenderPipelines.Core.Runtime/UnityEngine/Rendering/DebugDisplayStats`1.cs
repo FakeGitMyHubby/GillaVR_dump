@@ -2,7 +2,6 @@ namespace UnityEngine.Rendering;
 
 public abstract class DebugDisplayStats`1
 {
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass10_0
 	{
 		public Type value; //Field offset: 0x10
@@ -13,7 +12,6 @@ public abstract class DebugDisplayStats`1
 
 	}
 
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass19_0
 	{
 		public TProfileId samplerId; //Field offset: 0x0
@@ -27,7 +25,6 @@ public abstract class DebugDisplayStats`1
 
 	}
 
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass19_1
 	{
 		public TProfileId samplerId; //Field offset: 0x0
@@ -39,7 +36,6 @@ public abstract class DebugDisplayStats`1
 
 	}
 
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass19_2
 	{
 		public ProfilingSampler sampler; //Field offset: 0x0
@@ -82,7 +78,6 @@ public abstract class DebugDisplayStats`1
 
 	protected DebugDisplayStats`1() { }
 
-	[CompilerGenerated]
 	private Value <BuildProfilingSamplerWidgetList>g__CreateWidgetForSampler|19_0(TProfileId samplerId, ProfilingSampler sampler, DebugProfilingType<TProfileId> type) { }
 
 	protected Widget BuildDetailedStatsList(string title, List<TProfileId> samplers) { }

@@ -1,8 +1,6 @@
 namespace Newtonsoft.Json.Serialization;
 
-[Nullable(0)]
-[NullableContext(1)]
-public class ReflectionValueProvider : BaseRenderFunc<BeginXRPassData, UnsafeGraphContext>
+public class ReflectionValueProvider : T
 {
 	private readonly MemberInfo _memberInfo; //Field offset: 0x10
 

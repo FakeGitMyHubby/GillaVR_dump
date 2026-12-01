@@ -1,6 +1,5 @@
 namespace UnityEngine;
 
-[Flags]
 public enum RigidbodyConstraints2D : int
 {
 	None = null,

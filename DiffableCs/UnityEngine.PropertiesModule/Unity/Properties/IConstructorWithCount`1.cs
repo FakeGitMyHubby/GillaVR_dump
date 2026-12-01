@@ -1,9 +1,9 @@
 namespace Unity.Properties;
 
-internal interface IConstructorWithCount`1 : IEquatable<T>
+internal interface IConstructorWithCount`1 : T
 {
 
-	public T InstantiateWithCount(int count) { }
+	public TDestination InstantiateWithCount(int count) { }
 
 }
 

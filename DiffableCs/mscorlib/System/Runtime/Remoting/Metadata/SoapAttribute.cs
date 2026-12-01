@@ -1,6 +1,5 @@
 namespace System.Runtime.Remoting.Metadata;
 
-[ComVisible(True)]
 public class SoapAttribute : Attribute
 {
 	private bool _useAttribute; //Field offset: 0x10

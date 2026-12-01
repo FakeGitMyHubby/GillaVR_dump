@@ -2,8 +2,7 @@ namespace UnityEngine.XR.OpenXR.Input;
 
 public static class OpenXRInput
 {
-	[CompilerGenerated]
-	private sealed class <RestartCoroutine>d__36 : T, IComparable<FixedList32Bytes<T>>, T
+	private sealed class <RestartCoroutine>d__36 : List<float>, T, List<SkinnedMeshRenderer>
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -13,38 +12,31 @@ public static class OpenXRInput
 
 		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
-			[DebuggerHidden]
 			 get { } //Length: 8
 		}
 
 		private object System.Collections.IEnumerator.Current
 		{
-			[DebuggerHidden]
 			 get { } //Length: 8
 		}
 
-		[DebuggerHidden]
 		public <RestartCoroutine>d__36(int <>1__state) { }
 
 		private void <>m__Finally1() { }
 
 		private bool MoveNext() { }
 
-		[DebuggerHidden]
 		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
-		[DebuggerHidden]
 		private object System.Collections.IEnumerator.get_Current() { }
 
-		[DebuggerHidden]
 		private void System.Collections.IEnumerator.Reset() { }
 
-		[DebuggerHidden]
 		private void System.IDisposable.Dispose() { }
 
 	}
 
-	private struct GetInternalDeviceIdCommand : IComparable<FixedList32Bytes<T>>
+	private struct GetInternalDeviceIdCommand : T
 	{
 		private const int k_BaseCommandSizeSize = null; //Field offset: 0x0
 		private const int k_Size = null; //Field offset: 0x0
@@ -69,7 +61,6 @@ public static class OpenXRInput
 
 	}
 
-	[Flags]
 	public enum InputSourceNameFlags : int
 	{
 		UserPath = null,

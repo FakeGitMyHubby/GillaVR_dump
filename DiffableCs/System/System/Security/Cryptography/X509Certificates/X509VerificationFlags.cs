@@ -1,6 +1,5 @@
 namespace System.Security.Cryptography.X509Certificates;
 
-[Flags]
 public enum X509VerificationFlags : int
 {
 	NoFlag = null,

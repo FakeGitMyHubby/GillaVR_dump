@@ -1,10 +1,7 @@
 namespace Photon.Voice.Unity.UtilityScripts;
 
-[DisallowMultipleComponent]
-[RequireComponent(typeof(Recorder))]
 public class SaveOutgoingStreamToFile : VoiceComponent
 {
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass5_0
 	{
 		public WaveWriter waveWriter; //Field offset: 0x10
@@ -18,7 +15,7 @@ public class SaveOutgoingStreamToFile : VoiceComponent
 
 	}
 
-	private class OutgoingStreamSaverFloat : IEquatable<T>, T
+	private class OutgoingStreamSaverFloat : T, PlayFabRequestEvent<InviteToLobbyRequest>
 	{
 		private WaveWriter wavWriter; //Field offset: 0x10
 

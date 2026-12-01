@@ -1,6 +1,5 @@
 namespace UnityEngine.ProBuilder;
 
-[DisallowMultipleComponent]
 internal sealed class ColliderBehaviour : EntityBehaviour
 {
 

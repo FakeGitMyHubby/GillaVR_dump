@@ -1,6 +1,5 @@
 namespace Unity.Collections.LowLevel.Unsafe;
 
-[GenerateTestsForBurstCompatibility]
 public struct UnsafeAtomicCounter32
 {
 	public int* Counter; //Field offset: 0x0

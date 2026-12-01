@@ -1,9 +1,8 @@
 namespace Unity.Collections;
 
-[GenerateTestsForBurstCompatibility]
 internal static class FixedStringUtils
 {
-	public struct Enumerator : T
+	public struct Enumerator : List<SelectorWorkItem<T>>
 	{
 		private FixedString4096Bytes target; //Field offset: 0x0
 		private int offset; //Field offset: 0x1000

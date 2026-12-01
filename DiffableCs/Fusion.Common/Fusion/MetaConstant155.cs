@@ -1,7 +1,6 @@
 namespace Fusion;
 
-[IsReadOnly]
-public struct MetaConstant155 : IEnumerable<ActionEventPtr>
+public struct MetaConstant155 : T
 {
 
 	public int ExpectedSize

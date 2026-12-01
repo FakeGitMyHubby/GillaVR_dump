@@ -1,6 +1,6 @@
 namespace UnityEngine.Rendering;
 
-public class BufferedRTHandleSystem : T
+public class BufferedRTHandleSystem : IEquatable<StructMultiKey<TSource, TSource>>
 {
 	private Dictionary<int, RTHandle[]> m_RTHandles; //Field offset: 0x10
 	private RTHandleSystem m_RTHandleSystem; //Field offset: 0x18

@@ -308,7 +308,7 @@ internal sealed class ClassDataContract : DataContract
 
 	}
 
-	internal class DataMemberConflictComparer : T
+	internal class DataMemberConflictComparer : List<LinkedPlatformAccountModel>
 	{
 		internal static DataMemberConflictComparer Singleton; //Field offset: 0x0
 

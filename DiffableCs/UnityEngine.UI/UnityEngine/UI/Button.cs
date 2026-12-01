@@ -1,8 +1,6 @@
 namespace UnityEngine.UI;
 
-[AddComponentMenu("UI (Canvas)/Button", 30)]
-[UGUIHelpURL("Button")]
-public class Button : Selectable, T, IEnumerable<TSource>, T
+public class Button : Selectable, LocalVoiceAudio<T>, T, LocalVoiceAudio<T>
 {
 	public class ButtonClickedEvent : UnityEvent
 	{
@@ -21,8 +19,6 @@ public class Button : Selectable, T, IEnumerable<TSource>, T
 
 	}
 
-	[FormerlySerializedAs("onClick")]
-	[SerializeField]
 	private ButtonClickedEvent m_OnClick; //Field offset: 0x100
 
 	public ButtonClickedEvent onClick
@@ -35,7 +31,6 @@ public class Button : Selectable, T, IEnumerable<TSource>, T
 
 	public ButtonClickedEvent get_onClick() { }
 
-	[IteratorStateMachine(typeof(<OnFinishSubmit>d__9))]
 	private IEnumerator OnFinishSubmit() { }
 
 	public virtual void OnPointerClick(PointerEventData eventData) { }

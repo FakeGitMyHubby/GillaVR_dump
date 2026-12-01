@@ -1,6 +1,6 @@
 namespace Fusion;
 
-public interface INetworkLinkedList : Action<OpenTradeResponse>
+public interface INetworkLinkedList : T
 {
 
 	public void Add(object item) { }

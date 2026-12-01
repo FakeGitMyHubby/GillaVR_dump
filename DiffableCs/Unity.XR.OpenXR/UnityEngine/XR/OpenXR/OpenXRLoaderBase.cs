@@ -2,7 +2,6 @@ namespace UnityEngine.XR.OpenXR;
 
 public class OpenXRLoaderBase : XRLoaderHelper
 {
-	[CompilerGenerated]
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
@@ -73,10 +72,8 @@ public class OpenXRLoaderBase : XRLoaderHelper
 	internal static Action<OpenXRLoaderBase> deinitializedInternal; //Field offset: 0x0
 	private static List<XRDisplaySubsystemDescriptor> s_DisplaySubsystemDescriptors; //Field offset: 0x8
 	private static List<XRInputSubsystemDescriptor> s_InputSubsystemDescriptors; //Field offset: 0x10
-	[CompilerGenerated]
 	private static OpenXRLoaderBase <Instance>k__BackingField; //Field offset: 0x18
 	private List<FeatureLoggingInfo> featureLoggingInfo; //Field offset: 0x20
-	[CompilerGenerated]
 	private LoaderState <currentLoaderState>k__BackingField; //Field offset: 0x28
 	private List<LoaderState> validLoaderInitStates; //Field offset: 0x30
 	private List<LoaderState> validLoaderStartStates; //Field offset: 0x38
@@ -91,9 +88,7 @@ public class OpenXRLoaderBase : XRLoaderHelper
 
 	internal LoaderState currentLoaderState
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		private set { } //Length: 8
 	}
 
@@ -109,9 +104,7 @@ public class OpenXRLoaderBase : XRLoaderHelper
 
 	internal static OpenXRLoaderBase Instance
 	{
-		[CompilerGenerated]
 		 get { } //Length: 88
-		[CompilerGenerated]
 		private set { } //Length: 96
 	}
 
@@ -129,7 +122,7 @@ public class OpenXRLoaderBase : XRLoaderHelper
 
 	public OpenXRLoaderBase() { }
 
-	internal void CreateSubsystem(List<TDescriptor> descriptors, string id) { }
+	internal void CreateSubsystem(List<TFeature> descriptors, string id) { }
 
 	private bool CreateSubsystems() { }
 
@@ -141,14 +134,12 @@ public class OpenXRLoaderBase : XRLoaderHelper
 
 	private static void ExceptionHandler(object sender, UnhandledExceptionEventArgs args) { }
 
-	[CompilerGenerated]
 	internal LoaderState get_currentLoaderState() { }
 
 	internal XRDisplaySubsystem get_displaySubsystem() { }
 
 	internal XRInputSubsystem get_inputSubsystem() { }
 
-	[CompilerGenerated]
 	internal static OpenXRLoaderBase get_Instance() { }
 
 	private bool get_isInitialized() { }
@@ -195,22 +186,18 @@ public class OpenXRLoaderBase : XRLoaderHelper
 
 	private void LogRequestedOpenXRFeatures() { }
 
-	[OnCodeUnloading]
 	private static void OnCodeUnloading() { }
 
 	internal void ProcessOpenXRMessageLoop() { }
 
-	[MonoPInvokeCallback(typeof(ReceiveNativeEventDelegate))]
 	private static void ReceiveNativeEvent(NativeEvent e, ulong payload) { }
 
 	internal static void RegisterOpenXRCallbacks() { }
 
 	private void RequestOpenXRFeatures() { }
 
-	[CompilerGenerated]
 	private void set_currentLoaderState(LoaderState value) { }
 
-	[CompilerGenerated]
 	private static void set_Instance(OpenXRLoaderBase value) { }
 
 	private static void SetApplicationInfo() { }
@@ -229,7 +216,6 @@ public class OpenXRLoaderBase : XRLoaderHelper
 
 	internal static byte[] StringToWCHAR_T(string s) { }
 
-	[CompilerGenerated]
 	internal static void UnityEngine_XR_OpenXR_OpenXRLoaderBase_OnCodeUnloading_RegisterLifecycleMethod() { }
 
 }

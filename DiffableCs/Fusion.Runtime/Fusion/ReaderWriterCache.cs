@@ -6,7 +6,7 @@ internal static class ReaderWriterCache
 
 	private static ReaderWriterCache() { }
 
-	public static IElementReaderWriter<T> Get(Type readerWriterType) { }
+	public static IElementReaderWriter<TSize> Get(Type readerWriterType) { }
 
 }
 

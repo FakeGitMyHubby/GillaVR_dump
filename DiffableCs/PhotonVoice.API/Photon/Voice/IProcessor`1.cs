@@ -1,9 +1,9 @@
 namespace Photon.Voice;
 
-public interface IProcessor`1 : T
+public interface IProcessor`1 : PlayFabRequestEvent<CancelServerBackfillTicketRequest>
 {
 
-	public T[] Process(T[] buf) { }
+	public B[] Process(B[] buf) { }
 
 }
 

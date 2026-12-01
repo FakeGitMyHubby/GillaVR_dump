@@ -1,10 +1,8 @@
 namespace UnityEngine.UIElements;
 
-public struct StyleMaterialDefinition : TValue, T
+public struct StyleMaterialDefinition : IEnumerator<T>, T
 {
-	[SerializeField]
 	private MaterialDefinition m_Value; //Field offset: 0x0
-	[SerializeField]
 	private StyleKeyword m_Keyword; //Field offset: 0x10
 
 	public StyleKeyword keyword

@@ -1,6 +1,6 @@
 namespace UnityEngine.UIElements;
 
-internal struct UnmanagedMaterialDefinition : TValue
+internal struct UnmanagedMaterialDefinition : IEnumerator<T>
 {
 	public static readonly UnmanagedMaterialDefinition Empty; //Field offset: 0x0
 	public UnmanagedRefCountedList<UnmanagedMaterialPropertyValue> propertyValues; //Field offset: 0x0

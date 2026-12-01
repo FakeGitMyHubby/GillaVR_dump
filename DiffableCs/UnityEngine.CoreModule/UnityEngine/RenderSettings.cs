@@ -1,8 +1,5 @@
 namespace UnityEngine;
 
-[NativeHeader("Runtime/Camera/RenderSettings.h")]
-[NativeHeader("Runtime/Graphics/QualitySettingsTypes.h")]
-[StaticAccessor("GetRenderSettings()", 0)]
 public sealed class RenderSettings : Object
 {
 
@@ -18,21 +15,8 @@ public sealed class RenderSettings : Object
 		 set { } //Length: 68
 	}
 
-	[NativeProperty("AmbientSkyColor")]
-	public static Color ambientLight
-	{
-		 set { } //Length: 68
-	}
-
-	public static AmbientMode ambientMode
-	{
-		 get { } //Length: 40
-		 set { } //Length: 60
-	}
-
 	public static SphericalHarmonicsL2 ambientProbe
 	{
-		[NativeMethod("GetFinalAmbientProbe")]
 		 get { } //Length: 108
 	}
 
@@ -42,11 +26,9 @@ public sealed class RenderSettings : Object
 		 set { } //Length: 68
 	}
 
-	[NativeProperty("UseFog")]
 	public static bool fog
 	{
 		 get { } //Length: 40
-		 set { } //Length: 60
 	}
 
 	public static Color fogColor
@@ -66,7 +48,6 @@ public sealed class RenderSettings : Object
 		 get { } //Length: 40
 	}
 
-	[NativeProperty("SkyboxMaterial")]
 	public static Material skybox
 	{
 		 get { } //Length: 96
@@ -80,7 +61,6 @@ public sealed class RenderSettings : Object
 	public static Light sun
 	{
 		 get { } //Length: 96
-		 set { } //Length: 124
 	}
 
 	public static Color get_ambientEquatorColor() { }
@@ -91,9 +71,6 @@ public sealed class RenderSettings : Object
 
 	private static void get_ambientGroundColor_Injected(out Color ret) { }
 
-	public static AmbientMode get_ambientMode() { }
-
-	[NativeMethod("GetFinalAmbientProbe")]
 	public static SphericalHarmonicsL2 get_ambientProbe() { }
 
 	private static void get_ambientProbe_Injected(out SphericalHarmonicsL2 ret) { }
@@ -132,27 +109,15 @@ public sealed class RenderSettings : Object
 
 	private static void set_ambientGroundColor_Injected(in Color value) { }
 
-	public static void set_ambientLight(Color value) { }
-
-	private static void set_ambientLight_Injected(in Color value) { }
-
-	public static void set_ambientMode(AmbientMode value) { }
-
 	public static void set_ambientSkyColor(Color value) { }
 
 	private static void set_ambientSkyColor_Injected(in Color value) { }
-
-	public static void set_fog(bool value) { }
 
 	public static void set_fogColor(Color value) { }
 
 	private static void set_fogColor_Injected(in Color value) { }
 
 	public static void set_fogDensity(float value) { }
-
-	public static void set_sun(Light value) { }
-
-	private static void set_sun_Injected(nint value) { }
 
 }
 

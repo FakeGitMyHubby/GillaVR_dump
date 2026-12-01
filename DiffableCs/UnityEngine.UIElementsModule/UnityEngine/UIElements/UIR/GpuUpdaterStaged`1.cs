@@ -12,7 +12,6 @@ internal class GpuUpdaterStaged`1
 
 	private struct CpuCopyJob : T
 	{
-		[ReadOnly]
 		public NativeSlice<CpuCopyRange<T>> copyRanges; //Field offset: 0x0
 
 		public void Execute(int index) { }
@@ -68,7 +67,6 @@ internal class GpuUpdaterStaged`1
 	private CircularRangeBuffer<CpuCopyRange<T>> m_CpuCopyRangesPool; //Field offset: 0x0
 	private CircularRangeBuffer<GfxUpdateBufferRange> m_UpdateRangesPool; //Field offset: 0x0
 	private CircularRangeBuffer<GfxCopyBufferRange> m_GpuCopyRangesPool; //Field offset: 0x0
-	[CompilerGenerated]
 	private readonly StagingMode <stagingMode>k__BackingField; //Field offset: 0x0
 	private readonly uint[] m_SupportedBufferLengths; //Field offset: 0x0
 	private readonly GpuBufferFlags m_StagingBufferFlags; //Field offset: 0x0
@@ -82,7 +80,6 @@ internal class GpuUpdaterStaged`1
 
 	public StagingMode stagingMode
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
 	}
 
@@ -108,7 +105,6 @@ internal class GpuUpdaterStaged`1
 
 	private PerFrameData<T> get_currentFrameData() { }
 
-	[CompilerGenerated]
 	public StagingMode get_stagingMode() { }
 
 	private void PrepareCopyRanges(DataSet<T> dataSet, StagingBufferInfo<T> stagingBuffer) { }

@@ -1,8 +1,8 @@
 namespace Liv.Lck;
 
-internal class LckPublicApiEventBridge : T
+internal class LckPublicApiEventBridge : List<Toggle>
 {
-	private class EventSubscription`1 : IComparable<DateTimeOffset>
+	private class EventSubscription`1 : T
 	{
 		private readonly ILckEventBus _eventBus; //Field offset: 0x0
 		private readonly Action<TEvent> _callback; //Field offset: 0x0

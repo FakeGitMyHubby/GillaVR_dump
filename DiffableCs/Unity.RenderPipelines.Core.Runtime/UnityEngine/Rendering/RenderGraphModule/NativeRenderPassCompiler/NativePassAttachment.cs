@@ -1,7 +1,5 @@
 namespace UnityEngine.Rendering.RenderGraphModule.NativeRenderPassCompiler;
 
-[DebuggerDisplay("Res({handle.index}) : {loadAction} : {storeAction} : {memoryless}")]
-[IsReadOnly]
 internal struct NativePassAttachment
 {
 	public readonly ResourceHandle handle; //Field offset: 0x0

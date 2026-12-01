@@ -2,7 +2,6 @@ namespace PlayFab;
 
 public static class PlayFabSettings
 {
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass27_0`1
 	{
 		public Action<ExecuteCloudScriptResult> resultCallback; //Field offset: 0x0
@@ -13,7 +12,6 @@ public static class PlayFabSettings
 
 	}
 
-	[ThreadStatic]
 	private static StringBuilder _cachedStringBuilder; //Field offset: 0x80000000
 	private static PlayFabSharedSettings _playFabShared; //Field offset: 0x0
 	public const string SdkVersion = null; //Field offset: 0x0
@@ -73,7 +71,6 @@ public static class PlayFabSettings
 		 set { } //Length: 96
 	}
 
-	[Obsolete("LogLevel has been deprecated, please use UnityEngine.Debug.Log for your logging needs.")]
 	public static PlayFabLogLevel LogLevel
 	{
 		 get { } //Length: 92

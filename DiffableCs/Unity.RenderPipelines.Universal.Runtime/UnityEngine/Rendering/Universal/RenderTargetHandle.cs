@@ -1,29 +1,20 @@
 namespace UnityEngine.Rendering.Universal;
 
-[Obsolete("Deprecated in favor of RTHandle. #from(2022.1) #breakingFrom(2023.1)", True)]
 public struct RenderTargetHandle
 {
 	public static readonly RenderTargetHandle CameraTarget; //Field offset: 0x0
-	[CompilerGenerated]
 	private int <id>k__BackingField; //Field offset: 0x0
-	[CompilerGenerated]
 	private RenderTargetIdentifier <rtid>k__BackingField; //Field offset: 0x8
 
 	public int id
 	{
-		[CompilerGenerated]
-		[IsReadOnly]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		 set { } //Length: 8
 	}
 
 	private RenderTargetIdentifier rtid
 	{
-		[CompilerGenerated]
-		[IsReadOnly]
 		 get { } //Length: 24
-		[CompilerGenerated]
 		 set { } //Length: 24
 	}
 
@@ -37,12 +28,8 @@ public struct RenderTargetHandle
 
 	public bool Equals(RenderTargetHandle other) { }
 
-	[CompilerGenerated]
-	[IsReadOnly]
 	public int get_id() { }
 
-	[CompilerGenerated]
-	[IsReadOnly]
 	private RenderTargetIdentifier get_rtid() { }
 
 	internal static RenderTargetHandle GetCameraTarget(ref CameraData cameraData) { }
@@ -61,10 +48,8 @@ public struct RenderTargetHandle
 
 	public static bool op_Inequality(RenderTargetHandle c1, RenderTargetHandle c2) { }
 
-	[CompilerGenerated]
 	public void set_id(int value) { }
 
-	[CompilerGenerated]
 	private void set_rtid(RenderTargetIdentifier value) { }
 
 }

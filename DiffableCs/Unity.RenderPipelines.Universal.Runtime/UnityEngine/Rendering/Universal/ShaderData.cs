@@ -1,6 +1,6 @@
 namespace UnityEngine.Rendering.Universal;
 
-internal class ShaderData : T
+internal class ShaderData : KeyValuePair<PlayerRef, Verdict>
 {
 	private static ShaderData m_Instance; //Field offset: 0x0
 	private ComputeBuffer m_LightDataBuffer; //Field offset: 0x10

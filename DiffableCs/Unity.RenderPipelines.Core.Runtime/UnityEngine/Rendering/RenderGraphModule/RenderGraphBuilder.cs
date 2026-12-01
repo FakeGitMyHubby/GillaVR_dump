@@ -1,8 +1,6 @@
 namespace UnityEngine.Rendering.RenderGraphModule;
 
-[MovedFrom(True, "UnityEngine.Experimental.Rendering.RenderGraphModule", "UnityEngine.Rendering.RenderGraphModule", null)]
-[Obsolete("RenderGraphBuilder is deprecated, use IComputeRenderGraphBuilder/IRasterRenderGraphBuilder/IUnsafeRenderGraphBuilder instead.", True)]
-public struct RenderGraphBuilder : T9
+public struct RenderGraphBuilder : T
 {
 	private RenderGraphPass m_RenderPass; //Field offset: 0x0
 	private RenderGraphResourceRegistry m_Resources; //Field offset: 0x8
@@ -15,8 +13,6 @@ public struct RenderGraphBuilder : T9
 
 	public void AllowRendererListCulling(bool value) { }
 
-	[Conditional("DEVELOPMENT_BUILD")]
-	[Conditional("UNITY_EDITOR")]
 	private void CheckResource(in ResourceHandle res, bool checkTransientReadWrite = null) { }
 
 	public BufferHandle CreateTransientBuffer(in BufferDesc desc) { }
@@ -47,7 +43,7 @@ public struct RenderGraphBuilder : T9
 
 	public TextureHandle ReadWriteTexture(in TextureHandle input) { }
 
-	public void SetRenderFunc(BaseRenderFunc<PassData, RenderGraphContext> renderFunc) { }
+	public void SetRenderFunc(BaseRenderFunc<T, RenderGraphContext> renderFunc) { }
 
 	public TextureHandle UseColorBuffer(in TextureHandle input, int index) { }
 

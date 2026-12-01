@@ -1,7 +1,5 @@
 namespace System.Runtime.CompilerServices;
 
-[AttributeUsage(71)]
-[ComVisible(True)]
 public class CompilationRelaxationsAttribute : Attribute
 {
 	private int m_relaxations; //Field offset: 0x10

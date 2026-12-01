@@ -2,7 +2,6 @@ namespace System.Numerics;
 
 internal static class BigNumber
 {
-	[IsReadOnly]
 	internal struct FastReducer
 	{
 		private readonly uint[] _modulus; //Field offset: 0x0

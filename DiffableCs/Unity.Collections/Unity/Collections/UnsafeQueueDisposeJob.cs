@@ -1,7 +1,6 @@
 namespace Unity.Collections;
 
-[BurstCompile]
-internal struct UnsafeQueueDisposeJob : T
+internal struct UnsafeQueueDisposeJob : List<DifferenceRule>
 {
 	public UnsafeQueueDispose Data; //Field offset: 0x0
 

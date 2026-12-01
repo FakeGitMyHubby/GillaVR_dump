@@ -1,10 +1,8 @@
 namespace UnityEngine.UIElements;
 
-public struct StyleCursor : T, T1
+public struct StyleCursor : T, IEnumerator<TKey>
 {
-	[SerializeField]
 	private Cursor m_Value; //Field offset: 0x0
-	[SerializeField]
 	private StyleKeyword m_Keyword; //Field offset: 0x18
 
 	public StyleKeyword keyword

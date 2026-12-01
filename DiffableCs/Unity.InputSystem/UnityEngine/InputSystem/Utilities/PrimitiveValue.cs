@@ -1,6 +1,6 @@
 namespace UnityEngine.InputSystem.Utilities;
 
-public struct PrimitiveValue : Action<AsyncLocalValueChangedArgs<T>>, T
+public struct PrimitiveValue : T, IList<JsonSchemaNode>
 {
 	private TypeCode m_Type; //Field offset: 0x0
 	private bool m_BoolValue; //Field offset: 0x4

@@ -1,20 +1,16 @@
 namespace System.Data;
 
-[DefaultMember("Item")]
-public class DataRowView : Entry<ValueTuple<__Il2CppInt32Enum, int>, __Canon>, T, Entry<ValueTuple<__Canon, int, int>, __Canon>, T
+public class DataRowView : T, LifecycleScopeWithContext<TContext>, T, LifecycleScopeWithContext<TContext>
 {
 	private static readonly PropertyDescriptorCollection s_zeroPropertyDescriptorCollection; //Field offset: 0x0
 	private readonly DataView _dataView; //Field offset: 0x10
 	private readonly DataRow _row; //Field offset: 0x18
 	private bool _delayBeginEdit; //Field offset: 0x20
-	[CompilerGenerated]
 	private PropertyChangedEventHandler PropertyChanged; //Field offset: 0x28
 
 	public event PropertyChangedEventHandler PropertyChanged
 	{
-		[CompilerGenerated]
 		 add { } //Length: 156
-		[CompilerGenerated]
 		 remove { } //Length: 156
 	}
 
@@ -52,7 +48,6 @@ public class DataRowView : Entry<ValueTuple<__Il2CppInt32Enum, int>, __Canon>, T
 
 	internal DataRowView(DataView dataView, DataRow row) { }
 
-	[CompilerGenerated]
 	public void add_PropertyChanged(PropertyChangedEventHandler value) { }
 
 	public void BeginEdit() { }
@@ -85,7 +80,6 @@ public class DataRowView : Entry<ValueTuple<__Il2CppInt32Enum, int>, __Canon>, T
 
 	internal void RaisePropertyChangedEvent(string propName) { }
 
-	[CompilerGenerated]
 	public void remove_PropertyChanged(PropertyChangedEventHandler value) { }
 
 	internal void SetColumnValue(DataColumn column, object value) { }

@@ -1,14 +1,14 @@
 namespace Photon.Voice;
 
-public interface IDecoderDirect`1 : IEnumerator<Group>, T
+public interface IDecoderDirect`1 : T, PlayFabRequestEvent<CancelMatchmakingTicketRequest>
 {
 
-	public Action<B> Output
+	public Action<I> Output
 	{
 		 set { } //Length: 0
 	}
 
-	public void set_Output(Action<B> value) { }
+	public void set_Output(Action<I> value) { }
 
 }
 

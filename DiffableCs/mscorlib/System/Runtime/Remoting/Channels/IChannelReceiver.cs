@@ -1,7 +1,6 @@
 namespace System.Runtime.Remoting.Channels;
 
-[ComVisible(True)]
-public interface IChannelReceiver : T1
+public interface IChannelReceiver : IDictionary<TKey, TValue>
 {
 
 	public object ChannelData

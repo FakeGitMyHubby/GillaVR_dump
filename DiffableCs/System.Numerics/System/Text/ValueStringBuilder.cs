@@ -1,8 +1,5 @@
 namespace System.Text;
 
-[DefaultMember("Item")]
-[IsByRefLike]
-[Obsolete("Types with embedded references are not supported in this version of your compiler.", True)]
 internal struct ValueStringBuilder
 {
 	private char[] _arrayToReturnToPool; //Field offset: 0x0

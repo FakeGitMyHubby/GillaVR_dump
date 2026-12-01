@@ -38,7 +38,6 @@ public class UnmanagedMemoryStream : Stream
 		 set { } //Length: 168
 	}
 
-	[CLSCompliant(False)]
 	public byte* PositionPointer
 	{
 		 get { } //Length: 184
@@ -46,10 +45,8 @@ public class UnmanagedMemoryStream : Stream
 
 	protected UnmanagedMemoryStream() { }
 
-	[CLSCompliant(False)]
 	public UnmanagedMemoryStream(byte* pointer, long length) { }
 
-	[CLSCompliant(False)]
 	public UnmanagedMemoryStream(byte* pointer, long length, long capacity, FileAccess access) { }
 
 	protected override void Dispose(bool disposing) { }
@@ -76,7 +73,6 @@ public class UnmanagedMemoryStream : Stream
 
 	public byte* get_PositionPointer() { }
 
-	[CLSCompliant(False)]
 	protected void Initialize(byte* pointer, long length, long capacity, FileAccess access) { }
 
 	public override int Read(byte[] buffer, int offset, int count) { }

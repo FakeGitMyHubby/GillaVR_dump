@@ -1,6 +1,5 @@
 namespace UnityEngine.Rendering.Universal;
 
-[DefaultMember("Item")]
 internal struct Fixed2`1
 {
 	public T item1; //Field offset: 0x0
@@ -16,7 +15,6 @@ internal struct Fixed2`1
 
 	public Fixed2`1(T item1, T item2) { }
 
-	[Conditional("ENABLE_UNITY_COLLECTIONS_CHECKS")]
 	private static void CheckRange(int index) { }
 
 	public T get_Item(int index) { }

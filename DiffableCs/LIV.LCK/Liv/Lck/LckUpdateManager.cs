@@ -7,7 +7,6 @@ internal static class LckUpdateManager
 
 	private static PlayerLoopSystem AddSystem(in PlayerLoopSystem loopSystem, PlayerLoopSystem systemToAdd) { }
 
-	[RuntimeInitializeOnLoadMethod]
 	private static void Init() { }
 
 	private static void OnEarlyUpdate() { }

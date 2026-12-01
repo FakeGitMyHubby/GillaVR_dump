@@ -1,6 +1,5 @@
 namespace System.Runtime.InteropServices;
 
-[ComVisible(True)]
 public struct GCHandle
 {
 	private nint handle; //Field offset: 0x0

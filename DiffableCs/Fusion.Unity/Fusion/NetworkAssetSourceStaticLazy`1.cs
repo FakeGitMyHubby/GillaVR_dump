@@ -2,7 +2,6 @@ namespace Fusion;
 
 public class NetworkAssetSourceStaticLazy`1
 {
-	[FormerlySerializedAs("Prefab")]
 	public LazyLoadReference<T> Object; //Field offset: 0x0
 
 	public string Description
@@ -15,7 +14,6 @@ public class NetworkAssetSourceStaticLazy`1
 		 get { } //Length: 8
 	}
 
-	[Obsolete("Use Object instead")]
 	public LazyLoadReference<T> Prefab
 	{
 		 get { } //Length: 8

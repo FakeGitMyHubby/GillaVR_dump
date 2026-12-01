@@ -1,6 +1,5 @@
 namespace System.Diagnostics;
 
-[Flags]
 public enum TraceOptions : int
 {
 	None = null,

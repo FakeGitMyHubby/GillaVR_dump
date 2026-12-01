@@ -1,25 +1,17 @@
 namespace UnityEngine.UI;
 
-[DisallowMultipleComponent]
-[ExecuteAlways]
-[RequireComponent(typeof(RectTransform))]
-public abstract class Graphic : UIBehaviour, T
+public abstract class Graphic : UIBehaviour, Lookup<TKey, TElement>
 {
 	protected static Material s_DefaultUI; //Field offset: 0x0
 	protected static Texture2D s_WhiteTexture; //Field offset: 0x8
 	protected static Mesh s_Mesh; //Field offset: 0x10
 	private static readonly VertexHelper s_VertexHelper; //Field offset: 0x18
-	[FormerlySerializedAs("m_Mat")]
-	[SerializeField]
 	protected Material m_Material; //Field offset: 0x20
-	[SerializeField]
 	private Color m_Color; //Field offset: 0x28
 	protected bool m_SkipLayoutUpdate; //Field offset: 0x38
 	protected bool m_SkipMaterialUpdate; //Field offset: 0x39
-	[SerializeField]
 	private bool m_RaycastTarget; //Field offset: 0x3A
 	private bool m_RaycastTargetCache; //Field offset: 0x3B
-	[SerializeField]
 	private Vector4 m_RaycastPadding; //Field offset: 0x3C
 	private RectTransform m_RectTransform; //Field offset: 0x50
 	private CanvasRenderer m_CanvasRenderer; //Field offset: 0x58
@@ -32,7 +24,6 @@ public abstract class Graphic : UIBehaviour, T
 	protected Mesh m_CachedMesh; //Field offset: 0x88
 	protected Vector2[] m_CachedUvs; //Field offset: 0x90
 	private readonly TweenRunner<ColorTween> m_ColorTweenRunner; //Field offset: 0x98
-	[CompilerGenerated]
 	private bool <useLegacyMeshGeneration>k__BackingField; //Field offset: 0xA0
 
 	public Canvas canvas
@@ -101,9 +92,7 @@ public abstract class Graphic : UIBehaviour, T
 
 	protected bool useLegacyMeshGeneration
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		 set { } //Length: 8
 	}
 
@@ -154,7 +143,6 @@ public abstract class Graphic : UIBehaviour, T
 
 	public RectTransform get_rectTransform() { }
 
-	[CompilerGenerated]
 	protected bool get_useLegacyMeshGeneration() { }
 
 	protected static Mesh get_workerMesh() { }
@@ -179,13 +167,10 @@ public abstract class Graphic : UIBehaviour, T
 
 	protected override void OnEnable() { }
 
-	[EditorBrowsable(1)]
-	[Obsolete("Use OnPopulateMesh instead.", True)]
 	protected virtual void OnFillVBO(List<UIVertex> vbo) { }
 
 	protected virtual void OnPopulateMesh(VertexHelper vh) { }
 
-	[Obsolete("Use OnPopulateMesh(VertexHelper vh) instead.", False)]
 	protected virtual void OnPopulateMesh(Mesh m) { }
 
 	protected override void OnRectTransformDimensionsChange() { }
@@ -214,7 +199,6 @@ public abstract class Graphic : UIBehaviour, T
 
 	public virtual void set_raycastTarget(bool value) { }
 
-	[CompilerGenerated]
 	protected void set_useLegacyMeshGeneration(bool value) { }
 
 	public virtual void SetAllDirty() { }

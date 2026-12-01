@@ -8,40 +8,34 @@ public class XmlSchemaIdentityConstraint : XmlSchemaAnnotated
 	private XmlQualifiedName qualifiedName; //Field offset: 0x68
 	private CompiledIdentityConstraint compiledConstraint; //Field offset: 0x70
 
-	[XmlIgnore]
 	internal CompiledIdentityConstraint CompiledConstraint
 	{
 		 get { } //Length: 8
 		 set { } //Length: 8
 	}
 
-	[XmlElement("field", typeof(XmlSchemaXPath))]
 	public XmlSchemaObjectCollection Fields
 	{
 		 get { } //Length: 8
 	}
 
-	[XmlAttribute("name")]
 	public string Name
 	{
 		 get { } //Length: 8
 		 set { } //Length: 8
 	}
 
-	[XmlIgnore]
 	internal override string NameAttribute
 	{
 		 get { } //Length: 8
 		 set { } //Length: 8
 	}
 
-	[XmlIgnore]
 	public XmlQualifiedName QualifiedName
 	{
 		 get { } //Length: 8
 	}
 
-	[XmlElement("selector", typeof(XmlSchemaXPath))]
 	public XmlSchemaXPath Selector
 	{
 		 get { } //Length: 8

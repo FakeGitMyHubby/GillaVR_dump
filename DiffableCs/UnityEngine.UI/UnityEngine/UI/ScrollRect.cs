@@ -1,14 +1,7 @@
 namespace UnityEngine.UI;
 
-[AddComponentMenu("UI (Canvas)/Scroll Rect", 37)]
-[DisallowMultipleComponent]
-[ExecuteAlways]
-[RequireComponent(typeof(RectTransform))]
-[SelectionBase]
-[UGUIHelpURL("ScrollRect")]
-public class ScrollRect : UIBehaviour, T, IEnumerable<T>, T, IEnumerable<T>, T, IEnumerable<T>, T, IEnumerable<T>, T, IEnumerable<T>
+public class ScrollRect : UIBehaviour, Message<BlockedUserList>, T, Message<DestinationList>, T, Message<LaunchFriendRequestFlowResult>, T, Message<LaunchInvitePanelFlowResult>, T, Message<LaunchReportFlowResult>, T
 {
-	[Flags]
 	public enum Mode : int
 	{
 		None = null,
@@ -32,37 +25,21 @@ public class ScrollRect : UIBehaviour, T, IEnumerable<T>, T, IEnumerable<T>, T, 
 		AutoHideAndExpandViewport = null,
 	}
 
-	[SerializeField]
 	private RectTransform m_Content; //Field offset: 0x20
-	[SerializeField]
 	private bool m_Horizontal; //Field offset: 0x28
-	[SerializeField]
 	private bool m_Vertical; //Field offset: 0x29
-	[SerializeField]
 	private MovementType m_MovementType; //Field offset: 0x2C
-	[SerializeField]
 	private float m_Elasticity; //Field offset: 0x30
-	[SerializeField]
 	private bool m_Inertia; //Field offset: 0x34
-	[SerializeField]
 	private float m_DecelerationRate; //Field offset: 0x38
-	[SerializeField]
 	private float m_ScrollSensitivity; //Field offset: 0x3C
-	[SerializeField]
 	private RectTransform m_Viewport; //Field offset: 0x40
-	[SerializeField]
 	private Scrollbar m_HorizontalScrollbar; //Field offset: 0x48
-	[SerializeField]
 	private Scrollbar m_VerticalScrollbar; //Field offset: 0x50
-	[SerializeField]
 	private ScrollbarVisibility m_HorizontalScrollbarVisibility; //Field offset: 0x58
-	[SerializeField]
 	private ScrollbarVisibility m_VerticalScrollbarVisibility; //Field offset: 0x5C
-	[SerializeField]
 	private float m_HorizontalScrollbarSpacing; //Field offset: 0x60
-	[SerializeField]
 	private float m_VerticalScrollbarSpacing; //Field offset: 0x64
-	[SerializeField]
 	private ScrollRectEvent m_OnValueChanged; //Field offset: 0x68
 	private Vector2 m_PointerStartLocalCursor; //Field offset: 0x70
 	protected Vector2 m_ContentStartPosition; //Field offset: 0x78

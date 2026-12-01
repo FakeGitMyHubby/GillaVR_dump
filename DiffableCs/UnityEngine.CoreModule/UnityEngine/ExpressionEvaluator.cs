@@ -1,6 +1,5 @@
 namespace UnityEngine;
 
-[MovedFrom(True, "UnityEditor", "UnityEditor", null)]
 public class ExpressionEvaluator
 {
 	private enum Associativity : int
@@ -9,7 +8,6 @@ public class ExpressionEvaluator
 		Right = null,
 	}
 
-	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEngine.UIElementsModule"})]
 	internal class Expression
 	{
 		internal readonly string[] rpnTokens; //Field offset: 0x10
@@ -92,7 +90,7 @@ public class ExpressionEvaluator
 
 	private static double EvaluateOp(double[] values, Op op, int index, int count) { }
 
-	private static bool EvaluateTokens(string[] tokens, ref T value, int index, int count) { }
+	private static bool EvaluateTokens(string[] tokens, ref RequestData value, int index, int count) { }
 
 	private static List<string> ExpressionToTokens(string expression, out bool hasVariables) { }
 

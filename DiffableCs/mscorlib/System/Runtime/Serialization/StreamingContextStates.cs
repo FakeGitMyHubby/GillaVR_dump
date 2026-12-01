@@ -1,7 +1,5 @@
 namespace System.Runtime.Serialization;
 
-[ComVisible(True)]
-[Flags]
 public enum StreamingContextStates : int
 {
 	CrossProcess = null,

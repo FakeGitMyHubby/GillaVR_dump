@@ -12,9 +12,9 @@ public sealed class ArrayPropertyBag`1
 
 	protected override InstantiationKind get_InstantiationKind() { }
 
-	protected override TElement[] Instantiate() { }
+	protected override TContainer[] Instantiate() { }
 
-	protected override TElement[] InstantiateWithCount(int count) { }
+	protected override TContainer[] InstantiateWithCount(int count) { }
 
 }
 

@@ -1,40 +1,16 @@
 namespace UnityEngine.Rendering.UnifiedRayTracing;
 
-[CategoryInfo(Name = "R: Unified Ray Tracing", Order = 1000)]
-[HideInInspector]
-[MovedFrom(True, "UnityEngine.Rendering.UnifiedRayTracing", "Unity.Rendering.LightTransport.Runtime", null)]
-[SupportedOnRenderPipeline(new IL2CPP_TYPE_IL2CPP_TYPE_INDEX[] {})]
-public sealed class RayTracingRenderPipelineResources : IEnumerator<ActionEventPtr>, T
+public sealed class RayTracingRenderPipelineResources : T, PlayFabRequestEvent<DeleteLobbyRequest>
 {
-	[HideInInspector]
-	[SerializeField]
 	private int m_Version; //Field offset: 0x10
-	[ResourcePath("Runtime/UnifiedRayTracing/Common/GeometryPool/GeometryPoolKernels.compute", 0)]
-	[SerializeField]
 	private ComputeShader m_GeometryPoolKernels; //Field offset: 0x18
-	[ResourcePath("Runtime/UnifiedRayTracing/Common/Utilities/CopyBuffer.compute", 0)]
-	[SerializeField]
 	private ComputeShader m_CopyBuffer; //Field offset: 0x20
-	[ResourcePath("Runtime/UnifiedRayTracing/Compute/RadeonRays/kernels/copyPositions.compute", 0)]
-	[SerializeField]
 	private ComputeShader m_CopyPositions; //Field offset: 0x28
-	[ResourcePath("Runtime/UnifiedRayTracing/Compute/RadeonRays/kernels/bit_histogram.compute", 0)]
-	[SerializeField]
 	private ComputeShader m_BitHistogram; //Field offset: 0x30
-	[ResourcePath("Runtime/UnifiedRayTracing/Compute/RadeonRays/kernels/block_reduce_part.compute", 0)]
-	[SerializeField]
 	private ComputeShader m_BlockReducePart; //Field offset: 0x38
-	[ResourcePath("Runtime/UnifiedRayTracing/Compute/RadeonRays/kernels/block_scan.compute", 0)]
-	[SerializeField]
 	private ComputeShader m_BlockScan; //Field offset: 0x40
-	[ResourcePath("Runtime/UnifiedRayTracing/Compute/RadeonRays/kernels/build_hlbvh.compute", 0)]
-	[SerializeField]
 	private ComputeShader m_BuildHlbvh; //Field offset: 0x48
-	[ResourcePath("Runtime/UnifiedRayTracing/Compute/RadeonRays/kernels/restructure_bvh.compute", 0)]
-	[SerializeField]
 	private ComputeShader m_RestructureBvh; //Field offset: 0x50
-	[ResourcePath("Runtime/UnifiedRayTracing/Compute/RadeonRays/kernels/scatter.compute", 0)]
-	[SerializeField]
 	private ComputeShader m_Scatter; //Field offset: 0x58
 
 	public ComputeShader BitHistogram

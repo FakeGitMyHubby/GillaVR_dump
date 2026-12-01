@@ -1,7 +1,6 @@
 namespace System.Reflection;
 
-[ComVisible(True)]
-public class StrongNameKeyPair : T, TSource
+public class StrongNameKeyPair : T, IElementReaderWriter<bool>
 {
 	private byte[] _publicKey; //Field offset: 0x10
 	private string _keyPairContainer; //Field offset: 0x18

@@ -1,6 +1,6 @@
 namespace UnityEngine.Rendering;
 
-internal class VrsResources : T
+internal class VrsResources : IEquatable<VolumeParameter<T>>
 {
 	internal ProfilingSampler conversionProfilingSampler; //Field offset: 0x10
 	internal ProfilingSampler visualizationProfilingSampler; //Field offset: 0x18

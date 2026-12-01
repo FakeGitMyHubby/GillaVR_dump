@@ -1,6 +1,5 @@
 namespace Unity.Profiling.LowLevel.Unsafe;
 
-[IsReadOnly]
 public struct ProfilerCategoryDescription
 {
 	public readonly ushort Id; //Field offset: 0x0

@@ -6,7 +6,7 @@ internal struct StyleValueManaged
 	public StyleKeyword keyword; //Field offset: 0x4
 	public object value; //Field offset: 0x8
 
-	public T GetResource() { }
+	public TProfilerType GetResource() { }
 
 }
 

@@ -1,10 +1,7 @@
 namespace UnityEngine.TextCore.Text;
 
-[ExcludeFromPreset]
-[NativeHeader("Modules/TextCoreTextEngine/Native/FontAsset.h")]
 public class FontAsset : TextAsset
 {
-	[CompilerGenerated]
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
@@ -33,7 +30,6 @@ public class FontAsset : TextAsset
 
 	}
 
-	[CompilerGenerated]
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
@@ -71,82 +67,41 @@ public class FontAsset : TextAsset
 	private static HashSet<EntityId> k_FontAssets_AtlasTexturesUpdateQueueLookup; //Field offset: 0x90
 	internal static uint[] k_GlyphIndexArray; //Field offset: 0x98
 	private static HashSet<EntityId> visitedFontAssets; //Field offset: 0xA0
-	[SerializeField]
 	internal string m_SourceFontFileGUID; //Field offset: 0x40
-	[SerializeField]
 	internal bool m_ShowObsoleteProperties; //Field offset: 0x48
-	[SerializeField]
 	internal FontAssetCreationEditorSettings m_fontAssetCreationEditorSettings; //Field offset: 0x50
-	[SerializeField]
 	private Font m_SourceFontFile; //Field offset: 0xA8
-	[SerializeField]
-	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEngine.UIElementsModule"})]
 	internal string m_SourceFontFilePath; //Field offset: 0xB0
-	[SerializeField]
 	private AtlasPopulationMode m_AtlasPopulationMode; //Field offset: 0xB8
-	[SerializeField]
 	internal bool InternalDynamicOS; //Field offset: 0xBC
-	[SerializeField]
-	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEngine.IMGUIModule", "UnityEngine.UIElementsModule"})]
 	internal bool IsEditorFont; //Field offset: 0xBD
-	[SerializeField]
 	internal FaceInfo m_FaceInfo; //Field offset: 0xC0
 	private int m_FamilyNameHashCode; //Field offset: 0x120
 	private int m_StyleNameHashCode; //Field offset: 0x124
-	[Nullable(1)]
-	[SerializeField]
 	internal List<Glyph> m_GlyphTable; //Field offset: 0x128
 	internal Dictionary<uint, Glyph> m_GlyphLookupDictionary; //Field offset: 0x130
-	[SerializeField]
 	internal List<Character> m_CharacterTable; //Field offset: 0x138
 	internal Texture2D m_AtlasTexture; //Field offset: 0x140
-	[SerializeField]
 	internal Texture2D[] m_AtlasTextures; //Field offset: 0x148
-	[SerializeField]
 	internal int m_AtlasTextureIndex; //Field offset: 0x150
-	[SerializeField]
 	private bool m_IsMultiAtlasTexturesEnabled; //Field offset: 0x154
-	[SerializeField]
 	private bool m_GetFontFeatures; //Field offset: 0x155
-	[SerializeField]
 	private bool m_ClearDynamicDataOnBuild; //Field offset: 0x156
-	[SerializeField]
 	internal int m_AtlasWidth; //Field offset: 0x158
-	[SerializeField]
 	internal int m_AtlasHeight; //Field offset: 0x15C
-	[SerializeField]
 	internal int m_AtlasPadding; //Field offset: 0x160
-	[SerializeField]
 	internal GlyphRenderMode m_AtlasRenderMode; //Field offset: 0x164
-	[SerializeField]
 	private List<GlyphRect> m_UsedGlyphRects; //Field offset: 0x168
-	[SerializeField]
 	private List<GlyphRect> m_FreeGlyphRects; //Field offset: 0x170
-	[SerializeField]
 	internal FontFeatureTable m_FontFeatureTable; //Field offset: 0x178
-	[SerializeField]
 	internal bool m_ShouldReimportFontFeatures; //Field offset: 0x180
-	[SerializeField]
 	internal List<FontAsset> m_FallbackFontAssetTable; //Field offset: 0x188
-	[SerializeField]
 	private FontWeightPair[] m_FontWeightTable; //Field offset: 0x190
-	[FormerlySerializedAs("normalStyle")]
-	[SerializeField]
 	internal float m_RegularStyleWeight; //Field offset: 0x198
-	[FormerlySerializedAs("normalSpacingOffset")]
-	[SerializeField]
 	internal float m_RegularStyleSpacing; //Field offset: 0x19C
-	[FormerlySerializedAs("boldStyle")]
-	[SerializeField]
 	internal float m_BoldStyleWeight; //Field offset: 0x1A0
-	[FormerlySerializedAs("boldSpacing")]
-	[SerializeField]
 	internal float m_BoldStyleSpacing; //Field offset: 0x1A4
-	[FormerlySerializedAs("italicStyle")]
-	[SerializeField]
 	internal byte m_ItalicStyleSlant; //Field offset: 0x1A8
-	[FormerlySerializedAs("tabSize")]
-	[SerializeField]
 	internal byte m_TabMultiple; //Field offset: 0x1A9
 	internal bool IsFontAssetLookupTablesDirty; //Field offset: 0x1AA
 	private nint m_NativeFontAsset; //Field offset: 0x1B0
@@ -162,7 +117,6 @@ public class FontAsset : TextAsset
 	internal HashSet<uint> m_MissingUnicodesFromFontFile; //Field offset: 0x200
 	internal Dictionary<ValueTuple<uint, uint>, uint> m_VariantGlyphIndexes; //Field offset: 0x208
 	internal bool m_IsClone; //Field offset: 0x210
-	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEngine.IMGUIModule", "UnityEngine.UIElementsModule"})]
 	internal Dictionary<uint, Character> m_CharacterLookupDictionary; //Field offset: 0x218
 
 	public int atlasHeight
@@ -223,13 +177,11 @@ public class FontAsset : TextAsset
 		 set { } //Length: 8
 	}
 
-	[Obsolete("characterLookupTable is deprecated and will be removed in a future release. Advanced Text Generator (ATG) text backend no longer requires character data.", False)]
 	public Dictionary<uint, Character> characterLookupTable
 	{
 		 get { } //Length: 36
 	}
 
-	[Obsolete("characterTable is deprecated and will be removed in a future release. Advanced Text Generator (ATG) text backend no longer requires character data.", False)]
 	public List<Character> characterTable
 	{
 		 get { } //Length: 8
@@ -266,7 +218,6 @@ public class FontAsset : TextAsset
 		 set { } //Length: 36
 	}
 
-	[Obsolete("Font feature tables and OTL feature tags are obsolete. OpenType layout is now handled natively by Advanced Text Generator (ATG).", False)]
 	public FontFeatureTable fontFeatureTable
 	{
 		 get { } //Length: 8
@@ -291,13 +242,11 @@ public class FontAsset : TextAsset
 		 set { } //Length: 8
 	}
 
-	[Obsolete("glyphLookupTable is deprecated and will be removed in a future release.", False)]
 	public Dictionary<uint, Glyph> glyphLookupTable
 	{
 		 get { } //Length: 36
 	}
 
-	[Obsolete("glyphTable is deprecated and will be removed in a future release.", False)]
 	public List<Glyph> glyphTable
 	{
 		 get { } //Length: 8
@@ -318,7 +267,6 @@ public class FontAsset : TextAsset
 
 	internal nint nativeFontAsset
 	{
-		[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEngine.UIElementsModule", "UnityEngine.IMGUIModule"})]
 		 get { } //Length: 24
 	}
 
@@ -362,7 +310,6 @@ public class FontAsset : TextAsset
 
 	public FontAsset() { }
 
-	[CompilerGenerated]
 	private bool <TryAddGlyphs>b__232_0(uint glyphId) { }
 
 	internal void AddCharacterToLookupCache(uint unicode, Character character) { }
@@ -405,7 +352,6 @@ public class FontAsset : TextAsset
 
 	public static FontAsset CreateFontAsset(string familyName, string styleName, int pointSize = null) { }
 
-	[NullableContext(1)]
 	public static FontAsset CreateFontAsset(string familyName, string styleName, int pointSize, int padding, GlyphRenderMode renderMode) { }
 
 	private static FontAsset CreateFontAsset(string fontFilePath, int faceIndex, int samplingPointSize, int atlasPadding, GlyphRenderMode renderMode, int atlasWidth, int atlasHeight, AtlasPopulationMode atlasPopulationMode, bool enableMultiAtlasSupport = null) { }
@@ -422,27 +368,22 @@ public class FontAsset : TextAsset
 
 	private static FontAsset CreateFontAssetInstance(Font font, int atlasPadding, GlyphRenderMode renderMode, int atlasWidth, int atlasHeight, AtlasPopulationMode atlasPopulationMode, bool enableMultiAtlasSupport) { }
 
-	[NullableContext(1)]
 	internal static FontAsset CreateFontAssetInternal(string familyName, string styleName, int pointSize = null) { }
 
 	internal static List<FontAsset> CreateFontAssetOSFallbackList(string[] fallbacksFamilyNames, int pointSize = null) { }
 
 	internal static FontAsset CreateFontAssetWithOSFallbackList(string[] fallbacksFamilyNames, int pointSize = null) { }
 
-	[FreeFunction("FontAsset::CreateHbFaceIfNeeded")]
-	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEngine.UIElementsModule", "UnityEngine.IMGUIModule"})]
 	internal static void CreateHbFaceIfNeeded() { }
 
-	[FreeFunction("FontAsset::Destroy")]
 	private static void Destroy(nint ptr, nint managedObject) { }
 
 	private void DestroyAtlasTextures() { }
 
-	private static void EnsureAdditionalCapacity(List<T> container, int additionalCapacity) { }
+	private static void EnsureAdditionalCapacity(List<B> container, int additionalCapacity) { }
 
-	private static void EnsureAdditionalCapacity(Dictionary<TKey, TValue> container, int additionalCapacity) { }
+	private static void EnsureAdditionalCapacity(Dictionary<C, T> container, int additionalCapacity) { }
 
-	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEngine.UIElementsModule"})]
 	internal void EnsureNativeFontAssetIsCreated() { }
 
 	public int get_atlasHeight() { }
@@ -495,7 +436,6 @@ public class FontAsset : TextAsset
 
 	public byte get_italicStyleSlant() { }
 
-	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEngine.UIElementsModule", "UnityEngine.IMGUIModule"})]
 	internal nint get_nativeFontAsset() { }
 
 	public float get_regularStyleSpacing() { }
@@ -560,9 +500,9 @@ public class FontAsset : TextAsset
 
 	internal void InitializeLigatureSubstitutionLookupDictionary() { }
 
-	private static void InitializeList(ICollection source, ref List<T> list, int defaultCapacity = null) { }
+	private static void InitializeList(ICollection source, ref List<TValue> list, int defaultCapacity = null) { }
 
-	private static void InitializeLookup(ICollection source, ref Dictionary<uint, T> lookup, int defaultCapacity = null) { }
+	private static void InitializeLookup(ICollection source, ref Dictionary<uint, TKey> lookup, int defaultCapacity = null) { }
 
 	internal void InitializeMarkToBaseAdjustmentRecordsLookupDictionary() { }
 
@@ -572,7 +512,6 @@ public class FontAsset : TextAsset
 
 	internal bool IsColor() { }
 
-	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEngine.IMGUIModule", "UnityEngine.UIElementsModule"})]
 	internal bool IsRaster() { }
 
 	internal FontEngineError LoadFontFace() { }
@@ -669,7 +608,6 @@ public class FontAsset : TextAsset
 
 	internal bool TryAddGlyphInternal(uint glyphIndex, out Glyph glyph, bool populateLigatures = null) { }
 
-	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEngine.UIElementsModule", "UnityEngine.IMGUIModule"})]
 	internal bool TryAddGlyphs(List<uint> glyphsToAdd) { }
 
 	private bool TryAddGlyphsToNewAtlasTexture() { }
@@ -708,7 +646,6 @@ public class FontAsset : TextAsset
 
 	internal void UpdateFontAssetData() { }
 
-	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEngine.IMGUIModule", "UnityEngine.UIElementsModule"})]
 	internal static void UpdateFontAssetsInUpdateQueue() { }
 
 	internal static void UpdateFontFeaturesForFontAssetsInQueue() { }

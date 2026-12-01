@@ -1,33 +1,14 @@
 namespace UnityEngine.Rendering.Universal;
 
-[CategoryInfo(Name = "R: 2D Renderer", Order = 1000)]
-[HideInInspector]
-[SupportedOnRenderPipeline(typeof(UniversalRenderPipelineAsset))]
-internal class Renderer2DResources : T, AlignOfHelper<InternalMeshRendererSettings>
+internal class Renderer2DResources : KeyValuePair<NetworkObjectTypeId, __Canon>, T
 {
-	[HideInInspector]
-	[SerializeField]
 	private int m_Version; //Field offset: 0x10
-	[ResourcePath("Shaders/2D/Light2D.shader", 0)]
-	[SerializeField]
 	private Shader m_LightShader; //Field offset: 0x18
-	[ResourcePath("Shaders/2D/Shadow2D-Projected.shader", 0)]
-	[SerializeField]
 	private Shader m_ProjectedShadowShader; //Field offset: 0x20
-	[ResourcePath("Shaders/2D/Shadow2D-Shadow-Sprite.shader", 0)]
-	[SerializeField]
 	private Shader m_SpriteShadowShader; //Field offset: 0x28
-	[ResourcePath("Shaders/2D/Shadow2D-Unshadow-Sprite.shader", 0)]
-	[SerializeField]
 	private Shader m_SpriteUnshadowShader; //Field offset: 0x30
-	[ResourcePath("Shaders/2D/Shadow2D-Shadow-Geometry.shader", 0)]
-	[SerializeField]
 	private Shader m_GeometryShadowShader; //Field offset: 0x38
-	[ResourcePath("Shaders/2D/Shadow2D-Unshadow-Geometry.shader", 0)]
-	[SerializeField]
 	private Shader m_GeometryUnshadowShader; //Field offset: 0x40
-	[ResourcePath("Shaders/Utils/CopyDepth.shader", 0)]
-	[SerializeField]
 	private Shader m_CopyDepthPS; //Field offset: 0x48
 
 	internal Shader copyDepthPS

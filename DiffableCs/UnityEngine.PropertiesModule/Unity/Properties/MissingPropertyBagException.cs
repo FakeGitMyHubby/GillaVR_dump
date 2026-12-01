@@ -2,7 +2,6 @@ namespace Unity.Properties;
 
 public class MissingPropertyBagException : Exception
 {
-	[CompilerGenerated]
 	private readonly Type <Type>k__BackingField; //Field offset: 0x90
 
 	public MissingPropertyBagException(Type type) { }

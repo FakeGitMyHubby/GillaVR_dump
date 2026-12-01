@@ -9,8 +9,7 @@ internal class ProbeVolumeScratchBufferPool
 
 	}
 
-	[DebuggerDisplay("ChunkCount = {chunkCount} ElementCount = {pool.Count}")]
-	private class ScratchBufferPool : T8
+	private class ScratchBufferPool : T
 	{
 		public int chunkCount; //Field offset: 0x10
 		public Stack<CellStreamingScratchBuffer> pool; //Field offset: 0x18
@@ -24,9 +23,7 @@ internal class ProbeVolumeScratchBufferPool
 	}
 
 	private static int s_ChunkCount; //Field offset: 0x0
-	[CompilerGenerated]
 	private int <chunkSize>k__BackingField; //Field offset: 0x10
-	[CompilerGenerated]
 	private int <maxChunkCount>k__BackingField; //Field offset: 0x14
 	private int m_L0Size; //Field offset: 0x18
 	private int m_L1Size; //Field offset: 0x1C
@@ -47,17 +44,13 @@ internal class ProbeVolumeScratchBufferPool
 
 	public int chunkSize
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		private set { } //Length: 8
 	}
 
 	public int maxChunkCount
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		private set { } //Length: 8
 	}
 
@@ -71,20 +64,16 @@ internal class ProbeVolumeScratchBufferPool
 
 	public int get_allocatedMemory() { }
 
-	[CompilerGenerated]
 	public int get_chunkSize() { }
 
-	[CompilerGenerated]
 	public int get_maxChunkCount() { }
 
 	private CellStreamingScratchBufferLayout GetOrCreateScratchBufferLayout(int chunkCount) { }
 
 	public void ReleaseScratchBuffer(CellStreamingScratchBuffer scratchBuffer) { }
 
-	[CompilerGenerated]
 	private void set_chunkSize(int value) { }
 
-	[CompilerGenerated]
 	private void set_maxChunkCount(int value) { }
 
 }

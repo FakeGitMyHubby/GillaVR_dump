@@ -1,14 +1,12 @@
 namespace Newtonsoft.Json.Linq;
 
-public class JTokenEqualityComparer : T
+public class JTokenEqualityComparer : KeyedCollection<string, JsonSchemaNode>
 {
 
 	public JTokenEqualityComparer() { }
 
-	[NullableContext(2)]
 	public bool Equals(JToken x, JToken y) { }
 
-	[NullableContext(1)]
 	public int GetHashCode(JToken obj) { }
 
 }

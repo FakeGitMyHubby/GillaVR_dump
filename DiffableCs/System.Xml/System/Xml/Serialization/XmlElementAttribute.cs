@@ -1,6 +1,5 @@
 namespace System.Xml.Serialization;
 
-[AttributeUsage(10624, AllowMultiple = True)]
 public class XmlElementAttribute : Attribute
 {
 	private string dataType; //Field offset: 0x10

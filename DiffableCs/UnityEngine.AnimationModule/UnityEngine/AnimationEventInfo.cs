@@ -1,8 +1,5 @@
 namespace UnityEngine;
 
-[IsByRefLike]
-[Obsolete("Types with embedded references are not supported in this version of your compiler.", True)]
-[RequiredByNativeCode]
 public struct AnimationEventInfo
 {
 	private nint m_EventPtr; //Field offset: 0x0

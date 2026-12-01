@@ -1,8 +1,7 @@
 namespace Liv.Lck.Echo;
 
-internal class LckEcho : T, IComparer<T>, T
+internal class LckEcho : List<XboxLiveAccountPlayFabIdPair>, T, List<XmlQualifiedName>
 {
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass31_0
 	{
 		public uint status; //Field offset: 0x10
@@ -14,7 +13,6 @@ internal class LckEcho : T, IComparer<T>, T
 
 	}
 
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass32_0
 	{
 		public LckEcho <>4__this; //Field offset: 0x10
@@ -28,7 +26,6 @@ internal class LckEcho : T, IComparer<T>, T
 
 	}
 
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass32_1
 	{
 		public bool success; //Field offset: 0x10
@@ -41,8 +38,7 @@ internal class LckEcho : T, IComparer<T>, T
 
 	}
 
-	[CompilerGenerated]
-	private sealed class <CopyEchoToGalleryWhenReady>d__32 : IComparable<ScratchBufferPool>, T, IComparer<T>
+	private sealed class <CopyEchoToGalleryWhenReady>d__32 : T, List<XRLoader>, T
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -52,37 +48,29 @@ internal class LckEcho : T, IComparer<T>, T
 
 		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
-			[DebuggerHidden]
 			 get { } //Length: 8
 		}
 
 		private object System.Collections.IEnumerator.Current
 		{
-			[DebuggerHidden]
 			 get { } //Length: 8
 		}
 
-		[DebuggerHidden]
 		public <CopyEchoToGalleryWhenReady>d__32(int <>1__state) { }
 
 		private bool MoveNext() { }
 
-		[DebuggerHidden]
 		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
-		[DebuggerHidden]
 		private object System.Collections.IEnumerator.get_Current() { }
 
-		[DebuggerHidden]
 		private void System.Collections.IEnumerator.Reset() { }
 
-		[DebuggerHidden]
 		private void System.IDisposable.Dispose() { }
 
 	}
 
-	[CompilerGenerated]
-	private struct <DisableAsync>d__27 : T
+	private struct <DisableAsync>d__27 : List<XRView>
 	{
 		public int <>1__state; //Field offset: 0x0
 		public AsyncTaskMethodBuilder<LckResult> <>t__builder; //Field offset: 0x8
@@ -92,7 +80,6 @@ internal class LckEcho : T, IComparer<T>, T
 
 		private void MoveNext() { }
 
-		[DebuggerHidden]
 		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
@@ -133,19 +120,16 @@ internal class LckEcho : T, IComparer<T>, T
 		 get { } //Length: 8
 	}
 
-	[Preserve]
 	public LckEcho(ILckEncoder encoder, ILckOutputConfigurer outputConfigurer, ILckEventBus eventBus, ILckTelemetryClient telemetryClient, ILckStorageWatcher storageWatcher) { }
 
 	private LckResult<MuxerConfig> BuildMuxerConfig() { }
 
-	[IteratorStateMachine(typeof(<CopyEchoToGalleryWhenReady>d__32))]
 	private IEnumerator CopyEchoToGalleryWhenReady(string outputPath) { }
 
 	private static void DestroyEchoBuffer(nint echoContext) { }
 
 	private void DestroyNativeContext() { }
 
-	[AsyncStateMachine(typeof(<DisableAsync>d__27))]
 	private Task<LckResult> DisableAsync() { }
 
 	public void Dispose() { }
@@ -170,10 +154,8 @@ internal class LckEcho : T, IComparer<T>, T
 
 	private void OnLowStorageSpaceDetected(LowStorageSpaceDetectedEvent lowStorageSpaceDetectedEvent) { }
 
-	[MonoPInvokeCallback(typeof(EchoCompletionCallback))]
 	private static void OnNativeEchoCompleted(uint status, string outputPath) { }
 
-	[AsyncStateMachine(typeof(<SetEnabledAsync>d__22))]
 	public Task<LckResult> SetEnabledAsync(bool enabled) { }
 
 	public LckResult TriggerSave() { }

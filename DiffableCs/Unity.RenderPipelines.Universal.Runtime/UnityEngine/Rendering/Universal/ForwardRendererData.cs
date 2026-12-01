@@ -1,21 +1,12 @@
 namespace UnityEngine.Rendering.Universal;
 
-[ExcludeFromPreset]
-[Obsolete("ForwardRendererData has been deprecated #from(2021.2) #breakingFrom(2021.2) (UnityUpgradable) -> UniversalRendererData", True)]
-[ReloadGroup]
 public class ForwardRendererData : ScriptableRendererData
 {
-	[Obsolete("UniversalRenderPipelineEditorResources.MaterialResources is obsolete GraphicsSettings.TryGetRenderPipelineSettings<UniversalRenderPipelineEditorMaterials>(). #from(2023.3)")]
-	[ReloadGroup]
 	public sealed class MaterialResources
 	{
-		[Reload("Runtime/Materials/Lit.mat", 1)]
 		public Material lit; //Field offset: 0x10
-		[Reload("Runtime/Materials/ParticlesUnlit.mat", 1)]
 		public Material particleLit; //Field offset: 0x18
-		[Reload("Runtime/Materials/TerrainLit.mat", 1)]
 		public Material terrainLit; //Field offset: 0x20
-		[Reload("Runtime/Materials/Decal.mat", 1)]
 		public Material decal; //Field offset: 0x28
 
 		public MaterialResources() { }
@@ -26,23 +17,14 @@ public class ForwardRendererData : ScriptableRendererData
 	public ShaderResources shaders; //Field offset: 0x48
 	public PostProcessData postProcessData; //Field offset: 0x50
 	public XRSystemData xrSystemData; //Field offset: 0x58
-	[SerializeField]
 	private LayerMask m_OpaqueLayerMask; //Field offset: 0x60
-	[SerializeField]
 	private LayerMask m_TransparentLayerMask; //Field offset: 0x64
-	[SerializeField]
 	private StencilStateData m_DefaultStencilState; //Field offset: 0x68
-	[SerializeField]
 	private bool m_ShadowTransparentReceive; //Field offset: 0x70
-	[SerializeField]
 	private RenderingMode m_RenderingMode; //Field offset: 0x74
-	[SerializeField]
 	private DepthPrimingMode m_DepthPrimingMode; //Field offset: 0x78
-	[SerializeField]
 	private bool m_AccurateGbufferNormals; //Field offset: 0x7C
-	[SerializeField]
 	private bool m_ClusteredRendering; //Field offset: 0x7D
-	[SerializeField]
 	private TileSize m_TileSize; //Field offset: 0x80
 
 	public bool accurateGbufferNormals

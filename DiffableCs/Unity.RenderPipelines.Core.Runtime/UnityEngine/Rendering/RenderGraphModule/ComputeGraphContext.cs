@@ -1,7 +1,6 @@
 namespace UnityEngine.Rendering.RenderGraphModule;
 
-[MovedFrom(True, "UnityEngine.Experimental.Rendering.RenderGraphModule", "UnityEngine.Rendering.RenderGraphModule", null)]
-public class ComputeGraphContext : T
+public class ComputeGraphContext : IEquatable<VolumeParameter<Material>>
 {
 	internal static ComputeCommandBuffer computecmd; //Field offset: 0x0
 	private InternalRenderGraphContext wrappedContext; //Field offset: 0x10

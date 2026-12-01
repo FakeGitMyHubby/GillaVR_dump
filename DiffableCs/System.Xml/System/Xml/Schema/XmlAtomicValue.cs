@@ -1,6 +1,6 @@
 namespace System.Xml.Schema;
 
-public sealed class XmlAtomicValue : XPathItem, Action<DeleteNintendoResponse>
+public sealed class XmlAtomicValue : XPathItem, T
 {
 	private struct Union
 	{

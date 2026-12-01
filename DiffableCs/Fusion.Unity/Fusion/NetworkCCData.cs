@@ -1,7 +1,6 @@
 namespace Fusion;
 
-[NetworkStructWeaved(4)]
-public struct NetworkCCData : Func<MarkToMarkAdjustmentRecord, uint>
+public struct NetworkCCData : T
 {
 	public const int WORDS = null; //Field offset: 0x0
 	public const int SIZE = null; //Field offset: 0x0

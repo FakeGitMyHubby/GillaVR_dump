@@ -2,11 +2,9 @@ namespace UnityEngine.UIElements;
 
 internal class NavigateFocusRing : T
 {
-	[CompilerGenerated]
 	private sealed class <>c__37`1
 	{
 		public static readonly <>c__37<TArg> <>9; //Field offset: 0x0
-		[TupleElementNames(new IL2CPP_TYPE_STRING[] {"evtFactory", "delta", "arg"})]
 		public static Func<Vector3, ValueTuple<Func<Vector3, Vector3, TArg, EventBase>, Vector3, TArg>, EventBase> <>9__37_0; //Field offset: 0x0
 
 		private static <>c__37`1() { }

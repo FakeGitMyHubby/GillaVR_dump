@@ -1,6 +1,5 @@
 namespace System.Globalization;
 
-[ComVisible(True)]
 public class GregorianCalendar : Calendar
 {
 	internal static readonly int[] DaysToMonth365; //Field offset: 0x0
@@ -18,13 +17,11 @@ public class GregorianCalendar : Calendar
 		 get { } //Length: 8
 	}
 
-	[ComVisible(False)]
 	public override DateTime MaxSupportedDateTime
 	{
 		 get { } //Length: 88
 	}
 
-	[ComVisible(False)]
 	public override DateTime MinSupportedDateTime
 	{
 		 get { } //Length: 88
@@ -76,7 +73,6 @@ public class GregorianCalendar : Calendar
 
 	public override bool IsLeapYear(int year, int era) { }
 
-	[OnDeserialized]
 	private void OnDeserialized(StreamingContext ctx) { }
 
 	public override void set_TwoDigitYearMax(int value) { }

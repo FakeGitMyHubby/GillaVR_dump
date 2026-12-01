@@ -1,6 +1,6 @@
 namespace UnityEngine.EventSystems;
 
-public interface IDragHandler : IEnumerable<T>
+public interface IDragHandler : T
 {
 
 	public void OnDrag(PointerEventData eventData) { }

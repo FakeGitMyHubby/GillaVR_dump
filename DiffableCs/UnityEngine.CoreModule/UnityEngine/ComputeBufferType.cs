@@ -1,7 +1,5 @@
 namespace UnityEngine;
 
-[Flags]
-[NativeHeader("Runtime/Export/Graphics/GraphicsBuffer.bindings.h")]
 public enum ComputeBufferType : int
 {
 	Default = null,

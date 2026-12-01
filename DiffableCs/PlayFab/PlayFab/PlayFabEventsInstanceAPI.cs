@@ -1,6 +1,6 @@
 namespace PlayFab;
 
-public class PlayFabEventsInstanceAPI : Action<Font>
+public class PlayFabEventsInstanceAPI : T
 {
 	public readonly PlayFabApiSettings apiSettings; //Field offset: 0x10
 	public readonly PlayFabAuthenticationContext authenticationContext; //Field offset: 0x18

@@ -1,6 +1,6 @@
 namespace System.Xml;
 
-public class XmlNodeReader : XmlReader, T
+public class XmlNodeReader : XmlReader, INamedProperties<Angle>
 {
 	private XmlNodeReaderNavigator readerNav; //Field offset: 0x10
 	private XmlNodeType nodeType; //Field offset: 0x18

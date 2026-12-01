@@ -1,7 +1,6 @@
 namespace System.Runtime.Remoting.Messaging;
 
-[ComVisible(True)]
-public sealed class LogicalCallContext : T, T1
+public sealed class LogicalCallContext : T, IDictionary<TKey, TValue>
 {
 	private struct ProcessMessageRes
 	{

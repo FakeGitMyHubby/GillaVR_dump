@@ -1,6 +1,5 @@
 namespace System.Security.Cryptography;
 
-[ComVisible(True)]
 public class RIPEMD160Managed : RIPEMD160
 {
 	private byte[] _buffer; //Field offset: 0x28

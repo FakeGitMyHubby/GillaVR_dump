@@ -2,109 +2,102 @@
 
 public static class GillaStashSave
 {
-	[CompilerGenerated]
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Action<GetUserDataResult> <>9__33_0; //Field offset: 0x8
-		public static Action<PlayFabError> <>9__33_1; //Field offset: 0x10
-		public static Action<PlayFabError> <>9__34_1; //Field offset: 0x18
+		public static Action<GetUserDataResult> <>9__44_0; //Field offset: 0x8
+		public static Action<PlayFabError> <>9__44_1; //Field offset: 0x10
 
 		private static <>c() { }
 
 		public <>c() { }
 
-		internal void <Read>b__33_0(GetUserDataResult result) { }
+		internal void <Read>b__44_0(GetUserDataResult result) { }
 
-		internal void <Read>b__33_1(PlayFabError error) { }
-
-		internal void <Save>b__34_1(PlayFabError error) { }
+		internal void <Read>b__44_1(PlayFabError error) { }
 
 	}
 
-	[CompilerGenerated]
-	private struct <>c__DisplayClass144_0
+	private struct <>c__DisplayClass162_0
 	{
 		public GameObject root; //Field offset: 0x0
 		public Transform top; //Field offset: 0x8
 
 	}
 
-	[CompilerGenerated]
-	private sealed class <>c__DisplayClass26_0
+	private sealed class <>c__DisplayClass30_0
 	{
 		public string label; //Field offset: 0x10
 
-		public <>c__DisplayClass26_0() { }
+		public <>c__DisplayClass30_0() { }
 
 		internal bool <Add>b__0(ValueTuple<string, int> i) { }
 
 	}
 
-	[CompilerGenerated]
-	private sealed class <>c__DisplayClass27_0
+	private sealed class <>c__DisplayClass31_0
 	{
 		public string label; //Field offset: 0x10
 
-		public <>c__DisplayClass27_0() { }
+		public <>c__DisplayClass31_0() { }
 
 		internal bool <Take>b__0(ValueTuple<string, int> i) { }
 
 	}
 
-	[CompilerGenerated]
-	private sealed class <>c__DisplayClass33_0
+	private sealed class <>c__DisplayClass34_0
 	{
 		public string label; //Field offset: 0x10
+		public Action<bool> done; //Field offset: 0x18
 
-		public <>c__DisplayClass33_0() { }
+		public <>c__DisplayClass34_0() { }
 
-		internal bool <Read>b__2(ValueTuple<string, int> i) { }
+		internal void <TakeConfirmed>b__0(bool ok) { }
 
 	}
 
-	public const int Holds = null; //Field offset: 0x0
-	private const int MostKinds = null; //Field offset: 0x0
-	private const float SaveRetry = null; //Field offset: 0x0
-	private const float SaveAfter = null; //Field offset: 0x0
-	[TupleElementNames(new IL2CPP_TYPE_STRING[] {"label", "count"})]
 	private static List<ValueTuple<string, int>> items; //Field offset: 0x0
-	private const string BaseKey = null; //Field offset: 0x0
-	private const string UnsavedKey = null; //Field offset: 0x0
-	private const string Key = null; //Field offset: 0x0
-	private const string DataKey = null; //Field offset: 0x0
 	private static int rev; //Field offset: 0x8
 	private static int baseRev; //Field offset: 0xC
 	private static bool reading; //Field offset: 0x10
 	private static bool read; //Field offset: 0x11
 	private static bool testing; //Field offset: 0x12
+	private static bool saving; //Field offset: 0x13
 	private static float nextTry; //Field offset: 0x14
 	private static float changedAt; //Field offset: 0x18
-	[CompilerGenerated]
+	private static int readFails; //Field offset: 0x1C
 	private static Action Changed; //Field offset: 0x20
+	private static int tickedAt; //Field offset: 0x28
+	private static float unsavedReadAt; //Field offset: 0x2C
+	private static bool unsavedWas; //Field offset: 0x30
 
 	public static event Action Changed
 	{
-		[CompilerGenerated]
-		 add { } //Length: 188
-		[CompilerGenerated]
-		 remove { } //Length: 188
+		 add { } //Length: 220
+		 remove { } //Length: 220
 	}
 
 	public static int Count
 	{
-		 get { } //Length: 380
+		 get { } //Length: 396
 	}
 
-	[TupleElementNames(new IL2CPP_TYPE_STRING[] {"label", "count"})]
 	public static IReadOnlyList<ValueTuple<string, int>> Items
 	{
-		 get { } //Length: 76
+		 get { } //Length: 92
 	}
+
+	public static string NotReady
+	{
+		 get { } //Length: 408
+	}
+
+	private static GillaStashSave() { }
+
+	internal static int <Read>g__Of|44_2(List<ValueTuple<string, int>> list, string label) { }
 
 	public static bool Add(string label) { }
 
-	[CompilerGenerated]
 	public static void add_Changed(Action value) { }
 
 	private static void Changed_(bool unsaved) { }
@@ -113,12 +106,13 @@ public static class GillaStashSave
 
 	public static bool Fits(int more) { }
 
-	[RuntimeInitializeOnLoadMethod(4)]
 	private static void Fresh() { }
 
 	public static int get_Count() { }
 
 	public static IReadOnlyList<ValueTuple<string, int>> get_Items() { }
+
+	public static string get_NotReady() { }
 
 	private static void Load() { }
 
@@ -126,14 +120,17 @@ public static class GillaStashSave
 
 	private static void Read() { }
 
-	[CompilerGenerated]
 	public static void remove_Changed(Action value) { }
 
-	private static void Save() { }
+	private static void Save(Action<bool> then = null) { }
 
 	public static bool Take(string label) { }
 
+	public static bool TakeConfirmed(string label, Action<bool> done) { }
+
 	public static void Tick() { }
+
+	private static bool Unsaved() { }
 
 	private static string Write(List<ValueTuple<string, int>> list, int number) { }
 

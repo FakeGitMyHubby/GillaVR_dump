@@ -1,7 +1,6 @@
 namespace System.Data.SqlTypes;
 
-[XmlSchemaProvider("GetXsdType")]
-public struct SqlDecimal : FixedList32Bytes<T>, T, FixedList32Bytes<T>
+public struct SqlDecimal : T, LinkedListNode<Action<A, B, A>>, T
 {
 	private static readonly byte s_NUMERIC_MAX_PRECISION; //Field offset: 0x0
 	public static readonly byte MaxPrecision; //Field offset: 0x1

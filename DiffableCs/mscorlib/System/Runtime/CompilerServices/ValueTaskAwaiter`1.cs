@@ -1,7 +1,6 @@
 namespace System.Runtime.CompilerServices;
 
-[IsReadOnly]
-public struct ValueTaskAwaiter`1 : T, T
+public struct ValueTaskAwaiter`1 : T, IElementReaderWriter<K>
 {
 	private readonly ValueTask<TResult> _value; //Field offset: 0x0
 
@@ -14,7 +13,6 @@ public struct ValueTaskAwaiter`1 : T, T
 
 	public bool get_IsCompleted() { }
 
-	[StackTraceHidden]
 	public TResult GetResult() { }
 
 	public void OnCompleted(Action continuation) { }

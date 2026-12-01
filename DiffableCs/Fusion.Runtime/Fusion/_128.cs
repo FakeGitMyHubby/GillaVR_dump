@@ -1,10 +1,7 @@
 namespace Fusion;
 
-[NetworkStructWeaved(128)]
-public struct _128 : Action<ListTelemetryKeysResponse>, T, Action<ListTitleMultiplayerServersQuotaChangesResponse>
+public struct _128 : T, IReadOnlyCollection<T>, T
 {
-	[CompilerGenerated]
-	[UnsafeValueType]
 	public struct <Data>e__FixedBuffer
 	{
 		public uint FixedElementField; //Field offset: 0x0
@@ -12,7 +9,6 @@ public struct _128 : Action<ListTelemetryKeysResponse>, T, Action<ListTitleMulti
 	}
 
 	public const int SIZE = null; //Field offset: 0x0
-	[FixedBuffer(typeof(uint), 128)]
 	public <Data>e__FixedBuffer Data; //Field offset: 0x0
 	private uint _data0; //Field offset: 0x0
 	private uint _data1; //Field offset: 0x4

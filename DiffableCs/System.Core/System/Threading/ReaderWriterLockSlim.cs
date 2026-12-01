@@ -1,8 +1,8 @@
 namespace System.Threading;
 
-public class ReaderWriterLockSlim : T
+public class ReaderWriterLockSlim : List<Schedule>
 {
-	public struct Enumerator : T, IComparable<T>, T
+	public struct Enumerator : List<RunnerVisibilityLink>, T, List<SecretSummary>
 	{
 		private HashSet<T> _set; //Field offset: 0x0
 		private int _index; //Field offset: 0x0
@@ -33,7 +33,6 @@ public class ReaderWriterLockSlim : T
 
 	}
 
-	[ThreadStatic]
 	private static ReaderWriterCount t_rwc; //Field offset: 0x80000000
 	private static long s_nextLockID; //Field offset: 0x0
 	private bool fIsReentrant; //Field offset: 0x10

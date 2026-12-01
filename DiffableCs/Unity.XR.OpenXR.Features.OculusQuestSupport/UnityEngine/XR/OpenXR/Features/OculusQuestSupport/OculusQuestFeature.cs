@@ -1,6 +1,5 @@
 namespace UnityEngine.XR.OpenXR.Features.OculusQuestSupport;
 
-[Obsolete("OpenXR.Features.OculusQuestSupport.OculusQuestFeature is deprecated. Please use OpenXR.Features.MetaQuestSupport.MetaQuestFeature instead.", False)]
 public class OculusQuestFeature : OpenXRFeature
 {
 	public const string featureId = null; //Field offset: 0x0

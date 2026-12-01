@@ -1,6 +1,5 @@
 namespace System.Runtime.CompilerServices;
 
-[AttributeUsage(1, AllowMultiple = True, Inherited = False)]
 public sealed class InternalsVisibleToAttribute : Attribute
 {
 	private string _assemblyName; //Field offset: 0x10

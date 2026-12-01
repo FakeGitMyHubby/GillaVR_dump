@@ -1,9 +1,7 @@
 namespace System.Linq.Expressions;
 
-[DebuggerTypeProxy(typeof(ConstantExpressionProxy))]
 public class ConstantExpression : Expression
 {
-	[CompilerGenerated]
 	private readonly object <Value>k__BackingField; //Field offset: 0x10
 
 	public sealed override ExpressionType NodeType
@@ -18,7 +16,6 @@ public class ConstantExpression : Expression
 
 	public object Value
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
 	}
 
@@ -30,7 +27,6 @@ public class ConstantExpression : Expression
 
 	public override Type get_Type() { }
 
-	[CompilerGenerated]
 	public object get_Value() { }
 
 }

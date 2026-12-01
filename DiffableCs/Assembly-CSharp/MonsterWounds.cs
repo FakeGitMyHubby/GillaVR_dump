@@ -1,9 +1,7 @@
 //Type is in global namespace
 
-[DefaultExecutionOrder(100)]
 public class MonsterWounds : MonoBehaviour
 {
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass101_0
 	{
 		public MonsterWounds <>4__this; //Field offset: 0x10
@@ -15,20 +13,17 @@ public class MonsterWounds : MonoBehaviour
 
 	}
 
-	[CompilerGenerated]
-	private sealed class <>c__DisplayClass257_0
+	private sealed class <>c__DisplayClass579_0
 	{
 		public MonsterPlayer <>4__this; //Field offset: 0x10
-		public Vector3 at; //Field offset: 0x18
-		public Vector3 way; //Field offset: 0x24
+		public GillaDummy d; //Field offset: 0x18
 
-		public <>c__DisplayClass257_0() { }
+		public <>c__DisplayClass579_0() { }
 
-		internal void <Smashing>b__0() { }
+		internal void <BiteOff>b__0() { }
 
 	}
 
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass87_0
 	{
 		public Vector3[] at; //Field offset: 0x10
@@ -43,7 +38,6 @@ public class MonsterWounds : MonoBehaviour
 
 	}
 
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass87_1
 	{
 		public Vector3[] pa; //Field offset: 0x10
@@ -58,7 +52,6 @@ public class MonsterWounds : MonoBehaviour
 
 	}
 
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass89_0
 	{
 		public MonsterWounds <>4__this; //Field offset: 0x10
@@ -71,7 +64,6 @@ public class MonsterWounds : MonoBehaviour
 
 	}
 
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass90_0
 	{
 		public MonsterWounds <>4__this; //Field offset: 0x10
@@ -83,8 +75,7 @@ public class MonsterWounds : MonoBehaviour
 
 	}
 
-	[CompilerGenerated]
-	private sealed class <Load>d__83 : T, TOutput, T
+	private sealed class <Load>d__83 : T, Func<StyleSelectorPart, string>, T
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -92,31 +83,24 @@ public class MonsterWounds : MonoBehaviour
 
 		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
-			[DebuggerHidden]
 			 get { } //Length: 8
 		}
 
 		private object System.Collections.IEnumerator.Current
 		{
-			[DebuggerHidden]
 			 get { } //Length: 8
 		}
 
-		[DebuggerHidden]
 		public <Load>d__83(int <>1__state) { }
 
 		private bool MoveNext() { }
 
-		[DebuggerHidden]
 		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
-		[DebuggerHidden]
 		private object System.Collections.IEnumerator.get_Current() { }
 
-		[DebuggerHidden]
 		private void System.Collections.IEnumerator.Reset() { }
 
-		[DebuggerHidden]
 		private void System.IDisposable.Dispose() { }
 
 	}
@@ -153,31 +137,18 @@ public class MonsterWounds : MonoBehaviour
 
 	}
 
-	private const int SaysWound = null; //Field offset: 0x0
-	private const int SaysTrapped = null; //Field offset: 0x0
 	private static Mesh warmMesh; //Field offset: 0x0
-	private const int SaysArmOff = null; //Field offset: 0x0
-	[Tooltip("An arm this near a blast comes off (m)...")]
 	public float tearReach; //Field offset: 0x20
-	[Tooltip("...one that's broken already, this near.")]
 	public float tearAgainReach; //Field offset: 0x24
-	[Tooltip("How fast it goes at the very worst of it, of how fast it would.")]
 	public float slowest; //Field offset: 0x28
-	[Tooltip("How long a torn-off arm lies about (s), and how long it takes to shrink away at the end of that.")]
 	public float pieceLife; //Field offset: 0x2C
-	[Tooltip("How long a torn-off arm lies about (s), and how long it takes to shrink away at the end of that.")]
 	public float pieceShrink; //Field offset: 0x30
-	[Tooltip("How fast it's thrown (m/s).")]
 	public float throwSpeed; //Field offset: 0x34
-	[Tooltip("How long the stump keeps spurting (s), its beats and how much is in the first of them (Dismemberment's).")]
 	public float bleedSeconds; //Field offset: 0x38
 	public int bleedPulses; //Field offset: 0x3C
 	public int gushDroplets; //Field offset: 0x40
-	[CompilerGenerated]
 	private float <Pace>k__BackingField; //Field offset: 0x44
-	[CompilerGenerated]
 	private float <Wreck>k__BackingField; //Field offset: 0x48
-	[CompilerGenerated]
 	private float <Side>k__BackingField; //Field offset: 0x4C
 	public bool Quiet; //Field offset: 0x50
 	private MonsterBrain brain; //Field offset: 0x58
@@ -185,14 +156,13 @@ public class MonsterWounds : MonoBehaviour
 	private SkinnedMeshRenderer poser; //Field offset: 0x68
 	private MonsterGore gore; //Field offset: 0x70
 	private GillaWounds wounds; //Field offset: 0x78
-	private ResourceRequest loading; //Field offset: 0x80
+	private Loading loading; //Field offset: 0x80
 	private bool ready; //Field offset: 0x88
 	private bool started; //Field offset: 0x89
 	private float perUnit; //Field offset: 0x8C
 	private float height; //Field offset: 0x90
 	private float seed; //Field offset: 0x94
 	private readonly Dictionary<string, Transform> named; //Field offset: 0x98
-	[TupleElementNames(new IL2CPP_TYPE_STRING[] {"said", "loud"})]
 	private readonly List<ValueTuple<Vector4, bool>> waiting; //Field offset: 0xA0
 	private readonly List<Action> waitingCalls; //Field offset: 0xA8
 	private readonly List<Limb> pickFrom; //Field offset: 0xB0
@@ -235,9 +205,7 @@ public class MonsterWounds : MonoBehaviour
 
 	public float Pace
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		private set { } //Length: 8
 	}
 
@@ -248,9 +216,7 @@ public class MonsterWounds : MonoBehaviour
 
 	public float Side
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		private set { } //Length: 8
 	}
 
@@ -261,15 +227,12 @@ public class MonsterWounds : MonoBehaviour
 
 	public float Wreck
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		private set { } //Length: 8
 	}
 
 	public MonsterWounds() { }
 
-	[CompilerGenerated]
 	private void <Died>b__105_0() { }
 
 	private Vector3 Across() { }
@@ -304,17 +267,14 @@ public class MonsterWounds : MonoBehaviour
 
 	public MonsterGore get_Gore() { }
 
-	[CompilerGenerated]
 	public float get_Pace() { }
 
 	public bool get_Ready() { }
 
-	[CompilerGenerated]
 	public float get_Side() { }
 
 	public GillaWounds get_Wounds() { }
 
-	[CompilerGenerated]
 	public float get_Wreck() { }
 
 	public bool Hit(Vector3 at, float reach, out GoreSection section, out Vector3 point) { }
@@ -325,14 +285,12 @@ public class MonsterWounds : MonoBehaviour
 
 	private float LegWeight(int side) { }
 
-	[IteratorStateMachine(typeof(<Load>d__83))]
 	private IEnumerator Load() { }
 
 	private void Note(GoreSection section, Vector3 point) { }
 
 	private bool Pick(Vector3 at, bool low, out Limb limb, out Vector3 point) { }
 
-	[IteratorStateMachine(typeof(<Prepare>d__87))]
 	private IEnumerator Prepare(MonsterGore baked) { }
 
 	public void PrepareNow(MonsterGore baked) { }
@@ -343,13 +301,10 @@ public class MonsterWounds : MonoBehaviour
 
 	private static float Saying(int says, GoreSection section) { }
 
-	[CompilerGenerated]
 	private void set_Pace(float value) { }
 
-	[CompilerGenerated]
 	private void set_Side(float value) { }
 
-	[CompilerGenerated]
 	private void set_Wreck(float value) { }
 
 	public void Show(float dt) { }

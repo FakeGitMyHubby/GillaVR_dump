@@ -27,13 +27,10 @@ internal static class SharedStatic
 	}
 
 
-	[Conditional("ENABLE_UNITY_COLLECTIONS_CHECKS")]
 	private static void CheckResult(void* result) { }
 
-	[Conditional("ENABLE_UNITY_COLLECTIONS_CHECKS")]
 	private static void CheckSizeOf(uint sizeOf) { }
 
-	[Preserve]
 	public static void* GetOrCreateSharedStaticInternal(long getHashCode64, long getSubHashCode64, uint sizeOf, uint alignment) { }
 
 }

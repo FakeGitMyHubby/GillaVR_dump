@@ -1,9 +1,7 @@
 namespace Unity.Collections.LowLevel.Unsafe;
 
-[BurstCompile]
-internal struct UnsafeDisposeJob : Func<AndroidAxis, string>
+internal struct UnsafeDisposeJob : T
 {
-	[NativeDisableUnsafePtrRestriction]
 	public void* Ptr; //Field offset: 0x0
 	public AllocatorHandle Allocator; //Field offset: 0x8
 

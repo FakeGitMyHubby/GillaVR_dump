@@ -1,6 +1,5 @@
 namespace Fusion;
 
-[Obsolete]
 public static class NetworkStructUtils
 {
 	private static Dictionary<Type, int> _wordCounts; //Field offset: 0x0

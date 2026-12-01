@@ -1,6 +1,5 @@
 namespace System.Security.Cryptography;
 
-[ComVisible(True)]
 public class SHA1Managed : SHA1
 {
 	private byte[] _buffer; //Field offset: 0x28

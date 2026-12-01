@@ -1,6 +1,6 @@
 namespace Fusion;
 
-public interface IPlayerJoined : Action<IVisualElementReferenceHandler>
+public interface IPlayerJoined : T
 {
 
 	public void PlayerJoined(PlayerRef player) { }

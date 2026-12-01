@@ -1,6 +1,6 @@
 namespace System.Security.Cryptography.X509Certificates;
 
-public class X509Certificate : T, T, T
+public class X509Certificate : T, IDataReader<T>, T
 {
 	private X509CertificateImpl impl; //Field offset: 0x10
 	private byte[] lazyCertHash; //Field offset: 0x18

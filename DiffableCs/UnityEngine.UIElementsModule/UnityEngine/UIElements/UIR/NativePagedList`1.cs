@@ -27,14 +27,11 @@ internal class NativePagedList`1 : T
 	private readonly NativeArrayAllocator<T> m_FirstPageAllocator; //Field offset: 0x0
 	private readonly NativeArrayAllocator<T> m_OtherPagesAllocator; //Field offset: 0x0
 	private List<NativeSlice<T>> m_Enumerator; //Field offset: 0x0
-	[CompilerGenerated]
 	private bool <disposed>k__BackingField; //Field offset: 0x0
 
 	protected bool disposed
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		private set { } //Length: 8
 	}
 
@@ -48,7 +45,6 @@ internal class NativePagedList`1 : T
 
 	protected void Dispose(bool disposing) { }
 
-	[CompilerGenerated]
 	protected bool get_disposed() { }
 
 	public int GetCount() { }
@@ -57,7 +53,6 @@ internal class NativePagedList`1 : T
 
 	public void Reset() { }
 
-	[CompilerGenerated]
 	private void set_disposed(bool value) { }
 
 }

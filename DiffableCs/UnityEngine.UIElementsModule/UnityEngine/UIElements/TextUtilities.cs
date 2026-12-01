@@ -1,6 +1,5 @@
 namespace UnityEngine.UIElements;
 
-[Extension]
 internal static class TextUtilities
 {
 
@@ -20,10 +19,8 @@ internal static class TextUtilities
 
 	private static Vector2 PostProcessMeasuredSize(TextElement te, Vector2 measuredSize, float width, MeasureMode widthMode, float height, MeasureMode heightMode, float pixelsPerPoint) { }
 
-	[Extension]
 	public static TextOverflow toTextCore(TextOverflow textOverflow, OverflowInternal overflow, TextOverflowPosition position) { }
 
-	[Extension]
 	public static TextWrappingMode toTextWrappingMode(WhiteSpace whiteSpace, bool isSingleLineInputField) { }
 
 }

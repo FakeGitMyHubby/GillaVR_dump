@@ -1,7 +1,6 @@
 namespace UnityEngine.Rendering.RenderGraphModule;
 
-[MovedFrom(True, "UnityEngine.Experimental.Rendering.RenderGraphModule", "UnityEngine.Rendering.RenderGraphModule", null)]
-public interface IRasterRenderGraphBuilder : T, T9, T
+public interface IRasterRenderGraphBuilder : IEquatable<VolumeParameter<DepthOfFieldMode>>, T, IEquatable<VolumeParameter<FilmGrainLookup>>
 {
 
 	public void SetExtendedFeatureFlags(ExtendedFeatureFlags extendedFeatureFlags) { }

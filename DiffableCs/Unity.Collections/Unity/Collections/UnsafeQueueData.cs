@@ -1,6 +1,5 @@
 namespace Unity.Collections;
 
-[GenerateTestsForBurstCompatibility]
 internal struct UnsafeQueueData
 {
 	internal const int m_BlockSize = null; //Field offset: 0x0
@@ -10,10 +9,8 @@ internal struct UnsafeQueueData
 	public int m_CurrentRead; //Field offset: 0x14
 	public byte* m_CurrentWriteBlockTLS; //Field offset: 0x18
 
-	[GenerateTestsForBurstCompatibility(GenericTypeArguments = new IL2CPP_TYPE_IL2CPP_TYPE_INDEX[] {typeof(int)})]
 	public static void AllocateQueue(AllocatorHandle allocator, out UnsafeQueueData* outBuf) { }
 
-	[GenerateTestsForBurstCompatibility(GenericTypeArguments = new IL2CPP_TYPE_IL2CPP_TYPE_INDEX[] {typeof(int)})]
 	public static UnsafeQueueBlockHeader* AllocateWriteBlockMT(UnsafeQueueData* data, AllocatorHandle allocator, int threadIndex) { }
 
 	public static void DeallocateQueue(UnsafeQueueData* data, AllocatorHandle allocator) { }

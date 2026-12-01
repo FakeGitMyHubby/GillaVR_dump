@@ -2,7 +2,6 @@ namespace UnityEngine.UIElements;
 
 public class WheelEvent
 {
-	[CompilerGenerated]
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
@@ -15,14 +14,11 @@ public class WheelEvent
 
 	}
 
-	[CompilerGenerated]
 	private Vector3 <delta>k__BackingField; //Field offset: 0xB8
 
 	public Vector3 delta
 	{
-		[CompilerGenerated]
 		 get { } //Length: 12
-		[CompilerGenerated]
 		private set { } //Length: 12
 	}
 
@@ -32,7 +28,6 @@ public class WheelEvent
 
 	internal override void Dispatch(BaseVisualElementPanel panel) { }
 
-	[CompilerGenerated]
 	public Vector3 get_delta() { }
 
 	public static WheelEvent GetPooled(Event systemEvent) { }
@@ -45,7 +40,6 @@ public class WheelEvent
 
 	private void LocalInit() { }
 
-	[CompilerGenerated]
 	private void set_delta(Vector3 value) { }
 
 }

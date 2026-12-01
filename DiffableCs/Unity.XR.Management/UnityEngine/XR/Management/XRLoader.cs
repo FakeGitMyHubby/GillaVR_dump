@@ -7,7 +7,7 @@ public abstract class XRLoader : ScriptableObject
 
 	public virtual bool Deinitialize() { }
 
-	public abstract T GetLoadedSubsystem() { }
+	public abstract TPriority GetLoadedSubsystem() { }
 
 	public virtual List<GraphicsDeviceType> GetSupportedGraphicsDeviceTypes(bool buildingPlayer) { }
 

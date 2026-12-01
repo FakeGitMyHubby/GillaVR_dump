@@ -1,8 +1,5 @@
 namespace UnityEngine.LowLevel;
 
-[MovedFrom("UnityEngine.Experimental.LowLevel")]
-[NativeHeader("Runtime/Misc/PlayerLoop.h")]
-[RequiredByNativeCode]
 internal struct PlayerLoopSystemInternal
 {
 	public Type type; //Field offset: 0x0

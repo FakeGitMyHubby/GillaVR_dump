@@ -1,6 +1,6 @@
 namespace Photon.Voice;
 
-public abstract class ObjectPool`2 : IEnumerator<KeyValue<TKey, TValue>>, T
+public abstract class ObjectPool`2 : T, ParallelForJobStruct<OpacityIdUpdateJob>
 {
 	protected int capacity; //Field offset: 0x0
 	protected TInfo info; //Field offset: 0x0

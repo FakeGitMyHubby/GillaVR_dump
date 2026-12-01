@@ -1,6 +1,5 @@
 namespace UnityEngine.UIElements.Layout;
 
-[UnmanagedFunctionPointer(2)]
 internal delegate InvokeMeasureFunctionDelegate
 {
 

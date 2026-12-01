@@ -1,9 +1,6 @@
 namespace System.Reflection;
 
-[ClassInterface(0)]
-[ComDefaultInterface(typeof(_Assembly))]
-[ComVisible(True)]
-public class Assembly : T, TSource, T
+public class Assembly : T, IElementReaderWriter<V>, T
 {
 	private delegate AddEventAdapter
 	{
@@ -29,7 +26,6 @@ public class Assembly : T, TSource, T
 
 	public virtual IEnumerable<TypeInfo> DefinedTypes
 	{
-		[IteratorStateMachine(typeof(<get_DefinedTypes>d__120))]
 		 get { } //Length: 128
 	}
 
@@ -48,7 +44,6 @@ public class Assembly : T, TSource, T
 		 get { } //Length: 8
 	}
 
-	[MonoTODO]
 	public bool IsFullyTrusted
 	{
 		 get { } //Length: 8
@@ -64,7 +59,6 @@ public class Assembly : T, TSource, T
 		 get { } //Length: 56
 	}
 
-	[ComVisible(False)]
 	public virtual bool ReflectionOnly
 	{
 		 get { } //Length: 56
@@ -78,7 +72,6 @@ public class Assembly : T, TSource, T
 
 	public virtual string get_CodeBase() { }
 
-	[IteratorStateMachine(typeof(<get_DefinedTypes>d__120))]
 	public virtual IEnumerable<TypeInfo> get_DefinedTypes() { }
 
 	public virtual string get_EscapedCodeBase() { }
@@ -169,10 +162,8 @@ public class Assembly : T, TSource, T
 
 	private static Assembly LoadFrom(string assemblyFile, bool refOnly, ref StackCrawlMark stackMark) { }
 
-	[Obsolete("This method has been deprecated. Please use Assembly.Load() instead. http://go.microsoft.com/fwlink/?linkid=14202")]
 	public static Assembly LoadWithPartialName(string partialName, Evidence securityEvidence) { }
 
-	[Obsolete("This method has been deprecated. Please use Assembly.Load() instead. http://go.microsoft.com/fwlink/?linkid=14202")]
 	public static Assembly LoadWithPartialName(string partialName) { }
 
 	internal static Assembly LoadWithPartialName(string partialName, Evidence securityEvidence, bool oldBehavior) { }

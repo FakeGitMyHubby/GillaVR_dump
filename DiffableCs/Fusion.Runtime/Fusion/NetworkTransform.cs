@@ -1,11 +1,7 @@
 namespace Fusion;
 
-[DisallowMultipleComponent]
-[HelpURL("https://doc.photonengine.com/fusion/v2/manual/sync-components/network-transform")]
-[NetworkBehaviourWeaved(21)]
-public sealed class NetworkTransform : NetworkTRSP, Action<InsightsGetDetailsResponse>, T, Action<int>, T, Action<int>, T, Action<int>, T
+public sealed class NetworkTransform : NetworkTRSP, T, IPropertyBag<TList>, T, IPropertyBag<TKey>, T, IPropertyBag<TSet>, T, IPropertyBag<TContainer>
 {
-	[CompilerGenerated]
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
@@ -58,29 +54,20 @@ public sealed class NetworkTransform : NetworkTRSP, Action<InsightsGetDetailsRes
 		Restore = null,
 	}
 
-	[Flags]
 	public enum NetworkTransformFlags : int
 	{
 		None = null,
 		DisableSharedModeInterpolation = null,
 	}
 
-	[InlineHelp]
-	[SerializeField]
 	public bool SyncScale; //Field offset: 0x98
-	[InlineHelp]
-	[SerializeField]
 	public bool SyncParent; //Field offset: 0x99
 	private Tick _initial; //Field offset: 0x9A
 	private Transform _transform; //Field offset: 0xA0
 	private bool _simulation; //Field offset: 0xA8
 	private bool _aoiEnabled; //Field offset: 0xA9
 	private bool _aoiAutoUpdateOriginal; //Field offset: 0xAA
-	[InlineHelp]
-	[SerializeField]
 	private bool _autoAOIOverride; //Field offset: 0xAB
-	[InlineHelp]
-	[SerializeField]
 	public NetworkTransformFlags ConfigFlags; //Field offset: 0xAC
 	private bool _render; //Field offset: 0xB0
 	private Vector3 _renderPosition; //Field offset: 0xB4
@@ -94,7 +81,6 @@ public sealed class NetworkTransform : NetworkTRSP, Action<InsightsGetDetailsRes
 	private bool _forecastDisabledKinematicForced; //Field offset: 0x108
 	private bool _kinematicBeforeForecastDisabledForce; //Field offset: 0x109
 	private int _previousTeleportKey; //Field offset: 0x10C
-	[HideInInspector]
 	public PhysicsSettings PhysicsSettings; //Field offset: 0x110
 	private NetworkTRSPData _remoteTRSPData; //Field offset: 0x168
 	private NetworkPhysicsData _remotePhysicsData; //Field offset: 0x1A0
@@ -109,11 +95,7 @@ public sealed class NetworkTransform : NetworkTRSP, Action<InsightsGetDetailsRes
 	private Vector3 _position; //Field offset: 0x214
 	private Vector3 _previousPosition; //Field offset: 0x220
 	private float _timeSinceLastImpactfulCollision; //Field offset: 0x22C
-	[CompilerGenerated]
-	[DebuggerBrowsable(0)]
 	private Vector3 <PositionError>k__BackingField; //Field offset: 0x230
-	[CompilerGenerated]
-	[DebuggerBrowsable(0)]
 	private Vector3 <PreviousPositionError>k__BackingField; //Field offset: 0x23C
 	private float _accruedErrorTime; //Field offset: 0x248
 	private float _accruedRemoteSleepIgnoreTime; //Field offset: 0x24C
@@ -156,17 +138,13 @@ public sealed class NetworkTransform : NetworkTRSP, Action<InsightsGetDetailsRes
 
 	public Vector3 PositionError
 	{
-		[CompilerGenerated]
 		 get { } //Length: 16
-		[CompilerGenerated]
 		private set { } //Length: 16
 	}
 
 	public Vector3 PreviousPositionError
 	{
-		[CompilerGenerated]
 		 get { } //Length: 16
-		[CompilerGenerated]
 		private set { } //Length: 16
 	}
 
@@ -232,10 +210,8 @@ public sealed class NetworkTransform : NetworkTRSP, Action<InsightsGetDetailsRes
 
 	private NetworkPhysicsData get_PhysicsState() { }
 
-	[CompilerGenerated]
 	public Vector3 get_PositionError() { }
 
-	[CompilerGenerated]
 	public Vector3 get_PreviousPositionError() { }
 
 	private NetworkPhysicsData get_RemotePhysicsData() { }
@@ -270,31 +246,24 @@ public sealed class NetworkTransform : NetworkTRSP, Action<InsightsGetDetailsRes
 
 	private void PhysicsSpawned() { }
 
-	[Conditional("DEBUG")]
 	internal void RecordCollisionEnter(float relativeVelocity, float impactAlignment) { }
 
-	[Conditional("DEBUG")]
 	internal void RecordForecastData(Vector3 previousVelocity, Vector3 newVelocity, Vector3 desiredVelocity, float lerpAlpha) { }
 
-	[Conditional("DEBUG")]
 	internal void RecordStallHeuristicData(float errorSimilarity, float correctionProgress) { }
 
-	[Conditional("DEBUG")]
 	internal void RecordStallScoreAndProgress(float stallScore, float stallProgress) { }
 
 	public override void Render() { }
 
 	public void set_AutoUpdateAreaOfInterestOverride(bool value) { }
 
-	[CompilerGenerated]
 	private void set_PositionError(Vector3 value) { }
 
-	[CompilerGenerated]
 	private void set_PreviousPositionError(Vector3 value) { }
 
 	public override void SetAreaOfInterestOverride(NetworkObject obj) { }
 
-	[Conditional("DEBUG")]
 	public void SetTraceEnabled(bool enabled) { }
 
 	public override void Spawned() { }

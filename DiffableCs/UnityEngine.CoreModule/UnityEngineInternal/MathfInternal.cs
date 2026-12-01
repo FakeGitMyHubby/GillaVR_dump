@@ -1,6 +1,5 @@
 namespace UnityEngineInternal;
 
-[Il2CppEagerStaticClassConstruction]
 public struct MathfInternal
 {
 	public static float FloatMinNormal; //Field offset: 0x0

@@ -1,7 +1,6 @@
 namespace Mono.Security.X509;
 
-[DefaultMember("Item")]
-public sealed class X509ExtensionCollection : CollectionBase, IEnumerator<Match>
+public sealed class X509ExtensionCollection : CollectionBase, T
 {
 	private bool readOnly; //Field offset: 0x18
 

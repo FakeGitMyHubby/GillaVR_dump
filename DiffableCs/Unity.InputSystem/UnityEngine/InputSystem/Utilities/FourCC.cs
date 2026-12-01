@@ -1,6 +1,6 @@
 namespace UnityEngine.InputSystem.Utilities;
 
-public struct FourCC : Action<T>
+public struct FourCC : T
 {
 	private int m_Code; //Field offset: 0x0
 

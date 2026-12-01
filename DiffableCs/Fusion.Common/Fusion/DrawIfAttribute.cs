@@ -1,6 +1,5 @@
 namespace Fusion;
 
-[AttributeUsage(320, AllowMultiple = True)]
 public class DrawIfAttribute : DoIfAttributeBase
 {
 	private const int DefaultOrder = null; //Field offset: 0x0

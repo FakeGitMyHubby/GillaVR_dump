@@ -1,6 +1,6 @@
 namespace System.Xml;
 
-internal class XmlAsyncCheckReaderWithLineInfoNS : XmlAsyncCheckReaderWithLineInfo, Action<CreateBuildWithCustomContainerResponse>
+internal class XmlAsyncCheckReaderWithLineInfoNS : XmlAsyncCheckReaderWithLineInfo, T
 {
 	private readonly IXmlNamespaceResolver readerAsIXmlNamespaceResolver; //Field offset: 0x28
 

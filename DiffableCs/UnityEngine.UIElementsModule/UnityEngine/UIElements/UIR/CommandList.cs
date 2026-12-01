@@ -1,6 +1,6 @@
 namespace UnityEngine.UIElements.UIR;
 
-internal class CommandList : T2
+internal class CommandList : IEnumerator<KeyValue<TKey, TValue>>
 {
 	private static readonly MemoryLabel k_MemoryLabel; //Field offset: 0x0
 	public VisualElement m_Owner; //Field offset: 0x10
@@ -16,7 +16,6 @@ internal class CommandList : T2
 	private Vector4[] m_GpuTextureData; //Field offset: 0x60
 	private NativeList<DrawBufferRange> m_DrawRanges; //Field offset: 0x68
 	private List<MaterialPropertyBlock> m_UserPropBlocks; //Field offset: 0x70
-	[CompilerGenerated]
 	private bool <disposed>k__BackingField; //Field offset: 0x78
 
 	public NativeList<DrawBufferRange> ActiveDrawRanges
@@ -31,9 +30,7 @@ internal class CommandList : T2
 
 	protected bool disposed
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		private set { } //Length: 8
 	}
 
@@ -60,7 +57,6 @@ internal class CommandList : T2
 
 	public NativeList<SerializedCommand> get_Commands() { }
 
-	[CompilerGenerated]
 	protected bool get_disposed() { }
 
 	public nint get_stencilState() { }
@@ -69,7 +65,6 @@ internal class CommandList : T2
 
 	public void Reset() { }
 
-	[CompilerGenerated]
 	private void set_disposed(bool value) { }
 
 	public void SetTexture(int name, Texture texture, int gpuDataOffset, Vector4 gpuData0, Vector4 gpuData1) { }

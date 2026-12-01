@@ -1,7 +1,6 @@
 namespace System.Collections;
 
-[DefaultMember("Item")]
-public interface IDictionary : T, T
+public interface IDictionary : T, IEnumerable<TResult>
 {
 
 	public bool IsFixedSize

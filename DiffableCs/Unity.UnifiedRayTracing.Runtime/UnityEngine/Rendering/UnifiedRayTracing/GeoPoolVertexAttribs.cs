@@ -1,6 +1,5 @@
 namespace UnityEngine.Rendering.UnifiedRayTracing;
 
-[Flags]
 internal enum GeoPoolVertexAttribs : int
 {
 	Position = null,

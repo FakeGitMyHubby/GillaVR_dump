@@ -10,10 +10,8 @@ public class CompareInfo : T
 	private static Dictionary<string, ISimpleCollator> collators; //Field offset: 0x8
 	private static bool managedCollation; //Field offset: 0x10
 	private static bool managedCollationChecked; //Field offset: 0x11
-	[OptionalField(VersionAdded = 2)]
 	private string m_name; //Field offset: 0x10
 	private string _sortName; //Field offset: 0x18
-	[OptionalField(VersionAdded = 3)]
 	private SortVersion m_SortVersion; //Field offset: 0x20
 	private int culture; //Field offset: 0x28
 	private ISimpleCollator collator; //Field offset: 0x30
@@ -158,13 +156,10 @@ public class CompareInfo : T
 
 	private void OnDeserialized() { }
 
-	[OnDeserialized]
 	private void OnDeserialized(StreamingContext ctx) { }
 
-	[OnDeserializing]
 	private void OnDeserializing(StreamingContext ctx) { }
 
-	[OnSerializing]
 	private void OnSerializing(StreamingContext ctx) { }
 
 	private bool StartsWith(string source, string prefix, CompareOptions options) { }

@@ -2,9 +2,7 @@
 
 public class ApeIdle : MonoBehaviour
 {
-	[Tooltip("How much it moves (1: a gentle idle).")]
 	public float amount; //Field offset: 0x20
-	[Tooltip("How quickly.")]
 	public float speed; //Field offset: 0x24
 	private Transform spine; //Field offset: 0x28
 	private Transform neck; //Field offset: 0x30

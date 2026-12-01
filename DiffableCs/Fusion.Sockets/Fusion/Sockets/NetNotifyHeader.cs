@@ -10,7 +10,6 @@ internal struct NetNotifyHeader
 	public ushort AckSequence; //Field offset: 0x4
 	public ulong AckMask; //Field offset: 0x6
 
-	[IsReadOnly]
 	public override string ToString() { }
 
 }

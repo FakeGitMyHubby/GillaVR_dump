@@ -11,7 +11,6 @@ internal struct IntegrationLimits
 
 	}
 
-	[FixedBuffer(typeof(float), 14)]
 	private <m_Joints>e__FixedBuffer m_Joints; //Field offset: 0x0
 
 }

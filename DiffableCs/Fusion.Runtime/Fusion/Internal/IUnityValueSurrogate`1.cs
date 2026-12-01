@@ -1,6 +1,6 @@
 namespace Fusion.Internal;
 
-public interface IUnityValueSurrogate`1 : T
+public interface IUnityValueSurrogate`1 : InputFeatureUsage<Vector3>
 {
 
 	public T DataProperty

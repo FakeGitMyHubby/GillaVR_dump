@@ -33,7 +33,6 @@ internal class SpacingProfile
 
 	public SpacingProfile(int capacity) { }
 
-	[CompilerGenerated]
 	private string <get_Dump>b__11_0(short v, int i) { }
 
 	public string get_Dump() { }

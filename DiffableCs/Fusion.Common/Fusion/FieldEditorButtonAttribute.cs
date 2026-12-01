@@ -1,6 +1,5 @@
 namespace Fusion;
 
-[AttributeUsage(256, AllowMultiple = True)]
 public class FieldEditorButtonAttribute : DecoratingPropertyAttribute
 {
 	public string Label; //Field offset: 0x18

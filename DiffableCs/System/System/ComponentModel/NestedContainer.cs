@@ -1,6 +1,6 @@
 namespace System.ComponentModel;
 
-public class NestedContainer : Container, T2, T, T2
+public class NestedContainer : Container, IEquatable<T>, T, IEquatable<T>
 {
 	private class CharDescriptor
 	{
@@ -15,12 +15,10 @@ public class NestedContainer : Container, T2, T, T2
 
 	}
 
-	[CompilerGenerated]
 	private readonly IComponent <Owner>k__BackingField; //Field offset: 0x40
 
 	public IComponent Owner
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
 	}
 
@@ -35,7 +33,6 @@ public class NestedContainer : Container, T2, T, T2
 
 	protected override void Dispose(bool disposing) { }
 
-	[CompilerGenerated]
 	public IComponent get_Owner() { }
 
 	protected virtual string get_OwnerName() { }

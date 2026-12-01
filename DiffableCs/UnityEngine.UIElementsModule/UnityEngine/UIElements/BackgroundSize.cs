@@ -4,29 +4,23 @@ public struct BackgroundSize : T
 {
 	private class YProperty
 	{
-		[CompilerGenerated]
 		private readonly string <Name>k__BackingField; //Field offset: 0x18
-		[CompilerGenerated]
 		private readonly bool <IsReadOnly>k__BackingField; //Field offset: 0x20
 
 		public override bool IsReadOnly
 		{
-			[CompilerGenerated]
 			 get { } //Length: 8
 		}
 
 		public override string Name
 		{
-			[CompilerGenerated]
 			 get { } //Length: 8
 		}
 
 		public YProperty() { }
 
-		[CompilerGenerated]
 		public override bool get_IsReadOnly() { }
 
-		[CompilerGenerated]
 		public override string get_Name() { }
 
 		public override Length GetValue(ref BackgroundSize container) { }
@@ -35,11 +29,8 @@ public struct BackgroundSize : T
 
 	}
 
-	[SerializeField]
 	private BackgroundSizeType m_SizeType; //Field offset: 0x0
-	[SerializeField]
 	private Length m_X; //Field offset: 0x4
-	[SerializeField]
 	private Length m_Y; //Field offset: 0xC
 
 	public BackgroundSizeType sizeType

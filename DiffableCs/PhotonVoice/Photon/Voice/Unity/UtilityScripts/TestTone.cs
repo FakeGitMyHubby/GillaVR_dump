@@ -1,9 +1,8 @@
 namespace Photon.Voice.Unity.UtilityScripts;
 
-[RequireComponent(typeof(Recorder))]
 public class TestTone : MonoBehaviour
 {
-	private class OutgoingStreamSaverShort : IEquatable<T>, T
+	private class OutgoingStreamSaverShort : T, PlayFabRequestEvent<JoinLobbyAsServerRequest>
 	{
 		private WaveWriter wavWriter; //Field offset: 0x10
 

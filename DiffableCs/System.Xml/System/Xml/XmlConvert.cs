@@ -89,7 +89,6 @@ public class XmlConvert
 
 	public static DateTime ToDateTime(string s, XmlDateTimeSerializationMode dateTimeOption) { }
 
-	[Obsolete("Use XmlConvert.ToDateTime() that takes in XmlDateTimeSerializationMode")]
 	public static DateTime ToDateTime(string s) { }
 
 	public static DateTimeOffset ToDateTimeOffset(string s) { }
@@ -108,7 +107,6 @@ public class XmlConvert
 
 	internal static decimal ToInteger(string s) { }
 
-	[CLSCompliant(False)]
 	public static sbyte ToSByte(string s) { }
 
 	public static float ToSingle(string s) { }
@@ -117,7 +115,6 @@ public class XmlConvert
 
 	public static string ToString(bool value) { }
 
-	[CLSCompliant(False)]
 	public static string ToString(sbyte value) { }
 
 	public static string ToString(char value) { }
@@ -130,14 +127,12 @@ public class XmlConvert
 
 	public static string ToString(TimeSpan value) { }
 
-	[CLSCompliant(False)]
 	public static string ToString(ushort value) { }
 
 	public static string ToString(DateTime value, XmlDateTimeSerializationMode dateTimeOption) { }
 
 	public static string ToString(byte value) { }
 
-	[CLSCompliant(False)]
 	public static string ToString(ulong value) { }
 
 	public static string ToString(Guid value) { }
@@ -150,18 +145,14 @@ public class XmlConvert
 
 	public static string ToString(long value) { }
 
-	[CLSCompliant(False)]
 	public static string ToString(uint value) { }
 
 	public static TimeSpan ToTimeSpan(string s) { }
 
-	[CLSCompliant(False)]
 	public static ushort ToUInt16(string s) { }
 
-	[CLSCompliant(False)]
 	public static uint ToUInt32(string s) { }
 
-	[CLSCompliant(False)]
 	public static ulong ToUInt64(string s) { }
 
 	internal static Uri ToUri(string s) { }

@@ -1,6 +1,5 @@
 namespace UnityEngine.UIElements;
 
-[AttributeUsage(4, Inherited = False)]
 public class UxmlElementAttribute : Attribute
 {
 	public readonly string name; //Field offset: 0x10

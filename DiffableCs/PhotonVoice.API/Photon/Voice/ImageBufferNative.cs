@@ -2,14 +2,12 @@ namespace Photon.Voice;
 
 public class ImageBufferNative
 {
-	[DefaultMember("Item")]
 	public struct StrideSet
 	{
 		private int stride0; //Field offset: 0x0
 		private int stride1; //Field offset: 0x4
 		private int stride2; //Field offset: 0x8
 		private int stride3; //Field offset: 0xC
-		[CompilerGenerated]
 		private int <Length>k__BackingField; //Field offset: 0x10
 
 		public int Item
@@ -20,10 +18,7 @@ public class ImageBufferNative
 
 		public int Length
 		{
-			[CompilerGenerated]
-			[IsReadOnly]
 			 get { } //Length: 8
-			[CompilerGenerated]
 			private set { } //Length: 8
 		}
 
@@ -31,13 +26,10 @@ public class ImageBufferNative
 
 		public int get_Item(int key) { }
 
-		[CompilerGenerated]
-		[IsReadOnly]
 		public int get_Length() { }
 
 		public void set_Item(int key, int value) { }
 
-		[CompilerGenerated]
 		private void set_Length(int value) { }
 
 	}

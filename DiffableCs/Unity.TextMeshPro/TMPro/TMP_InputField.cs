@@ -1,10 +1,7 @@
 namespace TMPro;
 
-[AddComponentMenu("UI (Canvas)/TextMeshPro - Input Field", 11)]
-[TMPHelpURL("index")]
-public class TMP_InputField : Selectable, T, Func<T, T, int>, T, Func<T, T, int>, T, Func<T, T, int>, T, Func<T, T, bool>, T, Func<T, T, bool>, T
+public class TMP_InputField : Selectable, List<int>, T, List<int>, T, List<long>, T, List<nint>, T, List<IntegratedSubsystemDescriptor>, T, List<ItemInstance>
 {
-	[CompilerGenerated]
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
@@ -33,8 +30,7 @@ public class TMP_InputField : Selectable, T, Func<T, T, int>, T, Func<T, T, int>
 
 	}
 
-	[CompilerGenerated]
-	private sealed class <CaretBlink>d__295 : T, Func<Vector2, Vector3>, T
+	private sealed class <CaretBlink>d__295 : List<InsightsPerformanceLevel>, T, List<Instruction>
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -42,31 +38,24 @@ public class TMP_InputField : Selectable, T, Func<T, T, int>, T, Func<T, T, int>
 
 		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
-			[DebuggerHidden]
 			 get { } //Length: 8
 		}
 
 		private object System.Collections.IEnumerator.Current
 		{
-			[DebuggerHidden]
 			 get { } //Length: 8
 		}
 
-		[DebuggerHidden]
 		public <CaretBlink>d__295(int <>1__state) { }
 
 		private bool MoveNext() { }
 
-		[DebuggerHidden]
 		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
-		[DebuggerHidden]
 		private object System.Collections.IEnumerator.get_Current() { }
 
-		[DebuggerHidden]
 		private void System.Collections.IEnumerator.Reset() { }
 
-		[DebuggerHidden]
 		private void System.IDisposable.Dispose() { }
 
 	}
@@ -175,84 +164,46 @@ public class TMP_InputField : Selectable, T, Func<T, T, int>, T, Func<T, T, int>
 	private static bool s_IsQuestDevice; //Field offset: 0x9
 	protected TouchScreenKeyboard m_SoftKeyboard; //Field offset: 0x100
 	protected RectTransform m_RectTransform; //Field offset: 0x108
-	[SerializeField]
 	protected RectTransform m_TextViewport; //Field offset: 0x110
 	protected RectMask2D m_TextComponentRectMask; //Field offset: 0x118
 	protected RectMask2D m_TextViewportRectMask; //Field offset: 0x120
-	[SerializeField]
 	protected TMP_Text m_TextComponent; //Field offset: 0x128
 	protected RectTransform m_TextComponentRectTransform; //Field offset: 0x130
-	[SerializeField]
 	protected Graphic m_Placeholder; //Field offset: 0x138
-	[SerializeField]
 	protected Scrollbar m_VerticalScrollbar; //Field offset: 0x140
-	[SerializeField]
 	protected TMP_ScrollbarEventHandler m_VerticalScrollbarEventHandler; //Field offset: 0x148
 	private bool m_IsDrivenByLayoutComponents; //Field offset: 0x150
-	[SerializeField]
 	private LayoutGroup m_LayoutGroup; //Field offset: 0x158
 	private IScrollHandler m_IScrollHandlerParent; //Field offset: 0x160
 	private float m_ScrollPosition; //Field offset: 0x168
-	[SerializeField]
 	protected float m_ScrollSensitivity; //Field offset: 0x16C
-	[SerializeField]
 	private ContentType m_ContentType; //Field offset: 0x170
-	[SerializeField]
 	private InputType m_InputType; //Field offset: 0x174
-	[SerializeField]
 	private char m_AsteriskChar; //Field offset: 0x178
-	[SerializeField]
 	private TouchScreenKeyboardType m_KeyboardType; //Field offset: 0x17C
-	[SerializeField]
 	private LineType m_LineType; //Field offset: 0x180
-	[SerializeField]
 	private bool m_HideMobileInput; //Field offset: 0x184
-	[SerializeField]
 	private bool m_HideSoftKeyboard; //Field offset: 0x185
-	[SerializeField]
 	private CharacterValidation m_CharacterValidation; //Field offset: 0x188
-	[SerializeField]
 	private string m_RegexValue; //Field offset: 0x190
-	[SerializeField]
 	private float m_GlobalPointSize; //Field offset: 0x198
-	[SerializeField]
 	private int m_CharacterLimit; //Field offset: 0x19C
-	[SerializeField]
 	private SubmitEvent m_OnEndEdit; //Field offset: 0x1A0
-	[SerializeField]
 	private SubmitEvent m_OnSubmit; //Field offset: 0x1A8
-	[SerializeField]
 	private SelectionEvent m_OnSelect; //Field offset: 0x1B0
-	[SerializeField]
 	private SelectionEvent m_OnDeselect; //Field offset: 0x1B8
-	[SerializeField]
 	private TextSelectionEvent m_OnTextSelection; //Field offset: 0x1C0
-	[SerializeField]
 	private TextSelectionEvent m_OnEndTextSelection; //Field offset: 0x1C8
-	[SerializeField]
 	private OnChangeEvent m_OnValueChanged; //Field offset: 0x1D0
-	[SerializeField]
 	private TouchScreenKeyboardEvent m_OnTouchScreenKeyboardStatusChanged; //Field offset: 0x1D8
-	[SerializeField]
 	private OnValidateInput m_OnValidateInput; //Field offset: 0x1E0
-	[SerializeField]
 	private Color m_CaretColor; //Field offset: 0x1E8
-	[SerializeField]
 	private bool m_CustomCaretColor; //Field offset: 0x1F8
-	[SerializeField]
 	private Color m_SelectionColor; //Field offset: 0x1FC
-	[SerializeField]
-	[TextArea(5, 10)]
 	protected string m_Text; //Field offset: 0x210
-	[Range(0, 4)]
-	[SerializeField]
 	private float m_CaretBlinkRate; //Field offset: 0x218
-	[Range(1, 5)]
-	[SerializeField]
 	private int m_CaretWidth; //Field offset: 0x21C
-	[SerializeField]
 	private bool m_ReadOnly; //Field offset: 0x220
-	[SerializeField]
 	private bool m_RichText; //Field offset: 0x221
 	protected int m_StringPosition; //Field offset: 0x224
 	protected int m_StringSelectPosition; //Field offset: 0x228
@@ -286,29 +237,20 @@ public class TMP_InputField : Selectable, T, Func<T, T, int>, T, Func<T, T, int>
 	private bool m_IsCompositionActive; //Field offset: 0x2A9
 	private bool m_ShouldUpdateIMEWindowPosition; //Field offset: 0x2AA
 	private int m_PreviousIMEInsertionLine; //Field offset: 0x2AC
-	[SerializeField]
 	protected TMP_FontAsset m_GlobalFontAsset; //Field offset: 0x2B0
-	[SerializeField]
 	protected bool m_OnFocusSelectAll; //Field offset: 0x2B8
 	protected bool m_isSelectAll; //Field offset: 0x2B9
-	[SerializeField]
 	protected bool m_ResetOnDeActivation; //Field offset: 0x2BA
 	private bool m_SelectionStillActive; //Field offset: 0x2BB
 	private bool m_ReleaseSelection; //Field offset: 0x2BC
 	private KeyCode m_LastKeyCode; //Field offset: 0x2C0
 	private GameObject m_PreviouslySelectedObject; //Field offset: 0x2C8
-	[SerializeField]
 	private bool m_KeepTextSelectionVisible; //Field offset: 0x2D0
-	[SerializeField]
 	private bool m_RestoreOriginalTextOnEscape; //Field offset: 0x2D1
-	[SerializeField]
 	protected bool m_isRichTextEditingAllowed; //Field offset: 0x2D2
-	[SerializeField]
 	protected int m_LineLimit; //Field offset: 0x2D4
 	public bool isAlert; //Field offset: 0x2D8
-	[SerializeField]
 	protected TMP_InputValidator m_InputValidator; //Field offset: 0x2E0
-	[SerializeField]
 	private bool m_ShouldActivateOnSelect; //Field offset: 0x2E8
 	private bool m_isSelected; //Field offset: 0x2E9
 	private bool m_IsStringPositionDirty; //Field offset: 0x2EA
@@ -735,7 +677,6 @@ public class TMP_InputField : Selectable, T, Func<T, T, int>, T, Func<T, T, int>
 
 	public virtual void CalculateLayoutInputVertical() { }
 
-	[IteratorStateMachine(typeof(<CaretBlink>d__295))]
 	private IEnumerator CaretBlink() { }
 
 	private int ClampArrayIndex(int index) { }
@@ -942,7 +883,6 @@ public class TMP_InputField : Selectable, T, Func<T, T, int>, T, Func<T, T, int>
 
 	private bool MayDrag(PointerEventData eventData) { }
 
-	[IteratorStateMachine(typeof(<MouseDragOutsideRect>d__316))]
 	private IEnumerator MouseDragOutsideRect(PointerEventData eventData) { }
 
 	private void MoveDown(bool shift) { }

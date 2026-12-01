@@ -1,6 +1,6 @@
 namespace UnityEngine.ProBuilder;
 
-public struct Edge : T
+public struct Edge : List<ScheduledItem>
 {
 	public static readonly Edge Empty; //Field offset: 0x0
 	public int a; //Field offset: 0x0

@@ -1,7 +1,5 @@
 namespace UnityEngine.UIElements;
 
-[NativeContainer]
-[NativeContainerIsReadOnly]
 public struct TempMeshAllocator
 {
 	private GCHandle m_Handle; //Field offset: 0x0

@@ -1,9 +1,8 @@
 namespace UnityEngine.Rendering;
 
-public abstract class VolumeParameter : TResult
+public abstract class VolumeParameter : T
 {
 	public const string k_DebuggerDisplay = null; //Field offset: 0x0
-	[SerializeField]
 	protected bool m_OverrideState; //Field offset: 0x10
 
 	public virtual bool overrideState

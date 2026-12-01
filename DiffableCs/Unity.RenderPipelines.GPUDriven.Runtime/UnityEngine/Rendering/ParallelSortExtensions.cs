@@ -1,6 +1,5 @@
 namespace UnityEngine.Rendering;
 
-[Extension]
 internal static class ParallelSortExtensions
 {
 	private struct FreeBitsChunk
@@ -18,30 +17,15 @@ internal static class ParallelSortExtensions
 		ULong = null,
 	}
 
-	[BurstCompile(DisableSafetyChecks = True, OptimizeFor = 1)]
-	internal struct RadixSortBatchPrefixSumJob`1 : T
+	internal struct RadixSortBatchPrefixSumJob`1 : List<XmlSchemaObjectEntry>
 	{
-		[ReadOnly]
 		public int radix; //Field offset: 0x0
-		[ReadOnly]
 		public int jobsCount; //Field offset: 0x0
-		[ReadOnly]
 		public int signBitRadixIndex; //Field offset: 0x0
-		[NativeDisableContainerSafetyRestriction]
-		[NoAlias]
-		[ReadOnly]
 		public NativeArray<T> array; //Field offset: 0x0
-		[NativeDisableContainerSafetyRestriction]
-		[NoAlias]
 		public NativeArray<int> counter; //Field offset: 0x0
-		[NativeDisableContainerSafetyRestriction]
-		[NoAlias]
 		public NativeArray<int> indicesSum; //Field offset: 0x0
-		[NativeDisableContainerSafetyRestriction]
-		[NoAlias]
 		public NativeArray<int> buckets; //Field offset: 0x0
-		[NativeDisableContainerSafetyRestriction]
-		[NoAlias]
 		public NativeArray<int> indices; //Field offset: 0x0
 
 		private static int AtomicIncrement(NativeArray<int> counter) { }
@@ -52,37 +36,22 @@ internal static class ParallelSortExtensions
 
 	}
 
-	[BurstCompile(DisableSafetyChecks = True, OptimizeFor = 1)]
-	internal struct RadixSortBucketCountJob`1 : IEnumerable<T>
+	internal struct RadixSortBucketCountJob`1 : T
 	{
-		[ReadOnly]
 		public int radix; //Field offset: 0x0
-		[ReadOnly]
 		public int batchSize; //Field offset: 0x0
-		[ReadOnly]
 		public ParallelSortValueType valueType; //Field offset: 0x0
-		[NativeDisableContainerSafetyRestriction]
-		[NoAlias]
-		[ReadOnly]
 		public NativeArray<T> array; //Field offset: 0x0
-		[NativeDisableContainerSafetyRestriction]
-		[NoAlias]
 		public NativeArray<int> buckets; //Field offset: 0x0
 
 		public void Execute(int index) { }
 
 	}
 
-	[BurstCompile(DisableSafetyChecks = True, OptimizeFor = 1)]
-	internal struct RadixSortPrefixSumJob : IEnumerable<T>
+	internal struct RadixSortPrefixSumJob : T
 	{
-		[ReadOnly]
 		public int jobsCount; //Field offset: 0x0
-		[NativeDisableContainerSafetyRestriction]
-		[NoAlias]
 		public NativeArray<int> indicesSum; //Field offset: 0x8
-		[NativeDisableContainerSafetyRestriction]
-		[NoAlias]
 		public NativeArray<int> indices; //Field offset: 0x18
 
 		public void Execute(int index) { }
@@ -96,7 +65,6 @@ internal static class ParallelSortExtensions
 
 	private static int GetBucketIndex(ulong value, int radix) { }
 
-	[Extension]
 	internal static JobHandle ParallelSort(NativeArray<T> array) { }
 
 	private static void Swap(ref NativeArray<T> a, ref NativeArray<T> b) { }

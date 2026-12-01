@@ -2,22 +2,20 @@ namespace System.Runtime.CompilerServices;
 
 public static class FormattableStringFactory
 {
-	[IsReadOnly]
-	public struct ConfiguredValueTaskAwaiter : T, T
+	public struct ConfiguredValueTaskAwaiter : IElementReaderWriter<T>, T
 	{
-		private readonly ValueTask<TResult> _value; //Field offset: 0x0
+		private readonly ValueTask<TStateMachine> _value; //Field offset: 0x0
 
 		public bool IsCompleted
 		{
 			 get { } //Length: 56
 		}
 
-		internal ConfiguredValueTaskAwaiter(ValueTask<TResult> value) { }
+		internal ConfiguredValueTaskAwaiter(ValueTask<TStateMachine> value) { }
 
 		public bool get_IsCompleted() { }
 
-		[StackTraceHidden]
-		public TResult GetResult() { }
+		public TStateMachine GetResult() { }
 
 		public void OnCompleted(Action continuation) { }
 

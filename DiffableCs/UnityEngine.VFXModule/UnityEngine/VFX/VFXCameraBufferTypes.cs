@@ -1,6 +1,5 @@
 namespace UnityEngine.VFX;
 
-[Flags]
 public enum VFXCameraBufferTypes : int
 {
 	None = null,

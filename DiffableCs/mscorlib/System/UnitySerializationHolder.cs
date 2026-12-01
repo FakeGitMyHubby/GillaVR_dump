@@ -1,6 +1,6 @@
 namespace System;
 
-internal class UnitySerializationHolder : TEnum, T
+internal class UnitySerializationHolder : IComparer<U>, T
 {
 	private Type[] m_instantiation; //Field offset: 0x10
 	private int[] m_elementTypes; //Field offset: 0x18

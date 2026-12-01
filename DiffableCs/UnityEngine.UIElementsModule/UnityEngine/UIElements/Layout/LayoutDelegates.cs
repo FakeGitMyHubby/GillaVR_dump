@@ -11,10 +11,8 @@ internal static class LayoutDelegates
 
 	private static LayoutDelegates() { }
 
-	[MonoPInvokeCallback(typeof(InvokeBaselineFunctionDelegate))]
 	private static float InvokeBaselineFunction(ref LayoutNode node, float width, float height) { }
 
-	[MonoPInvokeCallback(typeof(InvokeMeasureFunctionDelegate))]
 	private static void InvokeMeasureFunction(ref LayoutNode node, float width, LayoutMeasureMode widthMode, float height, LayoutMeasureMode heightMode, ref nint exception, out LayoutSize result) { }
 
 }

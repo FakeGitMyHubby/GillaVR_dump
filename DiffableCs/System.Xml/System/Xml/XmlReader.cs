@@ -1,9 +1,6 @@
 namespace System.Xml;
 
-[DebuggerDisplay("{debuggerDisplayProxy}")]
-[DebuggerDisplay("{debuggerDisplayProxy}")]
-[DefaultMember("Item")]
-public abstract class XmlReader : Action<CreateDraftItemResponse>
+public abstract class XmlReader : T
 {
 	private static uint IsTextualNodeBitmap; //Field offset: 0x0
 	private static uint CanReadContentAsBitmap; //Field offset: 0x4
@@ -310,7 +307,6 @@ public abstract class XmlReader : Action<CreateDraftItemResponse>
 
 	public virtual string ReadElementContentAsString() { }
 
-	[EditorBrowsable(1)]
 	public virtual string ReadElementString() { }
 
 	public virtual void ReadEndElement() { }
@@ -319,7 +315,6 @@ public abstract class XmlReader : Action<CreateDraftItemResponse>
 
 	public virtual void ReadStartElement() { }
 
-	[EditorBrowsable(1)]
 	public virtual string ReadString() { }
 
 	public virtual int ReadValueChunk(char[] buffer, int index, int count) { }

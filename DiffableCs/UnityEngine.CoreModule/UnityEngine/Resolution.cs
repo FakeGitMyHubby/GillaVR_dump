@@ -1,6 +1,5 @@
 namespace UnityEngine;
 
-[RequiredByNativeCode]
 public struct Resolution
 {
 	private int m_Width; //Field offset: 0x0

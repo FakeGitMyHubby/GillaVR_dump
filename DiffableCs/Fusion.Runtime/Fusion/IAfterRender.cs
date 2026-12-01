@@ -1,6 +1,6 @@
 namespace Fusion;
 
-public interface IAfterRender : T
+public interface IAfterRender : IPropertyAccept<BackgroundRepeat>
 {
 
 	public void AfterRender() { }

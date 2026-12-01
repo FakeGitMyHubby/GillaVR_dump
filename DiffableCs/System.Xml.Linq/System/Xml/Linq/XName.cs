@@ -1,6 +1,6 @@
 namespace System.Xml.Linq;
 
-public sealed class XName : T, IEquatable<TKey>
+public sealed class XName : PlayFabRequestEvent<LoginWithGoogleAccountRequest>, T
 {
 	private XNamespace _ns; //Field offset: 0x10
 	private string _localName; //Field offset: 0x18
@@ -41,7 +41,6 @@ public sealed class XName : T, IEquatable<TKey>
 
 	public static bool op_Equality(XName left, XName right) { }
 
-	[CLSCompliant(False)]
 	public static XName op_Implicit(string expandedName) { }
 
 	private bool System.IEquatable<System.Xml.Linq.XName>.Equals(XName other) { }

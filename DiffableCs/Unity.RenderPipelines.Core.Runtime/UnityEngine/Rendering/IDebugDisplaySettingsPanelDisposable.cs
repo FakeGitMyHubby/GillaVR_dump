@@ -1,6 +1,6 @@
 namespace UnityEngine.Rendering;
 
-public interface IDebugDisplaySettingsPanelDisposable : T8, T
+public interface IDebugDisplaySettingsPanelDisposable : T, IEquatable<U>
 {
 
 }

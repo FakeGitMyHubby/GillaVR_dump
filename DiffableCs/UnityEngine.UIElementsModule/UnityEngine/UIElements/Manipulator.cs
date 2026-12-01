@@ -1,6 +1,6 @@
 namespace UnityEngine.UIElements;
 
-public abstract class Manipulator : T2
+public abstract class Manipulator : IEnumerator<TResult>
 {
 	private VisualElement m_Target; //Field offset: 0x10
 

@@ -1,7 +1,6 @@
 namespace TMPro;
 
-[TMPHelpURL("index")]
-public class TMP_ScrollbarEventHandler : MonoBehaviour, Func<TInstance, IAsyncResult, TResult>, T, Func<List<FilterFunction>, List<FilterFunction>, bool>, T
+public class TMP_ScrollbarEventHandler : MonoBehaviour, T, List<JToken>, T, List<JsonProperty>
 {
 	public bool isSelected; //Field offset: 0x20
 

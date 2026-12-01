@@ -1,24 +1,19 @@
 namespace UnityEngine.InputSystem.LowLevel;
 
-public struct QueryPairedUserAccountCommand : T
+public struct QueryPairedUserAccountCommand : IEventWithResult<LckResult<uint>>
 {
-	[CompilerGenerated]
-	[UnsafeValueType]
 	public struct <idBuffer>e__FixedBuffer
 	{
 		public byte FixedElementField; //Field offset: 0x0
 
 	}
 
-	[CompilerGenerated]
-	[UnsafeValueType]
 	public struct <nameBuffer>e__FixedBuffer
 	{
 		public byte FixedElementField; //Field offset: 0x0
 
 	}
 
-	[Flags]
 	public enum Result : long
 	{
 		DevicePairedToUserAccount = null,
@@ -32,9 +27,7 @@ public struct QueryPairedUserAccountCommand : T
 	internal const int kSize = null; //Field offset: 0x0
 	public InputDeviceCommand baseCommand; //Field offset: 0x0
 	public ulong handle; //Field offset: 0x8
-	[FixedBuffer(typeof(byte), 512)]
 	internal <nameBuffer>e__FixedBuffer nameBuffer; //Field offset: 0x10
-	[FixedBuffer(typeof(byte), 512)]
 	internal <idBuffer>e__FixedBuffer idBuffer; //Field offset: 0x210
 
 	public string id

@@ -1,6 +1,6 @@
 namespace Mono.Security.Cryptography;
 
-public class ARC4Managed : RC4, IEnumerator<Material>, T
+public class ARC4Managed : RC4, T, PlayFabRequestEvent<ConsumePSNEntitlementsRequest>
 {
 	private byte[] key; //Field offset: 0x48
 	private byte[] state; //Field offset: 0x50

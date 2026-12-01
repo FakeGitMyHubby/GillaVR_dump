@@ -1,22 +1,16 @@
 namespace System.Dynamic.Utils;
 
-[Extension]
 internal static class CollectionExtensions
 {
 
-	[Extension]
-	public static TrueReadOnlyCollection<T> AddFirst(ReadOnlyCollection<T> list, T item) { }
+	public static TrueReadOnlyCollection<TKey> AddFirst(ReadOnlyCollection<TKey> list, TKey item) { }
 
-	[Extension]
-	public static T[] AddLast(T[] array, T item) { }
+	public static TValue[] AddLast(TValue[] array, TValue item) { }
 
-	[Extension]
 	public static T[] RemoveFirst(T[] array) { }
 
-	[Extension]
 	public static T[] RemoveLast(T[] array) { }
 
-	[Extension]
 	public static ReadOnlyCollection<T> ToReadOnly(IEnumerable<T> enumerable) { }
 
 }

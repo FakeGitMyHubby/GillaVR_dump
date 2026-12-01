@@ -1,6 +1,6 @@
 namespace UnityEngine.Rendering;
 
-internal struct GPUComponentJaggedUpdate : IEnumerable<T>
+internal struct GPUComponentJaggedUpdate : T
 {
 	private JaggedSpan<byte> m_Data; //Field offset: 0x0
 	private GPUComponent m_Component; //Field offset: 0x20

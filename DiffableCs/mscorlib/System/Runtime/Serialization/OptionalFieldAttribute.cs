@@ -1,7 +1,5 @@
 namespace System.Runtime.Serialization;
 
-[AttributeUsage(256, Inherited = False)]
-[ComVisible(True)]
 public sealed class OptionalFieldAttribute : Attribute
 {
 	private int versionAdded; //Field offset: 0x10

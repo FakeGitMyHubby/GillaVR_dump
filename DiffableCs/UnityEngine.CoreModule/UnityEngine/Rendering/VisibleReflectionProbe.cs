@@ -1,7 +1,6 @@
 namespace UnityEngine.Rendering;
 
-[UsedByNativeCode]
-public struct VisibleReflectionProbe : AlignOfHelper<UnsafeList<GeoPoolEntrySlot>>
+public struct VisibleReflectionProbe : T
 {
 	private Bounds m_Bounds; //Field offset: 0x0
 	private Matrix4x4 m_LocalToWorldMatrix; //Field offset: 0x18

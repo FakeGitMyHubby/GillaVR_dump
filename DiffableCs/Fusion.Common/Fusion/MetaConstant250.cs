@@ -1,7 +1,6 @@
 namespace Fusion;
 
-[IsReadOnly]
-public struct MetaConstant250 : T
+public struct MetaConstant250 : Nullable<ParameterOverride>
 {
 
 	public int ExpectedSize

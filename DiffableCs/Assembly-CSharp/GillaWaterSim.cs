@@ -2,66 +2,17 @@
 
 public class GillaWaterSim : MonoBehaviour
 {
-	[CompilerGenerated]
-	private sealed class <Prefabs>d__59 : T, T, T, T, T
+	private sealed class <>c__DisplayClass43_0
 	{
-		private int <>1__state; //Field offset: 0x10
-		private GameObject <>2__current; //Field offset: 0x18
-		private int <>l__initialThreadId; //Field offset: 0x20
-		private GillaSpawnables <spawnables>5__2; //Field offset: 0x28
-		private Entry[] <>7__wrap2; //Field offset: 0x30
-		private int <>7__wrap3; //Field offset: 0x38
-		private Entry[] <>7__wrap4; //Field offset: 0x40
-		private MonsterDirector[] <>7__wrap5; //Field offset: 0x48
-		private Spawn[] <>7__wrap6; //Field offset: 0x50
-		private int <>7__wrap7; //Field offset: 0x58
-		private GillaItemDirector[] <>7__wrap8; //Field offset: 0x60
-		private Kind[] <>7__wrap9; //Field offset: 0x68
-		private GillaSplashDirector[] <>7__wrap10; //Field offset: 0x70
-		private NetworkBootstrap[] <>7__wrap11; //Field offset: 0x78
+		public int player; //Field offset: 0x10
 
-		private GameObject System.Collections.Generic.IEnumerator<UnityEngine.GameObject>.Current
-		{
-			[DebuggerHidden]
-			 get { } //Length: 8
-		}
+		public <>c__DisplayClass43_0() { }
 
-		private object System.Collections.IEnumerator.Current
-		{
-			[DebuggerHidden]
-			 get { } //Length: 8
-		}
-
-		[DebuggerHidden]
-		public <Prefabs>d__59(int <>1__state) { }
-
-		private bool MoveNext() { }
-
-		[DebuggerHidden]
-		private IEnumerator<GameObject> System.Collections.Generic.IEnumerable<UnityEngine.GameObject>.GetEnumerator() { }
-
-		[DebuggerHidden]
-		private GameObject System.Collections.Generic.IEnumerator<UnityEngine.GameObject>.get_Current() { }
-
-		[DebuggerHidden]
-		private IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
-
-		[DebuggerHidden]
-		private object System.Collections.IEnumerator.get_Current() { }
-
-		[DebuggerHidden]
-		private void System.Collections.IEnumerator.Reset() { }
-
-		[DebuggerHidden]
-		private void System.IDisposable.Dispose() { }
+		internal bool <RPC_Burst>b__0(NetworkApe a) { }
 
 	}
 
-	private static GillaWaterSim instance; //Field offset: 0x0
-	public const int Size = null; //Field offset: 0x0
-	public const float Cell = null; //Field offset: 0x0
-	private const float StepEvery = null; //Field offset: 0x0
-	private const int MaxDrops = null; //Field offset: 0x0
+	private static GillaWaterSim running; //Field offset: 0x0
 	private static readonly List<Vector4> pending; //Field offset: 0x8
 	private static readonly Vector4[] drops; //Field offset: 0x10
 	private static readonly int WaveTex; //Field offset: 0x18
@@ -76,29 +27,35 @@ public class GillaWaterSim : MonoBehaviour
 	private static readonly int DropCount; //Field offset: 0x3C
 	private static readonly int Drops; //Field offset: 0x40
 	public Shader simShader; //Field offset: 0x20
-	[Tooltip("How quick the waves spread (2 m/s or so at 0.22).")]
-	public float spread; //Field offset: 0x28
-	[Tooltip("How much of its speed and its height a wave keeps each step.")]
-	public float damp; //Field offset: 0x2C
-	[Tooltip("How much of its speed and its height a wave keeps each step.")]
-	public float keep; //Field offset: 0x30
-	private RenderTexture front; //Field offset: 0x38
-	private RenderTexture back; //Field offset: 0x40
-	private Material mat; //Field offset: 0x48
-	private int cornerX; //Field offset: 0x50
-	private int cornerZ; //Field offset: 0x54
-	private bool placed; //Field offset: 0x58
-	private bool broken; //Field offset: 0x59
-	private float budget; //Field offset: 0x5C
+	public GillaCaveWater cave; //Field offset: 0x28
+	public float spread; //Field offset: 0x30
+	public float damp; //Field offset: 0x34
+	public float keep; //Field offset: 0x38
+	private RenderTexture front; //Field offset: 0x40
+	private RenderTexture back; //Field offset: 0x48
+	private Material mat; //Field offset: 0x50
+	private int cornerX; //Field offset: 0x58
+	private int cornerZ; //Field offset: 0x5C
+	private bool placed; //Field offset: 0x60
+	private bool broken; //Field offset: 0x61
+	private float budget; //Field offset: 0x64
+
+	public static bool Running
+	{
+		 get { } //Length: 140
+	}
 
 	private static GillaWaterSim() { }
 
 	public GillaWaterSim() { }
 
-	[CompilerGenerated]
-	internal static RenderTexture <Ready>g__Make|34_0(string name, ref <>c__DisplayClass34_0 unnamed_param_1) { }
+	internal static RenderTexture <Ready>g__Make|38_0(string name, ref <>c__DisplayClass38_0 unnamed_param_1) { }
 
 	public static void Drop(Vector3 at, float strength) { }
+
+	private static void Forget() { }
+
+	public static bool get_Running() { }
 
 	private void LateUpdate() { }
 
@@ -106,11 +63,11 @@ public class GillaWaterSim : MonoBehaviour
 
 	private void OnDisable() { }
 
-	private void OnEnable() { }
-
 	private bool Ready() { }
 
-	private void Step(GillaSplashPool pool, int x, int z) { }
+	private void Step(Texture solid, Vector4 solidRect, int x, int z) { }
+
+	private void Stop() { }
 
 }
 

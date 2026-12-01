@@ -1,11 +1,7 @@
 namespace UnityEngine.UI;
 
-[AddComponentMenu("UI (Canvas)/Legacy/Dropdown", 102)]
-[RequireComponent(typeof(RectTransform))]
-[UGUIHelpURL("Dropdown")]
-public class Dropdown : Selectable, IEnumerable<TResult>, T, IEnumerable<TResult2>, T
+public class Dropdown : Selectable, T, LocalVoiceFramed<T>, T, Lookup<TKey, TElement>
 {
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass63_0
 	{
 		public DropdownItem item; //Field offset: 0x10
@@ -24,15 +20,11 @@ public class Dropdown : Selectable, IEnumerable<TResult>, T, IEnumerable<TResult
 
 	}
 
-	protected internal class DropdownItem : MonoBehaviour, IEnumerable<TResult>, T, IEnumerable<TResult>
+	protected internal class DropdownItem : MonoBehaviour, T, LocalVoiceAudio<short>, T
 	{
-		[SerializeField]
 		private Text m_Text; //Field offset: 0x20
-		[SerializeField]
 		private Image m_Image; //Field offset: 0x28
-		[SerializeField]
 		private RectTransform m_RectTransform; //Field offset: 0x30
-		[SerializeField]
 		private Toggle m_Toggle; //Field offset: 0x38
 
 		public Image image
@@ -85,9 +77,7 @@ public class Dropdown : Selectable, IEnumerable<TResult>, T, IEnumerable<TResult
 
 	public class OptionData
 	{
-		[SerializeField]
 		private string m_Text; //Field offset: 0x10
-		[SerializeField]
 		private Sprite m_Image; //Field offset: 0x18
 
 		public Sprite image
@@ -122,7 +112,6 @@ public class Dropdown : Selectable, IEnumerable<TResult>, T, IEnumerable<TResult
 
 	public class OptionDataList
 	{
-		[SerializeField]
 		private List<OptionData> m_Options; //Field offset: 0x10
 
 		public List<OptionData> options
@@ -153,27 +142,14 @@ public class Dropdown : Selectable, IEnumerable<TResult>, T, IEnumerable<TResult
 
 	private const int kHighSortingLayer = null; //Field offset: 0x0
 	private static OptionData s_NoOptionData; //Field offset: 0x0
-	[SerializeField]
 	private RectTransform m_Template; //Field offset: 0x100
-	[SerializeField]
 	private Text m_CaptionText; //Field offset: 0x108
-	[SerializeField]
 	private Image m_CaptionImage; //Field offset: 0x110
-	[SerializeField]
-	[Space]
 	private Text m_ItemText; //Field offset: 0x118
-	[SerializeField]
 	private Image m_ItemImage; //Field offset: 0x120
-	[SerializeField]
-	[Space]
 	private int m_Value; //Field offset: 0x128
-	[SerializeField]
-	[Space]
 	private OptionDataList m_Options; //Field offset: 0x130
-	[SerializeField]
-	[Space]
 	private DropdownEvent m_OnValueChanged; //Field offset: 0x138
-	[SerializeField]
 	private float m_AlphaFadeSpeed; //Field offset: 0x140
 	private GameObject m_Dropdown; //Field offset: 0x148
 	private GameObject m_Blocker; //Field offset: 0x150
@@ -261,7 +237,6 @@ public class Dropdown : Selectable, IEnumerable<TResult>, T, IEnumerable<TResult
 
 	protected virtual DropdownItem CreateItem(DropdownItem itemTemplate) { }
 
-	[IteratorStateMachine(typeof(<DelayedDestroyDropdownList>d__75))]
 	private IEnumerator DelayedDestroyDropdownList(float delay) { }
 
 	protected virtual void DestroyBlocker(GameObject blocker) { }

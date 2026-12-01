@@ -1,11 +1,7 @@
 namespace UnityEngine.Rendering.RenderGraphModule.Util;
 
-[Category("Resources/Render Graph Helper Function Resources")]
-[HideInInspector]
-[SupportedOnRenderPipeline(new IL2CPP_TYPE_IL2CPP_TYPE_INDEX[] {})]
-internal class RenderGraphUtilsResources : T9, T
+internal class RenderGraphUtilsResources : T, IEquatable<AnimationClipPlayable>
 {
-	[CompilerGenerated]
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
@@ -25,11 +21,7 @@ internal class RenderGraphUtilsResources : T9, T
 
 	}
 
-	[HideInInspector]
-	[SerializeField]
 	private Version m_Version; //Field offset: 0x10
-	[ResourcePath("Shaders/CoreCopy.shader", 0)]
-	[SerializeField]
 	internal Shader m_CoreCopyPS; //Field offset: 0x18
 
 	public Shader coreCopyPS

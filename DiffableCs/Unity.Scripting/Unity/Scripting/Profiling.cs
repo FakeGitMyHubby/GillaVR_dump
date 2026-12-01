@@ -2,22 +2,18 @@ namespace Unity.Scripting;
 
 internal static class Profiling
 {
-	[IsReadOnly]
-	[NullableContext(0)]
-	public struct ProfilerAuto : IEquatable<T>
+	public struct ProfilerAuto : T
 	{
 		private readonly nint ptr; //Field offset: 0x0
 
 		internal ProfilerAuto(nint markerPtr) { }
 
-		[NullableContext(1)]
 		internal ProfilerAuto(nint markerPtr, string param) { }
 
 		public void Dispose() { }
 
 	}
 
-	[IsReadOnly]
 	public struct ProfilerCallbacks
 	{
 		public readonly nint profiler_marker_create; //Field offset: 0x0

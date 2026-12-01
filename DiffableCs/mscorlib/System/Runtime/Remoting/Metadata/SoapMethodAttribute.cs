@@ -1,7 +1,5 @@
 namespace System.Runtime.Remoting.Metadata;
 
-[AttributeUsage(64)]
-[ComVisible(True)]
 public sealed class SoapMethodAttribute : SoapAttribute
 {
 	private string _responseElement; //Field offset: 0x28

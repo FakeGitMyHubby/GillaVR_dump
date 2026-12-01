@@ -1,6 +1,6 @@
 namespace System.Reflection;
 
-internal class RuntimeMethodInfo : MethodInfo, TSource
+internal class RuntimeMethodInfo : MethodInfo, IElementReaderWriter<V>
 {
 	internal nint mhandle; //Field offset: 0x10
 	private string name; //Field offset: 0x18
@@ -180,8 +180,6 @@ internal class RuntimeMethodInfo : MethodInfo, TSource
 
 	internal object InternalInvoke(object obj, object[] parameters, out Exception exc) { }
 
-	[DebuggerHidden]
-	[DebuggerStepThrough]
 	public override object Invoke(object obj, BindingFlags invokeAttr, Binder binder, object[] parameters, CultureInfo culture) { }
 
 	public override bool IsDefined(Type attributeType, bool inherit) { }

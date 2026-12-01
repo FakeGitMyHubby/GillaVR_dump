@@ -1,10 +1,7 @@
 namespace Newtonsoft.Json.Converters;
 
-[Nullable(0)]
-[NullableContext(2)]
-internal class XDocumentTypeWrapper : XObjectWrapper, DeferredArray<DrawBufferRange>, T
+internal class XDocumentTypeWrapper : XObjectWrapper, T, LckResult<MuxerConfig>
 {
-	[Nullable(1)]
 	private readonly XDocumentType _documentType; //Field offset: 0x18
 
 	public string InternalSubset
@@ -17,10 +14,8 @@ internal class XDocumentTypeWrapper : XObjectWrapper, DeferredArray<DrawBufferRa
 		 get { } //Length: 64
 	}
 
-	[Nullable(1)]
 	public string Name
 	{
-		[NullableContext(1)]
 		 get { } //Length: 24
 	}
 
@@ -34,14 +29,12 @@ internal class XDocumentTypeWrapper : XObjectWrapper, DeferredArray<DrawBufferRa
 		 get { } //Length: 24
 	}
 
-	[NullableContext(1)]
 	public XDocumentTypeWrapper(XDocumentType documentType) { }
 
 	public string get_InternalSubset() { }
 
 	public override string get_LocalName() { }
 
-	[NullableContext(1)]
 	public string get_Name() { }
 
 	public string get_Public() { }

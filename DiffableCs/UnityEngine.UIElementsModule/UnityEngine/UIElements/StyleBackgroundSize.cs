@@ -1,10 +1,8 @@
 namespace UnityEngine.UIElements;
 
-public struct StyleBackgroundSize : T, TForwardTo
+public struct StyleBackgroundSize : T, IEnumerator<TKey>
 {
-	[SerializeField]
 	private BackgroundSize m_Value; //Field offset: 0x0
-	[SerializeField]
 	private StyleKeyword m_Keyword; //Field offset: 0x14
 
 	public StyleKeyword keyword

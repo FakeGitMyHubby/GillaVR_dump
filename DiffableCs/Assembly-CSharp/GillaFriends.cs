@@ -2,30 +2,34 @@
 
 public class GillaFriends : MonoBehaviour
 {
-	[CompilerGenerated]
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
-		public static Action<UpdateUserDataResult> <>9__84_0; //Field offset: 0x8
-		public static Action<UpdateUserTitleDisplayNameResult> <>9__84_2; //Field offset: 0x10
-		public static Action<PlayFabError> <>9__84_3; //Field offset: 0x18
-		public static Action<UpdateUserDataResult> <>9__85_0; //Field offset: 0x20
+		public static Action<UpdateUserDataResult> <>9__88_0; //Field offset: 0x8
 
 		private static <>c() { }
 
 		public <>c() { }
 
-		internal void <Presence>b__85_0(UpdateUserDataResult _) { }
-
-		internal void <SaveName>b__84_0(UpdateUserDataResult _) { }
-
-		internal void <SaveName>b__84_2(UpdateUserTitleDisplayNameResult _) { }
-
-		internal void <SaveName>b__84_3(PlayFabError error) { }
+		internal void <SaveName>b__88_0(UpdateUserDataResult _) { }
 
 	}
 
-	[CompilerGenerated]
+	private sealed class <>c__DisplayClass101_0
+	{
+		public GillaFriends <>4__this; //Field offset: 0x10
+		public string function; //Field offset: 0x18
+		public string name; //Field offset: 0x20
+		public string id; //Field offset: 0x28
+
+		public <>c__DisplayClass101_0() { }
+
+		internal void <Send>b__0(string json) { }
+
+		internal void <Send>b__1(string why) { }
+
+	}
+
 	private sealed class <>c__DisplayClass36_2
 	{
 		public Vector3 push; //Field offset: 0x10
@@ -38,57 +42,52 @@ public class GillaFriends : MonoBehaviour
 
 	}
 
-	[CompilerGenerated]
-	private sealed class <>c__DisplayClass64_0
-	{
-		public string id; //Field offset: 0x10
-
-		public <>c__DisplayClass64_0() { }
-
-		internal bool <IsBlocked>b__0(Person p) { }
-
-	}
-
-	[CompilerGenerated]
-	private sealed class <>c__DisplayClass65_0
-	{
-		public string id; //Field offset: 0x10
-
-		public <>c__DisplayClass65_0() { }
-
-		internal bool <IsFriend>b__0(Friend f) { }
-
-	}
-
-	[CompilerGenerated]
-	private sealed class <>c__DisplayClass66_0
-	{
-		public string id; //Field offset: 0x10
-
-		public <>c__DisplayClass66_0() { }
-
-		internal bool <AsksYou>b__0(Person p) { }
-
-	}
-
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass67_0
 	{
 		public string id; //Field offset: 0x10
 
 		public <>c__DisplayClass67_0() { }
 
+		internal bool <IsBlocked>b__0(Person p) { }
+
+	}
+
+	private sealed class <>c__DisplayClass68_0
+	{
+		public string id; //Field offset: 0x10
+
+		public <>c__DisplayClass68_0() { }
+
+		internal bool <IsFriend>b__0(Friend f) { }
+
+	}
+
+	private sealed class <>c__DisplayClass69_0
+	{
+		public string id; //Field offset: 0x10
+
+		public <>c__DisplayClass69_0() { }
+
+		internal bool <AsksYou>b__0(Person p) { }
+
+	}
+
+	private sealed class <>c__DisplayClass70_0
+	{
+		public string id; //Field offset: 0x10
+
+		public <>c__DisplayClass70_0() { }
+
 		internal bool <YouAsked>b__0(Person p) { }
 
 	}
 
-	[CompilerGenerated]
-	private sealed class <>c__DisplayClass82_0
+	private sealed class <>c__DisplayClass86_0
 	{
 		public GillaFriends <>4__this; //Field offset: 0x10
 		public bool quick; //Field offset: 0x18
 
-		public <>c__DisplayClass82_0() { }
+		public <>c__DisplayClass86_0() { }
 
 		internal void <Look>b__0(string json) { }
 
@@ -96,27 +95,13 @@ public class GillaFriends : MonoBehaviour
 
 	}
 
-	[CompilerGenerated]
-	private sealed class <>c__DisplayClass83_0
+	private sealed class <>c__DisplayClass87_0
 	{
 		public Person p; //Field offset: 0x10
 
-		public <>c__DisplayClass83_0() { }
+		public <>c__DisplayClass87_0() { }
 
 		internal bool <Take>b__0(Person q) { }
-
-	}
-
-	[CompilerGenerated]
-	private sealed class <>c__DisplayClass83_1
-	{
-		public Friend f; //Field offset: 0x10
-
-		public <>c__DisplayClass83_1() { }
-
-		internal bool <Take>b__1(Friend q) { }
-
-		internal bool <Take>b__2(Person q) { }
 
 	}
 
@@ -181,30 +166,15 @@ public class GillaFriends : MonoBehaviour
 
 	}
 
-	private const float PresenceEvery = null; //Field offset: 0x0
 	private static GillaFriends instance; //Field offset: 0x0
-	private const string SeenKey = null; //Field offset: 0x0
-	private const string BlockedKey = null; //Field offset: 0x0
-	private const string OfflineKey = null; //Field offset: 0x0
-	private const float JustAsked = null; //Field offset: 0x0
-	private const float WatchedFor = null; //Field offset: 0x0
-	private const float QuickEvery = null; //Field offset: 0x0
-	private const float LookEvery = null; //Field offset: 0x0
-	private const float JoinGivesUp = null; //Field offset: 0x0
 	private static HashSet<string> blocked; //Field offset: 0x8
 	private static State now; //Field offset: 0x10
 	public static State Preview; //Field offset: 0x18
-	[CompilerGenerated]
 	private static bool <Heard>k__BackingField; //Field offset: 0x20
-	[CompilerGenerated]
 	private static string <Problem>k__BackingField; //Field offset: 0x28
-	[CompilerGenerated]
 	private static string <Said>k__BackingField; //Field offset: 0x30
-	[CompilerGenerated]
 	private static float <SaidAt>k__BackingField; //Field offset: 0x38
-	[CompilerGenerated]
 	private static int <Looks>k__BackingField; //Field offset: 0x3C
-	[CompilerGenerated]
 	private static string <LastNotice>k__BackingField; //Field offset: 0x40
 	private bool busy; //Field offset: 0x20
 	private bool wasWatched; //Field offset: 0x21
@@ -212,15 +182,18 @@ public class GillaFriends : MonoBehaviour
 	private float nextPresence; //Field offset: 0x28
 	private float watchedAt; //Field offset: 0x2C
 	private float lastLookAt; //Field offset: 0x30
-	[TupleElementNames(new IL2CPP_TYPE_STRING[] {"function", "id", "name", "yes"})]
 	private readonly Queue<ValueTuple<string, string, string, Nullable<bool>>> waiting; //Field offset: 0x38
 	private string nameSaid; //Field offset: 0x40
 	private int page; //Field offset: 0x48
 	private string presenceSaid; //Field offset: 0x50
 	private Friend joining; //Field offset: 0x58
-	private Lobby fromKind; //Field offset: 0x60
-	private string fromCode; //Field offset: 0x68
-	private float joinAsked; //Field offset: 0x70
+	private long partyAskSeen; //Field offset: 0x60
+	private Lobby fromKind; //Field offset: 0x68
+	private string fromCode; //Field offset: 0x70
+	private float joinAsked; //Field offset: 0x78
+	private float nameAgainAt; //Field offset: 0x7C
+	private float presenceAgainAt; //Field offset: 0x80
+	private int presenceFails; //Field offset: 0x84
 
 	public static bool Busy
 	{
@@ -229,25 +202,24 @@ public class GillaFriends : MonoBehaviour
 
 	public static bool Heard
 	{
-		[CompilerGenerated]
 		 get { } //Length: 88
-		[CompilerGenerated]
 		private set { } //Length: 96
+	}
+
+	public static bool Joining
+	{
+		 get { } //Length: 204
 	}
 
 	public static string LastNotice
 	{
-		[CompilerGenerated]
 		 get { } //Length: 88
-		[CompilerGenerated]
 		private set { } //Length: 96
 	}
 
 	public static int Looks
 	{
-		[CompilerGenerated]
 		 get { } //Length: 88
-		[CompilerGenerated]
 		private set { } //Length: 92
 	}
 
@@ -264,25 +236,19 @@ public class GillaFriends : MonoBehaviour
 
 	public static string Problem
 	{
-		[CompilerGenerated]
 		 get { } //Length: 88
-		[CompilerGenerated]
 		private set { } //Length: 96
 	}
 
 	public static string Said
 	{
-		[CompilerGenerated]
 		 get { } //Length: 88
-		[CompilerGenerated]
 		private set { } //Length: 96
 	}
 
 	public static float SaidAt
 	{
-		[CompilerGenerated]
 		 get { } //Length: 88
-		[CompilerGenerated]
 		private set { } //Length: 100
 	}
 
@@ -300,11 +266,11 @@ public class GillaFriends : MonoBehaviour
 
 	public GillaFriends() { }
 
-	[CompilerGenerated]
-	private void <Presence>b__85_1(PlayFabError error) { }
+	private void <Presence>b__91_0(UpdateUserDataResult _) { }
 
-	[CompilerGenerated]
-	private void <SaveName>b__84_1(PlayFabError error) { }
+	private void <Presence>b__91_1(PlayFabError error) { }
+
+	private void <SaveName>b__88_1(PlayFabError error) { }
 
 	public static void Answer(string id, string name, bool yes) { }
 
@@ -314,38 +280,32 @@ public class GillaFriends : MonoBehaviour
 
 	public static void Block(string id, string name) { }
 
-	[RuntimeInitializeOnLoadMethod(1)]
 	private static void Boot() { }
 
 	public static void Cancel(string id, string name) { }
 
 	private static void Do(string function, string id, string name, Nullable<bool> yes) { }
 
-	[RuntimeInitializeOnLoadMethod(4)]
 	private static void Forget() { }
 
 	public static bool get_Busy() { }
 
-	[CompilerGenerated]
 	public static bool get_Heard() { }
 
-	[CompilerGenerated]
+	public static bool get_Joining() { }
+
 	public static string get_LastNotice() { }
 
-	[CompilerGenerated]
 	public static int get_Looks() { }
 
 	public static State get_Now() { }
 
 	public static bool get_Offline() { }
 
-	[CompilerGenerated]
 	public static string get_Problem() { }
 
-	[CompilerGenerated]
 	public static string get_Said() { }
 
-	[CompilerGenerated]
 	public static float get_SaidAt() { }
 
 	private static long get_Seen() { }
@@ -359,6 +319,8 @@ public class GillaFriends : MonoBehaviour
 	public static void Join(Friend f) { }
 
 	private void Joins(float t) { }
+
+	private static Lobby KindOf(int kind) { }
 
 	public static string Line(News news) { }
 
@@ -388,24 +350,18 @@ public class GillaFriends : MonoBehaviour
 
 	private void Send(string function, string id, string name, Nullable<bool> yes) { }
 
-	[CompilerGenerated]
 	private static void set_Heard(bool value) { }
 
-	[CompilerGenerated]
 	private static void set_LastNotice(string value) { }
 
-	[CompilerGenerated]
 	private static void set_Looks(int value) { }
 
 	public static void set_Offline(bool value) { }
 
-	[CompilerGenerated]
 	private static void set_Problem(string value) { }
 
-	[CompilerGenerated]
 	private static void set_Said(string value) { }
 
-	[CompilerGenerated]
 	private static void set_SaidAt(float value) { }
 
 	private void Take(State s, bool quick) { }

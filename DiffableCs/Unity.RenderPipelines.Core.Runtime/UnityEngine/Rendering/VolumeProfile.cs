@@ -2,7 +2,6 @@ namespace UnityEngine.Rendering;
 
 public sealed class VolumeProfile : ScriptableObject
 {
-	[CompilerGenerated]
 	private sealed class <>c
 	{
 		public static readonly <>c<T> <>9; //Field offset: 0x0
@@ -19,7 +18,6 @@ public sealed class VolumeProfile : ScriptableObject
 
 	}
 
-	[Flags]
 	internal enum DirtyState : int
 	{
 		None = null,
@@ -31,7 +29,6 @@ public sealed class VolumeProfile : ScriptableObject
 	public List<VolumeComponent> components; //Field offset: 0x18
 	internal DirtyState dirtyState; //Field offset: 0x20
 
-	[Obsolete("This field was only public for editor access. #from(6000.0)")]
 	public bool isDirty
 	{
 		 get { } //Length: 16

@@ -1,22 +1,10 @@
 namespace Fusion;
 
-[AddComponentMenu("Fusion/Lag Compensation/Hitbox Manager")]
-[DefaultExecutionOrder(2000)]
-[DisallowMultipleComponent]
-[HelpURL("https://doc.photonengine.com/fusion/v2/manual/advanced/lag-compensation")]
-public sealed class HitboxManager : SimulationBehaviour, T, Action<InviteToGroupResponse>, T, Action<JoinLobbyAsServerResult>
+public sealed class HitboxManager : SimulationBehaviour, IPropertyBag<KeyValuePair<TKey, TValue>>, T, IPropertyBag<KeyValuePair<TKey, TValue>>, T
 {
-	[InlineHelp]
-	[ReadOnly]
 	public int BVHDepth; //Field offset: 0x48
-	[InlineHelp]
-	[ReadOnly]
 	public int BVHNodes; //Field offset: 0x4C
-	[InlineHelp]
-	[ReadOnly]
 	public int TotalHitboxes; //Field offset: 0x50
-	[InlineHelp]
-	[ReadOnly]
 	public LagCompensationDraw DrawInfo; //Field offset: 0x58
 	private readonly List<LagCompensatedHit> _raycastHits; //Field offset: 0x60
 	private RaycastQuery _raycastQuery; //Field offset: 0x68

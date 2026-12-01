@@ -2,7 +2,6 @@ namespace UnityEngine.XR.OpenXR.Features;
 
 public class DebugUtilsFeature : OpenXRFeature
 {
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass10_0
 	{
 		public Architecture targetArchitecture; //Field offset: 0x10
@@ -13,7 +12,6 @@ public class DebugUtilsFeature : OpenXRFeature
 
 	}
 
-	[Flags]
 	public enum MessageSeverity : int
 	{
 		Verbose = null,
@@ -22,7 +20,6 @@ public class DebugUtilsFeature : OpenXRFeature
 		Error = null,
 	}
 
-	[Flags]
 	public enum MessageType : int
 	{
 		General = null,
@@ -36,9 +33,7 @@ public class DebugUtilsFeature : OpenXRFeature
 	internal const MessageType k_AllMessageTypes = null; //Field offset: 0x0
 	private const string k_DebugLogPrefix = null; //Field offset: 0x0
 	private DebugCallbackDelegate callback; //Field offset: 0x70
-	[SerializeField]
 	private MessageSeverity m_MessageSeverity; //Field offset: 0x78
-	[SerializeField]
 	private MessageType m_MessageType; //Field offset: 0x7C
 
 	public MessageSeverity messageSeverity
@@ -55,7 +50,6 @@ public class DebugUtilsFeature : OpenXRFeature
 
 	public DebugUtilsFeature() { }
 
-	[MonoPInvokeCallback(typeof(DebugCallbackDelegate))]
 	private static void DebugCallback(string msg) { }
 
 	private static void DebugUtilsSetCallback(DebugCallbackDelegate callback) { }

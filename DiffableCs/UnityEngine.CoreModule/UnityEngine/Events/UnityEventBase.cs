@@ -1,11 +1,8 @@
 namespace UnityEngine.Events;
 
-[UsedByNativeCode]
-public abstract class UnityEventBase : AlignOfHelper<UnsafeList<GPUArchetypeHandle>>
+public abstract class UnityEventBase : T
 {
 	private InvokableCallList m_Calls; //Field offset: 0x10
-	[FormerlySerializedAs("m_PersistentListeners")]
-	[SerializeField]
 	private PersistentCallGroup m_PersistentCalls; //Field offset: 0x18
 	private bool m_CallsDirty; //Field offset: 0x20
 

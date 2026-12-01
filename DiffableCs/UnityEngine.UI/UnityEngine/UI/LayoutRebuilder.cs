@@ -1,9 +1,8 @@
 namespace UnityEngine.UI;
 
-public class LayoutRebuilder : IEnumerable<T>
+public class LayoutRebuilder : T
 {
-	[CompilerGenerated]
-	private sealed class <DelayedSetDirty>d__57 : IEnumerable<T>, T, IEnumerable<T>
+	private sealed class <DelayedSetDirty>d__57 : T, Memory<byte>, T
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -11,31 +10,24 @@ public class LayoutRebuilder : IEnumerable<T>
 
 		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
-			[DebuggerHidden]
 			 get { } //Length: 8
 		}
 
 		private object System.Collections.IEnumerator.Current
 		{
-			[DebuggerHidden]
 			 get { } //Length: 8
 		}
 
-		[DebuggerHidden]
 		public <DelayedSetDirty>d__57(int <>1__state) { }
 
 		private bool MoveNext() { }
 
-		[DebuggerHidden]
 		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
-		[DebuggerHidden]
 		private object System.Collections.IEnumerator.get_Current() { }
 
-		[DebuggerHidden]
 		private void System.Collections.IEnumerator.Reset() { }
 
-		[DebuggerHidden]
 		private void System.IDisposable.Dispose() { }
 
 	}

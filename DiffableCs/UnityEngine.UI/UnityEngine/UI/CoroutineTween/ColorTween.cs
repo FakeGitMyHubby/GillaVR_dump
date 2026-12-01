@@ -1,6 +1,6 @@
 namespace UnityEngine.UI.CoroutineTween;
 
-internal struct ColorTween : T
+internal struct ColorTween : Message<string>
 {
 	public enum ColorTweenMode : int
 	{

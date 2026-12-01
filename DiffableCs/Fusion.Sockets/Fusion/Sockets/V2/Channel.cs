@@ -14,26 +14,20 @@ internal struct Channel
 
 	public int MtuData
 	{
-		[IsReadOnly]
 		 get { } //Length: 8
 	}
 
 	public bool Reliable
 	{
-		[IsReadOnly]
 		 get { } //Length: 12
 	}
 
-	[IsReadOnly]
 	public bool CheckFlag(ChannelFlags flag) { }
 
-	[IsReadOnly]
 	public int get_MtuData() { }
 
-	[IsReadOnly]
 	public bool get_Reliable() { }
 
-	[IsReadOnly]
 	public override string ToString() { }
 
 }

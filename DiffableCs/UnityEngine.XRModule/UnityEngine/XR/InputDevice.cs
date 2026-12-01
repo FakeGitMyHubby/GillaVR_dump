@@ -1,8 +1,6 @@
 namespace UnityEngine.XR;
 
-[NativeConditional("ENABLE_VR")]
-[UsedByNativeCode]
-public struct InputDevice : T
+public struct InputDevice : PlayFabRequestEvent<ListMatchmakingQueuesRequest>
 {
 	private ulong m_DeviceId; //Field offset: 0x0
 	private bool m_Initialized; //Field offset: 0x8
@@ -29,7 +27,7 @@ public struct InputDevice : T
 
 	internal InputDevice(ulong deviceId) { }
 
-	private bool CheckValidAndSetDefault(out T value) { }
+	private bool CheckValidAndSetDefault(out TException value) { }
 
 	public override bool Equals(object obj) { }
 

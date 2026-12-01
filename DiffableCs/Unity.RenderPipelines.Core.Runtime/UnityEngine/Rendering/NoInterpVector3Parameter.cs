@@ -1,6 +1,5 @@
 namespace UnityEngine.Rendering;
 
-[DebuggerDisplay("{m_Value} ({m_OverrideState})")]
 public class NoInterpVector3Parameter
 {
 

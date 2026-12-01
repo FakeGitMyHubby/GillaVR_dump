@@ -2,22 +2,16 @@ namespace System.Reflection;
 
 public struct CustomAttributeTypedArgument
 {
-	[CompilerGenerated]
 	private readonly Type <ArgumentType>k__BackingField; //Field offset: 0x0
-	[CompilerGenerated]
 	private readonly object <Value>k__BackingField; //Field offset: 0x8
 
 	public Type ArgumentType
 	{
-		[CompilerGenerated]
-		[IsReadOnly]
 		 get { } //Length: 8
 	}
 
 	public object Value
 	{
-		[CompilerGenerated]
-		[IsReadOnly]
 		 get { } //Length: 8
 	}
 
@@ -29,12 +23,8 @@ public struct CustomAttributeTypedArgument
 
 	public override bool Equals(object obj) { }
 
-	[CompilerGenerated]
-	[IsReadOnly]
 	public Type get_ArgumentType() { }
 
-	[CompilerGenerated]
-	[IsReadOnly]
 	public object get_Value() { }
 
 	public override int GetHashCode() { }

@@ -1,6 +1,5 @@
 namespace UnityEngine.Rendering.RenderGraphModule;
 
-[Flags]
 public enum ExtendedFeatureFlags : int
 {
 	None = null,

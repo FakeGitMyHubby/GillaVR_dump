@@ -2,16 +2,15 @@ namespace UnityEngine.Rendering;
 
 public class DebugDisplaySettingsHDROutput
 {
-	[CompilerGenerated]
 	private sealed class <>c
 	{
-		public static readonly <>c<T> <>9; //Field offset: 0x0
+		public static readonly <>c<TData> <>9; //Field offset: 0x0
 
 		private static <>c() { }
 
 		public <>c() { }
 
-		internal T <.cctor>b__17_0() { }
+		internal TData <.cctor>b__17_0() { }
 
 	}
 

@@ -1,7 +1,6 @@
 namespace Fusion;
 
-[IsReadOnly]
-public struct MetaConstant77 : IEnumerable<InputControl>
+public struct MetaConstant77 : T
 {
 
 	public int ExpectedSize

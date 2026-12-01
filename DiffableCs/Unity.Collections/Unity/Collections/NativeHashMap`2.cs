@@ -1,16 +1,9 @@
 namespace Unity.Collections;
 
-[DebuggerTypeProxy(typeof(NativeHashMapDebuggerTypeProxy`2))]
-[DefaultMember("Item")]
-[GenerateTestsForBurstCompatibility(GenericTypeArguments = new IL2CPP_TYPE_IL2CPP_TYPE_INDEX[] {typeof(int), typeof(int)})]
-[NativeContainer]
-public struct NativeHashMap`2 : Func<TSource, bool>, T, Func<TSource, TKey>, T
+public struct NativeHashMap`2 : T, List<ValueTuple<int, List<int>>>, T, List<ValueTuple<int, int>>
 {
-	[NativeContainer]
-	[NativeContainerIsReadOnly]
-	public struct Enumerator : T, Func<TSource, bool>, T
+	public struct Enumerator : List<ValueTuple<GoreSection, Vector3>>, T, List<ValueTuple<int, List<int>>>
 	{
-		[NativeDisableUnsafePtrRestriction]
 		internal Enumerator<TKey> m_Enumerator; //Field offset: 0x0
 
 		public KVPair<TKey, TValue> Current
@@ -35,98 +28,74 @@ public struct NativeHashMap`2 : Func<TSource, bool>, T, Func<TSource, TKey>, T
 
 	}
 
-	[NativeContainer]
-	[NativeContainerIsReadOnly]
 	public struct ReadOnly
 	{
-		[NativeDisableUnsafePtrRestriction]
 		internal ReadOnly m_BitArray; //Field offset: 0x0
 
 		public bool IsCreated
 		{
-			[IsReadOnly]
 			 get { } //Length: 16
 		}
 
 		public bool IsEmpty
 		{
-			[IsReadOnly]
 			 get { } //Length: 32
 		}
 
 		public int Length
 		{
-			[IsReadOnly]
 			 get { } //Length: 8
 		}
 
 		internal ReadOnly(ref NativeBitArray data) { }
 
-		[Conditional("ENABLE_UNITY_COLLECTIONS_CHECKS")]
-		[IsReadOnly]
 		private void CheckRead() { }
 
-		[IsReadOnly]
 		public int CountBits(int pos, int numBits = null) { }
 
-		[IsReadOnly]
 		public int Find(int pos, int numBits) { }
 
-		[IsReadOnly]
 		public int Find(int pos, int count, int numBits) { }
 
-		[IsReadOnly]
 		public bool get_IsCreated() { }
 
-		[IsReadOnly]
 		public bool get_IsEmpty() { }
 
-		[IsReadOnly]
 		public int get_Length() { }
 
-		[IsReadOnly]
 		public ulong GetBits(int pos, int numBits = null) { }
 
-		[IsReadOnly]
 		public bool IsSet(int pos) { }
 
-		[IsReadOnly]
 		public bool TestAll(int pos, int numBits = null) { }
 
-		[IsReadOnly]
 		public bool TestAny(int pos, int numBits = null) { }
 
-		[IsReadOnly]
 		public bool TestNone(int pos, int numBits = null) { }
 
 	}
 
 	public const int MaxCapacity = null; //Field offset: 0x0
-	[NativeDisableUnsafePtrRestriction]
 	internal HashMapHelper<TKey>* m_Data; //Field offset: 0x0
 
 	public int Capacity
 	{
-		[IsReadOnly]
 		 get { } //Length: 24
 		 set { } //Length: 68
 	}
 
 	public int Count
 	{
-		[IsReadOnly]
 		 get { } //Length: 24
 	}
 
 	public bool IsCreated
 	{
-		[IsReadOnly]
 		 get { } //Length: 60
 	}
 
 	public bool IsEmpty
 	{
-		[IsReadOnly]
 		 get { } //Length: 180
 	}
 
@@ -142,11 +111,8 @@ public struct NativeHashMap`2 : Func<TSource, bool>, T, Func<TSource, TKey>, T
 
 	public ReadOnly<TKey, TValue> AsReadOnly() { }
 
-	[Conditional("ENABLE_UNITY_COLLECTIONS_CHECKS")]
-	[IsReadOnly]
 	private void CheckRead() { }
 
-	[Conditional("ENABLE_UNITY_COLLECTIONS_CHECKS")]
 	private void CheckWrite() { }
 
 	public void Clear() { }
@@ -157,16 +123,12 @@ public struct NativeHashMap`2 : Func<TSource, bool>, T, Func<TSource, TKey>, T
 
 	public void Dispose() { }
 
-	[IsReadOnly]
 	public int get_Capacity() { }
 
-	[IsReadOnly]
 	public int get_Count() { }
 
-	[IsReadOnly]
 	public bool get_IsCreated() { }
 
-	[IsReadOnly]
 	public bool get_IsEmpty() { }
 
 	public TValue get_Item(TKey key) { }
@@ -189,16 +151,10 @@ public struct NativeHashMap`2 : Func<TSource, bool>, T, Func<TSource, TKey>, T
 
 	private IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
 
-	[Conditional("ENABLE_UNITY_COLLECTIONS_CHECKS")]
-	[Conditional("UNITY_DOTS_DEBUG")]
 	private void ThrowAtMaxCapacity() { }
 
-	[Conditional("ENABLE_UNITY_COLLECTIONS_CHECKS")]
-	[Conditional("UNITY_DOTS_DEBUG")]
 	private void ThrowKeyAlreadyAdded(TKey key) { }
 
-	[Conditional("ENABLE_UNITY_COLLECTIONS_CHECKS")]
-	[Conditional("UNITY_DOTS_DEBUG")]
 	private void ThrowKeyNotPresent(TKey key) { }
 
 	public void TrimExcess() { }

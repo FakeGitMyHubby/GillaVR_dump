@@ -1,6 +1,5 @@
 namespace UnityEngine.UIElements;
 
-[IsReadOnly]
 internal struct BindingTarget
 {
 	public readonly VisualElement element; //Field offset: 0x0

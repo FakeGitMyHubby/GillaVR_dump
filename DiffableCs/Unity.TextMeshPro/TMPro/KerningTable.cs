@@ -2,7 +2,6 @@ namespace TMPro;
 
 public class KerningTable
 {
-	[CompilerGenerated]
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
@@ -19,7 +18,6 @@ public class KerningTable
 
 	}
 
-	[CompilerGenerated]
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
@@ -36,7 +34,6 @@ public class KerningTable
 
 	}
 
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass3_0
 	{
 		public uint first; //Field offset: 0x10
@@ -48,7 +45,6 @@ public class KerningTable
 
 	}
 
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass4_0
 	{
 		public uint first; //Field offset: 0x10

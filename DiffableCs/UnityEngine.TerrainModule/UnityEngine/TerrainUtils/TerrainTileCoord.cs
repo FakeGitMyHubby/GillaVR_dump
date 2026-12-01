@@ -1,6 +1,5 @@
 namespace UnityEngine.TerrainUtils;
 
-[IsReadOnly]
 public struct TerrainTileCoord
 {
 	public readonly int tileX; //Field offset: 0x0

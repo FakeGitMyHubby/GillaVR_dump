@@ -2,7 +2,6 @@ namespace UnityEngine.XR.OpenXR;
 
 public class ApiLayers
 {
-	[CompilerGenerated]
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
@@ -16,7 +15,6 @@ public class ApiLayers
 
 	}
 
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass19_0
 	{
 		public string layerName; //Field offset: 0x10
@@ -28,7 +26,6 @@ public class ApiLayers
 
 	}
 
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass20_0
 	{
 		public string layerName; //Field offset: 0x10
@@ -39,7 +36,6 @@ public class ApiLayers
 
 	}
 
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass21_0
 	{
 		public string layerName; //Field offset: 0x10
@@ -51,7 +47,6 @@ public class ApiLayers
 
 	}
 
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass23_0
 	{
 		public string layerName; //Field offset: 0x10
@@ -62,7 +57,6 @@ public class ApiLayers
 
 	}
 
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass25_0
 	{
 		public string layerName; //Field offset: 0x10
@@ -74,7 +68,7 @@ public class ApiLayers
 
 	}
 
-	internal class AndroidPlatformSupport : IComparable<U>, T
+	internal class AndroidPlatformSupport : T, List<SetObject>
 	{
 		private const string k_OpenXRPackageName = null; //Field offset: 0x0
 		private const string k_AndroidApiLayersPath = null; //Field offset: 0x0
@@ -123,7 +117,6 @@ public class ApiLayers
 
 		public ApiDumpLogSupport() { }
 
-		[RuntimeInitializeOnLoadMethod(4)]
 		public static void AddSupport() { }
 
 		protected override string get_LogFileName() { }
@@ -142,13 +135,9 @@ public class ApiLayers
 
 	public struct ApiLayer
 	{
-		[SerializeField]
 		private ApiLayerJson m_Json; //Field offset: 0x0
-		[SerializeField]
 		private string m_JsonFileName; //Field offset: 0x28
-		[SerializeField]
 		private Architecture m_LibraryArchitecture; //Field offset: 0x30
-		[SerializeField]
 		private bool m_IsEnabled; //Field offset: 0x34
 
 		public string apiVersion
@@ -251,7 +240,6 @@ public class ApiLayers
 
 		public CoreValidationLogSupport() { }
 
-		[RuntimeInitializeOnLoadMethod(4)]
 		public static void AddSupport() { }
 
 		protected override string get_LogFileName() { }
@@ -279,7 +267,7 @@ public class ApiLayers
 
 	}
 
-	internal interface IPlatformSupport : IComparable<FixedList128Bytes<T>>
+	internal interface IPlatformSupport : T
 	{
 
 		public string GetApiLayersDir() { }
@@ -301,7 +289,7 @@ public class ApiLayers
 
 	}
 
-	internal abstract class LogSupport : T
+	internal abstract class LogSupport : List<ShaderTagId>
 	{
 		private const char k_NewLineChar = null; //Field offset: 0x0
 		protected const string k_TextExportType = null; //Field offset: 0x0
@@ -348,7 +336,7 @@ public class ApiLayers
 
 	}
 
-	internal class WindowsPlatformSupport : T, IComparable<FixedList128Bytes<T>>
+	internal class WindowsPlatformSupport : List<SetObjectInfo>, T
 	{
 		private const string k_WindowsApiLayersPath = null; //Field offset: 0x0
 		private const string k_ApiLayerPathVar = null; //Field offset: 0x0
@@ -394,7 +382,6 @@ public class ApiLayers
 	internal const string k_RuntimeApiLayersPath = null; //Field offset: 0x0
 	internal const string k_RuntimeExplicitLayersDir = null; //Field offset: 0x0
 	internal static readonly char[] k_PathTrimChars; //Field offset: 0x0
-	[SerializeField]
 	private List<ApiLayer> m_Collection; //Field offset: 0x10
 
 	public IReadOnlyList<ApiLayer> collection

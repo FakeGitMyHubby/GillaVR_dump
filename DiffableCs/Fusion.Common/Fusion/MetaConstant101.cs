@@ -1,7 +1,6 @@
 namespace Fusion;
 
-[IsReadOnly]
-public struct MetaConstant101 : IEnumerable<LckEncodedPacketHandler>
+public struct MetaConstant101 : T
 {
 
 	public int ExpectedSize

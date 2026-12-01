@@ -1,6 +1,5 @@
 namespace System.Net;
 
-[Flags]
 internal enum CloseExState : int
 {
 	Normal = null,

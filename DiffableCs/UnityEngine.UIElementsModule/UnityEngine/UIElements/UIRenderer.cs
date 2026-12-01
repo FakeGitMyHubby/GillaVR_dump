@@ -1,6 +1,5 @@
 namespace UnityEngine.UIElements;
 
-[NativeHeader("Modules/UIElements/Core/Native/Renderer/UIRenderer.h")]
 public sealed class UIRenderer : Renderer
 {
 	internal List<CommandList>[] commandLists; //Field offset: 0x18

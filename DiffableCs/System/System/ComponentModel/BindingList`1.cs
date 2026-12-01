@@ -1,6 +1,6 @@
 namespace System.ComponentModel;
 
-public class BindingList`1 : T, TInstance, T, TInstance, T, TElement
+public class BindingList`1 : T, IEqualityComparer<NetworkObjectNestingKey>, T, IEqualityComparer<NetworkPrefabRef>, T, IEqualityComparer<object>
 {
 	private int addNewPos; //Field offset: 0x0
 	private bool raiseListChangedEvents; //Field offset: 0x0
@@ -143,13 +143,13 @@ public class BindingList`1 : T, TInstance, T, TInstance, T, TElement
 
 	public BindingList`1() { }
 
-	public BindingList`1(IList<T> list) { }
+	public BindingList`1(IList<TContainer> list) { }
 
 	public void add_AddingNew(AddingNewEventHandler value) { }
 
 	public void add_ListChanged(ListChangedEventHandler value) { }
 
-	public T AddNew() { }
+	public TContainer AddNew() { }
 
 	protected virtual object AddNewCore() { }
 
@@ -193,11 +193,11 @@ public class BindingList`1 : T, TInstance, T, TInstance, T, TElement
 
 	protected virtual bool get_SupportsSortingCore() { }
 
-	private void HookPropertyChanged(T item) { }
+	private void HookPropertyChanged(TContainer item) { }
 
 	private void Initialize() { }
 
-	protected override void InsertItem(int index, T item) { }
+	protected override void InsertItem(int index, TContainer item) { }
 
 	protected virtual void OnAddingNew(AddingNewEventArgs e) { }
 
@@ -223,7 +223,7 @@ public class BindingList`1 : T, TInstance, T, TInstance, T, TElement
 
 	public void set_RaiseListChangedEvents(bool value) { }
 
-	protected override void SetItem(int index, T item) { }
+	protected override void SetItem(int index, TContainer item) { }
 
 	private void System.ComponentModel.IBindingList.AddIndex(PropertyDescriptor prop) { }
 
@@ -257,7 +257,7 @@ public class BindingList`1 : T, TInstance, T, TInstance, T, TElement
 
 	private bool System.ComponentModel.IRaiseItemChangedEvents.get_RaisesItemChangedEvents() { }
 
-	private void UnhookPropertyChanged(T item) { }
+	private void UnhookPropertyChanged(TContainer item) { }
 
 }
 

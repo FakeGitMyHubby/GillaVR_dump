@@ -1,8 +1,5 @@
 namespace UnityEngine.TextCore;
 
-[NativeHeader("Modules/TextCoreTextEngine/Native/TextGenerationSettings.h")]
-[UsedByNativeCode("TextGenerationSettings")]
-[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEngine.IMGUIModule", "UnityEngine.UIElementsModule"})]
 internal struct NativeTextGenerationSettings
 {
 	private enum Direction : int
@@ -20,9 +17,7 @@ internal struct NativeTextGenerationSettings
 	public TextOverflow overflow; //Field offset: 0x24
 	public LanguageDirection languageDirection; //Field offset: 0x28
 	public int vertexPadding; //Field offset: 0x2C
-	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEngine.UIElementsModule", "UnityEngine.IMGUIModule"})]
 	internal HorizontalAlignment horizontalAlignment; //Field offset: 0x30
-	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEngine.UIElementsModule", "UnityEngine.IMGUIModule"})]
 	internal VerticalAlignment verticalAlignment; //Field offset: 0x34
 	public int fontSize; //Field offset: 0x38
 	public bool bestFit; //Field offset: 0x3C
@@ -49,7 +44,6 @@ internal struct NativeTextGenerationSettings
 		 get { } //Length: 276
 	}
 
-	[IsReadOnly]
 	public TextSpan CreateTextSpan() { }
 
 	public static NativeTextGenerationSettings get_Default() { }

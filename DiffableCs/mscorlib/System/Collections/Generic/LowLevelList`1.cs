@@ -1,11 +1,9 @@
 namespace System.Collections.Generic;
 
-[DebuggerDisplay("Count = {Count}")]
-[DefaultMember("Item")]
 internal class LowLevelList`1
 {
-	private static readonly T[] s_emptyArray; //Field offset: 0x0
-	protected T[] _items; //Field offset: 0x0
+	private static readonly K[] s_emptyArray; //Field offset: 0x0
+	protected K[] _items; //Field offset: 0x0
 	protected int _size; //Field offset: 0x0
 	protected int _version; //Field offset: 0x0
 
@@ -20,7 +18,7 @@ internal class LowLevelList`1
 		 get { } //Length: 8
 	}
 
-	public T Item
+	public K Item
 	{
 		 get { } //Length: 112
 		 set { } //Length: 136
@@ -32,15 +30,15 @@ internal class LowLevelList`1
 
 	public LowLevelList`1(int capacity) { }
 
-	public void Add(T item) { }
+	public void Add(K item) { }
 
-	public void AddRange(IEnumerable<T> collection) { }
+	public void AddRange(IEnumerable<K> collection) { }
 
 	public void Clear() { }
 
-	public bool Contains(T item) { }
+	public bool Contains(K item) { }
 
-	public void CopyTo(T[] array, int arrayIndex) { }
+	public void CopyTo(K[] array, int arrayIndex) { }
 
 	private void EnsureCapacity(int min) { }
 
@@ -48,25 +46,25 @@ internal class LowLevelList`1
 
 	public int get_Count() { }
 
-	public T get_Item(int index) { }
+	public K get_Item(int index) { }
 
-	public int IndexOf(T item) { }
+	public int IndexOf(K item) { }
 
-	public void Insert(int index, T item) { }
+	public void Insert(int index, K item) { }
 
-	public void InsertRange(int index, IEnumerable<T> collection) { }
+	public void InsertRange(int index, IEnumerable<K> collection) { }
 
-	public bool Remove(T item) { }
+	public bool Remove(K item) { }
 
-	public int RemoveAll(Predicate<T> match) { }
+	public int RemoveAll(Predicate<K> match) { }
 
 	public void RemoveAt(int index) { }
 
 	public void set_Capacity(int value) { }
 
-	public void set_Item(int index, T value) { }
+	public void set_Item(int index, K value) { }
 
-	public T[] ToArray() { }
+	public K[] ToArray() { }
 
 }
 

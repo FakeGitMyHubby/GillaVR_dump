@@ -1,18 +1,17 @@
 namespace System.Runtime.CompilerServices;
 
-public sealed class ConditionalWeakTable`2 : T, T
+public sealed class ConditionalWeakTable`2 : IElementReaderWriter<T>, T
 {
 	public delegate CreateValueCallback
 	{
 
 		public CreateValueCallback(object object, nint method) { }
 
-		public virtual TValue Invoke(TKey key) { }
+		public virtual T Invoke(T key) { }
 
 	}
 
-	[IsReadOnly]
-	public struct YieldAwaiter : T, K
+	public struct YieldAwaiter : T, IElementReaderWriter<T>
 	{
 		private static readonly WaitCallback s_waitCallbackRunAction; //Field offset: 0x0
 		private static readonly SendOrPostCallback s_sendOrPostCallbackRunAction; //Field offset: 0x8

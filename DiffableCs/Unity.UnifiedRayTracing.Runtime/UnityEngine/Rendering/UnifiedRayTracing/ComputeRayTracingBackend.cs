@@ -1,6 +1,6 @@
 namespace UnityEngine.Rendering.UnifiedRayTracing;
 
-internal class ComputeRayTracingBackend : IEnumerator<Vector3>
+internal class ComputeRayTracingBackend : T
 {
 	private readonly RayTracingResources m_Resources; //Field offset: 0x10
 

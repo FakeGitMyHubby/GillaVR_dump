@@ -1,6 +1,5 @@
 namespace System.Runtime.Remoting.Channels;
 
-[ComVisible(True)]
 public sealed class ChannelServices
 {
 	private static ArrayList registeredChannels; //Field offset: 0x0
@@ -32,7 +31,6 @@ public sealed class ChannelServices
 
 	private static bool IsLocalCall(IMessage callMsg) { }
 
-	[Obsolete("Use RegisterChannel(IChannel,Boolean)")]
 	public static void RegisterChannel(IChannel chnl) { }
 
 	public static void RegisterChannel(IChannel chnl, bool ensureSecurity) { }

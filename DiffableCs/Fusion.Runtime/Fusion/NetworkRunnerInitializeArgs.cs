@@ -25,11 +25,9 @@ internal struct NetworkRunnerInitializeArgs
 
 	public bool IsSinglePlayer
 	{
-		[IsReadOnly]
 		 get { } //Length: 100
 	}
 
-	[IsReadOnly]
 	public bool get_IsSinglePlayer() { }
 
 }

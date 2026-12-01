@@ -1,6 +1,5 @@
 namespace UnityEngine.TextCore.LowLevel;
 
-[UsedByNativeCode]
 public enum GlyphRenderMode : int
 {
 	DEFAULT = null,

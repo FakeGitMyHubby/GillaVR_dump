@@ -24,8 +24,7 @@ public sealed class UniversalRenderPipeline : RenderPipeline
 
 	}
 
-	[IsReadOnly]
-	private struct CameraRenderingScope : T
+	private struct CameraRenderingScope : KeyValuePair<Scene, __Canon>
 	{
 		private static readonly ProfilingSampler beginCameraRenderingSampler; //Field offset: 0x0
 		private static readonly ProfilingSampler endCameraRenderingSampler; //Field offset: 0x8
@@ -40,8 +39,7 @@ public sealed class UniversalRenderPipeline : RenderPipeline
 
 	}
 
-	[IsReadOnly]
-	private struct ContextRenderingScope : AlignOfHelper<MeshChunk>
+	private struct ContextRenderingScope : T
 	{
 		private static readonly ProfilingSampler beginContextRenderingSampler; //Field offset: 0x0
 		private static readonly ProfilingSampler endContextRenderingSampler; //Field offset: 0x8
@@ -132,9 +130,7 @@ public sealed class UniversalRenderPipeline : RenderPipeline
 	internal static RTHandleResourcePool s_RTHandlePool; //Field offset: 0x18
 	internal static bool requireOffscreenUICoverPrepass; //Field offset: 0x20
 	internal static bool offscreenUIRenderedInCurrentFrame; //Field offset: 0x21
-	[CompilerGenerated]
 	private static bool <canOptimizeScreenMSAASamples>k__BackingField; //Field offset: 0x22
-	[CompilerGenerated]
 	private static int <startFrameScreenMSAASamples>k__BackingField; //Field offset: 0x24
 	private static LODParameters cachedLODParameters; //Field offset: 0x28
 	private static Vector4 k_DefaultLightPosition; //Field offset: 0x44
@@ -147,7 +143,6 @@ public sealed class UniversalRenderPipeline : RenderPipeline
 	private static RequestLightsDelegate lightsDelegate; //Field offset: 0xA8
 	private readonly DebugDisplaySettingsUI m_DebugDisplaySettingsUI; //Field offset: 0x18
 	private UniversalRenderPipelineGlobalSettings m_GlobalSettings; //Field offset: 0x20
-	[CompilerGenerated]
 	private UniversalRenderPipelineRuntimeTextures <runtimeTextures>k__BackingField; //Field offset: 0x28
 	internal bool apvIsEnabled; //Field offset: 0x30
 	private readonly UniversalRenderPipelineAsset pipelineAsset; //Field offset: 0x38
@@ -162,9 +157,7 @@ public sealed class UniversalRenderPipeline : RenderPipeline
 
 	internal static bool canOptimizeScreenMSAASamples
 	{
-		[CompilerGenerated]
 		 get { } //Length: 88
-		[CompilerGenerated]
 		private set { } //Length: 96
 	}
 
@@ -225,17 +218,13 @@ public sealed class UniversalRenderPipeline : RenderPipeline
 
 	internal UniversalRenderPipelineRuntimeTextures runtimeTextures
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		private set { } //Length: 8
 	}
 
 	internal static int startFrameScreenMSAASamples
 	{
-		[CompilerGenerated]
 		 get { } //Length: 88
-		[CompilerGenerated]
 		private set { } //Length: 92
 	}
 
@@ -283,7 +272,6 @@ public sealed class UniversalRenderPipeline : RenderPipeline
 
 	public static UniversalRenderPipelineAsset get_asset() { }
 
-	[CompilerGenerated]
 	internal static bool get_canOptimizeScreenMSAASamples() { }
 
 	public override RenderPipelineGlobalSettings get_defaultSettings() { }
@@ -308,10 +296,8 @@ public sealed class UniversalRenderPipeline : RenderPipeline
 
 	public static float get_minRenderScale() { }
 
-	[CompilerGenerated]
 	internal UniversalRenderPipelineRuntimeTextures get_runtimeTextures() { }
 
-	[CompilerGenerated]
 	internal static int get_startFrameScreenMSAASamples() { }
 
 	private static int GetBrightestDirectionalLightIndex(UniversalRenderPipelineAsset settings, NativeArray<VisibleLight> visibleLights) { }
@@ -354,13 +340,13 @@ public sealed class UniversalRenderPipeline : RenderPipeline
 
 	public static bool IsGameCamera(Camera camera) { }
 
-	protected override bool IsRenderRequestSupported(Camera camera, RequestData data) { }
+	protected override bool IsRenderRequestSupported(Camera camera, Type data) { }
 
 	internal static GraphicsFormat MakeRenderTextureGraphicsFormat(bool isHdrEnabled, HDRColorBufferPrecision requestHDRColorBufferPrecision, bool needsAlpha) { }
 
 	internal static GraphicsFormat MakeUnormRenderTextureGraphicsFormat() { }
 
-	protected override void ProcessRenderRequests(ScriptableRenderContext context, Camera camera, RequestData renderRequest) { }
+	protected override void ProcessRenderRequests(ScriptableRenderContext context, Camera camera, T renderRequest) { }
 
 	private static void RecordAndExecuteRenderGraph(RenderGraph renderGraph, ScriptableRenderContext context, ScriptableRenderer renderer, CommandBuffer cmd, Camera camera) { }
 
@@ -368,7 +354,6 @@ public sealed class UniversalRenderPipeline : RenderPipeline
 
 	private static void RenderCameraStack(ScriptableRenderContext context, Camera baseCamera, bool isLastBaseCamera) { }
 
-	[Obsolete("RenderSingleCamera is obsolete, please use RenderPipeline.SubmitRenderRequest with UniversalRenderer.SingleCameraRequest as RequestData type. #from(2023.1)")]
 	public static void RenderSingleCamera(ScriptableRenderContext context, Camera camera) { }
 
 	private static void RenderSingleCamera(ScriptableRenderContext context, UniversalCameraData cameraData) { }
@@ -379,13 +364,10 @@ public sealed class UniversalRenderPipeline : RenderPipeline
 
 	private static ImageUpscalingFilter ResolveUpscalingFilterSelection(Vector2 imageSize, float renderScale, UpscalingFilterSelection selection) { }
 
-	[CompilerGenerated]
 	private static void set_canOptimizeScreenMSAASamples(bool value) { }
 
-	[CompilerGenerated]
 	private void set_runtimeTextures(UniversalRenderPipelineRuntimeTextures value) { }
 
-	[CompilerGenerated]
 	private static void set_startFrameScreenMSAASamples(int value) { }
 
 	private void SetHDRState(List<Camera> cameras) { }

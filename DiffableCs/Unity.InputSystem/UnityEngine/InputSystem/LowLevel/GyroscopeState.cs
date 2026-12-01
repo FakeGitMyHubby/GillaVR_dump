@@ -1,8 +1,7 @@
 namespace UnityEngine.InputSystem.LowLevel;
 
-internal struct GyroscopeState : T
+internal struct GyroscopeState : IIndexable<T>
 {
-	[InputControl(displayName = "Angular Velocity", processors = "CompensateDirection", noisy = True)]
 	public Vector3 angularVelocity; //Field offset: 0x0
 
 	public FourCC format

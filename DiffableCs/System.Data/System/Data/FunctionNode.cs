@@ -7,7 +7,6 @@ internal sealed class FunctionNode : ExpressionNode
 	internal readonly int _info; //Field offset: 0x20
 	internal int _argumentCount; //Field offset: 0x24
 	internal ExpressionNode[] _arguments; //Field offset: 0x28
-	[Nullable(2)]
 	private readonly TypeLimiter _capturedLimiter; //Field offset: 0x30
 
 	internal FunctionId Aggregate

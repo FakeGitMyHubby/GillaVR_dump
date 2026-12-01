@@ -1,11 +1,7 @@
 namespace Fusion;
 
-[DisallowMultipleComponent]
-[NetworkBehaviourWeaved(18)]
-[RequireComponent(typeof(CharacterController))]
-public sealed class NetworkCharacterController : NetworkTRSP, T, Func<MarkToMarkAdjustmentRecord, uint>, T, Func<Material, bool>, T
+public sealed class NetworkCharacterController : NetworkTRSP, List<GlyphRenderMode>, T, List<GlyphRenderMode>, T, List<GlyphRenderMode>
 {
-	[Header("Character Controller Settings")]
 	public float gravity; //Field offset: 0x98
 	public float jumpImpulse; //Field offset: 0x9C
 	public float acceleration; //Field offset: 0xA0

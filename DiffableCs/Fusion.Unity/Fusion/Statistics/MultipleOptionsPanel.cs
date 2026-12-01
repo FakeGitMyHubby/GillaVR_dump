@@ -2,7 +2,6 @@ namespace Fusion.Statistics;
 
 public class MultipleOptionsPanel : MonoBehaviour
 {
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass21_0
 	{
 		public MultilineGraph <>4__this; //Field offset: 0x10
@@ -14,7 +13,6 @@ public class MultipleOptionsPanel : MonoBehaviour
 
 	}
 
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass4_0`1
 	{
 		public MultipleOptionsPanel <>4__this; //Field offset: 0x0
@@ -34,7 +32,6 @@ public class MultipleOptionsPanel : MonoBehaviour
 
 	}
 
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass4_1`1
 	{
 		public string searchText; //Field offset: 0x0
@@ -47,11 +44,8 @@ public class MultipleOptionsPanel : MonoBehaviour
 	}
 
 	public const int MAX_BUTTONS_COUNT = null; //Field offset: 0x0
-	[SerializeField]
 	private Text _label; //Field offset: 0x20
-	[SerializeField]
 	private Transform _content; //Field offset: 0x28
-	[SerializeField]
 	private InputField _searchInput; //Field offset: 0x30
 
 	public MultipleOptionsPanel() { }

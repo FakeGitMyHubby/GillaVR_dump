@@ -1,6 +1,5 @@
 namespace Fusion;
 
-[Flags]
 public enum SimulationModes : int
 {
 	Server = null,

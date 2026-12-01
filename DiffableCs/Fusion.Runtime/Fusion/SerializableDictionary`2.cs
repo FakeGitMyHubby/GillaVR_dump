@@ -1,18 +1,14 @@
 namespace Fusion;
 
-[DefaultMember("Item")]
-public class SerializableDictionary`2 : SerializableDictionary, T, Action<ProBuilderMesh>, T, Action<PublishDraftItemResponse>, T
+public class SerializableDictionary`2 : SerializableDictionary, IReadOnlyList<Match>, T, IReadOnlyList<object>, T, IReadOnlyList<ParameterExpression>
 {
-	public struct Enumerator : Action<ParameterDictionary>, T, Action<PlayFabError>
+	public struct Enumerator : T, IReadOnlyList<JsonConverter>, T
 	{
-		[CompilerGenerated]
-		[DebuggerBrowsable(0)]
 		private RingBuffer<T> <ringBuffer>P; //Field offset: 0x0
 		private int _index; //Field offset: 0x0
 
 		public T Current
 		{
-			[IsReadOnly]
 			 get { } //Length: 76
 		}
 
@@ -25,7 +21,6 @@ public class SerializableDictionary`2 : SerializableDictionary, T, Action<ProBui
 
 		public void Dispose() { }
 
-		[IsReadOnly]
 		public T get_Current() { }
 
 		public bool MoveNext() { }
@@ -38,7 +33,6 @@ public class SerializableDictionary`2 : SerializableDictionary, T, Action<ProBui
 
 	public const string ItemsPropertyPath = null; //Field offset: 0x0
 	public const string EntryKeyPropertyPath = null; //Field offset: 0x0
-	[SerializeField]
 	private Entry<TKey, TValue>[] _items; //Field offset: 0x0
 	private List<ValueTuple<Entry<TKey, TValue>, int>> _duplicatesAndNulls; //Field offset: 0x0
 	private Dictionary<TKey, TValue> _dictionary; //Field offset: 0x0

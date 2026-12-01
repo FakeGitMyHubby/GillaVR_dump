@@ -1,6 +1,6 @@
 namespace System.ComponentModel;
 
-public interface INestedContainer : T2, T
+public interface INestedContainer : IEqualityComparer<UnmanagedDataHandle>, T
 {
 
 	public IComponent Owner

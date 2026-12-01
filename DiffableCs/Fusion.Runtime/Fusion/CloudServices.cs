@@ -1,9 +1,8 @@
 namespace Fusion;
 
-internal class CloudServices : T, Action<IDebugDisplaySettingsData>, T, Action<ILckCamera>, T
+internal class CloudServices : IProcessor<float>, T, IPropertyAccept<TContainer>, T, IPropertyAccept<TContainer>
 {
-	[CompilerGenerated]
-	private sealed class <<HandleReflexiveInfoMessage>b__98_0>d : T
+	private sealed class <<HandleReflexiveInfoMessage>b__98_0>d : IOrderedEnumerable<TSource>
 	{
 		public int <>1__state; //Field offset: 0x10
 		public AsyncTaskMethodBuilder <>t__builder; //Field offset: 0x18
@@ -16,13 +15,11 @@ internal class CloudServices : T, Action<IDebugDisplaySettingsData>, T, Action<I
 
 		private void MoveNext() { }
 
-		[DebuggerHidden]
 		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
-	[CompilerGenerated]
-	private sealed class <<MoveSessionToNewRoom>g__RejoinSession|117_1>d : Action<GetPublisherDataResult>
+	private sealed class <<MoveSessionToNewRoom>g__RejoinSession|117_1>d : T
 	{
 		public int <>1__state; //Field offset: 0x10
 		public AsyncTaskMethodBuilder <>t__builder; //Field offset: 0x18
@@ -47,13 +44,11 @@ internal class CloudServices : T, Action<IDebugDisplaySettingsData>, T, Action<I
 
 		private void MoveNext() { }
 
-		[DebuggerHidden]
 		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
-	[CompilerGenerated]
-	private sealed class <<MoveSessionToNewRoom>g__WaitRejoin|117_0>d : T
+	private sealed class <<MoveSessionToNewRoom>g__WaitRejoin|117_0>d : IOrderedEnumerable<TSource>
 	{
 		public int <>1__state; //Field offset: 0x10
 		public AsyncTaskMethodBuilder <>t__builder; //Field offset: 0x18
@@ -69,12 +64,11 @@ internal class CloudServices : T, Action<IDebugDisplaySettingsData>, T, Action<I
 
 		private void MoveNext() { }
 
-		[DebuggerHidden]
 		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
-	private sealed class <<Run_ReversePing>b__0>d : Action<GetPurchaseResult>
+	private sealed class <<Run_ReversePing>b__0>d : T
 	{
 		public int <>1__state; //Field offset: 0x10
 		public AsyncTaskMethodBuilder <>t__builder; //Field offset: 0x18
@@ -87,12 +81,10 @@ internal class CloudServices : T, Action<IDebugDisplaySettingsData>, T, Action<I
 
 		private void MoveNext() { }
 
-		[DebuggerHidden]
 		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
-	[CompilerGenerated]
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
@@ -106,7 +98,6 @@ internal class CloudServices : T, Action<IDebugDisplaySettingsData>, T, Action<I
 
 	}
 
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass114_0
 	{
 		private struct Segment
@@ -125,15 +116,12 @@ internal class CloudServices : T, Action<IDebugDisplaySettingsData>, T, Action<I
 
 		public <>c__DisplayClass114_0() { }
 
-		[AsyncStateMachine(typeof(<<Run_ReversePing>b__0>d))]
-		[DebuggerStepThrough]
 		internal Task <Run_ReversePing>b__0(CancellationToken token) { }
 
 		internal bool <Run_ReversePing>g__SendPing|1(NetAddress netAddress) { }
 
 	}
 
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass116_0
 	{
 		public CloudServices <>4__this; //Field offset: 0x10
@@ -145,8 +133,7 @@ internal class CloudServices : T, Action<IDebugDisplaySettingsData>, T, Action<I
 
 	}
 
-	[CompilerGenerated]
-	private sealed class <ConfirmJoin>d__102 : T
+	private sealed class <ConfirmJoin>d__102 : IOrderedEnumerable<TSource>
 	{
 		public int <>1__state; //Field offset: 0x10
 		public AsyncTaskMethodBuilder<bool> <>t__builder; //Field offset: 0x18
@@ -159,13 +146,11 @@ internal class CloudServices : T, Action<IDebugDisplaySettingsData>, T, Action<I
 
 		private void MoveNext() { }
 
-		[DebuggerHidden]
 		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
-	[CompilerGenerated]
-	private sealed class <ConnectToCloud>d__72 : Action<GetQueueStatisticsResult>
+	private sealed class <ConnectToCloud>d__72 : T
 	{
 		public int <>1__state; //Field offset: 0x10
 		public AsyncTaskMethodBuilder <>t__builder; //Field offset: 0x18
@@ -179,13 +164,11 @@ internal class CloudServices : T, Action<IDebugDisplaySettingsData>, T, Action<I
 
 		private void MoveNext() { }
 
-		[DebuggerHidden]
 		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
-	[CompilerGenerated]
-	private sealed class <DisconnectFromCloud>d__75 : T
+	private sealed class <DisconnectFromCloud>d__75 : IOrderedEnumerable<TSource>
 	{
 		public int <>1__state; //Field offset: 0x10
 		public AsyncTaskMethodBuilder <>t__builder; //Field offset: 0x18
@@ -196,13 +179,11 @@ internal class CloudServices : T, Action<IDebugDisplaySettingsData>, T, Action<I
 
 		private void MoveNext() { }
 
-		[DebuggerHidden]
 		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
-	[CompilerGenerated]
-	private sealed class <HandleReflexiveInfoMessage>d__98 : Action<GetRemoteLoginEndpointResponse>
+	private sealed class <HandleReflexiveInfoMessage>d__98 : T
 	{
 		public int <>1__state; //Field offset: 0x10
 		public AsyncVoidMethodBuilder <>t__builder; //Field offset: 0x18
@@ -219,13 +200,11 @@ internal class CloudServices : T, Action<IDebugDisplaySettingsData>, T, Action<I
 
 		private void MoveNext() { }
 
-		[DebuggerHidden]
 		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
-	[CompilerGenerated]
-	private sealed class <HandleStartMessage>d__95 : T
+	private sealed class <HandleStartMessage>d__95 : IProcessor<T>
 	{
 		public int <>1__state; //Field offset: 0x10
 		public AsyncVoidMethodBuilder <>t__builder; //Field offset: 0x18
@@ -251,13 +230,11 @@ internal class CloudServices : T, Action<IDebugDisplaySettingsData>, T, Action<I
 
 		private void MoveNext() { }
 
-		[DebuggerHidden]
 		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
-	[CompilerGenerated]
-	private sealed class <MoveSessionToNewRoom>d__117 : Action<GetStatisticsForEntitiesResponse>
+	private sealed class <MoveSessionToNewRoom>d__117 : T
 	{
 		public int <>1__state; //Field offset: 0x10
 		public AsyncTaskMethodBuilder <>t__builder; //Field offset: 0x18
@@ -270,13 +247,11 @@ internal class CloudServices : T, Action<IDebugDisplaySettingsData>, T, Action<I
 
 		private void MoveNext() { }
 
-		[DebuggerHidden]
 		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
-	[CompilerGenerated]
-	private sealed class <QueryReflexiveInfo>d__110 : T
+	private sealed class <QueryReflexiveInfo>d__110 : IProcessor<T>
 	{
 		public int <>1__state; //Field offset: 0x10
 		public AsyncTaskMethodBuilder<StunResult> <>t__builder; //Field offset: 0x18
@@ -289,13 +264,11 @@ internal class CloudServices : T, Action<IDebugDisplaySettingsData>, T, Action<I
 
 		private void MoveNext() { }
 
-		[DebuggerHidden]
 		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
-	[CompilerGenerated]
-	private sealed class <SendJoin>d__88 : Action<IAsyncOperation>
+	private sealed class <SendJoin>d__88 : T
 	{
 		public int <>1__state; //Field offset: 0x10
 		public AsyncTaskMethodBuilder <>t__builder; //Field offset: 0x18
@@ -318,13 +291,11 @@ internal class CloudServices : T, Action<IDebugDisplaySettingsData>, T, Action<I
 
 		private void MoveNext() { }
 
-		[DebuggerHidden]
 		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
-	[CompilerGenerated]
-	private sealed class <Service_HostMigrationSnapshot>d__105 : T
+	private sealed class <Service_HostMigrationSnapshot>d__105 : IProcessor<T>
 	{
 		public int <>1__state; //Field offset: 0x10
 		public AsyncTaskMethodBuilder<bool> <>t__builder; //Field offset: 0x18
@@ -335,7 +306,6 @@ internal class CloudServices : T, Action<IDebugDisplaySettingsData>, T, Action<I
 
 		private void MoveNext() { }
 
-		[DebuggerHidden]
 		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
@@ -348,11 +318,7 @@ internal class CloudServices : T, Action<IDebugDisplaySettingsData>, T, Action<I
 
 	}
 
-	[CompilerGenerated]
-	[DebuggerBrowsable(0)]
 	private bool <IsNATPunchthroughEnabled>k__BackingField; //Field offset: 0x10
-	[CompilerGenerated]
-	[DebuggerBrowsable(0)]
 	private string <CustomSTUNServer>k__BackingField; //Field offset: 0x18
 	private readonly CloudServicesMetadata _metadata; //Field offset: 0x20
 	private readonly NetworkRunner _runner; //Field offset: 0x28
@@ -375,7 +341,6 @@ internal class CloudServices : T, Action<IDebugDisplaySettingsData>, T, Action<I
 
 	public IEnumerable<PlayerRef> CommittedPlayerInternal
 	{
-		[IteratorStateMachine(typeof(<get_CommittedPlayerInternal>d__120))]
 		 get { } //Length: 116
 	}
 
@@ -396,9 +361,7 @@ internal class CloudServices : T, Action<IDebugDisplaySettingsData>, T, Action<I
 
 	public string CustomSTUNServer
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		internal set { } //Length: 8
 	}
 
@@ -429,9 +392,7 @@ internal class CloudServices : T, Action<IDebugDisplaySettingsData>, T, Action<I
 
 	public bool IsNATPunchthroughEnabled
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		internal set { } //Length: 8
 	}
 
@@ -455,7 +416,6 @@ internal class CloudServices : T, Action<IDebugDisplaySettingsData>, T, Action<I
 		 get { } //Length: 64
 	}
 
-	[TupleElementNames(new IL2CPP_TYPE_STRING[] {"average", "last"})]
 	public ValueTuple<double, double> RoundTripTime
 	{
 		 get { } //Length: 300
@@ -473,49 +433,30 @@ internal class CloudServices : T, Action<IDebugDisplaySettingsData>, T, Action<I
 
 	public CloudServices(NetworkRunner runner, CloudCommunicator communicator = null, RealtimeClient client = null, FusionAppSettings appSettings = null) { }
 
-	[AsyncStateMachine(typeof(<<HandleReflexiveInfoMessage>b__98_0>d))]
-	[CompilerGenerated]
-	[DebuggerStepThrough]
 	private Task <HandleReflexiveInfoMessage>b__98_0(CancellationToken token) { }
 
-	[AsyncStateMachine(typeof(<<MoveSessionToNewRoom>g__RejoinSession|117_1>d))]
-	[CompilerGenerated]
-	[DebuggerStepThrough]
 	private Task <MoveSessionToNewRoom>g__RejoinSession|117_1(GameMode gameMode, CancellationToken cancellationToken, string targetSession) { }
 
-	[AsyncStateMachine(typeof(<<MoveSessionToNewRoom>g__WaitRejoin|117_0>d))]
-	[CompilerGenerated]
-	[DebuggerStepThrough]
 	private Task <MoveSessionToNewRoom>g__WaitRejoin|117_0(CancellationToken cancellationToken) { }
 
-	[CompilerGenerated]
 	private bool <QueryReflexiveInfo>g__KeepRunning|110_0() { }
 
-	[CompilerGenerated]
 	private bool <QueryReflexiveInfo>g__SendAnyData|110_1(byte[] requestBytes, NetAddress target) { }
 
-	[CompilerGenerated]
 	private Task<bool> <SetupDummyTraffic>b__109_0() { }
 
-	[CompilerGenerated]
 	private void <SetupDummyTraffic>g__SendDummyTraffic|109_1(byte[] buffer) { }
 
 	private AsyncConfig BuildAsyncConfig(CancellationToken externalCancellationToken = null) { }
 
 	private bool CheckSubnet(NetAddress remotePrivateEndPoint) { }
 
-	[AsyncStateMachine(typeof(<ConfirmJoin>d__102))]
-	[DebuggerStepThrough]
 	private Task<bool> ConfirmJoin() { }
 
 	private void Connect(NATPunchStage punchStage, NetAddress endPoint) { }
 
-	[AsyncStateMachine(typeof(<ConnectToCloud>d__72))]
-	[DebuggerStepThrough]
 	public Task ConnectToCloud(AppSettings appSettings, AuthenticationValues authentication = null, CancellationToken cancellationToken = null) { }
 
-	[AsyncStateMachine(typeof(<DisconnectFromCloud>d__75))]
-	[DebuggerStepThrough]
 	public Task DisconnectFromCloud() { }
 
 	public void Dispose() { }
@@ -528,7 +469,6 @@ internal class CloudServices : T, Action<IDebugDisplaySettingsData>, T, Action<I
 
 	public string get_CachedRegionSummary() { }
 
-	[IteratorStateMachine(typeof(<get_CommittedPlayerInternal>d__120))]
 	public IEnumerable<PlayerRef> get_CommittedPlayerInternal() { }
 
 	public ICommunicator get_Communicator() { }
@@ -537,7 +477,6 @@ internal class CloudServices : T, Action<IDebugDisplaySettingsData>, T, Action<I
 
 	public ProtocolMessageVersion get_CurrentProtocolMessageVersion() { }
 
-	[CompilerGenerated]
 	public string get_CustomSTUNServer() { }
 
 	public bool get_IsCloudReady() { }
@@ -550,7 +489,6 @@ internal class CloudServices : T, Action<IDebugDisplaySettingsData>, T, Action<I
 
 	public bool get_IsMasterClient() { }
 
-	[CompilerGenerated]
 	public bool get_IsNATPunchthroughEnabled() { }
 
 	private bool get_IsServerOrMasterClient() { }
@@ -583,14 +521,10 @@ internal class CloudServices : T, Action<IDebugDisplaySettingsData>, T, Action<I
 
 	private void HandlePlayerRefMapping(int sender, PlayerRefMapping msg) { }
 
-	[AsyncStateMachine(typeof(<HandleReflexiveInfoMessage>d__98))]
-	[DebuggerStepThrough]
 	private void HandleReflexiveInfoMessage(int sender, ReflexiveInfo reflexiveInfo) { }
 
 	private void HandleSnapshotMessage(int sender, Snapshot snapshot) { }
 
-	[AsyncStateMachine(typeof(<HandleStartMessage>d__95))]
-	[DebuggerStepThrough]
 	private void HandleStartMessage(int sender, Start start) { }
 
 	public bool IsPlayerCommitted(PlayerRef player) { }
@@ -599,8 +533,6 @@ internal class CloudServices : T, Action<IDebugDisplaySettingsData>, T, Action<I
 
 	public Task<short> JoinSessionLobby(SessionLobby sessionLobby, string lobbyID = null, LobbyType lobbyType = null, CancellationToken cancellationToken = null) { }
 
-	[AsyncStateMachine(typeof(<MoveSessionToNewRoom>d__117))]
-	[DebuggerStepThrough]
 	private Task MoveSessionToNewRoom(CancellationToken token, string sessionId) { }
 
 	public void OnConnected() { }
@@ -655,8 +587,6 @@ internal class CloudServices : T, Action<IDebugDisplaySettingsData>, T, Action<I
 
 	private void OperationFailHandler(short returnCode, string message) { }
 
-	[AsyncStateMachine(typeof(<QueryReflexiveInfo>d__110))]
-	[DebuggerStepThrough]
 	private Task<StunResult> QueryReflexiveInfo() { }
 
 	private void Run_ReversePing(NetAddress remoteAddr) { }
@@ -665,8 +595,6 @@ internal class CloudServices : T, Action<IDebugDisplaySettingsData>, T, Action<I
 
 	public void SendClearSnapshot() { }
 
-	[AsyncStateMachine(typeof(<SendJoin>d__88))]
-	[DebuggerStepThrough]
 	internal Task SendJoin(CancellationToken externalCancellationToken = null, long uniqueId = null, int playerRefOverride = null, int playerRefCountOverride = null, byte[] encryptionKeyOverride = null) { }
 
 	private void SendNetworkSyncMessage(NetworkProjectConfig projectConfig) { }
@@ -675,14 +603,10 @@ internal class CloudServices : T, Action<IDebugDisplaySettingsData>, T, Action<I
 
 	public void SendStateSnapshot(byte[] data, int snapshotSize, int tick, uint lastId) { }
 
-	[AsyncStateMachine(typeof(<Service_HostMigrationSnapshot>d__105))]
-	[DebuggerStepThrough]
 	private Task<bool> Service_HostMigrationSnapshot() { }
 
-	[CompilerGenerated]
 	internal void set_CustomSTUNServer(string value) { }
 
-	[CompilerGenerated]
 	internal void set_IsNATPunchthroughEnabled(bool value) { }
 
 	private void SetupDummyTraffic(DummyTrafficSync dummyTrafficSyncMessage) { }

@@ -1,6 +1,6 @@
 namespace Fusion;
 
-public interface IAfterUpdateRemotePrefabs : T
+public interface IAfterUpdateRemotePrefabs : IPropertyAccept<Bounds>
 {
 
 	public void AfterUpdateRemotePrefabs() { }

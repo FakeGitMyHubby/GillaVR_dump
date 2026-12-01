@@ -13,20 +13,16 @@ internal struct SimulationArgs
 
 	public bool IsPlayer
 	{
-		[IsReadOnly]
 		 get { } //Length: 20
 	}
 
 	public bool IsServer
 	{
-		[IsReadOnly]
 		 get { } //Length: 20
 	}
 
-	[IsReadOnly]
 	public bool get_IsPlayer() { }
 
-	[IsReadOnly]
 	public bool get_IsServer() { }
 
 }

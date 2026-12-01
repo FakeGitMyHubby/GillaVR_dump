@@ -1,6 +1,6 @@
 namespace UnityEngine.ProBuilder;
 
-internal struct IntVec4 : T
+internal struct IntVec4 : List<ScriptableRenderPass>
 {
 	public Vector4 value; //Field offset: 0x0
 

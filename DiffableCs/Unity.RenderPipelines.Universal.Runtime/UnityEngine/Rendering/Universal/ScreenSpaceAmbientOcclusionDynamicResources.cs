@@ -1,16 +1,8 @@
 namespace UnityEngine.Rendering.Universal;
 
-[CategoryInfo(Name = "R: SSAO Noise Textures", Order = 1000)]
-[ElementInfo(Order = 0)]
-[HideInInspector]
-[SupportedOnRenderPipeline(typeof(UniversalRenderPipelineAsset))]
-internal class ScreenSpaceAmbientOcclusionDynamicResources : T, AlignOfHelper<PassRandomWriteData>
+internal class ScreenSpaceAmbientOcclusionDynamicResources : KeyValuePair<PlayerRef, float>, T
 {
-	[ResourceFormattedPaths("Textures/BlueNoise256/LDR_LLL1_{0}.png", 0, 7, 0)]
-	[SerializeField]
 	private Texture2D[] m_BlueNoise256Textures; //Field offset: 0x10
-	[HideInInspector]
-	[SerializeField]
 	private int m_Version; //Field offset: 0x18
 
 	public Texture2D[] BlueNoise256Textures

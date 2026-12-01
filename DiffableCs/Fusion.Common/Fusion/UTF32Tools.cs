@@ -2,22 +2,17 @@ namespace Fusion;
 
 public static class UTF32Tools
 {
-	public struct CharEnumerator : IEnumerator<TElement>, T, IEnumerator<TValue>
+	public struct CharEnumerator : T, ObjectPool<VisualElementFocusChangeTarget>, T
 	{
 		private int _index; //Field offset: 0x0
 		private int _length; //Field offset: 0x4
 		private char _pendingLowSurrogate; //Field offset: 0x8
 		private uint* _ptr; //Field offset: 0x10
-		[CompilerGenerated]
-		[DebuggerBrowsable(0)]
 		private char <Current>k__BackingField; //Field offset: 0x18
 
 		public char Current
 		{
-			[CompilerGenerated]
-			[IsReadOnly]
 			 get { } //Length: 8
-			[CompilerGenerated]
 			private set { } //Length: 8
 		}
 
@@ -30,15 +25,12 @@ public static class UTF32Tools
 
 		public void Dispose() { }
 
-		[CompilerGenerated]
-		[IsReadOnly]
 		public char get_Current() { }
 
 		public bool MoveNext() { }
 
 		public void Reset() { }
 
-		[CompilerGenerated]
 		private void set_Current(char value) { }
 
 		private object System.Collections.IEnumerator.get_Current() { }

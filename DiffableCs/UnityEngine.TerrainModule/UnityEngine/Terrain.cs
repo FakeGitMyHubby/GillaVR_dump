@@ -1,14 +1,8 @@
 namespace UnityEngine;
 
-[NativeHeader("Modules/Terrain/Public/Terrain.h")]
-[NativeHeader("Runtime/Interfaces/ITerrainManager.h")]
-[NativeHeader("TerrainScriptingClasses.h")]
-[StaticAccessor("GetITerrainManager()", 1)]
-[UsedByNativeCode]
 public sealed class Terrain : Behaviour
 {
 
-	[NativeProperty("ActiveTerrainsScriptingArray")]
 	public static Terrain[] activeTerrains
 	{
 		 get { } //Length: 40

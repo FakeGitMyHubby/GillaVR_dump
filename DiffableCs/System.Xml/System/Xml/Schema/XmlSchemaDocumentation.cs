@@ -7,20 +7,16 @@ public class XmlSchemaDocumentation : XmlSchemaObject
 	private string language; //Field offset: 0x40
 	private XmlNode[] markup; //Field offset: 0x48
 
-	[XmlAttribute("xml:lang")]
 	public string Language
 	{
 		 set { } //Length: 212
 	}
 
-	[XmlAnyElement]
-	[XmlText]
 	public XmlNode[] Markup
 	{
 		 set { } //Length: 8
 	}
 
-	[XmlAttribute("source", DataType = "anyURI")]
 	public string Source
 	{
 		 set { } //Length: 8

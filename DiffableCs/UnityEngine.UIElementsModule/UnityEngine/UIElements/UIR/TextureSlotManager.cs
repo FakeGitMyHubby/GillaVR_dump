@@ -12,15 +12,12 @@ internal class TextureSlotManager
 	private int m_BatchTime; //Field offset: 0x24
 	private Vector4[] m_GpuTextures; //Field offset: 0x28
 	private int m_SlotCount; //Field offset: 0x30
-	[CompilerGenerated]
 	private int <FreeSlots>k__BackingField; //Field offset: 0x34
 	internal TextureRegistry textureRegistry; //Field offset: 0x38
 
 	public int FreeSlots
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		private set { } //Length: 8
 	}
 
@@ -32,7 +29,6 @@ internal class TextureSlotManager
 
 	public int FindOldestSlot() { }
 
-	[CompilerGenerated]
 	public int get_FreeSlots() { }
 
 	public int IndexOf(TextureId id) { }
@@ -41,7 +37,6 @@ internal class TextureSlotManager
 
 	public void Reset() { }
 
-	[CompilerGenerated]
 	private void set_FreeSlots(int value) { }
 
 	public void SetGpuData(int slotIndex, TextureId id, int textureWidth, int textureHeight, float sdfScale, float sharpness, bool isPremultiplied) { }

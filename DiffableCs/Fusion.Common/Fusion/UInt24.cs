@@ -1,7 +1,6 @@
 namespace Fusion;
 
-[IsReadOnly]
-public struct UInt24 : T
+public struct UInt24 : ObjectPool<List<VisualElement>>
 {
 	public const uint MaxValue = null; //Field offset: 0x0
 	public const uint MinValue = null; //Field offset: 0x0

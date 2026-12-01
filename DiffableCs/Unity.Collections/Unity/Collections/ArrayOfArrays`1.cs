@@ -1,7 +1,6 @@
 namespace Unity.Collections;
 
-[DefaultMember("Item")]
-internal struct ArrayOfArrays`1 : T
+internal struct ArrayOfArrays`1 : LinkedPoolItem<TextureInfo>
 {
 	private AllocatorHandle m_backingAllocatorHandle; //Field offset: 0x0
 	private int m_lengthInElements; //Field offset: 0x0
@@ -44,16 +43,10 @@ internal struct ArrayOfArrays`1 : T
 
 	private int BlockIndexOfElement(int elementIndex) { }
 
-	[Conditional("ENABLE_UNITY_COLLECTIONS_CHECKS")]
-	[Conditional("UNITY_DOTS_DEBUG")]
 	private void CheckBlockIndex(int blockIndex) { }
 
-	[Conditional("ENABLE_UNITY_COLLECTIONS_CHECKS")]
-	[Conditional("UNITY_DOTS_DEBUG")]
 	private void CheckBlockIsNotNull(int blockIndex) { }
 
-	[Conditional("ENABLE_UNITY_COLLECTIONS_CHECKS")]
-	[Conditional("UNITY_DOTS_DEBUG")]
 	private void CheckElementIndex(int elementIndex) { }
 
 	public void Clear() { }

@@ -1,8 +1,6 @@
 namespace Unity.Mathematics;
 
-[DefaultMember("Item")]
-[Il2CppEagerStaticClassConstruction]
-public struct float3x3 : IEquatable<U>, T
+public struct float3x3 : T, PlayFabRequestEvent<LoginWithKongregateRequest>
 {
 	public static readonly float3x3 identity; //Field offset: 0x0
 	public float3 c0; //Field offset: 0x0

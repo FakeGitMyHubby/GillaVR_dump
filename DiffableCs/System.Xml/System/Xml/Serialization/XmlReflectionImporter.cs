@@ -2,8 +2,7 @@ namespace System.Xml.Serialization;
 
 public class XmlReflectionImporter
 {
-	[CompilerGenerated]
-	private struct <GetEntityAsync>d__15 : T
+	private struct <GetEntityAsync>d__15 : INamedProperties<Cursor>
 	{
 		public int <>1__state; //Field offset: 0x0
 		public AsyncTaskMethodBuilder<object> <>t__builder; //Field offset: 0x8
@@ -14,7 +13,6 @@ public class XmlReflectionImporter
 
 		private void MoveNext() { }
 
-		[DebuggerHidden]
 		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}

@@ -39,46 +39,34 @@ public class HableCurve
 
 	}
 
-	[CompilerGenerated]
 	private float <whitePoint>k__BackingField; //Field offset: 0x10
-	[CompilerGenerated]
 	private float <inverseWhitePoint>k__BackingField; //Field offset: 0x14
-	[CompilerGenerated]
 	private float <x0>k__BackingField; //Field offset: 0x18
-	[CompilerGenerated]
 	private float <x1>k__BackingField; //Field offset: 0x1C
 	public readonly Segment[] segments; //Field offset: 0x20
 	public readonly Uniforms uniforms; //Field offset: 0x28
 
 	public float inverseWhitePoint
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		private set { } //Length: 8
 	}
 
 	public float whitePoint
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		private set { } //Length: 8
 	}
 
 	public float x0
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		private set { } //Length: 8
 	}
 
 	public float x1
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		private set { } //Length: 8
 	}
 
@@ -90,32 +78,24 @@ public class HableCurve
 
 	private float EvalDerivativeLinearGamma(float m, float b, float g, float x) { }
 
-	[CompilerGenerated]
 	public float get_inverseWhitePoint() { }
 
-	[CompilerGenerated]
 	public float get_whitePoint() { }
 
-	[CompilerGenerated]
 	public float get_x0() { }
 
-	[CompilerGenerated]
 	public float get_x1() { }
 
 	public void Init(float toeStrength, float toeLength, float shoulderStrength, float shoulderLength, float shoulderAngle, float gamma) { }
 
 	private void InitSegments(DirectParams srcParams) { }
 
-	[CompilerGenerated]
 	private void set_inverseWhitePoint(float value) { }
 
-	[CompilerGenerated]
 	private void set_whitePoint(float value) { }
 
-	[CompilerGenerated]
 	private void set_x0(float value) { }
 
-	[CompilerGenerated]
 	private void set_x1(float value) { }
 
 	private void SolveAB(out float lnA, out float B, float x0, float y0, float m) { }

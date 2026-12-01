@@ -1,12 +1,11 @@
 namespace UnityEngine.InputSystem.Utilities;
 
-[DefaultMember("Item")]
-public struct ReadOnlyArray`1 : T, Action<Dictionary<string, string>>, T, Action<FrameOut<T>>
+public struct ReadOnlyArray`1 : IList<Match>, T, IList<NetSyncSession>, T
 {
-	private class Enumerator : T, Action<TResult>, T
+	private class Enumerator : IList<JsonSchemaModel>, T, IList<JsonSchemaModel>
 	{
 		internal int m_Index; //Field offset: 0x0
-		internal OneOrMore<TValue, TList> m_List; //Field offset: 0x0
+		internal OneOrMore<TValue, TValue> m_List; //Field offset: 0x0
 
 		public TValue Current
 		{

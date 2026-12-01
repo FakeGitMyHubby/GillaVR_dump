@@ -2,8 +2,7 @@ namespace Liv.Lck.Tablet;
 
 public class LckSaveEchoButton : MonoBehaviour
 {
-	[CompilerGenerated]
-	private struct <ResetAfterError>d__12 : IDataReader<T>
+	private struct <ResetAfterError>d__12 : T
 	{
 		public int <>1__state; //Field offset: 0x0
 		public AsyncTaskMethodBuilder <>t__builder; //Field offset: 0x8
@@ -12,7 +11,6 @@ public class LckSaveEchoButton : MonoBehaviour
 
 		private void MoveNext() { }
 
-		[DebuggerHidden]
 		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
@@ -29,11 +27,8 @@ public class LckSaveEchoButton : MonoBehaviour
 	private const string _lowStorageString = null; //Field offset: 0x0
 	private const string _errorString = null; //Field offset: 0x0
 	private const int EchoStartingPeriodSeconds = null; //Field offset: 0x0
-	[InjectLck]
 	private ILckService _lckService; //Field offset: 0x20
-	[SerializeField]
 	private LckButton _button; //Field offset: 0x28
-	[SerializeField]
 	private LckDiscreetAudioController _audioController; //Field offset: 0x30
 	private int _lastDisplayedSeconds; //Field offset: 0x38
 	private int _maxBufferSeconds; //Field offset: 0x3C
@@ -58,7 +53,6 @@ public class LckSaveEchoButton : MonoBehaviour
 
 	private void OnError() { }
 
-	[AsyncStateMachine(typeof(<ResetAfterError>d__16))]
 	private Task ResetAfterError() { }
 
 	private void Start() { }

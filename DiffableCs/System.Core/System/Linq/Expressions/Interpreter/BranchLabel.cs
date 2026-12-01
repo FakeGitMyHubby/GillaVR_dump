@@ -6,7 +6,6 @@ internal sealed class BranchLabel
 	private int _stackDepth; //Field offset: 0x14
 	private int _continuationStackDepth; //Field offset: 0x18
 	private List<int> _forwardBranchFixups; //Field offset: 0x20
-	[CompilerGenerated]
 	private int <LabelIndex>k__BackingField; //Field offset: 0x28
 
 	internal bool HasRuntimeLabel
@@ -16,9 +15,7 @@ internal sealed class BranchLabel
 
 	internal int LabelIndex
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		 set { } //Length: 8
 	}
 
@@ -35,14 +32,12 @@ internal sealed class BranchLabel
 
 	internal bool get_HasRuntimeLabel() { }
 
-	[CompilerGenerated]
 	internal int get_LabelIndex() { }
 
 	internal int get_TargetIndex() { }
 
 	internal void Mark(InstructionList instructions) { }
 
-	[CompilerGenerated]
 	internal void set_LabelIndex(int value) { }
 
 	internal RuntimeLabel ToRuntimeLabel() { }

@@ -1,7 +1,6 @@
 namespace System.Runtime.Remoting.Messaging;
 
-[ComVisible(True)]
-public class AsyncResult : T, T1, T
+public class AsyncResult : T, IDictionary<TKey, TItem>, T
 {
 	private object async_state; //Field offset: 0x10
 	private WaitHandle handle; //Field offset: 0x18

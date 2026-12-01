@@ -3,7 +3,7 @@ namespace Unity.Properties;
 public interface IPropertyVisitor
 {
 
-	public void Visit(Property<TContainer, TValue> property, ref TContainer container) { }
+	public void Visit(Property<TKey, TValue> property, ref TKey container) { }
 
 }
 

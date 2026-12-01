@@ -1,6 +1,5 @@
 namespace UnityEngine.Rendering.RenderGraphModule;
 
-[DebuggerDisplay("RenderPass: {name} (Index:{index} Async:{enableAsyncCompute})")]
 internal sealed class RasterRenderGraphPass`1
 {
 	internal static RasterGraphContext c; //Field offset: 0x0

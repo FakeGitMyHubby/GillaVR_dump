@@ -1,6 +1,5 @@
 namespace UnityEngine.UIElements;
 
-[NativeHeader("Modules/UIElements/Core/Native/Transform/NativeTransformUtils.h")]
 internal static class NativeTransformUtils
 {
 	private delegate ContainsPointDelegate

@@ -3,7 +3,6 @@
 public class UInt64EmptyStringConverter
 {
 
-	[Preserve]
 	public UInt64EmptyStringConverter() { }
 
 	public override ulong ReadJson(JsonReader reader, Type objectType, ulong existingValue, bool hasExistingValue, JsonSerializer serializer) { }

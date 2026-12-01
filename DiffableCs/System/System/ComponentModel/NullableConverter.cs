@@ -2,28 +2,22 @@ namespace System.ComponentModel;
 
 public class NullableConverter : TypeConverter
 {
-	[CompilerGenerated]
 	private readonly Type <NullableType>k__BackingField; //Field offset: 0x10
-	[CompilerGenerated]
 	private readonly Type <UnderlyingType>k__BackingField; //Field offset: 0x18
-	[CompilerGenerated]
 	private readonly TypeConverter <UnderlyingTypeConverter>k__BackingField; //Field offset: 0x20
 
 	public Type NullableType
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
 	}
 
 	public Type UnderlyingType
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
 	}
 
 	public TypeConverter UnderlyingTypeConverter
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
 	}
 
@@ -39,13 +33,10 @@ public class NullableConverter : TypeConverter
 
 	public override object CreateInstance(ITypeDescriptorContext context, IDictionary propertyValues) { }
 
-	[CompilerGenerated]
 	public Type get_NullableType() { }
 
-	[CompilerGenerated]
 	public Type get_UnderlyingType() { }
 
-	[CompilerGenerated]
 	public TypeConverter get_UnderlyingTypeConverter() { }
 
 	public override bool GetCreateInstanceSupported(ITypeDescriptorContext context) { }

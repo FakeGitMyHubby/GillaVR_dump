@@ -1,6 +1,6 @@
 namespace UnityEngine.Rendering.RadeonRays;
 
-internal struct TopLevelAccelStruct : T
+internal struct TopLevelAccelStruct : PlayFabRequestEvent<CreateTitleMultiplayerServersQuotaChangeRequest>
 {
 	public const Target topLevelBvhTarget = null; //Field offset: 0x0
 	public const Target instanceInfoTarget = null; //Field offset: 0x0

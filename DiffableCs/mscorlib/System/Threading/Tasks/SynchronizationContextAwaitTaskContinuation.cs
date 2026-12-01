@@ -2,7 +2,6 @@ namespace System.Threading.Tasks;
 
 internal sealed class SynchronizationContextAwaitTaskContinuation : AwaitTaskContinuation
 {
-	[CompilerGenerated]
 	private sealed class <>c
 	{
 		public static readonly <>c<TResult> <>9; //Field offset: 0x0

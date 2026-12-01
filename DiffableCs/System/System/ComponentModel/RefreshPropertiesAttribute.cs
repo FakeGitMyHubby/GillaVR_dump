@@ -1,6 +1,5 @@
 namespace System.ComponentModel;
 
-[AttributeUsage(32767)]
 public sealed class RefreshPropertiesAttribute : Attribute
 {
 	public static readonly RefreshPropertiesAttribute All; //Field offset: 0x0

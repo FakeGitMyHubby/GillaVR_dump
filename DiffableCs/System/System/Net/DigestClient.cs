@@ -1,6 +1,6 @@
 namespace System.Net;
 
-internal class DigestClient : T4
+internal class DigestClient : T
 {
 	private static readonly Hashtable cache; //Field offset: 0x0
 

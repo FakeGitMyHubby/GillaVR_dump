@@ -1,10 +1,6 @@
 namespace System.Data;
 
-[DefaultProperty("DataSetName")]
-[ToolboxItem("Microsoft.VSDesigner.Data.VS.DataSetToolboxItem, Microsoft.VSDesigner, Version=10.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a")]
-[XmlRoot("DataSet")]
-[XmlSchemaProvider("GetDataSetSchema")]
-public class DataSet : MarshalByValueComponent, T, Entry<ValueTuple<PlayerRef, Kind>, Vector2>, T, Entry<ValueTuple<RenderGraphResourceType, int>, List<int>>, T
+public class DataSet : MarshalByValueComponent, LckResult<RenderTexture>, T, LckResult<float>, T, LckResult<TimeSpan>
 {
 	private static int s_objectTypeCount; //Field offset: 0x0
 	private static XmlSchemaComplexType s_schemaTypeForWSDL; //Field offset: 0x8
@@ -31,59 +27,46 @@ public class DataSet : MarshalByValueComponent, T, Entry<ValueTuple<PlayerRef, K
 	private readonly int _objectID; //Field offset: 0x88
 	internal bool _useDataSetSchemaOnly; //Field offset: 0x8C
 	internal bool _udtIsWrapped; //Field offset: 0x8D
-	[CompilerGenerated]
 	private PropertyChangedEventHandler PropertyChanging; //Field offset: 0x90
-	[CompilerGenerated]
 	private MergeFailedEventHandler MergeFailed; //Field offset: 0x98
-	[CompilerGenerated]
 	private DataRowCreatedEventHandler DataRowCreated; //Field offset: 0xA0
-	[CompilerGenerated]
 	private DataSetClearEventhandler ClearFunctionCalled; //Field offset: 0xA8
-	[CompilerGenerated]
 	private EventHandler Initialized; //Field offset: 0xB0
 
 	public event EventHandler Initialized
 	{
-		[CompilerGenerated]
 		 add { } //Length: 156
-		[CompilerGenerated]
 		 remove { } //Length: 156
 	}
 
-	[DefaultValue(False)]
 	public bool CaseSensitive
 	{
 		 get { } //Length: 8
 		 set { } //Length: 792
 	}
 
-	[DefaultValue(null)]
 	public string DataSetName
 	{
 		 get { } //Length: 8
 		 set { } //Length: 348
 	}
 
-	[Browsable(False)]
 	public DataViewManager DefaultViewManager
 	{
 		 get { } //Length: 344
 	}
 
-	[DefaultValue(True)]
 	public bool EnforceConstraints
 	{
 		 get { } //Length: 8
 		 set { } //Length: 400
 	}
 
-	[Browsable(False)]
 	public PropertyCollection ExtendedProperties
 	{
 		 get { } //Length: 112
 	}
 
-	[Browsable(False)]
 	public bool IsInitialized
 	{
 		 get { } //Length: 16
@@ -101,7 +84,6 @@ public class DataSet : MarshalByValueComponent, T, Entry<ValueTuple<PlayerRef, K
 		 set { } //Length: 8
 	}
 
-	[DefaultValue(null)]
 	public string Namespace
 	{
 		 get { } //Length: 8
@@ -113,35 +95,28 @@ public class DataSet : MarshalByValueComponent, T, Entry<ValueTuple<PlayerRef, K
 		 get { } //Length: 8
 	}
 
-	[DefaultValue(null)]
 	public string Prefix
 	{
 		 get { } //Length: 8
 		 set { } //Length: 296
 	}
 
-	[DesignerSerializationVisibility(2)]
 	public DataRelationCollection Relations
 	{
 		 get { } //Length: 8
 	}
 
-	[DefaultValue(0)]
 	public SerializationFormat RemotingFormat
 	{
 		 get { } //Length: 8
 		 set { } //Length: 160
 	}
 
-	[Browsable(False)]
-	[DesignerSerializationVisibility(0)]
 	public virtual SchemaSerializationMode SchemaSerializationMode
 	{
 		 get { } //Length: 8
 	}
 
-	[Browsable(False)]
-	[DesignerSerializationVisibility(0)]
 	public override ISite Site
 	{
 		 get { } //Length: 8
@@ -153,7 +128,6 @@ public class DataSet : MarshalByValueComponent, T, Entry<ValueTuple<PlayerRef, K
 		 get { } //Length: 8
 	}
 
-	[DesignerSerializationVisibility(2)]
 	public DataTableCollection Tables
 	{
 		 get { } //Length: 8
@@ -167,7 +141,6 @@ public class DataSet : MarshalByValueComponent, T, Entry<ValueTuple<PlayerRef, K
 
 	protected DataSet(SerializationInfo info, StreamingContext context, bool ConstructSchema) { }
 
-	[CompilerGenerated]
 	public void add_Initialized(EventHandler value) { }
 
 	public void BeginInit() { }
@@ -294,7 +267,6 @@ public class DataSet : MarshalByValueComponent, T, Entry<ValueTuple<PlayerRef, K
 
 	internal void ReadXSDSchema(XmlReader reader, bool denyResolving) { }
 
-	[CompilerGenerated]
 	public void remove_Initialized(EventHandler value) { }
 
 	public virtual void Reset() { }

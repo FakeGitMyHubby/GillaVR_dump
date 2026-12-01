@@ -1,8 +1,5 @@
 namespace UnityEngine;
 
-[NativeHeader("Modules/Animation/HumanDescription.h")]
-[NativeHeader("Modules/Animation/ScriptBindings/AvatarBuilder.bindings.h")]
-[NativeType(1, "MonoHumanLimit")]
 public struct HumanLimit
 {
 	private Vector3 m_Min; //Field offset: 0x0

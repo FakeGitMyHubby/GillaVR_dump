@@ -1,6 +1,5 @@
 namespace UnityEngine.Rendering;
 
-[BurstCompile]
 internal static class MeshRendererProcessorBurst
 {
 	internal static class AnyInstanceUseBlendProbes_0000032B$BurstDirectCall
@@ -9,14 +8,12 @@ internal static class MeshRendererProcessorBurst
 
 		private static nint GetFunctionPointer() { }
 
-		[BurstDiscard]
 		private static void GetFunctionPointerDiscard(ref nint unnamed_param_0) { }
 
 		public static bool Invoke(in NativeArray<InstanceHandle> instances, ref RenderWorld renderWorld) { }
 
 	}
 
-	[UnmanagedFunctionPointer(2)]
 	internal delegate AnyInstanceUseBlendProbes_0000032B$PostfixBurstDelegate
 	{
 
@@ -36,14 +33,12 @@ internal static class MeshRendererProcessorBurst
 
 		private static nint GetFunctionPointer() { }
 
-		[BurstDiscard]
 		private static void GetFunctionPointerDiscard(ref nint unnamed_param_0) { }
 
 		public static void Invoke(in NativeReference<GPUArchetypeManager> archetypeManager, in NativeArray<GPUComponentJaggedUpdate> componentUpdates, ref NativeArray<GPUComponentUploadSource> uploadSources, GPUComponentSet* overrideComponentSet) { }
 
 	}
 
-	[UnmanagedFunctionPointer(2)]
 	internal delegate BuildGPUComponentOverrideUploadSources_0000032A$PostfixBurstDelegate
 	{
 
@@ -63,14 +58,12 @@ internal static class MeshRendererProcessorBurst
 
 		private static nint GetFunctionPointer() { }
 
-		[BurstDiscard]
 		private static void GetFunctionPointerDiscard(ref nint unnamed_param_0) { }
 
 		public static void Invoke(in NativeReference<GPUArchetypeManager> archetypeManager, in DefaultGPUComponents defaultGPUComponents, MeshRendererUpdateBatch* updateBatch, in GPUComponentSet overrideComponentSet, bool useSharedGPUArchetype, ref NativeArray<GPUArchetypeHandle> archetypes) { }
 
 	}
 
-	[UnmanagedFunctionPointer(2)]
 	internal delegate ComputeInstanceGPUArchetypes_00000329$PostfixBurstDelegate
 	{
 
@@ -84,7 +77,6 @@ internal static class MeshRendererProcessorBurst
 
 	}
 
-	[UnmanagedFunctionPointer(2)]
 	internal delegate DidGPUArchetypeChange_0000032C$PostfixBurstDelegate
 	{
 
@@ -98,21 +90,14 @@ internal static class MeshRendererProcessorBurst
 
 	}
 
-	[BurstCompile(DisableSafetyChecks = True, OptimizeFor = 1)]
-	private struct FindRenderersFromMaterialOrMeshJob : IEnumerable<T>
+	private struct FindRenderersFromMaterialOrMeshJob : T
 	{
 		public const int k_BatchSize = null; //Field offset: 0x0
-		[ReadOnly]
 		public RenderWorld renderWorld; //Field offset: 0x0
-		[ReadOnly]
 		public NativeHashSet<EntityId> materialIDs; //Field offset: 0x1D0
-		[ReadOnly]
 		public NativeHashSet<EntityId> meshIDs; //Field offset: 0x1D8
-		[ReadOnly]
 		public NativeArray<EntityId> sortedExcludeRendererIDs; //Field offset: 0x1E0
-		[WriteOnly]
 		public ParallelWriter<EntityId> selectedRenderIDsForMaterials; //Field offset: 0x1F0
-		[WriteOnly]
 		public ParallelWriter<EntityId> selectedRenderIDsForMeshes; //Field offset: 0x1F8
 
 		public void Execute(int startIndex, int count) { }
@@ -120,32 +105,20 @@ internal static class MeshRendererProcessorBurst
 	}
 
 
-	[BurstCompile(DisableSafetyChecks = True, OptimizeFor = 1)]
-	[MonoPInvokeCallback(typeof(AnyInstanceUseBlendProbes_0000032B$PostfixBurstDelegate))]
 	public static bool AnyInstanceUseBlendProbes(in NativeArray<InstanceHandle> instances, ref RenderWorld renderWorld) { }
 
-	[BurstCompile(DisableSafetyChecks = True, OptimizeFor = 1)]
 	internal static bool AnyInstanceUseBlendProbes$BurstManaged(in NativeArray<InstanceHandle> instances, ref RenderWorld renderWorld) { }
 
-	[BurstCompile(DisableSafetyChecks = True, OptimizeFor = 1)]
-	[MonoPInvokeCallback(typeof(BuildGPUComponentOverrideUploadSources_0000032A$PostfixBurstDelegate))]
 	public static void BuildGPUComponentOverrideUploadSources(in NativeReference<GPUArchetypeManager> archetypeManager, in NativeArray<GPUComponentJaggedUpdate> componentUpdates, ref NativeArray<GPUComponentUploadSource> uploadSources, GPUComponentSet* overrideComponentSet) { }
 
-	[BurstCompile(DisableSafetyChecks = True, OptimizeFor = 1)]
 	internal static void BuildGPUComponentOverrideUploadSources$BurstManaged(in NativeReference<GPUArchetypeManager> archetypeManager, in NativeArray<GPUComponentJaggedUpdate> componentUpdates, ref NativeArray<GPUComponentUploadSource> uploadSources, GPUComponentSet* overrideComponentSet) { }
 
-	[BurstCompile(DisableSafetyChecks = True, OptimizeFor = 1)]
-	[MonoPInvokeCallback(typeof(ComputeInstanceGPUArchetypes_00000329$PostfixBurstDelegate))]
 	public static void ComputeInstanceGPUArchetypes(in NativeReference<GPUArchetypeManager> archetypeManager, in DefaultGPUComponents defaultGPUComponents, MeshRendererUpdateBatch* updateBatch, in GPUComponentSet overrideComponentSet, bool useSharedGPUArchetype, ref NativeArray<GPUArchetypeHandle> archetypes) { }
 
-	[BurstCompile(DisableSafetyChecks = True, OptimizeFor = 1)]
 	internal static void ComputeInstanceGPUArchetypes$BurstManaged(in NativeReference<GPUArchetypeManager> archetypeManager, in DefaultGPUComponents defaultGPUComponents, MeshRendererUpdateBatch* updateBatch, in GPUComponentSet overrideComponentSet, bool useSharedGPUArchetype, ref NativeArray<GPUArchetypeHandle> archetypes) { }
 
-	[BurstCompile(DisableSafetyChecks = True, OptimizeFor = 1)]
-	[MonoPInvokeCallback(typeof(DidGPUArchetypeChange_0000032C$PostfixBurstDelegate))]
 	public static bool DidGPUArchetypeChange(in NativeReference<GPUArchetypeManager> archetypeManager, in DefaultGPUComponents defaultGPUComponents, in NativeArray<InstanceHandle> instances, MeshRendererUpdateBatch* updateBatch, ref RenderWorld renderWorld, in GPUComponentSet overrideComponentSet) { }
 
-	[BurstCompile(DisableSafetyChecks = True, OptimizeFor = 1)]
 	internal static bool DidGPUArchetypeChange$BurstManaged(in NativeReference<GPUArchetypeManager> archetypeManager, in DefaultGPUComponents defaultGPUComponents, in NativeArray<InstanceHandle> instances, MeshRendererUpdateBatch* updateBatch, ref RenderWorld renderWorld, in GPUComponentSet overrideComponentSet) { }
 
 }

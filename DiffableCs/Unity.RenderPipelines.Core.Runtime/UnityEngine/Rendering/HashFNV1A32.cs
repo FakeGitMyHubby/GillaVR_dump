@@ -1,7 +1,5 @@
 namespace UnityEngine.Rendering;
 
-[IsByRefLike]
-[Obsolete("Types with embedded references are not supported in this version of your compiler.", True)]
 internal struct HashFNV1A32
 {
 	private const uint k_Prime = null; //Field offset: 0x0

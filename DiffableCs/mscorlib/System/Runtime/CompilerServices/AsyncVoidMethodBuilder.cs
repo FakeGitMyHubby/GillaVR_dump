@@ -11,7 +11,7 @@ public struct AsyncVoidMethodBuilder
 		 get { } //Length: 112
 	}
 
-	public void AwaitUnsafeOnCompleted(ref TAwaiter awaiter, ref TStateMachine stateMachine) { }
+	public void AwaitUnsafeOnCompleted(ref TResult awaiter, ref TStateMachine stateMachine) { }
 
 	public static AsyncVoidMethodBuilder Create() { }
 
@@ -25,8 +25,7 @@ public struct AsyncVoidMethodBuilder
 
 	public void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
-	[DebuggerStepThrough]
-	public void Start(ref TStateMachine stateMachine) { }
+	public void Start(ref TResult stateMachine) { }
 
 }
 

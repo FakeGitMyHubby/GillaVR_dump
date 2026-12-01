@@ -9,7 +9,6 @@ public delegate ObjectConstructor`1
 
 	public virtual object EndInvoke(IAsyncResult result) { }
 
-	[NullableContext(1)]
 	public virtual object Invoke(object[] args) { }
 
 }

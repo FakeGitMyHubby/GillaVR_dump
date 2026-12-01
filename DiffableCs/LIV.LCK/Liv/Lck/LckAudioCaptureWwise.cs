@@ -1,6 +1,6 @@
 namespace Liv.Lck;
 
-internal class LckAudioCaptureWwise : MonoBehaviour, IComparable<byte>
+internal class LckAudioCaptureWwise : MonoBehaviour, T
 {
 	public delegate AudioDataCallbackDelegate
 	{
@@ -30,7 +30,6 @@ internal class LckAudioCaptureWwise : MonoBehaviour, IComparable<byte>
 
 	private void OnDestroy() { }
 
-	[IteratorStateMachine(typeof(<Start>d__3))]
 	private IEnumerator Start() { }
 
 }

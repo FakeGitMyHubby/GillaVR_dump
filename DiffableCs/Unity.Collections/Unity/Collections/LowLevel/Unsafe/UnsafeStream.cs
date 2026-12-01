@@ -1,41 +1,32 @@
 namespace Unity.Collections.LowLevel.Unsafe;
 
-[GenerateTestsForBurstCompatibility]
-public struct UnsafeStream : T, Func<Face, Face>
+public struct UnsafeStream : List<GillaItemNet>, T
 {
-	[CompilerGenerated]
-	[UnsafeValueType]
 	public struct <Data>e__FixedBuffer
 	{
 		public byte FixedElementField; //Field offset: 0x0
 
 	}
 
-	[BurstCompile]
-	private struct ConstructJob : Func<Face, IEnumerable<Edge>>
+	private struct ConstructJob : T
 	{
 		public UnsafeStream Container; //Field offset: 0x0
-		[ReadOnly]
 		public NativeArray<int> Length; //Field offset: 0x20
 
 		public void Execute() { }
 
 	}
 
-	[BurstCompile]
-	private struct ConstructJobList : T
+	private struct ConstructJobList : List<GillaItem>
 	{
 		public UnsafeStream Container; //Field offset: 0x0
-		[NativeDisableUnsafePtrRestriction]
-		[ReadOnly]
 		public UntypedUnsafeList* List; //Field offset: 0x20
 
 		public void Execute() { }
 
 	}
 
-	[BurstCompile]
-	private struct DisposeJob : Func<Expression, bool>
+	private struct DisposeJob : T
 	{
 		public UnsafeStream Container; //Field offset: 0x0
 
@@ -53,24 +44,17 @@ public struct UnsafeStream : T, Func<Face, Face>
 
 	}
 
-	[GenerateTestsForBurstCompatibility]
 	public struct Writer
 	{
-		[NativeDisableUnsafePtrRestriction]
 		internal Block m_BlockData; //Field offset: 0x0
-		[NativeDisableUnsafePtrRestriction]
 		private UnsafeStreamBlock* m_CurrentBlock; //Field offset: 0x20
-		[NativeDisableUnsafePtrRestriction]
 		private byte* m_CurrentPtr; //Field offset: 0x28
-		[NativeDisableUnsafePtrRestriction]
 		private byte* m_CurrentBlockEnd; //Field offset: 0x30
 		internal int m_ForeachIndex; //Field offset: 0x38
 		private int m_ElementCount; //Field offset: 0x3C
-		[NativeDisableUnsafePtrRestriction]
 		private UnsafeStreamBlock* m_FirstBlock; //Field offset: 0x40
 		private int m_FirstOffset; //Field offset: 0x48
 		private int m_NumberOfBlocks; //Field offset: 0x4C
-		[NativeSetThreadIndex]
 		private int m_ThreadIndex; //Field offset: 0x50
 
 		public int ForEachCount
@@ -80,7 +64,6 @@ public struct UnsafeStream : T, Func<Face, Face>
 
 		internal Writer(ref UnsafeStream stream) { }
 
-		[GenerateTestsForBurstCompatibility(GenericTypeArguments = new IL2CPP_TYPE_IL2CPP_TYPE_INDEX[] {typeof(int)})]
 		public T Allocate() { }
 
 		public byte* Allocate(int size) { }
@@ -91,23 +74,19 @@ public struct UnsafeStream : T, Func<Face, Face>
 
 		public int get_ForEachCount() { }
 
-		[GenerateTestsForBurstCompatibility(GenericTypeArguments = new IL2CPP_TYPE_IL2CPP_TYPE_INDEX[] {typeof(int)})]
 		public void Write(T value) { }
 
 	}
 
-	[NativeDisableUnsafePtrRestriction]
 	internal Block m_BlockData; //Field offset: 0x0
 
 	public int ForEachCount
 	{
-		[IsReadOnly]
 		 get { } //Length: 36
 	}
 
 	public bool IsCreated
 	{
-		[IsReadOnly]
 		 get { } //Length: 16
 	}
 
@@ -129,24 +108,18 @@ public struct UnsafeStream : T, Func<Face, Face>
 
 	public JobHandle Dispose(JobHandle inputDeps) { }
 
-	[IsReadOnly]
 	public int get_ForEachCount() { }
 
-	[IsReadOnly]
 	public bool get_IsCreated() { }
 
-	[IsReadOnly]
 	internal void* GetForEachCountPtr() { }
 
-	[IsReadOnly]
 	public bool IsEmpty() { }
 
-	[GenerateTestsForBurstCompatibility(GenericTypeArguments = new IL2CPP_TYPE_IL2CPP_TYPE_INDEX[] {typeof(int)})]
 	public static JobHandle ScheduleConstruct(out UnsafeStream stream, NativeList<T> bufferCount, JobHandle dependency, AllocatorHandle allocator) { }
 
 	public static JobHandle ScheduleConstruct(out UnsafeStream stream, NativeArray<int> bufferCount, JobHandle dependency, AllocatorHandle allocator) { }
 
-	[GenerateTestsForBurstCompatibility(GenericTypeArguments = new IL2CPP_TYPE_IL2CPP_TYPE_INDEX[] {typeof(int)})]
 	public NativeArray<T> ToNativeArray(AllocatorHandle allocator) { }
 
 }

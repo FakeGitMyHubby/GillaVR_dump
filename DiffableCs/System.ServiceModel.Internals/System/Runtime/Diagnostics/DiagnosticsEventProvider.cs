@@ -1,6 +1,6 @@
 namespace System.Runtime.Diagnostics;
 
-internal abstract class DiagnosticsEventProvider : T
+internal abstract class DiagnosticsEventProvider : PlayFabRequestEvent<ListCertificateSummariesRequest>
 {
 	internal delegate EtwEnableCallback
 	{
@@ -11,7 +11,6 @@ internal abstract class DiagnosticsEventProvider : T
 
 	}
 
-	[ThreadStatic]
 	private static WriteEventErrorCode errorCode; //Field offset: 0x80000000
 	private EtwEnableCallback etwCallback; //Field offset: 0x10
 	private long traceRegistrationHandle; //Field offset: 0x18

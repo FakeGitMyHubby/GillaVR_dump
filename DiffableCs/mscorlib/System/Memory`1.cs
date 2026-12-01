@@ -1,8 +1,5 @@
 namespace System;
 
-[DebuggerDisplay("{ToString(),raw}")]
-[DebuggerTypeProxy(typeof(MemoryDebugView`1))]
-[IsReadOnly]
 public struct Memory`1 : T
 {
 	private readonly object _object; //Field offset: 0x0

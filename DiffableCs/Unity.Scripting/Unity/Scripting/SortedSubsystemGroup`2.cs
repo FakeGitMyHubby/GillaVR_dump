@@ -1,12 +1,7 @@
 namespace Unity.Scripting;
 
-[Nullable(0)]
-[NullableContext(1)]
 internal class SortedSubsystemGroup`2
 {
-	[IsReadOnly]
-	[Nullable(0)]
-	[NullableContext(1)]
 	public struct ProfilerMarker
 	{
 		internal readonly nint ptr; //Field offset: 0x0
@@ -25,71 +20,47 @@ internal class SortedSubsystemGroup`2
 
 	}
 
-	[Nullable(0)]
 	private class SubsystemEntry
 	{
-		[CompilerGenerated]
 		private readonly string <Name>k__BackingField; //Field offset: 0x0
-		[CompilerGenerated]
-		[Nullable(2)]
-		private readonly TInitDelegate <InitDelegate>k__BackingField; //Field offset: 0x0
-		[CompilerGenerated]
-		[Nullable(2)]
-		private readonly TCleanupDelegate <CleanupDelegate>k__BackingField; //Field offset: 0x0
-		[CompilerGenerated]
+		private readonly TResult <InitDelegate>k__BackingField; //Field offset: 0x0
+		private readonly T <CleanupDelegate>k__BackingField; //Field offset: 0x0
 		private readonly string[] <Dependencies>k__BackingField; //Field offset: 0x0
 
-		[Nullable(2)]
-		public TCleanupDelegate CleanupDelegate
+		public T CleanupDelegate
 		{
-			[CompilerGenerated]
-			[NullableContext(2)]
 			 get { } //Length: 8
 		}
 
 		public string[] Dependencies
 		{
-			[CompilerGenerated]
 			 get { } //Length: 8
 		}
 
-		[Nullable(2)]
-		public TInitDelegate InitDelegate
+		public TResult InitDelegate
 		{
-			[CompilerGenerated]
-			[NullableContext(2)]
 			 get { } //Length: 8
 		}
 
 		public string Name
 		{
-			[CompilerGenerated]
 			 get { } //Length: 8
 		}
 
-		public SubsystemEntry(string name, TInitDelegate initDelegate, TCleanupDelegate cleanupDelegate, string[] dependencies) { }
+		public SubsystemEntry(string name, TResult initDelegate, T cleanupDelegate, string[] dependencies) { }
 
-		[CompilerGenerated]
-		[NullableContext(2)]
-		public TCleanupDelegate get_CleanupDelegate() { }
+		public T get_CleanupDelegate() { }
 
-		[CompilerGenerated]
 		public string[] get_Dependencies() { }
 
-		[CompilerGenerated]
-		[NullableContext(2)]
-		public TInitDelegate get_InitDelegate() { }
+		public TResult get_InitDelegate() { }
 
-		[CompilerGenerated]
 		public string get_Name() { }
 
 	}
 
-	[Nullable(new IL2CPP_TYPE_U1[] {1, 1, 1, 0, 0})]
 	private readonly Dictionary<string, SubsystemEntry<TInitDelegate, TCleanupDelegate>> m_Subsystems; //Field offset: 0x0
-	[Nullable(new IL2CPP_TYPE_U1[] {2, 1})]
 	private TInitDelegate[] m_InitDelegates; //Field offset: 0x0
-	[Nullable(new IL2CPP_TYPE_U1[] {2, 1})]
 	private TCleanupDelegate[] m_CleanupDelegates; //Field offset: 0x0
 
 	private bool Frozen
@@ -115,7 +86,6 @@ internal class SortedSubsystemGroup`2
 
 	public TInitDelegate[] get_SortedInitCallbacks() { }
 
-	[NullableContext(2)]
 	public void RegisterSubsystem(string name, TInitDelegate initDelegate, TCleanupDelegate cleanupDelegate, string[] dependencies) { }
 
 	private void SortAndFreeze() { }

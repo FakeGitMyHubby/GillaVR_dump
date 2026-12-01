@@ -1,7 +1,5 @@
 namespace System.Diagnostics;
 
-[AttributeUsage(3, AllowMultiple = False)]
-[ComVisible(True)]
 public sealed class DebuggableAttribute : Attribute
 {
 	private delegate OnCultureInfoChangedDelegate

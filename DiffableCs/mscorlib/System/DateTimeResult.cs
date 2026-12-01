@@ -1,7 +1,5 @@
 namespace System;
 
-[IsByRefLike]
-[Obsolete("Types with embedded references are not supported in this version of your compiler.", True)]
 internal struct DateTimeResult
 {
 	internal int Year; //Field offset: 0x0

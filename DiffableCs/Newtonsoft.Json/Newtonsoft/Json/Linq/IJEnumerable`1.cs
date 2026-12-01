@@ -1,8 +1,6 @@
 namespace Newtonsoft.Json.Linq;
 
-[DefaultMember("Item")]
-[NullableContext(1)]
-public interface IJEnumerable`1 : T, CallbackArray<Action>
+public interface IJEnumerable`1 : KeyValuePair<__Canon, ResourceLocator>, T
 {
 
 	public IJEnumerable<JToken> Item

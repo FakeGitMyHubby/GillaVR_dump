@@ -1,6 +1,6 @@
 namespace System.Reflection;
 
-public abstract class Module : T, T, T
+public abstract class Module : T, IElementReaderWriter<T>, T
 {
 	public static readonly TypeFilter FilterTypeName; //Field offset: 0x0
 	private const BindingFlags DefaultLookup = null; //Field offset: 0x0

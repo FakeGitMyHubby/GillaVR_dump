@@ -1,7 +1,6 @@
 namespace Fusion;
 
-[IsReadOnly]
-public struct MetaConstant168 : T
+public struct MetaConstant168 : Nullable<NetworkObjectTypeId>
 {
 
 	public int ExpectedSize

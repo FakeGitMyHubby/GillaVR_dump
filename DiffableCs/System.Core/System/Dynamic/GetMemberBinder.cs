@@ -2,14 +2,11 @@ namespace System.Dynamic;
 
 public abstract class GetMemberBinder : DynamicMetaObjectBinder
 {
-	[CompilerGenerated]
 	private readonly string <Name>k__BackingField; //Field offset: 0x18
-	[CompilerGenerated]
 	private readonly bool <IgnoreCase>k__BackingField; //Field offset: 0x20
 
 	public bool IgnoreCase
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
 	}
 
@@ -20,7 +17,6 @@ public abstract class GetMemberBinder : DynamicMetaObjectBinder
 
 	public string Name
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
 	}
 
@@ -37,12 +33,10 @@ public abstract class GetMemberBinder : DynamicMetaObjectBinder
 
 	public abstract DynamicMetaObject FallbackGetMember(DynamicMetaObject target, DynamicMetaObject errorSuggestion) { }
 
-	[CompilerGenerated]
 	public bool get_IgnoreCase() { }
 
 	internal sealed override bool get_IsStandardBinder() { }
 
-	[CompilerGenerated]
 	public string get_Name() { }
 
 	public sealed override Type get_ReturnType() { }

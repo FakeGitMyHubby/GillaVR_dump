@@ -2,11 +2,6 @@
 
 public class GillaAreas : MonoBehaviour
 {
-	public const float Near = null; //Field offset: 0x0
-	public const float Far = null; //Field offset: 0x0
-	private const int Looked = null; //Field offset: 0x0
-	private const int LookedAfterJump = null; //Field offset: 0x0
-	private const float Jump = null; //Field offset: 0x0
 	public float near; //Field offset: 0x20
 	public float far; //Field offset: 0x24
 	private Renderer[] renderers; //Field offset: 0x28

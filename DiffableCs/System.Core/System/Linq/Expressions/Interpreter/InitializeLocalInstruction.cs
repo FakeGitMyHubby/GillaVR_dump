@@ -2,7 +2,6 @@ namespace System.Linq.Expressions.Interpreter;
 
 internal abstract class InitializeLocalInstruction : LocalAccessInstruction
 {
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass74_0
 	{
 		public MethodInfo targetMethod; //Field offset: 0x10
@@ -47,7 +46,7 @@ internal abstract class InitializeLocalInstruction : LocalAccessInstruction
 
 	}
 
-	internal sealed class ImmutableValue : InitializeLocalInstruction, IComparable<T>
+	internal sealed class ImmutableValue : InitializeLocalInstruction, T
 	{
 		private readonly object _defaultValue; //Field offset: 0x18
 
@@ -66,7 +65,7 @@ internal abstract class InitializeLocalInstruction : LocalAccessInstruction
 
 	}
 
-	internal sealed class MutableValue : InitializeLocalInstruction, IComparable<T>
+	internal sealed class MutableValue : InitializeLocalInstruction, T
 	{
 		private readonly Type _type; //Field offset: 0x18
 
@@ -85,7 +84,7 @@ internal abstract class InitializeLocalInstruction : LocalAccessInstruction
 
 	}
 
-	internal sealed class Parameter : InitializeLocalInstruction, T
+	internal sealed class Parameter : InitializeLocalInstruction, List<RaycastHit>
 	{
 
 		public override string InstructionName
@@ -119,7 +118,7 @@ internal abstract class InitializeLocalInstruction : LocalAccessInstruction
 
 	}
 
-	internal sealed class Reference : InitializeLocalInstruction, T
+	internal sealed class Reference : InitializeLocalInstruction, List<RangePositionInfo>
 	{
 
 		public override string InstructionName

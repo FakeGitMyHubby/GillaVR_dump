@@ -1,8 +1,7 @@
 namespace UnityEngine.Rendering.Universal;
 
-public class DebugDisplaySettingsMaterial : AlignOfHelper<DecalScaleMode>, T, AlignOfHelper<DrawBatch>
+public class DebugDisplaySettingsMaterial : T, KeyValuePair<int, __Canon>, T
 {
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass0_0
 	{
 		public DebugDisplaySettingsMaterial data; //Field offset: 0x10
@@ -71,7 +70,6 @@ public class DebugDisplaySettingsMaterial : AlignOfHelper<DecalScaleMode>, T, Al
 
 	internal static class WidgetFactory
 	{
-		[CompilerGenerated]
 		private sealed class <>c__DisplayClass0_0
 		{
 			public DebugDisplaySettingsMaterial data; //Field offset: 0x10
@@ -88,7 +86,6 @@ public class DebugDisplaySettingsMaterial : AlignOfHelper<DecalScaleMode>, T, Al
 
 		}
 
-		[CompilerGenerated]
 		private sealed class <>c__DisplayClass1_0
 		{
 			public DebugDisplaySettingsMaterial data; //Field offset: 0x10
@@ -105,7 +102,6 @@ public class DebugDisplaySettingsMaterial : AlignOfHelper<DecalScaleMode>, T, Al
 
 		}
 
-		[CompilerGenerated]
 		private sealed class <>c__DisplayClass10_0
 		{
 			public DebugDisplaySettingsMaterial data; //Field offset: 0x10
@@ -120,7 +116,6 @@ public class DebugDisplaySettingsMaterial : AlignOfHelper<DecalScaleMode>, T, Al
 
 		}
 
-		[CompilerGenerated]
 		private sealed class <>c__DisplayClass11_0
 		{
 			public DebugDisplaySettingsMaterial data; //Field offset: 0x10
@@ -135,7 +130,6 @@ public class DebugDisplaySettingsMaterial : AlignOfHelper<DecalScaleMode>, T, Al
 
 		}
 
-		[CompilerGenerated]
 		private sealed class <>c__DisplayClass12_0
 		{
 			public DebugDisplaySettingsMaterial data; //Field offset: 0x10
@@ -148,7 +142,6 @@ public class DebugDisplaySettingsMaterial : AlignOfHelper<DecalScaleMode>, T, Al
 
 		}
 
-		[CompilerGenerated]
 		private sealed class <>c__DisplayClass13_0
 		{
 			public DebugDisplaySettingsMaterial data; //Field offset: 0x10
@@ -161,7 +154,6 @@ public class DebugDisplaySettingsMaterial : AlignOfHelper<DecalScaleMode>, T, Al
 
 		}
 
-		[CompilerGenerated]
 		private sealed class <>c__DisplayClass2_0
 		{
 			public DebugDisplaySettingsMaterial data; //Field offset: 0x10
@@ -178,7 +170,6 @@ public class DebugDisplaySettingsMaterial : AlignOfHelper<DecalScaleMode>, T, Al
 
 		}
 
-		[CompilerGenerated]
 		private sealed class <>c__DisplayClass3_0
 		{
 			public DebugDisplaySettingsMaterial data; //Field offset: 0x10
@@ -191,7 +182,6 @@ public class DebugDisplaySettingsMaterial : AlignOfHelper<DecalScaleMode>, T, Al
 
 		}
 
-		[CompilerGenerated]
 		private sealed class <>c__DisplayClass4_0
 		{
 			public DebugDisplaySettingsMaterial data; //Field offset: 0x10
@@ -206,7 +196,6 @@ public class DebugDisplaySettingsMaterial : AlignOfHelper<DecalScaleMode>, T, Al
 
 		}
 
-		[CompilerGenerated]
 		private sealed class <>c__DisplayClass5_0
 		{
 			public DebugDisplaySettingsMaterial data; //Field offset: 0x10
@@ -225,7 +214,6 @@ public class DebugDisplaySettingsMaterial : AlignOfHelper<DecalScaleMode>, T, Al
 
 		}
 
-		[CompilerGenerated]
 		private sealed class <>c__DisplayClass6_0
 		{
 			public DebugDisplaySettingsMaterial data; //Field offset: 0x10
@@ -242,7 +230,6 @@ public class DebugDisplaySettingsMaterial : AlignOfHelper<DecalScaleMode>, T, Al
 
 		}
 
-		[CompilerGenerated]
 		private sealed class <>c__DisplayClass7_0
 		{
 			public DebugDisplaySettingsMaterial data; //Field offset: 0x10
@@ -257,7 +244,6 @@ public class DebugDisplaySettingsMaterial : AlignOfHelper<DecalScaleMode>, T, Al
 
 		}
 
-		[CompilerGenerated]
 		private sealed class <>c__DisplayClass8_0
 		{
 			public DebugDisplaySettingsMaterial data; //Field offset: 0x10
@@ -270,7 +256,6 @@ public class DebugDisplaySettingsMaterial : AlignOfHelper<DecalScaleMode>, T, Al
 
 		}
 
-		[DisplayInfo(name = "Lighting", order = 3)]
 		internal class SettingsPanel
 		{
 
@@ -311,37 +296,24 @@ public class DebugDisplaySettingsMaterial : AlignOfHelper<DecalScaleMode>, T, Al
 
 	private AlbedoDebugValidationPresetData[] m_AlbedoDebugValidationPresetData; //Field offset: 0x10
 	private AlbedoDebugValidationPreset m_AlbedoValidationPreset; //Field offset: 0x18
-	[CompilerGenerated]
 	private float <albedoMinLuminance>k__BackingField; //Field offset: 0x1C
-	[CompilerGenerated]
 	private float <albedoMaxLuminance>k__BackingField; //Field offset: 0x20
 	private float m_AlbedoHueTolerance; //Field offset: 0x24
 	private float m_AlbedoSaturationTolerance; //Field offset: 0x28
-	[CompilerGenerated]
 	private Color <albedoCompareColor>k__BackingField; //Field offset: 0x2C
-	[CompilerGenerated]
 	private float <metallicMinValue>k__BackingField; //Field offset: 0x3C
-	[CompilerGenerated]
 	private float <metallicMaxValue>k__BackingField; //Field offset: 0x40
-	[CompilerGenerated]
 	private bool <renderingLayersSelectedLight>k__BackingField; //Field offset: 0x44
-	[CompilerGenerated]
 	private bool <selectedLightShadowLayerMask>k__BackingField; //Field offset: 0x45
-	[CompilerGenerated]
 	private uint <renderingLayerMask>k__BackingField; //Field offset: 0x48
 	public Vector4[] debugRenderingLayersColors; //Field offset: 0x50
-	[CompilerGenerated]
 	private DebugMaterialValidationMode <materialValidationMode>k__BackingField; //Field offset: 0x58
-	[CompilerGenerated]
 	private DebugMaterialMode <materialDebugMode>k__BackingField; //Field offset: 0x5C
-	[CompilerGenerated]
 	private DebugVertexAttributeMode <vertexAttributeDebugMode>k__BackingField; //Field offset: 0x60
 
 	public Color albedoCompareColor
 	{
-		[CompilerGenerated]
 		 get { } //Length: 12
-		[CompilerGenerated]
 		 set { } //Length: 12
 	}
 
@@ -353,17 +325,13 @@ public class DebugDisplaySettingsMaterial : AlignOfHelper<DecalScaleMode>, T, Al
 
 	public float albedoMaxLuminance
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		 set { } //Length: 8
 	}
 
 	public float albedoMinLuminance
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		 set { } //Length: 8
 	}
 
@@ -396,79 +364,60 @@ public class DebugDisplaySettingsMaterial : AlignOfHelper<DecalScaleMode>, T, Al
 
 	public DebugMaterialMode materialDebugMode
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		 set { } //Length: 8
 	}
 
 	public DebugMaterialValidationMode materialValidationMode
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		 set { } //Length: 8
 	}
 
 	public float metallicMaxValue
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		 set { } //Length: 8
 	}
 
 	public float metallicMinValue
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		 set { } //Length: 8
 	}
 
 	public uint renderingLayerMask
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		 set { } //Length: 8
 	}
 
 	public bool renderingLayersSelectedLight
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		 set { } //Length: 8
 	}
 
 	public bool selectedLightShadowLayerMask
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		 set { } //Length: 8
 	}
 
 	public DebugVertexAttributeMode vertexAttributeDebugMode
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		 set { } //Length: 8
 	}
 
 	public DebugDisplaySettingsMaterial() { }
 
-	[CompilerGenerated]
 	public Color get_albedoCompareColor() { }
 
 	public float get_albedoHueTolerance() { }
 
-	[CompilerGenerated]
 	public float get_albedoMaxLuminance() { }
 
-	[CompilerGenerated]
 	public float get_albedoMinLuminance() { }
 
 	public float get_albedoSaturationTolerance() { }
@@ -481,69 +430,50 @@ public class DebugDisplaySettingsMaterial : AlignOfHelper<DecalScaleMode>, T, Al
 
 	public bool get_IsPostProcessingAllowed() { }
 
-	[CompilerGenerated]
 	public DebugMaterialMode get_materialDebugMode() { }
 
-	[CompilerGenerated]
 	public DebugMaterialValidationMode get_materialValidationMode() { }
 
-	[CompilerGenerated]
 	public float get_metallicMaxValue() { }
 
-	[CompilerGenerated]
 	public float get_metallicMinValue() { }
 
-	[CompilerGenerated]
 	public uint get_renderingLayerMask() { }
 
-	[CompilerGenerated]
 	public bool get_renderingLayersSelectedLight() { }
 
-	[CompilerGenerated]
 	public bool get_selectedLightShadowLayerMask() { }
 
-	[CompilerGenerated]
 	public DebugVertexAttributeMode get_vertexAttributeDebugMode() { }
 
 	public uint GetDebugLightLayersMask() { }
 
-	[CompilerGenerated]
 	public void set_albedoCompareColor(Color value) { }
 
 	public void set_albedoHueTolerance(float value) { }
 
-	[CompilerGenerated]
 	public void set_albedoMaxLuminance(float value) { }
 
-	[CompilerGenerated]
 	public void set_albedoMinLuminance(float value) { }
 
 	public void set_albedoSaturationTolerance(float value) { }
 
 	public void set_albedoValidationPreset(AlbedoDebugValidationPreset value) { }
 
-	[CompilerGenerated]
 	public void set_materialDebugMode(DebugMaterialMode value) { }
 
-	[CompilerGenerated]
 	public void set_materialValidationMode(DebugMaterialValidationMode value) { }
 
-	[CompilerGenerated]
 	public void set_metallicMaxValue(float value) { }
 
-	[CompilerGenerated]
 	public void set_metallicMinValue(float value) { }
 
-	[CompilerGenerated]
 	public void set_renderingLayerMask(uint value) { }
 
-	[CompilerGenerated]
 	public void set_renderingLayersSelectedLight(bool value) { }
 
-	[CompilerGenerated]
 	public void set_selectedLightShadowLayerMask(bool value) { }
 
-	[CompilerGenerated]
 	public void set_vertexAttributeDebugMode(DebugVertexAttributeMode value) { }
 
 	private IDebugDisplaySettingsPanelDisposable UnityEngine.Rendering.IDebugDisplaySettingsData.CreatePanel() { }

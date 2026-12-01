@@ -1,6 +1,5 @@
 namespace UnityEngine.Rendering;
 
-[UsedByNativeCode]
 internal struct GPUDrivenLODGroupDataNative
 {
 	public EntityId* lodGroup; //Field offset: 0x0

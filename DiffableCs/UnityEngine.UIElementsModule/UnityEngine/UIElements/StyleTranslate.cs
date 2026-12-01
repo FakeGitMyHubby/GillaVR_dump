@@ -1,10 +1,8 @@
 namespace UnityEngine.UIElements;
 
-public struct StyleTranslate : U, T
+public struct StyleTranslate : IEnumerator<TKey>, T
 {
-	[SerializeField]
 	private Translate m_Value; //Field offset: 0x0
-	[SerializeField]
 	private StyleKeyword m_Keyword; //Field offset: 0x18
 
 	public StyleKeyword keyword

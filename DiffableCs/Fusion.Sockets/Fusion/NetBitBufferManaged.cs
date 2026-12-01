@@ -13,52 +13,44 @@ internal struct NetBitBufferManaged
 
 	public ulong[] Data
 	{
-		[IsReadOnly]
 		 get { } //Length: 8
 		internal set { } //Length: 8
 	}
 
 	public bool DoneOrOverflow
 	{
-		[IsReadOnly]
 		 get { } //Length: 16
 	}
 
 	public bool IsOnEvenByte
 	{
-		[IsReadOnly]
 		 get { } //Length: 16
 	}
 
 	public int LengthBits
 	{
-		[IsReadOnly]
 		 get { } //Length: 8
 	}
 
 	public int LengthBytes
 	{
-		[IsReadOnly]
 		 get { } //Length: 8
 		internal set { } //Length: 104
 	}
 
 	public bool MoreToRead
 	{
-		[IsReadOnly]
 		 get { } //Length: 16
 	}
 
 	public int OffsetBits
 	{
-		[IsReadOnly]
 		 get { } //Length: 8
 		internal set { } //Length: 108
 	}
 
 	public int OffsetBytes
 	{
-		[IsReadOnly]
 		 get { } //Length: 224
 	}
 
@@ -76,28 +68,20 @@ internal struct NetBitBufferManaged
 
 	public void Clear() { }
 
-	[IsReadOnly]
 	public ulong[] get_Data() { }
 
-	[IsReadOnly]
 	public bool get_DoneOrOverflow() { }
 
-	[IsReadOnly]
 	public bool get_IsOnEvenByte() { }
 
-	[IsReadOnly]
 	public int get_LengthBits() { }
 
-	[IsReadOnly]
 	public int get_LengthBytes() { }
 
-	[IsReadOnly]
 	public bool get_MoreToRead() { }
 
-	[IsReadOnly]
 	public int get_OffsetBits() { }
 
-	[IsReadOnly]
 	public int get_OffsetBytes() { }
 
 	public void PadToByteBoundary() { }

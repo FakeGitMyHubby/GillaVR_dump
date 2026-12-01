@@ -1,8 +1,7 @@
 namespace UnityEngine.InputSystem.LowLevel;
 
-internal struct AttitudeState : T
+internal struct AttitudeState : IIndexable<T>
 {
-	[InputControl(displayName = "Attitude", processors = "CompensateRotation", noisy = True)]
 	public Quaternion attitude; //Field offset: 0x0
 
 	public FourCC format

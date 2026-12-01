@@ -2,7 +2,6 @@
 
 public static class GillaPlayerPunching
 {
-	private const string Key = null; //Field offset: 0x0
 	private static bool loaded; //Field offset: 0x0
 	private static bool on; //Field offset: 0x1
 
@@ -14,7 +13,6 @@ public static class GillaPlayerPunching
 
 	private static GillaPlayerPunching() { }
 
-	[RuntimeInitializeOnLoadMethod(4)]
 	private static void Forget() { }
 
 	public static bool get_On() { }

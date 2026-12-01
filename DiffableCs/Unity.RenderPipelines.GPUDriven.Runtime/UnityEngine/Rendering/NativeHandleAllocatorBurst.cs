@@ -1,6 +1,5 @@
 namespace UnityEngine.Rendering;
 
-[BurstCompile(DisableSafetyChecks = True, OptimizeFor = 1)]
 internal static class NativeHandleAllocatorBurst
 {
 

@@ -1,12 +1,8 @@
 namespace System.Threading;
 
-[ComVisible(False)]
-[DebuggerDisplay("IsHeld = {IsHeld}")]
-[DebuggerTypeProxy(typeof(SystemThreading_SpinLockDebugView))]
 public struct SpinLock
 {
-	[CompilerGenerated]
-	private struct <WaitUntilCountOrTimeoutAsync>d__32 : T
+	private struct <WaitUntilCountOrTimeoutAsync>d__32 : IConstructor<TSet>
 	{
 		public int <>1__state; //Field offset: 0x0
 		public AsyncTaskMethodBuilder<bool> <>t__builder; //Field offset: 0x8
@@ -21,7 +17,6 @@ public struct SpinLock
 
 		private void MoveNext() { }
 
-		[DebuggerHidden]
 		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
@@ -31,13 +26,11 @@ public struct SpinLock
 
 	public bool IsHeldByCurrentThread
 	{
-		[ReliabilityContract(3, 2)]
 		 get { } //Length: 208
 	}
 
 	public bool IsThreadOwnerTrackingEnabled
 	{
-		[ReliabilityContract(3, 2)]
 		 get { } //Length: 28
 	}
 
@@ -53,18 +46,14 @@ public struct SpinLock
 
 	public void Enter(ref bool lockTaken) { }
 
-	[ReliabilityContract(3, 2)]
 	public void Exit() { }
 
-	[ReliabilityContract(3, 2)]
 	public void Exit(bool useMemoryBarrier) { }
 
 	private void ExitSlowPath(bool useMemoryBarrier) { }
 
-	[ReliabilityContract(3, 2)]
 	public bool get_IsHeldByCurrentThread() { }
 
-	[ReliabilityContract(3, 2)]
 	public bool get_IsThreadOwnerTrackingEnabled() { }
 
 	public void TryEnter(int millisecondsTimeout, ref bool lockTaken) { }

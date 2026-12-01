@@ -5,14 +5,11 @@ public class DynamicMetaObject
 	public static readonly DynamicMetaObject[] EmptyMetaObjects; //Field offset: 0x0
 	private static readonly object s_noValueSentinel; //Field offset: 0x8
 	private readonly object _value; //Field offset: 0x10
-	[CompilerGenerated]
 	private readonly Expression <Expression>k__BackingField; //Field offset: 0x18
-	[CompilerGenerated]
 	private readonly BindingRestrictions <Restrictions>k__BackingField; //Field offset: 0x20
 
 	public Expression Expression
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
 	}
 
@@ -28,7 +25,6 @@ public class DynamicMetaObject
 
 	public BindingRestrictions Restrictions
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
 	}
 
@@ -74,14 +70,12 @@ public class DynamicMetaObject
 
 	public static DynamicMetaObject Create(object value, Expression expression) { }
 
-	[CompilerGenerated]
 	public Expression get_Expression() { }
 
 	public bool get_HasValue() { }
 
 	public Type get_LimitType() { }
 
-	[CompilerGenerated]
 	public BindingRestrictions get_Restrictions() { }
 
 	public Type get_RuntimeType() { }

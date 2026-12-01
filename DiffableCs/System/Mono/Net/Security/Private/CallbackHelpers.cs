@@ -2,7 +2,6 @@ namespace Mono.Net.Security.Private;
 
 internal static class CallbackHelpers
 {
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass0_0
 	{
 		public RemoteCertificateValidationCallback callback; //Field offset: 0x10
@@ -13,8 +12,7 @@ internal static class CallbackHelpers
 
 	}
 
-	[CompilerGenerated]
-	private struct <CreateStream>d__18 : TResult
+	private struct <CreateStream>d__18 : IEnumerator<PartBinding>
 	{
 		public int <>1__state; //Field offset: 0x0
 		public AsyncTaskMethodBuilder<Stream> <>t__builder; //Field offset: 0x8
@@ -26,7 +24,6 @@ internal static class CallbackHelpers
 
 		private void MoveNext() { }
 
-		[DebuggerHidden]
 		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}

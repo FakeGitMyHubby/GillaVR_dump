@@ -1,9 +1,6 @@
 namespace UnityEngine.Rendering;
 
-[NativeClass("BatchMaterialID")]
-[NativeHeader("Runtime/Camera/BatchRendererGroup.h")]
-[RequiredByNativeCode(Optional = True, GenerateProxy = True)]
-public struct BatchMaterialID : AlignOfHelper<UnsafeList<Info>>
+public struct BatchMaterialID : T
 {
 	public static readonly BatchMaterialID Null; //Field offset: 0x0
 	public uint value; //Field offset: 0x0

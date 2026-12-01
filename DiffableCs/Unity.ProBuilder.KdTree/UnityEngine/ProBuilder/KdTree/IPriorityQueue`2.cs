@@ -8,9 +8,9 @@ internal interface IPriorityQueue`2
 		 get { } //Length: 0
 	}
 
-	public TItem Dequeue() { }
+	public TKey Dequeue() { }
 
-	public void Enqueue(TItem item, TPriority priority) { }
+	public void Enqueue(TKey item, TValue priority) { }
 
 	public int get_Count() { }
 

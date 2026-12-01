@@ -1,6 +1,5 @@
 namespace UnityEngine.Rendering.RenderGraphModule;
 
-[IsReadOnly]
 internal struct TextureAccess
 {
 	public readonly TextureHandle textureHandle; //Field offset: 0x0

@@ -2,11 +2,8 @@ namespace UnityEngine.UIElements;
 
 public class ConverterGroup
 {
-	[CompilerGenerated]
 	private readonly string <id>k__BackingField; //Field offset: 0x10
-	[CompilerGenerated]
 	private readonly string <displayName>k__BackingField; //Field offset: 0x18
-	[CompilerGenerated]
 	private readonly string <description>k__BackingField; //Field offset: 0x20
 	private ConversionRegistry m_Registry; //Field offset: 0x28
 
@@ -26,9 +23,9 @@ public class ConverterGroup
 
 	internal ConversionRegistry get_registry() { }
 
-	public bool TryConvert(ref TSource source, out TDestination destination) { }
+	public bool TryConvert(ref TContainer source, out TValue destination) { }
 
-	public bool TrySetValue(ref TContainer container, in PropertyPath path, TValue value, out VisitReturnCode returnCode) { }
+	public bool TrySetValue(ref TSource container, in PropertyPath path, TDestination value, out VisitReturnCode returnCode) { }
 
 }
 

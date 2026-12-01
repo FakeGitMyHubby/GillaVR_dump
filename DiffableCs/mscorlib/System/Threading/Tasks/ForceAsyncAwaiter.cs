@@ -1,7 +1,6 @@
 namespace System.Threading.Tasks;
 
-[IsReadOnly]
-internal struct ForceAsyncAwaiter : T0, T
+internal struct ForceAsyncAwaiter : IConstructor<BackgroundPosition>, T
 {
 	private readonly Task _task; //Field offset: 0x0
 

@@ -1,10 +1,7 @@
 namespace System;
 
-[DefaultMember("Item")]
-[IsReadOnly]
-public struct ArraySegment`1 : T, T, T, T, T, T
+public struct ArraySegment`1 : T, Func<InputEventPtr, InputDevice, bool>, T, Func<int, string, Material>, T, Func<int, string, TMP_ColorGradient>
 {
-	[CompilerGenerated]
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
@@ -33,7 +30,6 @@ public struct ArraySegment`1 : T, T, T, T, T, T
 
 	}
 
-	[CompilerGenerated]
 	private static readonly ArraySegment<T> <Empty>k__BackingField; //Field offset: 0x0
 	private readonly T[] _array; //Field offset: 0x0
 	private readonly int _offset; //Field offset: 0x0
@@ -51,7 +47,6 @@ public struct ArraySegment`1 : T, T, T, T, T, T
 
 	public static ArraySegment<T> Empty
 	{
-		[CompilerGenerated]
 		 get { } //Length: 92
 	}
 
@@ -92,7 +87,6 @@ public struct ArraySegment`1 : T, T, T, T, T, T
 
 	public int get_Count() { }
 
-	[CompilerGenerated]
 	public static ArraySegment<T> get_Empty() { }
 
 	public int get_Offset() { }

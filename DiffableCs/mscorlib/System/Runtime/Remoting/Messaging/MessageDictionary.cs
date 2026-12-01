@@ -1,7 +1,6 @@
 namespace System.Runtime.Remoting.Messaging;
 
-[DefaultMember("Item")]
-internal class MessageDictionary : T, T, T
+internal class MessageDictionary : IDictionary<PlayerRef, byte>, T, IDictionary<PlayerRef, int>
 {
 	internal struct Reader
 	{

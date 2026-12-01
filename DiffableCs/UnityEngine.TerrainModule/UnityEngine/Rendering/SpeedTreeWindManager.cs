@@ -1,7 +1,5 @@
 namespace UnityEngine.Rendering;
 
-[NativeHeader("Modules/Terrain/Public/SpeedTreeWindManager.h")]
-[StaticAccessor("GetSpeedTreeWindManager()", 0)]
 internal static class SpeedTreeWindManager
 {
 

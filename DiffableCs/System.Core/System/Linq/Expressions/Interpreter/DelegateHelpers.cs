@@ -16,7 +16,7 @@ internal static class DelegateHelpers
 
 		protected override CatchBlock VisitCatchBlock(CatchBlock node) { }
 
-		protected internal override Expression VisitLambda(Expression<T> node) { }
+		protected internal override Expression VisitLambda(Expression<T1> node) { }
 
 		protected internal override Expression VisitParameter(ParameterExpression node) { }
 

@@ -1,6 +1,6 @@
 namespace System.Security.Cryptography.X509Certificates;
 
-internal abstract class X509CertificateImpl : TResult
+internal abstract class X509CertificateImpl : IDataReader<T>
 {
 
 	public abstract bool HasPrivateKey

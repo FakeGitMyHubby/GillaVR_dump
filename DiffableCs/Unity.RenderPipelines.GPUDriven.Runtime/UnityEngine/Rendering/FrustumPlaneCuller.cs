@@ -8,7 +8,6 @@ internal struct FrustumPlaneCuller
 
 		private static nint GetFunctionPointer() { }
 
-		[BurstDiscard]
 		private static void GetFunctionPointerDiscard(ref nint unnamed_param_0) { }
 
 		public static void Invoke(in NativeArray<EntityId> unsupportedMaterials, in NativeArray<EmbeddedArray32<EntityId>> materialArrays, in NativeArray<EntityId> renderers, ref NativeList<EntityId> unsupportedRenderers) { }

@@ -38,7 +38,7 @@ internal static class PropertyBagStore
 
 	private static PropertyBagStore() { }
 
-	internal static void AddPropertyBag(IPropertyBag<TContainer> propertyBag) { }
+	internal static void AddPropertyBag(IPropertyBag<T> propertyBag) { }
 
 	internal static void CreatePropertyBagProvider() { }
 
@@ -48,7 +48,7 @@ internal static class PropertyBagStore
 
 	internal static IPropertyBag GetPropertyBag(Type type) { }
 
-	internal static bool TryGetPropertyBagForValue(ref TValue value, out IPropertyBag propertyBag) { }
+	internal static bool TryGetPropertyBagForValue(ref TContainer value, out IPropertyBag propertyBag) { }
 
 }
 

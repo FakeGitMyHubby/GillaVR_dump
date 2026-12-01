@@ -1,6 +1,5 @@
 namespace UnityEngine.InputSystem.Controls;
 
-[InputControlLayout(hideInUI = True)]
 public class TouchPhaseControl
 {
 

@@ -2,7 +2,6 @@ namespace UnityEngine.Rendering.Universal.Internal;
 
 public class CopyColorPass : ScriptableRenderPass
 {
-	[CompilerGenerated]
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
@@ -55,7 +54,6 @@ public class CopyColorPass : ScriptableRenderPass
 
 	internal void RenderToExistingTexture(RenderGraph renderGraph, ContextContainer frameData, in TextureHandle destination, in TextureHandle source, Downsampling downsampling = null) { }
 
-	[Obsolete("Use RTHandles for source and destination #from(2022.1) #breakingFrom(2023.1).", True)]
 	public void Setup(RenderTargetIdentifier source, RenderTargetHandle destination, Downsampling downsampling) { }
 
 	public void Setup(RTHandle source, RTHandle destination, Downsampling downsampling) { }

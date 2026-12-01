@@ -1,6 +1,5 @@
 namespace System.IO;
 
-[ComVisible(True)]
 public static class Path
 {
 	private delegate WriteDelegate
@@ -16,7 +15,6 @@ public static class Path
 
 	}
 
-	[Obsolete("see GetInvalidPathChars and GetInvalidFileNameChars methods.")]
 	public static readonly char[] InvalidPathChars; //Field offset: 0x0
 	public static readonly char AltDirectorySeparatorChar; //Field offset: 0x8
 	public static readonly char DirectorySeparatorChar; //Field offset: 0xA

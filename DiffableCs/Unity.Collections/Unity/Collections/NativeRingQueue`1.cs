@@ -1,47 +1,34 @@
 namespace Unity.Collections;
 
-[DebuggerDisplay("Length = {Length}, Capacity = {Capacity}, IsCreated = {IsCreated}, IsEmpty = {IsEmpty}")]
-[DebuggerTypeProxy(typeof(NativeRingQueueDebugView`1))]
-[GenerateTestsForBurstCompatibility(GenericTypeArguments = new IL2CPP_TYPE_IL2CPP_TYPE_INDEX[] {typeof(int)})]
-[NativeContainer]
-public struct NativeRingQueue`1 : T, Func<TSource, bool>
+public struct NativeRingQueue`1 : List<ValueTuple<SkinnedMeshRenderer, int, int>>, T
 {
 	public const int MaxCapacity = null; //Field offset: 0x0
-	[NativeDisableUnsafePtrRestriction]
 	internal UnsafeRingQueue<T>* m_RingQueue; //Field offset: 0x0
 
 	public int Capacity
 	{
-		[IsReadOnly]
 		 get { } //Length: 120
 	}
 
 	public bool IsCreated
 	{
-		[IsReadOnly]
 		 get { } //Length: 140
 	}
 
 	public bool IsEmpty
 	{
-		[IsReadOnly]
 		 get { } //Length: 136
 	}
 
 	public int Length
 	{
-		[IsReadOnly]
 		 get { } //Length: 120
 	}
 
 	public NativeRingQueue`1(int capacity, AllocatorHandle allocator, NativeArrayOptions options = null) { }
 
-	[Conditional("ENABLE_UNITY_COLLECTIONS_CHECKS")]
-	[IsReadOnly]
 	private void CheckRead() { }
 
-	[Conditional("ENABLE_UNITY_COLLECTIONS_CHECKS")]
-	[IsReadOnly]
 	private void CheckWrite() { }
 
 	public T Dequeue() { }
@@ -52,16 +39,12 @@ public struct NativeRingQueue`1 : T, Func<TSource, bool>
 
 	public void Enqueue(T value) { }
 
-	[IsReadOnly]
 	public int get_Capacity() { }
 
-	[IsReadOnly]
 	public bool get_IsCreated() { }
 
-	[IsReadOnly]
 	public bool get_IsEmpty() { }
 
-	[IsReadOnly]
 	public int get_Length() { }
 
 	public bool TryDequeue(out T item) { }

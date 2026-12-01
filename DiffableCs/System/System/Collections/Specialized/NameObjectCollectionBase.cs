@@ -1,6 +1,6 @@
 namespace System.Collections.Specialized;
 
-public abstract class NameObjectCollectionBase : TResult, T, TValue, T
+public abstract class NameObjectCollectionBase : IEquatable<T>, T, IEquatable<T>, T
 {
 	internal class NameObjectEntry
 	{
@@ -32,7 +32,7 @@ public abstract class NameObjectCollectionBase : TResult, T, TValue, T
 
 	}
 
-	private class OrderedDictionaryKeyValueCollection : T, T3
+	private class OrderedDictionaryKeyValueCollection : T, IEquatable<T>
 	{
 		private ArrayList _objects; //Field offset: 0x10
 		private bool _isKeys; //Field offset: 0x18

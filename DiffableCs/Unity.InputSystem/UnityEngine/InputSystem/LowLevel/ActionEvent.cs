@@ -1,9 +1,7 @@
 namespace UnityEngine.InputSystem.LowLevel;
 
-internal struct ActionEvent : T
+internal struct ActionEvent : IIndexable<T>
 {
-	[CompilerGenerated]
-	[UnsafeValueType]
 	public struct <touchData>e__FixedBuffer
 	{
 		public byte FixedElementField; //Field offset: 0x0
@@ -17,7 +15,6 @@ internal struct ActionEvent : T
 	private byte m_StateIndex; //Field offset: 0x1A
 	private byte m_Phase; //Field offset: 0x1B
 	private double m_StartTime; //Field offset: 0x1C
-	[FixedBuffer(typeof(byte), 1)]
 	public <m_ValueData>e__FixedBuffer m_ValueData; //Field offset: 0x24
 
 	public int bindingIndex

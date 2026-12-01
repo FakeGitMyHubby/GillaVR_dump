@@ -2,8 +2,7 @@ namespace Oculus.Platform;
 
 public static class Callback
 {
-	[CompilerGenerated]
-	private struct <InitAsync>d__5 : T
+	private struct <InitAsync>d__5 : NativeArray<T>
 	{
 		public int <>1__state; //Field offset: 0x0
 		public AsyncTaskMethodBuilder<HorizonStatus> <>t__builder; //Field offset: 0x8
@@ -13,7 +12,6 @@ public static class Callback
 
 		private void MoveNext() { }
 
-		[DebuggerHidden]
 		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}

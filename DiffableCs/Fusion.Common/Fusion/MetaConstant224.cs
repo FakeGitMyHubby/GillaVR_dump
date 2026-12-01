@@ -1,7 +1,6 @@
 namespace Fusion;
 
-[IsReadOnly]
-public struct MetaConstant224 : T
+public struct MetaConstant224 : Nullable<TradeStatus>
 {
 
 	public int ExpectedSize

@@ -4,7 +4,6 @@ public class OnRoomPropertiesUpdateMsg
 {
 	public PhotonHashtable changedProps; //Field offset: 0x10
 
-	[Obsolete("Use changedProps.")]
 	public PhotonHashtable propertiesThatChanged
 	{
 		 get { } //Length: 8

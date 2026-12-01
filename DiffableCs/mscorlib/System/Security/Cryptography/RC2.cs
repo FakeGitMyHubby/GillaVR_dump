@@ -1,6 +1,5 @@
 namespace System.Security.Cryptography;
 
-[ComVisible(True)]
 public abstract class RC2 : SymmetricAlgorithm
 {
 	private static KeySizes[] s_legalBlockSizes; //Field offset: 0x0

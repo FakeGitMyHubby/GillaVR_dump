@@ -1,7 +1,5 @@
 namespace UnityEngine;
 
-[NativeHeader("Modules/Animation/AnimatorInfo.h")]
-[RequiredByNativeCode]
 public struct AnimatorStateInfo
 {
 	private int m_Name; //Field offset: 0x0

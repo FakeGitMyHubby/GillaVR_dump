@@ -1,6 +1,6 @@
 namespace Unity.Collections;
 
-internal struct Long1024 : FixedList512Bytes<T>
+internal struct Long1024 : T
 {
 	internal Long512 f0; //Field offset: 0x0
 	internal Long512 f1; //Field offset: 0x1000

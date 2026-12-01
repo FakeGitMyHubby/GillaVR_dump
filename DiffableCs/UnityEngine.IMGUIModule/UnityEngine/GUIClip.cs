@@ -1,8 +1,5 @@
 namespace UnityEngine;
 
-[NativeHeader("Modules/IMGUI/GUIState.h")]
-[NativeHeader("Modules/IMGUI/GUIClip.h")]
-[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEngine.UIElementsModule", "UnityEditor.UIBuilderModule"})]
 internal sealed class GUIClip
 {
 	public delegate WindowFunction
@@ -17,25 +14,19 @@ internal sealed class GUIClip
 
 	internal static Rect visibleRect
 	{
-		[FreeFunction("GetGUIState().m_CanvasGUIState.m_GUIClipState.GetVisibleRect")]
 		 get { } //Length: 72
 	}
 
-	[FreeFunction("GetGUIState().m_CanvasGUIState.m_GUIClipState.GetVisibleRect")]
 	internal static Rect get_visibleRect() { }
 
 	private static void get_visibleRect_Injected(out Rect ret) { }
 
-	[FreeFunction("GetGUIState().m_CanvasGUIState.m_GUIClipState.GetUserMatrix")]
 	internal static Matrix4x4 GetMatrix() { }
 
 	private static void GetMatrix_Injected(out Matrix4x4 ret) { }
 
-	[FreeFunction("GetGUIState().m_CanvasGUIState.m_GUIClipState.GetCount")]
-	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEngine.UIElementsModule"})]
 	internal static int Internal_GetCount() { }
 
-	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEngine.UIElementsModule"})]
 	internal static void Internal_Pop() { }
 
 	internal static void Internal_PopParentClip() { }
@@ -58,7 +49,6 @@ internal sealed class GUIClip
 
 	public static Vector2 UnclipToWindow(Vector2 pos) { }
 
-	[FreeFunction("GetGUIState().m_CanvasGUIState.m_GUIClipState.UnclipToWindow")]
 	private static Vector2 UnclipToWindow_Vector2(Vector2 pos) { }
 
 	private static void UnclipToWindow_Vector2_Injected(in Vector2 pos, out Vector2 ret) { }

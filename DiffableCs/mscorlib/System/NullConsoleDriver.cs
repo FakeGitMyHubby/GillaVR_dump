@@ -1,6 +1,6 @@
 namespace System;
 
-internal class NullConsoleDriver : TResult
+internal class NullConsoleDriver : IComparer<T>
 {
 	private static readonly ConsoleKeyInfo EmptyConsoleKeyInfo; //Field offset: 0x0
 

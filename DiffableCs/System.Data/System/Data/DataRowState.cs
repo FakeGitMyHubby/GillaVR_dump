@@ -1,6 +1,5 @@
 namespace System.Data;
 
-[Flags]
 public enum DataRowState : int
 {
 	Detached = null,

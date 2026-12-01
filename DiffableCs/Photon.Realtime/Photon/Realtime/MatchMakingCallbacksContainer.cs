@@ -1,6 +1,6 @@
 namespace Photon.Realtime;
 
-public class MatchMakingCallbacksContainer : IEnumerator<PlayerRef>
+public class MatchMakingCallbacksContainer : T
 {
 	private readonly RealtimeClient client; //Field offset: 0x28
 

@@ -1,6 +1,6 @@
 namespace System.Net.Sockets;
 
-public class TcpClient : T
+public class TcpClient : IEquatable<TKey>
 {
 	private Socket m_ClientSocket; //Field offset: 0x10
 	private bool m_Active; //Field offset: 0x18

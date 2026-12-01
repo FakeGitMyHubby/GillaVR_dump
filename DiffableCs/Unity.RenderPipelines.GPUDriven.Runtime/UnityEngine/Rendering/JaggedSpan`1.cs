@@ -1,7 +1,6 @@
 namespace UnityEngine.Rendering;
 
-[DefaultMember("Item")]
-internal struct JaggedSpan`1 : IEnumerable<T>
+internal struct JaggedSpan`1 : T
 {
 	private UnsafeList<UnsafeList<T>> m_Sections; //Field offset: 0x0
 	private int m_TotalLength; //Field offset: 0x0
@@ -64,7 +63,7 @@ internal struct JaggedSpan`1 : IEnumerable<T>
 
 	public NativeArray<UntypedUnsafeList> get_untypedSections() { }
 
-	public bool HasSameLayout(in JaggedSpan<U> other) { }
+	public bool HasSameLayout(in JaggedSpan<T> other) { }
 
 	private static NativeArray<T> SectionAsArray(in UnsafeList<T> section) { }
 

@@ -1,20 +1,14 @@
 namespace Unity.Burst;
 
-[AttributeUsage(77)]
-[RequireAttributeUsages]
 public class BurstCompileAttribute : Attribute
 {
-	[CompilerGenerated]
 	private FloatMode <FloatMode>k__BackingField; //Field offset: 0x10
-	[CompilerGenerated]
 	private FloatPrecision <FloatPrecision>k__BackingField; //Field offset: 0x14
 	internal Nullable<bool> _compileSynchronously; //Field offset: 0x18
 	internal Nullable<bool> _debug; //Field offset: 0x1A
 	internal Nullable<bool> _disableSafetyChecks; //Field offset: 0x1C
 	internal Nullable<bool> _disableDirectCall; //Field offset: 0x1E
-	[CompilerGenerated]
 	private OptimizeFor <OptimizeFor>k__BackingField; //Field offset: 0x20
-	[CompilerGenerated]
 	private string[] <Options>k__BackingField; //Field offset: 0x28
 
 	public bool CompileSynchronously
@@ -43,33 +37,25 @@ public class BurstCompileAttribute : Attribute
 
 	public FloatMode FloatMode
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		 set { } //Length: 8
 	}
 
 	public FloatPrecision FloatPrecision
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		 set { } //Length: 8
 	}
 
 	public OptimizeFor OptimizeFor
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		 set { } //Length: 8
 	}
 
 	internal string[] Options
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		 set { } //Length: 8
 	}
 
@@ -87,16 +73,12 @@ public class BurstCompileAttribute : Attribute
 
 	public bool get_DisableSafetyChecks() { }
 
-	[CompilerGenerated]
 	public FloatMode get_FloatMode() { }
 
-	[CompilerGenerated]
 	public FloatPrecision get_FloatPrecision() { }
 
-	[CompilerGenerated]
 	public OptimizeFor get_OptimizeFor() { }
 
-	[CompilerGenerated]
 	internal string[] get_Options() { }
 
 	public void set_CompileSynchronously(bool value) { }
@@ -107,16 +89,12 @@ public class BurstCompileAttribute : Attribute
 
 	public void set_DisableSafetyChecks(bool value) { }
 
-	[CompilerGenerated]
 	public void set_FloatMode(FloatMode value) { }
 
-	[CompilerGenerated]
 	public void set_FloatPrecision(FloatPrecision value) { }
 
-	[CompilerGenerated]
 	public void set_OptimizeFor(OptimizeFor value) { }
 
-	[CompilerGenerated]
 	internal void set_Options(string[] value) { }
 
 }

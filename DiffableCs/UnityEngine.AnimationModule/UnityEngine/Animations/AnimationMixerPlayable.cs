@@ -1,11 +1,6 @@
 namespace UnityEngine.Animations;
 
-[NativeHeader("Modules/Animation/Director/AnimationMixerPlayable.h")]
-[NativeHeader("Runtime/Director/Core/HPlayable.h")]
-[NativeHeader("Modules/Animation/ScriptBindings/AnimationMixerPlayable.bindings.h")]
-[RequiredByNativeCode]
-[StaticAccessor("AnimationMixerPlayableBindings", 2)]
-public struct AnimationMixerPlayable : T
+public struct AnimationMixerPlayable : PlayFabRequestEvent<ListSecretSummariesRequest>
 {
 	private static readonly AnimationMixerPlayable m_NullPlayable; //Field offset: 0x0
 	private PlayableHandle m_Handle; //Field offset: 0x0

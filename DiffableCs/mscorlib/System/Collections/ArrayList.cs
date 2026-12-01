@@ -1,11 +1,8 @@
 namespace System.Collections;
 
-[DebuggerDisplay("Count = {Count}")]
-[DebuggerTypeProxy(typeof(ArrayListDebugView))]
-[DefaultMember("Item")]
-public class ArrayList : T, T, T, T
+public class ArrayList : IEnumerable<TSource>, T, IEnumerable<TValue>, T
 {
-	private sealed class ArrayListEnumeratorSimple : T, T
+	private sealed class ArrayListEnumeratorSimple : IEnumerable<TKey>, T
 	{
 		private static object s_dummyObject; //Field offset: 0x0
 		private ArrayList _list; //Field offset: 0x10
@@ -33,7 +30,7 @@ public class ArrayList : T, T, T, T
 
 	}
 
-	private class BitArrayEnumeratorSimple : T, T
+	private class BitArrayEnumeratorSimple : T, IEnumerable<TValue>
 	{
 		private BitArray bitarray; //Field offset: 0x10
 		private int index; //Field offset: 0x18
@@ -57,7 +54,6 @@ public class ArrayList : T, T, T, T
 
 	}
 
-	[DefaultMember("Item")]
 	private class IListWrapper : ArrayList
 	{
 		private IList _list; //Field offset: 0x28
@@ -152,7 +148,6 @@ public class ArrayList : T, T, T, T
 
 	}
 
-	[DefaultMember("Item")]
 	private class ReadOnlyArrayList : ArrayList
 	{
 		private ArrayList _list; //Field offset: 0x28

@@ -1,6 +1,5 @@
 namespace System.Data;
 
-[Flags]
 public enum DataViewRowState : int
 {
 	None = null,

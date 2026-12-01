@@ -1,13 +1,9 @@
 namespace UnityEngine.UIElements;
 
-[EventCategory(6)]
-public abstract class KeyboardEventBase`1 : T2
+public abstract class KeyboardEventBase`1 : IEnumerable<ActionEventPtr>
 {
-	[CompilerGenerated]
 	private EventModifiers <modifiers>k__BackingField; //Field offset: 0x0
-	[CompilerGenerated]
 	private char <character>k__BackingField; //Field offset: 0x0
-	[CompilerGenerated]
 	private KeyCode <keyCode>k__BackingField; //Field offset: 0x0
 
 	public bool actionKey
@@ -22,9 +18,7 @@ public abstract class KeyboardEventBase`1 : T2
 
 	public char character
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		protected set { } //Length: 8
 	}
 
@@ -45,17 +39,13 @@ public abstract class KeyboardEventBase`1 : T2
 
 	public KeyCode keyCode
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		protected set { } //Length: 8
 	}
 
 	public EventModifiers modifiers
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		protected set { } //Length: 8
 	}
 
@@ -72,7 +62,6 @@ public abstract class KeyboardEventBase`1 : T2
 
 	public bool get_altKey() { }
 
-	[CompilerGenerated]
 	public char get_character() { }
 
 	public bool get_commandKey() { }
@@ -81,29 +70,24 @@ public abstract class KeyboardEventBase`1 : T2
 
 	internal bool get_functionKey() { }
 
-	[CompilerGenerated]
 	public KeyCode get_keyCode() { }
 
-	[CompilerGenerated]
 	public EventModifiers get_modifiers() { }
 
 	public bool get_shiftKey() { }
 
-	public static T GetPooled(char c, KeyCode keyCode, EventModifiers modifiers) { }
+	public static TUserArgsType GetPooled(char c, KeyCode keyCode, EventModifiers modifiers) { }
 
-	public static T GetPooled(Event systemEvent) { }
+	public static TUserArgsType GetPooled(Event systemEvent) { }
 
 	protected override void Init() { }
 
 	private void LocalInit() { }
 
-	[CompilerGenerated]
 	protected void set_character(char value) { }
 
-	[CompilerGenerated]
 	protected void set_keyCode(KeyCode value) { }
 
-	[CompilerGenerated]
 	protected void set_modifiers(EventModifiers value) { }
 
 }

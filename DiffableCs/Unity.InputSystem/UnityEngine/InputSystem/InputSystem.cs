@@ -2,8 +2,6 @@ namespace UnityEngine.InputSystem;
 
 public static class InputSystem
 {
-	[CompilerGenerated]
-	[UnsafeValueType]
 	public struct <data>e__FixedBuffer
 	{
 		public byte FixedElementField; //Field offset: 0x0
@@ -12,8 +10,6 @@ public static class InputSystem
 
 	private struct DeltaStateEventBuffer
 	{
-		[CompilerGenerated]
-		[UnsafeValueType]
 		public struct <data>e__FixedBuffer
 		{
 			public byte FixedElementField; //Field offset: 0x0
@@ -22,14 +18,12 @@ public static class InputSystem
 
 		public const int kMaxSize = null; //Field offset: 0x0
 		public DeltaStateEvent stateEvent; //Field offset: 0x0
-		[FixedBuffer(typeof(byte), 511)]
 		public <data>e__FixedBuffer data; //Field offset: 0x1D
 
 	}
 
 	private struct StateEventBuffer
 	{
-		[Flags]
 		internal enum Flags : int
 		{
 			TimerHasExpired = null,
@@ -37,7 +31,6 @@ public static class InputSystem
 
 		public const int kMaxSize = null; //Field offset: 0x0
 		public StateEvent stateEvent; //Field offset: 0x0
-		[FixedBuffer(typeof(byte), 511)]
 		public <data>e__FixedBuffer data; //Field offset: 0x19
 
 	}
@@ -196,7 +189,7 @@ public static class InputSystem
 
 	public static InputDevice AddDevice(InputDeviceDescription description) { }
 
-	public static TDevice AddDevice(string name = null) { }
+	public static TControl AddDevice(string name = null) { }
 
 	public static InputDevice AddDevice(string layout, string name = null, string variants = null) { }
 
@@ -220,9 +213,9 @@ public static class InputSystem
 
 	public static InputControlList<InputControl> FindControls(string path) { }
 
-	public static InputControlList<TControl> FindControls(string path) { }
+	public static InputControlList<TDevice> FindControls(string path) { }
 
-	public static int FindControls(string path, ref InputControlList<TControl> controls) { }
+	public static int FindControls(string path, ref InputControlList<TDevice> controls) { }
 
 	public static void FlushDisconnectedDevices() { }
 
@@ -254,7 +247,7 @@ public static class InputSystem
 
 	public static InputDevice GetDevice(string nameOrLayout) { }
 
-	public static TDevice GetDevice() { }
+	public static T GetDevice() { }
 
 	public static InputDevice GetDevice(Type type) { }
 
@@ -296,13 +289,13 @@ public static class InputSystem
 
 	public static void QueueConfigChangeEvent(InputDevice device, double time = null) { }
 
-	public static void QueueDeltaStateEvent(InputControl control, TDelta delta, double time = null) { }
+	public static void QueueDeltaStateEvent(InputControl control, TEvent delta, double time = null) { }
 
 	public static void QueueEvent(InputEventPtr eventPtr) { }
 
-	public static void QueueEvent(ref TEvent inputEvent) { }
+	public static void QueueEvent(ref TControl inputEvent) { }
 
-	public static void QueueStateEvent(InputDevice device, TState state, double time = null) { }
+	public static void QueueStateEvent(InputDevice device, TControl state, double time = null) { }
 
 	public static void QueueTextEvent(InputDevice device, char character, double time = null) { }
 
@@ -366,10 +359,8 @@ public static class InputSystem
 
 	public static void ResumeHaptics() { }
 
-	[RuntimeInitializeOnLoadMethod(4)]
 	private static void RunInitializeInPlayer() { }
 
-	[RuntimeInitializeOnLoadMethod(1)]
 	private static void RunInitialUpdate() { }
 
 	public static void set_actions(InputActionAsset value) { }
@@ -394,7 +385,6 @@ public static class InputSystem
 
 	public static Type TryGetProcessor(string name) { }
 
-	[Obsolete("Use 'ResetDevice' instead.", False)]
 	public static bool TryResetDevice(InputDevice device) { }
 
 	public static bool TrySyncDevice(InputDevice device) { }

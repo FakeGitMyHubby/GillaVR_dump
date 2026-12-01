@@ -1,18 +1,16 @@
 namespace UnityEngine.Bindings;
 
-[DefaultMember("Item")]
-[VisibleToOtherModules]
-internal struct ArrayByRefMarshallingAccessor`2 : T
+internal struct ArrayByRefMarshallingAccessor`2 : KVPair<TKey, TValue>
 {
-	private TMarshalledElementType[] array; //Field offset: 0x0
+	private T[] array; //Field offset: 0x0
 
-	public ArrayByRefMarshallingAccessor`2(TManagedElementType[] array) { }
+	public ArrayByRefMarshallingAccessor`2(T[] array) { }
 
-	public Span<TMarshalledElementType> AsSpan() { }
+	public Span<T> AsSpan() { }
 
 	public void CollectionChanged(int newSize) { }
 
-	public TManagedElementType[] GetArray() { }
+	public T[] GetArray() { }
 
 	public void SetEmpty() { }
 

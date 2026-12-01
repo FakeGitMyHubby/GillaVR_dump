@@ -1,8 +1,5 @@
 namespace System.Data;
 
-[DefaultEvent("CollectionChanged")]
-[DefaultMember("Item")]
-[DefaultProperty("Table")]
 public abstract class DataRelationCollection : InternalDataCollectionBase
 {
 	internal struct ColumnError
@@ -12,20 +9,16 @@ public abstract class DataRelationCollection : InternalDataCollectionBase
 
 	}
 
-	[DefaultMember("Item")]
 	internal sealed class DataTableRelationCollection : DataRelationCollection
 	{
 		private readonly DataTable _table; //Field offset: 0x38
 		private readonly ArrayList _relations; //Field offset: 0x40
 		private readonly bool _fParentCollection; //Field offset: 0x48
-		[CompilerGenerated]
 		private CollectionChangeEventHandler RelationPropertyChanged; //Field offset: 0x50
 
 		internal event CollectionChangeEventHandler RelationPropertyChanged
 		{
-			[CompilerGenerated]
 			 add { } //Length: 156
-			[CompilerGenerated]
 			 remove { } //Length: 156
 		}
 
@@ -46,7 +39,6 @@ public abstract class DataRelationCollection : InternalDataCollectionBase
 
 		internal DataTableRelationCollection(DataTable table, bool fParentCollection) { }
 
-		[CompilerGenerated]
 		internal void add_RelationPropertyChanged(CollectionChangeEventHandler value) { }
 
 		private void AddCache(DataRelation relation) { }
@@ -63,7 +55,6 @@ public abstract class DataRelationCollection : InternalDataCollectionBase
 
 		protected override DataSet GetDataSet() { }
 
-		[CompilerGenerated]
 		internal void remove_RelationPropertyChanged(CollectionChangeEventHandler value) { }
 
 		private void RemoveCache(DataRelation relation) { }

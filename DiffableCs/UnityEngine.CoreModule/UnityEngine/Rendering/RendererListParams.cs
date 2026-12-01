@@ -1,6 +1,6 @@
 namespace UnityEngine.Rendering;
 
-public struct RendererListParams : T
+public struct RendererListParams : KeyValuePair<ValueTuple<__Canon, __Il2CppByteEnum>, __Canon>
 {
 	public static readonly RendererListParams Invalid; //Field offset: 0x0
 	public CullingResults cullingResults; //Field offset: 0x0

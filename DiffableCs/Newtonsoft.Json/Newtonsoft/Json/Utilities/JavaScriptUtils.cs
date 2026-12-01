@@ -1,30 +1,22 @@
 namespace Newtonsoft.Json.Utilities;
 
-[Nullable(0)]
-[NullableContext(1)]
 internal static class JavaScriptUtils
 {
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass25_0
 	{
-		[Nullable(0)]
 		public string name; //Field offset: 0x10
 
 		public <>c__DisplayClass25_0() { }
 
-		[NullableContext(0)]
 		internal bool <TryBuildImmutableForDictionaryContract>b__0(ImmutableCollectionTypeInfo d) { }
 
 	}
 
-	[CompilerGenerated]
-	private struct <WriteCharAsync>d__14 : T
+	private struct <WriteCharAsync>d__14 : KeyValuePair<__Canon, ValueTuple<__Canon, int>>
 	{
 		public int <>1__state; //Field offset: 0x0
 		public AsyncTaskMethodBuilder <>t__builder; //Field offset: 0x8
-		[Nullable(0)]
 		public Task task; //Field offset: 0x20
-		[Nullable(0)]
 		public TextWriter writer; //Field offset: 0x28
 		public char c; //Field offset: 0x30
 		public CancellationToken cancellationToken; //Field offset: 0x38
@@ -32,38 +24,29 @@ internal static class JavaScriptUtils
 
 		private void MoveNext() { }
 
-		[DebuggerHidden]
 		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
-	[CompilerGenerated]
-	private struct <WriteDefinitelyEscapedJavaScriptStringWithoutDelimitersAsync>d__16 : BaseRenderFunc<PassData, RasterGraphContext>
+	private struct <WriteDefinitelyEscapedJavaScriptStringWithoutDelimitersAsync>d__16 : T
 	{
 		public int <>1__state; //Field offset: 0x0
 		public AsyncTaskMethodBuilder <>t__builder; //Field offset: 0x8
-		[Nullable(0)]
 		public char[] writeBuffer; //Field offset: 0x20
 		public int lastWritePosition; //Field offset: 0x28
-		[Nullable(0)]
 		public JsonTextWriter client; //Field offset: 0x30
-		[Nullable(0)]
 		public string s; //Field offset: 0x38
-		[Nullable(0)]
 		public TextWriter writer; //Field offset: 0x40
 		public CancellationToken cancellationToken; //Field offset: 0x48
-		[Nullable(0)]
 		public bool[] charEscapeFlags; //Field offset: 0x50
 		public StringEscapeHandling stringEscapeHandling; //Field offset: 0x58
 		private bool <isEscapedUnicodeText>5__2; //Field offset: 0x5C
-		[Nullable(0)]
 		private string <escapedValue>5__3; //Field offset: 0x60
 		private ConfiguredTaskAwaiter <>u__1; //Field offset: 0x68
 		private int <i>5__4; //Field offset: 0x78
 
 		private void MoveNext() { }
 
-		[DebuggerHidden]
 		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
@@ -88,20 +71,16 @@ internal static class JavaScriptUtils
 
 	public static bool TryGetDateFromConstructorJson(JsonReader reader, out DateTime dateTime, out string errorMessage) { }
 
-	[AsyncStateMachine(typeof(<WriteCharAsync>d__14))]
 	public static Task WriteCharAsync(Task task, TextWriter writer, char c, CancellationToken cancellationToken) { }
 
-	[AsyncStateMachine(typeof(<WriteDefinitelyEscapedJavaScriptStringWithoutDelimitersAsync>d__16))]
 	private static Task WriteDefinitelyEscapedJavaScriptStringWithoutDelimitersAsync(TextWriter writer, string s, int lastWritePosition, bool[] charEscapeFlags, StringEscapeHandling stringEscapeHandling, JsonTextWriter client, char[] writeBuffer, CancellationToken cancellationToken) { }
 
-	[NullableContext(2)]
 	public static void WriteEscapedJavaScriptString(TextWriter writer, string s, char delimiter, bool appendDelimiters, bool[] charEscapeFlags, StringEscapeHandling stringEscapeHandling, IArrayPool<char> bufferPool, ref char[] writeBuffer) { }
 
 	public static Task WriteEscapedJavaScriptStringAsync(TextWriter writer, string s, char delimiter, bool appendDelimiters, bool[] charEscapeFlags, StringEscapeHandling stringEscapeHandling, JsonTextWriter client, char[] writeBuffer, CancellationToken cancellationToken = null) { }
 
 	private static Task WriteEscapedJavaScriptStringWithDelimitersAsync(TextWriter writer, string s, char delimiter, bool[] charEscapeFlags, StringEscapeHandling stringEscapeHandling, JsonTextWriter client, char[] writeBuffer, CancellationToken cancellationToken) { }
 
-	[AsyncStateMachine(typeof(<WriteEscapedJavaScriptStringWithDelimitersAsync>d__13))]
 	private static Task WriteEscapedJavaScriptStringWithDelimitersAsync(Task task, TextWriter writer, string s, char delimiter, bool[] charEscapeFlags, StringEscapeHandling stringEscapeHandling, JsonTextWriter client, char[] writeBuffer, CancellationToken cancellationToken) { }
 
 	private static Task WriteEscapedJavaScriptStringWithoutDelimitersAsync(TextWriter writer, string s, bool[] charEscapeFlags, StringEscapeHandling stringEscapeHandling, JsonTextWriter client, char[] writeBuffer, CancellationToken cancellationToken) { }

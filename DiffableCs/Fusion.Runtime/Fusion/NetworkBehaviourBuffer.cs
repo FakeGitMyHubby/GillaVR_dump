@@ -1,8 +1,5 @@
 namespace Fusion;
 
-[DefaultMember("Item")]
-[IsByRefLike]
-[Obsolete("Types with embedded references are not supported in this version of your compiler.", True)]
 public struct NetworkBehaviourBuffer
 {
 	internal int* _ptr; //Field offset: 0x0
@@ -16,19 +13,16 @@ public struct NetworkBehaviourBuffer
 
 	public int Length
 	{
-		[IsReadOnly]
 		 get { } //Length: 8
 	}
 
 	public Tick Tick
 	{
-		[IsReadOnly]
 		 get { } //Length: 8
 	}
 
 	public bool Valid
 	{
-		[IsReadOnly]
 		 get { } //Length: 32
 	}
 
@@ -36,13 +30,10 @@ public struct NetworkBehaviourBuffer
 
 	public int get_Item(int index) { }
 
-	[IsReadOnly]
 	public int get_Length() { }
 
-	[IsReadOnly]
 	public Tick get_Tick() { }
 
-	[IsReadOnly]
 	public bool get_Valid() { }
 
 	public static bool op_Implicit(NetworkBehaviourBuffer buffer) { }

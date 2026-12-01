@@ -12,9 +12,7 @@ public sealed class ActionResult
 
 	}
 
-	[CompilerGenerated]
 	private Status <status>k__BackingField; //Field offset: 0x10
-	[CompilerGenerated]
 	private string <notification>k__BackingField; //Field offset: 0x18
 
 	public static ActionResult NoSelection
@@ -24,17 +22,13 @@ public sealed class ActionResult
 
 	public string notification
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		private set { } //Length: 8
 	}
 
 	public Status status
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		private set { } //Length: 8
 	}
 
@@ -54,10 +48,8 @@ public sealed class ActionResult
 
 	public static ActionResult get_NoSelection() { }
 
-	[CompilerGenerated]
 	public string get_notification() { }
 
-	[CompilerGenerated]
 	public Status get_status() { }
 
 	public static ActionResult get_Success() { }
@@ -66,10 +58,8 @@ public sealed class ActionResult
 
 	public static bool op_Implicit(ActionResult res) { }
 
-	[CompilerGenerated]
 	private void set_notification(string value) { }
 
-	[CompilerGenerated]
 	private void set_status(Status value) { }
 
 	public bool ToBool() { }

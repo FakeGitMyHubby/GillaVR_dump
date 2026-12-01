@@ -1,7 +1,6 @@
 namespace System.Security.Cryptography;
 
-[ComVisible(True)]
-public sealed class RijndaelManagedTransform : T, T
+public sealed class RijndaelManagedTransform : IConstructor<Version>, T
 {
 	private static readonly byte[] s_Sbox; //Field offset: 0x0
 	private static readonly int[] s_Rcon; //Field offset: 0x8

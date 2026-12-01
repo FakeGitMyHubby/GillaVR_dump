@@ -1,6 +1,5 @@
 namespace Oculus.Platform;
 
-[Preserve]
 public enum MetricType : int
 {
 	Unknown = null,

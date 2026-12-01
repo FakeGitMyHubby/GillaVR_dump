@@ -2,7 +2,7 @@ namespace UnityEngine.Rendering;
 
 public static class ListPool`1
 {
-	public struct PooledObject : T
+	public struct PooledObject : IEquatable<TKey>
 	{
 		private readonly T m_ToReturn; //Field offset: 0x0
 		private readonly ObjectPool<T> m_Pool; //Field offset: 0x0

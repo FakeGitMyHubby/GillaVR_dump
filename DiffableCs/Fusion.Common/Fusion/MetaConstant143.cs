@@ -1,7 +1,6 @@
 namespace Fusion;
 
-[IsReadOnly]
-public struct MetaConstant143 : IEnumerable<Vertex>
+public struct MetaConstant143 : T
 {
 
 	public int ExpectedSize

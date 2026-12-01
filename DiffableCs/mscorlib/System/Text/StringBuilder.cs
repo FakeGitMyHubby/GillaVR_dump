@@ -1,7 +1,6 @@
 namespace System.Text;
 
-[DefaultMember("Chars")]
-public sealed class StringBuilder : T
+public sealed class StringBuilder : IConstructor<MaterialDefinition>
 {
 	internal char[] m_ChunkChars; //Field offset: 0x10
 	internal StringBuilder m_ChunkPrevious; //Field offset: 0x18
@@ -67,10 +66,8 @@ public sealed class StringBuilder : T
 
 	public StringBuilder Append(object value) { }
 
-	[CLSCompliant(False)]
 	public StringBuilder Append(uint value) { }
 
-	[CLSCompliant(False)]
 	public StringBuilder Append(ulong value) { }
 
 	public StringBuilder Append(bool value) { }
@@ -79,10 +76,8 @@ public sealed class StringBuilder : T
 
 	public StringBuilder Append(ReadOnlySpan<char> value) { }
 
-	[CLSCompliant(False)]
 	public StringBuilder Append(char* value, int valueCount) { }
 
-	[CLSCompliant(False)]
 	public StringBuilder Append(ushort value) { }
 
 	public StringBuilder Append(StringBuilder value) { }
@@ -117,7 +112,7 @@ public sealed class StringBuilder : T
 
 	public StringBuilder AppendLine(string value) { }
 
-	private StringBuilder AppendSpanFormattable(T value) { }
+	private StringBuilder AppendSpanFormattable(TResult value) { }
 
 	public StringBuilder Clear() { }
 

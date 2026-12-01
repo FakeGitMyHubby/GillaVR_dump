@@ -1,19 +1,12 @@
 namespace UnityEngine.UIElements;
 
-[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIBuilderModule", "UnityEditor.UIToolkitAuthoringModule"})]
 internal class VisualElementAsset : UxmlAsset
 {
-	[SerializeField]
 	private int m_RuleIndex; //Field offset: 0x58
-	[SerializeField]
 	private string[] m_Classes; //Field offset: 0x60
-	[SerializeField]
 	private List<string> m_StylesheetPaths; //Field offset: 0x68
-	[SerializeField]
 	private List<StyleSheet> m_Stylesheets; //Field offset: 0x70
-	[SerializeReference]
 	private UxmlSerializedData m_SerializedData; //Field offset: 0x78
-	[SerializeField]
 	private bool m_SkipClone; //Field offset: 0x80
 
 	public string[] classes
@@ -42,7 +35,6 @@ internal class VisualElementAsset : UxmlAsset
 		 get { } //Length: 8
 	}
 
-	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIBuilderModule"})]
 	internal bool skipClone
 	{
 		 get { } //Length: 8
@@ -80,7 +72,6 @@ internal class VisualElementAsset : UxmlAsset
 
 	private static bool IdsPathMatchesAttributeOverrideIdsPath(List<int> idsPath, List<int> attributeOverrideIdsPath, int templateId) { }
 
-	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIBuilderModule"})]
 	internal virtual VisualElement Instantiate(CreationContext cc, DocumentNode parentAuthoringNode = null) { }
 
 	private protected override void OnVisualTreeAssetChanged(VisualTreeAsset previousVta, VisualTreeAsset newVta) { }

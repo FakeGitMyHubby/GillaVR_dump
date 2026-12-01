@@ -1,7 +1,6 @@
 namespace Fusion;
 
-[IsReadOnly]
-public struct MetaConstant80 : T
+public struct MetaConstant80 : NativeList<JaggedJobRange>
 {
 
 	public int ExpectedSize

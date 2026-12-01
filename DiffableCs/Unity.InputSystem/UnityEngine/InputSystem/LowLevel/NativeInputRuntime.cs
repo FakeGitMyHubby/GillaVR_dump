@@ -1,8 +1,7 @@
 namespace UnityEngine.InputSystem.LowLevel;
 
-internal class NativeInputRuntime : T
+internal class NativeInputRuntime : IList<T>
 {
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass10_0
 	{
 		public Action<InputUpdateType> value; //Field offset: 0x10
@@ -13,7 +12,6 @@ internal class NativeInputRuntime : T
 
 	}
 
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass13_0
 	{
 		public Func<InputUpdateType, bool> value; //Field offset: 0x10

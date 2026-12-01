@@ -1,6 +1,6 @@
 namespace UnityEngine.Rendering;
 
-internal struct OccluderContext : IEnumerable<T>
+internal struct OccluderContext : T
 {
 	public enum BufferState : int
 	{

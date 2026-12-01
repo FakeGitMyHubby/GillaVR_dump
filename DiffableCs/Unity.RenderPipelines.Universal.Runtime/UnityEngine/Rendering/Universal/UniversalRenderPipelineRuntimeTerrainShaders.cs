@@ -1,21 +1,10 @@
 namespace UnityEngine.Rendering.Universal;
 
-[CategoryInfo(Name = "R: Runtime Shaders", Order = 1000)]
-[HideInInspector]
-[SupportedOnRenderPipeline(typeof(UniversalRenderPipelineAsset))]
-public class UniversalRenderPipelineRuntimeTerrainShaders : T, AlignOfHelper<Keyframe>
+public class UniversalRenderPipelineRuntimeTerrainShaders : KeyValuePair<object, object>, T
 {
-	[HideInInspector]
-	[SerializeField]
 	private int m_Version; //Field offset: 0x10
-	[ResourcePath("Shaders/Terrain/TerrainDetailLit.shader", 0)]
-	[SerializeField]
 	private Shader m_TerrainDetailLit; //Field offset: 0x18
-	[ResourcePath("Shaders/Terrain/WavingGrassBillboard.shader", 0)]
-	[SerializeField]
 	private Shader m_TerrainDetailGrassBillboard; //Field offset: 0x20
-	[ResourcePath("Shaders/Terrain/WavingGrass.shader", 0)]
-	[SerializeField]
 	private Shader m_TerrainDetailGrass; //Field offset: 0x28
 
 	public Shader terrainDetailGrassBillboardShader

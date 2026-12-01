@@ -12,7 +12,6 @@ internal class DefaultBinder : Binder
 
 	}
 
-	[Flags]
 	private enum Primitives : int
 	{
 		Boolean = null,
@@ -32,7 +31,6 @@ internal class DefaultBinder : Binder
 		String = null,
 	}
 
-	[Flags]
 	private enum SwitchValueState : int
 	{
 		HasFalseValue = null,

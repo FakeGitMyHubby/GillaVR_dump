@@ -1,9 +1,6 @@
 namespace UnityEngine.Rendering.RenderGraphModule;
 
-[DebuggerDisplay("Texture ({handle.index})")]
-[IsReadOnly]
-[MovedFrom(True, "UnityEngine.Experimental.Rendering.RenderGraphModule", "UnityEngine.Rendering.RenderGraphModule", null)]
-public struct TextureHandle : T9
+public struct TextureHandle : T
 {
 	private static TextureHandle s_NullHandle; //Field offset: 0x0
 	internal readonly ResourceHandle handle; //Field offset: 0x0

@@ -1,6 +1,6 @@
 namespace Fusion;
 
-public interface IBeforeSimulation : Action<IPanelInputProvider>
+public interface IBeforeSimulation : T
 {
 
 	public void BeforeSimulation(int forwardTickCount) { }

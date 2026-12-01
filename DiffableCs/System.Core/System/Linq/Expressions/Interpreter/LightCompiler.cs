@@ -2,7 +2,7 @@ namespace System.Linq.Expressions.Interpreter;
 
 internal sealed class LightCompiler
 {
-	private class DebugInfoComparer : T
+	private class DebugInfoComparer : List<RaycastResult>
 	{
 
 		public DebugInfoComparer() { }

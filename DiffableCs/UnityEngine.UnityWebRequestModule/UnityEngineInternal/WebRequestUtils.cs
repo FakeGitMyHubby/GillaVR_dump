@@ -10,7 +10,6 @@ internal static class WebRequestUtils
 
 	internal static string MakeUriString(Uri targetUri, string targetUrl, bool prependProtocol) { }
 
-	[RequiredByNativeCode]
 	internal static string RedirectTo(string baseUri, string redirectUri) { }
 
 	private static string URLDecode(string encoded) { }

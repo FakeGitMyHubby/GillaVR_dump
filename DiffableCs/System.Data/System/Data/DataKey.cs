@@ -1,6 +1,5 @@
 namespace System.Data;
 
-[IsReadOnly]
 internal struct DataKey
 {
 	private readonly DataColumn[] _columns; //Field offset: 0x0

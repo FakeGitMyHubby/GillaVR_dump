@@ -1,6 +1,6 @@
 namespace UnityEngine.InputForUI;
 
-internal class InputEventPartialProvider : T
+internal class InputEventPartialProvider : PlayFabRequestEvent<LoginWithCustomIDRequest>
 {
 	private Event _ev; //Field offset: 0x10
 	private OperatingSystemFamily _operatingSystemFamily; //Field offset: 0x18

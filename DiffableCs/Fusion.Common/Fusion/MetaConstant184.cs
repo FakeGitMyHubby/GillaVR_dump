@@ -1,7 +1,6 @@
 namespace Fusion;
 
-[IsReadOnly]
-public struct MetaConstant184 : T
+public struct MetaConstant184 : Nullable<Rect>
 {
 
 	public int ExpectedSize

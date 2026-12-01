@@ -1,6 +1,5 @@
 namespace Fusion;
 
-[IsReadOnly]
 internal struct SimulationMessagePacketData
 {
 	public readonly SimulationMessage Message; //Field offset: 0x0

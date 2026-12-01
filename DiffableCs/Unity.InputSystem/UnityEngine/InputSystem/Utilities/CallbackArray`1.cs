@@ -1,14 +1,13 @@
 namespace UnityEngine.InputSystem.Utilities;
 
-[DefaultMember("Item")]
 internal struct CallbackArray`1
 {
 	private bool m_CannotMutateCallbacksArray; //Field offset: 0x0
-	private InlinedArray<TDelegate> m_Callbacks; //Field offset: 0x0
-	private InlinedArray<TDelegate> m_CallbacksToAdd; //Field offset: 0x0
-	private InlinedArray<TDelegate> m_CallbacksToRemove; //Field offset: 0x0
+	private InlinedArray<TValue> m_Callbacks; //Field offset: 0x0
+	private InlinedArray<TValue> m_CallbacksToAdd; //Field offset: 0x0
+	private InlinedArray<TValue> m_CallbacksToRemove; //Field offset: 0x0
 
-	public TDelegate Item
+	public TValue Item
 	{
 		 get { } //Length: 72
 	}
@@ -18,17 +17,17 @@ internal struct CallbackArray`1
 		 get { } //Length: 8
 	}
 
-	public void AddCallback(TDelegate dlg) { }
+	public void AddCallback(TValue dlg) { }
 
 	public void Clear() { }
 
-	public TDelegate get_Item(int index) { }
+	public TValue get_Item(int index) { }
 
 	public int get_length() { }
 
 	public void LockForChanges() { }
 
-	public void RemoveCallback(TDelegate dlg) { }
+	public void RemoveCallback(TValue dlg) { }
 
 	public void UnlockForChanges() { }
 

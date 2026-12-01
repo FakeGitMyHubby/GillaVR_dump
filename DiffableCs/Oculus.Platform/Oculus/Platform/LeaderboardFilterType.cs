@@ -1,6 +1,5 @@
 namespace Oculus.Platform;
 
-[Preserve]
 public enum LeaderboardFilterType : int
 {
 	None = null,

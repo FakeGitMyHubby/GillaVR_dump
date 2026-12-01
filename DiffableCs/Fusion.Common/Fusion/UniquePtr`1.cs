@@ -1,6 +1,5 @@
 namespace Fusion;
 
-[IsReadOnly]
 public struct UniquePtr`1
 {
 	public readonly T* Pointer; //Field offset: 0x0

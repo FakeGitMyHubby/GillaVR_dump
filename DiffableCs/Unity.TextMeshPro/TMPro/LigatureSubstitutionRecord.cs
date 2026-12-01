@@ -2,9 +2,7 @@ namespace TMPro;
 
 public struct LigatureSubstitutionRecord
 {
-	[SerializeField]
 	private uint[] m_ComponentGlyphIDs; //Field offset: 0x0
-	[SerializeField]
 	private uint m_LigatureGlyphID; //Field offset: 0x8
 
 	public uint[] componentGlyphIDs

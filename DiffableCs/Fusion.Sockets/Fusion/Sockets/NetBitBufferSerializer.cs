@@ -7,19 +7,16 @@ public struct NetBitBufferSerializer
 
 	public NetBitBuffer* Buffer
 	{
-		[IsReadOnly]
 		 get { } //Length: 8
 	}
 
 	public bool Reading
 	{
-		[IsReadOnly]
 		 get { } //Length: 16
 	}
 
 	public bool Writing
 	{
-		[IsReadOnly]
 		 get { } //Length: 8
 	}
 
@@ -27,13 +24,10 @@ public struct NetBitBufferSerializer
 
 	public bool Check(bool value) { }
 
-	[IsReadOnly]
 	public NetBitBuffer* get_Buffer() { }
 
-	[IsReadOnly]
 	public bool get_Reading() { }
 
-	[IsReadOnly]
 	public bool get_Writing() { }
 
 	public static NetBitBufferSerializer Reader(NetBitBuffer* buffer) { }

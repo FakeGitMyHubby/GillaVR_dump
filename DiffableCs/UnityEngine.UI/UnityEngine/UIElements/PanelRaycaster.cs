@@ -1,8 +1,6 @@
 namespace UnityEngine.UIElements;
 
-[AddComponentMenu("UI Toolkit/Panel Raycaster (UI Toolkit)")]
-[UGUIHelpURL("PanelRaycaster")]
-public class PanelRaycaster : BaseRaycaster, T
+public class PanelRaycaster : BaseRaycaster, MouseEventBase<ContextualMenuPopulateEvent>
 {
 	private IRuntimePanel m_Panel; //Field offset: 0x28
 

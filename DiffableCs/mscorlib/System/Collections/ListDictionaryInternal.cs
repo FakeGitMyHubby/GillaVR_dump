@@ -1,9 +1,8 @@
 namespace System.Collections;
 
-[DefaultMember("Item")]
-internal class ListDictionaryInternal : T, TSource, T
+internal class ListDictionaryInternal : T, IEnumerable<TElement>, T
 {
-	private class NodeEnumerator : TResult, T
+	private class NodeEnumerator : IEnumerable<T>, T
 	{
 		private ListDictionaryInternal list; //Field offset: 0x10
 		private DictionaryNode current; //Field offset: 0x18
@@ -46,42 +45,33 @@ internal class ListDictionaryInternal : T, TSource, T
 
 	}
 
-	private class NodeKeyValueCollection : T, TSource
+	private class NodeKeyValueCollection : T, IEnumerable<T>
 	{
 		protected internal struct EventData
 		{
-			[CompilerGenerated]
 			private nint <DataPointer>k__BackingField; //Field offset: 0x0
-			[CompilerGenerated]
 			private int <Size>k__BackingField; //Field offset: 0x8
-			[CompilerGenerated]
 			private int <Reserved>k__BackingField; //Field offset: 0xC
 
 			public nint DataPointer
 			{
-				[CompilerGenerated]
 				 set { } //Length: 8
 			}
 
 			internal int Reserved
 			{
-				[CompilerGenerated]
 				 set { } //Length: 8
 			}
 
 			public int Size
 			{
-				[CompilerGenerated]
 				 set { } //Length: 8
 			}
 
-			[CompilerGenerated]
 			public void set_DataPointer(nint value) { }
 
-			[CompilerGenerated]
 			internal void set_Reserved(int value) { }
 
-			[CompilerGenerated]
 			public void set_Size(int value) { }
 
 		}
@@ -118,7 +108,7 @@ internal class ListDictionaryInternal : T, TSource, T
 
 	}
 
-	private class NodeKeyValueEnumerator : TSource
+	private class NodeKeyValueEnumerator : IEnumerable<T>
 	{
 		private ListDictionaryInternal list; //Field offset: 0x10
 		private DictionaryNode current; //Field offset: 0x18

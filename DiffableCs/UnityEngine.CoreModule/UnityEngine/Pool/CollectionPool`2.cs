@@ -2,7 +2,6 @@ namespace UnityEngine.Pool;
 
 public class CollectionPool`2
 {
-	[RequiredByNativeCode]
 	public struct ObjectDispatcherPostLateUpdate
 	{
 

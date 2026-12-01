@@ -1,27 +1,18 @@
 namespace Newtonsoft.Json.Converters;
 
-[Nullable(0)]
-[NullableContext(2)]
-internal class XmlNodeWrapper : T
+internal class XmlNodeWrapper : LckResult<ILckCamera>
 {
-	[Nullable(1)]
 	private readonly XmlNode _node; //Field offset: 0x10
-	[Nullable(new IL2CPP_TYPE_U1[] {2, 1})]
 	private List<IXmlNode> _childNodes; //Field offset: 0x18
-	[Nullable(new IL2CPP_TYPE_U1[] {2, 1})]
 	private List<IXmlNode> _attributes; //Field offset: 0x20
 
-	[Nullable(1)]
 	public List<IXmlNode> Attributes
 	{
-		[NullableContext(1)]
 		 get { } //Length: 1064
 	}
 
-	[Nullable(1)]
 	public List<IXmlNode> ChildNodes
 	{
-		[NullableContext(1)]
 		 get { } //Length: 1072
 	}
 
@@ -66,16 +57,12 @@ internal class XmlNodeWrapper : T
 		 get { } //Length: 8
 	}
 
-	[NullableContext(1)]
 	public XmlNodeWrapper(XmlNode node) { }
 
-	[NullableContext(1)]
 	public IXmlNode AppendChild(IXmlNode newChild) { }
 
-	[NullableContext(1)]
 	public List<IXmlNode> get_Attributes() { }
 
-	[NullableContext(1)]
 	public List<IXmlNode> get_ChildNodes() { }
 
 	private bool get_HasAttributes() { }
@@ -96,7 +83,6 @@ internal class XmlNodeWrapper : T
 
 	public void set_Value(string value) { }
 
-	[NullableContext(1)]
 	internal static IXmlNode WrapNode(XmlNode node) { }
 
 }

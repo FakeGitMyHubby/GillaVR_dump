@@ -1,6 +1,6 @@
 namespace UnityEngine.UIElements;
 
-public class IMGUIContainer : VisualElement, T2
+public class IMGUIContainer : VisualElement, IEnumerator<TSource>
 {
 	internal struct NotUITKScope : T
 	{
@@ -29,7 +29,7 @@ public class IMGUIContainer : VisualElement, T2
 
 	}
 
-	internal struct UITKScope : T2
+	internal struct UITKScope : IEnumerator<TSource>
 	{
 		private bool wasUITK; //Field offset: 0x0
 
@@ -53,7 +53,6 @@ public class IMGUIContainer : VisualElement, T2
 	private Action m_OnGUIHandler; //Field offset: 0x1B0
 	private ObjectGUIState m_ObjectGUIState; //Field offset: 0x1B8
 	internal bool useOwnerObjectGUIState; //Field offset: 0x1C0
-	[CompilerGenerated]
 	private Rect <lastWorldClip>k__BackingField; //Field offset: 0x1C4
 	private bool m_CullingEnabled; //Field offset: 0x1D4
 	private bool m_IsFocusDelegated; //Field offset: 0x1D5
@@ -67,7 +66,6 @@ public class IMGUIContainer : VisualElement, T2
 	private FocusChangeDirection focusChangeDirection; //Field offset: 0x238
 	private bool hasFocusableControls; //Field offset: 0x240
 	private int newKeyboardFocusControlID; //Field offset: 0x244
-	[CompilerGenerated]
 	private bool <focusOnlyIfHasFocusableControls>k__BackingField; //Field offset: 0x248
 	private GUIGlobals m_GUIGlobals; //Field offset: 0x24C
 
@@ -76,14 +74,12 @@ public class IMGUIContainer : VisualElement, T2
 		 get { } //Length: 116
 	}
 
-	[CreateProperty]
 	public ContextType contextType
 	{
 		 get { } //Length: 8
 		 set { } //Length: 132
 	}
 
-	[CreateProperty]
 	public bool cullingEnabled
 	{
 		 get { } //Length: 8
@@ -92,7 +88,6 @@ public class IMGUIContainer : VisualElement, T2
 
 	internal bool focusOnlyIfHasFocusableControls
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
 	}
 
@@ -103,7 +98,6 @@ public class IMGUIContainer : VisualElement, T2
 
 	internal Rect lastWorldClip
 	{
-		[CompilerGenerated]
 		 get { } //Length: 20
 	}
 
@@ -124,7 +118,6 @@ public class IMGUIContainer : VisualElement, T2
 
 	private static IMGUIContainer() { }
 
-	[CompilerGenerated]
 	private void <DoOnGUI>b__60_0() { }
 
 	public void Dispose() { }
@@ -139,12 +132,10 @@ public class IMGUIContainer : VisualElement, T2
 
 	public bool get_cullingEnabled() { }
 
-	[CompilerGenerated]
 	internal bool get_focusOnlyIfHasFocusableControls() { }
 
 	internal ObjectGUIState get_guiState() { }
 
-	[CompilerGenerated]
 	internal Rect get_lastWorldClip() { }
 
 	private float get_layoutMeasuredHeight() { }

@@ -29,7 +29,6 @@ public class IPAddress
 	private string _toString; //Field offset: 0x20
 	private int _hashCode; //Field offset: 0x28
 
-	[Obsolete("This property has been deprecated. It is address family dependent. Please use IPAddress.Equals method to perform comparisons. https://go.microsoft.com/fwlink/?linkid=14202")]
 	public long Address
 	{
 		 get { } //Length: 76

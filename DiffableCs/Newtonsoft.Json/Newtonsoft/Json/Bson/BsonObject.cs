@@ -1,6 +1,6 @@
 namespace Newtonsoft.Json.Bson;
 
-internal class BsonObject : BsonToken, T, Dictionary<string, PseudoStateData>
+internal class BsonObject : BsonToken, LckResult<RecordingData>, T
 {
 	private readonly List<BsonProperty> _children; //Field offset: 0x20
 

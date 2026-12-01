@@ -1,9 +1,7 @@
 namespace UnityEngine.Rendering;
 
-[BurstCompile]
 internal static class InstanceCullingBatcherBurst
 {
-	[UnmanagedFunctionPointer(2)]
 	internal delegate CreateDrawBatches_00000040$PostfixBurstDelegate
 	{
 
@@ -23,7 +21,6 @@ internal static class InstanceCullingBatcherBurst
 
 		private static nint GetFunctionPointer() { }
 
-		[BurstDiscard]
 		private static void GetFunctionPointerDiscard(ref nint unnamed_param_0) { }
 
 		public static void Invoke(in NativeArray<int> drawInstanceIndicesSorted, ref NativeList<DrawInstance> drawInstances, ref NativeParallelHashMap<RangeKey, int> rangeHash, ref NativeParallelHashMap<DrawKey, int> batchHash, ref NativeList<DrawRange> drawRanges, ref NativeList<DrawBatch> drawBatches) { }
@@ -36,14 +33,12 @@ internal static class InstanceCullingBatcherBurst
 
 		private static nint GetFunctionPointer() { }
 
-		[BurstDiscard]
 		private static void GetFunctionPointerDiscard(ref nint unnamed_param_0) { }
 
 		public static void Invoke(in NativeArray<EntityId> materialIDs, in NativeArray<GPUDrivenMaterialData> materialDatas, ref NativeParallelHashMap<EntityId, GPUDrivenMaterial> materialMap, ref NativeHashSet<EntityId> changedMaterialIDs) { }
 
 	}
 
-	[UnmanagedFunctionPointer(2)]
 	internal delegate UpdateMaterialData_0000003B$PostfixBurstDelegate
 	{
 
@@ -63,14 +58,12 @@ internal static class InstanceCullingBatcherBurst
 
 		private static nint GetFunctionPointer() { }
 
-		[BurstDiscard]
 		private static void GetFunctionPointerDiscard(ref nint unnamed_param_0) { }
 
 		public static void Invoke(in NativeArray<EntityId> meshIDs, in NativeArray<GPUDrivenMeshData> meshDatas, in NativeArray<int> subMeshOffsets, in NativeArray<GPUDrivenSubMesh> subMeshBuffer, ref NativeParallelHashMap<EntityId, MeshInfo> meshMap, ref NativeHashSet<EntityId> changedMeshIDs) { }
 
 	}
 
-	[UnmanagedFunctionPointer(2)]
 	internal delegate UpdateMeshData_0000003C$PostfixBurstDelegate
 	{
 
@@ -85,11 +78,8 @@ internal static class InstanceCullingBatcherBurst
 	}
 
 
-	[BurstCompile(DisableSafetyChecks = True, OptimizeFor = 1)]
-	[MonoPInvokeCallback(typeof(CreateDrawBatches_00000040$PostfixBurstDelegate))]
 	public static void CreateDrawBatches(in NativeArray<InstanceHandle> instances, ref RenderWorld renderWorld, in NativeParallelHashMap<EntityId, MeshInfo> meshMap, in NativeParallelHashMap<EntityId, GPUDrivenMaterial> materialMap, ref NativeParallelHashMap<RangeKey, int> rangeHash, ref NativeList<DrawRange> drawRanges, ref NativeParallelHashMap<DrawKey, int> batchHash, ref NativeList<DrawBatch> drawBatches, ref NativeList<DrawInstance> drawInstances) { }
 
-	[BurstCompile(DisableSafetyChecks = True, OptimizeFor = 1)]
 	internal static void CreateDrawBatches$BurstManaged(in NativeArray<InstanceHandle> instances, ref RenderWorld renderWorld, in NativeParallelHashMap<EntityId, MeshInfo> meshMap, in NativeParallelHashMap<EntityId, GPUDrivenMaterial> materialMap, ref NativeParallelHashMap<RangeKey, int> rangeHash, ref NativeList<DrawRange> drawRanges, ref NativeParallelHashMap<DrawKey, int> batchHash, ref NativeList<DrawBatch> drawBatches, ref NativeList<DrawInstance> drawInstances) { }
 
 	private static DrawBatch EditDrawBatch(in DrawKey key, in GPUDrivenSubMesh subMesh, ref NativeParallelHashMap<DrawKey, int> batchHash, ref NativeList<DrawBatch> drawBatches) { }
@@ -98,18 +88,12 @@ internal static class InstanceCullingBatcherBurst
 
 	private static void ProcessRenderer(InstanceHandle instance, ref RenderWorld renderWorld, in NativeParallelHashMap<EntityId, MeshInfo> meshMap, in NativeParallelHashMap<EntityId, GPUDrivenMaterial> materialMap, ref NativeParallelHashMap<RangeKey, int> rangeHash, ref NativeList<DrawRange> drawRanges, ref NativeParallelHashMap<DrawKey, int> batchHash, ref NativeList<DrawBatch> drawBatches, ref NativeList<DrawInstance> drawInstances) { }
 
-	[BurstCompile(DisableSafetyChecks = True, OptimizeFor = 1)]
-	[MonoPInvokeCallback(typeof(UpdateMaterialData_0000003B$PostfixBurstDelegate))]
 	public static void UpdateMaterialData(in NativeArray<EntityId> materialIDs, in NativeArray<GPUDrivenMaterialData> materialDatas, ref NativeParallelHashMap<EntityId, GPUDrivenMaterial> materialMap, ref NativeHashSet<EntityId> changedMaterialIDs) { }
 
-	[BurstCompile(DisableSafetyChecks = True, OptimizeFor = 1)]
 	internal static void UpdateMaterialData$BurstManaged(in NativeArray<EntityId> materialIDs, in NativeArray<GPUDrivenMaterialData> materialDatas, ref NativeParallelHashMap<EntityId, GPUDrivenMaterial> materialMap, ref NativeHashSet<EntityId> changedMaterialIDs) { }
 
-	[BurstCompile(DisableSafetyChecks = True, OptimizeFor = 1)]
-	[MonoPInvokeCallback(typeof(UpdateMeshData_0000003C$PostfixBurstDelegate))]
 	public static void UpdateMeshData(in NativeArray<EntityId> meshIDs, in NativeArray<GPUDrivenMeshData> meshDatas, in NativeArray<int> subMeshOffsets, in NativeArray<GPUDrivenSubMesh> subMeshBuffer, ref NativeParallelHashMap<EntityId, MeshInfo> meshMap, ref NativeHashSet<EntityId> changedMeshIDs) { }
 
-	[BurstCompile(DisableSafetyChecks = True, OptimizeFor = 1)]
 	internal static void UpdateMeshData$BurstManaged(in NativeArray<EntityId> meshIDs, in NativeArray<GPUDrivenMeshData> meshDatas, in NativeArray<int> subMeshOffsets, in NativeArray<GPUDrivenSubMesh> subMeshBuffer, ref NativeParallelHashMap<EntityId, MeshInfo> meshMap, ref NativeHashSet<EntityId> changedMeshIDs) { }
 
 }

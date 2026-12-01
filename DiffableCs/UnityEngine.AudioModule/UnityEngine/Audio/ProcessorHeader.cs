@@ -1,7 +1,5 @@
 namespace UnityEngine.Audio;
 
-[NativeHeader("Modules/Audio/Public/ScriptableProcessors/ScriptableProcessor.h")]
-[RequiredByNativeCode]
 internal struct ProcessorHeader
 {
 	private void* m_Control; //Field offset: 0x0

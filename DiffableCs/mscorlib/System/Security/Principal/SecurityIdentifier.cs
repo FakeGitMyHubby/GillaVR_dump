@@ -1,6 +1,5 @@
 namespace System.Security.Principal;
 
-[ComVisible(False)]
 public sealed class SecurityIdentifier : IdentityReference
 {
 	public static readonly int MaxBinaryLength; //Field offset: 0x0

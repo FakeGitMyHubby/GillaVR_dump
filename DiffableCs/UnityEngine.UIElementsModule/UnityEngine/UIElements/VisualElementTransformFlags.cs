@@ -1,6 +1,5 @@
 namespace UnityEngine.UIElements;
 
-[Flags]
 internal enum VisualElementTransformFlags : int
 {
 	WorldTransformDirty = null,

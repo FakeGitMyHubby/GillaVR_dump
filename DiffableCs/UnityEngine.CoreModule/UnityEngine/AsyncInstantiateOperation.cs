@@ -1,7 +1,5 @@
 namespace UnityEngine;
 
-[NativeHeader("Runtime/GameCode/AsyncInstantiate/AsyncInstantiateOperation.h")]
-[RequiredByNativeCode]
 public class AsyncInstantiateOperation : AsyncOperation
 {
 	internal static CancellationTokenSource s_GlobalCancellation; //Field offset: 0x0
@@ -12,7 +10,6 @@ public class AsyncInstantiateOperation : AsyncOperation
 
 	internal virtual Object[] CreateResultArray(int size) { }
 
-	[RequiredByNativeCode(GenerateProxy = True)]
 	private bool IsCancellationRequested() { }
 
 }

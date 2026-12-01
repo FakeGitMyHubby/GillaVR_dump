@@ -1,7 +1,5 @@
 namespace UnityEngine;
 
-[NativeHeader("Modules/Physics2D/Public/Rigidbody2D.h")]
-[RequireComponent(typeof(Transform))]
 public sealed class Rigidbody2D : Component
 {
 
@@ -11,9 +9,6 @@ public sealed class Rigidbody2D : Component
 		 set { } //Length: 136
 	}
 
-	[EditorBrowsable(1)]
-	[ExcludeFromDocs]
-	[Obsolete("angularDrag has been deprecated. Please use angularDamping. (UnityUpgradable) -> angularDamping", False)]
 	public float angularDrag
 	{
 		 get { } //Length: 4
@@ -29,7 +24,6 @@ public sealed class Rigidbody2D : Component
 	public RigidbodyType2D bodyType
 	{
 		 get { } //Length: 120
-		[NativeMethod("SetBodyType_Binding")]
 		 set { } //Length: 128
 	}
 
@@ -39,9 +33,6 @@ public sealed class Rigidbody2D : Component
 		 set { } //Length: 128
 	}
 
-	[EditorBrowsable(1)]
-	[ExcludeFromDocs]
-	[Obsolete("drag has been deprecated. Please use linearDamping. (UnityUpgradable) -> linearDamping", False)]
 	public float drag
 	{
 		 get { } //Length: 4
@@ -60,9 +51,6 @@ public sealed class Rigidbody2D : Component
 		 set { } //Length: 128
 	}
 
-	[EditorBrowsable(1)]
-	[ExcludeFromDocs]
-	[Obsolete("isKinematic has been deprecated. Please use bodyType.", False)]
 	public bool isKinematic
 	{
 		 get { } //Length: 24
@@ -99,26 +87,20 @@ public sealed class Rigidbody2D : Component
 		 set { } //Length: 136
 	}
 
-	[EditorBrowsable(1)]
-	[ExcludeFromDocs]
-	[Obsolete("velocity has been deprecated. Please use linearVelocity. (UnityUpgradable) -> linearVelocity", False)]
 	public Vector2 velocity
 	{
 		 get { } //Length: 4
 		 set { } //Length: 4
 	}
 
-	[ExcludeFromDocs]
 	public void AddForce(Vector2 force) { }
 
-	[NativeMethod("AddForce")]
 	private void AddForce_Internal(Vector2 force, ForceMode2D mode) { }
 
 	private static void AddForce_Internal_Injected(nint _unity_self, in Vector2 force, ForceMode2D mode) { }
 
 	public void AddTorque(float torque, ForceMode2D mode) { }
 
-	[ExcludeFromDocs]
 	public void AddTorque(float torque) { }
 
 	private static void AddTorque_Injected(nint _unity_self, float torque, ForceMode2D mode) { }
@@ -189,7 +171,6 @@ public sealed class Rigidbody2D : Component
 
 	private static void set_angularVelocity_Injected(nint _unity_self, float value) { }
 
-	[NativeMethod("SetBodyType_Binding")]
 	public void set_bodyType(RigidbodyType2D value) { }
 
 	private static void set_bodyType_Injected(nint _unity_self, RigidbodyType2D value) { }
@@ -236,7 +217,6 @@ public sealed class Rigidbody2D : Component
 
 	private static void Sleep_Injected(nint _unity_self) { }
 
-	[NativeMethod("Wake")]
 	public void WakeUp() { }
 
 	private static void WakeUp_Injected(nint _unity_self) { }

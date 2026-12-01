@@ -1,6 +1,6 @@
 namespace Liv.Lck;
 
-internal interface ILckEncodeLooper : IComparable<int>
+internal interface ILckEncodeLooper : T
 {
 
 }

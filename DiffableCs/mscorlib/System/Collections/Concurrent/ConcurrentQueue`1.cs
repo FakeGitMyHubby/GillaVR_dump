@@ -1,10 +1,7 @@
 namespace System.Collections.Concurrent;
 
-[DebuggerDisplay("Count = {Count}")]
-[DebuggerTypeProxy(typeof(IProducerConsumerCollectionDebugView`1))]
-public class ConcurrentQueue`1 : T, TValue, T, T
+public class ConcurrentQueue`1 : T, IEnumerable<KeyValuePair<TKey, TValue>>, T, IEnumerable<KeyValuePair<TKey, TValue>>
 {
-	[DebuggerDisplay("Capacity = {Capacity}")]
 	internal sealed class Segment
 	{
 		internal class HashtableDebugView
@@ -45,7 +42,6 @@ public class ConcurrentQueue`1 : T, TValue, T, T
 
 	}
 
-	[DebuggerDisplay("Item = {Item}, SequenceNumber = {SequenceNumber}")]
 	internal struct Slot
 	{
 		public T Item; //Field offset: 0x0
@@ -85,7 +81,6 @@ public class ConcurrentQueue`1 : T, TValue, T, T
 
 	private void EnqueueSlow(T item) { }
 
-	[IteratorStateMachine(typeof(<Enumerate>d__28))]
 	private IEnumerator<T> Enumerate(Segment<T> head, int headHead, Segment<T> tail, int tailTail) { }
 
 	public int get_Count() { }

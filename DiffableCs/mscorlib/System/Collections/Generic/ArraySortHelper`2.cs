@@ -2,9 +2,9 @@ namespace System.Collections.Generic;
 
 internal class ArraySortHelper`2
 {
-	private static readonly ArraySortHelper<TKey, TValue> s_defaultArraySortHelper; //Field offset: 0x0
+	private static readonly ArraySortHelper<T, T> s_defaultArraySortHelper; //Field offset: 0x0
 
-	public static ArraySortHelper<TKey, TValue> Default
+	public static ArraySortHelper<T, T> Default
 	{
 		 get { } //Length: 92
 	}
@@ -13,25 +13,25 @@ internal class ArraySortHelper`2
 
 	public ArraySortHelper`2() { }
 
-	private static void DownHeap(TKey[] keys, TValue[] values, int i, int n, int lo, IComparer<TKey> comparer) { }
+	private static void DownHeap(T[] keys, T[] values, int i, int n, int lo, IComparer<T> comparer) { }
 
-	public static ArraySortHelper<TKey, TValue> get_Default() { }
+	public static ArraySortHelper<T, T> get_Default() { }
 
-	private static void Heapsort(TKey[] keys, TValue[] values, int lo, int hi, IComparer<TKey> comparer) { }
+	private static void Heapsort(T[] keys, T[] values, int lo, int hi, IComparer<T> comparer) { }
 
-	private static void InsertionSort(TKey[] keys, TValue[] values, int lo, int hi, IComparer<TKey> comparer) { }
+	private static void InsertionSort(T[] keys, T[] values, int lo, int hi, IComparer<T> comparer) { }
 
-	private static void IntroSort(TKey[] keys, TValue[] values, int lo, int hi, int depthLimit, IComparer<TKey> comparer) { }
+	private static void IntroSort(T[] keys, T[] values, int lo, int hi, int depthLimit, IComparer<T> comparer) { }
 
-	internal static void IntrospectiveSort(TKey[] keys, TValue[] values, int left, int length, IComparer<TKey> comparer) { }
+	internal static void IntrospectiveSort(T[] keys, T[] values, int left, int length, IComparer<T> comparer) { }
 
-	private static int PickPivotAndPartition(TKey[] keys, TValue[] values, int lo, int hi, IComparer<TKey> comparer) { }
+	private static int PickPivotAndPartition(T[] keys, T[] values, int lo, int hi, IComparer<T> comparer) { }
 
-	public void Sort(TKey[] keys, TValue[] values, int index, int length, IComparer<TKey> comparer) { }
+	public void Sort(T[] keys, T[] values, int index, int length, IComparer<T> comparer) { }
 
-	private static void Swap(TKey[] keys, TValue[] values, int i, int j) { }
+	private static void Swap(T[] keys, T[] values, int i, int j) { }
 
-	private static void SwapIfGreaterWithItems(TKey[] keys, TValue[] values, IComparer<TKey> comparer, int a, int b) { }
+	private static void SwapIfGreaterWithItems(T[] keys, T[] values, IComparer<T> comparer, int a, int b) { }
 
 }
 

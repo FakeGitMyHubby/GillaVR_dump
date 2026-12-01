@@ -1,9 +1,7 @@
 //Type is in global namespace
 
-[CompilerGenerated]
 internal sealed class <PrivateImplementationDetails>
 {
-	[CompilerGenerated]
 	private static class <>O
 	{
 		public static CameraCallback <0>__RenderWorlds_BIRP; //Field offset: 0x0

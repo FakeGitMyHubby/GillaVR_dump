@@ -1,6 +1,6 @@
 namespace Photon.Client.StructWrapping;
 
-public abstract class StructWrapper : IEnumerable<KeyValue<TKey, TValue>>
+public abstract class StructWrapper : T
 {
 	public readonly WrappedType wrappedType; //Field offset: 0x10
 	public readonly Type ttype; //Field offset: 0x18

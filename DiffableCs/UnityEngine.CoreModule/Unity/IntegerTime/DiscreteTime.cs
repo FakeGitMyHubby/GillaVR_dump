@@ -1,13 +1,12 @@
 namespace Unity.IntegerTime;
 
-public struct DiscreteTime : T, Action<ClientState, ClientState>, T
+public struct DiscreteTime : IsOfType<TEnum>, T, ItemPriority<TItem, TPriority>
 {
 	public static readonly DiscreteTime Zero; //Field offset: 0x0
 	public static readonly DiscreteTime MinValue; //Field offset: 0x8
 	public static readonly DiscreteTime MaxValue; //Field offset: 0x10
 	private static readonly int TicksPerSecondBits; //Field offset: 0x18
 	private static readonly int NonPow2TpsBits; //Field offset: 0x1C
-	[SerializeField]
 	public long Value; //Field offset: 0x0
 
 	private static DiscreteTime() { }
@@ -18,18 +17,14 @@ public struct DiscreteTime : T, Action<ClientState, ClientState>, T
 
 	public DiscreteTime(double v) { }
 
-	[IsReadOnly]
 	public int CompareTo(DiscreteTime other) { }
 
-	[IsReadOnly]
 	public bool Equals(DiscreteTime rhs) { }
 
-	[IsReadOnly]
 	public override bool Equals(object o) { }
 
 	public static DiscreteTime FromTicks(long v) { }
 
-	[IsReadOnly]
 	public override int GetHashCode() { }
 
 	public static DiscreteTime op_Addition(DiscreteTime lhs, DiscreteTime rhs) { }
@@ -46,10 +41,8 @@ public struct DiscreteTime : T, Action<ClientState, ClientState>, T
 
 	public static DiscreteTime op_Subtraction(DiscreteTime lhs, DiscreteTime rhs) { }
 
-	[IsReadOnly]
 	public override string ToString() { }
 
-	[IsReadOnly]
 	public string ToString(string format, IFormatProvider formatProvider) { }
 
 }

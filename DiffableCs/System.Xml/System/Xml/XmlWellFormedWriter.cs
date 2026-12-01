@@ -63,7 +63,7 @@ internal class XmlWellFormedWriter : XmlWriter
 		Special = null,
 	}
 
-	private class NamespaceResolverProxy : T
+	private class NamespaceResolverProxy : IList<UICharInfo>
 	{
 		private XmlWellFormedWriter wfWriter; //Field offset: 0x10
 

@@ -1,6 +1,5 @@
 namespace System.Reflection;
 
-[Flags]
 internal enum PInvokeAttributes : int
 {
 	NoMangle = null,

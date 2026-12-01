@@ -1,7 +1,6 @@
 namespace System.Security.Cryptography.X509Certificates;
 
-[DefaultMember("Item")]
-public sealed class X509ChainElementCollection : TCleanupDelegate, T
+public sealed class X509ChainElementCollection : IEqualityComparer<ConversionRegistry>, T
 {
 	private ArrayList _list; //Field offset: 0x10
 

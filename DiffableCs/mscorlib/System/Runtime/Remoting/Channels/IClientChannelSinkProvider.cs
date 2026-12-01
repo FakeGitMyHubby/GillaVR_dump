@@ -1,6 +1,5 @@
 namespace System.Runtime.Remoting.Channels;
 
-[ComVisible(True)]
 public interface IClientChannelSinkProvider
 {
 

@@ -1,6 +1,6 @@
 namespace Fusion;
 
-internal interface IIntrusiveLinkedList`1 : T
+internal interface IIntrusiveLinkedList`1 : ObjectPool<T>
 {
 
 	public void AddFirst(T item) { }

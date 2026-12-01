@@ -1,7 +1,5 @@
 namespace Fusion;
 
-[DisallowMultipleComponent]
-[ScriptHelp(BackColor = 8)]
 public class RunnerLagCompensationGizmos : Behaviour
 {
 	public bool DrawSnapshotHistory; //Field offset: 0x20

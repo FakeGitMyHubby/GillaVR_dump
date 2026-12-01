@@ -1,7 +1,5 @@
 namespace UnityEngine.Analytics;
 
-[ExcludeFromDocs]
-[RequiredByNativeCode(GenerateProxy = True)]
 internal class ShaderRuntimeInfoAnalytic : AnalyticsEventBase
 {
 	public long VariantsRequested; //Field offset: 0x30
@@ -26,7 +24,6 @@ internal class ShaderRuntimeInfoAnalytic : AnalyticsEventBase
 
 	private ShaderRuntimeInfoAnalytic() { }
 
-	[RequiredByNativeCode]
 	public static ShaderRuntimeInfoAnalytic CreateShaderRuntimeInfoAnalytic() { }
 
 }

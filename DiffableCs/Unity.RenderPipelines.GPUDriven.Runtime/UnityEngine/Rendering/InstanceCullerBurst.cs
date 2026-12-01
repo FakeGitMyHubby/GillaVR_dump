@@ -1,9 +1,7 @@
 namespace UnityEngine.Rendering;
 
-[BurstCompile]
 internal static class InstanceCullerBurst
 {
-	[CompilerGenerated]
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
@@ -17,7 +15,6 @@ internal static class InstanceCullerBurst
 
 	}
 
-	[UnmanagedFunctionPointer(2)]
 	internal delegate SetupCullingJobInput_000001D7$PostfixBurstDelegate
 	{
 
@@ -32,11 +29,8 @@ internal static class InstanceCullerBurst
 	}
 
 
-	[BurstCompile(DisableSafetyChecks = True, OptimizeFor = 1)]
-	[MonoPInvokeCallback(typeof(SetupCullingJobInput_000001D7$PostfixBurstDelegate))]
 	public static void SetupCullingJobInput(float lodBias, float meshLodThreshold, BatchCullingContext* context, ReceiverPlanes* receiverPlanes, ReceiverSphereCuller* receiverSphereCuller, FrustumPlaneCuller* frustumPlaneCuller, float* screenRelativeMetric, float* meshLodConstant) { }
 
-	[BurstCompile(DisableSafetyChecks = True, OptimizeFor = 1)]
 	internal static void SetupCullingJobInput$BurstManaged(float lodBias, float meshLodThreshold, BatchCullingContext* context, ReceiverPlanes* receiverPlanes, ReceiverSphereCuller* receiverSphereCuller, FrustumPlaneCuller* frustumPlaneCuller, float* screenRelativeMetric, float* meshLodConstant) { }
 
 }

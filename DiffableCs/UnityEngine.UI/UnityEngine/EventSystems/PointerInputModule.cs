@@ -36,11 +36,11 @@ public abstract class PointerInputModule : BaseInputModule
 
 		public EventFunction`1(object object, nint method) { }
 
-		public virtual IAsyncResult BeginInvoke(T1 handler, BaseEventData eventData, AsyncCallback callback, object object) { }
+		public virtual IAsyncResult BeginInvoke(T handler, BaseEventData eventData, AsyncCallback callback, object object) { }
 
 		public virtual void EndInvoke(IAsyncResult result) { }
 
-		public virtual void Invoke(T1 handler, BaseEventData eventData) { }
+		public virtual void Invoke(T handler, BaseEventData eventData) { }
 
 	}
 

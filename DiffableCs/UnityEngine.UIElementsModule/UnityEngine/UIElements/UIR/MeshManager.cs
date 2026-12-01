@@ -2,11 +2,9 @@ namespace UnityEngine.UIElements.UIR;
 
 internal abstract class MeshManager : T
 {
-	private struct TessellationJob : TValue
+	private struct TessellationJob : IEnumerator<KeyValue<TKey, TValue>>
 	{
-		[ReadOnly]
 		public TempMeshAllocator allocator; //Field offset: 0x0
-		[ReadOnly]
 		public NativeSlice<TessellationJobParameters> jobParameters; //Field offset: 0x8
 
 		private void DrawBorder(UnsafeMeshGenerationNode node, ref BorderParams borderParams) { }
@@ -33,14 +31,11 @@ internal abstract class MeshManager : T
 	protected Page m_FirstPage; //Field offset: 0x30
 	protected GpuUpdater<Vertex> m_VertexUpdater; //Field offset: 0x38
 	protected GpuUpdater<ushort> m_IndexUpdater; //Field offset: 0x40
-	[CompilerGenerated]
 	private bool <disposed>k__BackingField; //Field offset: 0x48
 
 	protected bool disposed
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		private set { } //Length: 8
 	}
 
@@ -60,14 +55,12 @@ internal abstract class MeshManager : T
 
 	public virtual void Free(MeshHandle mesh) { }
 
-	[CompilerGenerated]
 	protected bool get_disposed() { }
 
 	public void OnFrameRenderingBegin() { }
 
 	private void PruneUnusedPages() { }
 
-	[CompilerGenerated]
 	private void set_disposed(bool value) { }
 
 	protected bool TryAllocFromPage(Page page, uint vertexCount, uint indexCount, ref Alloc va, ref Alloc ia, bool shortLived) { }

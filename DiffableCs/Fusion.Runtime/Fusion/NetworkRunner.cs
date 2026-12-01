@@ -1,13 +1,7 @@
 namespace Fusion;
 
-[AddComponentMenu("Fusion/Network Runner")]
-[DefaultExecutionOrder(50000)]
-[DisallowMultipleComponent]
-[HelpURL("https://doc.photonengine.com/fusion/v2/manual/network-runner")]
-[ScriptHelp(BackColor = 3)]
-public sealed class NetworkRunner : Behaviour, Action<UnlinkGameCenterAccountResult>
+public sealed class NetworkRunner : Behaviour, T
 {
-	[CompilerGenerated]
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
@@ -27,7 +21,6 @@ public sealed class NetworkRunner : Behaviour, Action<UnlinkGameCenterAccountRes
 
 	}
 
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass184_0
 	{
 		public NetworkRunner <>4__this; //Field offset: 0x10
@@ -44,7 +37,6 @@ public sealed class NetworkRunner : Behaviour, Action<UnlinkGameCenterAccountRes
 
 	}
 
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass353_0
 	{
 		public NetworkLoadSceneParameters sceneParameters; //Field offset: 0x10
@@ -55,7 +47,6 @@ public sealed class NetworkRunner : Behaviour, Action<UnlinkGameCenterAccountRes
 
 	}
 
-	[CompilerGenerated]
 	private struct <>c__DisplayClass425_0
 	{
 		public NetworkRunner <>4__this; //Field offset: 0x0
@@ -63,7 +54,6 @@ public sealed class NetworkRunner : Behaviour, Action<UnlinkGameCenterAccountRes
 
 	}
 
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass425_1
 	{
 		public AsyncOpData asyncOp; //Field offset: 0x10
@@ -74,8 +64,7 @@ public sealed class NetworkRunner : Behaviour, Action<UnlinkGameCenterAccountRes
 
 	}
 
-	[CompilerGenerated]
-	private sealed class <DisconnectFromCloud>d__484 : T
+	private sealed class <DisconnectFromCloud>d__484 : IStyleValue<Rotate>
 	{
 		public int <>1__state; //Field offset: 0x10
 		public AsyncTaskMethodBuilder <>t__builder; //Field offset: 0x18
@@ -86,13 +75,11 @@ public sealed class NetworkRunner : Behaviour, Action<UnlinkGameCenterAccountRes
 
 		private void MoveNext() { }
 
-		[DebuggerHidden]
 		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
-	[CompilerGenerated]
-	private sealed class <GetEntries>d__14 : T, Action<SetPlayerSecretResult>, T, Action<SetProfileLanguageResponse>, T
+	private sealed class <GetEntries>d__14 : IStyleValue<MaterialDefinition>, T, IStyleValue<float>, T, IStyleValue<TextAutoSize>
 	{
 		private int <>1__state; //Field offset: 0x10
 		private ValueTuple<NetworkPrefabId, INetworkPrefabSource> <>2__current; //Field offset: 0x18
@@ -102,43 +89,33 @@ public sealed class NetworkRunner : Behaviour, Action<UnlinkGameCenterAccountRes
 
 		private ValueTuple<NetworkPrefabId, INetworkPrefabSource> System.Collections.Generic.IEnumerator<System.ValueTuple<Fusion.NetworkPrefabId,Fusion.INetworkPrefabSource>>.Current
 		{
-			[DebuggerHidden]
 			 get { } //Length: 12
 		}
 
 		private object System.Collections.IEnumerator.Current
 		{
-			[DebuggerHidden]
 			 get { } //Length: 92
 		}
 
-		[DebuggerHidden]
 		public <GetEntries>d__14(int <>1__state) { }
 
 		private bool MoveNext() { }
 
-		[DebuggerHidden]
 		private IEnumerator<ValueTuple<NetworkPrefabId, INetworkPrefabSource>> System.Collections.Generic.IEnumerable<System.ValueTuple<Fusion.NetworkPrefabId,Fusion.INetworkPrefabSource>>.GetEnumerator() { }
 
-		[DebuggerHidden]
 		private ValueTuple<NetworkPrefabId, INetworkPrefabSource> System.Collections.Generic.IEnumerator<System.ValueTuple<Fusion.NetworkPrefabId,Fusion.INetworkPrefabSource>>.get_Current() { }
 
-		[DebuggerHidden]
 		private IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
 
-		[DebuggerHidden]
 		private object System.Collections.IEnumerator.get_Current() { }
 
-		[DebuggerHidden]
 		private void System.Collections.IEnumerator.Reset() { }
 
-		[DebuggerHidden]
 		private void System.IDisposable.Dispose() { }
 
 	}
 
-	[CompilerGenerated]
-	private sealed class <GetResumeSnapshotNetworkObjects>d__5 : Action<SpriteAtlas>, T, Action<SpriteAtlas>, T, Action<StartPurchaseResult>
+	private sealed class <GetResumeSnapshotNetworkObjects>d__5 : T, IStyleValue<Scale>, T, IStyleValue<TextShadow>, T
 	{
 		private int <>1__state; //Field offset: 0x10
 		private NetworkObject <>2__current; //Field offset: 0x18
@@ -153,45 +130,35 @@ public sealed class NetworkRunner : Behaviour, Action<UnlinkGameCenterAccountRes
 
 		private NetworkObject System.Collections.Generic.IEnumerator<Fusion.NetworkObject>.Current
 		{
-			[DebuggerHidden]
 			 get { } //Length: 8
 		}
 
 		private object System.Collections.IEnumerator.Current
 		{
-			[DebuggerHidden]
 			 get { } //Length: 8
 		}
 
-		[DebuggerHidden]
 		public <GetResumeSnapshotNetworkObjects>d__5(int <>1__state) { }
 
 		private void <>m__Finally1() { }
 
 		private bool MoveNext() { }
 
-		[DebuggerHidden]
 		private IEnumerator<NetworkObject> System.Collections.Generic.IEnumerable<Fusion.NetworkObject>.GetEnumerator() { }
 
-		[DebuggerHidden]
 		private NetworkObject System.Collections.Generic.IEnumerator<Fusion.NetworkObject>.get_Current() { }
 
-		[DebuggerHidden]
 		private IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
 
-		[DebuggerHidden]
 		private object System.Collections.IEnumerator.get_Current() { }
 
-		[DebuggerHidden]
 		private void System.Collections.IEnumerator.Reset() { }
 
-		[DebuggerHidden]
 		private void System.IDisposable.Dispose() { }
 
 	}
 
-	[CompilerGenerated]
-	private sealed class <GetResumeSnapshotNetworkSceneObjects>d__6 : T, Action<Texture>, T, Action<TransformDispatchData>, T
+	private sealed class <GetResumeSnapshotNetworkSceneObjects>d__6 : ITypeConstructor<TArray>, T, ITypeConstructor<T>, T, ITypeMath<TKey>
 	{
 		private int <>1__state; //Field offset: 0x10
 		private ValueTuple<NetworkObject, NetworkObjectHeaderPtr> <>2__current; //Field offset: 0x18
@@ -206,45 +173,35 @@ public sealed class NetworkRunner : Behaviour, Action<UnlinkGameCenterAccountRes
 
 		private ValueTuple<NetworkObject, NetworkObjectHeaderPtr> System.Collections.Generic.IEnumerator<System.ValueTuple<Fusion.NetworkObject,Fusion.NetworkObjectHeaderPtr>>.Current
 		{
-			[DebuggerHidden]
 			 get { } //Length: 12
 		}
 
 		private object System.Collections.IEnumerator.Current
 		{
-			[DebuggerHidden]
 			 get { } //Length: 92
 		}
 
-		[DebuggerHidden]
 		public <GetResumeSnapshotNetworkSceneObjects>d__6(int <>1__state) { }
 
 		private void <>m__Finally1() { }
 
 		private bool MoveNext() { }
 
-		[DebuggerHidden]
 		private IEnumerator<ValueTuple<NetworkObject, NetworkObjectHeaderPtr>> System.Collections.Generic.IEnumerable<System.ValueTuple<Fusion.NetworkObject,Fusion.NetworkObjectHeaderPtr>>.GetEnumerator() { }
 
-		[DebuggerHidden]
 		private ValueTuple<NetworkObject, NetworkObjectHeaderPtr> System.Collections.Generic.IEnumerator<System.ValueTuple<Fusion.NetworkObject,Fusion.NetworkObjectHeaderPtr>>.get_Current() { }
 
-		[DebuggerHidden]
 		private IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
 
-		[DebuggerHidden]
 		private object System.Collections.IEnumerator.get_Current() { }
 
-		[DebuggerHidden]
 		private void System.Collections.IEnumerator.Reset() { }
 
-		[DebuggerHidden]
 		private void System.IDisposable.Dispose() { }
 
 	}
 
-	[CompilerGenerated]
-	private sealed class <JoinSessionLobby>d__481 : Action<TypeDispatchData>
+	private sealed class <JoinSessionLobby>d__481 : T
 	{
 		public int <>1__state; //Field offset: 0x10
 		public AsyncTaskMethodBuilder<StartGameResult> <>t__builder; //Field offset: 0x18
@@ -269,13 +226,11 @@ public sealed class NetworkRunner : Behaviour, Action<UnlinkGameCenterAccountRes
 
 		private void MoveNext() { }
 
-		[DebuggerHidden]
 		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
-	[CompilerGenerated]
-	private sealed class <PushHostMigrationSnapshot>d__2 : T
+	private sealed class <PushHostMigrationSnapshot>d__2 : ITypeMath<TKey>
 	{
 		public int <>1__state; //Field offset: 0x10
 		public AsyncTaskMethodBuilder<bool> <>t__builder; //Field offset: 0x18
@@ -288,13 +243,11 @@ public sealed class NetworkRunner : Behaviour, Action<UnlinkGameCenterAccountRes
 
 		private void MoveNext() { }
 
-		[DebuggerHidden]
 		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
-	[CompilerGenerated]
-	private sealed class <RunHostMigrationResume>d__13 : Action<TypeDispatchData>, T, Action<UnlinkAndroidDeviceIDResult>
+	private sealed class <RunHostMigrationResume>d__13 : T, ITypeMath<TItem>, T
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -304,37 +257,29 @@ public sealed class NetworkRunner : Behaviour, Action<UnlinkGameCenterAccountRes
 
 		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
-			[DebuggerHidden]
 			 get { } //Length: 8
 		}
 
 		private object System.Collections.IEnumerator.Current
 		{
-			[DebuggerHidden]
 			 get { } //Length: 8
 		}
 
-		[DebuggerHidden]
 		public <RunHostMigrationResume>d__13(int <>1__state) { }
 
 		private bool MoveNext() { }
 
-		[DebuggerHidden]
 		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
-		[DebuggerHidden]
 		private object System.Collections.IEnumerator.get_Current() { }
 
-		[DebuggerHidden]
 		private void System.Collections.IEnumerator.Reset() { }
 
-		[DebuggerHidden]
 		private void System.IDisposable.Dispose() { }
 
 	}
 
-	[CompilerGenerated]
-	private sealed class <ShutdownAndBuildResult>d__487 : T
+	private sealed class <ShutdownAndBuildResult>d__487 : ITypeMath<TPriority>
 	{
 		public int <>1__state; //Field offset: 0x10
 		public AsyncTaskMethodBuilder<StartGameResult> <>t__builder; //Field offset: 0x18
@@ -347,13 +292,11 @@ public sealed class NetworkRunner : Behaviour, Action<UnlinkGameCenterAccountRes
 
 		private void MoveNext() { }
 
-		[DebuggerHidden]
 		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
-	[CompilerGenerated]
-	private sealed class <StartGameModeCloud>d__486 : Action<UnlinkFacebookInstantGamesIdResult>
+	private sealed class <StartGameModeCloud>d__486 : T
 	{
 		public int <>1__state; //Field offset: 0x10
 		public AsyncTaskMethodBuilder<StartGameResult> <>t__builder; //Field offset: 0x18
@@ -379,12 +322,10 @@ public sealed class NetworkRunner : Behaviour, Action<UnlinkGameCenterAccountRes
 
 		private void MoveNext() { }
 
-		[DebuggerHidden]
 		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
 
-	[Flags]
 	private enum AttachOptions : int
 	{
 		LocalSpawn = null,
@@ -478,7 +419,6 @@ public sealed class NetworkRunner : Behaviour, Action<UnlinkGameCenterAccountRes
 
 	}
 
-	[Flags]
 	private enum ShutdownFlags : int
 	{
 		Regular = null,
@@ -491,7 +431,6 @@ public sealed class NetworkRunner : Behaviour, Action<UnlinkGameCenterAccountRes
 		Render = null,
 	}
 
-	[IsReadOnly]
 	private struct SpawnArgs
 	{
 		public readonly NetworkObjectTypeId TypeId; //Field offset: 0x0
@@ -532,7 +471,6 @@ public sealed class NetworkRunner : Behaviour, Action<UnlinkGameCenterAccountRes
 
 	}
 
-	[Flags]
 	private enum SpawnFlagsInternal : int
 	{
 		DontDestroyOnLoad = null,
@@ -552,8 +490,6 @@ public sealed class NetworkRunner : Behaviour, Action<UnlinkGameCenterAccountRes
 	private const int HostSnapshotTransferDataSize = null; //Field offset: 0x0
 	public static CloudConnectionLostHandler CloudConnectionLost; //Field offset: 0x0
 	private static CloudConnectionLostMode _cloudConnectionLostCurrentMode; //Field offset: 0x8
-	[CompilerGenerated]
-	[DebuggerBrowsable(0)]
 	private static NetworkRunnerDebugEventDelegate DebugEvent; //Field offset: 0x10
 	public static NetworkRunnerRpcEventDelegate DebugRpcEvent; //Field offset: 0x18
 	private static List<NetworkRunner> _instances; //Field offset: 0x20
@@ -562,11 +498,7 @@ public sealed class NetworkRunner : Behaviour, Action<UnlinkGameCenterAccountRes
 	private byte[] _hostSnapshotTempData; //Field offset: 0x28
 	internal int LastSnapshotTick; //Field offset: 0x30
 	internal int LastConfirmedSnapshotTick; //Field offset: 0x34
-	[CompilerGenerated]
-	[DebuggerBrowsable(0)]
 	private ObjectDelegate ObjectAcquired; //Field offset: 0x38
-	[CompilerGenerated]
-	[DebuggerBrowsable(0)]
 	private FailedToResolveNetworkObjectDelegate FailedToResolveNetworkObject; //Field offset: 0x40
 	private DeferredShutdownParams _deferredShutdownParams; //Field offset: 0x48
 	internal Simulation _simulation; //Field offset: 0x58
@@ -600,8 +532,6 @@ public sealed class NetworkRunner : Behaviour, Action<UnlinkGameCenterAccountRes
 	private Action<NetworkRunner> _onGameStartAction; //Field offset: 0x138
 	private Dictionary<NetworkObjectTypeId, NetworkObjectTypeDescriptor> _knownTypes; //Field offset: 0x140
 	internal Stack<NetworkObjectInactivityGuard> _inactivityGuardPool; //Field offset: 0x148
-	[CompilerGenerated]
-	[DebuggerBrowsable(0)]
 	private int <FixedUpdateCount>k__BackingField; //Field offset: 0x150
 	private bool _simulateMultiPeerPhysicsScenes; //Field offset: 0x154
 	private INetworkSceneManager _sceneManager; //Field offset: 0x158
@@ -609,14 +539,8 @@ public sealed class NetworkRunner : Behaviour, Action<UnlinkGameCenterAccountRes
 	private NetworkSceneInfoChangeSource _sceneInfoChangeSource; //Field offset: 0x220
 	private NetworkSceneInfo _sceneInfoSnapshot; //Field offset: 0x224
 	private TaskCompletionSource<int> _sceneLoadInitialTCS; //Field offset: 0x2E8
-	[CompilerGenerated]
-	[DebuggerBrowsable(0)]
 	private GameMode <GameMode>k__BackingField; //Field offset: 0x2F0
-	[CompilerGenerated]
-	[DebuggerBrowsable(0)]
 	private SessionInfo <SessionInfo>k__BackingField; //Field offset: 0x2F8
-	[CompilerGenerated]
-	[DebuggerBrowsable(0)]
 	private LobbyInfo <LobbyInfo>k__BackingField; //Field offset: 0x300
 	private bool _alreadyInitialized; //Field offset: 0x308
 	public Func<string, ServerConnection, string> CloudAddressRewriter; //Field offset: 0x310
@@ -625,25 +549,19 @@ public sealed class NetworkRunner : Behaviour, Action<UnlinkGameCenterAccountRes
 
 	public static event NetworkRunnerDebugEventDelegate DebugEvent
 	{
-		[CompilerGenerated]
 		 add { } //Length: 220
-		[CompilerGenerated]
 		 remove { } //Length: 220
 	}
 
 	public event FailedToResolveNetworkObjectDelegate FailedToResolveNetworkObject
 	{
-		[CompilerGenerated]
 		 add { } //Length: 156
-		[CompilerGenerated]
 		 remove { } //Length: 156
 	}
 
 	public event ObjectDelegate ObjectAcquired
 	{
-		[CompilerGenerated]
 		 add { } //Length: 156
-		[CompilerGenerated]
 		 remove { } //Length: 156
 	}
 
@@ -705,9 +623,7 @@ public sealed class NetworkRunner : Behaviour, Action<UnlinkGameCenterAccountRes
 
 	public int FixedUpdateCount
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		private set { } //Length: 8
 	}
 
@@ -728,9 +644,7 @@ public sealed class NetworkRunner : Behaviour, Action<UnlinkGameCenterAccountRes
 
 	public GameMode GameMode
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		private set { } //Length: 8
 	}
 
@@ -881,9 +795,7 @@ public sealed class NetworkRunner : Behaviour, Action<UnlinkGameCenterAccountRes
 
 	public LobbyInfo LobbyInfo
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		private set { } //Length: 16
 	}
 
@@ -961,9 +873,7 @@ public sealed class NetworkRunner : Behaviour, Action<UnlinkGameCenterAccountRes
 
 	public SessionInfo SessionInfo
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		private set { } //Length: 16
 	}
 
@@ -1021,43 +931,30 @@ public sealed class NetworkRunner : Behaviour, Action<UnlinkGameCenterAccountRes
 
 	public NetworkRunner() { }
 
-	[CompilerGenerated]
 	private void <Fusion.Simulation.ICallbacks.UpdateRemotePrefabs>g__InstanceAcquired|387_0(NetworkObjectMeta meta, NetworkObject instance) { }
 
-	[CompilerGenerated]
 	private bool <RunHostMigrationResume>b__13_0() { }
 
-	[CompilerGenerated]
 	private void <SceneInfoSyncSceneManager>b__372_0(NetworkSceneAsyncOp op) { }
 
-	[CompilerGenerated]
 	private void <SceneInfoSyncSceneManager>b__372_1(NetworkSceneAsyncOp op) { }
 
-	[CompilerGenerated]
 	private bool <SendHostMigrationSnapshot>b__20_0() { }
 
-	[CompilerGenerated]
 	private NetworkId <SpawnInternal>g__CheckIdOrGetNewId|425_0(NetworkObject obj, ref <>c__DisplayClass425_0 unnamed_param_1) { }
 
-	[CompilerGenerated]
 	private NetworkSpawnOp <SpawnInternal>g__Complete|425_2(NetworkObject instance, ref <>c__DisplayClass425_0 unnamed_param_1) { }
 
-	[CompilerGenerated]
 	private NetworkSpawnOp <SpawnInternal>g__Failed|425_1(NetworkSpawnStatus status, ref <>c__DisplayClass425_0 unnamed_param_1) { }
 
-	[CompilerGenerated]
 	private NetworkSpawnOp <SpawnInternal>g__Incomplete|425_3(in SpawnArgs spawnArgs, ref <>c__DisplayClass425_0 unnamed_param_1) { }
 
-	[CompilerGenerated]
 	private void <StartGameModeCloud>b__486_0() { }
 
-	[CompilerGenerated]
 	public static void add_DebugEvent(NetworkRunnerDebugEventDelegate value) { }
 
-	[CompilerGenerated]
 	public void add_FailedToResolveNetworkObject(FailedToResolveNetworkObjectDelegate value) { }
 
-	[CompilerGenerated]
 	public void add_ObjectAcquired(ObjectDelegate value) { }
 
 	public void AddCallbacks(INetworkRunnerCallbacks[] callbacks) { }
@@ -1072,10 +969,8 @@ public sealed class NetworkRunner : Behaviour, Action<UnlinkGameCenterAccountRes
 
 	internal void AddSimulationBehaviour(SimulationBehaviour behaviour) { }
 
-	[Conditional("false")]
 	private static void ApplySpawnArgsPlugin(NetworkObject obj, in SpawnArgs spawnArgs) { }
 
-	[Conditional("FUSION_UNITY")]
 	private static void ApplySpawnArgsUnity(NetworkObject obj, in SpawnArgs spawnArgs) { }
 
 	public void Attach(NetworkObject[] networkObjects, Nullable<PlayerRef> inputAuthority = null, bool allocate = null, Nullable<bool> masterClientObjectOverride = null) { }
@@ -1108,7 +1003,6 @@ public sealed class NetworkRunner : Behaviour, Action<UnlinkGameCenterAccountRes
 
 	private NetworkObjectTypeDescriptor CreateDescriptorFromInstance(NetworkObject instance) { }
 
-	[MustUseReturnValue]
 	internal RpcBuilder CreateRpcBuilder(uint messageType, int payloadByteCount, NetworkBehaviour targetBehaviour, PlayerRef targetPlayer) { }
 
 	private void DebugOnDestroy() { }
@@ -1127,8 +1021,6 @@ public sealed class NetworkRunner : Behaviour, Action<UnlinkGameCenterAccountRes
 
 	internal void Disconnect(NetAddress address) { }
 
-	[AsyncStateMachine(typeof(<DisconnectFromCloud>d__484))]
-	[DebuggerStepThrough]
 	private Task DisconnectFromCloud() { }
 
 	private string DumpChange(string prefix, in NetworkObjectChange change) { }
@@ -1245,10 +1137,8 @@ public sealed class NetworkRunner : Behaviour, Action<UnlinkGameCenterAccountRes
 
 	public float get_DeltaTime() { }
 
-	[CompilerGenerated]
 	public int get_FixedUpdateCount() { }
 
-	[CompilerGenerated]
 	public GameMode get_GameMode() { }
 
 	public bool get_HasCustomPlugin() { }
@@ -1309,7 +1199,6 @@ public sealed class NetworkRunner : Behaviour, Action<UnlinkGameCenterAccountRes
 
 	public Tick get_LatestServerTick() { }
 
-	[CompilerGenerated]
 	public LobbyInfo get_LobbyInfo() { }
 
 	public NetAddress get_LocalAddress() { }
@@ -1340,7 +1229,6 @@ public sealed class NetworkRunner : Behaviour, Action<UnlinkGameCenterAccountRes
 
 	public INetworkSceneManager get_SceneManager() { }
 
-	[CompilerGenerated]
 	public SessionInfo get_SessionInfo() { }
 
 	internal Simulation get_Simulation() { }
@@ -1415,13 +1303,10 @@ public sealed class NetworkRunner : Behaviour, Action<UnlinkGameCenterAccountRes
 
 	public Dictionary<PlayerRef, NetworkId> GetResumeSnapshotNetworkObjectPlayerObjects() { }
 
-	[IteratorStateMachine(typeof(<GetResumeSnapshotNetworkObjects>d__5))]
 	public IEnumerable<NetworkObject> GetResumeSnapshotNetworkObjects() { }
 
-	[IteratorStateMachine(typeof(<GetResumeSnapshotNetworkSceneObjects>d__6))]
 	public IEnumerable<ValueTuple<NetworkObject, NetworkObjectHeaderPtr>> GetResumeSnapshotNetworkSceneObjects() { }
 
-	[Obsolete("No longer used")]
 	public RpcTargetStatus GetRpcTargetStatus(PlayerRef target) { }
 
 	public ValueTuple<double, double> GetRttToPhotonCloud() { }
@@ -1500,8 +1385,6 @@ public sealed class NetworkRunner : Behaviour, Action<UnlinkGameCenterAccountRes
 
 	private static bool IsPreexistingAtInitialization(NetworkObject obj) { }
 
-	[AsyncStateMachine(typeof(<JoinSessionLobby>d__481))]
-	[DebuggerStepThrough]
 	public Task<StartGameResult> JoinSessionLobby(SessionLobby sessionLobby, string lobbyID = null, AuthenticationValues authentication = null, FusionAppSettings customAppSettings = null, CancellationToken cancellationToken = null, bool useCachedRegions = null) { }
 
 	public NetworkSceneAsyncOp LoadScene(SceneRef sceneRef, LoadSceneParameters parameters, bool setActiveOnLoad = null) { }
@@ -1542,8 +1425,6 @@ public sealed class NetworkRunner : Behaviour, Action<UnlinkGameCenterAccountRes
 
 	private void PromoteNewMasterClient(PlayerRef player) { }
 
-	[AsyncStateMachine(typeof(<PushHostMigrationSnapshot>d__2))]
-	[DebuggerStepThrough]
 	public Task<bool> PushHostMigrationSnapshot() { }
 
 	private void RegisterNetworkCallbacks() { }
@@ -1552,13 +1433,10 @@ public sealed class NetworkRunner : Behaviour, Action<UnlinkGameCenterAccountRes
 
 	public bool ReleaseStateAuthority(NetworkId id) { }
 
-	[CompilerGenerated]
 	public static void remove_DebugEvent(NetworkRunnerDebugEventDelegate value) { }
 
-	[CompilerGenerated]
 	public void remove_FailedToResolveNetworkObject(FailedToResolveNetworkObjectDelegate value) { }
 
-	[CompilerGenerated]
 	public void remove_ObjectAcquired(ObjectDelegate value) { }
 
 	public void RemoveCallbacks(INetworkRunnerCallbacks[] callbacks) { }
@@ -1579,12 +1457,10 @@ public sealed class NetworkRunner : Behaviour, Action<UnlinkGameCenterAccountRes
 
 	public bool RequestStateAuthority(NetworkId id) { }
 
-	[RuntimeInitializeOnLoadMethod(4)]
 	private static void ResetAllSimulationStatics() { }
 
 	internal static void ResetStatics() { }
 
-	[IteratorStateMachine(typeof(<RunHostMigrationResume>d__13))]
 	private IEnumerator RunHostMigrationResume(NetworkRunnerInitializeArgs args) { }
 
 	private void SceneInfoSyncSceneManager(NetworkSceneInfoChangeSource changeSource, ref NetworkSceneInfo sceneInfo, ref NetworkSceneInfo prevInfo) { }
@@ -1601,26 +1477,20 @@ public sealed class NetworkRunner : Behaviour, Action<UnlinkGameCenterAccountRes
 
 	public static void set_CloudConnectionLostCurrentMode(CloudConnectionLostMode value) { }
 
-	[CompilerGenerated]
 	private void set_FixedUpdateCount(int value) { }
 
-	[CompilerGenerated]
 	private void set_GameMode(GameMode value) { }
 
-	[CompilerGenerated]
 	private void set_LobbyInfo(LobbyInfo value) { }
 
 	public void set_ProvideInput(bool value) { }
 
 	public void set_ReliableDataSendRate(int value) { }
 
-	[CompilerGenerated]
 	private void set_SessionInfo(SessionInfo value) { }
 
-	[Obsolete("Use InterestManagementConfig instead.")]
 	public void SetAreaOfInterestCellSize(int size) { }
 
-	[Obsolete("Use InterestManagementConfig instead.")]
 	public void SetAreaOfInterestGrid(int x, int y, int z) { }
 
 	private void SetBehaviourReplicateTo(NetworkBehaviour behaviour, SimulationConnection sc, bool replicate, bool forceCreate) { }
@@ -1651,11 +1521,8 @@ public sealed class NetworkRunner : Behaviour, Action<UnlinkGameCenterAccountRes
 
 	public Task Shutdown(bool destroyGameObject = null, ShutdownReason shutdownReason = null, bool forceShutdownProcedure = null) { }
 
-	[EditorButton("Shutdown", 0, 0, False)]
 	internal void ShutdownAction() { }
 
-	[AsyncStateMachine(typeof(<ShutdownAndBuildResult>d__487))]
-	[DebuggerStepThrough]
 	private Task<StartGameResult> ShutdownAndBuildResult(Exception e) { }
 
 	private void SimulatePhysicsScenes(float fixedDeltaTime) { }
@@ -1698,12 +1565,8 @@ public sealed class NetworkRunner : Behaviour, Action<UnlinkGameCenterAccountRes
 
 	public Task<StartGameResult> StartGame(StartGameArgs args) { }
 
-	[AsyncStateMachine(typeof(<StartGameModeCloud>d__486))]
-	[DebuggerStepThrough]
 	private Task<StartGameResult> StartGameModeCloud(StartGameArgs args) { }
 
-	[AsyncStateMachine(typeof(<StartGameModeSinglePlayer>d__485))]
-	[DebuggerStepThrough]
 	private Task<StartGameResult> StartGameModeSinglePlayer(StartGameArgs args) { }
 
 	internal void StartHostMigration(Snapshot snapshot = null) { }
@@ -1714,7 +1577,6 @@ public sealed class NetworkRunner : Behaviour, Action<UnlinkGameCenterAccountRes
 
 	public bool TryFindBehaviour(NetworkBehaviourId id, out T behaviour) { }
 
-	[ContractAnnotation("=> true, networkObject: notnull; => false, networkObject: null")]
 	public bool TryFindObject(NetworkId objectId, out NetworkObject networkObject) { }
 
 	public bool TryGetBehaviourStatistics(Type behaviourType, out BehaviourStatisticsSnapshot behaviourStatisticsSnapshot) { }

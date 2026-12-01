@@ -2,19 +2,14 @@ namespace System.Reflection;
 
 public struct CustomAttributeNamedArgument
 {
-	[CompilerGenerated]
 	private readonly CustomAttributeTypedArgument <TypedValue>k__BackingField; //Field offset: 0x0
-	[CompilerGenerated]
 	private readonly bool <IsField>k__BackingField; //Field offset: 0x10
-	[CompilerGenerated]
 	private readonly string <MemberName>k__BackingField; //Field offset: 0x18
 	private readonly Type _attributeType; //Field offset: 0x20
 	private MemberInfo _lazyMemberInfo; //Field offset: 0x28
 
 	public bool IsField
 	{
-		[CompilerGenerated]
-		[IsReadOnly]
 		 get { } //Length: 8
 	}
 
@@ -25,15 +20,11 @@ public struct CustomAttributeNamedArgument
 
 	public string MemberName
 	{
-		[CompilerGenerated]
-		[IsReadOnly]
 		 get { } //Length: 8
 	}
 
 	public CustomAttributeTypedArgument TypedValue
 	{
-		[CompilerGenerated]
-		[IsReadOnly]
 		 get { } //Length: 12
 	}
 
@@ -45,18 +36,12 @@ public struct CustomAttributeNamedArgument
 
 	public override bool Equals(object obj) { }
 
-	[CompilerGenerated]
-	[IsReadOnly]
 	public bool get_IsField() { }
 
 	public MemberInfo get_MemberInfo() { }
 
-	[CompilerGenerated]
-	[IsReadOnly]
 	public string get_MemberName() { }
 
-	[CompilerGenerated]
-	[IsReadOnly]
 	public CustomAttributeTypedArgument get_TypedValue() { }
 
 	public override int GetHashCode() { }

@@ -1,11 +1,11 @@
 namespace PlayFab;
 
-public interface ISerializerPlugin : Action<GetExclusionGroupTrafficResult>
+public interface ISerializerPlugin : T
 {
 
-	public T DeserializeObject(string serialized) { }
+	public TOut DeserializeObject(string serialized) { }
 
-	public T DeserializeObject(string serialized, object serializerStrategy) { }
+	public TOut DeserializeObject(string serialized, object serializerStrategy) { }
 
 	public object DeserializeObject(string serialized) { }
 

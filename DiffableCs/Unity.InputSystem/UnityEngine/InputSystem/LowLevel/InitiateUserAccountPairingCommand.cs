@@ -1,9 +1,7 @@
 namespace UnityEngine.InputSystem.LowLevel;
 
-public struct InitiateUserAccountPairingCommand : TResult
+public struct InitiateUserAccountPairingCommand : T
 {
-	[CompilerGenerated]
-	[UnsafeValueType]
 	public struct <data>e__FixedBuffer
 	{
 		public float FixedElementField; //Field offset: 0x0

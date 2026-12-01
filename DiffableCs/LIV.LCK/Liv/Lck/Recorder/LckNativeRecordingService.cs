@@ -1,12 +1,11 @@
 namespace Liv.Lck.Recorder;
 
-internal class LckNativeRecordingService : T
+internal class LckNativeRecordingService : List<Heard>
 {
 	private const string RecordingLib = null; //Field offset: 0x0
 	private nint _nativeMuxerContext; //Field offset: 0x10
 	private LogLevel _logLevel; //Field offset: 0x18
 
-	[Preserve]
 	public LckNativeRecordingService() { }
 
 	private static nint CreateMuxer() { }

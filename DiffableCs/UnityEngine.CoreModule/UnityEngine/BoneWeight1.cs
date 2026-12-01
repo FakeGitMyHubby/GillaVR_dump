@@ -1,11 +1,8 @@
 namespace UnityEngine;
 
-[UsedByNativeCode]
-public struct BoneWeight1 : Action<A, B, C>
+public struct BoneWeight1 : T
 {
-	[SerializeField]
 	private float m_Weight; //Field offset: 0x0
-	[SerializeField]
 	private int m_BoneIndex; //Field offset: 0x4
 
 	public int boneIndex

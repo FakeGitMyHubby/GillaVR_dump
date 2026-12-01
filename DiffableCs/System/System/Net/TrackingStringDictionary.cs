@@ -1,6 +1,5 @@
 namespace System.Net;
 
-[DefaultMember("Item")]
 internal sealed class TrackingStringDictionary : StringDictionary
 {
 	private readonly bool _isReadOnly; //Field offset: 0x18

@@ -2,7 +2,6 @@ namespace UnityEngine.Rendering.Universal.Internal;
 
 internal class DeferredLights
 {
-	[CompilerGenerated]
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
@@ -114,21 +113,13 @@ internal class DeferredLights
 	private static readonly ProfilingSampler m_ProfilingDeferredPass; //Field offset: 0x68
 	private static readonly ProfilingSampler m_ProfilingSetupLightConstants; //Field offset: 0x70
 	private static ProfilingSampler s_SetupDeferredLights; //Field offset: 0x78
-	[CompilerGenerated]
 	private MaskSize <RenderingLayerMaskSize>k__BackingField; //Field offset: 0x10
-	[CompilerGenerated]
 	private bool <UseDecalLayers>k__BackingField; //Field offset: 0x14
-	[CompilerGenerated]
 	private bool <HasRenderingLayerPrepass>k__BackingField; //Field offset: 0x15
-	[CompilerGenerated]
 	private bool <AccurateGbufferNormals>k__BackingField; //Field offset: 0x16
-	[CompilerGenerated]
 	private MixedLightingSetup <MixedLightingSetup>k__BackingField; //Field offset: 0x18
-	[CompilerGenerated]
 	private bool <UseJobSystem>k__BackingField; //Field offset: 0x1C
-	[CompilerGenerated]
 	private int <RenderWidth>k__BackingField; //Field offset: 0x20
-	[CompilerGenerated]
 	private int <RenderHeight>k__BackingField; //Field offset: 0x24
 	private NativeArray<ushort> m_stencilVisLights; //Field offset: 0x28
 	private NativeArray<ushort> m_stencilVisLightOffsets; //Field offset: 0x38
@@ -150,9 +141,7 @@ internal class DeferredLights
 
 	internal bool AccurateGbufferNormals
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		 set { } //Length: 8
 	}
 
@@ -203,57 +192,43 @@ internal class DeferredLights
 
 	internal bool HasRenderingLayerPrepass
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		 set { } //Length: 8
 	}
 
 	internal MixedLightingSetup MixedLightingSetup
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		 set { } //Length: 8
 	}
 
 	internal int RenderHeight
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		 set { } //Length: 8
 	}
 
 	internal MaskSize RenderingLayerMaskSize
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		 set { } //Length: 8
 	}
 
 	internal int RenderWidth
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		 set { } //Length: 8
 	}
 
 	internal bool UseDecalLayers
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		 set { } //Length: 8
 	}
 
 	internal bool UseJobSystem
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		 set { } //Length: 8
 	}
 
@@ -286,7 +261,6 @@ internal class DeferredLights
 
 	internal void ExecuteDeferredPass(RasterCommandBuffer cmd, UniversalCameraData cameraData, UniversalLightData lightData, UniversalShadowData shadowData, TextureHandle[] gbuffer) { }
 
-	[CompilerGenerated]
 	internal bool get_AccurateGbufferNormals() { }
 
 	internal int get_GBufferAlbedoIndex() { }
@@ -307,25 +281,18 @@ internal class DeferredLights
 
 	internal int get_GBufferSpecularMetallicIndex() { }
 
-	[CompilerGenerated]
 	internal bool get_HasRenderingLayerPrepass() { }
 
-	[CompilerGenerated]
 	internal MixedLightingSetup get_MixedLightingSetup() { }
 
-	[CompilerGenerated]
 	internal int get_RenderHeight() { }
 
-	[CompilerGenerated]
 	internal MaskSize get_RenderingLayerMaskSize() { }
 
-	[CompilerGenerated]
 	internal int get_RenderWidth() { }
 
-	[CompilerGenerated]
 	internal bool get_UseDecalLayers() { }
 
-	[CompilerGenerated]
 	internal bool get_UseJobSystem() { }
 
 	internal bool get_UseLightLayers() { }
@@ -370,28 +337,20 @@ internal class DeferredLights
 
 	internal void ResolveMixedLightingMode(UniversalLightData lightData) { }
 
-	[CompilerGenerated]
 	internal void set_AccurateGbufferNormals(bool value) { }
 
-	[CompilerGenerated]
 	internal void set_HasRenderingLayerPrepass(bool value) { }
 
-	[CompilerGenerated]
 	internal void set_MixedLightingSetup(MixedLightingSetup value) { }
 
-	[CompilerGenerated]
 	internal void set_RenderHeight(int value) { }
 
-	[CompilerGenerated]
 	internal void set_RenderingLayerMaskSize(MaskSize value) { }
 
-	[CompilerGenerated]
 	internal void set_RenderWidth(int value) { }
 
-	[CompilerGenerated]
 	internal void set_UseDecalLayers(bool value) { }
 
-	[CompilerGenerated]
 	internal void set_UseJobSystem(bool value) { }
 
 	private void SetAdditionalLightsShadowsKeyword(ref RasterCommandBuffer cmd, bool stripShadowsOffVariants, bool additionalLightShadowsEnabled, bool hasDeferredShadows, bool shouldOverride, ref bool lastShadowsKeyword) { }

@@ -1,6 +1,5 @@
 namespace UnityEngine.InputSystem.LowLevel;
 
-[Flags]
 internal enum TouchFlags : byte
 {
 	IndirectTouch = null,

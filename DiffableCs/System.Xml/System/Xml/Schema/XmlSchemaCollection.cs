@@ -1,8 +1,6 @@
 namespace System.Xml.Schema;
 
-[DefaultMember("Item")]
-[Obsolete("Use System.Xml.Schema.XmlSchemaSet for schema compilation and validation. https://go.microsoft.com/fwlink/?linkid=14202")]
-public sealed class XmlSchemaCollection : T, Action<DeletePSNResponse>
+public sealed class XmlSchemaCollection : INamedProperties<Vector2Int>, T
 {
 	private Hashtable collection; //Field offset: 0x10
 	private XmlNameTable nameTable; //Field offset: 0x18

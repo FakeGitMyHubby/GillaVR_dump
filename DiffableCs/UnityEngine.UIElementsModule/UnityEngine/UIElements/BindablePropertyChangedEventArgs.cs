@@ -1,6 +1,5 @@
 namespace UnityEngine.UIElements;
 
-[IsReadOnly]
 public struct BindablePropertyChangedEventArgs
 {
 	private readonly BindingId m_PropertyName; //Field offset: 0x0

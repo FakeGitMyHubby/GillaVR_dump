@@ -1,7 +1,6 @@
 namespace Unity.Collections;
 
-[BurstCompile]
-internal struct AutoFreeAllocator : FixedList512Bytes<T>, T
+internal struct AutoFreeAllocator : T, LinkedPool<MeshHandle>
 {
 	private static class AllocatorCache`1
 	{
@@ -10,7 +9,6 @@ internal struct AutoFreeAllocator : FixedList512Bytes<T>, T
 
 	}
 
-	[UnmanagedFunctionPointer(2)]
 	internal delegate Try_000000E3$PostfixBurstDelegate
 	{
 
@@ -75,12 +73,8 @@ internal struct AutoFreeAllocator : FixedList512Bytes<T>, T
 
 	public int Try(ref Block block) { }
 
-	[BurstCompile]
-	[MonoPInvokeCallback(typeof(TryFunction))]
 	internal static int Try(nint state, ref Block block) { }
 
-	[BurstCompile]
-	[MonoPInvokeCallback(typeof(TryFunction))]
 	internal static int Try$BurstManaged(nint state, ref Block block) { }
 
 	public void Update() { }

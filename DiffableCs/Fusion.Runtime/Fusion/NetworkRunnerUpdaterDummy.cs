@@ -1,6 +1,6 @@
 namespace Fusion;
 
-internal sealed class NetworkRunnerUpdaterDummy : T
+internal sealed class NetworkRunnerUpdaterDummy : ITypeMath<double>
 {
 
 	public NetworkRunnerUpdaterDummy() { }

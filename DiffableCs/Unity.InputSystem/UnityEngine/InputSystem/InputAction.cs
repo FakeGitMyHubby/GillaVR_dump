@@ -1,8 +1,7 @@
 namespace UnityEngine.InputSystem;
 
-public sealed class InputAction : T9, T
+public sealed class InputAction : T, IEquatable<AuthoringIdPath>
 {
-	[Flags]
 	internal enum ActionFlags : int
 	{
 		WantsInitialStateCheck = null,
@@ -20,26 +19,13 @@ public sealed class InputAction : T9, T
 
 	private static readonly ProfilerMarker k_InputActionEnableProfilerMarker; //Field offset: 0x0
 	private static readonly ProfilerMarker k_InputActionDisableProfilerMarker; //Field offset: 0x8
-	[SerializeField]
-	[Tooltip("Human readable name of the action. Must be unique within its action map (case is ignored). Can be changed without breaking references to the action.")]
 	internal string m_Name; //Field offset: 0x10
-	[SerializeField]
-	[Tooltip("Determines how the action triggers.\n\nA Value action will start and perform when a control moves from its default value and then perform on every value change. It will cancel when controls go back to default value. Also, when enabled, a Value action will respond right away to a control's current value.\n\nA Button action will start when a button is pressed and perform when the press threshold (see 'Default Button Press Point' in settings) is reached. It will cancel when the button is going below the release threshold (see 'Button Release Threshold' in settings). Also, if a button is already pressed when the action is enabled, the button has to be released first.\n\nA Pass-Through action will not explicitly start and will never cancel. Instead, for every value change on any bound control, the action will perform.")]
 	internal InputActionType m_Type; //Field offset: 0x18
-	[FormerlySerializedAs("m_ExpectedControlLayout")]
-	[SerializeField]
-	[Tooltip("The type of control expected by the action (e.g. \"Digital\" for buttons, \"Vector2\" for sticks). This will limit the controls shown when setting up bindings in the UI and will also limit which controls can be bound interactively to the action.")]
 	internal string m_ExpectedControlType; //Field offset: 0x20
-	[SerializeField]
-	[Tooltip("Unique ID of the action (GUID). Used to reference the action from bindings such that actions can be renamed without breaking references.")]
 	internal string m_Id; //Field offset: 0x28
-	[SerializeField]
 	internal string m_Processors; //Field offset: 0x30
-	[SerializeField]
 	internal string m_Interactions; //Field offset: 0x38
-	[SerializeField]
 	internal InputBinding[] m_SingletonActionBindings; //Field offset: 0x40
-	[SerializeField]
 	internal ActionFlags m_Flags; //Field offset: 0x48
 	internal Nullable<InputBinding> m_BindingMask; //Field offset: 0x50
 	internal int m_BindingsStartIndex; //Field offset: 0xB0
@@ -259,7 +245,7 @@ public sealed class InputAction : T9, T
 
 	internal string MakeSureIdIsInPlace() { }
 
-	public TValue ReadValue() { }
+	public T ReadValue() { }
 
 	public object ReadValueAsObject() { }
 

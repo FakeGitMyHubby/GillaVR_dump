@@ -1,7 +1,6 @@
 namespace Fusion;
 
-[NetworkStructWeaved(1)]
-public struct Tick : Action<RemoveFriendResult>, T, Action<RemoveGenericIDResult>
+public struct Tick : T, IStyleDataGroup<T>, T
 {
 	private struct Entry
 	{
@@ -10,7 +9,7 @@ public struct Tick : Action<RemoveFriendResult>, T, Action<RemoveGenericIDResult
 
 	}
 
-	public sealed class RelationalComparer : Action<PurchaseItemResult>
+	public sealed class RelationalComparer : T
 	{
 
 		public RelationalComparer() { }
@@ -29,13 +28,10 @@ public struct Tick : Action<RemoveFriendResult>, T, Action<RemoveGenericIDResult
 
 	public int CompareTo(Tick other) { }
 
-	[IsReadOnly]
 	public bool Equals(Tick other) { }
 
-	[IsReadOnly]
 	public override bool Equals(object obj) { }
 
-	[IsReadOnly]
 	public override int GetHashCode() { }
 
 	public Tick Next(int increment) { }
@@ -60,7 +56,6 @@ public struct Tick : Action<RemoveFriendResult>, T, Action<RemoveGenericIDResult
 
 	public static bool op_LessThanOrEqual(Tick a, Tick b) { }
 
-	[IsReadOnly]
 	public override string ToString() { }
 
 }

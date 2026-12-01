@@ -1,32 +1,26 @@
 namespace UnityEngine.UIElements;
 
-public struct TextAutoSize : TDistance
+public struct TextAutoSize : IEnumerator<TElement>
 {
 	private class MaxSizeProperty
 	{
-		[CompilerGenerated]
 		private readonly string <Name>k__BackingField; //Field offset: 0x18
-		[CompilerGenerated]
 		private readonly bool <IsReadOnly>k__BackingField; //Field offset: 0x20
 
 		public override bool IsReadOnly
 		{
-			[CompilerGenerated]
 			 get { } //Length: 8
 		}
 
 		public override string Name
 		{
-			[CompilerGenerated]
 			 get { } //Length: 8
 		}
 
 		public MaxSizeProperty() { }
 
-		[CompilerGenerated]
 		public override bool get_IsReadOnly() { }
 
-		[CompilerGenerated]
 		public override string get_Name() { }
 
 		public override Length GetValue(ref TextAutoSize container) { }
@@ -41,21 +35,18 @@ public struct TextAutoSize : TDistance
 
 	public Length maxSize
 	{
-		[IsReadOnly]
 		 get { } //Length: 8
 		 set { } //Length: 8
 	}
 
 	public Length minSize
 	{
-		[IsReadOnly]
 		 get { } //Length: 8
 		 set { } //Length: 8
 	}
 
 	public TextAutoSizeMode mode
 	{
-		[IsReadOnly]
 		 get { } //Length: 8
 		 set { } //Length: 8
 	}
@@ -66,13 +57,10 @@ public struct TextAutoSize : TDistance
 
 	public override bool Equals(object obj) { }
 
-	[IsReadOnly]
 	public Length get_maxSize() { }
 
-	[IsReadOnly]
 	public Length get_minSize() { }
 
-	[IsReadOnly]
 	public TextAutoSizeMode get_mode() { }
 
 	public override int GetHashCode() { }

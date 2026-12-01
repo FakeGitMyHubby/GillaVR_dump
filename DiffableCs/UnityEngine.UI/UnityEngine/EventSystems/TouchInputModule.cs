@@ -1,18 +1,12 @@
 namespace UnityEngine.EventSystems;
 
-[AddComponentMenu("Event/Touch Input Module")]
-[Obsolete("TouchInputModule is no longer required as Touch input is now handled in StandaloneInputModule.")]
-[UGUIHelpURL("TouchInputModule")]
 public class TouchInputModule : PointerInputModule
 {
 	private Vector2 m_LastMousePosition; //Field offset: 0x68
 	private Vector2 m_MousePosition; //Field offset: 0x70
 	private PointerEventData m_InputPointerEvent; //Field offset: 0x78
-	[FormerlySerializedAs("m_AllowActivationOnStandalone")]
-	[SerializeField]
 	private bool m_ForceModuleActive; //Field offset: 0x80
 
-	[Obsolete("allowActivationOnStandalone has been deprecated. Use forceModuleActive instead (UnityUpgradable) -> forceModuleActive")]
 	public bool allowActivationOnStandalone
 	{
 		 get { } //Length: 8

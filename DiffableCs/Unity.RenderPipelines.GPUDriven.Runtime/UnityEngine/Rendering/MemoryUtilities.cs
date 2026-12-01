@@ -5,7 +5,7 @@ internal static class MemoryUtilities
 
 	public static void Free(T* p, Allocator allocator) { }
 
-	public static T* Malloc(int count, Allocator allocator) { }
+	public static U* Malloc(int count, Allocator allocator) { }
 
 }
 

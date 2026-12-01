@@ -1,6 +1,5 @@
 namespace UnityEngine;
 
-[NativeHeader("Modules/IMGUI/GUILayoutUtility.bindings.h")]
 public class GUILayoutUtility
 {
 	internal enum Type : int
@@ -25,14 +24,11 @@ public class GUILayoutUtility
 	private static readonly Dictionary<int, LayoutCache> s_StoredWindows; //Field offset: 0x8
 	internal static LayoutCache current; //Field offset: 0x10
 	internal static readonly Rect kDummyRect; //Field offset: 0x18
-	[CompilerGenerated]
 	private static int <unbalancedgroupscount>k__BackingField; //Field offset: 0x28
 
 	internal static int unbalancedgroupscount
 	{
-		[CompilerGenerated]
 		 get { } //Length: 88
-		[CompilerGenerated]
 		 set { } //Length: 92
 	}
 
@@ -40,7 +36,6 @@ public class GUILayoutUtility
 
 	internal static void Begin(EntityId instanceID) { }
 
-	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEngine.UIElementsModule"})]
 	internal static void BeginContainer(LayoutCache cache) { }
 
 	internal static GUILayoutGroup BeginLayoutArea(GUIStyle style, Type layoutType) { }
@@ -57,7 +52,6 @@ public class GUILayoutUtility
 
 	internal static void EndLayoutGroup() { }
 
-	[CompilerGenerated]
 	internal static int get_unbalancedgroupscount() { }
 
 	internal static LayoutCache GetLayoutCache(EntityId id) { }
@@ -78,7 +72,6 @@ public class GUILayoutUtility
 
 	internal static void LayoutFreeGroup(GUILayoutGroup toplevel) { }
 
-	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEngine.UIElementsModule"})]
 	internal static void LayoutFromContainer(float w, float h) { }
 
 	internal static void LayoutFromEditorWindow() { }
@@ -87,13 +80,10 @@ public class GUILayoutUtility
 
 	internal static void RemoveSelectedIdListLayout(EntityId ownerEntityId) { }
 
-	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEngine.UIElementsModule"})]
 	internal static LayoutCache SelectIDListLayout(EntityId ownerEntityId) { }
 
-	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEngine.UIElementsModule"})]
 	internal static LayoutCache SelectIDListWindow(int id) { }
 
-	[CompilerGenerated]
 	internal static void set_unbalancedgroupscount(int value) { }
 
 }

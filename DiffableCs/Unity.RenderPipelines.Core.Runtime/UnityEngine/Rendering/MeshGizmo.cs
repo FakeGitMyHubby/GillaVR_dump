@@ -1,8 +1,7 @@
 namespace UnityEngine.Rendering;
 
-internal class MeshGizmo : T9
+internal class MeshGizmo : T
 {
-	[CompilerGenerated]
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
@@ -28,7 +27,6 @@ internal class MeshGizmo : T9
 
 	public MeshGizmo(int capacity = null) { }
 
-	[CompilerGenerated]
 	private void <AddWireCube>g__AddEdge|10_0(Vector3 p1, Vector3 p2, ref <>c__DisplayClass10_0 unnamed_param_2) { }
 
 	public void AddWireCube(Vector3 center, Vector3 size, Color color) { }

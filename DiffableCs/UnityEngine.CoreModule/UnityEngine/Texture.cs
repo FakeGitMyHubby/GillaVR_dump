@@ -1,15 +1,11 @@
 namespace UnityEngine;
 
-[NativeHeader("Runtime/Graphics/Texture.h")]
-[NativeHeader("Runtime/Streaming/TextureStreamingManager.h")]
-[UsedByNativeCode]
 public class Texture : Object
 {
 	public static readonly int GenerateAllMips; //Field offset: 0x0
 
 	internal ColorSpace activeTextureColorSpace
 	{
-		[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEngine.UIElementsModule", "Unity.UIElements"})]
 		 get { } //Length: 24
 	}
 
@@ -55,21 +51,17 @@ public class Texture : Object
 
 	public int mipmapCount
 	{
-		[NativeName("GetMipmapCount")]
 		 get { } //Length: 156
 	}
 
 	public static bool streamingTextureDiscardUnusedMips
 	{
-		[FreeFunction(Name = "GetTextureStreamingManager().GetDiscardUnusedMips")]
 		 get { } //Length: 40
-		[FreeFunction(Name = "GetTextureStreamingManager().SetDiscardUnusedMips")]
 		 set { } //Length: 60
 	}
 
 	public Vector2 texelSize
 	{
-		[NativeName("GetTexelSize")]
 		 get { } //Length: 180
 	}
 
@@ -86,7 +78,6 @@ public class Texture : Object
 
 	public TextureWrapMode wrapMode
 	{
-		[NativeName("GetWrapModeU")]
 		 get { } //Length: 156
 		 set { } //Length: 172
 	}
@@ -114,7 +105,6 @@ public class Texture : Object
 
 	internal UnityException CreateNonReadableException(Texture t) { }
 
-	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEngine.UIElementsModule", "Unity.UIElements"})]
 	internal ColorSpace get_activeTextureColorSpace() { }
 
 	public int get_anisoLevel() { }
@@ -139,15 +129,12 @@ public class Texture : Object
 
 	private static float get_mipMapBias_Injected(nint _unity_self) { }
 
-	[NativeName("GetMipmapCount")]
 	public int get_mipmapCount() { }
 
 	private static int get_mipmapCount_Injected(nint _unity_self) { }
 
-	[FreeFunction(Name = "GetTextureStreamingManager().GetDiscardUnusedMips")]
 	public static bool get_streamingTextureDiscardUnusedMips() { }
 
-	[NativeName("GetTexelSize")]
 	public Vector2 get_texelSize() { }
 
 	private static void get_texelSize_Injected(nint _unity_self, out Vector2 ret) { }
@@ -158,22 +145,18 @@ public class Texture : Object
 
 	public virtual int get_width() { }
 
-	[NativeName("GetWrapModeU")]
 	public TextureWrapMode get_wrapMode() { }
 
 	private static TextureWrapMode get_wrapMode_Injected(nint _unity_self) { }
 
-	[NativeMethod(IsThreadSafe = True)]
 	private int GetDataHeight() { }
 
 	private static int GetDataHeight_Injected(nint _unity_self) { }
 
-	[NativeMethod(IsThreadSafe = True)]
 	private int GetDataWidth() { }
 
 	private static int GetDataWidth_Injected(nint _unity_self) { }
 
-	[NativeMethod(IsThreadSafe = True)]
 	private TextureDimension GetDimension() { }
 
 	private static TextureDimension GetDimension_Injected(nint _unity_self) { }
@@ -194,7 +177,6 @@ public class Texture : Object
 
 	internal TextureColorSpace GetTextureColorSpace(GraphicsFormat format) { }
 
-	[NativeMethod("GetWritableImageData")]
 	private protected nint GetWritableImageDataImpl(int element, int mipLevel, int depthSlice) { }
 
 	private static nint GetWritableImageDataImpl_Injected(nint _unity_self, int element, int mipLevel, int depthSlice) { }
@@ -203,7 +185,6 @@ public class Texture : Object
 
 	private static void IncrementUpdateCount_Injected(nint _unity_self) { }
 
-	[NativeMethod("GetActiveTextureColorSpace")]
 	private int Internal_GetActiveTextureColorSpace() { }
 
 	private static int Internal_GetActiveTextureColorSpace_Injected(nint _unity_self) { }
@@ -224,7 +205,6 @@ public class Texture : Object
 
 	private static void set_mipMapBias_Injected(nint _unity_self, float value) { }
 
-	[FreeFunction(Name = "GetTextureStreamingManager().SetDiscardUnusedMips")]
 	public static void set_streamingTextureDiscardUnusedMips(bool value) { }
 
 	public virtual void set_width(int value) { }
@@ -247,7 +227,6 @@ public class Texture : Object
 
 	public static void SetStreamingTextureMaterialDebugProperties(int materialTextureSlot) { }
 
-	[FreeFunction("GetTextureStreamingManager().SetStreamingTextureMaterialDebugPropertiesWithSlot")]
 	private static void SetStreamingTextureMaterialDebugPropertiesWithSlot(int materialTextureSlot) { }
 
 	internal bool ValidateFormat(GraphicsFormat format, GraphicsFormatUsage usage) { }

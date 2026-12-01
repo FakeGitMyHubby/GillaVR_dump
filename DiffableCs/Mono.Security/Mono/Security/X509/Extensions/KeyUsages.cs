@@ -1,6 +1,5 @@
 namespace Mono.Security.X509.Extensions;
 
-[Flags]
 public enum KeyUsages : int
 {
 	digitalSignature = null,

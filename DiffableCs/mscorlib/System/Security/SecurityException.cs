@@ -1,6 +1,5 @@
 namespace System.Security;
 
-[ComVisible(True)]
 public class SecurityException : SystemException
 {
 	private string permissionState; //Field offset: 0x90

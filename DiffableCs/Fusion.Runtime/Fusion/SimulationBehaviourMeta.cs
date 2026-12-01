@@ -1,6 +1,5 @@
 namespace Fusion;
 
-[IsReadOnly]
 internal struct SimulationBehaviourMeta
 {
 	public readonly SimulationStages Stages; //Field offset: 0x0

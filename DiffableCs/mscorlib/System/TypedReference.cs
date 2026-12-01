@@ -1,9 +1,5 @@
 namespace System;
 
-[CLSCompliant(False)]
-[ComVisible(True)]
-[IsByRefLike]
-[NonVersionable]
 public struct TypedReference
 {
 	private RuntimeTypeHandle type; //Field offset: 0x0
@@ -23,10 +19,8 @@ public struct TypedReference
 
 	private static void InternalMakeTypedReference(void* result, object target, nint[] flds, RuntimeType lastFieldType) { }
 
-	[CLSCompliant(False)]
 	public static TypedReference MakeTypedReference(object target, FieldInfo[] flds) { }
 
-	[CLSCompliant(False)]
 	public static void SetTypedReference(TypedReference target, object value) { }
 
 }

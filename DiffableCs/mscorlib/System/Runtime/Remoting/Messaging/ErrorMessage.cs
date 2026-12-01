@@ -1,6 +1,6 @@
 namespace System.Runtime.Remoting.Messaging;
 
-internal class ErrorMessage : T, T, T
+internal class ErrorMessage : T, IDictionary<TElement, TDictionary>, T
 {
 	private string _uri; //Field offset: 0x10
 

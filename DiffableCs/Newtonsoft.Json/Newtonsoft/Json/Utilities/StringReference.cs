@@ -1,9 +1,5 @@
 namespace Newtonsoft.Json.Utilities;
 
-[DefaultMember("Item")]
-[IsReadOnly]
-[Nullable(0)]
-[NullableContext(1)]
 internal struct StringReference
 {
 	private readonly char[] _chars; //Field offset: 0x0

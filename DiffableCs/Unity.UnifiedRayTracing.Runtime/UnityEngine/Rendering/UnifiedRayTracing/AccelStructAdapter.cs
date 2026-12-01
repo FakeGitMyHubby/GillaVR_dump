@@ -1,6 +1,6 @@
 namespace UnityEngine.Rendering.UnifiedRayTracing;
 
-internal sealed class AccelStructAdapter : IEnumerator<Touch>
+internal sealed class AccelStructAdapter : T
 {
 	private struct IdsOfInstances
 	{

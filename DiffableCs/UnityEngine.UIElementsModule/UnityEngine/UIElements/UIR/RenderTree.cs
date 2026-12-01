@@ -2,11 +2,9 @@ namespace UnityEngine.UIElements.UIR;
 
 internal class RenderTree
 {
-	private struct OpacityIdUpdateJob : TValue
+	private struct OpacityIdUpdateJob : IEnumerator<Record<TValue>>
 	{
-		[NativeDisableContainerSafetyRestriction]
 		public NativeSlice<Vertex> oldVerts; //Field offset: 0x0
-		[NativeDisableContainerSafetyRestriction]
 		public NativeSlice<Vertex> newVerts; //Field offset: 0x10
 		public Color32 opacityData; //Field offset: 0x20
 

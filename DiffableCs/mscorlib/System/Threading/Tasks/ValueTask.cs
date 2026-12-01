@@ -1,10 +1,7 @@
 namespace System.Threading.Tasks;
 
-[AsyncMethodBuilder(typeof(AsyncValueTaskMethodBuilder))]
-[IsReadOnly]
-public struct ValueTask : T
+public struct ValueTask : IConstructor<Background>
 {
-	[CompilerGenerated]
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
@@ -65,7 +62,6 @@ public struct ValueTask : T
 
 	private Task GetTaskForValueTaskSource(IValueTaskSource t) { }
 
-	[StackTraceHidden]
 	internal void ThrowIfCompletedUnsuccessfully() { }
 
 }

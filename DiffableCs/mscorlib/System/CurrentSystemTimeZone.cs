@@ -1,6 +1,5 @@
 namespace System;
 
-[Obsolete("System.CurrentSystemTimeZone has been deprecated.  Please investigate the use of System.TimeZoneInfo.Local instead.")]
 internal class CurrentSystemTimeZone : TimeZone
 {
 	private long m_ticksOffset; //Field offset: 0x10

@@ -1,10 +1,9 @@
 namespace Fusion;
 
-[IsReadOnly]
-public struct MetaAdd`2 : T
+public struct MetaAdd`2 : NativeArray<GPUComponentUploadSource>
 {
-	private readonly A _0; //Field offset: 0x0
-	private readonly B _1; //Field offset: 0x0
+	private readonly T _0; //Field offset: 0x0
+	private readonly T _1; //Field offset: 0x0
 
 	public int ExpectedSize
 	{

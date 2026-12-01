@@ -1,9 +1,9 @@
 namespace Photon.Voice;
 
-public interface IEncoderDirect`1 : IEnumerator<DictionaryEntry>, T
+public interface IEncoderDirect`1 : T, PlayFabRequestEvent<ConfirmPurchaseRequest>
 {
 
-	public void Input(B buf) { }
+	public void Input(T buf) { }
 
 }
 

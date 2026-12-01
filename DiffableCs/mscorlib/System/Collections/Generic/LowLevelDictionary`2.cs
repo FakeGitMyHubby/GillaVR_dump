@@ -1,26 +1,25 @@
 namespace System.Collections.Generic;
 
-[DefaultMember("Item")]
 internal class LowLevelDictionary`2
 {
 	private sealed class Entry
 	{
-		public TKey _key; //Field offset: 0x0
-		public TValue _value; //Field offset: 0x0
-		public Entry<TKey, TValue> _next; //Field offset: 0x0
+		public T _key; //Field offset: 0x0
+		public T _value; //Field offset: 0x0
+		public Entry<T, T> _next; //Field offset: 0x0
 
 		public Entry() { }
 
 	}
 
-	public struct Enumerator : T, K, T
+	public struct Enumerator : T, IEnumerable<EdgeLookup>, T
 	{
-		private List<T> _list; //Field offset: 0x0
+		private List<TValue> _list; //Field offset: 0x0
 		private int _index; //Field offset: 0x0
 		private int _version; //Field offset: 0x0
-		private T _current; //Field offset: 0x0
+		private TValue _current; //Field offset: 0x0
 
-		public T Current
+		public TValue Current
 		{
 			 get { } //Length: 12
 		}
@@ -30,11 +29,11 @@ internal class LowLevelDictionary`2
 			 get { } //Length: 144
 		}
 
-		internal Enumerator(List<T> list) { }
+		internal Enumerator(List<TValue> list) { }
 
 		public void Dispose() { }
 
-		public T get_Current() { }
+		public TValue get_Current() { }
 
 		public bool MoveNext() { }
 
@@ -46,33 +45,33 @@ internal class LowLevelDictionary`2
 
 	}
 
-	private Entry<TKey, TValue>[] _buckets; //Field offset: 0x0
+	private Entry<TValue, T>[] _buckets; //Field offset: 0x0
 	private int _numEntries; //Field offset: 0x0
 	private int _version; //Field offset: 0x0
-	private IEqualityComparer<TKey> _comparer; //Field offset: 0x0
+	private IEqualityComparer<TValue> _comparer; //Field offset: 0x0
 
-	public TKey Item
+	public TValue Item
 	{
 		 set { } //Length: 124
 	}
 
 	public LowLevelDictionary`2() { }
 
-	public LowLevelDictionary`2(int capacity, IEqualityComparer<TKey> comparer) { }
+	public LowLevelDictionary`2(int capacity, IEqualityComparer<TValue> comparer) { }
 
 	public void Clear(int capacity = null) { }
 
 	private void ExpandBuckets() { }
 
-	private Entry<TKey, TValue> Find(TKey key) { }
+	private Entry<TValue, T> Find(TValue key) { }
 
-	private int GetBucket(TKey key, int numBuckets = null) { }
+	private int GetBucket(TValue key, int numBuckets = null) { }
 
-	public bool Remove(TKey key) { }
+	public bool Remove(TValue key) { }
 
-	public void set_Item(TKey key, TValue value) { }
+	public void set_Item(TValue key, T value) { }
 
-	private Entry<TKey, TValue> UncheckedAdd(TKey key, TValue value) { }
+	private Entry<TValue, T> UncheckedAdd(TValue key, T value) { }
 
 }
 

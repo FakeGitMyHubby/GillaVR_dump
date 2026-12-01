@@ -1,7 +1,6 @@
 namespace System.Runtime.CompilerServices;
 
-[DefaultMember("Item")]
-public sealed class ReadOnlyCollectionBuilder`1 : IComparable<T>, T, IComparable<T>, T, IComparable<T>, T
+public sealed class ReadOnlyCollectionBuilder`1 : T, List<RegexNode>, T, List<RegexOptions>, T, List<Region>
 {
 	private sealed class LambdaSignature`1
 	{

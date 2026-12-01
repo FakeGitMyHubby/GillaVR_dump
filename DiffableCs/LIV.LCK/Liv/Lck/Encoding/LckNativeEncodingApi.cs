@@ -2,17 +2,16 @@ namespace Liv.Lck.Encoding;
 
 internal static class LckNativeEncodingApi
 {
-	[CompilerGenerated]
-	private struct <StopEncoderInternal>d__36 : IComparable<SortNode>
+	private struct <StopEncoderInternal>d__37 : T
 	{
 		public int <>1__state; //Field offset: 0x0
 		public AsyncTaskMethodBuilder<LckResult> <>t__builder; //Field offset: 0x8
 		public LckEncoder <>4__this; //Field offset: 0x20
-		private TaskAwaiter<LckResult> <>u__1; //Field offset: 0x28
+		public Action afterNativeStop; //Field offset: 0x28
+		private TaskAwaiter<LckResult> <>u__1; //Field offset: 0x30
 
 		private void MoveNext() { }
 
-		[DebuggerHidden]
 		private void SetStateMachine(IAsyncStateMachine stateMachine) { }
 
 	}
@@ -26,7 +25,6 @@ internal static class LckNativeEncodingApi
 
 	}
 
-	[UnmanagedFunctionPointer(2)]
 	public delegate CaptureErrorCallback
 	{
 

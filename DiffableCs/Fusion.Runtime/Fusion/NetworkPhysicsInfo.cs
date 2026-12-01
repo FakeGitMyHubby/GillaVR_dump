@@ -1,7 +1,6 @@
 namespace Fusion;
 
-[NetworkStructWeaved(10)]
-public struct NetworkPhysicsInfo : T
+public struct NetworkPhysicsInfo : InputFeatureUsage<Quaternion>
 {
 	public const int SIZE = null; //Field offset: 0x0
 	public const int WORD_COUNT = null; //Field offset: 0x0

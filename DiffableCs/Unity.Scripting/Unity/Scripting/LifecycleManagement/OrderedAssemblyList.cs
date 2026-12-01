@@ -1,12 +1,7 @@
 namespace Unity.Scripting.LifecycleManagement;
 
-[DebuggerDisplay("Count = {Count}")]
-[DefaultMember("Item")]
-[Nullable(0)]
-[NullableContext(1)]
-internal sealed class OrderedAssemblyList : T, IEquatable<T>, T, IEquatable<T>, T
+internal sealed class OrderedAssemblyList : PlayFabRequestEvent<LinkCustomIDRequest>, T, PlayFabRequestEvent<LinkCustomIDRequest>, T, PlayFabRequestEvent<LinkFacebookInstantGamesIdRequest>
 {
-	[Nullable(0)]
 	private class OnceInScopeCleanup : ClassAutoCleanup
 	{
 		private readonly Action _toRun; //Field offset: 0x10
@@ -21,8 +16,7 @@ internal sealed class OrderedAssemblyList : T, IEquatable<T>, T, IEquatable<T>, 
 
 	}
 
-	[Nullable(0)]
-	private struct SortNode : IEquatable<T>
+	private struct SortNode : T
 	{
 		public string AssemblyName; //Field offset: 0x0
 		public Assembly Assembly; //Field offset: 0x8
@@ -35,7 +29,6 @@ internal sealed class OrderedAssemblyList : T, IEquatable<T>, T, IEquatable<T>, 
 	}
 
 	private static readonly IComparer<SortNode> VersionLessComparer; //Field offset: 0x0
-	[Nullable(new IL2CPP_TYPE_U1[] {2, 1})]
 	private Assembly[] _assemblies; //Field offset: 0x10
 	private readonly Dictionary<string, int> _assemblyLookup; //Field offset: 0x18
 

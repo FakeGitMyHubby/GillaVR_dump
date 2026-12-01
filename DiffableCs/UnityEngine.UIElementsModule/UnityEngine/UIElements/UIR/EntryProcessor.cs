@@ -43,44 +43,32 @@ internal class EntryProcessor
 	private bool m_IsTail; //Field offset: 0x110
 	private RenderChainCommand m_FirstCommand; //Field offset: 0x118
 	private RenderChainCommand m_LastCommand; //Field offset: 0x120
-	[CompilerGenerated]
 	private RenderChainCommand <firstHeadCommand>k__BackingField; //Field offset: 0x128
-	[CompilerGenerated]
 	private RenderChainCommand <lastHeadCommand>k__BackingField; //Field offset: 0x130
-	[CompilerGenerated]
 	private RenderChainCommand <firstTailCommand>k__BackingField; //Field offset: 0x138
-	[CompilerGenerated]
 	private RenderChainCommand <lastTailCommand>k__BackingField; //Field offset: 0x140
 
 	public RenderChainCommand firstHeadCommand
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		private set { } //Length: 16
 	}
 
 	public RenderChainCommand firstTailCommand
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		private set { } //Length: 16
 	}
 
 	public RenderChainCommand lastHeadCommand
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		private set { } //Length: 16
 	}
 
 	public RenderChainCommand lastTailCommand
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		private set { } //Length: 16
 	}
 
@@ -94,16 +82,12 @@ internal class EntryProcessor
 
 	private void DrawReverseMask() { }
 
-	[CompilerGenerated]
 	public RenderChainCommand get_firstHeadCommand() { }
 
-	[CompilerGenerated]
 	public RenderChainCommand get_firstTailCommand() { }
 
-	[CompilerGenerated]
 	public RenderChainCommand get_lastHeadCommand() { }
 
-	[CompilerGenerated]
 	public RenderChainCommand get_lastTailCommand() { }
 
 	public void Init(Entry root, RenderTreeManager renderTreeManager, RenderData renderData) { }
@@ -120,16 +104,12 @@ internal class EntryProcessor
 
 	public void ProcessTail() { }
 
-	[CompilerGenerated]
 	private void set_firstHeadCommand(RenderChainCommand value) { }
 
-	[CompilerGenerated]
 	private void set_firstTailCommand(RenderChainCommand value) { }
 
-	[CompilerGenerated]
 	private void set_lastHeadCommand(RenderChainCommand value) { }
 
-	[CompilerGenerated]
 	private void set_lastTailCommand(RenderChainCommand value) { }
 
 	private static void UpdateOrAllocate(ref MeshHandle data, int vertexCount, int indexCount, UIRenderDevice device, out NativeSlice<Vertex> verts, out NativeSlice<ushort> indices, out ushort indexOffset, ref ChainBuilderStats stats) { }

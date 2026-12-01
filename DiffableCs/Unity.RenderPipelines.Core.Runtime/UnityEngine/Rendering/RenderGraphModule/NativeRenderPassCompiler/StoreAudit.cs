@@ -1,7 +1,5 @@
 namespace UnityEngine.Rendering.RenderGraphModule.NativeRenderPassCompiler;
 
-[DebuggerDisplay("{reason} : {passId} / MSAA {msaaReason} : {msaaPassId}")]
-[IsReadOnly]
 internal struct StoreAudit
 {
 	public static readonly string[] StoreReasonMessages; //Field offset: 0x0

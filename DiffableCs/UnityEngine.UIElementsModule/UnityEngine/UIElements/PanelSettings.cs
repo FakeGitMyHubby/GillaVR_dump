@@ -1,9 +1,7 @@
 namespace UnityEngine.UIElements;
 
-[HelpURL("UIE-Runtime-Panel-Settings")]
 public class PanelSettings : ScriptableObject
 {
-	[CompilerGenerated]
 	private static class <>O
 	{
 		public static CreateRuntimePanelDelegate <0>__Create; //Field offset: 0x0
@@ -21,7 +19,6 @@ public class PanelSettings : ScriptableObject
 
 		private readonly PanelSettings m_Settings; //Field offset: 0x10
 		private BaseRuntimePanel m_RuntimePanel; //Field offset: 0x18
-		[CompilerGenerated]
 		private bool <isTransient>k__BackingField; //Field offset: 0x20
 
 		internal bool isInitialized
@@ -31,9 +28,7 @@ public class PanelSettings : ScriptableObject
 
 		internal bool isTransient
 		{
-			[CompilerGenerated]
 			 get { } //Length: 8
-			[CompilerGenerated]
 			 set { } //Length: 8
 		}
 
@@ -52,14 +47,12 @@ public class PanelSettings : ScriptableObject
 
 		internal bool get_isInitialized() { }
 
-		[CompilerGenerated]
 		internal bool get_isTransient() { }
 
 		internal BaseRuntimePanel get_panel() { }
 
 		internal void MarkPotentiallyEmpty() { }
 
-		[CompilerGenerated]
 		internal void set_isTransient(bool value) { }
 
 		internal void SetPanelChangeReceiver() { }
@@ -76,91 +69,45 @@ public class PanelSettings : ScriptableObject
 	private const float k_DefaultScaleValue = null; //Field offset: 0x0
 	internal const string k_DefaultStyleSheetPath = null; //Field offset: 0x0
 	private const float DefaultDpi = null; //Field offset: 0x0
-	[SerializeField]
 	private ThemeStyleSheet themeUss; //Field offset: 0x18
-	[SerializeField]
 	private bool m_DisableNoThemeWarning; //Field offset: 0x20
-	[SerializeField]
 	private RenderTexture m_TargetTexture; //Field offset: 0x28
-	[SerializeField]
 	private PanelRenderMode m_RenderMode; //Field offset: 0x30
-	[FormerlySerializedAs("m_WorldInputMode")]
-	[SerializeField]
 	private ColliderUpdateMode m_ColliderUpdateMode; //Field offset: 0x34
-	[SerializeField]
 	private bool m_ColliderIsTrigger; //Field offset: 0x38
-	[SerializeField]
 	private PanelScaleMode m_ScaleMode; //Field offset: 0x3C
-	[SerializeField]
 	private float m_ReferenceSpritePixelsPerUnit; //Field offset: 0x40
-	[SerializeField]
 	private float m_PixelsPerUnit; //Field offset: 0x44
-	[SerializeField]
 	private float m_Scale; //Field offset: 0x48
-	[SerializeField]
 	private float m_ReferenceDpi; //Field offset: 0x4C
-	[SerializeField]
 	private float m_FallbackDpi; //Field offset: 0x50
-	[SerializeField]
 	private Vector2Int m_ReferenceResolution; //Field offset: 0x54
-	[SerializeField]
 	private PanelScreenMatchMode m_ScreenMatchMode; //Field offset: 0x5C
-	[Range(0, 1)]
-	[SerializeField]
 	private float m_Match; //Field offset: 0x60
-	[SerializeField]
 	private float m_SortingOrder; //Field offset: 0x64
-	[SerializeField]
 	private int m_TargetDisplay; //Field offset: 0x68
-	[SerializeField]
 	private BindingLogLevel m_BindingLogLevel; //Field offset: 0x6C
-	[SerializeField]
 	private bool m_ClearDepthStencil; //Field offset: 0x70
-	[SerializeField]
 	private bool m_ClearColor; //Field offset: 0x71
-	[SerializeField]
 	private Color m_ColorClearValue; //Field offset: 0x74
-	[SerializeField]
 	private uint m_VertexBudget; //Field offset: 0x84
-	[SerializeField]
 	private TextureSlotCount m_TextureSlotCount; //Field offset: 0x88
 	private RuntimePanelAccess m_PanelAccess; //Field offset: 0x90
 	internal PanelComponentList m_AttachedPanelComponentsList; //Field offset: 0x98
-	[HideInInspector]
-	[SerializeField]
 	private DynamicAtlasSettings m_DynamicAtlasSettings; //Field offset: 0xA0
-	[HideInInspector]
-	[SerializeField]
 	private Shader m_AtlasBlitShader; //Field offset: 0xA8
-	[HideInInspector]
-	[SerializeField]
 	private Shader m_DefaultShader; //Field offset: 0xB0
-	[HideInInspector]
-	[SerializeField]
 	private Shader m_RuntimeGaussianBlurShader; //Field offset: 0xB8
-	[HideInInspector]
-	[SerializeField]
 	private Shader m_RuntimeColorEffectShader; //Field offset: 0xC0
-	[HideInInspector]
-	[SerializeField]
 	private Shader m_SDFShader; //Field offset: 0xC8
-	[HideInInspector]
-	[SerializeField]
 	private Shader m_BitmapShader; //Field offset: 0xD0
-	[HideInInspector]
-	[SerializeField]
 	private Shader m_SpriteShader; //Field offset: 0xD8
-	[HideInInspector]
-	[SerializeField]
 	internal TextAsset m_ICUDataAsset; //Field offset: 0xE0
-	[SerializeField]
 	public bool forceGammaRendering; //Field offset: 0xE8
-	[SerializeField]
 	public PanelTextSettings textSettings; //Field offset: 0xF0
 	private Rect m_TargetRect; //Field offset: 0xF8
 	private float m_ResolvedScale; //Field offset: 0x108
 	private StyleSheet m_OldThemeUss; //Field offset: 0x110
-	[CompilerGenerated]
 	private float <ScreenDPI>k__BackingField; //Field offset: 0x118
 	private IDebugPanelChangeReceiver m_PanelChangeReceiver; //Field offset: 0x120
 	private Func<Vector2, Vector3> m_AssignedScreenToPanel; //Field offset: 0x128
@@ -229,7 +176,6 @@ public class PanelSettings : ScriptableObject
 		 get { } //Length: 20
 	}
 
-	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.VectorGraphicsModule"})]
 	internal bool isTransient
 	{
 		 get { } //Length: 24
@@ -244,7 +190,6 @@ public class PanelSettings : ScriptableObject
 
 	internal BaseRuntimePanel panel
 	{
-		[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.VectorGraphicsModule"})]
 		 get { } //Length: 24
 	}
 
@@ -292,9 +237,7 @@ public class PanelSettings : ScriptableObject
 
 	private float ScreenDPI
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		 set { } //Length: 8
 	}
 
@@ -347,7 +290,6 @@ public class PanelSettings : ScriptableObject
 
 	private PanelSettings() { }
 
-	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.VectorGraphicsModule"})]
 	internal void ApplyPanelSettings() { }
 
 	internal void ApplySortingOrder() { }
@@ -388,7 +330,6 @@ public class PanelSettings : ScriptableObject
 
 	public float get_match() { }
 
-	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.VectorGraphicsModule"})]
 	internal BaseRuntimePanel get_panel() { }
 
 	internal float get_pixelsPerUnit() { }
@@ -405,7 +346,6 @@ public class PanelSettings : ScriptableObject
 
 	public PanelScaleMode get_scaleMode() { }
 
-	[CompilerGenerated]
 	private float get_ScreenDPI() { }
 
 	public PanelScreenMatchMode get_screenMatchMode() { }
@@ -474,7 +414,6 @@ public class PanelSettings : ScriptableObject
 
 	public void set_scaleMode(PanelScaleMode value) { }
 
-	[CompilerGenerated]
 	private void set_ScreenDPI(float value) { }
 
 	public void set_screenMatchMode(PanelScreenMatchMode value) { }
@@ -491,7 +430,6 @@ public class PanelSettings : ScriptableObject
 
 	public void set_vertexBudget(uint value) { }
 
-	[Conditional("ENABLE_PROFILER")]
 	public void SetPanelChangeReceiver(IDebugPanelChangeReceiver value) { }
 
 	public void SetScreenToPanelSpaceFunction(Func<Vector2, Vector2> screenToPanelSpaceFunction) { }

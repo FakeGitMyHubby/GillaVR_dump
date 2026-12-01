@@ -1,6 +1,6 @@
 namespace Unity.Properties;
 
-public abstract class Property`2 : T, IEnumerator<Rune>, T, IEnumerator<Match>
+public abstract class Property`2 : PlayFabRequestEvent<DeleteNintendoRequest>, T, PlayFabRequestEvent<DeletePSNRequest>, T
 {
 	private List<Attribute> m_Attributes; //Field offset: 0x0
 
@@ -22,7 +22,7 @@ public abstract class Property`2 : T, IEnumerator<Rune>, T, IEnumerator<Match>
 
 	protected Property`2() { }
 
-	public void Accept(IPropertyVisitor visitor, ref TContainer container) { }
+	public void Accept(IPropertyVisitor visitor, ref TAttribute container) { }
 
 	protected void AddAttribute(Attribute attribute) { }
 
@@ -34,13 +34,13 @@ public abstract class Property`2 : T, IEnumerator<Rune>, T, IEnumerator<Match>
 
 	public abstract string get_Name() { }
 
-	public TAttribute GetAttribute() { }
+	public TContainer GetAttribute() { }
 
-	public abstract TValue GetValue(ref TContainer container) { }
+	public abstract TAttribute GetValue(ref TAttribute container) { }
 
 	public bool HasAttribute() { }
 
-	public abstract void SetValue(ref TContainer container, TValue value) { }
+	public abstract void SetValue(ref TAttribute container, TAttribute value) { }
 
 	private void Unity.Properties.Internal.IAttributes.AddAttribute(Attribute attribute) { }
 

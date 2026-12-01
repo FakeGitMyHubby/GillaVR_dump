@@ -1,10 +1,8 @@
 namespace System.Runtime.Remoting;
 
-[ComVisible(True)]
 public static class RemotingServices
 {
-	[CompilerGenerated]
-	private sealed class <get_Claims>d__51 : T, T, T, T, TResult
+	private sealed class <get_Claims>d__51 : IDictionaryPropertyBagAccept<TSet>, T, IDictionaryPropertyBagAccept<TKey>, T, IDictionaryPropertyBagAccept<Dictionary<TValue, TContainer>>
 	{
 		private int <>1__state; //Field offset: 0x10
 		private Claim <>2__current; //Field offset: 0x18
@@ -15,39 +13,30 @@ public static class RemotingServices
 
 		private Claim System.Collections.Generic.IEnumerator<System.Security.Claims.Claim>.Current
 		{
-			[DebuggerHidden]
 			 get { } //Length: 8
 		}
 
 		private object System.Collections.IEnumerator.Current
 		{
-			[DebuggerHidden]
 			 get { } //Length: 8
 		}
 
-		[DebuggerHidden]
 		public <get_Claims>d__51(int <>1__state) { }
 
 		private void <>m__Finally1() { }
 
 		private bool MoveNext() { }
 
-		[DebuggerHidden]
 		private IEnumerator<Claim> System.Collections.Generic.IEnumerable<System.Security.Claims.Claim>.GetEnumerator() { }
 
-		[DebuggerHidden]
 		private Claim System.Collections.Generic.IEnumerator<System.Security.Claims.Claim>.get_Current() { }
 
-		[DebuggerHidden]
 		private IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
 
-		[DebuggerHidden]
 		private object System.Collections.IEnumerator.get_Current() { }
 
-		[DebuggerHidden]
 		private void System.Collections.IEnumerator.Reset() { }
 
-		[DebuggerHidden]
 		private void System.IDisposable.Dispose() { }
 
 	}
@@ -63,10 +52,8 @@ public static class RemotingServices
 
 	private static RemotingServices() { }
 
-	[ComVisible(True)]
 	public static object Connect(Type classToProxy, string url, object data) { }
 
-	[ComVisible(True)]
 	public static object Connect(Type classToProxy, string url) { }
 
 	internal static ClientActivatedIdentity CreateClientActivatedServerIdentity(MarshalByRefObject realObject, Type objectType, string objectUri) { }
@@ -107,7 +94,6 @@ public static class RemotingServices
 
 	internal static object GetProxyForRemoteObject(ObjRef objref, Type classToProxy) { }
 
-	[ReliabilityContract(3, 2)]
 	public static RealProxy GetRealProxy(object proxy) { }
 
 	internal static object GetRemoteObject(ObjRef objRef, Type proxyType) { }

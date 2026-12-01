@@ -2,7 +2,6 @@
 
 public class GillaDoor : MonoBehaviour
 {
-	[CompilerGenerated]
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0
@@ -19,50 +18,20 @@ public class GillaDoor : MonoBehaviour
 
 	}
 
-	[CompilerGenerated]
-	private sealed class <Corners>d__198 : T, T, T, T, T
+	private sealed class <>c__DisplayClass18_0
 	{
-		private int <>1__state; //Field offset: 0x10
-		private Vector3 <>2__current; //Field offset: 0x14
-		private int <>l__initialThreadId; //Field offset: 0x20
-		private Bounds b; //Field offset: 0x24
-		public Bounds <>3__b; //Field offset: 0x3C
-		private int <k>5__2; //Field offset: 0x54
+		public string name; //Field offset: 0x10
+		public string you; //Field offset: 0x18
+		public Action<UpdateUserTitleDisplayNameResult> <>9__2; //Field offset: 0x20
+		public Action<PlayFabError> <>9__3; //Field offset: 0x28
 
-		private Vector3 System.Collections.Generic.IEnumerator<UnityEngine.Vector3>.Current
-		{
-			[DebuggerHidden]
-			 get { } //Length: 12
-		}
+		public <>c__DisplayClass18_0() { }
 
-		private object System.Collections.IEnumerator.Current
-		{
-			[DebuggerHidden]
-			 get { } //Length: 100
-		}
+		internal void <Tick>b__0(GetAccountInfoResult result) { }
 
-		[DebuggerHidden]
-		public <Corners>d__198(int <>1__state) { }
+		internal void <Tick>b__2(UpdateUserTitleDisplayNameResult _) { }
 
-		private bool MoveNext() { }
-
-		[DebuggerHidden]
-		private IEnumerator<Vector3> System.Collections.Generic.IEnumerable<UnityEngine.Vector3>.GetEnumerator() { }
-
-		[DebuggerHidden]
-		private Vector3 System.Collections.Generic.IEnumerator<UnityEngine.Vector3>.get_Current() { }
-
-		[DebuggerHidden]
-		private IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
-
-		[DebuggerHidden]
-		private object System.Collections.IEnumerator.get_Current() { }
-
-		[DebuggerHidden]
-		private void System.Collections.IEnumerator.Reset() { }
-
-		[DebuggerHidden]
-		private void System.IDisposable.Dispose() { }
+		internal void <Tick>b__3(PlayFabError error) { }
 
 	}
 
@@ -75,29 +44,9 @@ public class GillaDoor : MonoBehaviour
 
 	}
 
-	public const int PunchesToBreak = null; //Field offset: 0x0
-	private const int FirstDoorWordMost = null; //Field offset: 0x0
-	private const int PriedShift = null; //Field offset: 0x0
-	private const int BlownShift = null; //Field offset: 0x0
-	private const float ResyncAfter = null; //Field offset: 0x0
-	private const float DoorChanges = null; //Field offset: 0x0
-	private const float StillMoving = null; //Field offset: 0x0
-	private const float WorkReach = null; //Field offset: 0x0
-	private const float CrushReach = null; //Field offset: 0x0
-	private const float CrushHead = null; //Field offset: 0x0
-	private const float Near = null; //Field offset: 0x0
-	private const float GrazeEvery = null; //Field offset: 0x0
-	private const float ShakeFor = null; //Field offset: 0x0
-	private const int RoundStep = null; //Field offset: 0x0
-	[CompilerGenerated]
 	private static int <ModeShut>k__BackingField; //Field offset: 0x0
-	private const int BasePunch = null; //Field offset: 0x0
-	private const int DoorJump = null; //Field offset: 0x0
-	[CompilerGenerated]
 	private static int <ModeBroken>k__BackingField; //Field offset: 0x4
-	[CompilerGenerated]
 	private static int <ModeVersion>k__BackingField; //Field offset: 0x8
-	[CompilerGenerated]
 	private static int <ModeBy>k__BackingField; //Field offset: 0xC
 	private static int modeRound; //Field offset: 0x10
 	private static int roundSeenAt; //Field offset: 0x14
@@ -105,20 +54,15 @@ public class GillaDoor : MonoBehaviour
 	private static readonly float[] KnockIn; //Field offset: 0x20
 	private static readonly float[] KnockOver; //Field offset: 0x28
 	private static float modeOffSince; //Field offset: 0x30
-	[CompilerGenerated]
 	private static int <Mask>k__BackingField; //Field offset: 0x34
-	[CompilerGenerated]
 	private static int <Version>k__BackingField; //Field offset: 0x38
-	[CompilerGenerated]
 	private static int <By>k__BackingField; //Field offset: 0x3C
 	private static readonly List<GillaDoor> doors; //Field offset: 0x40
 	private static readonly float[] PryT; //Field offset: 0x48
 	private static readonly float[] PryH; //Field offset: 0x50
 	private static Material sparkMaterial; //Field offset: 0x58
 	private static float masterOffSince; //Field offset: 0x60
-	[TupleElementNames(new IL2CPP_TYPE_STRING[] {"section", "a", "b", "radius"})]
 	private static readonly List<ValueTuple<GoreSection, Vector3, Vector3, float>> shapes; //Field offset: 0x68
-	[TupleElementNames(new IL2CPP_TYPE_STRING[] {"section", "at"})]
 	private static readonly List<ValueTuple<GoreSection, Vector3>> touching; //Field offset: 0x70
 	private static readonly Dictionary<Mesh, Vector3[]> meshPoints; //Field offset: 0x78
 	private Quaternion shutTurn; //Field offset: 0x20
@@ -134,35 +78,20 @@ public class GillaDoor : MonoBehaviour
 	private float stillSince; //Field offset: 0x78
 	private Vector3 stillAt; //Field offset: 0x7C
 	private Quaternion stillTurned; //Field offset: 0x88
-	[Tooltip("This door's bit in the doors' states (NetworkApe's Doors): each door in the map its own, from 0 to 15 (the top half says which were pried).")]
 	public int index; //Field offset: 0x98
-	[Tooltip("What slides: the door itself, with its collider.")]
 	public Transform panel; //Field offset: 0xA0
-	[Tooltip("The locked room's: it opens for the keycard (GillaKeycardReader); and the dig site's, for your fuses in its box (GillaFuseBox). No monster forces it or tries.")]
 	public bool keycardOnly; //Field offset: 0xA8
-	[Tooltip("How far it slides up to open, metres.")]
 	public float rise; //Field offset: 0xAC
-	[Tooltip("How long it takes to open or shut, seconds.")]
 	public float seconds; //Field offset: 0xB0
-	[Tooltip("Played from the door as it starts to move (one of them).")]
 	public AudioClip[] moveSounds; //Field offset: 0xB8
-	[Tooltip("Played as it lands shut or comes to a stop open (one of them).")]
 	public AudioClip[] stopSounds; //Field offset: 0xC0
-	[Tooltip("Played from its foot as a monster pries it open, timed to its pried way up, slam included (one of them).")]
 	public AudioClip[] prySounds; //Field offset: 0xC8
-	[Tooltip("Played as a monster blows it off its frame (one of them).")]
 	public AudioClip[] blowSounds; //Field offset: 0xD0
-	[Tooltip("Blown off its frame, it's back (a new one sliding down into the frame) after this long (s).")]
 	public float blownResetSeconds; //Field offset: 0xD8
-	[Tooltip("A monster forcing it: yellow sparks a second while it strains, however slowly it's going.")]
 	public float prySparksPerSecond; //Field offset: 0xDC
-	[Tooltip("A monster forcing it: more yellow sparks a second for each m/s it jerks up or slips back.")]
 	public float prySparksPerSpeed; //Field offset: 0xE0
-	[Tooltip("BE THE MONSTER's map's (GillaSetup.ModeDoors): its own states, open as each hunt starts; a monster player's fists knock it off its frame (PunchesToBreak), and it stays off till the next hunt, for the monster to pick up. No monster of the map's own forces it.")]
 	public bool modeMap; //Field offset: 0xE4
-	[Tooltip("BE THE MONSTER's map's: played as a monster player's fist lands on it (one of them).")]
 	public AudioClip[] punchSounds; //Field offset: 0xE8
-	[Tooltip("Made standing open, its slab up by rise (BE THE MONSTER's map's, GillaSetup.ModeDoors: open's how they start). Where it comes down to is under where it's been put.")]
 	public bool madeOpen; //Field offset: 0xF0
 	private Vector3 shut; //Field offset: 0xF4
 	private float open; //Field offset: 0x100
@@ -177,11 +106,8 @@ public class GillaDoor : MonoBehaviour
 	private Vector3 blowAway; //Field offset: 0x128
 	private GameObject flying; //Field offset: 0x138
 	private float pryDue; //Field offset: 0x140
-	[CompilerGenerated]
 	private Vector3 <Through>k__BackingField; //Field offset: 0x144
-	[CompilerGenerated]
 	private float <Width>k__BackingField; //Field offset: 0x150
-	[CompilerGenerated]
 	private float <Thickness>k__BackingField; //Field offset: 0x154
 	private Transform[] workers; //Field offset: 0x158
 	private float workersAt; //Field offset: 0x160
@@ -206,9 +132,7 @@ public class GillaDoor : MonoBehaviour
 
 	public static int By
 	{
-		[CompilerGenerated]
 		 get { } //Length: 88
-		[CompilerGenerated]
 		private set { } //Length: 92
 	}
 
@@ -259,41 +183,31 @@ public class GillaDoor : MonoBehaviour
 
 	public static int Mask
 	{
-		[CompilerGenerated]
 		 get { } //Length: 88
-		[CompilerGenerated]
 		private set { } //Length: 92
 	}
 
 	public static int ModeBroken
 	{
-		[CompilerGenerated]
 		 get { } //Length: 88
-		[CompilerGenerated]
 		private set { } //Length: 92
 	}
 
 	public static int ModeBy
 	{
-		[CompilerGenerated]
 		 get { } //Length: 88
-		[CompilerGenerated]
 		private set { } //Length: 92
 	}
 
 	public static int ModeShut
 	{
-		[CompilerGenerated]
 		 get { } //Length: 88
-		[CompilerGenerated]
 		private set { } //Length: 92
 	}
 
 	public static int ModeVersion
 	{
-		[CompilerGenerated]
 		 get { } //Length: 88
-		[CompilerGenerated]
 		private set { } //Length: 92
 	}
 
@@ -324,33 +238,25 @@ public class GillaDoor : MonoBehaviour
 
 	public float Thickness
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		private set { } //Length: 8
 	}
 
 	public Vector3 Through
 	{
-		[CompilerGenerated]
 		 get { } //Length: 16
-		[CompilerGenerated]
 		private set { } //Length: 16
 	}
 
 	public static int Version
 	{
-		[CompilerGenerated]
 		 get { } //Length: 88
-		[CompilerGenerated]
 		private set { } //Length: 92
 	}
 
 	public float Width
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		private set { } //Length: 8
 	}
 
@@ -396,7 +302,6 @@ public class GillaDoor : MonoBehaviour
 
 	public bool get_Busy() { }
 
-	[CompilerGenerated]
 	public static int get_By() { }
 
 	public byte get_Code() { }
@@ -417,19 +322,14 @@ public class GillaDoor : MonoBehaviour
 
 	public Collider get_LooseBox() { }
 
-	[CompilerGenerated]
 	public static int get_Mask() { }
 
-	[CompilerGenerated]
 	public static int get_ModeBroken() { }
 
-	[CompilerGenerated]
 	public static int get_ModeBy() { }
 
-	[CompilerGenerated]
 	public static int get_ModeShut() { }
 
-	[CompilerGenerated]
 	public static int get_ModeVersion() { }
 
 	private bool get_Pried() { }
@@ -442,16 +342,12 @@ public class GillaDoor : MonoBehaviour
 
 	public Collider get_SlabBox() { }
 
-	[CompilerGenerated]
 	public float get_Thickness() { }
 
-	[CompilerGenerated]
 	public Vector3 get_Through() { }
 
-	[CompilerGenerated]
 	public static int get_Version() { }
 
-	[CompilerGenerated]
 	public float get_Width() { }
 
 	private static Transform Hand(int by, bool right) { }
@@ -552,34 +448,24 @@ public class GillaDoor : MonoBehaviour
 
 	private void Seam(float c, float up, float kick, float lift, ref EmitParams ep) { }
 
-	[CompilerGenerated]
 	private static void set_By(int value) { }
 
-	[CompilerGenerated]
 	private static void set_Mask(int value) { }
 
-	[CompilerGenerated]
 	private static void set_ModeBroken(int value) { }
 
-	[CompilerGenerated]
 	private static void set_ModeBy(int value) { }
 
-	[CompilerGenerated]
 	private static void set_ModeShut(int value) { }
 
-	[CompilerGenerated]
 	private static void set_ModeVersion(int value) { }
 
-	[CompilerGenerated]
 	private void set_Thickness(float value) { }
 
-	[CompilerGenerated]
 	private void set_Through(Vector3 value) { }
 
-	[CompilerGenerated]
 	private static void set_Version(int value) { }
 
-	[CompilerGenerated]
 	private void set_Width(float value) { }
 
 	private void ShowSlab(bool on) { }
@@ -596,7 +482,6 @@ public class GillaDoor : MonoBehaviour
 
 	public bool Under(Vector3 head, float size, out Vector3 away) { }
 
-	[IteratorStateMachine(typeof(<Unignore>d__223))]
 	private IEnumerator Unignore(Collider box, Collider[] frame, float after) { }
 
 	private void Update() { }

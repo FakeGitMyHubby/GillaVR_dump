@@ -1,7 +1,6 @@
 namespace UnityEngine.InputSystem.Interactions;
 
-[DisplayName("Hold")]
-public class HoldInteraction : Action<TValue>
+public class HoldInteraction : T
 {
 	public float duration; //Field offset: 0x10
 	public float pressPoint; //Field offset: 0x14

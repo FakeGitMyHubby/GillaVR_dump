@@ -2,7 +2,6 @@ namespace UnityEngine;
 
 public struct LazyLoadReference`1
 {
-	[SerializeField]
 	private EntityId m_EntityId; //Field offset: 0x0
 
 	public T asset

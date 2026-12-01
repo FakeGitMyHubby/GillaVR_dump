@@ -1,7 +1,6 @@
 namespace Unity.Collections;
 
-[BurstCompile]
-internal struct NativeRingQueueDisposeJob : T
+internal struct NativeRingQueueDisposeJob : List<ValueTuple<SkinnedMeshRenderer, Mesh, Material[]>>
 {
 	public NativeRingQueueDispose Data; //Field offset: 0x0
 

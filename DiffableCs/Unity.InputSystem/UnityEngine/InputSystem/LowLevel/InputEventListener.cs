@@ -1,8 +1,8 @@
 namespace UnityEngine.InputSystem.LowLevel;
 
-public struct InputEventListener : <>c__55<TKey, TValue>
+public struct InputEventListener : T
 {
-	private struct Enumerator : <>c__3<TKey, TValue>, T, <>c__3<TEvent, TResult>
+	private struct Enumerator : T, IIntrusiveLinkedListPtr<Packet>, T
 	{
 		private readonly InputEvent* m_Buffer; //Field offset: 0x0
 		private readonly int m_EventCount; //Field offset: 0x8
@@ -40,7 +40,6 @@ public struct InputEventListener : <>c__55<TKey, TValue>
 
 		public ObserverState() { }
 
-		[CompilerGenerated]
 		private void <.ctor>b__2_0(InputEventPtr eventPtr, InputDevice device) { }
 
 	}

@@ -1,22 +1,19 @@
 namespace System.Collections.Generic;
 
-[DebuggerDisplay("Count = {Count}")]
-[DebuggerTypeProxy(typeof(QueueDebugView`1))]
-[TypeForwardedFrom("System, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089")]
-public class Queue`1 : TSrcValue, T, K, T
+public class Queue`1 : IEnumerable<FaceRebuildData>, T, IEnumerable<IErrorInfoCallback>, T
 {
-	private sealed class DefaultComparer`1 : TOut
+	private sealed class DefaultComparer`1 : IEnumerable<Expression>
 	{
 
 		public DefaultComparer`1() { }
 
-		public bool Equals(T x, T y) { }
+		public bool Equals(TKey x, TKey y) { }
 
-		public int GetHashCode(T obj) { }
+		public int GetHashCode(TKey obj) { }
 
 	}
 
-	private T[] _array; //Field offset: 0x0
+	private TValue[] _array; //Field offset: 0x0
 	private int _head; //Field offset: 0x0
 	private int _tail; //Field offset: 0x0
 	private int _size; //Field offset: 0x0
@@ -42,25 +39,25 @@ public class Queue`1 : TSrcValue, T, K, T
 
 	public Queue`1(int capacity) { }
 
-	public Queue`1(IEnumerable<T> collection) { }
+	public Queue`1(IEnumerable<TValue> collection) { }
 
 	public void Clear() { }
 
-	public T Dequeue() { }
+	public TValue Dequeue() { }
 
-	public void Enqueue(T item) { }
+	public void Enqueue(TValue item) { }
 
 	public int get_Count() { }
 
-	public Enumerator<T> GetEnumerator() { }
+	public Enumerator<TValue> GetEnumerator() { }
 
 	private void MoveNext(ref int index) { }
 
-	public T Peek() { }
+	public TValue Peek() { }
 
 	private void SetCapacity(int capacity) { }
 
-	private IEnumerator<T> System.Collections.Generic.IEnumerable<T>.GetEnumerator() { }
+	private IEnumerator<TValue> System.Collections.Generic.IEnumerable<T>.GetEnumerator() { }
 
 	private void System.Collections.ICollection.CopyTo(Array array, int index) { }
 
@@ -72,11 +69,11 @@ public class Queue`1 : TSrcValue, T, K, T
 
 	private void ThrowForEmptyQueue() { }
 
-	public T[] ToArray() { }
+	public TValue[] ToArray() { }
 
-	public bool TryDequeue(out T result) { }
+	public bool TryDequeue(out TValue result) { }
 
-	public bool TryPeek(out T result) { }
+	public bool TryPeek(out TValue result) { }
 
 }
 

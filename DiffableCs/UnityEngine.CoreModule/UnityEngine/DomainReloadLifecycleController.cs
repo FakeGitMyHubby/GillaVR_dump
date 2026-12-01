@@ -15,15 +15,11 @@ internal class DomainReloadLifecycleController
 
 	}
 
-	[NoAutoStaticsCleanup]
 	private static AssemblyLoadedScopeIl2Cpp _currentAssemblyLoadedScope; //Field offset: 0x0
-	[NoAutoStaticsCleanup]
 	private static DependencyOrderedNativeCallbackProvider _nativeCallbackProvider; //Field offset: 0x8
 
-	[RequiredByNativeCode]
 	private static void Internal_EnterAssembliesLoadedLifecycleScopes_PreDeserialization() { }
 
-	[RequiredByNativeCode]
 	private static void Internal_OnceCodeReloadSerializationDone() { }
 
 }

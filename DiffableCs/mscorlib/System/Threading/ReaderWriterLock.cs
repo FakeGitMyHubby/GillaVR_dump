@@ -1,6 +1,5 @@
 namespace System.Threading;
 
-[ComVisible(True)]
 public sealed class ReaderWriterLock : CriticalFinalizerObject
 {
 	private int seq_num; //Field offset: 0x10
@@ -20,7 +19,6 @@ public sealed class ReaderWriterLock : CriticalFinalizerObject
 
 	private bool HasWriterLock() { }
 
-	[ReliabilityContract(3, 2)]
 	public void ReleaseWriterLock() { }
 
 	private void ReleaseWriterLock(int releaseCount) { }

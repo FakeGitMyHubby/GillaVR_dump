@@ -1,7 +1,5 @@
 namespace System.Runtime.InteropServices;
 
-[AttributeUsage(64, Inherited = False)]
-[ComVisible(True)]
 public sealed class DllImportAttribute : Attribute
 {
 	internal string _val; //Field offset: 0x10

@@ -1,6 +1,6 @@
 namespace UnityEngine.ProBuilder.KdTree;
 
-internal class NearestNeighbourList`2 : IEquatable<InstanceHandle>
+internal class NearestNeighbourList`2 : T
 {
 	private PriorityQueue<TItem, TDistance> queue; //Field offset: 0x0
 	private ITypeMath<TDistance> distanceMath; //Field offset: 0x0

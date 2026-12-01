@@ -1,6 +1,6 @@
 namespace Fusion.LagCompensation;
 
-public class SnapshotHistoryDraw : Action<ExtraDataActionInput>, T
+public class SnapshotHistoryDraw : T, InputStateHistory<TouchState>
 {
 	public struct ContactData
 	{
@@ -15,7 +15,6 @@ public class SnapshotHistoryDraw : Action<ExtraDataActionInput>, T
 
 	internal SnapshotHistoryDraw(HitboxBuffer buffer) { }
 
-	[IteratorStateMachine(typeof(<GetEnumerator>d__3))]
 	public IEnumerator<HitboxColliderContainerDraw> GetEnumerator() { }
 
 	private IEnumerator System.Collections.IEnumerable.GetEnumerator() { }

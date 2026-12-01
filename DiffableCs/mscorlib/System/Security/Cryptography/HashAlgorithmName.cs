@@ -1,6 +1,5 @@
 namespace System.Security.Cryptography;
 
-[IsReadOnly]
 public struct HashAlgorithmName : T
 {
 	private readonly string _name; //Field offset: 0x0

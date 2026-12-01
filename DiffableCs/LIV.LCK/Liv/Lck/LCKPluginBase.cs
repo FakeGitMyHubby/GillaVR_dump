@@ -1,25 +1,19 @@
 namespace Liv.Lck;
 
-public abstract class LCKPluginBase : IComparable<InternedString>
+public abstract class LCKPluginBase : T
 {
-	[CompilerGenerated]
 	private LckService <LckService>k__BackingField; //Field offset: 0x10
-	[CompilerGenerated]
 	private bool <IsInitialized>k__BackingField; //Field offset: 0x18
 
 	protected bool IsInitialized
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		private set { } //Length: 8
 	}
 
 	protected LckService LckService
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		private set { } //Length: 8
 	}
 
@@ -35,10 +29,8 @@ public abstract class LCKPluginBase : IComparable<InternedString>
 
 	protected LCKPluginBase() { }
 
-	[CompilerGenerated]
 	protected bool get_IsInitialized() { }
 
-	[CompilerGenerated]
 	protected LckService get_LckService() { }
 
 	public abstract string get_PluginName() { }
@@ -59,10 +51,8 @@ public abstract class LCKPluginBase : IComparable<InternedString>
 
 	protected virtual void OnShutdown() { }
 
-	[CompilerGenerated]
 	private void set_IsInitialized(bool value) { }
 
-	[CompilerGenerated]
 	private void set_LckService(LckService value) { }
 
 	public void Shutdown() { }

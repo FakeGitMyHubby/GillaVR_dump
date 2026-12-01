@@ -1,6 +1,6 @@
 namespace System.Linq.Expressions;
 
-internal sealed class InstanceMethodCallExpression0 : InstanceMethodCallExpression, ICollection<LinkedAccount>
+internal sealed class InstanceMethodCallExpression0 : InstanceMethodCallExpression, T
 {
 
 	public override int ArgumentCount

@@ -1,19 +1,10 @@
 namespace UnityEngine.Rendering;
 
-[AddComponentMenu("Miscellaneous/Volume")]
-[ExecuteAlways]
 public class Volume : MonoBehaviour
 {
-	[FormerlySerializedAs("isGlobal")]
-	[SerializeField]
 	private bool m_IsGlobal; //Field offset: 0x20
-	[Delayed]
-	[FormerlySerializedAs("m_Priority")]
 	public float priority; //Field offset: 0x24
-	[FormerlySerializedAs("m_BlendDistance")]
 	public float blendDistance; //Field offset: 0x28
-	[FormerlySerializedAs("m_Weight")]
-	[Range(0, 1)]
 	public float weight; //Field offset: 0x2C
 	public VolumeProfile sharedProfile; //Field offset: 0x30
 	private readonly List<Collider> m_Colliders; //Field offset: 0x38

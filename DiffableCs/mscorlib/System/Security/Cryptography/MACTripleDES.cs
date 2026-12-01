@@ -1,6 +1,5 @@
 namespace System.Security.Cryptography;
 
-[ComVisible(True)]
 public class MACTripleDES : KeyedHashAlgorithm
 {
 	private const int m_bitsPerByte = null; //Field offset: 0x0
@@ -10,7 +9,6 @@ public class MACTripleDES : KeyedHashAlgorithm
 	private int m_bytesPerBlock; //Field offset: 0x48
 	private TripleDES des; //Field offset: 0x50
 
-	[ComVisible(False)]
 	public PaddingMode Padding
 	{
 		 get { } //Length: 32

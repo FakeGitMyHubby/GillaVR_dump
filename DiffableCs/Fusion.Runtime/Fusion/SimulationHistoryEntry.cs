@@ -1,11 +1,9 @@
 namespace Fusion;
 
-[GenerateIntrusiveLinkedList("_node", GenerateAsClass = True)]
 internal class SimulationHistoryEntry
 {
 	private class DebuggerProxy
 	{
-		[DebuggerBrowsable(3)]
 		public readonly SimulationHistoryEntry[] Items; //Field offset: 0x10
 
 		public DebuggerProxy(List list) { }

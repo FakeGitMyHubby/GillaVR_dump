@@ -1,6 +1,6 @@
 namespace System.Linq.Expressions;
 
-internal class InstanceMethodCallExpression : MethodCallExpression, T
+internal class InstanceMethodCallExpression : MethodCallExpression, List<ProBuilderMesh>
 {
 	private readonly Expression _instance; //Field offset: 0x18
 

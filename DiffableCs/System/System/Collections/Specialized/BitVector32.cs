@@ -1,6 +1,5 @@
 namespace System.Collections.Specialized;
 
-[DefaultMember("Item")]
 public struct BitVector32
 {
 	private uint _data; //Field offset: 0x0

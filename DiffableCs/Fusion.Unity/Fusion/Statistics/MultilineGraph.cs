@@ -1,9 +1,7 @@
 namespace Fusion.Statistics;
 
-[RequireComponent(typeof(RawImage))]
 public class MultilineGraph : MonoBehaviour
 {
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass20_0
 	{
 		public MultilineGraph <>4__this; //Field offset: 0x10
@@ -15,8 +13,7 @@ public class MultilineGraph : MonoBehaviour
 
 	}
 
-	[CompilerGenerated]
-	private sealed class <MoveToPosition>d__33 : Func<string, string>, T, Func<StylePropertyId, StylePropertyName>
+	private sealed class <MoveToPosition>d__33 : T, List<HitboxRoot>, T
 	{
 		private int <>1__state; //Field offset: 0x10
 		private object <>2__current; //Field offset: 0x18
@@ -28,31 +25,24 @@ public class MultilineGraph : MonoBehaviour
 
 		private object System.Collections.Generic.IEnumerator<System.Object>.Current
 		{
-			[DebuggerHidden]
 			 get { } //Length: 8
 		}
 
 		private object System.Collections.IEnumerator.Current
 		{
-			[DebuggerHidden]
 			 get { } //Length: 8
 		}
 
-		[DebuggerHidden]
 		public <MoveToPosition>d__33(int <>1__state) { }
 
 		private bool MoveNext() { }
 
-		[DebuggerHidden]
 		private object System.Collections.Generic.IEnumerator<System.Object>.get_Current() { }
 
-		[DebuggerHidden]
 		private object System.Collections.IEnumerator.get_Current() { }
 
-		[DebuggerHidden]
 		private void System.Collections.IEnumerator.Reset() { }
 
-		[DebuggerHidden]
 		private void System.IDisposable.Dispose() { }
 
 	}
@@ -64,38 +54,19 @@ public class MultilineGraph : MonoBehaviour
 		Sticky = null,
 	}
 
-	[Header("Shader")]
-	[SerializeField]
 	private Color _backgroundColor; //Field offset: 0x20
-	[Range(0.01, 0.1)]
-	[SerializeField]
 	private float _lineWidth; //Field offset: 0x30
-	[Range(0.01, 0.1)]
-	[SerializeField]
 	private float _thresholdWidth; //Field offset: 0x34
-	[SerializeField]
 	private bool _useFullPrecision; //Field offset: 0x38
-	[Header("Range Settings")]
-	[SerializeField]
 	private float _defaultMin; //Field offset: 0x3C
-	[SerializeField]
 	private float _defaultMax; //Field offset: 0x40
-	[SerializeField]
 	private RangeType _rangeType; //Field offset: 0x44
-	[SerializeField]
 	private float _rangePadding; //Field offset: 0x48
-	[Header("UI")]
-	[SerializeField]
 	private Text HeaderText; //Field offset: 0x50
-	[SerializeField]
 	private Text RangeUpper; //Field offset: 0x58
-	[SerializeField]
 	private Text RangeLower; //Field offset: 0x60
-	[SerializeField]
 	private GameObject _legendItemPrefab; //Field offset: 0x68
-	[SerializeField]
 	private VerticalLayoutGroup _linesLegendHolder; //Field offset: 0x70
-	[SerializeField]
 	private VerticalLayoutGroup _thresholdLegendHolder; //Field offset: 0x78
 	private Material _material; //Field offset: 0x80
 	private MultilineGraphData _graphData; //Field offset: 0x88

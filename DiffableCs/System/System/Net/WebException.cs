@@ -1,6 +1,6 @@
 namespace System.Net;
 
-public class WebException : InvalidOperationException, T
+public class WebException : InvalidOperationException, IEquatable<T>
 {
 	private WebExceptionStatus m_Status; //Field offset: 0x8C
 	private WebResponse m_Response; //Field offset: 0x90

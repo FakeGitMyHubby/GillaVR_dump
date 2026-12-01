@@ -14,16 +14,10 @@ public class PhotonPeer
 	public bool RemoveAppIdFromWebSocketPath; //Field offset: 0x15
 	internal bool UseInitV3; //Field offset: 0x16
 	public bool EnableEncryptedFlag; //Field offset: 0x17
-	[CompilerGenerated]
-	[DebuggerBrowsable(0)]
 	private SerializationProtocol <SerializationProtocolType>k__BackingField; //Field offset: 0x18
 	public Dictionary<ConnectionProtocol, Type> SocketImplementationConfig; //Field offset: 0x20
-	[CompilerGenerated]
-	[DebuggerBrowsable(0)]
 	private Type <SocketImplementation>k__BackingField; //Field offset: 0x28
 	public LogLevel LogLevel; //Field offset: 0x30
-	[CompilerGenerated]
-	[DebuggerBrowsable(0)]
 	private IPhotonPeerListener <Listener>k__BackingField; //Field offset: 0x38
 	private bool reuseEventInstance; //Field offset: 0x40
 	private bool useByteArraySlicePoolForEvents; //Field offset: 0x41
@@ -37,8 +31,6 @@ public class PhotonPeer
 	private bool crcEnabled; //Field offset: 0x58
 	public int PingInterval; //Field offset: 0x5C
 	public byte ChannelCount; //Field offset: 0x60
-	[CompilerGenerated]
-	[DebuggerBrowsable(0)]
 	private ConnectionProtocol <TransportProtocol>k__BackingField; //Field offset: 0x61
 	private int mtu; //Field offset: 0x64
 	internal bool RandomizeSequenceNumbers; //Field offset: 0x68
@@ -48,20 +40,11 @@ public class PhotonPeer
 	private Type encryptorType; //Field offset: 0x88
 	protected internal IPhotonEncryptor Encryptor; //Field offset: 0x90
 	public ITrafficRecorder TrafficRecorder; //Field offset: 0x98
-	[CompilerGenerated]
-	[DebuggerBrowsable(0)]
 	private bool <EnableServerTracing>k__BackingField; //Field offset: 0xA0
 	public bool PingUsedAsInit; //Field offset: 0xA1
-	[CompilerGenerated]
-	[DebuggerBrowsable(0)]
 	private int <CountDiscarded>k__BackingField; //Field offset: 0xA4
-	[CompilerGenerated]
-	[DebuggerBrowsable(0)]
 	private int <DeltaUnreliableNumber>k__BackingField; //Field offset: 0xA8
-	[CompilerGenerated]
-	[DebuggerBrowsable(0)]
 	private TrafficStats <Stats>k__BackingField; //Field offset: 0xB0
-	[Obsolete("Not used anymore.")]
 	public bool TrafficStatsEnabled; //Field offset: 0xB8
 	internal PeerBase peerBase; //Field offset: 0xC0
 	internal readonly object sendOutgoingLockObject; //Field offset: 0xC8
@@ -110,9 +93,7 @@ public class PhotonPeer
 
 	public int CountDiscarded
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		 set { } //Length: 8
 	}
 
@@ -122,7 +103,6 @@ public class PhotonPeer
 		 set { } //Length: 144
 	}
 
-	[Obsolete("Use LogLevel instead.")]
 	public LogLevel DebugOut
 	{
 		 get { } //Length: 8
@@ -131,9 +111,7 @@ public class PhotonPeer
 
 	public int DeltaUnreliableNumber
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		 set { } //Length: 8
 	}
 
@@ -145,9 +123,7 @@ public class PhotonPeer
 
 	public bool EnableServerTracing
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		 set { } //Length: 8
 	}
 
@@ -178,7 +154,6 @@ public class PhotonPeer
 		 get { } //Length: 52
 	}
 
-	[Obsolete("Use Stats.LastRoundtripTime instead.")]
 	public int LastRoundTripTime
 	{
 		 get { } //Length: 24
@@ -189,7 +164,6 @@ public class PhotonPeer
 		 get { } //Length: 52
 	}
 
-	[Obsolete("Use Stats.LastSendAckTimestamp instead.")]
 	public int LastSendAckTime
 	{
 		 get { } //Length: 24
@@ -200,7 +174,6 @@ public class PhotonPeer
 		 get { } //Length: 52
 	}
 
-	[Obsolete("Use Stats.LastSendOutgoingTimestamp instead.")]
 	public int LastSendOutgoingTime
 	{
 		 get { } //Length: 24
@@ -208,9 +181,7 @@ public class PhotonPeer
 
 	public IPhotonPeerListener Listener
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		protected set { } //Length: 8
 	}
 
@@ -278,13 +249,11 @@ public class PhotonPeer
 		 set { } //Length: 48
 	}
 
-	[Obsolete("Use Stats.UdpReliableCommandsInFlight.")]
 	public int ReliableCommandsInFlight
 	{
 		 get { } //Length: 24
 	}
 
-	[Obsolete("Use Stats.UdpReliableCommandsResent instead.")]
 	public int ResentReliableCommands
 	{
 		 get { } //Length: 24
@@ -296,32 +265,27 @@ public class PhotonPeer
 		 set { } //Length: 268
 	}
 
-	[Obsolete("Use Stats.RoundtripTime instead.")]
 	public int RoundTripTime
 	{
 		 get { } //Length: 28
 	}
 
-	[Obsolete("Use Stats.RoundtripTimeVariance instead.")]
 	public int RoundTripTimeVariance
 	{
 		 get { } //Length: 28
 	}
 
-	[Obsolete("Use MaxResends instead.")]
 	public int SentCountAllowance
 	{
 		 get { } //Length: 8
 		 set { } //Length: 8
 	}
 
-	[Obsolete("Use Stats.UdpReliableCommandsSent instead. Check reference doc to make sure this is what you want to check.")]
 	public int SentReliableCommandsCount
 	{
 		 get { } //Length: 24
 	}
 
-	[Obsolete("Use SendWindowSize instead.")]
 	public int SequenceDeltaLimitSends
 	{
 		 get { } //Length: 8
@@ -330,9 +294,7 @@ public class PhotonPeer
 
 	public SerializationProtocol SerializationProtocolType
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		 set { } //Length: 8
 	}
 
@@ -358,28 +320,22 @@ public class PhotonPeer
 
 	public Type SocketImplementation
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		internal set { } //Length: 8
 	}
 
 	public TrafficStats Stats
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		internal set { } //Length: 8
 	}
 
-	[Obsolete("Use PingInterval instead.")]
 	public int TimePingInterval
 	{
 		 get { } //Length: 8
 		 set { } //Length: 8
 	}
 
-	[Obsolete("Use Stats.LastReceiveTimestamp instead.")]
 	public int TimestampOfLastSocketReceive
 	{
 		 get { } //Length: 24
@@ -387,9 +343,7 @@ public class PhotonPeer
 
 	public ConnectionProtocol TransportProtocol
 	{
-		[CompilerGenerated]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		 set { } //Length: 8
 	}
 
@@ -427,12 +381,10 @@ public class PhotonPeer
 
 	public PhotonPeer(ConnectionProtocol protocolType) { }
 
-	[CompilerGenerated]
 	private void <EstablishEncryption>b__201_0(object state) { }
 
 	public virtual bool Connect(string serverAddress, string appId, object photonToken, object customInitData = null, string proxyServerAddress = null) { }
 
-	[Obsolete("Use new overload with updated parameter order.")]
 	public virtual bool Connect(string serverAddress, string proxyServerAddress, string appId, object photonToken, object customInitData = null) { }
 
 	private void CreatePeerBase() { }
@@ -461,19 +413,16 @@ public class PhotonPeer
 
 	public int get_ConnectionTime() { }
 
-	[CompilerGenerated]
 	public int get_CountDiscarded() { }
 
 	public bool get_CrcEnabled() { }
 
 	public LogLevel get_DebugOut() { }
 
-	[CompilerGenerated]
 	public int get_DeltaUnreliableNumber() { }
 
 	public int get_DisconnectTimeout() { }
 
-	[CompilerGenerated]
 	public bool get_EnableServerTracing() { }
 
 	public Type get_EncryptorType() { }
@@ -496,7 +445,6 @@ public class PhotonPeer
 
 	public int get_LastSendOutgoingTime() { }
 
-	[CompilerGenerated]
 	public IPhotonPeerListener get_Listener() { }
 
 	public int get_LongestSendCall() { }
@@ -539,7 +487,6 @@ public class PhotonPeer
 
 	public int get_SequenceDeltaLimitSends() { }
 
-	[CompilerGenerated]
 	public SerializationProtocol get_SerializationProtocolType() { }
 
 	public string get_ServerAddress() { }
@@ -550,17 +497,14 @@ public class PhotonPeer
 
 	public int get_SocketErrorCode() { }
 
-	[CompilerGenerated]
 	public Type get_SocketImplementation() { }
 
-	[CompilerGenerated]
 	public TrafficStats get_Stats() { }
 
 	public int get_TimePingInterval() { }
 
 	public int get_TimestampOfLastSocketReceive() { }
 
-	[CompilerGenerated]
 	public ConnectionProtocol get_TransportProtocol() { }
 
 	public bool get_UseAck2() { }
@@ -573,7 +517,6 @@ public class PhotonPeer
 
 	public bool get_WrapIncomingStructs() { }
 
-	[Obsolete("Use InitDatagramEncryption(byte[] encryptionSecret, byte[] hmacSecret).")]
 	public bool InitDatagramEncryption(byte[] encryptionSecret, byte[] hmacSecret, bool randomizedSequenceNumbers, bool chainingModeGCM) { }
 
 	public bool InitDatagramEncryption(byte[] encryptionSecret, byte[] hmacSecret) { }
@@ -592,26 +535,22 @@ public class PhotonPeer
 
 	public virtual void Service() { }
 
-	[CompilerGenerated]
 	public void set_CountDiscarded(int value) { }
 
 	public void set_CrcEnabled(bool value) { }
 
 	public void set_DebugOut(LogLevel value) { }
 
-	[CompilerGenerated]
 	public void set_DeltaUnreliableNumber(int value) { }
 
 	public void set_DisconnectTimeout(int value) { }
 
-	[CompilerGenerated]
 	public void set_EnableServerTracing(bool value) { }
 
 	public void set_EncryptorType(Type value) { }
 
 	public virtual void set_IsSimulationEnabled(bool value) { }
 
-	[CompilerGenerated]
 	protected void set_Listener(IPhotonPeerListener value) { }
 
 	public void set_LongestSendCall(int value) { }
@@ -628,18 +567,14 @@ public class PhotonPeer
 
 	public void set_SequenceDeltaLimitSends(int value) { }
 
-	[CompilerGenerated]
 	public void set_SerializationProtocolType(SerializationProtocol value) { }
 
-	[CompilerGenerated]
 	internal void set_SocketImplementation(Type value) { }
 
-	[CompilerGenerated]
 	internal void set_Stats(TrafficStats value) { }
 
 	public void set_TimePingInterval(int value) { }
 
-	[CompilerGenerated]
 	public void set_TransportProtocol(ConnectionProtocol value) { }
 
 	public void set_UseAck2(bool value) { }

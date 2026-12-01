@@ -1,11 +1,7 @@
 namespace UnityEngine.Rendering.Universal;
 
-[DisallowMultipleComponent]
-[ExecuteAlways]
-[RequireComponent(typeof(Camera))]
-public class UniversalAdditionalCameraData : MonoBehaviour, T, AlignOfHelper<float2>
+public class UniversalAdditionalCameraData : MonoBehaviour, KeyValuePair<PropertyName, __Canon>, T
 {
-	[CompilerGenerated]
 	private struct <>c__DisplayClass21_0
 	{
 		public VisibleLight light; //Field offset: 0x0
@@ -28,60 +24,33 @@ public class UniversalAdditionalCameraData : MonoBehaviour, T, AlignOfHelper<flo
 	private const string k_BaseCameraGizmoPath = null; //Field offset: 0x0
 	private const string k_OverlayCameraGizmoPath = null; //Field offset: 0x0
 	private static List<VolumeStack> s_CachedVolumeStacks; //Field offset: 0x8
-	[FormerlySerializedAs("renderShadows")]
-	[SerializeField]
 	private bool m_RenderShadows; //Field offset: 0x20
-	[SerializeField]
 	private CameraOverrideOption m_RequiresDepthTextureOption; //Field offset: 0x24
-	[SerializeField]
 	private CameraOverrideOption m_RequiresOpaqueTextureOption; //Field offset: 0x28
-	[SerializeField]
 	private CameraRenderType m_CameraType; //Field offset: 0x2C
-	[SerializeField]
 	private List<Camera> m_Cameras; //Field offset: 0x30
-	[SerializeField]
 	private int m_RendererIndex; //Field offset: 0x38
-	[SerializeField]
 	private LayerMask m_VolumeLayerMask; //Field offset: 0x3C
-	[SerializeField]
 	private Transform m_VolumeTrigger; //Field offset: 0x40
-	[SerializeField]
 	private VolumeFrameworkUpdateMode m_VolumeFrameworkUpdateModeOption; //Field offset: 0x48
-	[SerializeField]
 	private bool m_RenderPostProcessing; //Field offset: 0x4C
-	[SerializeField]
 	private AntialiasingMode m_Antialiasing; //Field offset: 0x50
-	[SerializeField]
 	private AntialiasingQuality m_AntialiasingQuality; //Field offset: 0x54
-	[SerializeField]
 	private bool m_StopNaN; //Field offset: 0x58
-	[SerializeField]
 	private bool m_Dithering; //Field offset: 0x59
-	[SerializeField]
 	private bool m_ClearDepth; //Field offset: 0x5A
-	[SerializeField]
 	private bool m_AllowXRRendering; //Field offset: 0x5B
-	[SerializeField]
 	private bool m_AllowHDROutput; //Field offset: 0x5C
-	[SerializeField]
 	private bool m_UseScreenCoordOverride; //Field offset: 0x5D
-	[SerializeField]
 	private Vector4 m_ScreenSizeOverride; //Field offset: 0x60
-	[SerializeField]
 	private Vector4 m_ScreenCoordScaleBias; //Field offset: 0x70
 	private Camera m_Camera; //Field offset: 0x80
-	[FormerlySerializedAs("requiresDepthTexture")]
-	[SerializeField]
 	private bool m_RequiresDepthTexture; //Field offset: 0x88
-	[FormerlySerializedAs("requiresColorTexture")]
-	[SerializeField]
 	private bool m_RequiresColorTexture; //Field offset: 0x89
 	private MotionVectorsPersistentData m_MotionVectorsPersistentData; //Field offset: 0x90
 	internal UniversalCameraHistory m_History; //Field offset: 0x98
-	[SerializeField]
 	internal Settings m_TaaSettings; //Field offset: 0xA0
 	private VolumeStack m_VolumeStack; //Field offset: 0xC0
-	[SerializeField]
 	private Version m_Version; //Field offset: 0xC8
 
 	public bool allowHDROutput
@@ -241,7 +210,6 @@ public class UniversalAdditionalCameraData : MonoBehaviour, T, AlignOfHelper<flo
 		 set { } //Length: 8
 	}
 
-	[Obsolete("This field has been deprecated. #from(6000.2)")]
 	public float version
 	{
 		 get { } //Length: 12

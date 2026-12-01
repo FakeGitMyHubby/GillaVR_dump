@@ -2,7 +2,6 @@ namespace Photon.Voice;
 
 public static class AudioUtil
 {
-	[CompilerGenerated]
 	private sealed class <>c
 	{
 		public static readonly <>c<T> <>9; //Field offset: 0x0
@@ -16,37 +15,30 @@ public static class AudioUtil
 
 	}
 
-	public abstract class GeneratorPusher`1 : T, IEnumerator<TElement>, T
+	public abstract class GeneratorPusher`1 : OrderedEnumerable<TElement>, T, OrderedEnumerable<TElement>
 	{
 		private Timer timer; //Field offset: 0x0
 		private Action<T[]> callback; //Field offset: 0x0
 		private ObjectFactory<T[], int> bufferFactory; //Field offset: 0x0
 		protected long timeSamples; //Field offset: 0x0
 		private int bufSamples; //Field offset: 0x0
-		[CompilerGenerated]
 		private readonly int <Channels>k__BackingField; //Field offset: 0x0
-		[CompilerGenerated]
 		private readonly int <SamplingRate>k__BackingField; //Field offset: 0x0
-		[CompilerGenerated]
 		private string <Error>k__BackingField; //Field offset: 0x0
 
 		public int Channels
 		{
-			[CompilerGenerated]
 			 get { } //Length: 8
 		}
 
 		public string Error
 		{
-			[CompilerGenerated]
 			 get { } //Length: 8
-			[CompilerGenerated]
 			private set { } //Length: 8
 		}
 
 		public int SamplingRate
 		{
-			[CompilerGenerated]
 			 get { } //Length: 8
 		}
 
@@ -56,25 +48,21 @@ public static class AudioUtil
 
 		protected abstract int Gen(T[] buf, long timeSamples) { }
 
-		[CompilerGenerated]
 		public int get_Channels() { }
 
-		[CompilerGenerated]
 		public string get_Error() { }
 
-		[CompilerGenerated]
 		public int get_SamplingRate() { }
 
 		private void OnTimedEvent(object source, ElapsedEventArgs e) { }
 
-		[CompilerGenerated]
 		private void set_Error(string value) { }
 
 		public void SetCallback(Action<T[]> callback, ObjectFactory<T[], int> bufferFactory, int optimalFrameSize) { }
 
 	}
 
-	public abstract class GeneratorReader`1 : T, IEnumerator<TValue>, T, IEnumerator<TValue>
+	public abstract class GeneratorReader`1 : OpusDecoder<T>, T, OpusDecoder<I>, T
 	{
 		private struct MonoScriptData
 		{
@@ -86,32 +74,25 @@ public static class AudioUtil
 
 		}
 
-		[CompilerGenerated]
 		private readonly int <Channels>k__BackingField; //Field offset: 0x0
-		[CompilerGenerated]
 		private readonly int <SamplingRate>k__BackingField; //Field offset: 0x0
-		[CompilerGenerated]
 		private string <Error>k__BackingField; //Field offset: 0x0
 		private long timeSamples; //Field offset: 0x0
 		private Func<double> clockSec; //Field offset: 0x0
 
 		public int Channels
 		{
-			[CompilerGenerated]
 			 get { } //Length: 8
 		}
 
 		public string Error
 		{
-			[CompilerGenerated]
 			 get { } //Length: 8
-			[CompilerGenerated]
 			private set { } //Length: 8
 		}
 
 		public int SamplingRate
 		{
-			[CompilerGenerated]
 			 get { } //Length: 8
 		}
 
@@ -121,18 +102,14 @@ public static class AudioUtil
 
 		protected abstract int Gen(T[] buf, long timeSamples) { }
 
-		[CompilerGenerated]
 		public int get_Channels() { }
 
-		[CompilerGenerated]
 		public string get_Error() { }
 
-		[CompilerGenerated]
 		public int get_SamplingRate() { }
 
 		public bool Read(T[] buf) { }
 
-		[CompilerGenerated]
 		private void set_Error(string value) { }
 
 	}
@@ -170,9 +147,7 @@ public static class AudioUtil
 
 		public event Action OnDetected
 		{
-			[CompilerGenerated]
 			 add { } //Length: 0
-			[CompilerGenerated]
 			 remove { } //Length: 0
 		}
 
@@ -204,7 +179,6 @@ public static class AudioUtil
 			 set { } //Length: 0
 		}
 
-		[CompilerGenerated]
 		public void add_OnDetected(Action value) { }
 
 		public int get_ActivityDelayMs() { }
@@ -217,7 +191,6 @@ public static class AudioUtil
 
 		public float get_Threshold() { }
 
-		[CompilerGenerated]
 		public void remove_OnDetected(Action value) { }
 
 		public void set_ActivityDelayMs(int value) { }
@@ -228,7 +201,7 @@ public static class AudioUtil
 
 	}
 
-	public abstract class LevelMeter`1 : T, IEnumerator<Action<RenderTargetIdentifier, CommandBuffer>>, T
+	public abstract class LevelMeter`1 : PageInfo<T>, T, Pair<TKey, TValue>
 	{
 		protected float ampSum; //Field offset: 0x0
 		protected float ampPeak; //Field offset: 0x0
@@ -274,7 +247,7 @@ public static class AudioUtil
 
 	}
 
-	public class LevelMeterDummy : IEnumerator<Action<RenderTargetIdentifier, CommandBuffer>>
+	public class LevelMeterDummy : T
 	{
 
 		public float AccumAvgPeakAmp
@@ -322,7 +295,7 @@ public static class AudioUtil
 
 	}
 
-	public class Resampler`1 : IEnumerator<TValue>, T
+	public class Resampler`1 : T, Page<Vertex>
 	{
 		protected T[] frameResampled; //Field offset: 0x0
 		private int channels; //Field offset: 0x0
@@ -383,16 +356,13 @@ public static class AudioUtil
 
 	}
 
-	public abstract class VoiceDetector`1 : T, IEnumerator<IProperty<TContainer>>, T
+	public abstract class VoiceDetector`1 : ParallelForJobStruct<AnimateCrossFadeJob>, T, ParallelForJobStruct<ComputeTerrainMeshJob>
 	{
-		[CompilerGenerated]
 		private bool <On>k__BackingField; //Field offset: 0x0
 		protected float norm; //Field offset: 0x0
 		protected float threshold; //Field offset: 0x0
 		private bool detected; //Field offset: 0x0
-		[CompilerGenerated]
 		private DateTime <DetectedTime>k__BackingField; //Field offset: 0x0
-		[CompilerGenerated]
 		private Action OnDetected; //Field offset: 0x0
 		protected int activityDelay; //Field offset: 0x0
 		protected int autoSilenceCounter; //Field offset: 0x0
@@ -401,9 +371,7 @@ public static class AudioUtil
 
 		public event Action OnDetected
 		{
-			[CompilerGenerated]
 			 add { } //Length: 156
-			[CompilerGenerated]
 			 remove { } //Length: 156
 		}
 
@@ -421,17 +389,13 @@ public static class AudioUtil
 
 		public DateTime DetectedTime
 		{
-			[CompilerGenerated]
 			 get { } //Length: 8
-			[CompilerGenerated]
 			private set { } //Length: 8
 		}
 
 		public bool On
 		{
-			[CompilerGenerated]
 			 get { } //Length: 8
-			[CompilerGenerated]
 			 set { } //Length: 8
 		}
 
@@ -443,7 +407,6 @@ public static class AudioUtil
 
 		internal VoiceDetector`1(int samplingRate, int numChannels) { }
 
-		[CompilerGenerated]
 		public void add_OnDetected(Action value) { }
 
 		public void Dispose() { }
@@ -452,34 +415,29 @@ public static class AudioUtil
 
 		public bool get_Detected() { }
 
-		[CompilerGenerated]
 		public DateTime get_DetectedTime() { }
 
-		[CompilerGenerated]
 		public bool get_On() { }
 
 		public float get_Threshold() { }
 
 		public abstract T[] Process(T[] buf) { }
 
-		[CompilerGenerated]
 		public void remove_OnDetected(Action value) { }
 
 		public void set_ActivityDelayMs(int value) { }
 
 		protected void set_Detected(bool value) { }
 
-		[CompilerGenerated]
 		private void set_DetectedTime(DateTime value) { }
 
-		[CompilerGenerated]
 		public void set_On(bool value) { }
 
 		public void set_Threshold(float value) { }
 
 	}
 
-	public class VoiceDetectorCalibration`1 : IEnumerator<IGrouping<TKey, TElement>>, T
+	public class VoiceDetectorCalibration`1 : T, PanelChangedEventBase<AttachToPanelEvent>
 	{
 		private IVoiceDetector voiceDetector; //Field offset: 0x0
 		private ILevelMeter levelMeter; //Field offset: 0x0
@@ -504,9 +462,8 @@ public static class AudioUtil
 
 	}
 
-	public class VoiceDetectorDummy : IEnumerator<IGrouping<TKey, TElement>>
+	public class VoiceDetectorDummy : T
 	{
-		[CompilerGenerated]
 		private DateTime <DetectedTime>k__BackingField; //Field offset: 0x10
 
 		public event Action OnDetected
@@ -528,9 +485,7 @@ public static class AudioUtil
 
 		public DateTime DetectedTime
 		{
-			[CompilerGenerated]
 			 get { } //Length: 8
-			[CompilerGenerated]
 			private set { } //Length: 8
 		}
 
@@ -554,7 +509,6 @@ public static class AudioUtil
 
 		public bool get_Detected() { }
 
-		[CompilerGenerated]
 		public DateTime get_DetectedTime() { }
 
 		public bool get_On() { }
@@ -565,7 +519,6 @@ public static class AudioUtil
 
 		public void set_ActivityDelayMs(int value) { }
 
-		[CompilerGenerated]
 		private void set_DetectedTime(DateTime value) { }
 
 		public void set_On(bool value) { }
@@ -594,14 +547,11 @@ public static class AudioUtil
 
 	public class WaveformAudioPusher`1
 	{
-		[CompilerGenerated]
 		private T[] <Waveform>k__BackingField; //Field offset: 0x0
 
 		public T[] Waveform
 		{
-			[CompilerGenerated]
 			private get { } //Length: 8
-			[CompilerGenerated]
 			 set { } //Length: 8
 		}
 
@@ -609,24 +559,19 @@ public static class AudioUtil
 
 		protected override int Gen(T[] buf, long timeSamples) { }
 
-		[CompilerGenerated]
 		private T[] get_Waveform() { }
 
-		[CompilerGenerated]
 		public void set_Waveform(T[] value) { }
 
 	}
 
 	public class WaveformAudioReader`1
 	{
-		[CompilerGenerated]
 		private T[] <Waveform>k__BackingField; //Field offset: 0x0
 
 		public T[] Waveform
 		{
-			[CompilerGenerated]
 			private get { } //Length: 8
-			[CompilerGenerated]
 			 set { } //Length: 8
 		}
 
@@ -634,10 +579,8 @@ public static class AudioUtil
 
 		protected override int Gen(T[] buf, long timeSamples) { }
 
-		[CompilerGenerated]
 		private T[] get_Waveform() { }
 
-		[CompilerGenerated]
 		public void set_Waveform(T[] value) { }
 
 	}

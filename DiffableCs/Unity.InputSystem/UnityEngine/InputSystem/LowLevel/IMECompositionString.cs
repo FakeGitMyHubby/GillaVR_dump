@@ -1,17 +1,14 @@
 namespace UnityEngine.InputSystem.LowLevel;
 
-[DefaultMember("Item")]
-public struct IMECompositionString : <>c__3<T>, T
+public struct IMECompositionString : T, IIndexedCollectionPropertyBagEnumerator<List<TKey>>
 {
-	[CompilerGenerated]
-	[UnsafeValueType]
 	public struct <stateData>e__FixedBuffer
 	{
 		public byte FixedElementField; //Field offset: 0x0
 
 	}
 
-	internal struct Enumerator : T, <>c__2<T>, T
+	internal struct Enumerator : IIndexedCollectionPropertyBagEnumerator<TKey>, T, IIndexedCollectionPropertyBagEnumerator<TList>
 	{
 		private IMECompositionString m_CompositionString; //Field offset: 0x0
 		private char m_CurrentCharacter; //Field offset: 0x84
@@ -42,7 +39,6 @@ public struct IMECompositionString : <>c__3<T>, T
 	}
 
 	private int size; //Field offset: 0x0
-	[FixedBuffer(typeof(char), 64)]
 	private <buffer>e__FixedBuffer buffer; //Field offset: 0x4
 
 	public int Count

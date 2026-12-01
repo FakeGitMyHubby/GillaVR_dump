@@ -1,6 +1,6 @@
 namespace Liv.NGFX;
 
-public class Context : T
+public class Context : List<string>
 {
 	private nint m_context; //Field offset: 0x10
 	private bool m_valid; //Field offset: 0x18

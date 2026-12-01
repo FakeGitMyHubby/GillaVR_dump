@@ -1,9 +1,7 @@
 namespace Fusion;
 
-[IsReadOnly]
 public struct NetworkSpawnOp
 {
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass5_1
 	{
 		public SynchronizationContext capturedContext; //Field offset: 0x10
@@ -19,26 +17,20 @@ public struct NetworkSpawnOp
 	{
 		public NetworkSpawnStatus Status; //Field offset: 0x10
 		public NetworkObject Object; //Field offset: 0x18
-		[CompilerGenerated]
-		[DebuggerBrowsable(0)]
 		private Action Completed; //Field offset: 0x20
 
 		public event Action Completed
 		{
-			[CompilerGenerated]
 			 add { } //Length: 156
-			[CompilerGenerated]
 			 remove { } //Length: 156
 		}
 
 		public AsyncOpData() { }
 
-		[CompilerGenerated]
 		public void add_Completed(Action value) { }
 
 		public void Complete(in NetworkSpawnOp op) { }
 
-		[CompilerGenerated]
 		public void remove_Completed(Action value) { }
 
 	}

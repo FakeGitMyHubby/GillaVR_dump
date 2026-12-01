@@ -1,6 +1,5 @@
 namespace UnityEngine.Rendering;
 
-[UsedByNativeCode]
 internal struct GPUDrivenMeshData
 {
 	public int subMeshCount; //Field offset: 0x0

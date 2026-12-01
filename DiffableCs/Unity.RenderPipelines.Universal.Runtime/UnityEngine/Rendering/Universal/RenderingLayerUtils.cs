@@ -10,7 +10,6 @@ internal static class RenderingLayerUtils
 
 	private class ScreenSpaceShadowsPostPass : ScriptableRenderPass
 	{
-		[CompilerGenerated]
 		private sealed class <>c
 		{
 			public static readonly <>c <>9; //Field offset: 0x0

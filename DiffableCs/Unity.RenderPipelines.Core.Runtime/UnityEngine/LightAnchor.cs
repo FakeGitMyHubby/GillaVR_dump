@@ -1,8 +1,5 @@
 namespace UnityEngine;
 
-[AddComponentMenu("Rendering/Light Anchor")]
-[DisallowMultipleComponent]
-[ExecuteInEditMode]
 public class LightAnchor : MonoBehaviour
 {
 	private struct MonoScriptData
@@ -24,20 +21,12 @@ public class LightAnchor : MonoBehaviour
 	private const float k_ArcRadius = null; //Field offset: 0x0
 	private const float k_AxisLength = null; //Field offset: 0x0
 	internal const float k_MaxDistance = null; //Field offset: 0x0
-	[Min(0)]
-	[SerializeField]
 	private float m_Distance; //Field offset: 0x20
-	[SerializeField]
 	private UpDirection m_FrameSpace; //Field offset: 0x24
-	[SerializeField]
 	private Transform m_AnchorPositionOverride; //Field offset: 0x28
-	[SerializeField]
 	private Vector3 m_AnchorPositionOffset; //Field offset: 0x30
-	[SerializeField]
 	private float m_Yaw; //Field offset: 0x3C
-	[SerializeField]
 	private float m_Pitch; //Field offset: 0x40
-	[SerializeField]
 	private float m_Roll; //Field offset: 0x44
 
 	public Vector3 anchorPosition

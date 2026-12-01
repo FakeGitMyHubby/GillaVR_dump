@@ -6,26 +6,18 @@ public struct Flip
 	public static Flip Vertical; //Field offset: 0x2
 	public static Flip Horizontal; //Field offset: 0x4
 	public static Flip Both; //Field offset: 0x6
-	[CompilerGenerated]
 	private bool <IsVertical>k__BackingField; //Field offset: 0x0
-	[CompilerGenerated]
 	private bool <IsHorizontal>k__BackingField; //Field offset: 0x1
 
 	public bool IsHorizontal
 	{
-		[CompilerGenerated]
-		[IsReadOnly]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		private set { } //Length: 8
 	}
 
 	public bool IsVertical
 	{
-		[CompilerGenerated]
-		[IsReadOnly]
 		 get { } //Length: 8
-		[CompilerGenerated]
 		private set { } //Length: 8
 	}
 
@@ -33,12 +25,8 @@ public struct Flip
 
 	public override bool Equals(object obj) { }
 
-	[CompilerGenerated]
-	[IsReadOnly]
 	public bool get_IsHorizontal() { }
 
-	[CompilerGenerated]
-	[IsReadOnly]
 	public bool get_IsVertical() { }
 
 	public override int GetHashCode() { }
@@ -49,10 +37,8 @@ public struct Flip
 
 	public static Flip op_Multiply(Flip f1, Flip f2) { }
 
-	[CompilerGenerated]
 	private void set_IsHorizontal(bool value) { }
 
-	[CompilerGenerated]
 	private void set_IsVertical(bool value) { }
 
 }

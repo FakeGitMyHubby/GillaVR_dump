@@ -1,7 +1,6 @@
 namespace System.Data;
 
-[DefaultMember("Item")]
-internal abstract class RBTree`1 : T
+internal abstract class RBTree`1 : LifecycleScopeWithContext<TScope>
 {
 	private struct Node
 	{
@@ -11,8 +10,8 @@ internal abstract class RBTree`1 : T
 		internal int _parentId; //Field offset: 0x0
 		internal int _nextId; //Field offset: 0x0
 		internal int _subTreeSize; //Field offset: 0x0
-		internal K _keyOfNode; //Field offset: 0x0
-		internal NodeColor<K> _nodeColor; //Field offset: 0x0
+		internal T4 _keyOfNode; //Field offset: 0x0
+		internal NodeColor<T4> _nodeColor; //Field offset: 0x0
 
 	}
 
@@ -22,7 +21,6 @@ internal abstract class RBTree`1 : T
 		black = null,
 	}
 
-	[IsReadOnly]
 	private struct NodePath
 	{
 		internal readonly int _nodeID; //Field offset: 0x0
@@ -32,7 +30,6 @@ internal abstract class RBTree`1 : T
 
 	}
 
-	[IsReadOnly]
 	private struct ReservedWords
 	{
 		internal readonly string _word; //Field offset: 0x0

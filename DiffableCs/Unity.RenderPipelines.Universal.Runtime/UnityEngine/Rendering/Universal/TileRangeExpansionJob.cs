@@ -1,11 +1,8 @@
 namespace UnityEngine.Rendering.Universal;
 
-[BurstCompile(FloatMode = 3, DisableSafetyChecks = True, OptimizeFor = 1)]
-internal struct TileRangeExpansionJob : AlignOfHelper<XrPosef>
+internal struct TileRangeExpansionJob : T
 {
-	[ReadOnly]
 	public NativeArray<InclusiveRange> tileRanges; //Field offset: 0x0
-	[NativeDisableParallelForRestriction]
 	public NativeArray<uint> tileMasks; //Field offset: 0x10
 	public int rangesPerItem; //Field offset: 0x20
 	public int itemsPerTile; //Field offset: 0x24

@@ -58,7 +58,6 @@ internal class UnityTlsProvider : MobileTlsProvider
 
 	internal override bool ValidateCertificate(ChainValidationHelper validator, string targetHost, bool serverMode, X509CertificateCollection certificates, bool wantsChain, ref X509Chain chain, ref SslPolicyErrors errors, ref int status11) { }
 
-	[MonoPInvokeCallback(typeof(unitytls_x509verify_callback))]
 	private static unitytls_x509verify_result x509verify_callback(void* userData, unitytls_x509_ref cert, unitytls_x509verify_result result, unitytls_errorstate* errorState) { }
 
 }

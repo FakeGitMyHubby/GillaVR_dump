@@ -1,6 +1,5 @@
 namespace System.Xml.Schema;
 
-[Flags]
 public enum XmlSchemaDerivationMethod : int
 {
 	Empty = null,

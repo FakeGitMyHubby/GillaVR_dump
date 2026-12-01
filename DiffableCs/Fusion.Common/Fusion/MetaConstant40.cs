@@ -1,7 +1,6 @@
 namespace Fusion;
 
-[IsReadOnly]
-public struct MetaConstant40 : T
+public struct MetaConstant40 : NativeList<T>
 {
 
 	public int ExpectedSize

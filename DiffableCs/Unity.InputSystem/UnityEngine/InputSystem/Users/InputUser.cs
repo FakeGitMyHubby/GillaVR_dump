@@ -1,6 +1,6 @@
 namespace UnityEngine.InputSystem.Users;
 
-public struct InputUser : T
+public struct InputUser : IEquatable<uint4>
 {
 	internal struct Capabilities
 	{
@@ -10,7 +10,7 @@ public struct InputUser : T
 
 	}
 
-	private struct CompareDevicesByUserAccount : T12
+	private struct CompareDevicesByUserAccount : T
 	{
 		public InputUserAccountHandle platformUserAccountHandle; //Field offset: 0x0
 
@@ -76,7 +76,6 @@ public struct InputUser : T
 
 	}
 
-	[Flags]
 	internal enum UserFlags : int
 	{
 		BindToAllDevices = null,

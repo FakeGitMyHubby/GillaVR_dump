@@ -9,7 +9,6 @@ public abstract class XmlSchemaExternal : XmlSchemaObject
 	private XmlAttribute[] moreAttributes; //Field offset: 0x58
 	private Compositor compositor; //Field offset: 0x60
 
-	[XmlIgnore]
 	internal Uri BaseUri
 	{
 		 get { } //Length: 8
@@ -22,28 +21,24 @@ public abstract class XmlSchemaExternal : XmlSchemaObject
 		 set { } //Length: 8
 	}
 
-	[XmlAttribute("id", DataType = "ID")]
 	public string Id
 	{
 		 get { } //Length: 8
 		 set { } //Length: 8
 	}
 
-	[XmlIgnore]
 	internal override string IdAttribute
 	{
 		 get { } //Length: 8
 		 set { } //Length: 8
 	}
 
-	[XmlIgnore]
 	public XmlSchema Schema
 	{
 		 get { } //Length: 8
 		 set { } //Length: 8
 	}
 
-	[XmlAttribute("schemaLocation", DataType = "anyURI")]
 	public string SchemaLocation
 	{
 		 get { } //Length: 8

@@ -1,6 +1,6 @@
 namespace Photon.Voice;
 
-public class AudioOutDummy`1 : IEnumerator<IProperty<TDictionary>>
+public class AudioOutDummy`1 : T
 {
 
 	public bool IsPlaying

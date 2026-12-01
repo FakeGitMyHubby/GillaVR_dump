@@ -6,20 +6,17 @@ public class XmlSchemaGroupRef : XmlSchemaParticle
 	private XmlSchemaGroupBase particle; //Field offset: 0x80
 	private XmlSchemaGroup refined; //Field offset: 0x88
 
-	[XmlIgnore]
 	public XmlSchemaGroupBase Particle
 	{
 		 get { } //Length: 8
 	}
 
-	[XmlIgnore]
 	internal XmlSchemaGroup Redefined
 	{
 		 get { } //Length: 8
 		 set { } //Length: 8
 	}
 
-	[XmlAttribute("ref")]
 	public XmlQualifiedName RefName
 	{
 		 get { } //Length: 8

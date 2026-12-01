@@ -1,16 +1,16 @@
 namespace Liv.Lck;
 
-internal class LckEventForwarder`2 : IComparable<decimal>
+internal class LckEventForwarder`2 : T
 {
 	private readonly ILckEventBus _eventBus; //Field offset: 0x0
-	private readonly Func<TEvent, TResult> _selector; //Field offset: 0x0
-	private readonly Action<TResult> _forwardingAction; //Field offset: 0x0
+	private readonly Func<TResult, TEvent> _selector; //Field offset: 0x0
+	private readonly Action<TEvent> _forwardingAction; //Field offset: 0x0
 
-	internal LckEventForwarder`2(ILckEventBus eventBus, Func<TEvent, TResult> selector, Action<TResult> forwardingAction) { }
+	internal LckEventForwarder`2(ILckEventBus eventBus, Func<TResult, TEvent> selector, Action<TEvent> forwardingAction) { }
 
 	public void Dispose() { }
 
-	private void OnEventReceived(TEvent evt) { }
+	private void OnEventReceived(TResult evt) { }
 
 }
 

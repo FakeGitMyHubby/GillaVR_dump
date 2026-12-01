@@ -1,6 +1,5 @@
 namespace UnityEngine.Rendering.RenderGraphModule.NativeRenderPassCompiler;
 
-[IsReadOnly]
 internal struct Name
 {
 	public readonly string name; //Field offset: 0x0

@@ -1,6 +1,6 @@
 namespace System.Net;
 
-public abstract class WebResponse : MarshalByRefObject, T4, T
+public abstract class WebResponse : MarshalByRefObject, T, IEquatable<T>
 {
 	private bool m_IsCacheFresh; //Field offset: 0x18
 	private bool m_IsFromCache; //Field offset: 0x19

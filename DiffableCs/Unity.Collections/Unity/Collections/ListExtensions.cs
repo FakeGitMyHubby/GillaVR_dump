@@ -1,22 +1,16 @@
 namespace Unity.Collections;
 
-[Extension]
 public static class ListExtensions
 {
 
-	[Extension]
 	public static void RemoveAtSwapBack(List<T> list, int index) { }
 
-	[Extension]
-	public static bool RemoveSwapBack(List<T> list, T value) { }
+	public static bool RemoveSwapBack(List<T2> list, T2 value) { }
 
-	[Extension]
-	public static bool RemoveSwapBack(List<T> list, Predicate<T> matcher) { }
+	public static bool RemoveSwapBack(List<T1> list, Predicate<T1> matcher) { }
 
-	[Extension]
 	public static NativeArray<T> ToNativeArray(List<T> list, AllocatorHandle allocator) { }
 
-	[Extension]
 	public static NativeList<T> ToNativeList(List<T> list, AllocatorHandle allocator) { }
 
 }

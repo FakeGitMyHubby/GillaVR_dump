@@ -1,6 +1,6 @@
 namespace Unity.Properties;
 
-public interface IProperty`1 : T, IEnumerator<Hit>
+public interface IProperty`1 : PlayFabRequestEvent<DeletePSNRequest>, T
 {
 
 }

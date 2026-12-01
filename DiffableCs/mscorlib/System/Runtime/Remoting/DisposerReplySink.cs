@@ -1,6 +1,6 @@
 namespace System.Runtime.Remoting;
 
-internal class DisposerReplySink : T1
+internal class DisposerReplySink : IDictionary<TKey, TValue>
 {
 	private IMessageSink _next; //Field offset: 0x10
 	private IDisposable _disposable; //Field offset: 0x18

@@ -20,9 +20,9 @@ public class ConstantBuffer
 
 	public static void Push(BaseCommandBuffer cmd, in CBType data, Material mat, int shaderId) { }
 
-	public static void PushGlobal(CommandBuffer cmd, in CBType data, int shaderId) { }
+	public static void PushGlobal(CommandBuffer cmd, in T data, int shaderId) { }
 
-	public static void PushGlobal(BaseCommandBuffer cmd, in CBType data, int shaderId) { }
+	public static void PushGlobal(BaseCommandBuffer cmd, in TType data, int shaderId) { }
 
 	public static void PushGlobal(in CBType data, int shaderId) { }
 

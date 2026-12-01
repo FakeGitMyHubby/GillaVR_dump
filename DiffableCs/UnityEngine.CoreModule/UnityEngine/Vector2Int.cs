@@ -1,10 +1,6 @@
 namespace UnityEngine;
 
-[DefaultMember("Item")]
-[Il2CppEagerStaticClassConstruction]
-[NativeHeader("Runtime/Math/Vector2Int.h")]
-[UsedByNativeCode]
-public struct Vector2Int : T, Action<Object[], nint, nint, int, int, Action<TypeDispatchData>>
+public struct Vector2Int : JobStruct<NativeStreamDisposeJob>, T
 {
 	private static readonly Vector2Int s_Zero; //Field offset: 0x0
 	private static readonly Vector2Int s_One; //Field offset: 0x8
@@ -17,7 +13,6 @@ public struct Vector2Int : T, Action<Object[], nint, nint, int, int, Action<Type
 
 	public float magnitude
 	{
-		[IsReadOnly]
 		 get { } //Length: 104
 	}
 
@@ -28,14 +23,12 @@ public struct Vector2Int : T, Action<Object[], nint, nint, int, int, Action<Type
 
 	public int x
 	{
-		[IsReadOnly]
 		 get { } //Length: 8
 		 set { } //Length: 8
 	}
 
 	public int y
 	{
-		[IsReadOnly]
 		 get { } //Length: 8
 		 set { } //Length: 8
 	}
@@ -49,31 +42,24 @@ public struct Vector2Int : T, Action<Object[], nint, nint, int, int, Action<Type
 
 	public Vector2Int(int x, int y) { }
 
-	[IsReadOnly]
 	public bool Equals(in Vector2Int other) { }
 
-	[IsReadOnly]
 	public bool Equals(Vector2Int other) { }
 
-	[IsReadOnly]
 	public override bool Equals(object other) { }
 
 	public static Vector2Int FloorToInt(Vector2 v) { }
 
-	[IsReadOnly]
 	public float get_magnitude() { }
 
 	public static Vector2Int get_one() { }
 
-	[IsReadOnly]
 	public int get_x() { }
 
-	[IsReadOnly]
 	public int get_y() { }
 
 	public static Vector2Int get_zero() { }
 
-	[IsReadOnly]
 	public override int GetHashCode() { }
 
 	public static Vector2Int Max(Vector2Int lhs, Vector2Int rhs) { }
@@ -96,10 +82,8 @@ public struct Vector2Int : T, Action<Object[], nint, nint, int, int, Action<Type
 
 	public void set_y(int value) { }
 
-	[IsReadOnly]
 	public override string ToString() { }
 
-	[IsReadOnly]
 	public string ToString(string format, IFormatProvider formatProvider) { }
 
 }

@@ -3,7 +3,6 @@ namespace System.Xml.Schema;
 public abstract class XmlSchemaGroupBase : XmlSchemaParticle
 {
 
-	[XmlIgnore]
 	public abstract XmlSchemaObjectCollection Items
 	{
 		 get { } //Length: 0

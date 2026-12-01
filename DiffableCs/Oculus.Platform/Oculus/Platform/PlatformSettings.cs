@@ -3,13 +3,9 @@ namespace Oculus.Platform;
 public sealed class PlatformSettings : ScriptableObject
 {
 	private static PlatformSettings instance; //Field offset: 0x0
-	[SerializeField]
 	private string ovrAppID; //Field offset: 0x18
-	[SerializeField]
 	private string ovrMobileAppID; //Field offset: 0x20
-	[SerializeField]
 	private bool ovrUseMobileAppIDInEditor; //Field offset: 0x28
-	[SerializeField]
 	private bool ovrUseStandalonePlatform; //Field offset: 0x29
 
 	public static string AppID

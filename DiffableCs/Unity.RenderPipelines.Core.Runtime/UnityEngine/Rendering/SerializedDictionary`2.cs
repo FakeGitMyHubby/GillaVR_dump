@@ -1,7 +1,5 @@
 namespace UnityEngine.Rendering;
 
-[DebuggerDisplay("Count = {Count}")]
-[DebuggerTypeProxy(typeof(SerializedDictionaryDebugView`2))]
 public class SerializedDictionary`2
 {
 

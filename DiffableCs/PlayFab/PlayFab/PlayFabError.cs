@@ -2,7 +2,6 @@ namespace PlayFab;
 
 public class PlayFabError
 {
-	[ThreadStatic]
 	private static StringBuilder _tempSb; //Field offset: 0x80000000
 	public string ApiEndpoint; //Field offset: 0x10
 	public int HttpCode; //Field offset: 0x18

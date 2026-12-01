@@ -1,11 +1,7 @@
 namespace Newtonsoft.Json;
 
-[Nullable(0)]
-[NullableContext(1)]
 public static class JsonConvert
 {
-	[CompilerGenerated]
-	[Nullable(new IL2CPP_TYPE_U1[] {2, 1})]
 	private static Func<JsonSerializerSettings> <DefaultSettings>k__BackingField; //Field offset: 0x0
 	public static readonly string True; //Field offset: 0x8
 	public static readonly string False; //Field offset: 0x10
@@ -15,69 +11,48 @@ public static class JsonConvert
 	public static readonly string NegativeInfinity; //Field offset: 0x30
 	public static readonly string NaN; //Field offset: 0x38
 
-	[Nullable(new IL2CPP_TYPE_U1[] {2, 1})]
 	public static Func<JsonSerializerSettings> DefaultSettings
 	{
-		[CompilerGenerated]
 		 get { } //Length: 88
-		[CompilerGenerated]
 		 set { } //Length: 104
 	}
 
 	private static JsonConvert() { }
 
-	[DebuggerStepThrough]
 	public static T DeserializeAnonymousType(string value, T anonymousTypeObject) { }
 
-	[DebuggerStepThrough]
 	public static T DeserializeAnonymousType(string value, T anonymousTypeObject, JsonSerializerSettings settings) { }
 
-	[DebuggerStepThrough]
 	public static object DeserializeObject(string value) { }
 
-	[DebuggerStepThrough]
 	public static object DeserializeObject(string value, JsonSerializerSettings settings) { }
 
-	[DebuggerStepThrough]
 	public static object DeserializeObject(string value, Type type) { }
 
-	[DebuggerStepThrough]
-	[NullableContext(2)]
 	public static T DeserializeObject(string value) { }
 
-	[DebuggerStepThrough]
 	public static T DeserializeObject(string value, JsonConverter[] converters) { }
 
-	[DebuggerStepThrough]
 	public static object DeserializeObject(string value, Type type, JsonConverter[] converters) { }
 
-	[DebuggerStepThrough]
-	[NullableContext(2)]
 	public static T DeserializeObject(string value, JsonSerializerSettings settings) { }
 
-	[NullableContext(2)]
 	public static object DeserializeObject(string value, Type type, JsonSerializerSettings settings) { }
 
 	public static XmlDocument DeserializeXmlNode(string value) { }
 
-	[NullableContext(2)]
 	public static XmlDocument DeserializeXmlNode(string value, string deserializeRootElementName) { }
 
-	[NullableContext(2)]
 	public static XmlDocument DeserializeXmlNode(string value, string deserializeRootElementName, bool writeArrayAttribute) { }
 
-	[NullableContext(2)]
 	public static XmlDocument DeserializeXmlNode(string value, string deserializeRootElementName, bool writeArrayAttribute, bool encodeSpecialCharacters) { }
 
 	public static XDocument DeserializeXNode(string value) { }
 
-	[NullableContext(2)]
 	public static XDocument DeserializeXNode(string value, string deserializeRootElementName) { }
 
-	[NullableContext(2)]
 	public static XDocument DeserializeXNode(string value, string deserializeRootElementName, bool writeArrayAttribute) { }
 
-	[NullableContext(2)]
 	public static XDocument DeserializeXNode(string value, string deserializeRootElementName, bool writeArrayAttribute, bool encodeSpecialCharacters) { }
 
 	private static string EnsureDecimalPlace(string text) { }
@@ -86,40 +61,26 @@ public static class JsonConvert
 
 	private static string EnsureFloatFormat(double value, string text, FloatFormatHandling floatFormatHandling, char quoteChar, bool nullable) { }
 
-	[CompilerGenerated]
 	public static Func<JsonSerializerSettings> get_DefaultSettings() { }
 
-	[DebuggerStepThrough]
 	public static void PopulateObject(string value, object target) { }
 
 	public static void PopulateObject(string value, object target, JsonSerializerSettings settings) { }
 
-	[DebuggerStepThrough]
 	public static string SerializeObject(object value) { }
 
-	[DebuggerStepThrough]
 	public static string SerializeObject(object value, Formatting formatting, JsonConverter[] converters) { }
 
-	[DebuggerStepThrough]
 	public static string SerializeObject(object value, JsonConverter[] converters) { }
 
-	[DebuggerStepThrough]
 	public static string SerializeObject(object value, Formatting formatting) { }
 
-	[DebuggerStepThrough]
-	[NullableContext(2)]
 	public static string SerializeObject(object value, Formatting formatting, JsonSerializerSettings settings) { }
 
-	[DebuggerStepThrough]
-	[NullableContext(2)]
 	public static string SerializeObject(object value, Type type, Formatting formatting, JsonSerializerSettings settings) { }
 
-	[DebuggerStepThrough]
-	[NullableContext(2)]
 	public static string SerializeObject(object value, JsonSerializerSettings settings) { }
 
-	[DebuggerStepThrough]
-	[NullableContext(2)]
 	public static string SerializeObject(object value, Type type, JsonSerializerSettings settings) { }
 
 	private static string SerializeObjectInternal(object value, Type type, JsonSerializer jsonSerializer) { }
@@ -136,7 +97,6 @@ public static class JsonConvert
 
 	public static string SerializeXNode(XObject node, Formatting formatting, bool omitRootObject) { }
 
-	[CompilerGenerated]
 	public static void set_DefaultSettings(Func<JsonSerializerSettings> value) { }
 
 	public static string ToString(Enum value) { }
@@ -159,13 +119,10 @@ public static class JsonConvert
 
 	public static string ToString(short value) { }
 
-	[CLSCompliant(False)]
 	public static string ToString(ulong value) { }
 
-	[CLSCompliant(False)]
 	public static string ToString(uint value) { }
 
-	[CLSCompliant(False)]
 	public static string ToString(sbyte value) { }
 
 	public static string ToString(decimal value) { }
@@ -198,7 +155,6 @@ public static class JsonConvert
 
 	public static string ToString(long value) { }
 
-	[CLSCompliant(False)]
 	public static string ToString(ushort value) { }
 
 	public static string ToString(object value) { }

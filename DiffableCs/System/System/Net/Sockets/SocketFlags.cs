@@ -1,6 +1,5 @@
 namespace System.Net.Sockets;
 
-[Flags]
 public enum SocketFlags : int
 {
 	None = null,

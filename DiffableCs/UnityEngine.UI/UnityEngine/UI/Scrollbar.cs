@@ -1,10 +1,6 @@
 namespace UnityEngine.UI;
 
-[AddComponentMenu("UI (Canvas)/Scrollbar", 36)]
-[ExecuteAlways]
-[RequireComponent(typeof(RectTransform))]
-[UGUIHelpURL("Scrollbar")]
-public class Scrollbar : Selectable, IEnumerable<T>, T, IEnumerable<T>, T, IEnumerable<TKey>
+public class Scrollbar : Selectable, T, Message<LinkedAccountList>, T, Message<LivestreamingStartResult>, T
 {
 	private enum Axis : int
 	{
@@ -34,21 +30,11 @@ public class Scrollbar : Selectable, IEnumerable<T>, T, IEnumerable<T>, T, IEnum
 
 	}
 
-	[SerializeField]
 	private RectTransform m_HandleRect; //Field offset: 0x100
-	[SerializeField]
 	private Direction m_Direction; //Field offset: 0x108
-	[Range(0, 1)]
-	[SerializeField]
 	private float m_Value; //Field offset: 0x10C
-	[Range(0, 1)]
-	[SerializeField]
 	private float m_Size; //Field offset: 0x110
-	[Range(0, 11)]
-	[SerializeField]
 	private int m_NumberOfSteps; //Field offset: 0x114
-	[SerializeField]
-	[Space(6)]
 	private ScrollEvent m_OnValueChanged; //Field offset: 0x118
 	private RectTransform m_ContainerRect; //Field offset: 0x120
 	private Vector2 m_Offset; //Field offset: 0x128
@@ -112,7 +98,6 @@ public class Scrollbar : Selectable, IEnumerable<T>, T, IEnumerable<T>, T, IEnum
 
 	protected IEnumerator ClickRepeat(PointerEventData eventData) { }
 
-	[IteratorStateMachine(typeof(<ClickRepeat>d__59))]
 	protected IEnumerator ClickRepeat(Vector2 screenPosition, Camera camera) { }
 
 	private void DoUpdateDrag(Vector2 handleCorner, float remainingSize) { }

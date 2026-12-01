@@ -1,7 +1,5 @@
 namespace System.Threading;
 
-[ComVisible(False)]
-[DebuggerDisplay("Current Count = {m_currentCount}")]
 public class SemaphoreSlim : T
 {
 	private sealed class TaskNode : T
@@ -72,7 +70,6 @@ public class SemaphoreSlim : T
 
 	private bool WaitUntilCountOrTimeout(int millisecondsTimeout, uint startTime, CancellationToken cancellationToken) { }
 
-	[AsyncStateMachine(typeof(<WaitUntilCountOrTimeoutAsync>d__32))]
 	private Task<bool> WaitUntilCountOrTimeoutAsync(TaskNode asyncWaiter, int millisecondsTimeout, CancellationToken cancellationToken) { }
 
 }

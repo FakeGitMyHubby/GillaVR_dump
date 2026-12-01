@@ -1,6 +1,5 @@
 namespace UnityEngine.XR.OpenXR.NativeTypes;
 
-[Flags]
 public enum XrSwapchainUsageFlags : ulong
 {
 	XR_SWAPCHAIN_USAGE_COLOR_ATTACHMENT_BIT = null,

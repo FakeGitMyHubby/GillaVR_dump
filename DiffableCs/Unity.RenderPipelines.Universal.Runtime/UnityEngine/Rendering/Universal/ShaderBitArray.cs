@@ -1,6 +1,5 @@
 namespace UnityEngine.Rendering.Universal;
 
-[DefaultMember("Item")]
 internal struct ShaderBitArray
 {
 	private const int k_BitsPerElement = null; //Field offset: 0x0

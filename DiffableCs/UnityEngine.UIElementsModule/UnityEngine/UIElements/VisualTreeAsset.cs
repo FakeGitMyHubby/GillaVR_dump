@@ -1,9 +1,7 @@
 namespace UnityEngine.UIElements;
 
-[HelpURL("UIE-VisualTree-landing")]
 public class VisualTreeAsset : ScriptableObject
 {
-	[CompilerGenerated]
 	private sealed class <>c__DisplayClass80_0
 	{
 		public VisualElementAsset childVea; //Field offset: 0x10
@@ -14,15 +12,13 @@ public class VisualTreeAsset : ScriptableObject
 
 	}
 
-	[CompilerGenerated]
 	private struct <>c__DisplayClass91_0
 	{
 		public VisualElementAsset asset; //Field offset: 0x0
 
 	}
 
-	[CompilerGenerated]
-	private sealed class <DepthFirstTraversal>d__99 : T, TValue, T, V, T
+	private sealed class <DepthFirstTraversal>d__99 : T, IEnumerator<IProperty<TContainer>>, T, IEnumerator<IProperty<TContainer>>, T
 	{
 		private int <>1__state; //Field offset: 0x10
 		private UxmlAsset <>2__current; //Field offset: 0x18
@@ -35,45 +31,35 @@ public class VisualTreeAsset : ScriptableObject
 
 		private UxmlAsset System.Collections.Generic.IEnumerator<UnityEngine.UIElements.UxmlAsset>.Current
 		{
-			[DebuggerHidden]
 			 get { } //Length: 8
 		}
 
 		private object System.Collections.IEnumerator.Current
 		{
-			[DebuggerHidden]
 			 get { } //Length: 8
 		}
 
-		[DebuggerHidden]
 		public <DepthFirstTraversal>d__99(int <>1__state) { }
 
 		private void <>m__Finally1() { }
 
 		private bool MoveNext() { }
 
-		[DebuggerHidden]
 		private IEnumerator<UxmlAsset> System.Collections.Generic.IEnumerable<UnityEngine.UIElements.UxmlAsset>.GetEnumerator() { }
 
-		[DebuggerHidden]
 		private UxmlAsset System.Collections.Generic.IEnumerator<UnityEngine.UIElements.UxmlAsset>.get_Current() { }
 
-		[DebuggerHidden]
 		private IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
 
-		[DebuggerHidden]
 		private object System.Collections.IEnumerator.get_Current() { }
 
-		[DebuggerHidden]
 		private void System.Collections.IEnumerator.Reset() { }
 
-		[DebuggerHidden]
 		private void System.IDisposable.Dispose() { }
 
 	}
 
-	[CompilerGenerated]
-	private sealed class <DepthFirstTraversalOfType>d__98`1 : V, T, V, T, TElement
+	private sealed class <DepthFirstTraversalOfType>d__98`1 : IEnumerator<IProperty<TSet>>, T, IEnumerator<IProperty<KeyValuePair<TKey, TValue>>>, T, IEnumerator<KVPair<TKey, TValue>>
 	{
 		private int <>1__state; //Field offset: 0x0
 		private T <>2__current; //Field offset: 0x0
@@ -83,45 +69,35 @@ public class VisualTreeAsset : ScriptableObject
 
 		private T System.Collections.Generic.IEnumerator<T>.Current
 		{
-			[DebuggerHidden]
 			 get { } //Length: 8
 		}
 
 		private object System.Collections.IEnumerator.Current
 		{
-			[DebuggerHidden]
 			 get { } //Length: 8
 		}
 
-		[DebuggerHidden]
 		public <DepthFirstTraversalOfType>d__98`1(int <>1__state) { }
 
 		private void <>m__Finally1() { }
 
 		private bool MoveNext() { }
 
-		[DebuggerHidden]
 		private IEnumerator<T> System.Collections.Generic.IEnumerable<T>.GetEnumerator() { }
 
-		[DebuggerHidden]
 		private T System.Collections.Generic.IEnumerator<T>.get_Current() { }
 
-		[DebuggerHidden]
 		private IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
 
-		[DebuggerHidden]
 		private object System.Collections.IEnumerator.get_Current() { }
 
-		[DebuggerHidden]
 		private void System.Collections.IEnumerator.Reset() { }
 
-		[DebuggerHidden]
 		private void System.IDisposable.Dispose() { }
 
 	}
 
-	[CompilerGenerated]
-	private sealed class <get_stylesheets>d__50 : T, T2, T, T2, T
+	private sealed class <get_stylesheets>d__50 : T, IEnumerator<KVPair<TKey, TValue>>, T, IEnumerator<KdTreeNode<TKey, TValue>>, T
 	{
 		private int <>1__state; //Field offset: 0x10
 		private StyleSheet <>2__current; //Field offset: 0x18
@@ -137,17 +113,14 @@ public class VisualTreeAsset : ScriptableObject
 
 		private StyleSheet System.Collections.Generic.IEnumerator<UnityEngine.UIElements.StyleSheet>.Current
 		{
-			[DebuggerHidden]
 			 get { } //Length: 8
 		}
 
 		private object System.Collections.IEnumerator.Current
 		{
-			[DebuggerHidden]
 			 get { } //Length: 8
 		}
 
-		[DebuggerHidden]
 		public <get_stylesheets>d__50(int <>1__state) { }
 
 		private void <>m__Finally1() { }
@@ -162,35 +135,25 @@ public class VisualTreeAsset : ScriptableObject
 
 		private bool MoveNext() { }
 
-		[DebuggerHidden]
 		private IEnumerator<StyleSheet> System.Collections.Generic.IEnumerable<UnityEngine.UIElements.StyleSheet>.GetEnumerator() { }
 
-		[DebuggerHidden]
 		private StyleSheet System.Collections.Generic.IEnumerator<UnityEngine.UIElements.StyleSheet>.get_Current() { }
 
-		[DebuggerHidden]
 		private IEnumerator System.Collections.IEnumerable.GetEnumerator() { }
 
-		[DebuggerHidden]
 		private object System.Collections.IEnumerator.get_Current() { }
 
-		[DebuggerHidden]
 		private void System.Collections.IEnumerator.Reset() { }
 
-		[DebuggerHidden]
 		private void System.IDisposable.Dispose() { }
 
 	}
 
 	private struct AssetEntry
 	{
-		[SerializeField]
 		private string m_Path; //Field offset: 0x0
-		[SerializeField]
 		private string m_TypeFullName; //Field offset: 0x8
-		[SerializeField]
 		private LazyLoadReference<Object> m_AssetReference; //Field offset: 0x10
-		[SerializeField]
 		private EntityId m_EntityId; //Field offset: 0x18
 		private Type m_CachedType; //Field offset: 0x20
 
@@ -230,33 +193,23 @@ public class VisualTreeAsset : ScriptableObject
 
 	internal struct SlotDefinition
 	{
-		[SerializeField]
 		public string name; //Field offset: 0x0
-		[SerializeField]
 		public int insertionPointId; //Field offset: 0x8
 
 	}
 
-	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIBuilderModule"})]
 	internal struct SlotUsageEntry
 	{
-		[SerializeField]
 		public string slotName; //Field offset: 0x0
-		[SerializeField]
 		public int assetId; //Field offset: 0x8
 
 	}
 
-	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIBuilderModule"})]
 	internal struct UsingEntry
 	{
-		[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIBuilderModule"})]
 		internal static readonly IComparer<UsingEntry> comparer; //Field offset: 0x0
-		[SerializeField]
 		public string alias; //Field offset: 0x0
-		[SerializeField]
 		public string path; //Field offset: 0x8
-		[SerializeField]
 		public VisualTreeAsset asset; //Field offset: 0x10
 
 		private static UsingEntry() { }
@@ -267,7 +220,7 @@ public class VisualTreeAsset : ScriptableObject
 
 	}
 
-	private class UsingEntryComparer : TResult
+	private class UsingEntryComparer : IEnumerator<IProperty<TValue>>
 	{
 
 		public UsingEntryComparer() { }
@@ -276,7 +229,6 @@ public class VisualTreeAsset : ScriptableObject
 
 	}
 
-	[Flags]
 	public enum UxmlAttributeFlags : byte
 	{
 		Ignore = null,
@@ -284,51 +236,33 @@ public class VisualTreeAsset : ScriptableObject
 		DefaultValue = null,
 	}
 
-	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIBuilderModule"})]
 	internal static string NoRegisteredFactoryErrorMessage; //Field offset: 0x0
 	internal const string TemplateAliasExistsError = null; //Field offset: 0x0
 	private static readonly Dictionary<string, VisualElement> s_TemporarySlotInsertionPoints; //Field offset: 0x8
 	private static readonly List<int> s_VeaIdsPath; //Field offset: 0x10
-	[SerializeField]
 	private bool m_ImportedWithErrors; //Field offset: 0x18
-	[SerializeField]
 	private bool m_HasEditorElements; //Field offset: 0x19
-	[SerializeField]
 	private bool m_HasUpdatedUrls; //Field offset: 0x1A
-	[SerializeField]
 	private bool m_ImportedWithWarnings; //Field offset: 0x1B
-	[SerializeField]
 	private bool m_ImportedWithObsoleteAttributeNames; //Field offset: 0x1C
-	[SerializeField]
 	private List<UsingEntry> m_Usings; //Field offset: 0x20
-	[SerializeField]
-	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIBuilderModule", "UnityEditor.UIToolkitAuthoringModule"})]
 	internal StyleSheet inlineSheet; //Field offset: 0x28
-	[SerializeReference]
 	private VisualElementAsset m_VisualTree; //Field offset: 0x30
 	private Dictionary<int, UxmlAsset> m_UsedIds; //Field offset: 0x38
-	[CompilerGenerated]
 	private AuthoringIdConflictResolvedHandler onAuthoringIdConflictResolved; //Field offset: 0x40
-	[SerializeField]
 	private List<AssetEntry> m_AssetEntries; //Field offset: 0x48
-	[SerializeField]
 	private List<SlotDefinition> m_Slots; //Field offset: 0x50
-	[SerializeField]
 	private int m_ContentContainerId; //Field offset: 0x58
-	[SerializeField]
 	private int m_ContentHash; //Field offset: 0x5C
 
 	internal event AuthoringIdConflictResolvedHandler onAuthoringIdConflictResolved
 	{
-		[CompilerGenerated]
 		 add { } //Length: 156
-		[CompilerGenerated]
 		 remove { } //Length: 156
 	}
 
 	internal int contentContainerId
 	{
-		[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIBuilderModule"})]
 		 get { } //Length: 8
 		 set { } //Length: 8
 	}
@@ -363,7 +297,6 @@ public class VisualTreeAsset : ScriptableObject
 		internal set { } //Length: 8
 	}
 
-	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIBuilderModule"})]
 	internal bool importerWithUpdatedUrls
 	{
 		 get { } //Length: 8
@@ -377,13 +310,11 @@ public class VisualTreeAsset : ScriptableObject
 
 	public IEnumerable<StyleSheet> stylesheets
 	{
-		[IteratorStateMachine(typeof(<get_stylesheets>d__50))]
 		 get { } //Length: 128
 	}
 
 	public IEnumerable<VisualTreeAsset> templateDependencies
 	{
-		[IteratorStateMachine(typeof(<get_templateDependencies>d__34))]
 		 get { } //Length: 128
 	}
 
@@ -394,19 +325,16 @@ public class VisualTreeAsset : ScriptableObject
 
 	internal List<UsingEntry> usings
 	{
-		[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIBuilderModule"})]
 		 get { } //Length: 8
 	}
 
 	internal VisualElementAsset visualTree
 	{
-		[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIBuilderModule", "UnityEditor.UIToolkitAuthoringModule"})]
 		 get { } //Length: 136
 	}
 
 	internal VisualElementAsset visualTreeNoAlloc
 	{
-		[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIBuilderModule", "UnityEditor.UIToolkitAuthoringModule"})]
 		 get { } //Length: 8
 	}
 
@@ -414,19 +342,14 @@ public class VisualTreeAsset : ScriptableObject
 
 	public VisualTreeAsset() { }
 
-	[CompilerGenerated]
 	internal static VisualElement <Create>g__CreateError|91_0(ref <>c__DisplayClass91_0 unnamed_param_0) { }
 
-	[CompilerGenerated]
 	internal void add_onAuthoringIdConflictResolved(AuthoringIdConflictResolvedHandler value) { }
 
-	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIBuilderModule", "UnityEditor.UIToolkitAuthoringModule"})]
 	internal VisualElementAsset AddElementOfType(VisualElementAsset parent, string fullTypeName) { }
 
-	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIBuilderModule", "UnityEditor.UIToolkitAuthoringModule"})]
 	internal UxmlObjectAsset AddUxmlObject(UxmlAsset parent, string fieldUxmlName, string fullTypeName, UxmlNamespaceDefinition xmlNamespace = null) { }
 
-	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIBuilderModule"})]
 	internal bool AssetEntryExists(string path, Type type) { }
 
 	private static void AssignClassListFromAssetToElement(VisualElementAsset asset, VisualElement element) { }
@@ -453,30 +376,22 @@ public class VisualTreeAsset : ScriptableObject
 
 	public void CloneTree(VisualElement target, out VisualElementAssetReferenceTable referenceTable) { }
 
-	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIBuilderModule"})]
 	internal static VisualElement Create(VisualElementAsset asset, CreationContext ctx, DocumentNode parentAuthoringNode = null) { }
 
-	[IteratorStateMachine(typeof(<DepthFirstTraversal>d__99))]
 	internal IEnumerable<UxmlAsset> DepthFirstTraversal(UxmlAsset asset) { }
 
-	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIBuilderModule", "UnityEditor.UIToolkitAuthoringModule"})]
 	internal IEnumerable<UxmlAsset> DepthFirstTraversal() { }
 
-	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIBuilderModule"})]
 	internal int DepthFirstTraversalIndexOf(UxmlAsset uxmlAsset) { }
 
-	[IteratorStateMachine(typeof(<DepthFirstTraversalOfType>d__98`1))]
-	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIBuilderModule", "UnityEditor.UIToolkitAuthoringModule"})]
-	internal IEnumerable<T> DepthFirstTraversalOfType() { }
+	internal IEnumerable<TTraits> DepthFirstTraversalOfType() { }
 
 	internal static int GenerateNewId(UxmlAsset uxmlAsset, int siblingIndex, Dictionary<int, UxmlAsset> excludeIds) { }
 
 	internal static int GenerateNewId(UxmlAsset uxmlAsset, Dictionary<int, UxmlAsset> excludeIds) { }
 
-	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIBuilderModule"})]
 	internal int GenerateNewId(UxmlAsset vea) { }
 
-	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIBuilderModule"})]
 	internal int get_contentContainerId() { }
 
 	public int get_contentHash() { }
@@ -493,31 +408,24 @@ public class VisualTreeAsset : ScriptableObject
 
 	internal List<SlotDefinition> get_slots() { }
 
-	[IteratorStateMachine(typeof(<get_stylesheets>d__50))]
 	public IEnumerable<StyleSheet> get_stylesheets() { }
 
-	[IteratorStateMachine(typeof(<get_templateDependencies>d__34))]
 	public IEnumerable<VisualTreeAsset> get_templateDependencies() { }
 
 	private Dictionary<int, UxmlAsset> get_UsedIds() { }
 
-	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIBuilderModule"})]
 	internal List<UsingEntry> get_usings() { }
 
-	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIBuilderModule", "UnityEditor.UIToolkitAuthoringModule"})]
 	internal VisualElementAsset get_visualTree() { }
 
-	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIBuilderModule", "UnityEditor.UIToolkitAuthoringModule"})]
 	internal VisualElementAsset get_visualTreeNoAlloc() { }
 
-	internal T GetAsset(string path) { }
+	internal TCreatedType GetAsset(string path) { }
 
-	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIBuilderModule"})]
 	internal Object GetAsset(string path, Type type) { }
 
 	internal Type GetAssetType(string path) { }
 
-	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIBuilderModule", "UnityEditor.UIToolkitAuthoringModule"})]
 	internal StyleSheet GetOrCreateInlineStyleSheet() { }
 
 	private static int GetStableHashCode(string str) { }
@@ -526,7 +434,6 @@ public class VisualTreeAsset : ScriptableObject
 
 	private static void HarmonizeIds(UxmlAsset uxmlAsset, int siblingIndex) { }
 
-	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIToolkitAuthoringModule"})]
 	internal static void HarmonizeIds(VisualTreeAsset vta) { }
 
 	private bool IdExists(int id) { }
@@ -539,26 +446,20 @@ public class VisualTreeAsset : ScriptableObject
 
 	public TemplateContainer Instantiate() { }
 
-	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIBuilderModule"})]
 	internal void RegisterAssetEntry(string path, Type type, Object asset) { }
 
 	internal void RegisterId(UxmlAsset uxmlAsset, int siblingIndex = null) { }
 
-	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIBuilderModule", "UnityEditor.UIToolkitAuthoringModule"})]
 	internal void RegisterTemplate(string templateName, VisualTreeAsset asset) { }
 
-	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIBuilderModule"})]
 	internal void RegisterTemplate(string templateName, string path) { }
 
-	[CompilerGenerated]
 	internal void remove_onAuthoringIdConflictResolved(AuthoringIdConflictResolvedHandler value) { }
 
 	private void RemoveUsingEntry(UsingEntry entry) { }
 
-	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIBuilderModule", "UnityEditor.UIToolkitAuthoringModule"})]
 	internal VisualElementAsset ReparentElementInDocument(VisualElementAsset vea, VisualElementAsset newParent, int index = null) { }
 
-	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIBuilderModule"})]
 	internal VisualTreeAsset ResolveTemplate(string templateName) { }
 
 	internal void set_contentContainerId(int value) { }
@@ -575,24 +476,18 @@ public class VisualTreeAsset : ScriptableObject
 
 	internal void set_importerWithUpdatedUrls(bool value) { }
 
-	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIBuilderModule"})]
 	internal void SetRootAsset(VisualElementAsset root) { }
 
-	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIBuilderModule"})]
 	internal void SetupReferences() { }
 
-	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIBuilderModule", "UnityEditor.UIToolkitAuthoringModule"})]
 	internal void Swallow(VisualElementAsset parent, VisualTreeAsset other) { }
 
 	internal static void SwallowStyleRule(VisualTreeAsset previous, VisualTreeAsset next, VisualElementAsset vea) { }
 
-	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIBuilderModule", "UnityEditor.UIToolkitAuthoringModule"})]
 	internal bool TemplateExists(string templateName) { }
 
-	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIBuilderModule"})]
 	internal void TransferAssetEntries(VisualTreeAsset otherVta) { }
 
-	[VisibleToOtherModules(new IL2CPP_TYPE_STRING[] {"UnityEditor.UIBuilderModule"})]
 	internal bool TryGetSlotInsertionPoint(int insertionPointId, out string slotName) { }
 
 	internal bool TryGetUsingEntry(string templateName, out UsingEntry entry) { }

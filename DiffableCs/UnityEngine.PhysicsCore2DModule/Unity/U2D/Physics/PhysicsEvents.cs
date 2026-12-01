@@ -1,10 +1,7 @@
 namespace Unity.U2D.Physics;
 
-[IsReadOnly]
-[MovedFrom(True, "UnityEngine.LowLevelPhysics2D", "UnityEngine.Physics2DModule", null)]
 public struct PhysicsEvents
 {
-	[IsReadOnly]
 	public struct BodyUpdateEvent
 	{
 		private readonly nint m_UserData; //Field offset: 0x0
@@ -37,7 +34,6 @@ public struct PhysicsEvents
 
 	}
 
-	[IsReadOnly]
 	public struct ContactBeginEvent
 	{
 		private readonly PhysicsShape m_ShapeA; //Field offset: 0x0
@@ -69,7 +65,6 @@ public struct PhysicsEvents
 
 	}
 
-	[IsReadOnly]
 	public struct ContactEndEvent
 	{
 		private readonly PhysicsShape m_ShapeA; //Field offset: 0x0
@@ -101,7 +96,6 @@ public struct PhysicsEvents
 
 	}
 
-	[IsReadOnly]
 	public struct ContactFilterEvent
 	{
 		private readonly PhysicsWorld m_PhysicsWorld; //Field offset: 0x0
@@ -133,7 +127,6 @@ public struct PhysicsEvents
 
 	}
 
-	[IsReadOnly]
 	public struct JointThresholdEvent
 	{
 		private readonly PhysicsJoint m_Joint; //Field offset: 0x0
@@ -152,10 +145,7 @@ public struct PhysicsEvents
 
 	public struct MoverData
 	{
-		[Min(0)]
-		[SerializeField]
 		private float m_PushLimit; //Field offset: 0x0
-		[SerializeField]
 		private bool m_ClipVelocity; //Field offset: 0x4
 
 		public MoverData() { }
@@ -171,7 +161,6 @@ public struct PhysicsEvents
 
 	}
 
-	[IsReadOnly]
 	public struct PreSolveEvent
 	{
 		private readonly PhysicsWorld m_PhysicsWorld; //Field offset: 0x0
@@ -219,7 +208,6 @@ public struct PhysicsEvents
 
 	}
 
-	[IsReadOnly]
 	public struct TransformChangeEvent
 	{
 		private readonly EntityId m_TransformId; //Field offset: 0x0
@@ -234,7 +222,6 @@ public struct PhysicsEvents
 
 	}
 
-	[IsReadOnly]
 	public struct TransformTweenWriteEvent
 	{
 		private readonly PhysicsWorld m_World; //Field offset: 0x0
@@ -248,7 +235,6 @@ public struct PhysicsEvents
 
 	}
 
-	[IsReadOnly]
 	public struct TransformWriteEvent
 	{
 		private readonly PhysicsWorld m_World; //Field offset: 0x0
@@ -262,7 +248,6 @@ public struct PhysicsEvents
 
 	}
 
-	[IsReadOnly]
 	public struct TriggerBeginEvent
 	{
 		private readonly PhysicsShape m_TriggerShape; //Field offset: 0x0
@@ -286,7 +271,6 @@ public struct PhysicsEvents
 
 	}
 
-	[IsReadOnly]
 	public struct TriggerEndEvent
 	{
 		private readonly PhysicsShape m_TriggerShape; //Field offset: 0x0
@@ -319,43 +303,29 @@ public struct PhysicsEvents
 
 	}
 
-	[CompilerGenerated]
 	private static PreSimulateEventHandler s_PreSimulate; //Field offset: 0x0
-	[CompilerGenerated]
 	private static PreSimulateEventHandler s_PostSimulate; //Field offset: 0x8
-	[CompilerGenerated]
 	private static WorldDrawResultsEventHandler s_WorldDrawResults; //Field offset: 0x10
-	[CompilerGenerated]
 	private static WorldDefinitionChangeEventHandler s_WorldDefinitionChange; //Field offset: 0x18
 
-	[RequiredByNativeCode]
 	private static void InvokePostSimulate(PhysicsWorld world, float deltaTime) { }
 
-	[RequiredByNativeCode]
 	private static void InvokePreSimulate(PhysicsWorld world, float deltaTime) { }
 
-	[RequiredByNativeCode]
 	internal static void InvokeWorldDefinitionChangeEvent(PhysicsWorld world) { }
 
-	[RequiredByNativeCode]
 	internal static void InvokeWorldDrawResultsEvent(PhysicsWorld world, ref DrawResults drawResults) { }
 
-	[RequiredByNativeCode]
 	private static void SendBodyUpdateCallbacks(PhysicsWorld world) { }
 
-	[RequiredByNativeCode]
 	private static void SendContactCallbacks(PhysicsWorld world) { }
 
-	[RequiredByNativeCode]
 	private static bool SendContactFilterCallback(object callbackTarget, ContactFilterEvent contactFilterEvent) { }
 
-	[RequiredByNativeCode]
 	private static void SendJointThresholdCallbacks(PhysicsWorld world) { }
 
-	[RequiredByNativeCode]
 	private static bool SendPreSolveCallback(object callbackTarget, PreSolveEvent preSolveEvent) { }
 
-	[RequiredByNativeCode]
 	private static void SendTriggerCallbacks(PhysicsWorld world) { }
 
 }

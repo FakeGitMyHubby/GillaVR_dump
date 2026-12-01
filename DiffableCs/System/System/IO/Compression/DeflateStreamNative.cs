@@ -2,7 +2,6 @@ namespace System.IO.Compression;
 
 internal class DeflateStreamNative
 {
-	[UnmanagedFunctionPointer(2)]
 	private delegate UnmanagedReadOrWrite
 	{
 
@@ -57,10 +56,8 @@ internal class DeflateStreamNative
 
 	private int UnmanagedRead(nint buffer, int length) { }
 
-	[MonoPInvokeCallback(typeof(UnmanagedReadOrWrite))]
 	private static int UnmanagedRead(nint buffer, int length, nint data) { }
 
-	[MonoPInvokeCallback(typeof(UnmanagedReadOrWrite))]
 	private static int UnmanagedWrite(nint buffer, int length, nint data) { }
 
 	private int UnmanagedWrite(nint buffer, int length) { }

@@ -1,8 +1,8 @@
 namespace System.Resources;
 
-internal class ResourceFallbackManager : T, T
+internal class ResourceFallbackManager : T, IElementReaderWriter<K>
 {
-	private sealed class Enumerator : T, TCollection, T
+	private sealed class Enumerator : T, IElementReaderWriter<T>, T
 	{
 		private ConditionalWeakTable<TKey, TValue> _table; //Field offset: 0x0
 		private int _currentIndex; //Field offset: 0x0
@@ -40,7 +40,6 @@ internal class ResourceFallbackManager : T, T
 
 	internal ResourceFallbackManager(CultureInfo startingCulture, CultureInfo neutralResourcesCulture, bool useParents) { }
 
-	[IteratorStateMachine(typeof(<GetEnumerator>d__5))]
 	public IEnumerator<CultureInfo> GetEnumerator() { }
 
 	private IEnumerator System.Collections.IEnumerable.GetEnumerator() { }

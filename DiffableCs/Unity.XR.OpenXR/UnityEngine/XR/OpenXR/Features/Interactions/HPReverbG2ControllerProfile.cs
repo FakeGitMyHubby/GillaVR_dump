@@ -2,20 +2,13 @@ namespace UnityEngine.XR.OpenXR.Features.Interactions;
 
 public class HPReverbG2ControllerProfile : OpenXRInteractionFeature
 {
-	[InputControlLayout(displayName = "Eye Gaze (OpenXR)", isGenericTypeOfDevice = True)]
-	[Preserve]
 	public class EyeGazeDevice : OpenXRDevice
 	{
-		[CompilerGenerated]
 		private PoseControl <pose>k__BackingField; //Field offset: 0x188
 
-		[InputControl(offset = 0, usages = new IL2CPP_TYPE_STRING[] {"Device", "gaze"})]
-		[Preserve]
 		public PoseControl pose
 		{
-			[CompilerGenerated]
 			 get { } //Length: 8
-			[CompilerGenerated]
 			private set { } //Length: 16
 		}
 
@@ -23,10 +16,8 @@ public class HPReverbG2ControllerProfile : OpenXRInteractionFeature
 
 		protected override void FinishSetup() { }
 
-		[CompilerGenerated]
 		public PoseControl get_pose() { }
 
-		[CompilerGenerated]
 		private void set_pose(PoseControl value) { }
 
 	}

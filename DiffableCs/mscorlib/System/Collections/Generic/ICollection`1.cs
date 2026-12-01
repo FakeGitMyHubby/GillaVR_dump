@@ -1,6 +1,6 @@
 namespace System.Collections.Generic;
 
-public interface ICollection`1 : T, T
+public interface ICollection`1 : IEnumerable<ColliderDrawInfo>, T
 {
 
 	public int Count
@@ -13,19 +13,19 @@ public interface ICollection`1 : T, T
 		 get { } //Length: 0
 	}
 
-	public void Add(T item) { }
+	public void Add(TKey item) { }
 
 	public void Clear() { }
 
-	public bool Contains(T item) { }
+	public bool Contains(TKey item) { }
 
-	public void CopyTo(T[] array, int arrayIndex) { }
+	public void CopyTo(TKey[] array, int arrayIndex) { }
 
 	public int get_Count() { }
 
 	public bool get_IsReadOnly() { }
 
-	public bool Remove(T item) { }
+	public bool Remove(TKey item) { }
 
 }
 

@@ -1,7 +1,6 @@
 namespace Fusion;
 
-[IsReadOnly]
-public struct MetaMul16`1 : T
+public struct MetaMul16`1 : ObjectPool<List<NativeSlice<ushort>>>
 {
 	private readonly T _0; //Field offset: 0x0
 	private readonly T _1; //Field offset: 0x0

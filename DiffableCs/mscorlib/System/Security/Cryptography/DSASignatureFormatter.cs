@@ -1,6 +1,5 @@
 namespace System.Security.Cryptography;
 
-[ComVisible(True)]
 public class DSASignatureFormatter : AsymmetricSignatureFormatter
 {
 	private DSA _dsaKey; //Field offset: 0x10

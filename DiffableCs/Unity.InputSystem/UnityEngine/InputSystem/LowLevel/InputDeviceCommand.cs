@@ -1,6 +1,6 @@
 namespace UnityEngine.InputSystem.LowLevel;
 
-public struct InputDeviceCommand : T
+public struct InputDeviceCommand : IIndexable<T>
 {
 	internal const int kBaseCommandSize = null; //Field offset: 0x0
 	public const int BaseCommandSize = null; //Field offset: 0x0

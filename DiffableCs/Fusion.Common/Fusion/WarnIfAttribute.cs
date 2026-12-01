@@ -1,6 +1,5 @@
 namespace Fusion;
 
-[AttributeUsage(448, AllowMultiple = True)]
 public class WarnIfAttribute : DoIfAttributeBase
 {
 	public string Message; //Field offset: 0x48

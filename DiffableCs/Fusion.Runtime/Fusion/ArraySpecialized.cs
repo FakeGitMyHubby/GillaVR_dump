@@ -34,7 +34,7 @@ internal static class ArraySpecialized
 
 	public static void Sort(SimulationInput[] array, int index, int length) { }
 
-	private static void Swap(T[] a, int i, int j) { }
+	private static void Swap(TCast[] a, int i, int j) { }
 
 	private static void SwapIfGreater(SimulationInput[] array, int a, int b) { }
 

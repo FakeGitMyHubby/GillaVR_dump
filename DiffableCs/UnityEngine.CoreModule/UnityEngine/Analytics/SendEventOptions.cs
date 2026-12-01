@@ -1,6 +1,5 @@
 namespace UnityEngine.Analytics;
 
-[Flags]
 public enum SendEventOptions : int
 {
 	kAppendNone = null,

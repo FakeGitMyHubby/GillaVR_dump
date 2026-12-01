@@ -1,6 +1,6 @@
 namespace Fusion;
 
-public interface IAfterTick : T
+public interface IAfterTick : IPropertyAccept<BackgroundSize>
 {
 
 	public void AfterTick() { }

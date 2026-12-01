@@ -1,7 +1,6 @@
 namespace System;
 
-[IsReadOnly]
-public struct decimal : T, T, T, T, T1, T, T1
+public struct decimal : IComparer<UsingEntry>, T, IConstructorWithCount<List<TKey>>, T, IConstructor<TElement>, T, IConstructor<TList>
 {
 	private struct Buf24
 	{
@@ -41,15 +40,10 @@ public struct decimal : T, T, T, T, T1, T, T1
 
 	}
 
-	[DecimalConstant(0, 0, 0, 0, 0)]
 	public static readonly decimal Zero; //Field offset: 0x0
-	[DecimalConstant(0, 0, 0, 0, 1)]
 	public static readonly decimal One; //Field offset: 0x10
-	[DecimalConstant(0, 128, 0, 0, 1)]
 	public static readonly decimal MinusOne; //Field offset: 0x20
-	[DecimalConstant(0, 0, 4294967295, 4294967295, 4294967295)]
 	public static readonly decimal MaxValue; //Field offset: 0x30
-	[DecimalConstant(0, 128, 4294967295, 4294967295, 4294967295)]
 	public static readonly decimal MinValue; //Field offset: 0x40
 	private readonly int flags; //Field offset: 0x0
 	private readonly int hi; //Field offset: 0x4
@@ -97,14 +91,12 @@ public struct decimal : T, T, T, T, T1, T, T1
 
 	public decimal(float value) { }
 
-	[CLSCompliant(False)]
 	public decimal(ulong value) { }
 
 	public decimal(long value) { }
 
 	private decimal(in decimal d, int flags) { }
 
-	[CLSCompliant(False)]
 	public decimal(uint value) { }
 
 	public decimal(int value) { }
@@ -169,7 +161,6 @@ public struct decimal : T, T, T, T, T1, T, T1
 
 	public static int op_Explicit(decimal value) { }
 
-	[CLSCompliant(False)]
 	public static ulong op_Explicit(decimal value) { }
 
 	public static long op_Explicit(decimal value) { }
@@ -182,20 +173,16 @@ public struct decimal : T, T, T, T, T1, T, T1
 
 	public static bool op_GreaterThanOrEqual(decimal d1, decimal d2) { }
 
-	[CLSCompliant(False)]
 	public static decimal op_Implicit(sbyte value) { }
 
-	[CLSCompliant(False)]
 	public static decimal op_Implicit(ulong value) { }
 
 	public static decimal op_Implicit(long value) { }
 
-	[CLSCompliant(False)]
 	public static decimal op_Implicit(uint value) { }
 
 	public static decimal op_Implicit(char value) { }
 
-	[CLSCompliant(False)]
 	public static decimal op_Implicit(ushort value) { }
 
 	public static decimal op_Implicit(short value) { }
@@ -268,7 +255,6 @@ public struct decimal : T, T, T, T, T1, T, T1
 
 	public static long ToInt64(decimal d) { }
 
-	[CLSCompliant(False)]
 	public static sbyte ToSByte(decimal value) { }
 
 	public static float ToSingle(decimal d) { }
@@ -279,13 +265,10 @@ public struct decimal : T, T, T, T, T1, T, T1
 
 	public string ToString(string format, IFormatProvider provider) { }
 
-	[CLSCompliant(False)]
 	public static ushort ToUInt16(decimal value) { }
 
-	[CLSCompliant(False)]
 	public static uint ToUInt32(decimal d) { }
 
-	[CLSCompliant(False)]
 	public static ulong ToUInt64(decimal d) { }
 
 	public static decimal Truncate(decimal d) { }

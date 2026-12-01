@@ -1,9 +1,7 @@
 namespace System.Runtime.Serialization;
 
-[ComVisible(True)]
 public static class FormatterServices
 {
-	[CompilerGenerated]
 	private sealed class <>c
 	{
 		public static readonly <>c <>9; //Field offset: 0x0

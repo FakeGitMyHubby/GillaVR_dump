@@ -2,8 +2,6 @@ namespace UnityEngine.InputSystem.Android.LowLevel;
 
 internal struct AndroidDeviceCapabilities
 {
-	[CompilerGenerated]
-	[UnsafeValueType]
 	public struct <buttons>e__FixedBuffer
 	{
 		public uint FixedElementField; //Field offset: 0x0

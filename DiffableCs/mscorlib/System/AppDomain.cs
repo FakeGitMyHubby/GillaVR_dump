@@ -1,38 +1,24 @@
 namespace System;
 
-[ClassInterface(0)]
-[ComVisible(True)]
 public sealed class AppDomain : MarshalByRefObject
 {
-	[ThreadStatic]
 	private static Dictionary<string, object> type_resolve_in_progress; //Field offset: 0x80000000
-	[ThreadStatic]
 	private static Dictionary<string, object> assembly_resolve_in_progress; //Field offset: 0x80000008
-	[ThreadStatic]
 	private static Dictionary<string, object> assembly_resolve_in_progress_refonly; //Field offset: 0x80000010
 	private static string _process_guid; //Field offset: 0x0
 	private nint _mono_app_domain; //Field offset: 0x18
 	private object _evidence; //Field offset: 0x20
 	private object _granted; //Field offset: 0x28
 	private int _principalPolicy; //Field offset: 0x30
-	[CompilerGenerated]
 	private AssemblyLoadEventHandler AssemblyLoad; //Field offset: 0x38
-	[CompilerGenerated]
 	private ResolveEventHandler AssemblyResolve; //Field offset: 0x40
-	[CompilerGenerated]
 	private EventHandler DomainUnload; //Field offset: 0x48
-	[CompilerGenerated]
 	private EventHandler ProcessExit; //Field offset: 0x50
-	[CompilerGenerated]
 	private ResolveEventHandler ResourceResolve; //Field offset: 0x58
-	[CompilerGenerated]
 	private ResolveEventHandler TypeResolve; //Field offset: 0x60
-	[CompilerGenerated]
 	private UnhandledExceptionEventHandler UnhandledException; //Field offset: 0x68
-	[CompilerGenerated]
 	private EventHandler<FirstChanceExceptionEventArgs> FirstChanceException; //Field offset: 0x70
 	private object _domain_manager; //Field offset: 0x78
-	[CompilerGenerated]
 	private ResolveEventHandler ReflectionOnlyAssemblyResolve; //Field offset: 0x80
 	private object _activation; //Field offset: 0x88
 	private object _applicationIdentity; //Field offset: 0x90
@@ -40,25 +26,19 @@ public sealed class AppDomain : MarshalByRefObject
 
 	public event EventHandler DomainUnload
 	{
-		[CompilerGenerated]
 		 add { } //Length: 152
-		[CompilerGenerated]
 		 remove { } //Length: 152
 	}
 
 	public event EventHandler ProcessExit
 	{
-		[CompilerGenerated]
 		 add { } //Length: 152
-		[CompilerGenerated]
 		 remove { } //Length: 152
 	}
 
 	public event UnhandledExceptionEventHandler UnhandledException
 	{
-		[CompilerGenerated]
 		 add { } //Length: 152
-		[CompilerGenerated]
 		 remove { } //Length: 152
 	}
 
@@ -72,13 +52,11 @@ public sealed class AppDomain : MarshalByRefObject
 		 get { } //Length: 4
 	}
 
-	[MonoTODO]
 	public bool IsFullyTrusted
 	{
 		 get { } //Length: 8
 	}
 
-	[MonoTODO]
 	public bool IsHomogenous
 	{
 		 get { } //Length: 8
@@ -86,13 +64,10 @@ public sealed class AppDomain : MarshalByRefObject
 
 	private AppDomain() { }
 
-	[CompilerGenerated]
 	public void add_DomainUnload(EventHandler value) { }
 
-	[CompilerGenerated]
 	public void add_ProcessExit(EventHandler value) { }
 
-	[CompilerGenerated]
 	public void add_UnhandledException(UnhandledExceptionEventHandler value) { }
 
 	private void DoAssemblyLoad(Assembly assembly) { }
@@ -151,7 +126,6 @@ public sealed class AppDomain : MarshalByRefObject
 
 	internal static object InvokeInDomainByID(int domain_id, MethodInfo method, object obj, object[] args) { }
 
-	[Intrinsic]
 	internal static bool IsAppXModel() { }
 
 	public bool IsFinalizingForUnload() { }
@@ -166,13 +140,10 @@ public sealed class AppDomain : MarshalByRefObject
 
 	internal void ProcessMessageInDomain(byte[] arrRequest, CADMethodCallMessage cadMsg, out byte[] arrResponse, out CADMethodReturnMessage cadMrm) { }
 
-	[CompilerGenerated]
 	public void remove_DomainUnload(EventHandler value) { }
 
-	[CompilerGenerated]
 	public void remove_ProcessExit(EventHandler value) { }
 
-	[CompilerGenerated]
 	public void remove_UnhandledException(UnhandledExceptionEventHandler value) { }
 
 	public override string ToString() { }

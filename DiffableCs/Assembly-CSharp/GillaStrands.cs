@@ -1,17 +1,17 @@
 //Type is in global namespace
 
-[DefaultExecutionOrder(600)]
 public class GillaStrands : MonoBehaviour
 {
-	[CompilerGenerated]
-	private sealed class <>c__DisplayClass34_0
+	private sealed class <>c
 	{
-		public int sending; //Field offset: 0x10
-		public string text; //Field offset: 0x18
+		public static readonly <>c <>9; //Field offset: 0x0
+		public static Predicate<InputDevice> <>9__65_0; //Field offset: 0x8
 
-		public <>c__DisplayClass34_0() { }
+		private static <>c() { }
 
-		internal void <Save>b__0(UpdateUserDataResult _) { }
+		public <>c() { }
+
+		internal bool <Controllers>b__65_0(InputDevice d) { }
 
 	}
 
@@ -90,12 +90,6 @@ public class GillaStrands : MonoBehaviour
 
 	}
 
-	private const int Points = null; //Field offset: 0x0
-	private const int Rings = null; //Field offset: 0x0
-	private const int MostAtOnce = null; //Field offset: 0x0
-	private const int MostDrops = null; //Field offset: 0x0
-	private const float MostHeld = null; //Field offset: 0x0
-	private const float Sink = null; //Field offset: 0x0
 	public static bool On; //Field offset: 0x0
 	private static readonly Color32 Dark; //Field offset: 0x4
 	private static readonly Color32 Bright; //Field offset: 0x8
@@ -142,7 +136,6 @@ public class GillaStrands : MonoBehaviour
 
 	public GillaStrands() { }
 
-	[CompilerGenerated]
 	internal static long <Places>g__Key|59_0(int v0, int v1) { }
 
 	private int Anchor(Transform t) { }

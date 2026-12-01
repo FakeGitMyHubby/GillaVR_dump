@@ -2,11 +2,8 @@ namespace UnityEngine.ProBuilder.MeshOperations;
 
 public sealed class MeshImportSettings
 {
-	[SerializeField]
 	private bool m_Quads; //Field offset: 0x10
-	[SerializeField]
 	private bool m_Smoothing; //Field offset: 0x11
-	[SerializeField]
 	private float m_SmoothingThreshold; //Field offset: 0x14
 
 	public bool quads
